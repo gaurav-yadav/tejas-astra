@@ -1,0 +1,205 @@
+{
+ "sha256": "84070855ce3aaf48fd63767cd08f28744865fefd101d384afe14feba0ffb8d94",
+ "scope": "Evaluated triangle overlaps at listed integer frames, relative to the root. Same rigid group and adjoining wheel/carrier/support pairs excluded. Open surfaces, contact trim, solid containment and subframes need separate visual judgment.",
+ "checks": {
+  "canopy_reverse_matrix_delta": 1.1920928955078125e-07,
+  "lower_reverse_matrix_delta": 5.811452865600586e-07,
+  "settle_reverse_matrix_delta": 2.384185791015625e-07,
+  "loop_matrix_delta": 1.7484555314695172e-07,
+  "wheel_contact": {
+   "1": {
+    "Main_LTyre": 0.0,
+    "Front_LTyre": 0.0,
+    "Main_RTyre": 0.0,
+    "Front_RTyre": 0.0
+   },
+   "145": {
+    "Main_LTyre": 0.0,
+    "Front_LTyre": 0.0,
+    "Main_RTyre": 0.0,
+    "Front_RTyre": 0.0
+   },
+   "157": {
+    "Main_LTyre": 4.6035796685828245e-07,
+    "Front_LTyre": -2.482536274328595e-07,
+    "Main_RTyre": 4.6035796685828245e-07,
+    "Front_RTyre": -2.482536274328595e-07
+   },
+   "169": {
+    "Main_LTyre": -4.355423044444251e-08,
+    "Front_LTyre": 2.989077074744273e-08,
+    "Main_RTyre": -4.355423044444251e-08,
+    "Front_RTyre": 2.989077074744273e-08
+   },
+   "181": {
+    "Main_LTyre": -4.7234146904884255e-07,
+    "Front_LTyre": 4.795202812601929e-07,
+    "Main_RTyre": -4.7234146904884255e-07,
+    "Front_RTyre": 4.795202812601929e-07
+   },
+   "193": {
+    "Main_LTyre": 8.526512829121202e-14,
+    "Front_LTyre": -5.684341886080802e-14,
+    "Main_RTyre": 8.526512829121202e-14,
+    "Front_RTyre": -5.684341886080802e-14
+   },
+   "205": {
+    "Main_LTyre": -1.1920921849650767e-07,
+    "Front_LTyre": -1.192093463942001e-07,
+    "Main_RTyre": -1.1920921849650767e-07,
+    "Front_RTyre": -1.192093463942001e-07
+   },
+   "217": {
+    "Main_LTyre": 8.526512829121202e-14,
+    "Front_LTyre": -5.684341886080802e-14,
+    "Main_RTyre": 8.526512829121202e-14,
+    "Front_RTyre": -5.684341886080802e-14
+   },
+   "565": {
+    "Main_LTyre": 8.526512829121202e-14,
+    "Front_LTyre": -5.684341886080802e-14,
+    "Main_RTyre": 8.526512829121202e-14,
+    "Front_RTyre": -5.684341886080802e-14
+   },
+   "589": {
+    "Main_LTyre": 1.1920937481590954e-07,
+    "Front_LTyre": 1.1920923270736239e-07,
+    "Main_RTyre": 1.1920937481590954e-07,
+    "Front_RTyre": 1.1920923270736239e-07
+   },
+   "601": {
+    "Main_LTyre": 8.526512829121202e-14,
+    "Front_LTyre": -5.684341886080802e-14,
+    "Main_RTyre": 8.526512829121202e-14,
+    "Front_RTyre": -5.684341886080802e-14
+   }
+  },
+  "hidden_geometry_keys": [],
+  "scale_keys": [],
+  "nonmanifold_edges": {
+   "Wing_L": 0,
+   "Wing_R": 0,
+   "Fin": 0,
+   "FinRear": 0,
+   "InnerEdge_L": 0,
+   "OuterEdge_L": 0,
+   "InnerEdge_R": 0,
+   "OuterEdge_R": 0,
+   "MainDoor_L": 0,
+   "MainDoorInset_L": 0,
+   "MainLeaf_L": 0,
+   "MainLeafInset_L": 0,
+   "FrontDoor_L": 0,
+   "FrontDoorInset_L": 0,
+   "FrontLeaf_L": 0,
+   "FrontLeafInset_L": 0,
+   "MainDoor_R": 0,
+   "MainDoorInset_R": 0,
+   "MainLeaf_R": 0,
+   "MainLeafInset_R": 0,
+   "FrontDoor_R": 0,
+   "FrontDoorInset_R": 0,
+   "FrontLeaf_R": 0,
+   "FrontLeafInset_R": 0
+  }
+ },
+ "sampled": {
+  "canopy": {
+   "frames": [
+    25,
+    29,
+    33,
+    37,
+    41,
+    45,
+    49,
+    53,
+    57,
+    61,
+    65,
+    69,
+    73
+   ],
+   "intersections": {}
+  },
+  "edges": {
+   "frames": [
+    349,
+    353,
+    357,
+    361,
+    365,
+    369,
+    373,
+    377,
+    381,
+    385,
+    389,
+    393,
+    397,
+    401,
+    405,
+    409,
+    413,
+    417,
+    421,
+    425,
+    429,
+    433,
+    437,
+    441,
+    445
+   ],
+   "intersections": {}
+  },
+  "lower": {
+   "frames": [
+    145,
+    149,
+    153,
+    157,
+    161,
+    165,
+    169,
+    173,
+    177,
+    181,
+    185,
+    189,
+    193,
+    197,
+    201,
+    205,
+    209,
+    213,
+    217,
+    241,
+    245,
+    249,
+    253,
+    257,
+    261,
+    265,
+    269,
+    273,
+    277,
+    281,
+    285,
+    289,
+    293,
+    297,
+    301,
+    305,
+    309,
+    313,
+    317,
+    321,
+    325,
+    329,
+    333,
+    337
+   ],
+   "intersections": {}
+  }
+ }
+}

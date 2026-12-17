@@ -1,0 +1,35 @@
+# Start DCS work on Windows
+
+[Project guide](../../README.md) · [Flight roadmap](ROADMAP.md) · [First-flight checklist](FIRST_FLIGHT.md) · [Reuse research](README.md)
+
+**Start with the DCS control case.** The accepted P5-r04 exterior is ready to open in Blender. The first-person cockpit, DCS package, flight provider, viewer and simulator integration remain untested. There is no flyable Tejas mod to copy into DCS yet.
+
+## 1. Verify the checkout
+
+In PowerShell, from a parent folder where you want to keep the project, use Git signed in to an account with access to the private repository. Skip the clone if you already have it.
+
+```powershell
+git clone https://github.com/gaurav-yadav/tejas-astra.git
+Set-Location .\tejas-astra
+git status --short --branch
+(Get-FileHash -Algorithm SHA256 .\Tejas-Mk1.blend).Hash
+py -3 -B .\production\check.py --gate 5
+```
+
+The baseline SHA-256 is `c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3`. PowerShell may show uppercase letters. The checker uses standard Python 3 libraries. If your Python 3 command is `python`, substitute it for `py -3`. The original Mac virtual environment is unnecessary. Expect P5 to pass on record and P6 to have 0 of 21 groups ready. This verifies the saved review records and files.
+
+## 2. Establish the Windows control case
+
+1. Begin with [test plan §1](FIRST_FLIGHT.md#1-establish-a-control-case). Record the actual DCS build, distribution, input device, free aircraft and mission. Launch that aircraft first in a fresh session. Check player entry, inputs, cockpit indications and external view, then reload. Keep raw game logs and personal paths local.
+2. Use a separate permitted test aircraft for [flight and avionics experiments](FIRST_FLIGHT.md#2-decide-what-to-reuse). Keep the DCS installation and the packed Tejas master intact. Check whether the chosen flight provider, player controls and live indications [work together after restart](FIRST_FLIGHT.md#integration-check-before-the-tejas-export).
+3. Only after that test passes, move to the [export-copy and viewer checks](FIRST_FLIGHT.md#4-bring-in-the-reviewed-exterior). Use the actual Windows tool versions. The first circuit and [P6 runtime acceptance](../QUALITY_GATES.md) have separate success criteria.
+
+The [seated cockpit study](ROADMAP.md#first-build--cockpit-review-on-the-mac) can proceed separately in Blender on either workstation. Use an isolated copy and mark its two instrument demonstrations **TEST DATA** until they use live simulator values.
+
+## 3. What travels with the project
+
+- [Tejas-Mk1.blend](../../Tejas-Mk1.blend) has eight packed artwork sheets, an empty seat and the optional tanks hidden. Start at frame 1. Check the canopy at 73 and the gear at 241, 289 and 337. The original handoff was checked in Blender 5.1.1.
+- The checkout includes the DCS plans, project skills, production scripts, registry, review notes, [current renders and pose viewer](../evidence/P5-r04/review.html#poses) and linked historical captures. Open HTML viewers locally. Earlier scripts describe individual builds and can depend on the original tools, fonts or archives. Do not rerun them to reconstruct the master.
+- The original workstation retains the reference photos and extracted video stills, nested tool checkouts, Mac configuration, scratch files, unreferenced intermediate renders, the r01 report containing local paths and the retired-build ZIP. The [photo guide](../../Tejas-Mk1-photo-guide.html), photo panes and recovery links need those local files. The [P5 review](../evidence/P5-r04/review.md), pose renders and standard production checker work without that material.
+
+Keep the project folder separate from the game installation. The first useful result is a reproducible control-case record with observed failures or successes, before any Tejas conversion.

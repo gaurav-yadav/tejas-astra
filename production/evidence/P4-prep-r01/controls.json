@@ -1,0 +1,302 @@
+{
+  "source": "Tejas-P3-r12.blend",
+  "hash": "b26426a797d163bb362529c6f104e9091894fdcdf4b91c259527a5281f27bf7f",
+  "rest_error": 0.0,
+  "controls": {
+    "Canopy": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "SM_TJ_AftFrame",
+        "SM_TJ_AftFrameSeal",
+        "SM_TJ_Canopy",
+        "SM_TJ_CanopyArch",
+        "SM_TJ_CanopyRail_L",
+        "SM_TJ_CanopyRail_R"
+      ],
+      "isolation_error": 0.0
+    },
+    "FinRear": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "SM_TJ_FinBoundary_L",
+        "SM_TJ_FinBoundary_R",
+        "SM_TJ_FinFootBreak_L",
+        "SM_TJ_FinFootBreak_R",
+        "SM_TJ_FinRear",
+        "SM_TJ_FinTopBreak_L",
+        "SM_TJ_FinTopBreak_R"
+      ],
+      "isolation_error": 0.0
+    },
+    "InnerEdge_L": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "SM_TJ_InnerEdge_L"
+      ],
+      "isolation_error": 5.960464477539063e-08
+    },
+    "OuterEdge_L": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "SM_TJ_OuterEdge_L"
+      ],
+      "isolation_error": 1.4901161193847656e-07
+    },
+    "InnerEdge_R": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "SM_TJ_InnerEdge_R"
+      ],
+      "isolation_error": 5.960464477539063e-08
+    },
+    "OuterEdge_R": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "SM_TJ_OuterEdge_R"
+      ],
+      "isolation_error": 1.4901161193847656e-07
+    },
+    "FrontSupport": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "CTRL_TJ_FrontCarrier",
+        "CTRL_TJ_Light_L",
+        "CTRL_TJ_Light_R",
+        "SM_TJ_FrontBrace",
+        "SM_TJ_FrontLeg",
+        "SM_TJ_FrontPost",
+        "SM_TJ_NoseBand0",
+        "SM_TJ_NoseBand1",
+        "SM_TJ_NoseBand2",
+        "SM_TJ_NoseBand3",
+        "SM_TJ_NoseBand4"
+      ],
+      "isolation_error": 1.1920928955078125e-07
+    },
+    "FrontCarrier": {
+      "parent": "CTRL_TJ_FrontSupport",
+      "members": [
+        "CTRL_TJ_FrontWheel_L",
+        "CTRL_TJ_FrontWheel_R",
+        "SM_TJ_ForkEdge_L",
+        "SM_TJ_ForkEdge_R",
+        "SM_TJ_ForkStay_L",
+        "SM_TJ_ForkStay_R",
+        "SM_TJ_Fork_L",
+        "SM_TJ_Fork_R",
+        "SM_TJ_FrontAxle",
+        "SM_TJ_UpperFork_L",
+        "SM_TJ_UpperFork_R"
+      ],
+      "isolation_error": 0.0
+    },
+    "MainSupport_L": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "CTRL_TJ_MainWheel_L",
+        "SM_TJ_Axle_L",
+        "SM_TJ_BrightCore_L",
+        "SM_TJ_Cuff_L",
+        "SM_TJ_Frame_L",
+        "SM_TJ_Leg_L",
+        "SM_TJ_MainBand0_L",
+        "SM_TJ_MainBand1_L",
+        "SM_TJ_MainBand2_L",
+        "SM_TJ_MainBoss_L.001",
+        "SM_TJ_MainLinkUpper_L",
+        "SM_TJ_MainLink_L",
+        "SM_TJ_Strut_L"
+      ],
+      "isolation_error": 4.470348358154297e-08
+    },
+    "Light_L": {
+      "parent": "CTRL_TJ_FrontSupport",
+      "members": [
+        "SM_TJ_LightFace_L",
+        "SM_TJ_LightFrame_L",
+        "SM_TJ_LightGlass_L",
+        "SM_TJ_LightMask_L"
+      ],
+      "isolation_error": 7.450580596923828e-09
+    },
+    "MainWheel_L": {
+      "parent": "CTRL_TJ_MainSupport_L",
+      "members": [
+        "SM_TJ_HubInset0_0_L",
+        "SM_TJ_HubInset0_1_L",
+        "SM_TJ_HubInset0_2_L",
+        "SM_TJ_HubInset0_3_L",
+        "SM_TJ_HubInset0_4_L",
+        "SM_TJ_HubInset0_5_L",
+        "SM_TJ_HubInset0_6_L",
+        "SM_TJ_HubInset0_7_L",
+        "SM_TJ_MainBoss_L",
+        "SM_TJ_MainCentreCap_L",
+        "SM_TJ_MainInset_L",
+        "SM_TJ_MainRim_L",
+        "SM_TJ_Main_LCentre",
+        "SM_TJ_Main_LHub",
+        "SM_TJ_Main_LTyre"
+      ],
+      "isolation_error": 5.21540641784668e-08
+    },
+    "MainDoor_L": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "SM_TJ_MainDoorEdge_L",
+        "SM_TJ_MainDoorInset_L",
+        "SM_TJ_MainDoorRib0_L",
+        "SM_TJ_MainDoorRib1_L",
+        "SM_TJ_MainDoor_L"
+      ],
+      "isolation_error": 1.4901161193847656e-08
+    },
+    "FrontWheel_L": {
+      "parent": "CTRL_TJ_FrontCarrier",
+      "members": [
+        "SM_TJ_FrontBoss_L",
+        "SM_TJ_FrontCentreCap_L",
+        "SM_TJ_FrontInset_L",
+        "SM_TJ_FrontRim_L",
+        "SM_TJ_Front_LCentre",
+        "SM_TJ_Front_LHub",
+        "SM_TJ_Front_LTyre",
+        "SM_TJ_HubInset1_0_L",
+        "SM_TJ_HubInset1_1_L",
+        "SM_TJ_HubInset1_2_L",
+        "SM_TJ_HubInset1_3_L",
+        "SM_TJ_HubInset1_4_L",
+        "SM_TJ_HubInset1_5_L",
+        "SM_TJ_HubInset1_6_L",
+        "SM_TJ_HubInset1_7_L"
+      ],
+      "isolation_error": 8.381903171539307e-08
+    },
+    "FrontDoor_L": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "SM_TJ_FrontDoorEdge_L",
+        "SM_TJ_FrontDoorInset_L",
+        "SM_TJ_FrontDoorRib0_L",
+        "SM_TJ_FrontDoorRib1_L",
+        "SM_TJ_FrontDoor_L"
+      ],
+      "isolation_error": 1.4901161193847656e-08
+    },
+    "MainSupport_R": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "CTRL_TJ_MainWheel_R",
+        "SM_TJ_Axle_R",
+        "SM_TJ_BrightCore_R",
+        "SM_TJ_Cuff_R",
+        "SM_TJ_Frame_R",
+        "SM_TJ_Leg_R",
+        "SM_TJ_MainBand0_R",
+        "SM_TJ_MainBand1_R",
+        "SM_TJ_MainBand2_R",
+        "SM_TJ_MainBoss_R.001",
+        "SM_TJ_MainLinkUpper_R",
+        "SM_TJ_MainLink_R",
+        "SM_TJ_Strut_R"
+      ],
+      "isolation_error": 4.470348358154297e-08
+    },
+    "Light_R": {
+      "parent": "CTRL_TJ_FrontSupport",
+      "members": [
+        "SM_TJ_LightFace_R",
+        "SM_TJ_LightFrame_R",
+        "SM_TJ_LightGlass_R",
+        "SM_TJ_LightMask_R"
+      ],
+      "isolation_error": 0.0
+    },
+    "MainWheel_R": {
+      "parent": "CTRL_TJ_MainSupport_R",
+      "members": [
+        "SM_TJ_HubInset0_0_R",
+        "SM_TJ_HubInset0_1_R",
+        "SM_TJ_HubInset0_2_R",
+        "SM_TJ_HubInset0_3_R",
+        "SM_TJ_HubInset0_4_R",
+        "SM_TJ_HubInset0_5_R",
+        "SM_TJ_HubInset0_6_R",
+        "SM_TJ_HubInset0_7_R",
+        "SM_TJ_MainBoss_R",
+        "SM_TJ_MainCentreCap_R",
+        "SM_TJ_MainInset_R",
+        "SM_TJ_MainRim_R",
+        "SM_TJ_Main_RCentre",
+        "SM_TJ_Main_RHub",
+        "SM_TJ_Main_RTyre"
+      ],
+      "isolation_error": 5.21540641784668e-08
+    },
+    "MainDoor_R": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "SM_TJ_MainDoorEdge_R",
+        "SM_TJ_MainDoorInset_R",
+        "SM_TJ_MainDoorRib0_R",
+        "SM_TJ_MainDoorRib1_R",
+        "SM_TJ_MainDoor_R"
+      ],
+      "isolation_error": 1.4901161193847656e-08
+    },
+    "FrontWheel_R": {
+      "parent": "CTRL_TJ_FrontCarrier",
+      "members": [
+        "SM_TJ_FrontBoss_R",
+        "SM_TJ_FrontCentreCap_R",
+        "SM_TJ_FrontInset_R",
+        "SM_TJ_FrontRim_R",
+        "SM_TJ_Front_RCentre",
+        "SM_TJ_Front_RHub",
+        "SM_TJ_Front_RTyre",
+        "SM_TJ_HubInset1_0_R",
+        "SM_TJ_HubInset1_1_R",
+        "SM_TJ_HubInset1_2_R",
+        "SM_TJ_HubInset1_3_R",
+        "SM_TJ_HubInset1_4_R",
+        "SM_TJ_HubInset1_5_R",
+        "SM_TJ_HubInset1_6_R",
+        "SM_TJ_HubInset1_7_R"
+      ],
+      "isolation_error": 8.381903171539307e-08
+    },
+    "FrontDoor_R": {
+      "parent": "TJ \u2022 Root",
+      "members": [
+        "SM_TJ_FrontDoorEdge_R",
+        "SM_TJ_FrontDoorInset_R",
+        "SM_TJ_FrontDoorRib0_R",
+        "SM_TJ_FrontDoorRib1_R",
+        "SM_TJ_FrontDoor_R"
+      ],
+      "isolation_error": 0.0
+    }
+  },
+  "fixed_recess": [
+    "SM_TJ_ClosedFrontShade",
+    "SM_TJ_ClosedFrontRim",
+    "SM_TJ_ClosedMain_LShade",
+    "SM_TJ_ClosedMain_LRim",
+    "SM_TJ_ClosedMain_RShade",
+    "SM_TJ_ClosedMain_RRim",
+    "SM_TJ_ClosedFrontRecess2",
+    "SM_TJ_ClosedFrontRecess5",
+    "SM_TJ_ClosedMain_LRecess2",
+    "SM_TJ_ClosedMain_LRecess5",
+    "SM_TJ_ClosedMain_RRecess2",
+    "SM_TJ_ClosedMain_RRecess5"
+  ],
+  "closed": [
+    "SM_TJ_ClosedMain_L",
+    "SM_TJ_ClosedMain_R",
+    "SM_TJ_ClosedFront",
+    "SM_TJ_ClosedFrontJoint",
+    "SM_TJ_ClosedMain_LJoint",
+    "SM_TJ_ClosedMain_RJoint"
+  ]
+}

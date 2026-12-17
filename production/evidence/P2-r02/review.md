@@ -1,0 +1,2 @@
+# P2-r02 · HOLD
+Beauvoir (Terra) reviewed all 20 captures and V01–10. Reviewed body, glass, cheeks, wings, tail, rear, profile, nosegear, maingear, doors, interior and edges. Left and right main supports read in parked front and rear. Both sets of doors need a closer view. On both wings the boundary contrast was weak, the fin break was faint, and both cheek lips were too square. Cockpit depth was unclear in either pose. Retest these items and stance on r03 before acceptance.

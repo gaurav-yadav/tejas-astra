@@ -1,0 +1,12 @@
+# Exterior photographs · visual study of the single-seat Mk1
+
+Local originals from Wikimedia Commons, retrieved 17 December 2026. Each source page lists the [Government Open Data License – India](https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf). The aircraft artwork was made separately. Reference photos and review overlays stay outside the Blender file. No endorsement is implied.
+
+| Local file and source | Credit, date and publication | Use and limits |
+|---|---|---|
+| [A.jpg](A.jpg) · [LA-5022 from starboard](https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5022%29_of_Squadron_No._18_being_flown_by_Vice_chief_AP_Singh_during_Ex_Tarangshakti24.jpg) | Indian Air Force, 9 September 2024 · [IAF release](https://x.com/IAF_MCC/status/1833141935051096195) | Single-seat side in a bank. Check the right shoulder, nose details, aft marks and bands. Perspective and reflections affect estimates. |
+| [B.jpg](B.jpg) · [Formation](https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5022%29_and_Tejas_twin_seat_%28LT-5201%29_during_Ex.Tarangshakti24.jpg) | Indian Air Force, 9 September 2024 · [IAF release](https://x.com/IAF_MCC/status/1833141935051096195) | Use the LA-5022 single-seater only. LT-5201 has the longer two-seat canopy. The shared event and publication are one source family. |
+| [D.jpg](D.jpg) · [Tarang Shakti](https://commons.wikimedia.org/wiki/File:Tejas_MK1_TarangShakti24.jpg) | Government of India, 9 September 2024 · [IAF release](https://x.com/IAF_MCC/status/1833153884711223697) | LA-5022. High right rear view, strong reflection on the wing. Direction and relative order are useful. The bright patch is not paint. |
+| [E.jpg](E.jpg) · [Seven years in service](https://commons.wikimedia.org/wiki/File:Tejas_MK1_in_service_for_7_years.jpg) | Government of India, 30 June 2023 · [PIB release](https://pib.gov.in/PressReleasePage.aspx?PRID=1936373) | Left front, parked or taxiing. The nose extension, shoulder and gear overlap are visible. Serial and exact fit are uncertain. |
+
+C refers to [the existing photograph of the open canopy](../IAF_2024_LA5022_open.jpg) in [the numbered photo guide](../../Tejas-Mk1-photo-guide.html), entry 17. A–E here are short names for this local set only. Use the guide for video frame credits and [the gear register](../Gear-17/README.md) for the two wheel comparisons. Review overlays use original image coordinates rescaled uniformly for display. They indicate observations and artist judgement, with no calibrated dimensions.

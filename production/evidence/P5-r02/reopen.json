@@ -1,0 +1,140 @@
+{
+  "sha256": "abd2fcee7301d58e6002cc2767d862b5c18a31eefb4613115f470e4cd7bcd281",
+  "visible_objects": 376,
+  "types": {
+    "MESH": 169,
+    "CURVE": 207
+  },
+  "root": "TJ • Root",
+  "cutters": [
+    "SM_TJ_CockpitCut"
+  ],
+  "cameras": [
+    "Review • cut camera"
+  ],
+  "libraries": 0,
+  "front_against_r09": {
+    "objects": 93,
+    "geometry": "d02571de75b21931c3061d379bc9da1002f9336b3f0d067ab8d97611e2090ac3",
+    "sampled_transforms": "2467353545b90b0d469715e17ddbc7f4f0b56c9b1882f1a137b2991fe18f84cc"
+  },
+  "nose_match": true,
+  "rest_position_digest_match": true,
+  "unpacked_file_paths": [],
+  "loaded_art": {
+    "TJ • Cheeks • LA-5097": [
+      [
+        2048,
+        1024
+      ],
+      "2546919e41fee2bfe73cb19e921b3441a52def343579c0643a9fca8422e86afe"
+    ],
+    "TJ • Covers • LA-5097": [
+      [
+        1536,
+        768
+      ],
+      "46f689d1804588dcfa7006ea717a070c2b700577de88c4d345525bc61ee0968f"
+    ],
+    "TJ • Deck • LA-5097": [
+      [
+        4096,
+        1536
+      ],
+      "4bc77f57a5d696a412816ffbed53b7a0cf7700f5fc2cd230feb347a912123940"
+    ],
+    "TJ • Fin • LA-5097": [
+      [
+        2048,
+        2048
+      ],
+      "2899ee26310857dae6b222e67e863b749d67bedafc4b60edf65e2c2bce22c0a0"
+    ],
+    "TJ • Fuselage • LA-5097": [
+      [
+        6144,
+        2048
+      ],
+      "57f77bdda8dcca368ed3c17f116d38d3fdeed202676cd887ff1e54c6a159fe22"
+    ],
+    "TJ • Metal • LA-5097": [
+      [
+        1536,
+        480
+      ],
+      "ce4593a922d5b835692541aa3977d8903e3e0e66c4dbd3ec19c4b1592c9e5123"
+    ],
+    "TJ • Wheels • LA-5097": [
+      [
+        1536,
+        1536
+      ],
+      "94232937400ec1fbb9aab49868eed8f11016656b2632f7da166c0e33a8cfd322"
+    ],
+    "TJ • Wings • LA-5097": [
+      [
+        4096,
+        4096
+      ],
+      "2481e5c7aba9ce4cf0601d1ab2dfabe5f828e4c601d13582cbcd5db0074b7700"
+    ]
+  },
+  "no_uv_evaluated": [],
+  "base_uv_meshes": {
+    "Airframe": 14,
+    "Fittings": 81,
+    "Glass": 2,
+    "Planform": 8,
+    "Gear": 64
+  },
+  "base_uv_face_count": {
+    "Airframe": 6869,
+    "Fittings": 3976,
+    "Glass": 1200,
+    "Planform": 1219,
+    "Gear": 20029
+  },
+  "summed_uv_area": {
+    "Airframe": 0.476501,
+    "Fittings": 0.554265,
+    "Glass": 0.451711,
+    "Planform": 0.30971,
+    "Gear": 0.554465
+  },
+  "zero_uv_faces": [],
+  "paint_nodes_resolved": {
+    "UV_Fuselage": 3,
+    "UV_Deck": 3,
+    "UV_Cheeks": 4,
+    "UV_Wings": 6,
+    "UV_Fin": 4,
+    "UV_Metal": 7,
+    "UV_Wheels": 12,
+    "UV_Covers": 2
+  },
+  "negative_scales": [],
+  "missing_previous_art_actions": [],
+  "main_panels": {
+    "L": {
+      "parent": "CTRL_TJ_MainDoor_L",
+      "material": "M_TJ_DoorDigits",
+      "uv_fingerprints": 1
+    },
+    "R": {
+      "parent": "CTRL_TJ_MainDoor_R",
+      "material": "M_TJ_DoorDigits",
+      "uv_fingerprints": 1
+    }
+  },
+  "lens_strength": {
+    "1": 0.0,
+    "110": 3.0,
+    "145": 6.0,
+    "157": 6.0,
+    "169": 0.0,
+    "241": 0.0,
+    "601": 0.0
+  },
+  "flags": [],
+  "limits": "UV availability and projected polygon areas on the editable source only. Curves generate UVs on evaluation. No texel, self-overlap, triangle winding or target mip guarantee. Appearance requires visual review."
+}

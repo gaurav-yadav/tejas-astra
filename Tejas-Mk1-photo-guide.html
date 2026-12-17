@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Tejas Mk1 · Photographic reference</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#101820;--panel:#192633;--ink:#f6f8f9;--muted:#b6c5d0;--accent:#83e1d0;--rule:#354653}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;margin:0 auto;padding:2vw 3vw;max-width:1920px}
+header,.tools,footer,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+header{padding-bottom:15px;border-bottom:1px solid var(--rule)}
+small,.tag,time{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.08em;color:var(--accent)}
+h1{font-size:clamp(24px,2.1vw,36px);letter-spacing:-.035em;margin:3px 0}
+h2{font-size:21px;line-height:1.2;margin:6px 0 12px}
+p{margin:0;color:var(--muted)}
+button,a{color:inherit;font:inherit;cursor:pointer}
+button,.tools a{background:var(--panel);border:1px solid var(--rule);border-radius:7px;padding:8px 13px;font-size:14px;text-decoration:none}
+button:hover,.tools a:hover,button[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
+:focus-visible{outline:3px solid #fbc67d;outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(290px,26%);gap:24px;margin:20px 0}
+figure{margin:0;position:relative;aspect-ratio:16/9;overflow:hidden;background:#0b131b}
+figure img,svg{display:block;width:100%;height:100%}
+svg{position:absolute;inset:0;pointer-events:none}
+svg text{font:600 10px system-ui,sans-serif;fill:white}
+figcaption{display:flex;gap:12px;align-items:baseline;margin:13px 0}
+figcaption p{font-size:15px}
+aside{min-width:0}
+#notes{display:grid;gap:6px}
+#notes button{border:0;border-left:3px solid transparent;text-align:left;background:transparent;padding:7px 10px;color:var(--muted);font-size:14px}
+#notes b{color:var(--ink);margin-right:.45em}
+#notes button[aria-pressed=true],#notes button:hover{background:var(--panel);border-color:var(--accent)}
+#detail{width:100%;aspect-ratio:2.5;background-repeat:no-repeat;margin-top:15px;border:1px solid var(--rule)}
+#detail[hidden]{display:none}
+#strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+#strip button{min-width:0;text-align:left;padding:6px;font-size:13px}
+#strip img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+#strip span{display:block;padding:5px 2px 1px}
+#strip time{display:block;margin-top:5px}
+footer{margin-top:20px;padding:14px 0;border-top:1px solid var(--rule);color:var(--muted);font-size:13px}
+@media(max-width:1050px){main{grid-template-columns:1fr}#notes{grid-template-columns:1fr 1fr}#strip{grid-template-columns:repeat(4,minmax(0,1fr))}#detail{max-width:450px}}
+@media(max-width:620px){#notes{grid-template-columns:1fr}#strip{grid-template-columns:repeat(2,minmax(0,1fr))}.tools{gap:6px}button,.tools a{padding:7px;font-size:13px}figcaption{display:block}}
+</style>
+</head>
+<body>
+<header>
+<div><small>TEJAS MK1 &nbsp; / &nbsp; EXTERIOR STUDY</small><h1>Photographic reference</h1></div>
+<div class="tools"><button id="prev" aria-label="Previous view">←</button><span class="tag" id="count"></span><button id="next" aria-label="Next view">→</button><button id="labels" aria-pressed="true">Labels on</button><a id="full" target="_blank" rel="noopener">Full frame ↗</a></div>
+</header>
+<main>
+<section>
+<figure><img id="photo" alt=""><svg id="overlay" viewBox="0 0 640 360" aria-hidden="true"></svg></figure>
+<figcaption><time id="stamp"></time><p id="context"></p></figcaption>
+<p>Use ← / → to change views. Select a note to isolate its label and inspect a close-up. Select again to reset. Amber indicates uncertainty or obstruction.</p>
+</section>
+<aside><small>FRAME NOTES</small><h2 id="heading" aria-live="polite"></h2><div id="notes"></div><div id="detail" hidden></div></aside>
+</main>
+<nav id="strip" aria-label="Choose reference frame"></nav>
+<footer><span id="credit"></span><span id="resolution"></span><span>Local study only · Exclude from distribution · No dimensional scale</span></footer>
+<nav aria-label="Related documents"><a href="README.md">Project guide</a> · <a href="Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md">Visual specification</a> · <a href="Tejas-Mk1-accessories-and-animation.md">Accessories and motion</a> · <a href="production/evidence/P5-r04/review.html#v08">P5-r04 shoulder comparison</a></nav>
+<script>
+const plates = [
+  {"sec":214,"title":"Starboard profile","note":"Compare the low canopy, shallow spine and stepped tail before adding paint. The photograph clips the needle tip.","file":"References/AviationWall/AW_03-34.jpg","points":[[69,110,70,65,"Fin cap","Preserve the short step and darker patch. The fin has a broken top edge."],[109,158,179,123,"Serial","LA-5021 reads left to right above the flash. Substitute the generic serial."],[279,193,280,106,"Spine","Keep this short dark blade separate from the shallow dorsal curve."],[461,192,457,107,"Canopy","A compact arch rises only slightly over the spine. The front bow is darker."],[562,234,561,309,"Nose seam","The pale nose begins near the screen base. Treat the split as a paint and seam change."],[324,286,314,326,"Occluded","The lowest long silhouette belongs to an attached form. Exclude it from the clean shell.",true]]},
+  {"sec":169,"title":"Port profile","note":"Compare the direction of the lettering and the colour order with the starboard view. Preserve the silhouette despite the softer image.","file":"References/AviationWall/AW_02-49.jpg","points":[[121,243,93,170,"Screen","The offset projection crosses the far side in this view. Avoid adding a second copy."],[171,254,144,316,"Roundel","The roundel remains below the canopy. Keep the adjacent artwork separate for this side."],[288,235,261,158,"Spine","One dark blade interrupts the sweep. Check the back contour against the other profile."],[385,217,389,138,"Serial","LA-5021 remains readable, with green toward the nose and saffron toward the rear on the flash."],[411,262,498,300,"Tail end","The metal termination sits lower than the rounded painted overhang."]]},
+  {"sec":172.5,"title":"Upper wing","note":"A bank reveals both upper surfaces. The near tip is cropped and the far half is foreshortened. Use the image to compare shapes, never as a plan drawing.","file":"References/AviationWall/AW_02-52-5.jpg","points":[[312,180,267,88,"Leading edge","Check the sweep transition from the full shoulder into the long outer edge."],[455,127,481,54,"Tip corner","A short clipped outer edge survives against the sky. Preserve it at distance."],[429,154,368,85,"Roundel","Place the upper insignia inboard of the tip. The perspective ellipse does not define its shape."],[460,207,572,120,"Panel seam","A narrow interrupted line runs near the rear edge. It does not establish movement."],[333,230,202,307,"Centre ridge","The spine reads as a narrow raised strip between the broad painted shoulders."],[487,274,568,319,"Fin shadow","The dark triangular patch follows the fin. Keep it out of the colour map.",true]]},
+  {"sec":180,"title":"Lower surface","note":"The central strip is visible between large attachments. Only use the unobstructed areas to judge colour and panel contrast.","file":"References/AviationWall/AW_03-00.jpg","points":[[313,110,234,56,"Wing end","The far tip is short. Avoid inferring the entire planform from this angle."],[330,139,371,66,"Roundel","A lower roundel is visible here and on the opposite wing. Verify placement separately from upper markings."],[397,179,493,105,"Occlusion","The long attached form and its shadow obscure the underside. Exclude both from the clean skin.",true],[361,231,458,310,"Belly","The exposed central panel carries small irregular breaks. Keep their contrast low."],[234,232,124,286,"Aft contrast","The metallic rim separates from the lighter belly. The ellipse is projected."]]},
+  {"sec":14,"title":"Front and stance","note":"Use this slightly angled ground view to read negative space and tyre count. The camera is off centre and the upper fin is cropped.","file":"References/AviationWall/AW_00-14.jpg","points":[[211,141,137,73,"Shoulder","The wing line rises toward the centre. Avoid a flat slab running across the body."],[265,196,175,201,"Near opening","A curved rim encloses a dark recess. Leave the narrow vertical slot beside it visible."],[433,206,505,106,"Far opening","The nose overlaps the far rim. Mirror the underlying form only after allowing for perspective."],[194,308,90,314,"Main tyre","Read the two widely spaced dark supports on either side of the narrow forward group."],[352,327,492,326,"Nose pair","Two distinct front tyres flank a narrow gap. Do not merge them into a single thick wheel."],[371,283,535,253,"Bright pair","Two bright rectangles are visible in this shot. Their intensity and timing remain open.",true]]},
+  {"sec":25,"title":"Front quarter","note":"The changing angle separates the edge of the wing, the curved lip and the hanging door. The grey-green cast is specific to the footage.","file":"References/AviationWall/AW_00-25.jpg","points":[[321,167,188,108,"Rim","The upper return disappears into the overhanging shoulder. Maintain depth as the camera turns."],[349,190,377,75,"Dark gap","A narrow vertical break separates the intake outline from the cheek."],[263,285,142,324,"Door digits","The visible door reads 21. In the generic livery, derive the two digits from the chosen tail number."],[433,331,547,325,"Twin tyres","The paired tyres stay distinct in the oblique view. The lower frame cuts off their contact patch."],[461,123,550,54,"Projection","The dark angled shape rises to one side of the windscreen. Keep it independent of the mirrored body."]]},
+  {"sec":30,"title":"Glazing and paint","note":"Use this close view for relationships and layering. A single frame cannot establish true paint or glass colour.","file":"References/AviationWall/AW_00-30.jpg","points":[[206,110,157,47,"Glazing","The helmet belongs to this photograph. Keep the model’s empty seat legible through reflections. Leave the coloured sheen out of the base tint."],[283,148,336,58,"Bow","The broad frame separates the shallow front pane from the rounded rear glazing."],[239,217,149,274,"Roundel","Concentric high-contrast colour sits below the sill, between the triangle and script."],[321,211,362,261,"Script","Use a separately authored mark. Keep the script small relative to the roundel."],[445,252,529,307,"Paint break","The grey-to-pale junction curves around the nose. Avoid a wide dark trench."]]},
+  {"sec":34,"title":"Root and shoulder","note":"Read the order of overlapping surfaces. The dark band under the wing changes with lighting.","file":"References/AviationWall/AW_00-34.jpg","points":[[234,144,167,62,"Oval inset","The grille is on the raised body above the wing root. Keep the shallow recess below it separate."],[376,126,341,52,"Rear sill","The glazing ends against the rising spine. Check continuity with the frame closed."],[415,169,518,114,"Root edge","The thin lip overhangs the cheek. Let the underside fall into actual shadow."],[322,237,225,304,"Marking","The triangular field wraps with the surface. Avoid projecting straight through to the other side."],[475,283,558,327,"Lower edge","Visible gear and nearby attachments interrupt the lower line. Do not trace through the obstruction.",true]]},
+  {"sec":39,"title":"Rear material study","note":"Compare with the original 00:39 crop. This frame preserves more context around the tail and removes screen-capture artefacts.","file":"References/AviationWall/AW_00-39.jpg","points":[[141,112,84,58,"Overhang","The painted upper fairing ends above the metal rim. Preserve the visible sliver of background."],[122,192,90,279,"Metal rim","The narrow lower rim has a darker interior and fine divisions. Avoid a solid disc."],[222,168,222,242,"Collar","Separate the dark transition from the lighter metal bands."],[323,149,363,62,"Dark marks","Small paired dark marks sit inside a faint panel outline. Bake the pattern conservatively."],[435,100,520,58,"Highlight","A short pale form interrupts the root fillet. Its exact depth remains uncertain.",true]]},
+  {"sec":41,"title":"Rear quarter and wheels","note":"The camera now exposes two main wheels and the lower edge of the rear body. Compare with the front view to read the stance.","file":"References/AviationWall/AW_00-41.jpg","points":[[49,185,97,249,"Inner rim","The interior is warmer and darker than the skin. Do not bake a constant bright effect."],[193,182,232,111,"Pale strip","A narrow pale mark remains visible against the painted side. Emission is unconfirmed.",true],[452,77,538,43,"Blade","A small dark blade breaks the dorsal line. Keep it separate at close range."],[348,323,267,281,"Near main","The near wheel presents a dark inside face. Keep the tyre and hub separate."],[530,321,574,242,"Far main","The opposite hub is lighter. Avoid baking the near-side shadow into both wheels."]]},
+  {"sec":48,"title":"Rear silhouette","note":"Heat haze, foreground masking and the oblique angle make this a broad shape check only.","file":"References/AviationWall/AW_00-48.jpg","points":[[320,85,207,82,"Fin","The single vertical shape sits above the centre body. The apparent skew is view-dependent."],[317,212,213,283,"Rim","The opening appears brighter here than in the earlier close view. Keep the effect separate from the base material."],[487,206,535,107,"Wing line","The thin outer edge meets a full centre. Judge the transition rather than any precise angle."],[453,294,533,324,"Masking","Foreground and haze obscure ground contact. Do not use this image to set tyre height.",true]]},
+  {"sec":119,"title":"Original side comparison","note":"Same time label as the supplied side crop. The wider frame shows how much sky the crop removed. Use the direct frame for context.","file":"References/AviationWall/AW_01-59.jpg","points":[[53,82,110,41,"Fin paint","The serial sits above the flash. Compare the larger starboard profile for legibility."],[164,95,202,49,"Dorsal line","One clear break interrupts a long shallow back."],[284,91,349,50,"Crown","The canopy rises briefly above the spine, then falls toward the pointed nose."],[193,151,217,222,"Hidden belly","External shapes overlap the lower contour. Keep this region provisional.",true]]}
+  ,{"sec":8.5,"title":"Gear · extended","file":"References/Franklin/PF_8.5.jpg","points":[[338,209,250,254,"Far main","A complete dark tyre silhouette is still visible."],[385,207,389,263,"Near main","Read the wheel and the negative space below the body together."],[444,194,531,225,"Front pair","Both front tyres are still clear of the body."]],"credit":"Praneeth Franklin · Aero India 2023 · 4y6Wn_BEPbA","size":"1920 × 1080","note":"Compare frames 13–16 in order. Video timestamps describe an edited presentation, not measured aircraft timing. Select a note to magnify the wheel area."},
+  {"sec":10,"title":"Gear · overlapping","file":"References/Franklin/PF_10.jpg","points":[[337,203,257,248,"Far wheel","Compare the decreasing visible arc with the previous frame. The viewpoint is also changing.",true],[377,197,379,252,"Near wheel","The upper part of the tyre is lost against the lower contour."],[437,192,508,231,"Front group","The front pair still projects below the surrounding shapes."]],"credit":"Praneeth Franklin · Aero India 2023 · 4y6Wn_BEPbA","size":"1920 × 1080","note":"Compare frames 13–16 in order. Video timestamps describe an edited presentation, not measured aircraft timing. Select a note to magnify the wheel area."},
+  {"sec":11,"title":"Gear · partial arcs","file":"References/Franklin/PF_11.jpg","points":[[339,198,248,250,"Overlap","Some dark shapes merge in shadow. No reliable door boundary here.",true],[374,193,382,248,"Near arc","Less of the near tyre remains silhouetted."],[432,190,500,238,"Front arc","Only a short dark edge remains visible. Do not infer an exact joint path.",true]],"credit":"Praneeth Franklin · Aero India 2023 · 4y6Wn_BEPbA","size":"1920 × 1080","note":"Compare frames 13–16 in order. Video timestamps describe an edited presentation, not measured aircraft timing. Select a note to magnify the wheel area."},
+  {"sec":12.5,"title":"Gear · silhouette check","file":"References/Franklin/PF_12.5.jpg","points":[[365,192,290,238,"Lower edge","Separate circular main tyre silhouettes are no longer evident in this projection."],[430,191,492,237,"Front region","The nose pair no longer reads separately. Exact door closure is unresolved.",true]],"credit":"Praneeth Franklin · Aero India 2023 · 4y6Wn_BEPbA","size":"1920 × 1080","note":"Compare frames 13–16 in order. Video timestamps describe an edited presentation, not measured aircraft timing. Select a note to magnify the wheel area."},
+  {"title":"Canopy · open","file":"References/IAF_2024_LA5022_open.jpg","credit":"Indian Air Force · Tarang Shakti 2024 · GODL-India · Source C in the specification","size":"1280 × 850","height":425,"date":"09 Sep 2024","note":"LA-5022 on the ground. Compare frame 07 for the shut outline on a separate aircraft. The person obscures the central and lower portions.","points":[[299,160,209,96,"Open shell","The clear curved shell sits off centre above the near sill."],[330,134,323,72,"Raised rim","The inner edge is substantially darker than the exposed glazing. Preserve its thickness."],[370,156,436,112,"Front screen","The forward screen remains in place. The foreground obscures its lower edge."],[333,187,227,210,"Sill","This view supports an open pose toward aircraft right. Hidden pivot and sweep are unresolved.",true]]},
+  {"sec":25,"title":"Tank study · front","file":"References/AviationWall/AW_00-25.jpg","note":"Review the two large grey forms as an optional external-tank appearance. No specific tank type or dimensions are established.","points":[[120,254,57,299,"Body","Broad, curved grey body. Compare the soft highlight with the surrounding paint."],[209,257,162,317,"End contrast","A darker rounded patch sits within the curved end. Avoid an opaque black disc."],[567,253,552,327,"Far side","The other end is partly obscured. Apparent size changes with perspective.",true]]},
+  {"sec":214,"title":"Tank study · profile","file":"References/AviationWall/AW_03-34.jpg","note":"Compare the lower contour to the front study and frame 04. The visible envelope is a perspective overlap, not a complete side drawing.","points":[[174,278,111,318,"Aft taper","The visible rear contour turns upward gradually."],[291,286,283,327,"Lower arc","Keep the long lower arc smooth and free from faceting."],[413,265,476,315,"Rounded end","A broad highlight turns into a darker end. Verify against the ground view before painting."],[306,253,315,116,"Hidden edge","The upper contour is obscured. Do not copy the darkness above into the paint.",true]]}
+];
+const find = name => document.getElementById(name);
+const pair = value => String(value).padStart(2,"0");
+const stamp = plate => plate.date || pair(Math.floor(plate.sec/60))+":"+pair(Math.floor(plate.sec%60))+(plate.sec%1 ? ".5" : "");
+let active = 0, selected = -1, visible = true;
+function overlay(){
+  const plate = plates[active];
+  find("labels").textContent = visible ? "Labels on" : "Labels off";
+  find("labels").setAttribute("aria-pressed",visible);
+  find("overlay").innerHTML = plate.points.map(([posX,posY,labelX,labelY,name,note,uncertain],index)=>{
+    find("notes").children[index].setAttribute("aria-pressed",selected===index);
+    if(!visible || (selected!==-1 && index!==selected)) return "";
+    const color = uncertain ? "#ffd08a" : "#92ffea";
+    const width = 26+name.length*5.9;
+    return `<g><path d="M${posX} ${posY}L${labelX} ${labelY}" stroke="#102333" stroke-width="2.4"/>
+      <path d="M${posX} ${posY}L${labelX} ${labelY}" stroke="${color}" stroke-width="1.1"/>
+      <circle cx="${posX}" cy="${posY}" r="3.4" fill="${color}" stroke="#102333"/>
+      <rect x="${labelX-width/2}" y="${labelY-10}" width="${width}" height="20" rx="4" fill="#101e2c" stroke="${color}"/>
+      <text x="${labelX}" y="${labelY+3.5}" text-anchor="middle">${index+1}  ${name}</text></g>`;
+  }).join("");
+  const detail = find("detail");
+  detail.hidden = selected<0;
+  if(selected>=0){
+    const [posX,posY] = plate.points[selected];
+    detail.style.backgroundImage = "url("+plate.file+")";
+    detail.style.backgroundSize = "400% auto";
+    detail.style.backgroundPosition = Math.max(0,Math.min(100,(posX-80)/480*100))+"% "+Math.max(0,Math.min(100,(posY-32)/((plate.height||360)-64)*100))+"%";
+  }
+}
+function show(number){
+  active = (number+plates.length)%plates.length;
+  selected = -1;
+  const plate = plates[active];
+  find("count").textContent = pair(active+1)+" / "+plates.length;
+  find("photo").src = find("full").href = plate.file;
+  find("photo").alt = plate.title+" at "+stamp(plate);
+  find("photo").parentElement.style.aspectRatio = "640 / "+(plate.height||360);
+  find("overlay").setAttribute("viewBox","0 0 640 "+(plate.height||360));
+  find("credit").textContent = plate.credit || "Aviation Wall · 1 July 2023 · og2wUpurALo";
+  find("resolution").textContent = plate.size || "3840 × 2160";
+  find("heading").textContent = plate.title;
+  find("stamp").textContent = stamp(plate);
+  find("context").textContent = plate.note;
+  find("notes").replaceChildren();
+  plate.points.forEach((point,index)=>{
+    const button = document.createElement("button");
+    button.innerHTML = "<b>"+(index+1)+" · "+point[4]+"</b>"+point[5];
+    button.onclick = ()=>{
+      selected = selected===index ? -1 : index;
+      visible = true;
+      overlay();
+    };
+    find("notes").append(button);
+  });
+  Array.from(find("strip").children).forEach((item,index)=>item.setAttribute("aria-pressed",index===active));
+  overlay();
+}
+plates.forEach((plate,index)=>{
+  const item = document.createElement("button");
+  item.innerHTML = '<img alt="" src="'+plate.file+'"><time>'+pair(index+1)+' / '+stamp(plate)+'</time><span>'+plate.title+'</span>';
+  item.onclick = ()=>{show(index);window.scrollTo(0,0)};
+  find("strip").append(item);
+});
+find("prev").onclick = ()=>show(active-1);
+find("next").onclick = ()=>show(active+1);
+find("labels").onclick = ()=>{visible=!visible;selected=-1;overlay()};
+document.addEventListener("keydown",event=>{
+  if(event.altKey||event.ctrlKey||event.metaKey) return;
+  if(event.key==="ArrowRight") show(active+1);
+  if(event.key==="ArrowLeft") show(active-1);
+  if(event.key==="Escape"){selected=-1;overlay()}
+});
+show(0);
+</script>
+</body>
+</html>

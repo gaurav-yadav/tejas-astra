@@ -1,0 +1,61 @@
+# Local development, credentials and independent tool checkouts
+/.venv/
+/.research/
+/tools/
+/.codex/*
+!/.codex/agents/
+/.codex/agents/*
+!/.codex/agents/aircraft_*.toml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+.vs/
+.idea/
+.vscode/
+
+# The single packed master is tracked. Keep trial saves and backups local.
+*.blend
+!/Tejas-Mk1.blend
+*.blend[0-9]*
+*.blend@
+*.blend~
+*.blend.lock
+/production/history/retired-builds.zip
+
+# Keep local photos, third-party video stills and machine-specific logs here.
+/References/**
+!/References/**/
+!/References/**/README.md
+/production/evidence/P5-r01/reopen.json
+
+# The reviewed captures and linked films are already tracked. The remaining
+# frames from the original P1–P5 sessions are disposable render intermediates.
+/production/evidence/P1-r0[1-4]/**/*.png
+/production/evidence/P2-r0[1-5]/**/*.png
+/production/evidence/P3-r0[1-9]/**/*.png
+/production/evidence/P3-r1[0-2]/**/*.png
+/production/evidence/P4-prep-r0[12]/**/*.png
+/production/evidence/P4-r0[1-9]/**/*.png
+/production/evidence/P4-r10/**/*.png
+/production/evidence/P5-r0[1-3]/**/*.png
+
+# Local build products on the simulator workstation
+/build/
+/dist/
+*.obj.tmp
+*.pdb
+*.ilk
+*.user

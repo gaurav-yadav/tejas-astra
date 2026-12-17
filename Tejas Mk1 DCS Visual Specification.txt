@@ -1,0 +1,36 @@
+TEJAS MK1 — DCS VISUAL ASSET SPECIFICATION
+Draft 0.1 | 16 December 2026 | Research and design only; no model built
+
+1. TARGET AND SCOPE
+Proposed target: Indian Air Force single-seat Tejas Mk1 exterior, in a clean baseline configuration. Select one identifiable aircraft and date before locking small details. Do not mix Mk1A, naval or twin-seat features by assumption. The first deliverable is an original visual asset for DCS, not a claim of a complete flyable module. Cockpit fidelity, avionics, flight model and weapons are separate scope decisions.
+
+2. SCALE AND REFERENCE
+Work in metres at real-world scale. HAL's LCA page lists length 13.2 m, width 8.2 m and height 4.4 m. These are preliminary envelope checks, not a verified Mk1-only drawing: HAL describes several variants. Confirm reference configuration, measurement endpoints and gear state before using them as hard acceptance limits.
+Use a centreline and a consistent longitudinal datum. Keep symmetry where supported by photographs, but retain observed asymmetries as separate detail. Use side, top, front and rear references of the same aircraft; perspective images are silhouette guides, not dimensioned orthographic plans.
+
+3. PART-BY-PART DESIGN
+• Fuselage and radome: continuous smooth primary shell with pointed nose, cockpit shoulder, wing-root blending and tapered aft body. Separate radome seam and removable visual panels; avoid baking large silhouette changes into textures.
+• Intake pair: separate left and right lips and internal visible duct surfaces. Match the specific Mk1 mouth shape, position and depth from front/side references. Hide unseen interiors rather than inventing internal machinery.
+• Wing pair: tailless delta planform with the observed leading-edge break, thickness and root blend. Build left/right consistently; verify sweep and tip shape from a plan view. Separate visible trailing-edge control surfaces with clean hinge gaps and pivots.
+• Vertical tail: fin, fairing and rudder as distinct parts. Match the profile and dorsal transition; rudder pivot and range remain to be verified. There is no separate horizontal tail in the baseline silhouette.
+• Exhaust: single circular aft nozzle, surrounding fairing and dark interior. Separate nozzle petals or use a simplification appropriate to viewing distance. Reference the aft screenshot for appearance, not engineering dimensions.
+• Canopy and cockpit: independent transparent canopy, frame and seal; simple interior shell, seat and instrument coaming for an exterior model. Opening geometry and detailed instruments are provisional until Mk1-specific references and required cockpit scope are agreed.
+• Landing gear: separate nose and main assemblies, wheels, struts, doors and wells. Maintain a coherent parked pose and a retracted pose without intersections. Verify door sequencing, pivots, wheel count and travel from Mk1 references before animation.
+• Details: probes, antennas, lights, vents, panels and markings in separate logical groups where needed. Prioritise silhouette-changing items in geometry; use normal/texture detail for shallow seams. Validate location and variant before adding them.
+• External items: treat pylons, tanks and stores as detachable visual sets, not part of the base shell. The air-to-air screenshot shows external stores, so do not use its lower silhouette as the clean baseline. Exact loadout is not yet specified.
+
+4. PRODUCTION INTENT
+Keep an editable Blender source with named, organised collections per assembly. Use a neutral pose, clean normals, consistent units, applied transforms where appropriate and pivots at verified hinges. Preserve separate moving parts and material slots; avoid joining parts that must animate independently. Create lower-detail versions only after profiling and validating the close model.
+Materials: neutral grey painted airframe, darker intake and wheel-well interiors, transparent canopy, rubber tyres and metallic exhaust. Use restrained panel lines, decals and weathering based on references. Texture resolution, triangle budgets, LOD distances and shader choices are provisional until tested in the target DCS version.
+Candidate pipeline: Blender to EDM via Eagle Dynamics' official Blender-EDM-Exporter. Its README lists Blender 4.2.x, 4.5.x and 5.1.x LTS and describes animation arguments, object types, visibility and damage settings. Blender 5.1.1 is present; exporter availability and actual compatibility are not yet verified. EDM export alone does not create a complete DCS aircraft. Do not assign guessed DCS argument numbers or claim integration until tested against current documentation and a known working example.
+
+5. ACCEPTANCE AND OPEN ITEMS
+Check silhouette in side, top, front and rear views against same-variant references; check scale and left/right alignment; inspect seams and normals; test all moving parts at endpoints for clipping; test materials, LOD transitions and animations in DCS. Record actual triangle counts and texture memory after profiling.
+Before modeling: identify the exact aircraft/livery; obtain reliable top, front, rear, gear and cockpit references; verify Mk1 dimensions and moving-part travel; decide exterior-only versus cockpit scope and clean versus loaded configuration; verify the exporter, DCS version and integration route. No unsupported precision should be treated as fact.
+
+6. SOURCES AND RIGHTS
+HAL LCA product page: https://hal-india.co.in/product/lca — general LCA bounds and variant context.
+Eagle Dynamics Blender-EDM-Exporter: https://github.com/EagleDynamics/Blender-EDM-Exporter — candidate export workflow, not proof of a working integration.
+Aviation Wall, “Unleashing the TEJAS LCA | EXCLUSIVE Jaw-Dropping Air-to-Air Footage” on YouTube — local reference crops at 1:59 (side) and 0:39 (aft) in References. The footage's exact variant and rights for redistribution have not been established. Reference only; do not package the screenshots as asset textures or redistribute them without rights.
+DG2BOSS “Hal Tejas” on Sketchfab is listed as free under CC Attribution, but Mk1 fidelity, provenance, DCS compatibility and reuse suitability are unverified. It has not been downloaded or incorporated. Other researched Sketchfab assets had no visible download/reuse permission; one carries a NoAI restriction.
+Video URL: https://www.youtube.com/watch?v=og2wUpurALo&t=117s 

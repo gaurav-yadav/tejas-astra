@@ -1,0 +1,58 @@
+# Tejas Mk1 · Decision log
+
+[Project guide](../README.md) · [Current status and chronology](PROGRESS.md) · [Registry](COMPONENT_REGISTRY.json) · [QA record](QA_REPORT.md)
+
+Read these decisions in date order. Later decisions supersede earlier scope and approval statements. P5-r04 is the selected exterior. Runtime acceptance is open.
+
+## Original setup · 16 December 2026
+
+| Decision | Reason | Revisit when |
+|---|---|---|
+| Deliver all P5 exterior groups before polishing small details | The user prioritizes complete coverage at an artistic 80% target | Explicit scope change |
+| One coordinating session integrates, delegated roles stay off Blender | One shared scene and connection | Isolated scene workflow is agreed |
+| Generic single-seat Mk1, clean default and optional tank study | Separates the subject from specific photographed serials and lower-body occlusions | Different livery or preset requested |
+| Defer physical measurements, unknown motion and unverified variants | Reference limits are documented in the specification | Stronger evidence arrives |
+| Separate P6 runtime gate | Inspected native exporter requires supported Windows validation | A verified export and target build are available |
+| Setup only at this point | The initial request covered the pipeline and team | Superseded by the P1 request below |
+
+Append date, decision, reason, evidence and affected passes when changing the baseline. Never convert a proposed study into verified evidence without a source.
+
+16 December 2026 · The user authorized [P1](P1_TODO.md). The coordinator built an isolated editable Blender file with two linked static scenes. Economical assistants reviewed coverage and visual evidence.
+
+16 December 2026 · The user authorized the [Phase 2 checklist](P2_TODO.md) and execution. Use the written 40% artistic milestone. Keep the P1 generator and file intact. Use separate background builds with provisional surface boundaries, a removable cockpit cutter and neutral review materials. Compare photographed perspectives qualitatively.
+
+16 December 2026 · The [P3-r04 review](evidence/P3-r04/review.md) closed the secondary detail gate. Later shoulder trials used P3-r09 as the common source. The [r12 review](evidence/P3-r12/review.md) records the comparison and the [motion preparation report](evidence/P4-prep-r02/review.md) confirms r12 as its parent.
+
+16 December 2026 · The user requested a time-boxed whole-aircraft pass. [P4-r08](evidence/P4-r08/review.md) succeeds the two neutral prep looks with one editable visual sequence. Keep the clean exterior and provisional movement estimates distinct from the numbered reference photos. Preserve all earlier sources and captures. Replace camera-only well shading during the future material pass. Stop before paint, export or a runtime claim.
+
+17 December 2026 · User review reopened P4 before P5. The r08 saved art sends the front and main wheels toward one another and separates the covers from the leg silhouettes. Archive its former pass intact. Check the projected travel against independent uncut footage, keep uncertain panel boundaries open and defer paint.
+
+17 December 2026 · [P4-r09](evidence/P4-r09/review.md) corrects the reversed wheel paths, gives the nose two stepped openings and parents the visible main plates to their legs. Use projected wheel stations and lower silhouette as visual guides. Treat the aft amount, shared nose passage, slot shape and timing as hypotheses. Independent review confirms the broad direction and both closed endpoints. Hold P4 for the user’s visual decision and preserve r08.
+
+## 17 December 2026 · P4-r10 motion consolidation
+
+The user requested consolidation from r09 and flagged rear size. Retain the approved front, reduce main tyres and taper the covers by photo judgement, preserve ground contact and branch directly. Keep all previous sources and evidence intact. [P4-r10](evidence/P4-r10/review.md) is the consolidated parent for the exterior finish. Presentation objects are separate from the aircraft. Stop before runtime work.
+
+## 17 December 2026 · P5-r02 original exterior handoff
+
+[Tejas-Mk1.blend](../Tejas-Mk1.blend) was promoted as the single working file. At that time the identical [P5-r02](history/index.html#P5-r02) snapshot identified the visual revision that passed independent review. Keep production snapshots and comparison images as history. Do not combine their meshes again.
+
+The main wheels are smaller by photographic estimate and the existing front study remains locked. Keep the stance for review because the runway and climb views disagree on apparent hub height. Use the fictional LA-5097 skin with digits 97. Use the [paired photos and poses](evidence/P5-r02/review.html) when deciding whether to revisit stance, the cover edge or the canopy surround. The visual goal ends at P5. P6 requires separate user direction.
+
+## 17 December 2026 · Extend the P5 exterior
+
+The user requested shape corrections and missing visible components together and excluded the pilot and export. Reopen the visual gate to include the optional paired tank study in the review. The clean aircraft remains the default. Preserve P5-r02, its evidence and its [original acceptance](exterior/previous-P5.json). This is a scope extension. The working file stays at the accepted revision until the new file passes independent review. Keep existing animation and check its visible poses. No change to the runtime gate.
+
+## 17 December 2026 · P5-r04 exterior acceptance
+
+The original r02 master remained unchanged until independent review. The coordinator created [r03](evidence/P5-r03/review.md) from that snapshot. An aligned rear crop and the high IAF view supported a local change to the fixed wing ledge and its junction with the collar. The forward shoulder, vent and slot were reconciled together. A trial with a visible bend across the outer wing was discarded. The analyst's uncertainty about the height is retained. There was no global stretch or change to the tyres.
+
+Pascal held r03 on the two tank joins. The [next branch](evidence/P5-r04/review.md) narrowed only the common blend while preserving both shell positions. It passed the focused recheck and the 19-group review on the actual r04 renders. The coordinator promoted a byte-identical copy of that snapshot to the project root after verifying the existing file still matched r02. No runtime or export work is authorized by this record.
+
+## 17 December 2026 · One working build
+
+The user selected P5-r04 as the foundation for future changes and requested cleanup. The root file already matched the reviewed revision and contained the complete aircraft. It was left byte-for-byte intact. The former production copies and isolated trials now share one [local recovery archive](history/index.html#P5-r04). Their review material stays at the original paths. The [project guide](../README.md) and [retrospective](../PROCESS.md) document how to continue. This decision changes storage and navigation only. The P5 verdict and its remaining uncertainties stand.
+
+## 17 December 2026 · Planning the first flyable version
+
+The [research brief](flight/README.md) compares a permitted reference to installed avionics with a small original panel and a separate flight provider. The [roadmap](flight/ROADMAP.md) proposes a local cockpit review and a Windows control case before Tejas conversion. The [test plan](flight/FIRST_FLIGHT.md) defines the evidence needed. No donor, simulator build or integration route has been validated. This is a planning record. P5-r04 remains unchanged and P6 is open.

@@ -1,0 +1,382 @@
+{
+  "sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "visible_objects": 484,
+  "types": {
+    "MESH": 264,
+    "CURVE": 220
+  },
+  "root": "TJ • Root",
+  "cutters": [
+    "SM_TJ_CockpitCut"
+  ],
+  "cameras": [
+    "Review • cut camera"
+  ],
+  "libraries": 0,
+  "front_against_r09": {
+    "objects": 93,
+    "geometry": "d02571de75b21931c3061d379bc9da1002f9336b3f0d067ab8d97611e2090ac3",
+    "sampled_transforms": "2467353545b90b0d469715e17ddbc7f4f0b56c9b1882f1a137b2991fe18f84cc"
+  },
+  "nose_match": true,
+  "unpacked_file_paths": [],
+  "loaded_art": {
+    "TJ • Cheeks • LA-5097": [
+      [
+        2048,
+        1024
+      ],
+      "2546919e41fee2bfe73cb19e921b3441a52def343579c0643a9fca8422e86afe"
+    ],
+    "TJ • Covers • LA-5097": [
+      [
+        1536,
+        768
+      ],
+      "46f689d1804588dcfa7006ea717a070c2b700577de88c4d345525bc61ee0968f"
+    ],
+    "TJ • Deck • LA-5097": [
+      [
+        4096,
+        1536
+      ],
+      "4bc77f57a5d696a412816ffbed53b7a0cf7700f5fc2cd230feb347a912123940"
+    ],
+    "TJ • Fin • LA-5097": [
+      [
+        2048,
+        2048
+      ],
+      "2899ee26310857dae6b222e67e863b749d67bedafc4b60edf65e2c2bce22c0a0"
+    ],
+    "TJ • Fuselage • LA-5097": [
+      [
+        6144,
+        2048
+      ],
+      "57f77bdda8dcca368ed3c17f116d38d3fdeed202676cd887ff1e54c6a159fe22"
+    ],
+    "TJ • Metal • LA-5097": [
+      [
+        1536,
+        480
+      ],
+      "ce4593a922d5b835692541aa3977d8903e3e0e66c4dbd3ec19c4b1592c9e5123"
+    ],
+    "TJ • Wheels • LA-5097": [
+      [
+        1536,
+        1536
+      ],
+      "94232937400ec1fbb9aab49868eed8f11016656b2632f7da166c0e33a8cfd322"
+    ],
+    "TJ • Wings • LA-5097": [
+      [
+        4096,
+        4096
+      ],
+      "2481e5c7aba9ce4cf0601d1ab2dfabe5f828e4c601d13582cbcd5db0074b7700"
+    ]
+  },
+  "no_uv_evaluated": [],
+  "base_uv_meshes": {
+    "Airframe": 14,
+    "Fittings": 81,
+    "Accents": 69,
+    "Glass": 2,
+    "Cabin": 20,
+    "Planform": 8,
+    "Gear": 64,
+    "Tank": 6
+  },
+  "base_uv_face_count": {
+    "Airframe": 6869,
+    "Fittings": 3976,
+    "Accents": 3822,
+    "Glass": 1200,
+    "Cabin": 69,
+    "Planform": 1219,
+    "Gear": 20029,
+    "Tank": 5036
+  },
+  "summed_uv_area": {
+    "Airframe": 0.476501,
+    "Fittings": 0.554265,
+    "Accents": 0.48624,
+    "Glass": 0.451711,
+    "Cabin": 0.554055,
+    "Planform": 0.30971,
+    "Gear": 0.554465,
+    "Tank": 0.85352
+  },
+  "zero_uv_faces": [],
+  "paint_nodes_resolved": {
+    "UV_Fuselage": 3,
+    "UV_Deck": 3,
+    "UV_Cheeks": 4,
+    "UV_Wings": 6,
+    "UV_Fin": 4,
+    "UV_Metal": 7,
+    "UV_Wheels": 12,
+    "UV_Covers": 2
+  },
+  "negative_scales": [],
+  "missing_previous_art_actions": [],
+  "main_panels": {
+    "L": {
+      "parent": "CTRL_TJ_MainDoor_L",
+      "material": "M_TJ_DoorDigits",
+      "uv_fingerprints": 1
+    },
+    "R": {
+      "parent": "CTRL_TJ_MainDoor_R",
+      "material": "M_TJ_DoorDigits",
+      "uv_fingerprints": 1
+    }
+  },
+  "lens_strength": {
+    "1": 0.0,
+    "110": 3.0,
+    "145": 6.0,
+    "157": 6.0,
+    "169": 0.0,
+    "241": 0.0,
+    "601": 0.0
+  },
+  "clean_objects": 478,
+  "clean_types": {
+    "MESH": 258,
+    "CURVE": 220
+  },
+  "optional_default_off": true,
+  "optional_linked_meshes": 3,
+  "active_controls": 24,
+  "timeline": [
+    1,
+    601,
+    24
+  ],
+  "evaluated_triangles": {
+    "base": 181542,
+    "optional": 10284
+  },
+  "open_mesh_boundary_counts": {
+    "SM_TJ_Nose": 40,
+    "SM_TJ_Body": 126,
+    "SM_TJ_Gap_L": 34,
+    "SM_TJ_Cheek_L": 177,
+    "SM_TJ_Lip_L": 80,
+    "SM_TJ_Mouth_L": 80,
+    "SM_TJ_Gap_R": 34,
+    "SM_TJ_Cheek_R": 177,
+    "SM_TJ_Lip_R": 80,
+    "SM_TJ_Mouth_R": 80,
+    "SM_TJ_Oval_L": 32,
+    "SM_TJ_Oval_R": 32,
+    "SM_TJ_Screen": 100,
+    "SM_TJ_Canopy": 120,
+    "SM_TJ_SillJoint_L": 26,
+    "SM_TJ_SillJoint_R": 26,
+    "SM_TJ_CabinGlassEdge": 6,
+    "SM_TJ_Rim": 80,
+    "SM_TJ_RearRecess": 80,
+    "SM_TJ_AftStrip_L": 26,
+    "SM_TJ_FinStrip_L": 26,
+    "SM_TJ_AftInset_L": 26,
+    "SM_TJ_AftLip_L": 26,
+    "SM_TJ_RearMark00_L": 26,
+    "SM_TJ_RearMark01_L": 26,
+    "SM_TJ_RearMark02_L": 26,
+    "SM_TJ_RearMark10_L": 26,
+    "SM_TJ_RearMark11_L": 26,
+    "SM_TJ_RearMark12_L": 26,
+    "SM_TJ_AftStrip_R": 26,
+    "SM_TJ_FinStrip_R": 26,
+    "SM_TJ_AftInset_R": 26,
+    "SM_TJ_AftLip_R": 26,
+    "SM_TJ_RearMark00_R": 26,
+    "SM_TJ_RearMark01_R": 26,
+    "SM_TJ_RearMark02_R": 26,
+    "SM_TJ_RearMark10_R": 26,
+    "SM_TJ_RearMark11_R": 26,
+    "SM_TJ_RearMark12_R": 26,
+    "SM_TJ_AftSeam0_L": 26,
+    "SM_TJ_AftSeam1_L": 26,
+    "SM_TJ_AftSeam0_R": 26,
+    "SM_TJ_AftSeam1_R": 26,
+    "SM_TJ_FrontWell": 146,
+    "SM_TJ_Main_LWell": 148,
+    "SM_TJ_Main_RWell": 148,
+    "SM_TJ_StripSeat_L": 26,
+    "SM_TJ_ForwardStrip_L": 26,
+    "SM_TJ_StripSeat_R": 26,
+    "SM_TJ_ForwardStrip_R": 26,
+    "SM_TJ_SmallFace_L": 26,
+    "SM_TJ_SmallFace_R": 26,
+    "SM_TJ_TankGraphic_L": 90,
+    "SM_TJ_TankGraphic_R": 90
+  },
+  "parked_bounds_relative_to_root": [
+    [
+      -6.583,
+      -4.106,
+      0.086
+    ],
+    [
+      6.87604,
+      4.106,
+      4.4
+    ]
+  ],
+  "parked_extents_with_accents": [
+    13.45904,
+    8.212,
+    4.314
+  ],
+  "landmarks": {
+    "Nose": [
+      [
+        4.82,
+        -0.465,
+        1.476
+      ],
+      [
+        6.6,
+        0.465,
+        2.284
+      ]
+    ],
+    "Rim": [
+      [
+        -6.58,
+        -0.552,
+        1.498
+      ],
+      [
+        -5.76,
+        0.552,
+        2.542
+      ]
+    ],
+    "NoseFine": [
+      [
+        6.54389,
+        -0.019,
+        1.7135
+      ],
+      [
+        6.87604,
+        0.019,
+        1.753
+      ]
+    ],
+    "Fin": [
+      [
+        -6.444,
+        -0.146,
+        2.53
+      ],
+      [
+        -2.78,
+        0.146,
+        4.4
+      ]
+    ],
+    "Wing_L": [
+      [
+        -5.751,
+        0.38,
+        1.75358
+      ],
+      [
+        2.6832,
+        4.1,
+        2.38071
+      ]
+    ],
+    "Wing_R": [
+      [
+        -5.751,
+        -4.1,
+        1.75358
+      ],
+      [
+        2.6832,
+        -0.38,
+        2.38071
+      ]
+    ],
+    "TankShell_L": [
+      [
+        -3.36,
+        1.51685,
+        0.81774
+      ],
+      [
+        1.99,
+        2.23715,
+        1.52226
+      ]
+    ],
+    "TankShell_R": [
+      [
+        -3.36,
+        -2.23715,
+        0.81774
+      ],
+      [
+        1.99,
+        -1.51685,
+        1.52226
+      ]
+    ],
+    "Main_LTyre": [
+      [
+        -1.88759,
+        1.23695,
+        0.086
+      ],
+      [
+        -1.19241,
+        1.46905,
+        0.78119
+      ]
+    ],
+    "Main_RTyre": [
+      [
+        -1.88759,
+        -1.46905,
+        0.086
+      ],
+      [
+        -1.19241,
+        -1.23695,
+        0.78119
+      ]
+    ]
+  },
+  "tank_contact": {
+    "_L": {
+      "shell_blend": 67,
+      "blend_wing": 47,
+      "direct_shell_wing": 0,
+      "above_skin_vertices": 0
+    },
+    "_R": {
+      "shell_blend": 67,
+      "blend_wing": 47,
+      "direct_shell_wing": 0,
+      "above_skin_vertices": 0
+    }
+  },
+  "grille_body_offsets_L": [
+    0.0025,
+    0.0025
+  ],
+  "grille_body_offsets_R": [
+    0.0025,
+    0.0025
+  ],
+  "flags": [],
+  "limits": "Root-space mesh bounds in Blender units are artwork dimensions only. Front check compares stored positions and 20 poses, excluding winding. Open sheet borders are intentional on skins, liners and decals. Checks exclude UV overlap, texel density and simulator behaviour. Triangle counts include evaluated curve and modifier geometry at frame 1. See the photos and both sides before judging shape."
+}

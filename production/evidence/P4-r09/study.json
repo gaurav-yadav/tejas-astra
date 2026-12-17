@@ -1,0 +1,72 @@
+{
+  "source": "Tejas-P4-r08.blend",
+  "source_sha256": "6540db3d8681ceb6fc54b9b3b015b8cfac696a528db23df5fa3507a23ed99a01",
+  "revision": "P4-r09",
+  "sha256": "144f12f8f794bdddd9aad1129a62747e421f736971a68ae7850773e9cc9c4298",
+  "blender": "5.1.1",
+  "actions": {
+    "BraceSilhouette": "AN_TJ_BraceSilhouette",
+    "Canopy": "AN_TJ_Canopy",
+    "Doors_FrontDoor_L": "AN_TJ_Doors_FrontDoor_L",
+    "Doors_FrontDoor_R": "AN_TJ_Doors_FrontDoor_R",
+    "Doors_FrontLeaf_L": "AN_TJ_Doors_FrontLeaf_L",
+    "Doors_FrontLeaf_R": "AN_TJ_Doors_FrontLeaf_R",
+    "Doors_MainLeaf_L": "AN_TJ_Doors_MainLeaf_L",
+    "Doors_MainLeaf_R": "AN_TJ_Doors_MainLeaf_R",
+    "GearRetract_FrontSupport": "AN_TJ_GearRetract_FrontSupport",
+    "GearRetract_MainSupport_L": "AN_TJ_GearRetract_MainSupport_L",
+    "GearRetract_MainSupport_R": "AN_TJ_GearRetract_MainSupport_R",
+    "Lens": "AN_TJ_Lens",
+    "NoseTurn": "AN_TJ_NoseTurn",
+    "Roll_Front_L": "AN_TJ_Roll_Front_L",
+    "Roll_Front_R": "AN_TJ_Roll_Front_R",
+    "Roll_Main_L": "AN_TJ_Roll_Main_L",
+    "Roll_Main_R": "AN_TJ_Roll_Main_R",
+    "Settle": "AN_TJ_Settle",
+    "SurfaceReview_Fin": "AN_TJ_SurfaceReview_Fin",
+    "SurfaceReview_InnerEdge_L": "AN_TJ_SurfaceReview_InnerEdge_L",
+    "SurfaceReview_InnerEdge_R": "AN_TJ_SurfaceReview_InnerEdge_R",
+    "SurfaceReview_OuterEdge_L": "AN_TJ_SurfaceReview_OuterEdge_L",
+    "SurfaceReview_OuterEdge_R": "AN_TJ_SurfaceReview_OuterEdge_R"
+  },
+  "markers": {
+    "1": "01   Parked",
+    "25": "02   Canopy  /  rise",
+    "73": "Open  \u00b7  guide 17",
+    "97": "Closing study",
+    "145": "03   Roll + turn",
+    "193": "04   Unload",
+    "217": "Extended",
+    "241": "05   Wheel study",
+    "265": "One quarter",
+    "289": "Middle",
+    "313": "Three quarters",
+    "337": "Concealed",
+    "349": "06   Edge review",
+    "373": "Displaced A",
+    "397": "Neutral",
+    "421": "Displaced B",
+    "445": "Clean",
+    "469": "07   Reverse check",
+    "517": "Reverse middle",
+    "565": "Extended again",
+    "577": "08   Settle",
+    "601": "Parked"
+  },
+  "objects": 440,
+  "note": "Visual reference candidate. Rigid panel and wheel studies. Unseen surfaces, transition arcs, shutter timing and reverse are provisional.",
+  "restored_skins": {
+    "Body": {
+      "restored_vertex_diff": 380,
+      "outside_previous_cut_region": 0
+    },
+    "Cheek_L": {
+      "restored_vertex_diff": 305,
+      "outside_previous_cut_region": 0
+    },
+    "Cheek_R": {
+      "restored_vertex_diff": 305,
+      "outside_previous_cut_region": 0
+    }
+  }
+}
