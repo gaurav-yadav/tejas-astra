@@ -4,10 +4,12 @@
 
 **Motion players** · [30 · Parked to rollout](evidence/mac-cycle-30/review.html#1/cycle/forward) · [21 · Four views](evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
 
-**20 December 2026 · [Mac visual 34](evidence/mac-visual-r34/Tejas-Mk1-visual-r34.blend).** The [two ledges](evidence/mac-visual-r34/review.html#lower/change) are now visible between the projecting corners. The [left ring](evidence/mac-visual-r34/review.html#port/three/marks) and [right dark circle](evidence/mac-visual-r34/review.html#star/three/marks) replace the speculative pairs. [Independent review](evidence/mac-visual-r34/review.md) passed 24 pairs with reservations about colour and reflections. The upper artwork and actions carry through. P5-r04 remains unchanged.
+**20 December 2026 · [Mac visual 35](evidence/mac-visual-r35/Tejas-Mk1-visual-r35.blend).** [Frontlines](evidence/mac-visual-r35/review.html#star/three/marks), [LIMA](evidence/mac-visual-r35/review.html#lima/three/marks) and [vacant view](evidence/mac-visual-r35/review.html#vacantL/three/marks) support closer key rows on the two outer bezels. The right windows still sit low in one view. [Camera and fit limits](evidence/mac-visual-r35/review.md).
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 33</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 34</summary>
+
+**20 December 2026 · [Mac visual 34](evidence/mac-visual-r34/Tejas-Mk1-visual-r34.blend).** The [two ledges](evidence/mac-visual-r34/review.html#lower/change) are now visible between the projecting corners. The [left ring](evidence/mac-visual-r34/review.html#port/three/marks) and [right dark circle](evidence/mac-visual-r34/review.html#star/three/marks) replace the speculative pairs. [Independent review](evidence/mac-visual-r34/review.md) passed 24 pairs with reservations about colour and reflections. The upper artwork and actions carry through. P5-r04 remains unchanged.
 
 **20 December 2026 · [Mac visual 33](evidence/mac-visual-r33/Tejas-Mk1-visual-r33.blend).** The [port edge](evidence/mac-visual-r33/review.html#B-0073/three/marks) tapers into a short dark loop below the first fittings. The previous glass, right side and actions carry through. [Independent review and retest](evidence/mac-visual-r33/review.md#independent-review) covered 35 pairs including [a second light](evidence/mac-visual-r33/review.html#seamRake-0001/wipe). The [WAC opening](evidence/mac-visual-r33/review.html#W-0073/three/marks) remains small. P5-r04 and pass status unchanged.
 

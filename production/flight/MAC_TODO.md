@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · Selected 35.** [Blender copy](../evidence/mac-visual-r35/Tejas-Mk1-visual-r35.blend) · [Five photo crops](../evidence/mac-visual-r35/review.html#port/three/marks) · [Review](../evidence/mac-visual-r35/review.md). Check the upper and lower rows on both outer screens. The image openings and the centre unit stay fixed.
+
 **20 December 2026 IST · Selected 34.** [Blender copy](../evidence/mac-visual-r34/Tejas-Mk1-visual-r34.blend) · [Frontlines left](../evidence/mac-visual-r34/review.html#port/three/marks) · [Frontlines right](../evidence/mac-visual-r34/review.html#star/three/marks) · [Review](../evidence/mac-visual-r34/review.md). Keep the second lower-face study, with slightly less ledge height and more space around the ring. The reviewer checked 24 pairs, with five photo comparisons. Check the key spread and paired window positions separately.
 
 **20 December 2026 IST · 30 · Parked to rollout.** [Play](../evidence/mac-cycle-30/review.html#1/cycle/forward) · [Review](../evidence/mac-cycle-30/review.md). The clean flight display study and gear share one 673-frame cycle. The first part of the rear-panel deflection and the wheel contact during settle need alternate coverage. The canopy uses the earlier edge.
