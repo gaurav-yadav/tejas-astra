@@ -1,0 +1,291 @@
+{
+ "sha256": "eb49712046d852492e5457c4184c2d1ddf78f4d854dfcdc88741ea3a98b0c220",
+ "script": "6eda81f57e4967c39a8435c8852d6b52c7f7fc88c6ac7432df239390f9866215",
+ "method": "Grid of 33 by 23 across the Visual 03 upper lens at frame 274. For each first wing hit, recast from six external parallel directions at different frames. Count only the same world point within 0.0015 in the model after root motion. This is a visibility diagnostic, independent of lighting. Directions use model axes. Counts are sampled rays, not pixels, measurements or a quality score.",
+ "sides": {
+  "L": {
+   "roof_lens": {
+    "SM_TJ_Main_LWell": 446,
+    "SM_TJ_Spine": 24,
+    "SM_TJ_Wing_L": 258,
+    "SM_TJ_Main_LWellBack": 4,
+    "SM_TJ_PocketBreak1_L": 5,
+    "SM_TJ_Cheek_L": 13,
+    "SM_TJ_Main_LWellBorder": 4,
+    "SM_TJ_Body": 1,
+    "SM_TJ_Main_LWellLip": 4
+   },
+   "strip_samples": 258,
+   "coordinate_range": [
+    [
+     -2.482,
+     -1.1852
+    ],
+    [
+     0.3857,
+     1.735
+    ],
+    [
+     2.026,
+     2.227
+    ]
+   ],
+   "camera_direction": {
+    "walk": [
+     0.628,
+     1,
+     0.25
+    ],
+    "number": [
+     1,
+     0.333,
+     -0.028
+    ],
+    "well": [
+     0.769,
+     0.517,
+     -0.703
+    ],
+    "below": [
+     0,
+     0,
+     -1
+    ],
+    "rear": [
+     -0.77,
+     0.52,
+     -0.703
+    ],
+    "opposite": [
+     0.386,
+     -0.713,
+     -0.391
+    ]
+   },
+   "visible_samples": {
+    "1": {
+     "walk": 0,
+     "number": 0,
+     "well": 69,
+     "below": 64,
+     "rear": 60,
+     "opposite": 5
+    },
+    "241": {
+     "walk": 0,
+     "number": 0,
+     "well": 69,
+     "below": 64,
+     "rear": 60,
+     "opposite": 5
+    },
+    "260": {
+     "walk": 0,
+     "number": 0,
+     "well": 70,
+     "below": 61,
+     "rear": 65,
+     "opposite": 2
+    },
+    "269": {
+     "walk": 0,
+     "number": 0,
+     "well": 83,
+     "below": 83,
+     "rear": 98,
+     "opposite": 2
+    },
+    "274": {
+     "walk": 0,
+     "number": 0,
+     "well": 82,
+     "below": 114,
+     "rear": 98,
+     "opposite": 2
+    },
+    "281": {
+     "walk": 0,
+     "number": 0,
+     "well": 80,
+     "below": 97,
+     "rear": 98,
+     "opposite": 0
+    },
+    "289": {
+     "walk": 0,
+     "number": 0,
+     "well": 83,
+     "below": 94,
+     "rear": 98,
+     "opposite": 0
+    },
+    "299": {
+     "walk": 0,
+     "number": 0,
+     "well": 81,
+     "below": 65,
+     "rear": 98,
+     "opposite": 1
+    },
+    "306": {
+     "walk": 0,
+     "number": 0,
+     "well": 72,
+     "below": 60,
+     "rear": 71,
+     "opposite": 0
+    },
+    "337": {
+     "walk": 0,
+     "number": 0,
+     "well": 58,
+     "below": 61,
+     "rear": 60,
+     "opposite": 5
+    }
+   }
+  },
+  "R": {
+   "roof_lens": {
+    "SM_TJ_Main_RWell": 445,
+    "SM_TJ_Wing_R": 258,
+    "SM_TJ_Spine": 24,
+    "SM_TJ_Main_RWellBack": 4,
+    "SM_TJ_Cheek_R": 13,
+    "SM_TJ_PocketBreak1_R": 5,
+    "SM_TJ_Main_RWellBorder": 4,
+    "SM_TJ_Body": 2,
+    "SM_TJ_Main_RWellLip": 4
+   },
+   "strip_samples": 258,
+   "coordinate_range": [
+    [
+     -2.482,
+     -1.1852
+    ],
+    [
+     -1.735,
+     -0.3857
+    ],
+    [
+     2.026,
+     2.227
+    ]
+   ],
+   "camera_direction": {
+    "walk": [
+     0.628,
+     -1,
+     0.25
+    ],
+    "number": [
+     1,
+     -0.333,
+     -0.028
+    ],
+    "well": [
+     0.769,
+     -0.517,
+     -0.703
+    ],
+    "below": [
+     0,
+     0,
+     -1
+    ],
+    "rear": [
+     -0.77,
+     -0.52,
+     -0.703
+    ],
+    "opposite": [
+     0.386,
+     0.713,
+     -0.391
+    ]
+   },
+   "visible_samples": {
+    "1": {
+     "walk": 0,
+     "number": 0,
+     "well": 69,
+     "below": 64,
+     "rear": 60,
+     "opposite": 5
+    },
+    "241": {
+     "walk": 0,
+     "number": 0,
+     "well": 69,
+     "below": 64,
+     "rear": 60,
+     "opposite": 5
+    },
+    "260": {
+     "walk": 0,
+     "number": 0,
+     "well": 70,
+     "below": 61,
+     "rear": 65,
+     "opposite": 2
+    },
+    "269": {
+     "walk": 0,
+     "number": 0,
+     "well": 83,
+     "below": 83,
+     "rear": 98,
+     "opposite": 2
+    },
+    "274": {
+     "walk": 0,
+     "number": 0,
+     "well": 82,
+     "below": 109,
+     "rear": 98,
+     "opposite": 2
+    },
+    "281": {
+     "walk": 0,
+     "number": 0,
+     "well": 80,
+     "below": 96,
+     "rear": 98,
+     "opposite": 0
+    },
+    "289": {
+     "walk": 0,
+     "number": 0,
+     "well": 83,
+     "below": 93,
+     "rear": 98,
+     "opposite": 0
+    },
+    "299": {
+     "walk": 0,
+     "number": 0,
+     "well": 81,
+     "below": 65,
+     "rear": 98,
+     "opposite": 1
+    },
+    "306": {
+     "walk": 0,
+     "number": 0,
+     "well": 72,
+     "below": 60,
+     "rear": 71,
+     "opposite": 0
+    },
+    "337": {
+     "walk": 0,
+     "number": 0,
+     "well": 58,
+     "below": 61,
+     "rear": 60,
+     "opposite": 5
+    }
+   }
+  }
+ }
+}

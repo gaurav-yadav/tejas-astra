@@ -1,0 +1,597 @@
+{
+ "file": "Tejas-Mk1-visual-r03.blend",
+ "sha256": "eb49712046d852492e5457c4184c2d1ddf78f4d854dfcdc88741ea3a98b0c220",
+ "parent": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7",
+ "page": "510568c6c5696479f04103f3fda3f349380b5b50bbc75732cbdfabf56458818c",
+ "pairs": 65,
+ "views": 67,
+ "photos": 13,
+ "overlay_views": 4,
+ "note": "Independent comparison lenses are estimates. Matched renders share the recorded camera, frame and lighting parameters. The range comparison is a visual tool. Marks are selected by eye in the display crop.",
+ "art": {
+  "v03/wholeR-day.png": {
+   "sha256": "a62b4a8c729cc1da067598f5cd07646f39790b00369c7925071ae50dd9964334",
+   "recipe": "v03/day-wholeL.json"
+  },
+  "../mac-visual-r02/v02/wholeR-day.png": {
+   "sha256": "daebeb42934d785c658726e9c2fbc015a1210f3dc0f874ea9277c44c14eb4b80",
+   "recipe": "../mac-visual-r02/v02/day-v08.json"
+  },
+  "v03/tanksR-day.png": {
+   "sha256": "aa390f2009f99c37911932641f42eca4a7ac8b73e6ab3723f2b73b4b840027ab",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/tanksR-day.png": {
+   "sha256": "2e3865cf60881cf184fb58273420e32a3c775f9751fd5fd9da60d6463b3d7a99",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/tanksR-shade.png": {
+   "sha256": "843b61117cb49a6cbe33ed26a0c345c82dcfbe7d0438614b1e76b3023f87a972",
+   "recipe": "v03/shade-pilot.json"
+  },
+  "v02/tanksR-shade.png": {
+   "sha256": "ca9809adc043e83245c9aadf1cfcae0d8e35f5dc9b95028e9ba044b91bc821a1",
+   "recipe": "v02/shade-pilot.json"
+  },
+  "v03/wholeL-day.png": {
+   "sha256": "40e8039c7ddaf018fad3bf2f43d2edb099754e42a1d95fe341bc57b723b17d5d",
+   "recipe": "v03/day-wholeL.json"
+  },
+  "../mac-visual-r02/v02/wholeL-day.png": {
+   "sha256": "d5d8edc7904a5f6a04c1b4fcaea6c8c4d783298610389596fa8f184b0e569848",
+   "recipe": "../mac-visual-r02/v02/day-pilot.json"
+  },
+  "v03/tanksL-day.png": {
+   "sha256": "bfd64a4e9bb2eb2a21a07758b43eea670c7cf27afb8ff9916875f0e6e5b50e6d",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/tanksL-day.png": {
+   "sha256": "2010e4556d2b8819eb59e19b6debd2b1f1929e8313e3060f2e16bb26de303977",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/tanksL-shade.png": {
+   "sha256": "d3c598d0b3128d08f54aacebc3b8c5d64f3b1a41ebc5dcdc98d6c1472490b2d0",
+   "recipe": "v03/shade-pilot.json"
+  },
+  "v02/tanksL-shade.png": {
+   "sha256": "cc64e85793ec6f33895e3013d7042e9e8f77a39a579a5828b60598e4168e7449",
+   "recipe": "v02/shade-pilot.json"
+  },
+  "v03/flight-day.png": {
+   "sha256": "8e99acf37bfa35b64b71ef1da377633a1c88af6c3d6d8c4d1f0147d247d94d05",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/flight-day.png": {
+   "sha256": "061727ec1eddf2e75c7c82e750a9f7bb801f23e68a618ff499a7cd3923ab114a",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/flight-shade.png": {
+   "sha256": "e22c9144464a948aa53b6ae2f24a12ce7e6b5ed7472295431f6eee8aa2f06a3e",
+   "recipe": "v03/shade-pilot.json"
+  },
+  "v02/flight-shade.png": {
+   "sha256": "4340ee6a5b52e72f3a7b2a504c42f7868d64bcf2a1a4c1c39c3b8aee9b58cff0",
+   "recipe": "v02/shade-pilot.json"
+  },
+  "v03/tankFlight-day.png": {
+   "sha256": "5efb831d729df5ecd9ccda324fffb458e20d54b09eb3de3913eac62d3c1d76e8",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/tankFlight-day.png": {
+   "sha256": "0aa4e93ab61ff0799dc7df954c5b58de207732aa8ec7b949f623c6b70163eea0",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/hal-day.png": {
+   "sha256": "7c3475d319646b74470ad64ddca635b917f0b3aa7a8d1a833c621027d25ab03d",
+   "recipe": "v03/day-bank.json"
+  },
+  "../mac-visual-r02/v02/hal-day.png": {
+   "sha256": "194fd48dfc5c93f308fbfd2ea02da6b22f0e705f7bbbcc2912b2ecec4659f6a0",
+   "recipe": "../mac-visual-r02/v02/day-v08.json"
+  },
+  "v03/bank-day.png": {
+   "sha256": "4cf66622e528eacca4e18e878bda5299f5adde22cddec5e5d1dd44f5d1d79b5f",
+   "recipe": "v03/day-bank.json"
+  },
+  "../mac-visual-r02/v02/bank-day.png": {
+   "sha256": "2c75262f4fb6479517ab4fb60e6f795de2be670f03d2c24069a5d63fc1dffc0c",
+   "recipe": "../mac-visual-r02/v02/day-v08.json"
+  },
+  "v03/pilot-day.png": {
+   "sha256": "4be834b2278dc774ca79e8f1b2de508716d2c01b1a16353084a569bf643e263a",
+   "recipe": "v03/day-wholeL.json"
+  },
+  "../mac-visual-r02/v02/pilot-day.png": {
+   "sha256": "7609f4db2565d9a154496e3d0a815b541aad6769ab0116ff114971645548797a",
+   "recipe": "../mac-visual-r02/v02/day-pilot.json"
+  },
+  "v03/pilot-shade.png": {
+   "sha256": "6f98f1cbde094361dc004128610f62627e3e798e47b57e49b34ab4d6b9e47418",
+   "recipe": "v03/shade-pilot.json"
+  },
+  "v02/pilot-shade.png": {
+   "sha256": "3cfe9ad6ac526b559f160c06895077a6efcf5e688b1e3e7801e84437e5e56ebb",
+   "recipe": "v02/shade-pilot.json"
+  },
+  "v03/panel-day.png": {
+   "sha256": "c595dc2c6b058cfd1e39839d7624a90464c83c983e71df60f3eb7bdfced1bf4d",
+   "recipe": "v03/day-console-L.json"
+  },
+  "../mac-visual-r02/v02/panel-day.png": {
+   "sha256": "33cc5046aba42e2f1dceb95a97ccc583d6f4d77e208e936448951c6564dc4013",
+   "recipe": "../mac-visual-r02/v02/day-layout.json"
+  },
+  "v03/console-L-day.png": {
+   "sha256": "43d3cdd752ebe41d4f417b1ece089ffb6693c30c257cc02f8fe7c54f3215c87f",
+   "recipe": "v03/day-console-L.json"
+  },
+  "../mac-visual-r02/v02/console-L-day.png": {
+   "sha256": "cbdb96e8107c3b6c9daae26557df7fe089723f0190c0eaa25986e728567214f9",
+   "recipe": "../mac-visual-r02/v02/day-layout.json"
+  },
+  "v03/bowL-day.png": {
+   "sha256": "da10e854ab30af712fb5494b8b923f5e7a47af85b8ab943bd6a609a4d310924e",
+   "recipe": "v03/day-console-L.json"
+  },
+  "v02/bowL-day.png": {
+   "sha256": "517890f18dc5b446759e9c958adcb67c7ae9a59ba90d0aebda788ba1bf5c8170",
+   "recipe": "v02/day-lap.json"
+  },
+  "v03/trimL-day.png": {
+   "sha256": "356bec63206f43014034aa756e56df7af5fdae5993d3a89f260b78b5eeaf3349",
+   "recipe": "v03/day-console-L.json"
+  },
+  "v02/trimL-day.png": {
+   "sha256": "09273a8e361951d15aad7f9ef1a9531403838ace7849226f006eb9a085fbae3f",
+   "recipe": "v02/day-lap.json"
+  },
+  "v03/console-R-day.png": {
+   "sha256": "02fbe5e48060cba4b4a3b3df09e85fb581638dd9c302229b68f000dd396c1f6d",
+   "recipe": "v03/day-console-L.json"
+  },
+  "../mac-visual-r02/v02/console-R-day.png": {
+   "sha256": "ccf94418fb0d96a9cd2a086c688979872eb064850692a3a500b0aa6b8eb388e1",
+   "recipe": "../mac-visual-r02/v02/day-layout.json"
+  },
+  "v03/bowR-day.png": {
+   "sha256": "bf7ccb5acfbd1a1c44b73d543a8690e1d3f2a2e67e80b1ea45b685aa12f5d8aa",
+   "recipe": "v03/day-console-L.json"
+  },
+  "v02/bowR-day.png": {
+   "sha256": "4b78888a8680ea3a083dff6ac970fe4d7be2b6850bedfd2e20bcdccb1e6d9113",
+   "recipe": "v02/day-lap.json"
+  },
+  "v03/trimR-day.png": {
+   "sha256": "ced5087a73434df510559e09efa536e2d709c3d1845a9a9435126ec097deeb53",
+   "recipe": "v03/day-console-L.json"
+  },
+  "v02/trimR-day.png": {
+   "sha256": "83d380c2bb7c63a9b588b7db4207e1071865b2c7392a4735d7371bb655c02e46",
+   "recipe": "v02/day-lap.json"
+  },
+  "v03/lap-day.png": {
+   "sha256": "52a81a0efbf2a9dca8cb7548ce603a8a6ba0721ec5546a6d1d2e54d4a48122ca",
+   "recipe": "v03/day-console-L.json"
+  },
+  "v02/lap-day.png": {
+   "sha256": "31d17828a5db87f9ce5cebdf7918eab72ec92ef2f4d9ff69c0f59ecb409900fc",
+   "recipe": "v02/day-lap.json"
+  },
+  "v03/grip-shade.png": {
+   "sha256": "01341d5cf97de671133c4b1170fd83d2aa8cd1f057791e85473617014832012f",
+   "recipe": "v03/shade-mainL.json"
+  },
+  "../mac-visual-r02/v02/grip-shade.png": {
+   "sha256": "ae87e573c6788dc0df42245d888e28f283a3c7b2a2d16121fa7811bba02fd063",
+   "recipe": "../mac-visual-r02/v02/shade-grip.json"
+  },
+  "v03/openSeat-day.png": {
+   "sha256": "108fbd46600eb5559ee4bf8cc6dfbc8d66f909e4576905d3ea077d8cfd5cebae",
+   "recipe": "v03/day-wholeL.json"
+  },
+  "v02/openSeat-day.png": {
+   "sha256": "c39c4327f9e4e14c7040adb10f272165bb0c59eb2a98fab86b9329ddaa24aed9",
+   "recipe": "v02/day-openSeat.json"
+  },
+  "v03/openSeat-shade.png": {
+   "sha256": "98872244e9746bba12ec982185e0004555410ec1d5a35ee33804d1c047d86b28",
+   "recipe": "v03/shade-pilot.json"
+  },
+  "v02/openSeat-shade.png": {
+   "sha256": "2cfd8ef8d27d5272d8f111c83efe327884ffaf98024993d7acc6babf2e59e0ac",
+   "recipe": "v02/shade-pilot.json"
+  },
+  "v03/openBanks-day.png": {
+   "sha256": "cfac9f2d69af384a50c23f3e2b986043bb0e18aa115cf8d85164b6beea8df849",
+   "recipe": "v03/day-console-L.json"
+  },
+  "v02/openBanks-day.png": {
+   "sha256": "94491aa224143a5c5ead660216ef9800c3ba5e4067c46854f067a0e780c158ce",
+   "recipe": "v02/day-lap.json"
+  },
+  "v03/headbox-day.png": {
+   "sha256": "88c3112616ed47672ca41e0a34228b4094b72995508540f8f3f749d6ee3c5401",
+   "recipe": "v03/day-console-L.json"
+  },
+  "v02/headbox-day.png": {
+   "sha256": "975743496ba7fdfae678c394d5e6e16f53574a112a8bcb0857e6e9876a52a1ee",
+   "recipe": "v02/day-lap.json"
+  },
+  "v03/webbing-day.png": {
+   "sha256": "5948725fe80ff7424494d0d79bae76c05f70bdb3c621fd78b0f092298199a25d",
+   "recipe": "v03/day-console-L.json"
+  },
+  "v02/webbing-day.png": {
+   "sha256": "085ee9c13f9742522beb27dc8e8cf045be17fa82b1bbbe99115e5e6111cf4265",
+   "recipe": "v02/day-lap.json"
+  },
+  "v03/webbing-shade.png": {
+   "sha256": "a3c29c4aa408cf270e807ee5955ac324f60bccfd9382a3b09b4aecfcef5c87f6",
+   "recipe": "v03/shade-pilot.json"
+  },
+  "v02/webbing-shade.png": {
+   "sha256": "5e521efd7bebc930077ac6c0327efcdb5b82ccb525db92bc16b49b966be14784",
+   "recipe": "v02/shade-pilot.json"
+  },
+  "v03/rearArc-day.png": {
+   "sha256": "3e95525bcafdf23161e66f24b9e58e26020ae54f12dab4865f879b6bc4128fa2",
+   "recipe": "v03/day-console-L.json"
+  },
+  "../mac-visual-r02/v02/rearArc-day.png": {
+   "sha256": "dce18edb98d9b7396677d180f121a1d936f72d8cef13ce6a5e0e6482db251c9e",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json"
+  },
+  "v03/canopyL-day.png": {
+   "sha256": "de169d5c41190048773ebd17fa6432af28a5611b12138776b2b5e237d4eba1fd",
+   "recipe": "v03/day-bank.json"
+  },
+  "../mac-visual-r02/v02/canopyL-day.png": {
+   "sha256": "8180afc05b57c8950c3a6f38a24ea18abb7f6e3f42d6bee0fa8b8d0aedcf28db",
+   "recipe": "../mac-visual-r02/v02/day-v08.json"
+  },
+  "v03/canopyR-day.png": {
+   "sha256": "b85d7a0633c750b3b1c7cd014b307f04ad750cb87a4fe72be09bcb564c1b126e",
+   "recipe": "v03/day-bank.json"
+  },
+  "../mac-visual-r02/v02/canopyR-day.png": {
+   "sha256": "65d3197504541e869953b42a465e7154cf71a86291b042561aee38888b3266ea",
+   "recipe": "../mac-visual-r02/v02/day-v08.json"
+  },
+  "v03/nose-day.png": {
+   "sha256": "a7acaa1d1e78563fc2e74b5b9cebeab4839aefa156df06559db0159078251ead",
+   "recipe": "v03/day-wholeL.json"
+  },
+  "v02/nose-day.png": {
+   "sha256": "123c247f5038ea9779ec7910c9817dbb442789092b4d6b060651a93895b67ebc",
+   "recipe": "v02/day-openSeat.json"
+  },
+  "v03/nose-shade.png": {
+   "sha256": "70e69fe16d06681ad840721b9d972a501cb76f3fb31b9cc9bbbfcad19a277b96",
+   "recipe": "v03/shade-pilot.json"
+  },
+  "v02/nose-shade.png": {
+   "sha256": "dea7f90ff06e7f3322e1854cb74fa91154b97ebf27ba524d5a961b60eef6659b",
+   "recipe": "v02/shade-pilot.json"
+  },
+  "v03/noseL-day.png": {
+   "sha256": "96db0f65517aafbe2192fc901a7d6c7dc2b96e9fc4121452ad229448782c99ff",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/noseL-day.png": {
+   "sha256": "6661d936232f8180d2ec0972fe158ff11400d9fc6495c2b562967f7f0326b6d7",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/frontWell-day.png": {
+   "sha256": "f3b78ef7c2828bd9f1318c442bdc20db719ccbd07657cc61c47449c1978466ee",
+   "recipe": "v03/day-plan.json"
+  },
+  "../mac-visual-r02/v02/frontWell-day.png": {
+   "sha256": "b1d6a8d23485ec4d32d81f20eeba2243b068c985273875186dd48b9fe46fe5ab",
+   "recipe": "../mac-visual-r02/v02/day-wellL@289.json"
+  },
+  "v03/mainL-day.png": {
+   "sha256": "27ed452b4178da77765bbd77db04bf3d47b02d97cafc34ceac77c12632ab2c48",
+   "recipe": "v03/day-bank.json"
+  },
+  "../mac-visual-r02/v02/mainL-day.png": {
+   "sha256": "edb87a878a8251c3b8e7978fb72e0ded5cabe9dc60e8e680c6cf500fb3447328",
+   "recipe": "../mac-visual-r02/v02/day-v08.json"
+  },
+  "v03/mainL-shade.png": {
+   "sha256": "dc26aedf03a4d75997f8d49d6e1957d755c4fd2abd4648d69c0abf9a146f1e11",
+   "recipe": "v03/shade-mainL.json"
+  },
+  "../mac-visual-r02/v02/mainL-shade.png": {
+   "sha256": "81cfc01810e2408ef0309740e2db5d8375e235fa38cda0307a4e28ab608d15fd",
+   "recipe": "../mac-visual-r02/v02/shade-grip.json"
+  },
+  "v03/innerHubL-day.png": {
+   "sha256": "f06e61e3ac12dd2d30f1515b9a0cd706efc7b97862d2c3c6b64691eb52b96815",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/innerHubL-day.png": {
+   "sha256": "4b30567d68f5ddba0923ccee1513b22799bcf8907d2590aadf2f710e3dddb5ab",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/plateL-day.png": {
+   "sha256": "c26b060acaf27a124d2414e36604da420d606aaa35d4d2aa2a2da235fca51ff6",
+   "recipe": "v03/day-plan.json"
+  },
+  "../mac-visual-r02/v02/plateL-day.png": {
+   "sha256": "dc17758114e1e9ac0174e7aa2734a15ca7b9c72c488195b06eb4084572cfd781",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json"
+  },
+  "v03/wellL-day.png": {
+   "sha256": "b68c009abf1ecc72dc231b242d1b77ae2677431a8bae4a63bda402a6eb845b56",
+   "recipe": "v03/day-plan.json"
+  },
+  "../mac-visual-r02/v02/wellL-day.png": {
+   "sha256": "6e0b1dc76327ddcc09fca34d8f8139a26bc237e997ede425a7bd2366ffc7563c",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json"
+  },
+  "v03/wellL-shade.png": {
+   "sha256": "060306faf80ea5c0ed3fd32edf7b66ad3eba0608f1c4d647ed11fbad75748d0c",
+   "recipe": "v03/shade-pilot.json"
+  },
+  "v02/wellL-shade.png": {
+   "sha256": "846e78b016778d104c67881e938134fd3db2107651cb1a9143e4a2b1dc1bb695",
+   "recipe": "v02/shade-pilot.json"
+  },
+  "v03/wellL@289-day.png": {
+   "sha256": "6e875c2f09ef316a4733fcb1d9d71d933d469263f3f8d56971bbb99fb4533656",
+   "recipe": "v03/day-plan.json"
+  },
+  "../mac-visual-r02/v02/wellL@289-day.png": {
+   "sha256": "28abe1bbe00d8f4e7d5e21e258e106758e2194fefa0fddc27cdbb34b3a892d2e",
+   "recipe": "../mac-visual-r02/v02/day-wellL@289.json"
+  },
+  "v03/mainR-day.png": {
+   "sha256": "d66c500e1cebea6154e434217be95fa3ece612c3654cbd164cbe420f7fc0a4a2",
+   "recipe": "v03/day-bank.json"
+  },
+  "../mac-visual-r02/v02/mainR-day.png": {
+   "sha256": "386b8cde2b92758bb2665545da4469224023b4bb0464e34771bb7df819372e1a",
+   "recipe": "../mac-visual-r02/v02/day-v08.json"
+  },
+  "v03/mainR-shade.png": {
+   "sha256": "a4719a641e01bc1a745258e74907ea2d61f048f1c99ff25ea16a2b2561c2f63e",
+   "recipe": "v03/shade-mainL.json"
+  },
+  "../mac-visual-r02/v02/mainR-shade.png": {
+   "sha256": "7e5583d5f0d6bec795a237185fad95879dfe5379269d0bec2a20190ad9a9171c",
+   "recipe": "../mac-visual-r02/v02/shade-grip.json"
+  },
+  "v03/innerHubR-day.png": {
+   "sha256": "ad5d521310eb00bc6324a260adbb467c7cb4323270ff6225d8380cc39643ec94",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/innerHubR-day.png": {
+   "sha256": "ee3849000d291d9d2ff8153527ef8997817b7876ec95340f179316ec47eca6f0",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/plateR-day.png": {
+   "sha256": "57bcea583f3c6bf78445e523502c43da8cb866e43a3061def4b8cf6a221af8d0",
+   "recipe": "v03/day-plan.json"
+  },
+  "../mac-visual-r02/v02/plateR-day.png": {
+   "sha256": "3c829c0b7d267e3f8b83ea7596e56e37d402820a58e519b7442f265a7fed6942",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json"
+  },
+  "v03/wellR-day.png": {
+   "sha256": "a38b9ae4835def956d9b509215c21847d8ed5cbfadce023340f773dbd28b9de2",
+   "recipe": "v03/day-plan.json"
+  },
+  "../mac-visual-r02/v02/wellR-day.png": {
+   "sha256": "2c74b16e99f981d42415ac8430b62de3d1d575bd3b6e0aee1c4dc947de78e084",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json"
+  },
+  "v03/wellR-shade.png": {
+   "sha256": "7e1538353df085b9db97ea1b4db7737da846516ce54c2231f040b14d5dc8584f",
+   "recipe": "v03/shade-pilot.json"
+  },
+  "v02/wellR-shade.png": {
+   "sha256": "609c08f567893c9c24ba5b246b9db8832f074aca8463a752cbf1f131ea39641d",
+   "recipe": "v02/shade-pilot.json"
+  },
+  "v03/wellR@289-day.png": {
+   "sha256": "e91ec57e0f5350dbd3de6eb8e6b97e75265dcc7d04d0d5a6583db35441bcbf86",
+   "recipe": "v03/day-plan.json"
+  },
+  "../mac-visual-r02/v02/wellR@289-day.png": {
+   "sha256": "14ae8855467a7c93e31b60905aa3a4f1f41f6f5ff42db1a2911de7f60a209dd3",
+   "recipe": "../mac-visual-r02/v02/day-wellL@289.json"
+  },
+  "v03/belly@337-day.png": {
+   "sha256": "f1232580a10d929641e0b5e90ee5f7bc59ef6041150b449d3121f03815b71579",
+   "recipe": "v03/day-plan.json"
+  },
+  "../mac-visual-r02/v02/belly@337-day.png": {
+   "sha256": "68a66051b9a67e6de6e015d4997c5f33e71f70cc8d490bf8e2a52082797ad546",
+   "recipe": "../mac-visual-r02/v02/day-wellL@289.json"
+  },
+  "v03/plan-day.png": {
+   "sha256": "f4d52148809cc1a3b89bdcb3cbe40df082a2eda817206eaf0055a32fd105b7ed",
+   "recipe": "v03/day-plan.json"
+  },
+  "../mac-visual-r02/v02/plan-day.png": {
+   "sha256": "2ad2e0c69cc92fdb3cc141d17b42852737399759645afbcc6ff06b38e54cb45c",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json"
+  },
+  "v03/top-day.png": {
+   "sha256": "c86ddc767b9721ba79b0737386bb1abf1a90fdef7ef927f88341da2a3f979f8d",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/top-day.png": {
+   "sha256": "cb44321dc8c13536cd080b29ae56d8757d3d439cadaa95aa8048c617a8e0753d",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/top-rake.png": {
+   "sha256": "89fbe829b756a953c18d797444c1c6c0d55f2f697402a0883a45df33f23d56a7",
+   "recipe": "v03/rake-tail.json"
+  },
+  "v02/top-rake.png": {
+   "sha256": "b38bf1a23b3141906f96290c1ccaaee253ef53d06cb28d41b772e1b1673f973b",
+   "recipe": "v02/rake-tail.json"
+  },
+  "v03/belly-day.png": {
+   "sha256": "20424fe28f5e3deca9bc1a56614a8a02471e00b93c700208c77556858768a3e6",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/belly-day.png": {
+   "sha256": "8457dc2867f25765c720590732ab89c395786e597a9fd38fadfeacce3df784bb",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/tankPlan-day.png": {
+   "sha256": "28d6101319e3a7b8a7148e1620c12456efe8a48c6b9cbddfbea4e73a9f214f6e",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/tankPlan-day.png": {
+   "sha256": "c5d363fcf7fe9c41993c8cbb8c09aefbb8cbe4b1133e249378ca15a5338665b0",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/tankBelly-day.png": {
+   "sha256": "f08e27b0dce57bd060890c4a852b5648bff8a555ad5b697cc1d5ae517878e70d",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/tankBelly-day.png": {
+   "sha256": "e5f763fc576fe8497990697521c690a79472c9734aa7b94866f115fb3ff5c130",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/v08-day.png": {
+   "sha256": "a49f5d73b1035e0bc18abc2152025ce8f5e0046e0cfd37a0e96216b9f84ac687",
+   "recipe": "v03/day-bank.json"
+  },
+  "../mac-visual-r02/v02/v08-day.png": {
+   "sha256": "a3a52de455d37bfc1b42e92328614a6c02e820062b6370cb371753923755490c",
+   "recipe": "../mac-visual-r02/v02/day-v08.json"
+  },
+  "v03/cheekL-rake.png": {
+   "sha256": "cdaf1a08deecd969f2d5c5e599f2e95dac4909979a8030b81b81cb626fe0a7d7",
+   "recipe": "v03/rake-cheekL.json"
+  },
+  "../mac-visual-r02/v02/cheekL-rake.png": {
+   "sha256": "f37f74dcbda3ae2e70b2b450b80b548ce0012263b311f66d9d03c7137aebef62",
+   "recipe": "../mac-visual-r02/v02/rake-cheekR.json"
+  },
+  "v03/aftL-rake.png": {
+   "sha256": "9e71d04ec013bf883f96c76ae5483a2e63a587b984e28f2eb470a7da51efb18b",
+   "recipe": "v03/rake-tail.json"
+  },
+  "../mac-visual-r02/v02/aftL-rake.png": {
+   "sha256": "d9f859c5a11a7415a7f075ea07abb356f2b2c6abb7101fb8afe19e7f64e4cb3b",
+   "recipe": "../mac-visual-r02/v02/rake-lipsL.json"
+  },
+  "v03/cheekR-rake.png": {
+   "sha256": "1d3a8cbcc189007be642c028ce7941d6b61d1089b59b6687f08ca03fbdd1afbd",
+   "recipe": "v03/rake-cheekL.json"
+  },
+  "../mac-visual-r02/v02/cheekR-rake.png": {
+   "sha256": "301299f786809e5741fa16d60b702ce53ee166e5a0090174e260d272ba85f53a",
+   "recipe": "../mac-visual-r02/v02/rake-cheekR.json"
+  },
+  "v03/aftR-rake.png": {
+   "sha256": "166044649cd894e4ef0fd664ca46e132cbbe1bbb93efad4bdd00e17f9cd23938",
+   "recipe": "v03/rake-tail.json"
+  },
+  "../mac-visual-r02/v02/aftR-rake.png": {
+   "sha256": "b29f714435433405661e9d07c49b35873195e479a7e345bc8e4750067a1e7c95",
+   "recipe": "../mac-visual-r02/v02/rake-lipsL.json"
+  },
+  "v03/v09-day.png": {
+   "sha256": "60652274b4c286641508cc77b6dc8e5a61ef2a16e90411a5f059d653d5e2df5b",
+   "recipe": "v03/day-tanksL.json"
+  },
+  "v02/v09-day.png": {
+   "sha256": "d7834263a2ef2d17793631da7f9edc38a49859a71fee83d333a68adad0bd9cd7",
+   "recipe": "v02/day-tanksL.json"
+  },
+  "v03/tail-day.png": {
+   "sha256": "41dae34972133c0abc371f9e4830b153a5d2f18b0d16a2b6e16c6672838d1fee",
+   "recipe": "v03/day-wholeL.json"
+  },
+  "v02/tail-day.png": {
+   "sha256": "9e7a41fa9caa601dcc1089034cac19a7ea859990b6ba4d610154ef0340199bf5",
+   "recipe": "v02/day-openSeat.json"
+  },
+  "v03/tail-shade.png": {
+   "sha256": "9311cdf929295ac8b13f96f4ee404cf14ef573b222ce4d60bf48cd2707c2e3fc",
+   "recipe": "v03/shade-pilot.json"
+  },
+  "v02/tail-shade.png": {
+   "sha256": "00f2ac66d6d2dd9e919ba41a3e03529740e82c2745795db908dbe83a9af75bde",
+   "recipe": "v02/shade-pilot.json"
+  },
+  "v03/tail-rake.png": {
+   "sha256": "c8c9216a7a4a22625719867e9f55cddb4f745eb1fd4869fd5ad2cef2aaa18235",
+   "recipe": "v03/rake-tail.json"
+  },
+  "v02/tail-rake.png": {
+   "sha256": "54d52f826a1fad4b72fde972b0278719b0a5dc8cb5225128ef064bb2b4d71da7",
+   "recipe": "v02/rake-tail.json"
+  },
+  "v03/footL-day.png": {
+   "sha256": "acb4c9c3e041d2c267865fda5312a5932d748e8acfb4df532ce9855b8692b491",
+   "recipe": "v03/day-footL.json"
+  },
+  "v03/upperL-day.png": {
+   "sha256": "14ee42e79eaa0113eff7e0b7801a4e7b8b96e7b402d53117eb7b0bd1fd6c966e",
+   "recipe": "v03/day-footL.json"
+  },
+  "v03/slotL-day.png": {
+   "sha256": "de0c2368a556947fc29eecb482ee2b5b8c6a44779ba729ed152ee63138d5550f",
+   "recipe": "v03/day-footL.json"
+  },
+  "v03/leafL-day.png": {
+   "sha256": "43720ab585731114f87c1cbecc921ad7228cfd09e5c8d9a11f6cf36c5e99065d",
+   "recipe": "v03/day-insetL.json"
+  },
+  "v03/insetL-day.png": {
+   "sha256": "ec790638b56722868106e1f38e2cbd0f7265e568728f889f6e63e1972499bc5d",
+   "recipe": "v03/day-insetL.json"
+  },
+  "v03/backDoorL-day.png": {
+   "sha256": "8b98b0bbe1705ec468287b278c5e07e7dad1b8ef02d950e1d68651e351477c62",
+   "recipe": "v03/day-insetL.json"
+  },
+  "v03/noseInsetL-day.png": {
+   "sha256": "05704b5beefc300066bc93253ffa01022e6679a24101440f6d0db888eb3d1e43",
+   "recipe": "v03/day-noseInsetL.json"
+  },
+  "v03/footR-day.png": {
+   "sha256": "4c02996a5e49b41fb0291c29871edbdf825415a8a0b82591fa3134e9a183d55a",
+   "recipe": "v03/day-footL.json"
+  },
+  "v03/upperR-day.png": {
+   "sha256": "b8b5322f162d3445da4a8af1e4df5cb5a1653a93463989d924d83ea711ce5a00",
+   "recipe": "v03/day-footL.json"
+  },
+  "v03/slotR-day.png": {
+   "sha256": "95cd693c2c0d58272020d0789fbf8d11b7479c09232e55aa13c1723f1a768564",
+   "recipe": "v03/day-footL.json"
+  },
+  "v03/leafR-day.png": {
+   "sha256": "af1e623299ddcfb5209cad8baf6d70d1d8fa384c7f8df55e12505f759abe1bf4",
+   "recipe": "v03/day-insetL.json"
+  },
+  "v03/insetR-day.png": {
+   "sha256": "ca8fe8238238fbe0cc771b8e99bde8e0a689fbd5319bbc072334ced99cea58d2",
+   "recipe": "v03/day-insetL.json"
+  },
+  "v03/backDoorR-day.png": {
+   "sha256": "b8e74ce96d9ce61eb6fea2e044424d6fbf693a91b29715ac16317903b4bc627c",
+   "recipe": "v03/day-insetL.json"
+  },
+  "v03/noseInsetR-day.png": {
+   "sha256": "fd31359edb8cf2372883527c374b96ade4b828c5c932a921c2d0e94caff7222c",
+   "recipe": "v03/day-noseInsetL.json"
+  },
+  "v03/frontRoof-day.png": {
+   "sha256": "cc0eb55e56b1e0e8f52046b65779e13b1975b55947181de59c64c9d4be138332",
+   "recipe": "v03/day-noseInsetL.json"
+  },
+  "v03/frontIn-day.png": {
+   "sha256": "184fa18450a8aaef72f559f033872a3dc2518c2d207baf7bac399e6192d06f21",
+   "recipe": "v03/day-noseInsetL.json"
+  }
+ }
+}

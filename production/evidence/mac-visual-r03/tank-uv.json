@@ -1,0 +1,282 @@
+{
+  "revision": "Tejas-Mk1-visual-r03.blend",
+  "sha256": "eb49712046d852492e5457c4184c2d1ddf78f4d854dfcdc88741ea3a98b0c220",
+  "script": "ffa195d5be97395d9234427697eb9f431f0492e3bc8ff1d04041b9b3be94e539",
+  "sampler": "b355f65411433d24f1c6ff3e36f74cf02d9c308f577ffbedd09c6a617ea94d2d",
+  "method": "Optional tank meshes in isolation. Same 4096 square pixel-centre diagnostic as the body. A UV layout check does not require the optional collection to be visible. Values are model-scale estimates.",
+  "assignments": {
+    "SM_TJ_TankBlend_L": {
+      "base": "Tank",
+      "materials": [
+        "M_TJ_Satin",
+        "M_TJ_ReturnGrey",
+        "M_TJ_TankJoin"
+      ],
+      "images": []
+    },
+    "SM_TJ_TankBlend_R": {
+      "base": "Tank",
+      "materials": [
+        "M_TJ_Satin",
+        "M_TJ_ReturnGrey",
+        "M_TJ_TankJoin"
+      ],
+      "images": []
+    },
+    "SM_TJ_TankGraphic_L": {
+      "base": "Tank",
+      "materials": [
+        "M_TJ_TankMark",
+        "M_TJ_TankAccent"
+      ],
+      "images": []
+    },
+    "SM_TJ_TankGraphic_R": {
+      "base": "Tank",
+      "materials": [
+        "M_TJ_TankMark",
+        "M_TJ_TankAccent"
+      ],
+      "images": []
+    },
+    "SM_TJ_TankShell_L": {
+      "base": "Tank",
+      "materials": [
+        "M_TJ_TankGrey",
+        "M_TJ_TankCap",
+        "M_TJ_TankJoin"
+      ],
+      "images": []
+    },
+    "SM_TJ_TankShell_R": {
+      "base": "Tank",
+      "materials": [
+        "M_TJ_TankGrey",
+        "M_TJ_TankCap",
+        "M_TJ_TankJoin"
+      ],
+      "images": []
+    }
+  },
+  "probe": {
+    "probe_size": [
+      4096,
+      4096
+    ],
+    "texels_covered": 7159986,
+    "covered_multiple_times": 7159986,
+    "maximum_coverage": 4,
+    "collisions_by_pair": {
+      "TankShell_L + TankShell_R": 5261351,
+      "TankBlend_L + TankBlend_R": 1885797,
+      "TankGraphic_L + TankGraphic_R": 13648,
+      "TankBlend_L + TankBlend_L": 810
+    },
+    "example_polygons": {
+      "TankBlend_L + TankBlend_L": [
+        [
+          "TankBlend_L",
+          96
+        ],
+        [
+          "TankBlend_L",
+          96
+        ]
+      ],
+      "TankBlend_L + TankBlend_R": [
+        [
+          "TankBlend_L",
+          0
+        ],
+        [
+          "TankBlend_R",
+          0
+        ]
+      ],
+      "TankGraphic_L + TankGraphic_R": [
+        [
+          "TankGraphic_L",
+          0
+        ],
+        [
+          "TankGraphic_R",
+          0
+        ]
+      ],
+      "TankShell_L + TankShell_R": [
+        [
+          "TankShell_L",
+          0
+        ],
+        [
+          "TankShell_R",
+          0
+        ]
+      ]
+    },
+    "objects": {
+      "TankBlend_L": {
+        "triangles": 212,
+        "eligible": 212,
+        "outside_or_parked": 0,
+        "zero_mapping": 0,
+        "area_weighted_density_p10_50_90": [
+          357.58,
+          497.86,
+          1790.96
+        ],
+        "area_weighted_stretch_p10_50_90": [
+          1.22,
+          7.03,
+          18.28
+        ],
+        "area_over_2x_stretch_pct": 77.26,
+        "range": [
+          [
+            0.38139358162879944,
+            0.004000075627118349
+          ],
+          [
+            0.5602099299430847,
+            0.9606218338012695
+          ]
+        ]
+      },
+      "TankBlend_R": {
+        "triangles": 212,
+        "eligible": 212,
+        "outside_or_parked": 0,
+        "zero_mapping": 0,
+        "area_weighted_density_p10_50_90": [
+          357.58,
+          497.86,
+          1790.96
+        ],
+        "area_weighted_stretch_p10_50_90": [
+          1.22,
+          7.03,
+          18.28
+        ],
+        "area_over_2x_stretch_pct": 77.26,
+        "range": [
+          [
+            0.38139358162879944,
+            0.004000075627118349
+          ],
+          [
+            0.5602099299430847,
+            0.9606218338012695
+          ]
+        ]
+      },
+      "TankGraphic_L": {
+        "triangles": 54,
+        "eligible": 54,
+        "outside_or_parked": 0,
+        "zero_mapping": 0,
+        "area_weighted_density_p10_50_90": [
+          692.15,
+          716.59,
+          733.32
+        ],
+        "area_weighted_stretch_p10_50_90": [
+          1.03,
+          1.08,
+          1.15
+        ],
+        "area_over_2x_stretch_pct": 0.0,
+        "range": [
+          [
+            0.55342036485672,
+            0.14774706959724426
+          ],
+          [
+            0.5641814470291138,
+            0.5514654517173767
+          ]
+        ]
+      },
+      "TankGraphic_R": {
+        "triangles": 54,
+        "eligible": 54,
+        "outside_or_parked": 0,
+        "zero_mapping": 0,
+        "area_weighted_density_p10_50_90": [
+          692.15,
+          716.59,
+          733.32
+        ],
+        "area_weighted_stretch_p10_50_90": [
+          1.03,
+          1.08,
+          1.15
+        ],
+        "area_over_2x_stretch_pct": 0.0,
+        "range": [
+          [
+            0.55342036485672,
+            0.14774706959724426
+          ],
+          [
+            0.5641814470291138,
+            0.5514654517173767
+          ]
+        ]
+      },
+      "TankShell_L": {
+        "triangles": 4876,
+        "eligible": 4876,
+        "outside_or_parked": 0,
+        "zero_mapping": 0,
+        "area_weighted_density_p10_50_90": [
+          635.69,
+          705.94,
+          739.81
+        ],
+        "area_weighted_stretch_p10_50_90": [
+          1.01,
+          1.11,
+          1.37
+        ],
+        "area_over_2x_stretch_pct": 0.0,
+        "range": [
+          [
+            0.004000000189989805,
+            0.004000000189989805
+          ],
+          [
+            0.5807145833969116,
+            0.9650000333786011
+          ]
+        ]
+      },
+      "TankShell_R": {
+        "triangles": 4876,
+        "eligible": 4876,
+        "outside_or_parked": 0,
+        "zero_mapping": 0,
+        "area_weighted_density_p10_50_90": [
+          635.69,
+          705.94,
+          739.81
+        ],
+        "area_weighted_stretch_p10_50_90": [
+          1.01,
+          1.11,
+          1.37
+        ],
+        "area_over_2x_stretch_pct": 0.0,
+        "range": [
+          [
+            0.004000000189989805,
+            0.004000000189989805
+          ],
+          [
+            0.5807145833969116,
+            0.9650000333786011
+          ]
+        ]
+      }
+    }
+  }
+}
