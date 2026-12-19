@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · 28 · Nose gear.** [Play](../evidence/mac-nose-28/review.html#241/nose/forward) · [Review](../evidence/mac-nose-28/review.md). The front pair turns, stows forward and comes back down. Both film directions passed full decoding and reached their endpoints in the browser. The edit skips 338–468. Keep the later short joins from 30. This checkpoint adds review media only.
+
 **20 December 2026 IST · Selected 30 for comparison.** [Blender copy](../evidence/mac-visual-r30/Tejas-Mk1-visual-r30.blend) · [Underside](../evidence/mac-visual-r30/review.html#detail-0337/wipe) · [Left in motion](../evidence/mac-visual-r30/review.html#edgeL-0309/change) · [Right in motion](../evidence/mac-visual-r30/review.html#edgeR-0497/change) · [Review](../evidence/mac-visual-r30/review.md). Four edges were adjusted to soften the short joins flagged in 28. Preserve the revised left surround and the earlier motion. The closed gaps are art estimates. Continue the moving review and cockpit study.
 
 **20 December 2026 IST · Selected 29.** [Blender copy](../evidence/mac-visual-r29/Tejas-Mk1-visual-r29.blend) · [Upper left](../evidence/mac-visual-r29/review.html#rim/pair/marks) · [From the seat](../evidence/mac-visual-r29/review.html#panel/29) · [Decision](../evidence/mac-visual-r29/review.md). The left trim now follows the repeatable visible grouping beside the instrument. Keep the exact finish, outboard screw gap and service configuration provisional. Seven display sheets, right surround, front gear changes and motion carry forward. Side switch detail and simulator integration remain open.

@@ -6,6 +6,8 @@
 
 **P5-r04 is the accepted exterior.** On 17 December 2026 the user selected this single-seat aircraft as the one working build. It wears the fictional Indian Air Force identity **LA-5097**. It opens parked with the canopy closed, the seat empty and the optional tanks hidden. The exterior includes a cockpit visible through the glass.
 
+**Motion players** · [28 · Nose gear](production/evidence/mac-nose-28/review.html#241/nose/forward)
+
 **[Mac visual 30](production/evidence/mac-visual-r30/Tejas-Mk1-visual-r30.blend)** narrows two short lines under the nose. Try the [close wipe](production/evidence/mac-visual-r30/review.html#detail-0337/wipe), [whole airframe](production/evidence/mac-visual-r30/review.html#plan-0337/change) and [moving door](production/evidence/mac-visual-r30/review.html#edgeR-0497/change). The [29 cockpit](production/evidence/mac-visual-r29/review.html#forward/29) carries over. [Review and limits](production/evidence/mac-visual-r30/review.md) cover both sides. This Mac appearance study leaves the accepted exterior and Windows checks unchanged.
 
 <details>

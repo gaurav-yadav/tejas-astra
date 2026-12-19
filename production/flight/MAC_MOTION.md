@@ -6,6 +6,14 @@
 
 **Current work · 20 December 2026 IST.** [30](../evidence/mac-visual-r30/Tejas-Mk1-visual-r30.blend) continues 10 → 30. Inspect the [short door edges](../evidence/mac-visual-r30/review.html#detail-0337/wipe), [nose gear](../evidence/mac-visual-r28/review.html#runR/three/marks), [left surround](../evidence/mac-visual-r29/review.html#rim/three/marks), [right surround](../evidence/mac-visual-r27/review.html#sun/pair/marks) and [upper card](../evidence/mac-visual-r26/cards.html#373). [Checks on 30](../evidence/mac-visual-r30/review.md#visual-and-motion-evidence) repeat the integrated tests. The [ground study on 21](../evidence/mac-combined-21/ground.html#601/all/marks) concerns the main wheels. Film playback, hidden contacts, support proportions and earlier profile caveats remain open. The accepted [P5-r04](../../Tejas-Mk1.blend) stays at the root. Production remains at 5/7 accepted passes and P6 coverage 0/21 ready for review. DCS remains unverified.
 
+## Moving reviews by source aircraft
+
+Select a film by the version that supplied its frames. Newer copies can differ. Each player offers reverse playback and precise frame selection.
+
+| Film | Sequence | Scope |
+| --- | --- | --- |
+| [28 · Nose gear](../evidence/mac-nose-28/review.html#241/nose/forward) | 145–337 and 469–657 · 382 frames | Turn, lamp change, forward fold, return and settle. The r30 lines are finer. [Review](../evidence/mac-nose-28/review.md) |
+
 ## Latest copies · Canopy and flight displays
 
 | Revision | Open the study | Review and records |
@@ -101,6 +109,7 @@ The inherited 601-frame presentation at 24 fps provides comparison poses, extend
 - [x] Scrub every integer frame forward and backward on the saved 21 aircraft. The [clean](../evidence/mac-combined-21/scrub-clean.json) and [paired](../evidence/mac-combined-21/scrub-pair.json) checks cover all 32 actions, the parent transforms, both directions of turn, the moving brake tips, visible wheel roll and the unloaded and loaded positions. [Visual limitations](../evidence/mac-combined-21/poses.md#what-was-verified) still apply. Continuous film review is the next separate check.
 - [x] Inspect the [13 combined views](../evidence/mac-combined-21/poses.html#landing/rear/clean) on 21. Both sides, [tanks on and off](../evidence/mac-combined-21/poses.html#tuck/loads/saved), the [underside](../evidence/mac-combined-21/poses.html#keel/loads/saved), raised brakes, rear panels and gear were reviewed. [Euclid](../evidence/mac-combined-21/poses.md#independent-review) passed all 52 sampled stills with caveats about the dark main-door line and occlusion. The [mixed settings](../evidence/mac-combined-21/mixed-check.json) exist only in the temporary renders.
 - [x] Revisit the broad shadow under 21 in [the five rollout views](../evidence/mac-combined-21/ground.html#601/all/marks). The [independent contact retest](../evidence/mac-combined-21/ground.md#independent-review) clears the main wheels in both close views and the rear angle. Keep the supporting angles available with the film. The wide shot alone remains hard to read.
+- [x] Inspect the continuous turning, folding and return ranges on 28. The reviewer covered seven sheets and 32 original images. Keep the floor projection, spin direction and hidden surfaces provisional. Both playback directions reached their endpoints. [Evidence](../evidence/mac-nose-28/review.md)
 - [ ] Complete the combined moving review with all groups covered on the integrated candidate. Keep the visual actions independently adjustable. Have an independent reviewer inspect the actual revision and record the supported movements, provisional choices and any remaining defects. The [P4-r08 reopened decision](../QA_REPORT.md#p4-reopened--17-december-2026) shows why body-relative direction matters even when the wheels disappear correctly.
 
 ## Cockpit · In parallel
