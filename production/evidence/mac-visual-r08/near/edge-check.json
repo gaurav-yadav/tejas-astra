@@ -1,0 +1,473 @@
+{
+ "file": "Tejas-Mk1-visual-r06.blend",
+ "sha256": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+ "script": "cf50ac1d9a850463baba4f48b9fa951945e524fb002528982f06bb658ea12466",
+ "fin": [
+  [
+   -6.4439998,
+   -2.78
+  ],
+  [
+   -0.146,
+   0.146
+  ],
+  [
+   2.53,
+   4.4000001
+  ]
+ ],
+ "panel": [
+  [
+   -6.3790684,
+   -5.335
+  ],
+  [
+   -0.0587832,
+   0.0585072
+  ],
+  [
+   2.8550005,
+   4.1000009
+  ]
+ ],
+ "fixed": [
+  "Fin",
+  "FinBase",
+  "FinSillReturn",
+  "FinFrontReturn",
+  "CrownCapSeam",
+  "CapStrip_L",
+  "CapStrip_R",
+  "FinGlint_L",
+  "FinGlint_R",
+  "FinStrip_L",
+  "FinStrip_R"
+ ],
+ "moving": [
+  "FinBoundary_L",
+  "FinBoundary_R",
+  "FinFootBreak_L",
+  "FinFootBreak_R",
+  "FinRear",
+  "FinTopBreak_L",
+  "FinTopBreak_R"
+ ],
+ "camera": "Review \u2022 Eye",
+ "checks": 29645,
+ "poses": 385,
+ "range": [
+  349,
+  445,
+  0.25
+ ],
+ "recorded": {
+  "349.0": {
+   "turn": 0.0,
+   "intersections": {}
+  },
+  "352.0": {
+   "turn": 0.4297,
+   "intersections": {}
+  },
+  "356.0": {
+   "turn": 2.0558,
+   "intersections": {}
+  },
+  "360.0": {
+   "turn": 4.3764,
+   "intersections": {}
+  },
+  "364.0": {
+   "turn": 6.8359,
+   "intersections": {}
+  },
+  "368.0": {
+   "turn": 8.8788,
+   "intersections": {}
+  },
+  "372.0": {
+   "turn": 9.9494,
+   "intersections": {}
+  },
+  "373.0": {
+   "turn": 10.0,
+   "intersections": {}
+  },
+  "376.0": {
+   "turn": 9.7754,
+   "intersections": {}
+  },
+  "380.0": {
+   "turn": 8.848,
+   "intersections": {}
+  },
+  "384.0": {
+   "turn": 7.3304,
+   "intersections": {}
+  },
+  "388.0": {
+   "turn": 5.3613,
+   "intersections": {}
+  },
+  "392.0": {
+   "turn": 3.0798,
+   "intersections": {}
+  },
+  "396.0": {
+   "turn": 0.6246,
+   "intersections": {}
+  },
+  "397.0": {
+   "turn": 0.0,
+   "intersections": {}
+  },
+  "400.0": {
+   "turn": -1.8652,
+   "intersections": {}
+  },
+  "404.0": {
+   "turn": -4.2509,
+   "intersections": {}
+  },
+  "408.0": {
+   "turn": -6.3936,
+   "intersections": {}
+  },
+  "412.0": {
+   "turn": -8.1543,
+   "intersections": {}
+  },
+  "416.0": {
+   "turn": -9.3942,
+   "intersections": {}
+  },
+  "420.0": {
+   "turn": -9.9743,
+   "intersections": {}
+  },
+  "421.0": {
+   "turn": -10.0,
+   "intersections": {}
+  },
+  "424.0": {
+   "turn": -9.5703,
+   "intersections": {}
+  },
+  "428.0": {
+   "turn": -7.9442,
+   "intersections": {}
+  },
+  "432.0": {
+   "turn": -5.6236,
+   "intersections": {}
+  },
+  "436.0": {
+   "turn": -3.1641,
+   "intersections": {}
+  },
+  "440.0": {
+   "turn": -1.1212,
+   "intersections": {}
+  },
+  "444.0": {
+   "turn": -0.0506,
+   "intersections": {}
+  },
+  "445.0": {
+   "turn": 0.0,
+   "intersections": {}
+  }
+ },
+ "frames_with_contacts": 0,
+ "nearest_vertex_estimates": {
+  "FinBoundary_L / Fin": [
+   0.0003304,
+   421.0
+  ],
+  "FinBoundary_L / FinBase": [
+   0.0594875,
+   373.0
+  ],
+  "FinBoundary_L / FinSillReturn": [
+   0.0336693,
+   373.0
+  ],
+  "FinBoundary_L / FinFrontReturn": [
+   0.0395528,
+   421.0
+  ],
+  "FinBoundary_R / Fin": [
+   3.59e-05,
+   373.0
+  ],
+  "FinBoundary_R / FinBase": [
+   0.0594222,
+   421.0
+  ],
+  "FinBoundary_R / FinSillReturn": [
+   0.0335787,
+   421.0
+  ],
+  "FinBoundary_R / FinFrontReturn": [
+   0.0396347,
+   373.25
+  ],
+  "FinFootBreak_L / Fin": [
+   0.005616,
+   421.0
+  ],
+  "FinFootBreak_L / FinBase": [
+   0.0256275,
+   354.75
+  ],
+  "FinFootBreak_L / FinSillReturn": [
+   0.0315403,
+   354.25
+  ],
+  "FinFootBreak_L / FinFrontReturn": [
+   0.0424629,
+   421.0
+  ],
+  "FinFootBreak_R / Fin": [
+   0.0055505,
+   373.0
+  ],
+  "FinFootBreak_R / FinBase": [
+   0.0256276,
+   439.25
+  ],
+  "FinFootBreak_R / FinSillReturn": [
+   0.0315401,
+   439.75
+  ],
+  "FinFootBreak_R / FinFrontReturn": [
+   0.042464,
+   373.25
+  ],
+  "FinRear / Fin": [
+   0.0087126,
+   373.0
+  ],
+  "FinRear / FinBase": [
+   0.0343648,
+   354.75
+  ],
+  "FinRear / FinSillReturn": [
+   0.0222368,
+   439.0
+  ],
+  "FinRear / FinFrontReturn": [
+   0.0490857,
+   373.25
+  ],
+  "FinTopBreak_L / Fin": [
+   0.0073323,
+   351.0
+  ],
+  "FinTopBreak_L / FinBase": [
+   1.2678502,
+   356.5
+  ],
+  "FinTopBreak_L / FinSillReturn": [
+   1.2479359,
+   373.0
+  ],
+  "FinTopBreak_L / FinFrontReturn": [
+   0.0504545,
+   390.5
+  ],
+  "FinTopBreak_R / Fin": [
+   0.0072103,
+   386.75
+  ],
+  "FinTopBreak_R / FinBase": [
+   1.2678497,
+   400.75
+  ],
+  "FinTopBreak_R / FinSillReturn": [
+   1.2479343,
+   421.0
+  ],
+  "FinTopBreak_R / FinFrontReturn": [
+   0.050457,
+   403.5
+  ]
+ },
+ "accents_contact_triangle_pairs": {
+  "FinGlint_L": 26,
+  "FinGlint_R": 26,
+  "CapStrip_L": 26,
+  "CapStrip_R": 25
+ },
+ "strip_skin_offset": {
+  "StripSeat_L": {
+   "vertices": [
+    26,
+    26,
+    0.004,
+    0.004
+   ],
+   "samples": [
+    672,
+    672,
+    0.000782,
+    0.004003
+   ],
+   "bounds": [
+    [
+     3.483,
+     3.8670001
+    ],
+    [
+     0.4973566,
+     0.5433792
+    ],
+    [
+     1.7185,
+     1.7975
+    ]
+   ]
+  },
+  "ForwardStrip_L": {
+   "vertices": [
+    26,
+    26,
+    0.009,
+    0.009
+   ],
+   "samples": [
+    672,
+    672,
+    0.007608,
+    0.009004
+   ],
+   "bounds": [
+    [
+     3.5035,
+     3.8464999
+    ],
+    [
+     0.5100055,
+     0.5437579
+    ],
+    [
+     1.733,
+     1.783
+    ]
+   ]
+  },
+  "FinStrip_L": {
+   "vertices": [
+    26,
+    26,
+    0.00168,
+    0.00168
+   ],
+   "samples": [
+    672,
+    672,
+    0.000996,
+    0.00168
+   ],
+   "bounds": [
+    [
+     -4.4966292,
+     -4.2553706
+    ],
+    [
+     0.055927,
+     0.0702025
+    ],
+    [
+     3.3723147,
+     3.5736854
+    ]
+   ]
+  },
+  "StripSeat_R": {
+   "vertices": [
+    26,
+    26,
+    0.004,
+    0.004
+   ],
+   "samples": [
+    672,
+    672,
+    0.000785,
+    0.004
+   ],
+   "bounds": [
+    [
+     3.483,
+     3.8670001
+    ],
+    [
+     -0.5433981,
+     -0.4973665
+    ],
+    [
+     1.7185,
+     1.7975
+    ]
+   ]
+  },
+  "ForwardStrip_R": {
+   "vertices": [
+    26,
+    26,
+    0.009,
+    0.009
+   ],
+   "samples": [
+    672,
+    672,
+    0.007617,
+    0.009
+   ],
+   "bounds": [
+    [
+     3.5035,
+     3.8464999
+    ],
+    [
+     -0.5437699,
+     -0.510031
+    ],
+    [
+     1.733,
+     1.783
+    ]
+   ]
+  },
+  "FinStrip_R": {
+   "vertices": [
+    26,
+    26,
+    0.00168,
+    0.00168
+   ],
+   "samples": [
+    672,
+    672,
+    0.00168,
+    0.00168
+   ],
+   "bounds": [
+    [
+     -4.4966292,
+     -4.2553706
+    ],
+    [
+     -0.0672871,
+     -0.0546913
+    ],
+    [
+     3.3723147,
+     3.5736854
+    ]
+   ]
+  }
+ },
+ "note": "Checks evaluated triangles in the local artwork, fixed against moving only. Records every fourth frame, the five key poses and any detected intersections. Distances sample moving vertices only. Strip arrays give sample count, valid count and minimum and maximum offsets along the local transverse axis. The cap and lens intentionally seat into the upper outline. None of these checks guarantee continuous clearance or physical behaviour."
+}
