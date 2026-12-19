@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tejas Mk1 · A look around the panel</title>
+<style>
+:root{color-scheme:dark;--ink:#eef4f6;--sub:#a4b6bf;--surface:#15212b;--line:#31424d;--mint:#9aead6;--gold:#ffce85;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:#0b1219;color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1750px;width:97%;margin:auto;padding:17px 1.15vw 35px}
+button,select,a{color:inherit;font:inherit;cursor:pointer}
+a{color:var(--mint);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+button,select{font-weight:550;background:#121e28;border:1px solid #334654;border-radius:7px;padding:7px 13px;line-height:1.45;transition:background-color .12s}
+button:hover,select:hover{background:#223744;border-color:#708590}
+[aria-pressed="true"],#play{background:var(--mint);border-color:transparent;color:#113229}
+[aria-pressed="true"]:hover,#play:hover{background:#c0faed}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid #ffcd75;outline-offset:3px}
+header,.bar,#transport,.memo,.asidehead,nav,.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:13px}
+nav{gap:8px 18px;font-size:14px}
+h1{font-weight:680;font-size:clamp(21px,2.1vw,34px);line-height:1.2;letter-spacing:-.032em;margin:5px 0 0}
+.kicker,.number,.meta,.cap,.index{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.kicker{color:var(--mint);letter-spacing:.11em;text-transform:uppercase;font-size:12px}
+.meta,.number{font-size:13px;color:var(--sub)}
+.bar{margin-bottom:9px;justify-content:space-between;min-height:24px}
+#film{display:grid;grid-template-columns:minmax(0,1fr) clamp(225px,19.1vw,310px);gap:18px;align-items:start}
+#stage{min-width:0}
+#window{width:100%;aspect-ratio:16/9;position:relative;background:#05090d;overflow:hidden;isolation:isolate;border:1px solid var(--line);border-radius:9px;cursor:pointer}
+video,#hold{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;display:block}
+#window.focus video{width:200%;height:200%}
+#window:fullscreen{width:100vw;height:100vh;aspect-ratio:auto;display:flex;align-items:center;justify-content:center;background:#000;border:0}
+#window:fullscreen #clip{position:relative;width:min(100vw,177.777777vh);height:min(100vh,56.25vw);aspect-ratio:16/9;overflow:hidden}
+#clip{position:absolute;inset:0;overflow:hidden}
+#labels{position:absolute;inset:0;pointer-events:none}
+.cap{position:absolute;top:9px;left:10px;border-radius:5px;background:#081219cd;padding:4px 8px;font-size:clamp(10px,.82vw,14px);font-weight:500}
+.quad .cap:nth-child(even){left:calc(50% + 10px)}
+.quad .cap:nth-child(n+3){top:calc(50% + 9px)}
+.quad:before,.quad:after{position:absolute;content:"";background:#10202c;left:50%;height:100%;width:1px}
+.quad:after{top:50%;height:1px;width:100%;left:0}
+#message{position:absolute;bottom:12%;background:#0c1824e8;color:var(--gold);margin:auto 9%;padding:12px 17px;border-radius:7px;max-width:82%}
+#watch{display:flex;align-items:center;justify-content:space-between;margin:11px 0 1px;gap:8px;flex-wrap:wrap}
+#counter{font:600 16px var(--mono);color:var(--gold)}
+#elapsed{font-family:var(--mono);font-size:12px;color:#b9c8d0}
+#timeline{position:relative;height:29px;display:flex;align-items:center}
+#rail{position:absolute;left:8px;right:8px;height:11px;pointer-events:none;top:9px}
+#rail i{position:absolute;width:2px;height:9px;background:#e6f1f9cc;top:1px;border-radius:2px}
+#rail .cut{height:17px;top:-3px;background:var(--gold);width:3px}
+input{margin:0;width:100%;accent-color:var(--mint);cursor:ew-resize}
+#seek{height:25px;appearance:none;background:transparent}
+#seek::-webkit-slider-runnable-track{height:5px;border-radius:6px;background:linear-gradient(90deg,var(--mint) var(--fill,0%),#344753 var(--fill,0%))}
+#seek::-webkit-slider-thumb{appearance:none;width:16px;height:16px;border-radius:50%;background:var(--mint);margin-top:-5.5px;box-shadow:0 0 0 2px #103231}
+#transport{gap:6px;margin-top:1px;font-size:14px}
+#transport button,#transport select{padding:7px 11px;min-height:37px}
+#play{min-width:88px}
+#turn,#loop{min-width:75px}
+#still{margin-left:auto}
+#note{color:#c8d8df;max-width:93ch;margin:5px 0}
+h2{font-weight:650;font-size:18px;letter-spacing:-.01em;margin:0}
+.memo{justify-content:space-between;gap:5px 15px;margin-top:14px}
+#support{color:var(--gold);font-weight:580}
+aside{border:1px solid var(--line);border-radius:9px;background:#101a23;padding:13px 10px}
+.asidehead{justify-content:space-between;padding:0 6px 11px;border-bottom:1px solid var(--line)}
+#chapters{display:grid;gap:3px;margin-top:6px}
+#chapters button{background:transparent;border:1px solid transparent;padding:8px 6px;line-height:1.33;text-align:left;display:flex;align-items:baseline;gap:10px;font-size:14px;font-weight:530}
+#chapters button:hover{background:#223441}
+#chapters button.active{color:var(--mint);background:#193630;border-color:#295b50}
+.index{min-width:3.3ch;color:#92aaba;font-size:12px}
+.active .index{color:inherit}
+.details{border-top:1px solid var(--line);margin-top:10px;padding:12px 7px 2px;font-size:13px;color:#b2c4cc}
+.details p{margin:6px 0 0}
+footer{margin-top:19px;border-top:1px solid var(--line);padding-top:13px;color:var(--sub);display:flex;gap:9px 19px;justify-content:space-between;flex-wrap:wrap;font-size:13px}
+footer .meta{font-size:12px}
+kbd{font-family:var(--mono);color:var(--ink);font-size:12px}
+#optics{color:#c3dbdf}
+#views button{font-size:14px;padding:5px 11px}
+#tech{display:flex;gap:10px 17px;align-items:center;flex-wrap:wrap}
+@media(min-width:1050px) and (max-height:850px){main{max-width:max(1140px,calc(153vh + 110px));padding-top:10px}#chapters button{padding:5px 6px}header{margin-bottom:8px}}
+@media(max-width:1049px){#film{grid-template-columns:1fr}#chapters{grid-template-columns:repeat(auto-fit,minmax(min(164px,100%),1fr))}main{padding:14px 10px}#still{margin-left:0}#film{gap:11px}}
+@media(max-width:600px){body{font-size:14px}main{width:100%;padding:12px 11px}.kicker{font-size:11px}h1{font-size:23px}nav{font-size:13px;gap:6px 13px}#transport{gap:5px}#transport button,#transport select,#views button{font-size:13px;min-height:36px;padding:6px 9px}#turn,#loop,#play{min-width:0}#views{gap:4px}.bar{gap:6px}#elapsed,.meta{font-size:11px}.cap{font-size:9px;padding:2px 5px;top:5px;left:5px}.quad .cap:nth-child(even){left:calc(50% + 5px)}.quad .cap:nth-child(n+3){top:calc(50% + 5px)}.memo{margin-top:11px}#chapters{grid-template-columns:repeat(2,minmax(0,1fr))}#chapters button{font-size:13px;gap:6px;padding:8px 5px}.index{font-size:11px}aside{padding:11px 6px}#counter{font-size:14px}}
+</style></head>
+<body><main>
+<header><div><div class="kicker" id="eyebrow"></div><h1>A look around the panel</h1></div><nav><a id="record" href="review.md">Review notes</a><a id="source">Source study</a><a href="forward.mp4">Movie ↗</a></nav></header>
+<div id="film"><section id="stage" aria-label="Film">
+<div class="bar"><div class="row" id="views"></div><span class="meta" id="optics"></span></div>
+<div id="window" tabindex="0" aria-label="Click to play or pause. Use arrow keys to step.">
+<div id="clip"><video playsinline muted preload="auto" aria-label="Blender animation review"></video><img id="hold" hidden alt="Full resolution paused Blender frame"><div id="labels"></div><div id="message" hidden></div></div>
+</div>
+<div id="watch"><div id="counter"></div><span class="number" id="elapsed"></span></div>
+<div id="timeline"><input type="range" min="0" value="0" step="1" id="seek" aria-label="Scene frame"><div id="rail"></div></div>
+<div id="transport">
+<button id="play" type="button">Play</button><button id="back" title="Previous image" aria-label="Previous image">−1</button><button id="next" title="Next image" aria-label="Next image">+1</button>
+<button id="turn" aria-pressed="false" title="Switch playback direction">Reverse</button>
+<select id="speed" aria-label="Playback rate"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+<button id="loop" aria-pressed="false">Loop</button><button id="still" hidden>Original ↗</button><button id="expand" title="Full screen. Escape to exit." aria-label="Toggle full screen">Full screen</button>
+</div>
+<div class="memo"><h2 id="section"></h2><a id="support" hidden></a></div>
+<p id="note"></p></section>
+<aside><div class="asidehead"><h2>Scene frames</h2><span class="number" id="length"></span></div><div id="chapters"></div>
+<div class="details"><div class="kicker" id="key"></div><p id="scope"></p></div></aside></div>
+<footer><div><kbd>Space</kbd> play · <kbd>← →</kbd> one frame · <kbd>Shift</kbd> + arrow one second · <kbd>R</kbd> reverse · <kbd>F</kbd> full screen</div>
+<div id="tech"><a href="film.json">Film</a><a href="decode.json">Decode check</a><span class="meta" id="hash"></span></div></footer>
+<noscript>Use the Movie link to view the forward film without JavaScript.</noscript></main>
+<script>
+'use strict'
+const data={"key":"scan","revision":27,"frames":[277,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304,305,306,307,308,309,310,311,312,313,314,315,316,317,318,319,320,321,322,323,324,325,326,327,328,329,330,331,332,333,334,335,336,337,338,339,340,341,342,343,344,345,346,347,348,349,350,351,352,353,354,355,356,357,358,359,360,361,362,363,364,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490,491,492,493,494,495,496,497,498,499,500,501,502,503,504,505],"rate":24,"cell":[1152,648],"digest":"fe8325460a39cd2f06ddb0d5df525cb5200765e01a73d335e5fb5c7cebf9b1bc","layout":["scan"],"holds":[277,305,333,358,373,381,391,419,443,474,491,505],"title":"A look around the panel","kicker":"Seat view","gaze":[[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.001402,-17.000876,91.996933],[0.010863,-17.006789,91.976238],[0.035492,-17.022182,91.922361],[0.081404,-17.050878,91.821928],[0.153765,-17.096103,91.663638],[0.256836,-17.160522,91.438171],[0.394018,-17.246262,91.138085],[0.567901,-17.354938,90.757716],[0.780304,-17.48769,90.293085],[1.032323,-17.645202,89.741793],[1.324377,-17.827735,89.102926],[1.65625,-18.035156,88.376953],[2.027141,-18.266963,87.56563],[2.435704,-18.522315,86.671898],[2.880096,-18.80006,85.699789],[3.358025,-19.098765,84.654321],[3.866787,-19.416742,83.541403],[4.40332,-19.752075,82.367737],[4.964245,-20.102653,81.140714],[5.54591,-20.466194,79.868321],[6.14444,-20.840275,78.559038],[6.755775,-21.222359,77.221742],[7.375723,-21.609827,75.865606],[8.0,-22.0,74.5],[8.624277,-22.390173,73.134394],[9.244225,-22.777641,71.778258],[9.85556,-23.159725,70.440962],[10.45409,-23.533806,69.131679],[11.035755,-23.897347,67.859286],[11.59668,-24.247925,66.632263],[12.133213,-24.583258,65.458597],[12.641975,-24.901235,64.345679],[13.119904,-25.19994,63.300211],[13.564296,-25.477685,62.328102],[13.972859,-25.733037,61.43437],[14.34375,-25.964844,60.623047],[14.675623,-26.172265,59.897074],[14.967677,-26.354798,59.258207],[15.219696,-26.51231,58.706915],[15.432099,-26.645062,58.242284],[15.605982,-26.753738,57.861915],[15.743164,-26.839478,57.561829],[15.846235,-26.903897,57.336362],[15.918596,-26.949122,57.178072],[15.964508,-26.977818,57.077639],[15.989137,-26.993211,57.023762],[15.998598,-26.999124,57.003067],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[16.0,-27.0,57.0],[15.996712,-27.002055,57.000822],[15.974801,-27.01575,57.0063],[15.918596,-27.050878,57.020351],[15.815475,-27.115328,57.046131],[15.655675,-27.215203,57.086081],[15.432099,-27.354938,57.141975],[15.140126,-27.537421,57.214969],[14.777422,-27.764111,57.305644],[14.34375,-28.035156,57.414062],[13.840776,-28.349515,57.539806],[13.271883,-28.705073,57.682029],[12.641975,-29.098765,57.839506],[11.957293,-29.526692,58.010677],[11.22522,-29.984238,58.193695],[10.45409,-30.466194,58.386478],[9.653,-30.966875,58.58675],[8.83162,-31.480237,58.792095],[8.0,-32.0,59.0],[7.16838,-32.519763,59.207905],[6.347,-33.033125,59.41325],[5.54591,-33.533806,59.613522],[4.77478,-34.015762,59.806305],[4.042707,-34.473308,59.989323],[3.358025,-34.901235,60.160494],[2.728117,-35.294927,60.317971],[2.159224,-35.650485,60.460194],[1.65625,-35.964844,60.585938],[1.222578,-36.235889,60.694356],[0.859874,-36.462579,60.785031],[0.567901,-36.645062,60.858025],[0.344325,-36.784797,60.913919],[0.184525,-36.884672,60.953869],[0.081404,-36.949122,60.979649],[0.025199,-36.98425,60.9937],[0.003288,-36.997945,60.999178],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[0.0,-37.0,61.0],[-0.002083,-36.998568,60.999219],[-0.016066,-36.988954,60.993975],[-0.05224,-36.964085,60.98041],[-0.119221,-36.918035,60.955292],[-0.22404,-36.845973,60.915985],[-0.372226,-36.744095,60.860415],[-0.567901,-36.609568,60.787037],[-0.813864,-36.440468,60.694801],[-1.11168,-36.23572,60.58312],[-1.461766,-35.995036,60.451838],[-1.863484,-35.718855,60.301193],[-2.315226,-35.408282,60.13179],[-2.8145,-35.065031,59.944562],[-3.358025,-34.691358,59.740741],[-3.94181,-34.290006,59.521821],[-4.561251,-33.86414,59.289531],[-5.211212,-33.417292,59.045796],[-5.886119,-32.953293,58.792705],[-6.580043,-32.47622,58.532484],[-7.286793,-31.99033,58.267452],[-8.0,-31.5,58.0],[-8.713207,-31.00967,57.732548],[-9.419957,-30.52378,57.467516],[-10.113881,-30.046707,57.207295],[-10.788788,-29.582708,56.954204],[-11.438749,-29.13586,56.710469],[-12.05819,-28.709994,56.478179],[-12.641975,-28.308642,56.259259],[-13.1855,-27.934969,56.055438],[-13.684774,-27.591718,55.86821],[-14.136516,-27.281145,55.698807],[-14.538234,-27.004964,55.548162],[-14.88832,-26.76428,55.41688],[-15.186136,-26.559532,55.305199],[-15.432099,-26.390432,55.212963],[-15.627774,-26.255905,55.139585],[-15.77596,-26.154027,55.084015],[-15.880779,-26.081965,55.044708],[-15.94776,-26.035915,55.01959],[-15.983934,-26.011046,55.006025],[-15.997917,-26.001432,55.000781],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-16.0,-26.0,55.0],[-15.998185,-25.998979,55.004197],[-15.98598,-25.992114,55.032422],[-15.954331,-25.974311,55.105609],[-15.895586,-25.941267,55.241458],[-15.803415,-25.889421,55.454602],[-15.67275,-25.815922,55.756766],[-15.499706,-25.718585,56.15693],[-15.28152,-25.595855,56.661486],[-15.016473,-25.446766,57.274407],[-14.703827,-25.270903,57.997401],[-14.34375,-25.068359,58.830078],[-13.93725,-24.839703,59.77011],[-13.486101,-24.585932,60.813391],[-12.992779,-24.308438,61.954199],[-12.460385,-24.008966,63.185361],[-11.892581,-23.689577,64.498407],[-11.293517,-23.352603,65.883742],[-10.667764,-23.000617,67.330797],[-10.020239,-22.636385,68.828197],[-9.356142,-22.26283,70.363922],[-8.68088,-21.882995,71.925466],[-8.0,-21.5,73.5],[-7.31912,-21.117005,75.074534],[-6.643858,-20.73717,76.636078],[-5.979761,-20.363615,78.171803],[-5.332236,-19.999383,79.669203],[-4.706483,-19.647397,81.116258],[-4.107419,-19.310423,82.501593],[-3.539615,-18.991034,83.814639],[-3.007221,-18.691562,85.045801],[-2.513899,-18.414068,86.186609],[-2.06275,-18.160297,87.22989],[-1.65625,-17.931641,88.169922],[-1.296173,-17.729097,89.002599],[-0.983527,-17.553234,89.725593],[-0.71848,-17.404145,90.338514],[-0.500294,-17.281415,90.84307],[-0.32725,-17.184078,91.243234],[-0.196585,-17.110579,91.545398],[-0.104414,-17.058733,91.758542],[-0.045669,-17.025689,91.894391],[-0.01402,-17.007886,91.967578],[-0.001815,-17.001021,91.995803],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0],[0.0,-17.0,92.0]],"about":"One fixed eye. The camera turns and changes its field of view. No seat or canopy action was added. The instruments show original test art.","chapters":[[277,"Straight ahead","The canopy frame, forward view and glare shield establish the first sightline. The lower faces drop below the frame."],[285,"Turn left","Watch the front bow and the grip pass across the frame as the field narrows."],[333,"Left display","Hold on the small blue and brown face, the five keys and the left display. The older amber mark is still outboard in this revision."],[345,"Look down","Follow the boundary between the display and its bezel. The grip hides part of the lower edge."],[381,"Lower panel","Inspect the lower centre card and its surround. The eye stays put. Card changes are staged visual fixtures."],[401,"Turn right","Follow the keypad cheek, the lower screen and the upper-right green face."],[443,"Right display","The dark and amber surround is painted. Small pale marks are provisional. The centre menu uses original study lettering."],[455,"Return","The field widens again. Watch the HUD glass and top of the glare shield as the view settles."],[499,"Forward hold","The final framing repeats the opening eye direction. Card content can differ between the two frames."]]}
+const $=id=>document.getElementById(id),v=document.querySelector('video'),F=data.frames,N=F.length,tr=data.key
+const all=tr==='combined',names={whole:'Clean',station:'Cockpit',paired:'Tank pair',detail:'Detail'}
+const camNames={parked:'Parked',roll:'Taxi',pull:'Retraction',flight:'Trailing edges',reach:'Return',settle:'Rollout',seatLow:'Forward',panel:'Panel',pivot:'Canopy',lamp:'Lamps',tread:'Main wheel',noseWell:'Nose bay',rearWing:'Wing & fin',mainWells:'Main bays',petal:'Air brake'}
+let pos=0,rev=false,playing=false,loop=false,focus=all?'all':tr,session=0,cue=-1,stamp='',want=0,callback=0,holding=false
+const fmt=n=>String(n).padStart(3,'0'),timeIndex=i=>rev?N-1-i:i
+const limit=n=>Math.max(0,Math.min(N-1,n)),indexOfTime=t=>limit(timeIndex(Math.round(t*data.rate)))
+const timeOf=i=>(timeIndex(i)+.18)/data.rate
+const stillFile=f=>'stills/'+String(f).padStart(4,'0')+'.webp'
+function toggle(id,on){$(id).setAttribute('aria-pressed',String(on))}
+function notice(s){$('message').hidden=!s;$('message').textContent=s}
+function link(update=true){
+ const h='#'+F[pos]+'/'+focus+'/'+(rev?'reverse':'forward')
+ if(update&&h!==location.hash)history.replaceState(null,'',h)
+}
+$('hash').textContent='SHA-256 '+data.digest.slice(0,12)
+$('eyebrow').textContent='Tejas Mk1　/　Visual '+data.revision+'　/　'+data.kicker
+$('key').textContent=data.cell.join(' × ')+(all?' per view':'')+' · '+data.rate+' fps'
+$('length').textContent=N+' images'
+$('source').href='../mac-visual-r'+data.revision+'/review.md'
+$('scope').textContent=data.about
+$('seek').max=N-1
+$('expand').hidden=!document.fullscreenEnabled
+const chapters=data.chapters.map(([f,name],j)=>{
+ let b=document.createElement('button')
+ b.innerHTML='<span class="index">'+fmt(f)+'</span><span>'+name+'</span>'
+ b.onclick=()=>go(F.indexOf(f))
+ $('chapters').appendChild(b)
+ let i=document.createElement('i');i.style.left=F.indexOf(f)*100/(N-1)+'%'
+ if(tr==='nose'&&f===469)i.className='cut'
+ $('rail').appendChild(i)
+ return b
+})
+const buttons={}
+if(all){
+ for(let k of ['all',...data.layout]){
+  let b=document.createElement('button');b.textContent=names[k]||'All views';b.onclick=()=>setFocus(k)
+  buttons[k]=b;$('views').appendChild(b)
+ }
+}else $('views').textContent=tr==='scan'?'Fixed eye · moving gaze':tr==='cycle'?'Clean aircraft · ten shots':'145–337　/　469–657'
+function setFocus(k,update=true){
+ focus=all&&data.layout.includes(k)?k:(all?'all':tr)
+ const i=all?data.layout.indexOf(focus):-1
+ $('window').classList.toggle('focus',i>=0)
+ v.style.left=i%2===1?'-100%':'0'
+ v.style.top=i>=2?'-100%':'0'
+ for(const [key,b] of Object.entries(buttons))b.setAttribute('aria-pressed',String(key===focus))
+ stamp='';refresh(pos);link(update)
+}
+function support(f){
+ let a=$('support');a.hidden=true
+ if(all&&f>=577){
+  const nearest=[577,589,601,657,673].reduce((p,q)=>Math.abs(q-f)<Math.abs(p-f)?q:p)
+  a.href='ground.html#'+nearest+'/all/marks'
+  a.textContent=(nearest===f?'Matched wheel views · ':'Nearest wheel check · ')+nearest+' ↗';a.hidden=false
+ }else if(tr==='cycle'){
+  const pair=f>=346&&f<=398
+  const fwd=f>=241&&f<=345||f>=457&&f<=576
+  if(pair||fwd){
+   a.href=pair?'../mac-visual-r29/review.html#rim/three/marks':'../mac-visual-r30/review.html#detail-0337/change'
+   a.textContent=(pair?'29 · Left cluster':'30 · Short joins')+' ↗';a.hidden=false
+  }
+ }else if(tr==='scan'){
+  a.href='../mac-visual-r26/cards.html#'+f
+  a.textContent='Upper card · '+f+' ↗';a.hidden=false
+ }else if(tr==='nose'){
+  const near={145:'cross-0157',193:'rollR-0205',217:'rollR-0217',241:'lowL-0241',289:'quarterR-0289',324:'caseR-0324',469:'caseL-0482',517:'quarterL-0517',566:'rollL-0589',601:'rollL-0601',618:'cross-0181'}
+  let k=near[data.chapters[cue][0]]
+  if(k){a.href='../mac-visual-r28/review.html#'+k+'/change';a.textContent='Compare 27 / 28 · '+Number(k.split('-')[1])+' ↗';a.hidden=false}
+ }
+}
+function refresh(i){
+ pos=limit(i)
+ const f=F[pos],ch=data.chapters.findLastIndex(c=>c[0]<=f),held=data.holds.includes(f)
+ $('seek').value=pos
+ $('seek').setAttribute('aria-valuetext','Frame '+f)
+ $('seek').style.setProperty('--fill',pos*100/(N-1)+'%')
+ $('counter').textContent='Frame '+fmt(f)+'　'+(rev?'←':'→')
+ $('elapsed').textContent=String(pos+1)+' / '+N+'　·　'+(pos/data.rate).toFixed(2)+' s'
+ if(cue!==ch){
+  cue=ch
+  chapters.forEach((b,j)=>{b.classList.toggle('active',j===cue);if(j===cue)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')})
+  $('section').textContent=data.chapters[ch][1]
+  $('note').textContent=data.chapters[ch][2]
+ }
+ if(all){
+  let captions=(focus==='all'?data.layout:[focus]).map(k=>{
+   const code=data.cuts[k].findLast(c=>c[0]<=f)[1].replace('Opposite','')
+   return names[k]+' · '+camNames[code]
+  })
+  if(captions.join('|')!==stamp){
+   stamp=captions.join('|')
+   $('labels').className=focus==='all'?'quad':''
+   $('labels').replaceChildren()
+   for(let title of captions){let t=document.createElement('div');t.className='cap';t.textContent=title;$('labels').appendChild(t)}
+  }
+  $('optics').textContent=focus==='all'?'One video · aligned frames':'Single view · '+data.cell.join(' × ')
+ }else if(tr==='scan'){
+  const [a,b,c]=data.gaze[pos]
+  $('optics').textContent=(Math.abs(a)<.05?'Centre':Math.abs(a).toFixed(1)+'° '+(a>0?'left':'right'))+'  ·  '+Math.abs(b).toFixed(1)+'° down  ·  '+c.toFixed(1)+'° field'
+ }else if(tr==='cycle'){
+   $('optics').textContent=({seat:'Cockpit · fixed eye',body:'Exterior · body reference',ground:'Exterior · studio reference'})[data.anchors[pos]]
+ }else $('optics').textContent=f<241||f>=566?'World camera · fixed floor':f<=337?'Right · body camera':'Left · body camera'
+ $('still').hidden=playing||!held
+ if(!playing&&held){
+  const src=stillFile(f)
+  if($('hold').getAttribute('src')!==src){$('hold').hidden=true;$('hold').src=src}
+  if($('hold').complete&&$('hold').naturalWidth)$('hold').hidden=false
+ }else $('hold').hidden=true
+ support(f)
+}
+$('hold').onload=()=>{if(!playing&&$('hold').getAttribute('src')===stillFile(F[pos]))$('hold').hidden=false}
+$('hold').onerror=()=>{$('hold').hidden=true;notice('Original frame missing. Showing the encoded image.')}
+$('still').onclick=()=>window.open(stillFile(F[pos]),'_blank','noopener')
+function cancel(){
+ if(callback){if('cancelVideoFrameCallback'in v)v.cancelVideoFrameCallback(callback);else cancelAnimationFrame(callback)}
+ callback=0
+}
+function watch(id){
+ cancel()
+ const nextFrame=(t,m)=>{
+  if(id!==session||!playing)return
+  let index=m?indexOfTime(m.mediaTime):timeIndex(limit(Math.floor(v.currentTime*data.rate+.001)))
+  if(index!==pos)refresh(index)
+  schedule()
+ }
+ function schedule(){callback=v.requestVideoFrameCallback?v.requestVideoFrameCallback(nextFrame):requestAnimationFrame(nextFrame)}
+ schedule()
+}
+function run(on){
+ playing=on;$('play').textContent=on?'Pause':'Play'
+ $('hold').hidden=true
+ if(!on){cancel();v.pause()}
+}
+function seekCurrent(){
+ if(v.readyState>=1&&Math.abs(v.currentTime-timeOf(pos))>.0002)v.currentTime=timeOf(pos)
+}
+function go(i,update=true){
+ want=0;run(false)
+ refresh(i);seekCurrent();link(update)
+}
+function start(){
+ if(!v.readyState){want=1;return}
+ if(timeIndex(pos)===N-1)go(timeIndex(0))
+ notice('');run(true);refresh(pos)
+ const id=session;v.playbackRate=Number($('speed').value)
+ watch(id)
+ v.play().catch(e=>{if(session===id&&playing&&e.name!=='AbortError'){run(false);notice('Playback stopped. Try the Movie link. '+e.message)}})
+}
+function stop(){
+ want=0;run(false)
+ seekCurrent();refresh(pos);link()
+}
+function playPause(){playing?stop():start()}
+function load(i,r,auto=false,update=true){
+ ++session;run(false)
+ rev=r;want=auto?1:0
+ const id=session
+ toggle('turn',rev)
+ const name=rev?'reverse.mp4':'forward.mp4'
+ v.onloadedmetadata=()=>{
+  if(session!==id)return
+  if(Math.abs(v.duration-N/data.rate)>.012){notice('Unexpected duration. Check that the movie belongs to this study.');return}
+  seekCurrent();if(want){want=0;start()}
+ }
+ v.onerror=()=>{if(id===session){run(false);notice('Cannot load '+name+'. Keep both movies beside this page. Use the Movie link for direct playback.')}}
+ v.src=name;v.load()
+ refresh(i);link(update)
+}
+function flip(){load(pos,!rev,playing)}
+function readRoute(){
+ const [f,t,d]=location.hash.slice(1).split('/')
+ const i=F.indexOf(Number(f));setFocus(t,false);load(i<0?0:i,d==='reverse',false,false)
+}
+v.addEventListener('ended',()=>{const resume=loop&&playing;go(timeIndex(N-1));if(resume)start()})
+$('play').onclick=playPause
+$('window').onclick=playPause
+$('back').onclick=()=>go(pos-1)
+$('next').onclick=()=>go(pos+1)
+$('turn').onclick=flip
+$('loop').onclick=()=>{loop=!loop;toggle('loop',loop)}
+$('seek').oninput=e=>go(Number(e.target.value),false)
+$('seek').onchange=()=>link()
+$('speed').onchange=e=>v.playbackRate=Number(e.target.value)
+function expand(){
+ const p=document.fullscreenElement?document.exitFullscreen():$('window').requestFullscreen?.()
+ p?.catch(()=>notice('Full screen unavailable in this browser.'))
+}
+$('expand').onclick=expand
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||e.target.tagName==='SELECT')return
+ if(e.key===' '){if(e.target.tagName==='BUTTON')return;e.preventDefault();playPause()}
+ else if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(pos+(e.key==='ArrowRight'?1:-1)*(e.shiftKey?data.rate:1))}
+ else if(e.key.toLowerCase()==='r')flip()
+ else if(e.key.toLowerCase()==='f'&&document.fullscreenEnabled)expand()
+ else if(e.key==='Home'||e.key==='End'){e.preventDefault();go(e.key==='Home'?0:N-1)}
+})
+window.addEventListener('hashchange',readRoute)
+readRoute()
+</script></body></html>

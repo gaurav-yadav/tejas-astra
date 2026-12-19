@@ -2,7 +2,7 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [P5-r04 viewer](evidence/P5-r04/review.html) · [Independent findings](evidence/P5-r04/review.md) · [Archive](history/index.html#P5-r04)
 
-**Motion players** · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
+**Motion players** · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
 
 **20 December 2026 · [Mac visual 30](evidence/mac-visual-r30/Tejas-Mk1-visual-r30.blend).** The [two short splits under the nose](evidence/mac-visual-r30/review.html#detail-0337/wipe) now read closer to the surrounding edges. [Independent review](evidence/mac-visual-r30/review.md#independent-review) covered both sides and six moving or parked samples. The [whole view](evidence/mac-visual-r30/review.html#plan-0337/change) changes little. The centre seam still has interruptions. The 29 cockpit and all actions carry over. The accepted root and DCS status are unchanged.
 

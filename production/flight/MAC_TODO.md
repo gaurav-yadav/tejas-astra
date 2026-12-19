@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · 27 · Cockpit scan.** [Play](../evidence/mac-scan-27/review.html#277/scan/forward) · [Review](../evidence/mac-scan-27/review.md). The fixed eye sees the three main displays, upper faces and grip in motion. Panel edges leave the frame on the turns and the wide view loses some lettering. The 29 left accent is newer than this sequence. The study adds playback only.
+
 **20 December 2026 IST · 28 · Nose gear.** [Play](../evidence/mac-nose-28/review.html#241/nose/forward) · [Review](../evidence/mac-nose-28/review.md). The front pair turns, stows forward and comes back down. Both film directions passed full decoding and reached their endpoints in the browser. The edit skips 338–468. Keep the later short joins from 30. This checkpoint adds review media only.
 
 **20 December 2026 IST · Selected 30 for comparison.** [Blender copy](../evidence/mac-visual-r30/Tejas-Mk1-visual-r30.blend) · [Underside](../evidence/mac-visual-r30/review.html#detail-0337/wipe) · [Left in motion](../evidence/mac-visual-r30/review.html#edgeL-0309/change) · [Right in motion](../evidence/mac-visual-r30/review.html#edgeR-0497/change) · [Review](../evidence/mac-visual-r30/review.md). Four edges were adjusted to soften the short joins flagged in 28. Preserve the revised left surround and the earlier motion. The closed gaps are art estimates. Continue the moving review and cockpit study.
