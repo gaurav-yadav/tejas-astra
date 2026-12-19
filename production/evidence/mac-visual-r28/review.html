@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nose gear · Tejas Mk1 · 28</title>
+<style>
+*{box-sizing:border-box}html{background:#101820;color:#f0f3f6;color-scheme:dark;font:16px/1.52 system-ui,-apple-system,sans-serif}
+body{max-width:1840px;margin:auto;padding:clamp(15px,2.7vw,42px)}a{color:#9ce5d9;text-underline-offset:.22em}a:hover{color:#d6fff9}
+nav,header,.row,.group,figcaption,footer{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap}
+nav,footer{font-size:.9rem}.group{justify-content:flex-start;gap:.46rem}
+nav b,.key,#step{color:#a2efdd;font:600 .8rem/1.5 ui-monospace,monospace;letter-spacing:.08em}
+nav .group{gap:1rem}h1{font-size:clamp(1.8rem,3.5vw,2.65rem);letter-spacing:-.036em;margin:1.1rem 0 .72rem;line-height:1.15}
+#subtitle{font-weight:500;color:#9eb2c2}
+button{background:#162631;color:#e1edf3;font-family:inherit;font-size:.92rem;line-height:1.4;font-weight:560;padding:.48rem .82rem;min-height:38px;border:1px solid #365063;border-radius:.46rem;cursor:pointer}
+button[aria-pressed=true]{background:#9beeda;color:#102821;border-color:#9beeda}button:hover{border-color:#94e1db}
+button[disabled]{opacity:.45;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ffd890;outline-offset:3px}
+#controls{border-block:1px solid #2a3b48;padding:.86rem 0;margin:.85rem 0 1.1rem}.row+.row{margin-top:.65rem}
+p{margin:.62rem 0;color:#c5d0d9;max-width:106ch}
+#titleRow{align-items:baseline;display:flex;gap:.65rem;flex-wrap:wrap}h2{font-size:1.26rem;margin:0;letter-spacing:-.01em}
+#frame{font-variant-numeric:tabular-nums;color:#a5bbcc;font-size:.9rem}
+#frames{display:grid;gap:clamp(.6rem,1.2vw,1.3rem);margin:1.1rem 0;align-items:start}
+.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.n2{grid-template-columns:repeat(2,minmax(0,1fr))}.n1{grid-template-columns:minmax(0,1fr);max-width:1050px;margin-inline:auto!important}
+figure{margin:0;min-width:0}figcaption{font-size:.91rem;margin-bottom:.48rem;gap:.4rem}
+figcaption span{color:#adc0cf;font:500 .85rem ui-monospace,monospace;font-variant-numeric:tabular-nums}
+.image{position:relative;overflow:hidden;background:#172734;isolation:isolate;border-radius:.42rem;box-shadow:0 0 0 1px #d5ebf211}
+.image .layer,.image img,.image svg{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
+.image img{object-fit:fill}.image svg{overflow:visible}
+.separator{position:absolute;inset:0 auto 0 50%;width:2px;background:#ecfbfc;filter:drop-shadow(0 0 4px #111)}
+.bad{display:grid;place-items:center;padding:1.4rem;color:#d5dde3;max-width:48ch;text-align:center}
+.note{font-size:.86rem;margin-top:.47rem;min-height:1.4em;color:#a8bbc9}.note a{font-size:.86rem}
+#scrub{display:flex;align-items:center;gap:1rem;max-width:1050px;margin:.6rem auto .86rem;font-size:.88rem}
+#scrub input{width:100%;accent-color:#91e7d6}#scrub span{white-space:nowrap}
+aside{border-left:3px solid #87d7c5;padding:.4rem .96rem;margin-top:1.5rem;max-width:117ch;background:#14232e;border-radius:0 .45rem .45rem 0}
+aside p{font-size:.9rem}footer{margin-top:1.5rem;border-top:1px solid #354451;padding-top:1rem;color:#a8bfca}
+[hidden]{display:none!important}.amber{color:#ffd39c}
+@media(max-width:1050px){.n3,.n2{grid-template-columns:repeat(2,minmax(0,1fr))}.n3 figure:first-child{grid-column:1/-1;max-width:59%;width:100%;justify-self:center}}
+@media(max-width:680px){.n3,.n2{grid-template-columns:minmax(0,1fr)}.n3 figure:first-child{max-width:100%}
+button{font-size:.83rem;padding:.38rem .64rem}#list button{min-height:34px}nav .group{gap:.7rem}
+h1{margin:.9rem 0 .32rem}#controls{margin-top:.7rem}#step{display:none}p{font-size:.93rem}#subtitle{font-size:1.34rem}}
+</style></head><body>
+<nav><b>TEJAS MK1　/　VISUAL 28</b><div class="group"><a href="Tejas-Mk1-visual-r28.blend">Aircraft 28</a><a href="review.md">Findings</a><a href="../mac-visual-r27/review.html#forward/27">Cockpit 27</a><a href="../mac-combined-21/ground.html#601/all/marks">Mains 21</a></div></nav>
+<header><h1>Nose gear <span id="subtitle">/ Tyres and diagonal</span></h1>
+<div class="group" id="tabs"><button id="photos">Photo matches</button><button id="poses">Motion stills</button></div></header>
+<section id="controls">
+<div class="row"><div class="group" id="list" aria-label="Choose view"></div><span id="step"></span></div>
+<div class="row"><div id="modes" class="group"></div><div class="group"><button id="wide">Full aircraft</button><button id="guide">Tyre markers</button><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></div></div>
+</section>
+<div id="titleRow"><h2 id="heading"></h2><span id="frame"></span></div>
+<p id="note"></p>
+<main id="frames"></main>
+<div id="scrub" hidden><span id="cutA"></span><input type="range" min="0" max="100" value="50" id="mix" aria-label="Wipe position"><span>28</span></div>
+<aside id="explain"></aside>
+<footer><span>← → change view　·　M markers　·　F full aircraft　·　B before　·　A after</span><div class="group"><a href="captures.json">Camera records</a><a href="brace-check.json">Pose check</a></div></footer>
+<script src="views.js"></script><script>
+'use strict'
+const $=id=>document.getElementById(id),P=evidence.photos,S=evidence.details
+const allKeys=Object.keys(P),poses=Object.keys(S)
+const matchModes={three:'Photo + 27 + 28',pair:'Photo + 28',change:'27 + 28',slide:'Wipe 27 / 28',fit:'Wipe photo / 28',before:'27',after:'28'}
+const poseModes={change:'27 + 28',slide:'Wipe 27 / 28',before:'27',after:'28'}
+const labels={runR:'Right · 5021',runL:'Left · 5021',hal:'HAL · 5018',nw:'Runway',pf:'Climb'}
+const detailNotes={
+ roll:'The camera and studio floor stay fixed as the body rises or settles. Follow the diagonal behind the lamps, the distance above the tyre and the contact edge.',
+ low:'The front pair is clear of the ground. Compare the near edge of the shorter door and the relief behind it. Lighting obscures part of the far side.',
+ quarter:'The two small wheels travel together. Check the gap to the open side panels and the longer forward bay. The dark strip above the diagonal remains provisional.',
+ case:'Check the short rear face and the shallow piece behind it as the two fields close or open. The new meeting lines are visible even when fully shut.',
+ under:'The closed underside has extra seams around the short field. They come from the artwork used to close the gap. Their exact positions lack photographic confirmation.',
+ plan:'Whole underside, including both tips. Check the dark triple line below the cockpit against the main-door outlines farther aft.',
+ belly:'Across the stowed wheel bays. Look just aft of the two long doors. Compare the apparent weight of the short seams with adjacent fuselage lines.',
+ joined:'Grazing light across the new join at frame 337. The return and the fixed shoulder meet along a dark gap. Its width and position are estimates.',
+ cross:'The camera stays fixed to the floor. Look at the pair of tyres below the lamps as the carrier turns. The steering angle and wheel spin are illustrative.'
+}
+let key='runR',mode='three',marks=true,wide=false
+const active=(b,on)=>b.setAttribute('aria-pressed',String(on))
+function make(host,text,on,fn){
+ const b=document.createElement('button');b.textContent=text;active(b,on);b.onclick=fn;$(host).append(b)
+}
+function step(v){const keys=P[key]?allKeys:poses;key=keys[(keys.indexOf(key)+v+keys.length)%keys.length];render()}
+function pick(k){key=k;mode=P[k]?'three':'change';marks=!!P[k];wide=false;render()}
+function layer(item,k,host){
+ const part=document.createElement('div');part.className='layer';host.append(part)
+ const pic=document.createElement('img');pic.alt=(k==='photo'?item.title:'Visual '+k+' · '+item.title)+' at '+item.frame
+ let rect=[0,0,16,9],path
+ if(P[key]){
+  const [U,V]=item.grid
+  rect=wide?[0,0,U,V]:item.rect
+  const [x,y,w,h]=rect
+  if(k==='photo'){
+   const [a,b,u,v]=item.crop,[A,B]=item.original
+   const z=u*w/U,t=v*h/V
+   Object.assign(pic.style,{left:-(a+x*u/U)*100/z+'%',top:-(b+y*v/V)*100/t+'%',width:A*100/z+'%',height:B*100/t+'%',right:'auto',bottom:'auto'})
+   path=item.photo
+  }else path='views/'+k+'-'+key+(wide?'-wide':'')+'.webp'
+ }else path='views/'+k+'-'+key+'.webp'
+ const [x,y,w,h]=rect
+ host.style.aspectRatio=w+'/'+h
+ pic.onerror=()=>{part.classList.add('bad');part.textContent=k==='photo'?'Original photo is local to the research workspace. Open the credited source below or choose 27 + 28.':'This review image was unavailable.'}
+ pic.src=path;part.append(pic)
+ let read=''
+ if(P[key]){
+  const original=k==='photo',t=item.tyres[k]
+  const [cx,top,base]=original?item.photo_pick:[t.centre[0],t.box[1],t.box[3]]
+  const across=(item.side==='R'?1:-1),cx2=cx+across*(base-top)*.92
+  read=(original?'≈ ':'')+(original?base-top:(base-top).toFixed(1))+' px'
+  if(marks){
+   const colour=original?'#ffcf85':k==='27'?'#fbfbff':'#92ffdc'
+   const s=wide?1.9:.6,d=wide?7:3
+   const route='M'+cx+','+top+' H'+(cx2+d*across)+' M'+cx2+','+top+' V'+base+' M'+cx+','+base+' H'+(cx2+d*across)
+   const dots='M'+(cx-d)+','+((top+base)/2)+' h'+2*d+' m-'+d+',-'+d+' v'+2*d
+   part.insertAdjacentHTML('beforeend','<svg viewBox="'+rect.join(' ')+'" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke-linejoin="round"><path d="'+route+' '+dots+'" stroke="#101923" stroke-width="'+s*2.4+'" opacity=".77"/><path d="'+route+' '+dots+'" stroke="'+colour+'" stroke-width="'+s+'"/></g></svg>')
+  }
+ }
+ return {part,path,read}
+}
+function render(historyOn=true){
+ const isP=!!P[key],d=P[key]||S[key],keys=isP?allKeys:poses,modes=isP?matchModes:poseModes
+ if(!modes[mode])mode=isP?'three':'change'
+ if(!isP){marks=false;wide=false}
+ active($('photos'),isP);active($('poses'),!isP)
+ $('list').replaceChildren();$('modes').replaceChildren()
+ for(const k of keys)make('list',isP?labels[k]:S[k].frame+' · '+S[k].title+(S[k].frame===1?(S[k].key==='rollL'?' L':' R'):''),key===k,()=>{key=k;render()})
+ for(const [m,title]of Object.entries(modes))make('modes',title,mode===m,()=>{mode=m;render()})
+ $('step').textContent=(keys.indexOf(key)+1)+' / '+keys.length
+ $('guide').hidden=$('wide').hidden=!isP;active($('guide'),marks);active($('wide'),wide)
+ $('heading').textContent=d.title
+ $('frame').textContent='Frame '+d.frame+'　·　'+(isP?(d.grid.join(' × ')+' grid　·　'+(d.projection==='ORTHO'?'Orthographic':'Perspective')):d.anchor+' reference')
+ $('note').textContent=isP?d.note:detailNotes[d.key.replace(/[LR]$/,'')]
+ const host=$('frames'),wipe=mode==='fit'||mode==='slide'
+ host.replaceChildren()
+ const layout={three:['photo','27','28'],pair:['photo','28'],change:['27','28'],slide:['27'],fit:['photo'],before:['27'],after:['28']}[mode]
+ host.className='n'+layout.length
+ $('scrub').hidden=!wipe
+ for(const k of layout){
+  const figure=document.createElement('figure'),cap=document.createElement('figcaption'),box=document.createElement('div'),note=document.createElement('div')
+  box.className='image';note.className='note'
+  const a=layer(d,k,box),name=k==='photo'?'Photo':k==='27'?'27 · Before':'28 · After'
+  let heading=k==='photo'?d.credit:name,read=a.read
+  if(wipe){
+   const b=layer(d,'28',box);b.part.id='masked';heading=name+'　/　28'
+   read=read?read+' → '+b.read:''
+   const line=document.createElement('div');line.id='divider';line.className='separator';box.append(line)
+   $('cutA').textContent=k==='photo'?'Photo':'27'
+  }
+  cap.innerHTML='<strong>'+heading+'</strong><span>'+read+'</span>'
+  note.innerHTML=(k==='photo'?'<a href="'+d.source+'">Public source</a> · <a href="'+d.ledger+'">Reference notes</a>':'<a href="'+a.path+'">Full image</a>')+(wipe?' · <a href="views/28-'+key+(wide?'-wide':'')+'.webp">28 image</a>':'')
+  figure.append(cap,box,note);host.append(figure)
+ }
+ if(wipe)drag()
+ $('explain').innerHTML=isP?'<p><b class="amber">Photo readings are estimates.</b> The bracket spans the near tyre on the original comparison grid, with about ±'+d.uncertain+' pixels of picking uncertainty. Shadow, overlap, camera fit and load add uncertainty. The model bracket spans projected tread vertices, including hidden points. The cross marks the vertical midpoint.</p><p>The long aircraft match is retained in the close view. No wheel has been snapped to its counterpart. Display zoom leaves the grid readings unchanged. The published overall dimensions give no local tyre size.</p>':'<p>Matched studio views of two saved aircraft. Both use the same cameras and lights. The short edge follows each existing door action. The precise shape, seam positions, timing and hidden surfaces are visual estimates.</p>'
+ if(historyOn)history.replaceState(null,'','#'+key+'/'+mode+(marks?'/marks':'')+(wide?'/wide':''))
+}
+function drag(){const n=$('mix').value;$('masked').style.clipPath='inset(0 0 0 '+n+'%)';$('divider').style.left=n+'%'}
+function read(){
+ const [k,m,...opts]=location.hash.slice(1).split('/');key=allKeys.includes(k)||poses.includes(k)?k:'runR'
+ mode=m||'three';marks=!m||opts.includes('marks');wide=opts.includes('wide');render(false)
+}
+$('mix').oninput=drag;$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
+$('photos').onclick=()=>pick('runR');$('poses').onclick=()=>pick(poses[0])
+$('guide').onclick=()=>{marks=!marks;render()};$('wide').onclick=()=>{wide=!wide;render()}
+onkeydown=e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||e.target.tagName==='INPUT')return
+ const k=e.key.toLowerCase()
+ if(k==='arrowleft'||k==='arrowright')return step(k==='arrowright'?1:-1)
+ if(k==='m')marks=!marks;else if(k==='f')wide=!wide;else if(k==='b')mode='before';else if(k==='a')mode='after';else return
+ e.preventDefault();render()
+}
+onhashchange=read;read()
+</script></body></html>

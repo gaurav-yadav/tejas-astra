@@ -1,0 +1,345 @@
+{
+  "revision": "mac-visual-r28",
+  "file": "Tejas-Mk1-visual-r28.blend",
+  "sha256": "53ee26f324f05885d99a4775e0cdba670cee3c940210ca59b49110ea6eb5f197",
+  "direct_parent": "production/evidence/mac-visual-r27/Tejas-Mk1-visual-r27.blend",
+  "direct_parent_sha256": "fe8325460a39cd2f06ddb0d5df525cb5200765e01a73d335e5fb5c7cebf9b1bc",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Retain the stance and the main gear. Reduce the front pair, carry the forks, match the illustrated spin to the new appearance and expose more of the aft brace.",
+  "changes": {
+    "outer": [
+      {
+        "hide": "SM_TJ_FrontShoulder_L",
+        "return_panel": "SM_TJ_FrontReturn_L",
+        "shared": "AN_TJ_Doors_FrontDoor_L",
+        "shift": [
+          0.0,
+          -0.1080000028014183,
+          -0.023800000548362732
+        ],
+        "divide": 2.485
+      },
+      {
+        "hide": "SM_TJ_FrontShoulder_R",
+        "return_panel": "SM_TJ_FrontReturn_R",
+        "shared": "AN_TJ_Doors_FrontDoor_R",
+        "shift": [
+          0.0,
+          0.1080000028014183,
+          -0.023800000548362732
+        ],
+        "divide": 2.485
+      }
+    ],
+    "front": {
+      "L": {
+        "centres": [
+          [
+            2.72499942779541,
+            0.11899981647729874,
+            0.22499988973140717
+          ],
+          [
+            2.72499942779541,
+            0.11899981647729874,
+            0.18749988079071045
+          ]
+        ],
+        "spin": "AN_TJ_Roll_Front_L"
+      },
+      "R": {
+        "centres": [
+          [
+            2.72499942779541,
+            -0.11899954825639725,
+            0.22499988973140717
+          ],
+          [
+            2.72499942779541,
+            -0.11899954825639725,
+            0.18749988079071045
+          ]
+        ],
+        "spin": "AN_TJ_Roll_Front_R"
+      }
+    },
+    "brace": {
+      "before": [
+        [
+          2.5759999752044678,
+          4.656612873077393e-10,
+          0.900999903678894
+        ],
+        [
+          2.11899995803833,
+          4.656612873077393e-10,
+          1.583999752998352
+        ]
+      ],
+      "free": [
+        [
+          2.6080000400543213,
+          0.0,
+          0.8190000057220459
+        ],
+        [
+          2.246000051498413,
+          0.0,
+          1.4249999523162842
+        ]
+      ],
+      "rest": [
+        [
+          2.607999563217163,
+          6.984919309616089e-10,
+          0.8189997673034668
+        ],
+        [
+          2.051354169845581,
+          6.984919309616089e-10,
+          1.2530800104141235
+        ]
+      ],
+      "angles": {
+        "1": -21.2,
+        "193": -21.2,
+        "194": -21.0927,
+        "195": -20.7829,
+        "196": -20.2891,
+        "197": -19.6296,
+        "198": -18.823,
+        "199": -17.8875,
+        "200": -16.8416,
+        "201": -15.7037,
+        "202": -14.4922,
+        "203": -13.2255,
+        "204": -11.9219,
+        "205": -10.6,
+        "206": -9.2781,
+        "207": -7.9745,
+        "208": -6.7078,
+        "209": -5.4963,
+        "210": -4.3584,
+        "211": -3.3125,
+        "212": -2.377,
+        "213": -1.5704,
+        "214": -0.9109,
+        "215": -0.4171,
+        "216": -0.1073,
+        "217": -0.0,
+        "241": -0.0,
+        "565": -0.0,
+        "577": -0.0,
+        "578": -0.1073,
+        "579": -0.4171,
+        "580": -0.9109,
+        "581": -1.5704,
+        "582": -2.377,
+        "583": -3.3125,
+        "584": -4.3584,
+        "585": -5.4963,
+        "586": -6.7078,
+        "587": -7.9745,
+        "588": -9.2781,
+        "589": -10.6,
+        "590": -11.9219,
+        "591": -13.2255,
+        "592": -14.4922,
+        "593": -15.7037,
+        "594": -16.8416,
+        "595": -17.8875,
+        "596": -18.823,
+        "597": -19.6296,
+        "598": -20.2891,
+        "599": -20.7829,
+        "600": -21.0927,
+        "601": -21.2,
+        "673": -21.2
+      }
+    },
+    "outer_radius": [
+      0.225,
+      0.1875
+    ],
+    "hub_multiplier": 0.925,
+    "front_per_main": 1.875,
+    "note": "Model-space visual adjustment only. Radius, hub, tyre turn and obscured diagonal are provisional."
+  },
+  "delta": {
+    "objects": {
+      "changed": [
+        "CTRL_TJ_FrontWheel_L",
+        "CTRL_TJ_FrontWheel_R",
+        "SM_TJ_FrontBoss_L",
+        "SM_TJ_FrontBoss_R",
+        "SM_TJ_FrontBrace",
+        "SM_TJ_FrontCentreCap_L",
+        "SM_TJ_FrontCentreCap_R",
+        "SM_TJ_FrontInset_L",
+        "SM_TJ_FrontInset_R",
+        "SM_TJ_FrontRim_L",
+        "SM_TJ_FrontRim_R",
+        "SM_TJ_Front_LCentre",
+        "SM_TJ_Front_LHub",
+        "SM_TJ_Front_LTyre",
+        "SM_TJ_Front_RCentre",
+        "SM_TJ_Front_RHub",
+        "SM_TJ_Front_RTyre",
+        "SM_TJ_HubInset1_0_L",
+        "SM_TJ_HubInset1_0_R",
+        "SM_TJ_HubInset1_1_L",
+        "SM_TJ_HubInset1_1_R",
+        "SM_TJ_HubInset1_2_L",
+        "SM_TJ_HubInset1_2_R",
+        "SM_TJ_HubInset1_3_L",
+        "SM_TJ_HubInset1_3_R",
+        "SM_TJ_HubInset1_4_L",
+        "SM_TJ_HubInset1_4_R",
+        "SM_TJ_HubInset1_5_L",
+        "SM_TJ_HubInset1_5_R",
+        "SM_TJ_HubInset1_6_L",
+        "SM_TJ_HubInset1_6_R",
+        "SM_TJ_HubInset1_7_L",
+        "SM_TJ_HubInset1_7_R"
+      ],
+      "new": [
+        "CTRL_TJ_FrontReturn_L",
+        "CTRL_TJ_FrontReturn_R",
+        "SM_TJ_FrontReturn_L",
+        "SM_TJ_FrontReturn_R",
+        "SM_TJ_FrontShoulder_L",
+        "SM_TJ_FrontShoulder_R"
+      ],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [
+        "SM_TJ_Fork_L",
+        "SM_TJ_Fork_R",
+        "SM_TJ_FrontAxle",
+        "SM_TJ_FrontBrace",
+        "SM_TJ_FrontDoorInset_L",
+        "SM_TJ_FrontDoorInset_R",
+        "SM_TJ_FrontDoor_L",
+        "SM_TJ_FrontDoor_R",
+        "SM_TJ_Front_LCentre",
+        "SM_TJ_Front_LHub",
+        "SM_TJ_Front_LTyre",
+        "SM_TJ_Front_RCentre",
+        "SM_TJ_Front_RHub",
+        "SM_TJ_Front_RTyre"
+      ],
+      "new": [
+        "SM_TJ_FrontReturn_L",
+        "SM_TJ_FrontReturn_R",
+        "SM_TJ_FrontShoulder_L",
+        "SM_TJ_FrontShoulder_R"
+      ],
+      "removed": []
+    },
+    "curves": {
+      "changed": [
+        "SM_TJ_ForkEdge_L",
+        "SM_TJ_ForkEdge_R",
+        "SM_TJ_ForkStay_L",
+        "SM_TJ_ForkStay_R",
+        "SM_TJ_FrontBoss_L",
+        "SM_TJ_FrontBoss_R",
+        "SM_TJ_FrontCentreCap_L",
+        "SM_TJ_FrontCentreCap_R",
+        "SM_TJ_FrontDoorEdge_L",
+        "SM_TJ_FrontDoorEdge_R",
+        "SM_TJ_FrontInset_L",
+        "SM_TJ_FrontInset_R",
+        "SM_TJ_FrontRim_L",
+        "SM_TJ_FrontRim_R",
+        "SM_TJ_HubInset1_0_L",
+        "SM_TJ_HubInset1_0_R",
+        "SM_TJ_HubInset1_1_L",
+        "SM_TJ_HubInset1_1_R",
+        "SM_TJ_HubInset1_2_L",
+        "SM_TJ_HubInset1_2_R",
+        "SM_TJ_HubInset1_3_L",
+        "SM_TJ_HubInset1_3_R",
+        "SM_TJ_HubInset1_4_L",
+        "SM_TJ_HubInset1_4_R",
+        "SM_TJ_HubInset1_5_L",
+        "SM_TJ_HubInset1_5_R",
+        "SM_TJ_HubInset1_6_L",
+        "SM_TJ_HubInset1_6_R",
+        "SM_TJ_HubInset1_7_L",
+        "SM_TJ_HubInset1_7_R"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [],
+      "new": [
+        "SM_TJ_FrontReturn_L / UV_Base",
+        "SM_TJ_FrontReturn_R / UV_Base",
+        "SM_TJ_FrontShoulder_L / UV_Base",
+        "SM_TJ_FrontShoulder_R / UV_Base"
+      ],
+      "removed": []
+    },
+    "slots": {
+      "changed": [],
+      "new": [
+        "CTRL_TJ_FrontReturn_L",
+        "CTRL_TJ_FrontReturn_R",
+        "SM_TJ_FrontReturn_L",
+        "SM_TJ_FrontReturn_R",
+        "SM_TJ_FrontShoulder_L",
+        "SM_TJ_FrontShoulder_R"
+      ],
+      "removed": []
+    },
+    "actions": {
+      "changed": [
+        "AN_TJ_BraceSilhouette",
+        "AN_TJ_Roll_Front_L",
+        "AN_TJ_Roll_Front_R"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/later.py": "dd829fd4cda22907cb1c6229c2c58846aacc13eec95fc5fb7dc3b5cb5df0099f",
+    "production/flight/visual/r28/edge.py": "97b79b14864b62f5fbc8d7b4046350fe9155e5ee65e89906a78c139cb575457d",
+    "production/flight/visual/r28/pass_art.py": "419d0ee0d6d0aec49729ca87344f47a39e92aa17eb09f1c4b52d159a4cc12b19"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "88602ccb5779efd88199c01119eb8f734df34e0da34fa269638a309d4b872cdc",
+    "shapes": "c03a9cd761be757441651f5c8fb3f9188d8f68e93c77f1dacc9309e9a9d5d198",
+    "curves": "d170e6dc50f19efe5ed81d2727a3bb5a305ff96a9bc4f9b28d0027a9f73157bd",
+    "uvs": "577912f449c8703572c0cbe7f8138c5f492a0b9f58f3d63bc525bff62b917d50",
+    "slots": "95b06b2ec05eb70cc2a0800d321de2c8a79e10b58b9649d1204ddd1830566d00",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "ea94ff64eeafa88f529ebd33f5a908e70b9c859cb8e0a6d994021a2acd556131",
+    "packed": "f50737ed112f2f2ea54a9a5df5c77b461d68ee8168682c013d3191b759f7e701"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "7eba9db2d5a1899e5a6610fa3feb24312e11d3af684c7eb66e09c2bba13d7d2d",
+    "shapes": "64a5fe49b25d1293e61a7131b3b3eb09b9793ebe6ca4cc3fd52f3f858529736c",
+    "curves": "e1900931c45d541833b81b5d80929dd1e00292a4fe88702da0783738ae5a2a83",
+    "uvs": "11bfa48a510fcee35e2278d44d75cba7a17c544d3ee19bf9d79852624e108c6c",
+    "slots": "d66f032e431177ed428563b2e27ab1f7fb323f43d078c02789dc9030ee2a5149",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "f50737ed112f2f2ea54a9a5df5c77b461d68ee8168682c013d3191b759f7e701"
+  },
+  "new_data_maps": {}
+}

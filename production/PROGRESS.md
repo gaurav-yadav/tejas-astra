@@ -2,10 +2,12 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [P5-r04 viewer](evidence/P5-r04/review.html) · [Independent findings](evidence/P5-r04/review.md) · [Archive](history/index.html#P5-r04)
 
-**20 December 2026 · [Mac visual 27](evidence/mac-visual-r27/Tejas-Mk1-visual-r27.blend).** A [striped surround](evidence/mac-visual-r27/review.html#sun/pair/marks) appears on the right. [Independent review](evidence/mac-visual-r27/review.md#independent-review) kept the change with reservations about the pale marks and uncertain later fit. All prior display images, keys and mesh positions remain. The accepted root is unchanged.
+**20 December 2026 · [Mac visual 28](evidence/mac-visual-r28/Tejas-Mk1-visual-r28.blend).** Direct child of 27. [Registered views](evidence/mac-visual-r28/review.html#runR/three/marks) show a smaller front pair, more upright visible below the short door and a clearer diagonal. The [new joins](evidence/mac-visual-r28/review.html#under-0337/slide) are heavier than adjacent detail. Local sizes, stowed splits and the unloaded diagonal are provisional. [Checks](evidence/mac-visual-r28/review.md#motion-checks) include right and left sampling and both configurations on 28. Keep P5-r04, pass status and DCS gates unchanged.
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 26</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 27</summary>
+
+**20 December 2026 · [Mac visual 27](evidence/mac-visual-r27/Tejas-Mk1-visual-r27.blend).** A [striped surround](evidence/mac-visual-r27/review.html#sun/pair/marks) appears on the right. [Independent review](evidence/mac-visual-r27/review.md#independent-review) kept the change with reservations about the pale marks and uncertain later fit. All prior display images, keys and mesh positions remain. The accepted root is unchanged.
 
 **20 December 2026 · [Mac visual 26](evidence/mac-visual-r26/Tejas-Mk1-visual-r26.blend).** The [new upper test face](evidence/mac-visual-r26/review.html#A3/pair/marks) removes repeated numbers. The [packed comparison](evidence/mac-visual-r26/cards.html#373) uses the same synthetic values. The [smaller scales](evidence/mac-visual-r26/review.html#forward/change) lose contrast at a distance. A [corrected perspective](evidence/mac-visual-r26/review.html#high/change) replaces the initial high comparison in 26. The old high view in 24 is exterior. The accepted root remains unchanged.
 
