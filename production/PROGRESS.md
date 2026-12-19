@@ -4,7 +4,7 @@
 
 **Motion players** · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
 
-**20 December 2026 · [Mac visual 31](evidence/mac-visual-r31/Tejas-Mk1-visual-r31.blend).** The [headrest graphics](evidence/mac-visual-r31/review.html#cheekL/three/marks) now sit flat on both sides. Darker cloth separates the [empty cushion](evidence/mac-visual-r31/review.html#over/wipe) from the webbing. [Independent review](evidence/mac-visual-r31/review.md#independent-review) covered 22 pairs and four photo crops. The second patch, centre loop, buckle and strap arrangement remain unresolved. The [30 underside](evidence/mac-visual-r30/review.html#detail-0337/wipe) and animation are unchanged. Keep P5-r04 and the Windows gates intact.
+**20 December 2026 · [Mac visual 31](evidence/mac-visual-r31/Tejas-Mk1-visual-r31.blend).** The [headrest graphics](evidence/mac-visual-r31/review.html#cheekL/three/marks) now sit flat on both sides. Darker cloth separates the [empty cushion](evidence/mac-visual-r31/review.html#over/wipe) from the webbing. [Independent review](evidence/mac-visual-r31/review.md#independent-review) covered 22 pairs and four photo crops. The second patch, centre loop, buckle and strap arrangement remain unresolved. A separate [fin, stance and deflection review](evidence/mac-visual-r31/airframe.md) keeps the normal-range shape. The [30 underside](evidence/mac-visual-r30/review.html#detail-0337/wipe) and animation are unchanged. Keep P5-r04 and the Windows gates intact.
 
 <details>
 <summary>Earlier Mac studies · cockpit and exterior through visual 30</summary>

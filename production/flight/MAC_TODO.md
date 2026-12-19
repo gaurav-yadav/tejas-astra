@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · Exterior recheck on 31.** [Compare the fin and profiles](../evidence/mac-visual-r31/airframe.html#AFP/pair/marks) · [Independent findings](../evidence/mac-visual-r31/airframe.md). Keep the normal-range shape. The small step on the cap face, dark foot line and exposed nose support remain estimates. No new aircraft for this review.
+
 **20 December 2026 IST · Selected 31.** [Blender copy](../evidence/mac-visual-r31/Tejas-Mk1-visual-r31.blend) · [Seat markings](../evidence/mac-visual-r31/review.html#sideL/pair/marks) · [Cloth](../evidence/mac-visual-r31/review.html#down/three/marks) · [Review](../evidence/mac-visual-r31/review.md). Both printed plates face outward with upright lettering. The colour, exact words, far side and loose belt arrangement remain estimates. Retain the 30 short joins and the earlier motion. Check both rims against open and closed views.
 
 **20 December 2026 IST · 27 · Cockpit scan.** [Play](../evidence/mac-scan-27/review.html#277/scan/forward) · [Review](../evidence/mac-scan-27/review.md). The fixed eye sees the three main displays, upper faces and grip in motion. Panel edges leave the frame on the turns and the wide view loses some lettering. The 29 left accent is newer than this sequence. The study adds playback only.

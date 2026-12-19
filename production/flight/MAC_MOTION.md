@@ -138,7 +138,7 @@ The inherited 601-frame presentation at 24 fps provides comparison poses, extend
 - [x] Keep the brake shape and correct the [faint old return](../evidence/mac-visual-r23/diagnosis.html) under both physical edges. [Placement review](../evidence/mac-visual-r23/review.md) leaves the taper and seam contrast provisional.
 - [x] [Recheck the collar finish](../evidence/mac-visual-r25/review.md) without shifting the air brake. The apparent spacing, pronounced closed border, lining, small rudder foot line and cap speckling remain.
 - [x] Review coupled stance and exposed fin in [20](../evidence/mac-visual-r20/review.html#runR/1/overlay). Euclid kept the sampled stills. The sampled rise and return passed. Hidden contacts and uninterrupted combined motion remain open.
-- [ ] Recheck the softer cap end, visible deflected seam and remaining stance and profile differences. Inherited cowl, canopy rim, gear line, smaller intake creases, shoulder slot contrast and upper tank joins remain on the [exterior visual backlog](../PROGRESS.md#what-changed-on-the-accepted-aircraft).
+- [x] [Recheck the cap end, deflected seam and stance on 31](../evidence/mac-visual-r31/airframe.md). The [comparison](../evidence/mac-visual-r31/airframe.html#AFP/pair/marks) supports keeping the silhouette at normal range. The cap step, foot line and wheel proportions remain provisional. Inherited cowl, canopy rim, gear line, smaller intake creases, shoulder slot contrast and upper tank joins remain on the [exterior visual backlog](../PROGRESS.md#what-changed-on-the-accepted-aircraft).
 
 ## DCS questions still open
 
