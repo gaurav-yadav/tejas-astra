@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three displays · Tejas Mk1 · 13</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+main{max-width:1670px}h1{font-size:clamp(1.9rem,3vw,3.1rem);margin:5px 0}
+#tabs{gap:7px}#wall{display:grid;grid-template-columns:minmax(0,1fr) minmax(288px,24%);gap:18px;margin-top:14px}
+#player,aside{min-width:0}aside{background:var(--paper);border:1px solid #2a3e4c;border-radius:10px;padding:16px 19px;align-self:start}
+#headline{font-size:1.15rem}aside h2{font-size:1.24rem;margin-top:5px}
+#role{font-size:.92rem;margin-top:10px}#figures{display:grid;grid-template-columns:1fr 1fr;gap:9px 13px}#figures div{border-top:1px solid var(--rule);padding:6px 0 2px}
+#figures b,.digit,.value{display:block;font-size:1.24rem;font-variant-numeric:tabular-nums;line-height:1.4}
+#figures span,.unit,#legs small{font-size:.8rem;color:var(--sub)}
+#legs{display:grid;grid-template-columns:repeat(3,1fr);padding-top:8px;gap:6px;text-align:center;border-top:1px solid var(--rule);margin-top:12px}
+#legs b{display:block;font-size:.84rem;letter-spacing:.03em}
+#current{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#050b10;border-radius:7px}
+#current img,#movie{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+#current #cut{position:absolute;background:#b5ffe9;width:2px;top:0;height:100%;pointer-events:none}
+#current #rub{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+#headrow{gap:10px;justify-content:space-between;margin-bottom:10px}
+#context{color:var(--sub);font-size:.94rem}
+#player .bar{padding:6px 0 10px}
+#strip{font-size:.91rem;margin-top:10px}
+#live{min-width:85px;color:var(--gold)}
+#info{margin:10px 0 0;font-size:.9rem;color:var(--sub)}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#pair img{display:block;width:100%;border-radius:6px;cursor:zoom-in}
+#pair figure,#intro,#gear{min-width:0}
+#pair a,#expand{font-size:.89rem;font-weight:500}
+#matrix{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+#matrix button{font-variant-numeric:tabular-nums;font-size:.89rem;line-height:1.4;text-align:left}
+#matrix small{display:block;color:var(--sub)}
+#matrix [aria-pressed=true] small{color:#205a50}
+#cardline{font-variant-numeric:tabular-nums;font-weight:650;color:var(--mint)}
+button,select{font-size:.91rem}button[data-mode]{min-height:41px}
+#markers button{font-size:.84rem;min-height:33px}
+#labels{color:var(--gold);font-weight:660}
+@media(min-width:1450px){#figures b{font-size:1.45rem}#role{font-size:1rem}}
+@media(max-width:1030px){#wall{grid-template-columns:1fr}#figures{grid-template-columns:repeat(4,1fr)}#matrix{grid-template-columns:repeat(3,1fr)}#pair{grid-template-columns:1fr}aside{padding:12px 14px}}
+@media(max-width:600px){button,select{font-size:.87rem;padding:.43em .63em}#matrix{grid-template-columns:repeat(3,1fr);gap:4px}#matrix button{font-size:.8rem}#figures{grid-template-columns:repeat(2,1fr)}#intro p{margin-bottom:0}#wall{gap:10px}#headrow{margin-top:0}.bar{padding:8px 0}#tabs{gap:6px}#player .bar{gap:6px}}
+</style>
+<main>
+<header><b>TEJAS MK1　 /　 MAC VISUAL 13</b><nav><a href="../mac-visual-r12/review.html#motion/A/25">Canopy</a><a href="../../flight/cockpit/instruments/index.html#close/climb">Try the inputs</a><a href="review.md">Findings</a><a href="Tejas-Mk1-visual-r13.blend">Blender file</a></nav></header>
+<div class="bar"><div id="intro"><h1>Three displays in motion</h1><p>Original test graphics on the cockpit surfaces. All readings are synthetic. The runway stays fixed.</p></div>
+<nav id="tabs"><button data-mode="still">Inspect</button><button data-mode="film">Play sequence</button><button data-mode="gear">Gear timing</button><button data-mode="compare">12 / 13</button></nav></div>
+<section id="normal">
+<nav class="row" id="views"></nav>
+<div id="wall">
+<div id="player">
+<div id="headrow" class="row"><h2 id="headline"></h2><a id="expand" target="_blank" rel="noopener">Open full size ↗</a></div>
+<div id="current"><img id="photo" alt="View of three instrument faces in Blender"><img id="over" hidden alt="Updated cockpit at frame 373"><div id="cut" hidden></div><input id="rub" aria-label="Divider" type="range" min="0" max="100" value="50" hidden><video id="movie" playsinline muted loop controls preload="none" hidden aria-label="Synthetic three display test in the Blender cockpit"></video></div>
+<div id="strip">
+<div id="movieControls" hidden><div class="bar"><output id="live"></output><input aria-label="Presentation frame" type="range" id="time" min="1" max="673" style="flex:1"><button id="back" aria-label="Previous frame">−1</button><button id="next" aria-label="Next frame">+1</button><select id="speed" aria-label="Playback speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div></div>
+<div id="wipe" class="row" hidden><span>12 · Static</span><input id="divider" aria-label="Comparison divider" type="range" min="0" max="100" value="50" style="flex:1"><span>13 · Packed</span></div>
+<div class="row" id="markers"></div>
+</div><p id="context"></p></div>
+<aside><span class="tag" id="frame"></span><h2 id="condition"></h2><p id="role"></p><div id="figures"></div><div id="legs"></div><div id="info"></div></aside>
+</div>
+</section>
+<section id="gear" hidden>
+<div class="row" id="headpair"><h2 id="summary"></h2><span id="cardline"></span></div>
+<div id="pair"></div>
+<p class="hint" id="explain"></p><div id="matrix"></div>
+<p class="mini">Each pair is the same Blender frame. The exact endpoints come from the local pose of each leg, independent of the separate doors. Look for a broad change in silhouette across the sequence. A tiny change at a boundary can be invisible.</p>
+</section>
+<footer class="under">The file contains three packed image sheets and ordinary stepped keys. The browser lab has finer control of test values. DCS input, cockpit declarations, materials and runtime behaviour still require Windows tests.</footer>
+</main>
+<script src="../../flight/cockpit/instruments/samples.js"></script><script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id),v=$('movie')
+const stages={1:'Parked',73:'Open canopy',145:'Taxi',193:'Unloading',217:'Extended',250:'Legs down',251:'Mains moving',264:'Nose down',265:'All moving',289:'Retracting',313:'Closing',314:'Mains up',315:'Nose moving',316:'All up',337:'Gear stowed',373:'Climbing turn',397:'Banked',403:'North crossing',421:'Descending turn',469:'Return',490:'Still stowed',491:'Nose moving',492:'Mains up',493:'All moving',517:'Extending',541:'Lowering',542:'Nose down',555:'Mains moving',556:'Legs down',565:'Doors settling',577:'Rollout',589:'Brakes rising',601:'Brakes raised',625:'Brake return',657:'Stopped',673:'Parked'}
+const views={
+ panel:['Panel','Main panel · 63°','Read across the three faces. The grip sits just below the centre indications.'],
+ close:['Close','Closer look · 51°','Check the horizon, heading scale, vertical speed and three individual gear labels.'],
+ forward:['Seated','Forward view · 92°','The centre display is small here. The grip overlaps its lower margin. Aim down to read the panel.'],
+ leftEye:['Lean left','Left offset · 64°','The head position moves left, the gaze turns slightly back towards the panel.'],
+ rightEye:['Lean right','Right offset · 64°','Check the bezel edges and the far display at a small head displacement.'],
+ high:['Raised eye','Raised eye · 66°','The eye rises 0.048 model units. Head position and field of view are estimates.'],
+ wide:['Rollout','Looking down · 78°','The runway is a fixed sightline chart. Its perspective does not respond to the test data.'],
+ console:['Lower panel','Grip and consoles · 86°','The flanking consoles and upper windows remain provisional. The upper key unit stays dark.'],
+ hingeL:['Glass L','Left shoulder','A reflection partially masks the displays. Check that the light and seat read through the canopy.'],
+ hingeR:['Glass R','Right shoulder','The moving rim is closed. Reflections and the angle of the glass limit legibility from outside.']
+}
+const btn=(p,txt,fn)=>{let b=document.createElement('button');b.textContent=txt;b.onclick=fn;p.append(b);return b}
+function on(b,x){b.setAttribute('aria-pressed',String(!!x))}
+const nearest=(f,list)=>list.reduce((best,n)=>Math.abs(n-f)<Math.abs(best-f)?n:best,list[0])
+const shot=f=>STOPS.findLast(n=>n<=f)||1
+const at=f=>stages[Object.keys(stages).map(Number).findLast(a=>a<=f)]
+const fmt=n=>Math.round(n).toLocaleString('en-US')
+let mode='still',lens='panel',now=373,chosen=373,low=false
+function data(f){
+ const t=shot(f),d=TejasSamples.frame(t)
+ $('frame').textContent=(mode==='compare'?'13　/　':'')+'FRAME '+String(f).padStart(3,'0')+(f===t?'':'　·　SAMPLE '+t)
+ $('condition').textContent=at(f)
+ $('role').textContent=mode==='compare'?'The readout below follows 13. The 12 side uses its older fixed test.':'Left shows attitude, airspeed and altitude. Centre shows heading and gear. Right shows climb or descent, power and fuel.'
+ const vals=[['Airspeed',fmt(d.iasKt),'kt'],['Altitude',fmt(d.altFt),'ft'],['Pitch',fmt(d.pitchDeg)+'°',''],['Bank',fmt(d.bankDeg)+'°',''],['Heading',String(Math.round(d.headingDeg)%360).padStart(3,'0')+'°',''],['Vertical speed',fmt(d.verticalSpeedFpm),'ft/min'],['RPM',fmt(d.rpmPct),'%'],['Fuel',fmt(d.fuelKg),'kg']]
+ $('figures').innerHTML=vals.map(([k,n,u])=>'<div><span>'+k+'</span><b>'+n+' <span>'+u+'</span></b></div>').join('')
+ $('legs').innerHTML=['left','nose','right'].map(k=>'<div><small>'+k.toUpperCase()+'</small><b style="color:var(--'+(d.gear[k]==='transit'?'gold':'mint')+')">'+d.gear[k].toUpperCase()+'</b></div>').join('')
+ $('info').textContent='Pose cues only. The small upper faces and key unit are unlit in this revision.'
+}
+function go(name,f=373){
+ let dest='#'+name+'/'+f
+ if(location.hash===dest)route();else location.hash=dest
+}
+function frames(k){
+ let set={...CARDS[k+'Preview'],...CARDS[k]}
+ if(k==='panel'||k==='forward'||k==='close')return set
+ return CARDS[k]||{}
+}
+for(let [k,label] of Object.entries(views)){
+ const b=btn($('views'),label[0],()=>go(k,nearest(now,Object.keys(frames(k)).map(Number))))
+ b.dataset.k=k
+}
+const shade=btn($('views'),'Subdued',()=>{low=!low;$('markers').replaceChildren();paint()})
+function paint(){
+ const candidates=frames(lens),exact=Object.keys(candidates).map(Number)
+ now=nearest(now,exact)
+ const alt=CARDS[lens+'Low']?.[now]
+ shade.disabled=!alt
+ on(shade,low&&alt)
+ for(let b of $('views').children)if(b.dataset.k)on(b,b.dataset.k===lens)
+ for(let f of exact){
+  let b=btn($('markers'),f+' · '+at(f),()=>go(lens,f));on(b,f===now);b.dataset.f=f
+ }
+ const night=low&&alt
+ $('headline').textContent=views[lens][1]+(night?' · subdued light':'')
+ $('context').textContent=views[lens][2]+(night?' The fill and backdrop are dimmer. Display output is unchanged.':'')
+ $('expand').href=$('photo').src=night?alt:candidates[now]
+ $('photo').alt=views[lens][1]+', frame '+now
+ data(now)
+}
+function wipe(q){$('divider').value=$('rub').value=q;$('cut').style.left=q+'%';$('over').style.clipPath='inset(0 0 0 '+q+'%)'}
+for(let id of ['divider','rub'])$(id).oninput=e=>wipe(e.target.value)
+function compare(){
+ $('photo').src=CARDS.previous[373];$('photo').alt='12 · fixed display artwork'
+ $('expand').href=$('over').src=CARDS.panel[373]
+ $('headline').textContent='12　←　Same eye, frame and light　→　13'
+ $('context').textContent='Drag the divider across the displays. Geometry and camera stayed in place. The older fixed card depicts a different test condition.'
+ now=373;wipe(50);data(now)
+}
+function actual(){return Math.min(673,1+Math.floor(v.currentTime*24+.0001))}
+function update(){
+ now=actual();$('time').value=now;$('live').textContent='F '+String(now).padStart(3,'0')+' / 673'
+ data(now)
+ for(let b of $('markers').children)on(b,+b.dataset.f===now)
+}
+function url(){if(mode==='film')history.replaceState(null,'','#film/'+now)}
+function seek(n){
+ chosen=Math.max(1,Math.min(673,n));v.pause()
+ if(v.readyState>=1){v.currentTime=(chosen-1+.2)/24;update();url()}
+}
+v.onloadedmetadata=()=>{v.playbackRate=+$('speed').value;seek(chosen)}
+v.onseeked=update
+v.onpause=()=>{if(mode==='film'&&v.readyState>=2&&!v.seeking){update();url()}}
+function tick(){if(mode==='film'&&!v.paused){if(actual()!==now)update();requestAnimationFrame(tick)}}
+v.onplay=tick
+$('back').onclick=()=>seek(now-1);$('next').onclick=()=>seek(now+1)
+$('time').oninput=e=>seek(+e.target.value)
+$('speed').onchange=e=>v.playbackRate=+e.target.value
+function film(){
+ $('headline').textContent='Test sequence · 24 fps'
+ $('expand').href='views/screens.mp4'
+ $('context').textContent='235 Blender renders, each held until the next display sample. A typical hold is three frames. Every gear state change has its own sample. The full clip runs about 28 seconds.'
+ for(let f of [1,145,217,251,289,316,373,403,421,491,517,542,556,589,657]){
+  let b=btn($('markers'),f+' · '+at(f),()=>seek(f));b.dataset.f=f
+ }
+ chosen=now
+ if(!v.getAttribute('src')){v.preload='auto';v.src='views/screens.mp4';v.load()}else seek(now)
+}
+function gear(){
+ const list=Object.keys(CARDS.track).map(Number)
+ now=nearest(now,list)
+ const d=TejasSamples.frame(now)
+ $('pair').replaceChildren();$('matrix').replaceChildren()
+ for(const [tag,title] of [['track','Indications'],['downR','Matching underside']]){
+  let file=CARDS[tag][now],fig=document.createElement('figure')
+  fig.innerHTML='<figcaption>'+title+'<a href="'+file+'" target="_blank" rel="noopener">Full size ↗</a></figcaption><a href="'+file+'" target="_blank" rel="noopener"><img src="'+file+'" alt="'+title+' at '+now+'"></a>'
+  $('pair').append(fig)
+ }
+ $('summary').textContent='Frame '+now+' · '+stages[now]
+ $('cardline').textContent=['left','nose','right'].map(k=>k.toUpperCase()+'　'+d.gear[k].toUpperCase()).join('　　 ')
+ $('explain').textContent=now<400?'Retraction. The main legs start first. The nose pair goes forward, with the main wheels moving aft and inward. At 314 the mains have reached their raised pose. The nose reaches it at 316.':'Extension. The nose leaves the upper pose at 491, followed by the mains at 493. At 542 the nose is down. The mains reach the lower pose at 556.'
+ for(const f of list){
+   let b=btn($('matrix'),String(f),()=>go('gear',f)),note=document.createElement('small')
+   b.dataset.f=f;note.textContent=stages[f];b.append(note);on(b,f===now)
+ }
+}
+for(let b of $('tabs').children)b.onclick=()=>{
+ const t=b.dataset.mode
+ if(t==='still')go(lens,nearest(now,Object.keys(frames(lens)).map(Number)))
+ else if(t==='film')go(t,mode==='gear'?now:1)
+ else if(t==='gear')go(t,mode==='film'?nearest(now,Object.keys(CARDS.track).map(Number)):289)
+ else go(t,373)
+}
+function route(){
+ const [k,f]=location.hash.slice(1).split('/')
+ mode=['gear','film','compare'].includes(k)?k:'still'
+ if(mode!=='film')v.pause()
+ now=Number.isInteger(+f)&&+f>=1&&+f<=673?+f:373
+ $('normal').hidden=mode==='gear';$('gear').hidden=mode!=='gear'
+ $('views').hidden=mode!=='still'
+ for(let b of $('tabs').children)on(b,b.dataset.mode===mode)
+ for(let id of ['over','cut','rub','wipe'])$(id).hidden=mode!=='compare'
+ $('movieControls').hidden=v.hidden=mode!=='film'
+ $('photo').hidden=mode==='film'
+ $('markers').replaceChildren()
+ if(mode==='still'){lens=Object.hasOwn(views,k)?k:'panel';paint()}
+ else if(mode==='gear')gear()
+ else if(mode==='compare')compare()
+ else film()
+}
+window.onhashchange=route
+route()
+</script></html>

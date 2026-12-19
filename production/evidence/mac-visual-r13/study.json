@@ -1,0 +1,139 @@
+{
+  "revision": "mac-visual-r13",
+  "file": "Tejas-Mk1-visual-r13.blend",
+  "sha256": "7aa0104164e7b027529986fa230148b737456cbc06e46c4464383dca00810735",
+  "direct_parent": "production/evidence/mac-visual-r12/Tejas-Mk1-visual-r12.blend",
+  "direct_parent_sha256": "ea18cd5216c0223290aadcfdec86e518d6ca5792ff090bfdc14dcaae5aac88fb",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Three packed synthetic display sequences on the original surfaces. No drivers, live inputs or cockpit geometry edits.",
+  "changes": {
+    "manifest": "8c167d575f153d002436eb5df034c2ded6742b1b789ad971cdea7f7c505c122b",
+    "displays": {
+      "left": {
+        "action": "AN_TJ_Study02_left",
+        "channel": "nodes[\"Study 02 • Offset\"].inputs[1].default_value",
+        "image": "TEST FLIGHT • left",
+        "original": "TEST DATA · left",
+        "keys": 181,
+        "resolution": [
+          4032,
+          3744
+        ],
+        "tiles": 175,
+        "screen_pixels": 272
+      },
+      "centre": {
+        "action": "AN_TJ_Study02_centre",
+        "channel": "nodes[\"Study 02 • Offset\"].inputs[1].default_value",
+        "image": "TEST FLIGHT • centre",
+        "original": "TEST DATA · centre",
+        "keys": 41,
+        "resolution": [
+          2800,
+          2400
+        ],
+        "tiles": 41,
+        "screen_pixels": 384
+      },
+      "right": {
+        "action": "AN_TJ_Study02_right",
+        "channel": "nodes[\"Study 02 • Offset\"].inputs[1].default_value",
+        "image": "TEST FLIGHT • right",
+        "original": "TEST DATA · right",
+        "keys": 165,
+        "resolution": [
+          4056,
+          4056
+        ],
+        "tiles": 165,
+        "screen_pixels": 296
+      }
+    },
+    "method": "Sampled test cards, with discrete leg boundary frames and constant offsets."
+  },
+  "delta": {
+    "timeline": {
+      "new": [],
+      "changed": []
+    },
+    "objects": {
+      "new": [],
+      "changed": []
+    },
+    "shapes": {
+      "new": [],
+      "changed": []
+    },
+    "curves": {
+      "new": [],
+      "changed": []
+    },
+    "uvs": {
+      "new": [],
+      "changed": []
+    },
+    "slots": {
+      "new": [],
+      "changed": []
+    },
+    "eyes": {
+      "new": [],
+      "changed": []
+    },
+    "lighting": {
+      "new": [],
+      "changed": []
+    },
+    "actions": {
+      "new": [
+        "AN_TJ_Study02_centre",
+        "AN_TJ_Study02_left",
+        "AN_TJ_Study02_right"
+      ],
+      "changed": []
+    },
+    "packed": {
+      "new": [
+        "TEST FLIGHT • centre",
+        "TEST FLIGHT • left",
+        "TEST FLIGHT • right"
+      ],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/study.py": "b0192adb84cf88bd9e92ccaac0c11fa5c5e1acf6b2ceb7dbebcacc53cd846f9a",
+    "production/flight/visual/r13/pass_art.py": "ec0fa80ccd1074e01e9eccfd7d05ee8a2a46fb4a1237a1eebc5a4903aa02b675"
+  },
+  "before": {
+    "timeline": "80f08d52f48444d0b0928eb810c8872ab3d64cb02fb11c074ed15a025cfac141",
+    "objects": "dbdc517bddd971b3f955ed274b0af00a9a30f22df0144b29db254a12ba5e394a",
+    "shapes": "7cd48ed6582c29aed59690bdd8ee1426a33976e5366392ee8262243878716997",
+    "curves": "b2e017bf829e2b5ca30bf9c3cbfd1daa6adc483b6051a421873f41cfe4736285",
+    "uvs": "a56e15affbac881df1c8aeff3159a2db3c3882ba7e20cb51eb98e6cb33267f8d",
+    "slots": "5df86626e23ca7c80c43a5771cfc1a14af58dc51c499536baf728a1ab5a5cd7a",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "5e4add8373b214e4e4f1762df0172b5b6b355fd138e3b72e218669e070034aa2",
+    "packed": "8dc59c59e2e45a264ffcaa4051ca1f670d498d656e603eb17df133d821803a53"
+  },
+  "after": {
+    "timeline": "80f08d52f48444d0b0928eb810c8872ab3d64cb02fb11c074ed15a025cfac141",
+    "objects": "dbdc517bddd971b3f955ed274b0af00a9a30f22df0144b29db254a12ba5e394a",
+    "shapes": "7cd48ed6582c29aed59690bdd8ee1426a33976e5366392ee8262243878716997",
+    "curves": "b2e017bf829e2b5ca30bf9c3cbfd1daa6adc483b6051a421873f41cfe4736285",
+    "uvs": "a56e15affbac881df1c8aeff3159a2db3c3882ba7e20cb51eb98e6cb33267f8d",
+    "slots": "5df86626e23ca7c80c43a5771cfc1a14af58dc51c499536baf728a1ab5a5cd7a",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "de2a6a562f9e5a5b5305b248071292052129b31971cefc24a0f1ef3702e71f7f",
+    "packed": "3d8d599bc19026b13f0b7daaf634958a470877a01887e4c012774da7278465cf"
+  },
+  "new_data_maps": {
+    "TEST FLIGHT • centre": "0137054d359152113c47b507199914bbaa40b58e145b7c53837c09d70bd05704",
+    "TEST FLIGHT • left": "f1ab4ef6cf5f072be4e90f15b7119b5f57095bba79999281b23300bce5ba4027",
+    "TEST FLIGHT • right": "c9b1691915c0d89b0fab455e6d0e431c8dfcb52e0752f4d7703603f346623640"
+  }
+}

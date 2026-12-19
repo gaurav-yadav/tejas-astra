@@ -6,6 +6,8 @@
 
 **P5-r04 is the accepted exterior.** On 17 December 2026 the user selected this single-seat aircraft as the one working build. It wears the fictional Indian Air Force identity **LA-5097**. It opens parked with the canopy closed, the seat empty and the optional tanks hidden. The exterior includes a cockpit visible through the glass.
 
+**[Mac visual 13](production/evidence/mac-visual-r13/Tejas-Mk1-visual-r13.blend)** · [Inspect the seated panel](production/evidence/mac-visual-r13/review.html#panel/373) · [Play the displays](production/evidence/mac-visual-r13/review.html#film/1) · [Match indications to gear](production/evidence/mac-visual-r13/review.html#gear/517) · [Findings](production/evidence/mac-visual-r13/review.md). This copy inherits the canopy and air brakes. All three Blender displays use packed, synthetic readings. Windows tests remain open.
+
 **[Mac visual 12](production/evidence/mac-visual-r12/Tejas-Mk1-visual-r12.blend)** · [Compare the canopy](production/evidence/mac-visual-r12/review.html#A73) · [Play the right-side view](production/evidence/mac-visual-r12/review.html#motion/hingeR/25) · [Read the findings](production/evidence/mac-visual-r12/review.md). The inner rim is thicker and the raised pose sits lower. Frontal views still show excess height.
 
 **[Mac visual 11](production/evidence/mac-visual-r11/Tejas-Mk1-visual-r11.blend)** · [Play the air brakes](production/evidence/mac-visual-r11/review.html) · [Try the offline cockpit](production/flight/cockpit/instruments/index.html#close/climb) · [Read the handoff](production/flight/MAC_MOTION.md). The two brake curves are in Blender. The changing test readings are in the separate browser study. Open the HTML files in a local checkout.
