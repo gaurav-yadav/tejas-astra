@@ -1,0 +1,613 @@
+{
+  "revision": "mac-visual-r06",
+  "file": "Tejas-Mk1-visual-r06.blend",
+  "sha256": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+  "direct_parent": "production/evidence/mac-visual-r05/Tejas-Mk1-visual-r05.blend",
+  "direct_parent_sha256": "47ef95be50ddaf5267802f4a1eaeabfdb9bd568a77ad72f982683bd87e3346ff",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Restrained rear staining, metal reflectance, tyre and hand-contact finish, short hatch outlines and softer marks on both aft panels. Test reflections over existing static display cards. Visual estimates only.",
+  "changes": {
+    "gear": {
+      "amount": 1.0,
+      "changed": {
+        "M_TJ_Tyre": {
+          "objects": [
+            "SM_TJ_Front_LTyre",
+            "SM_TJ_Front_RTyre",
+            "SM_TJ_Main_LTyre",
+            "SM_TJ_Main_RTyre"
+          ],
+          "slot": 0,
+          "area": "shoulder",
+          "pigment_mix": 0.20000000298023224,
+          "roughness_delta": 0.02500000037252903,
+          "tint_linear": [
+            0.0430000014603138,
+            0.041999999433755875,
+            0.04100000113248825,
+            1.0
+          ],
+          "action": "added editable nodes"
+        },
+        "M_TJ_ContactBand": {
+          "objects": [
+            "SM_TJ_Front_LTyre",
+            "SM_TJ_Front_RTyre",
+            "SM_TJ_Main_LTyre",
+            "SM_TJ_Main_RTyre"
+          ],
+          "slot": 1,
+          "area": "contact",
+          "pigment_mix": 0.23999999463558197,
+          "roughness_delta": -0.02500000037252903,
+          "tint_linear": [
+            0.050999999046325684,
+            0.04899999871850014,
+            0.04600000008940697,
+            1.0
+          ],
+          "action": "added editable nodes"
+        },
+        "M_TJ_V06_InnerCapWear": {
+          "objects": [
+            "SM_TJ_MainInnerCap_L",
+            "SM_TJ_MainInnerCap_R"
+          ],
+          "slot": 0,
+          "area": "recess",
+          "pigment_mix": 0.10000000149011612,
+          "roughness_delta": 0.029999999329447746,
+          "tint_linear": [
+            0.11500000208616257,
+            0.11100000143051147,
+            0.10499999672174454,
+            1.0
+          ],
+          "copied_from": "M_TJ_HubShade",
+          "action": "added editable nodes"
+        },
+        "M_TJ_V03_NoseInset": {
+          "objects": [
+            "SM_TJ_FrontInset_L",
+            "SM_TJ_FrontInset_R",
+            "SM_TJ_HubInset1_0_L",
+            "SM_TJ_HubInset1_0_R",
+            "SM_TJ_HubInset1_1_L",
+            "SM_TJ_HubInset1_1_R",
+            "SM_TJ_HubInset1_2_L",
+            "SM_TJ_HubInset1_2_R",
+            "SM_TJ_HubInset1_3_L",
+            "SM_TJ_HubInset1_3_R",
+            "SM_TJ_HubInset1_4_L",
+            "SM_TJ_HubInset1_4_R",
+            "SM_TJ_HubInset1_5_L",
+            "SM_TJ_HubInset1_5_R",
+            "SM_TJ_HubInset1_6_L",
+            "SM_TJ_HubInset1_6_R",
+            "SM_TJ_HubInset1_7_L",
+            "SM_TJ_HubInset1_7_R"
+          ],
+          "slot": 0,
+          "area": "recess",
+          "pigment_mix": 0.10000000149011612,
+          "roughness_delta": 0.029999999329447746,
+          "tint_linear": [
+            0.0860000029206276,
+            0.08399999886751175,
+            0.08100000023841858,
+            1.0
+          ],
+          "action": "added editable nodes"
+        }
+      },
+      "held": {},
+      "unchanged": {}
+    },
+    "alloy": {
+      "checkpoint": "mac-visual-r06",
+      "parent": "47ef95be50ddaf5267802f4a1eaeabfdb9bd568a77ad72f982683bd87e3346ff",
+      "amount": 1.0,
+      "changes": {
+        "M_TJ_TitaniumA": {
+          "Color/Color": [
+            0.318547,
+            0.327778,
+            0.318547,
+            1.0
+          ],
+          "Map Range/To Min": 0.425,
+          "Map Range/To Max": 0.595,
+          "viewport_color": [
+            0.318547,
+            0.327778,
+            0.318547,
+            1.0
+          ],
+          "viewport_roughness": 0.51,
+          "tip_alpha_scale": 0.58,
+          "fade_u": [
+            0.145,
+            0.19
+          ]
+        },
+        "M_TJ_TitaniumB": {
+          "Color/Color": [
+            0.250158,
+            0.262251,
+            0.270498,
+            1.0
+          ],
+          "Map Range/To Min": 0.435,
+          "Map Range/To Max": 0.605,
+          "viewport_color": [
+            0.250158,
+            0.262251,
+            0.270498,
+            1.0
+          ],
+          "viewport_roughness": 0.52,
+          "tip_alpha_scale": 0.58,
+          "fade_u": [
+            0.145,
+            0.19
+          ]
+        },
+        "M_TJ_TitaniumC": {
+          "Color/Color": [
+            0.309469,
+            0.323143,
+            0.327778,
+            1.0
+          ],
+          "Map Range/To Min": 0.405,
+          "Map Range/To Max": 0.575,
+          "viewport_color": [
+            0.309469,
+            0.323143,
+            0.327778,
+            1.0
+          ],
+          "viewport_roughness": 0.49,
+          "tip_alpha_scale": 0.58,
+          "fade_u": [
+            0.145,
+            0.19
+          ]
+        },
+        "M_TJ_TitaniumD": {
+          "Color/Color": [
+            0.274677,
+            0.283149,
+            0.283149,
+            1.0
+          ],
+          "Map Range/To Min": 0.435,
+          "Map Range/To Max": 0.615,
+          "viewport_color": [
+            0.274677,
+            0.283149,
+            0.283149,
+            1.0
+          ],
+          "viewport_roughness": 0.525,
+          "tip_alpha_scale": 0.58,
+          "fade_u": [
+            0.145,
+            0.19
+          ]
+        },
+        "M_TJ_InnerPetal": {
+          "Principled BSDF/Metallic": 0.24,
+          "Color/Color": [
+            0.508881,
+            0.434154,
+            0.346704,
+            1.0
+          ],
+          "viewport_color": [
+            0.508881,
+            0.434154,
+            0.346704,
+            1.0
+          ],
+          "viewport_metallic": 0.24
+        },
+        "M_TJ_InnerPetalLight": {
+          "Principled BSDF/Metallic": 0.27,
+          "Color/Color": [
+            0.590619,
+            0.508881,
+            0.412543,
+            1.0
+          ],
+          "viewport_color": [
+            0.590619,
+            0.508881,
+            0.412543,
+            1.0
+          ],
+          "viewport_metallic": 0.27
+        },
+        "M_TJ_RimFoil": {
+          "Principled BSDF/Metallic": 0.29,
+          "Principled BSDF/Base Color": [
+            0.514918,
+            0.434154,
+            0.327778,
+            1.0
+          ],
+          "viewport_color": [
+            0.514918,
+            0.434154,
+            0.327778,
+            1.0
+          ]
+        },
+        "M_TJ_RimLining": {
+          "Principled BSDF/Metallic": 0.24,
+          "Principled BSDF/Base Color": [
+            0.401978,
+            0.337164,
+            0.258183,
+            1.0
+          ],
+          "viewport_color": [
+            0.401978,
+            0.337164,
+            0.258183,
+            1.0
+          ],
+          "viewport_metallic": 0.24
+        },
+        "M_TJ_RimIvory": {
+          "Principled BSDF/Metallic": 0.25,
+          "Principled BSDF/Base Color": [
+            0.584078,
+            0.508881,
+            0.412543,
+            1.0
+          ],
+          "viewport_color": [
+            0.584078,
+            0.508881,
+            0.412543,
+            1.0
+          ],
+          "viewport_metallic": 0.25
+        }
+      },
+      "held": {
+        "M_TJ_LipJoint": "Dark joint and inherited trim",
+        "M_TJ_RimNotch": "Dark physical edge returns",
+        "M_TJ_RimCool": "Cool edge return contrast",
+        "M_TJ_RimRelief": "Dark folds between lining faces",
+        "M_TJ_ShoulderBand": "Dark narrow collar",
+        "M_TJ_V03_RearBand": "Narrow brighter collar edge",
+        "M_TJ_EndShadow": "Deep dark centre",
+        "M_TJ_Break": "Shared seam material",
+        "M_TJ_Line": "Shared line material"
+      }
+    },
+    "handling": {
+      "M_TJ_V02_Handhold": {
+        "part_attributes": {
+          "In_CentreGrip": {
+            "vertices": 336,
+            "active": 246,
+            "peak": 0.9995531439781189,
+            "sha256": "a074c61c06821e2c56276e3e29b157dc352e71996966a51851c3c3e9338e3295"
+          },
+          "In_ThumbRest": {
+            "vertices": 644,
+            "active": 125,
+            "peak": 1.0,
+            "sha256": "dcb849d5e7c077434e10bac644d813f6d7a0cadc2a63762a96143ca2aa07dbdf"
+          }
+        },
+        "pigment": 0.122,
+        "roughness": -0.184,
+        "colour_linear": [
+          0.056,
+          0.062,
+          0.064,
+          1.0
+        ]
+      },
+      "M_TJ_V03_ThrottleRubber": {
+        "part_attributes": {
+          "In_PowerGrip": {
+            "vertices": 204,
+            "active": 8,
+            "peak": 0.9996558427810669,
+            "sha256": "71ba922d63b4121b85b67fb799f84c3e8a8a1ea5ce28a4c7537e2386bdca8cd1"
+          }
+        },
+        "pigment": 0.096,
+        "roughness": -0.124,
+        "colour_linear": [
+          0.056,
+          0.06,
+          0.062,
+          1.0
+        ]
+      },
+      "M_TJ_V01_SillRubber": {
+        "part_attributes": {
+          "In_SillLiner_L": {
+            "vertices": 133,
+            "active": 48,
+            "peak": 0.994758665561676,
+            "sha256": "1ab7197d324bef5edc474baa6a6c458859288fa970cb974bacd9d442caadc52d"
+          },
+          "In_SillLiner_R": {
+            "vertices": 154,
+            "active": 69,
+            "peak": 0.9994884729385376,
+            "sha256": "e36f82072584ba1d30f479e0034450e3babb972496c12946277647ebdf384396"
+          }
+        },
+        "pigment": 0.137,
+        "roughness": -0.137,
+        "colour_linear": [
+          0.061,
+          0.057,
+          0.054,
+          1.0
+        ]
+      },
+      "M_TJ_V06_SillPaint": {
+        "part_attributes": {
+          "Sill_L": {
+            "vertices": 1240,
+            "active": 77,
+            "peak": 0.9752199649810791,
+            "sha256": "81750b3809713e3d431a186af10e86be37397a1ffe9195eb689bc4577e226b72"
+          },
+          "Sill_R": {
+            "vertices": 1240,
+            "active": 82,
+            "peak": 0.9798566699028015,
+            "sha256": "633134208754d0c56eebc7e26d0791b072f25463f860aa11396283c01d21af82"
+          }
+        },
+        "pigment": 0.138,
+        "roughness": -0.07,
+        "colour_linear": [
+          0.248,
+          0.245,
+          0.232,
+          1.0
+        ]
+      }
+    },
+    "glass": {
+      "left": {
+        "image": "TEST DATA · left",
+        "glass": 0.145,
+        "test_emission": 2.049999952316284
+      },
+      "right": {
+        "image": "TEST DATA · right",
+        "glass": 0.145,
+        "test_emission": 2.049999952316284
+      },
+      "centre": {
+        "image": "TEST DATA · centre",
+        "glass": 0.145,
+        "test_emission": 2.049999952316284
+      }
+    },
+    "patina": {
+      "plate": "TJ • V06 Aft skin",
+      "shape": [
+        3072,
+        1024
+      ],
+      "tint_limit": 0.387,
+      "roughness_limit": 0.038,
+      "sha256": "1dd8ff0ca09f6765c9d351c5b5b05eb32c5d74eb0103e2d5811474d7224209db",
+      "projection": "UV_Fuselage"
+    },
+    "outlines": {
+      "SM_TJ_AftSeam0_L": {
+        "centreline": [
+          -4.119,
+          2.249,
+          2.381
+        ],
+        "intent": "Three-sided return at the adjacent seam. Estimate from M and V09."
+      },
+      "SM_TJ_AftSeam1_L": {
+        "centreline": [
+          -4.178,
+          2.398,
+          2.478
+        ],
+        "intent": "Three-sided return at the adjacent seam. Estimate from M and V09."
+      },
+      "SM_TJ_RearMark00_L": {
+        "centre": [
+          -4.649999985328088,
+          2.2070001363754272
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      },
+      "SM_TJ_RearMark01_L": {
+        "centre": [
+          -4.649999985328088,
+          2.3159998655319214
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      },
+      "SM_TJ_RearMark02_L": {
+        "centre": [
+          -4.649999985328088,
+          2.4220000505447388
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      },
+      "SM_TJ_RearMark10_L": {
+        "centre": [
+          -4.788999997652494,
+          2.2070001363754272
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      },
+      "SM_TJ_RearMark11_L": {
+        "centre": [
+          -4.788999997652494,
+          2.3159998655319214
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      },
+      "SM_TJ_RearMark12_L": {
+        "centre": [
+          -4.788999997652494,
+          2.4220000505447388
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      },
+      "SM_TJ_AftSeam0_R": {
+        "centreline": [
+          -4.119,
+          2.249,
+          2.381
+        ],
+        "intent": "Three-sided return at the adjacent seam. Estimate from M and V09."
+      },
+      "SM_TJ_AftSeam1_R": {
+        "centreline": [
+          -4.178,
+          2.398,
+          2.478
+        ],
+        "intent": "Three-sided return at the adjacent seam. Estimate from M and V09."
+      },
+      "SM_TJ_RearMark00_R": {
+        "centre": [
+          -4.649999985328088,
+          2.2070001363754272
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      },
+      "SM_TJ_RearMark01_R": {
+        "centre": [
+          -4.649999985328088,
+          2.3159998655319214
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      },
+      "SM_TJ_RearMark02_R": {
+        "centre": [
+          -4.649999985328088,
+          2.4220000505447388
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      },
+      "SM_TJ_RearMark10_R": {
+        "centre": [
+          -4.788999997652494,
+          2.2070001363754272
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      },
+      "SM_TJ_RearMark11_R": {
+        "centre": [
+          -4.788999997652494,
+          2.3159998655319214
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      },
+      "SM_TJ_RearMark12_R": {
+        "centre": [
+          -4.788999997652494,
+          2.4220000505447388
+        ],
+        "intent": "Softer ends of the existing three lower pairs. Top pair retained."
+      }
+    }
+  },
+  "delta": {
+    "objects": {
+      "new": [],
+      "changed": []
+    },
+    "shapes": {
+      "new": [],
+      "changed": [
+        "SM_TJ_AftSeam0_L",
+        "SM_TJ_AftSeam0_R",
+        "SM_TJ_AftSeam1_L",
+        "SM_TJ_AftSeam1_R",
+        "SM_TJ_RearMark00_L",
+        "SM_TJ_RearMark00_R",
+        "SM_TJ_RearMark01_L",
+        "SM_TJ_RearMark01_R",
+        "SM_TJ_RearMark02_L",
+        "SM_TJ_RearMark02_R",
+        "SM_TJ_RearMark10_L",
+        "SM_TJ_RearMark10_R",
+        "SM_TJ_RearMark11_L",
+        "SM_TJ_RearMark11_R",
+        "SM_TJ_RearMark12_L",
+        "SM_TJ_RearMark12_R"
+      ]
+    },
+    "uvs": {
+      "new": [],
+      "changed": []
+    },
+    "slots": {
+      "new": [],
+      "changed": [
+        "SM_TJ_MainInnerCap_L",
+        "SM_TJ_MainInnerCap_R",
+        "SM_TJ_Sill_L",
+        "SM_TJ_Sill_R"
+      ]
+    },
+    "packed": {
+      "new": [
+        "TJ • V06 Aft skin"
+      ],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/visual/finish_branch.py": "ea0ce19cf69031d1a2b33e9eff7c7e08b3580b9bc06a1fd2319a3a5e23a187ae",
+    "production/flight/visual/parts.py": "f7cd98159dcaffc588d74d542c1dc7e005abc570d0a9471d06240f100ead732e",
+    "production/flight/visual/r06/alloy.py": "e1c432001440e4c7605857d5959403e91e8b6a8381ccf73e890402a78694226a",
+    "production/flight/visual/r06/gear_wear.py": "ddf2b5235226c631350327d79f5b67126dd6b52cdf2ffd68284cf968d84c903e",
+    "production/flight/visual/r06/handling.py": "88358880e6e9dc21b315ce80c383c3b79d5c86962eab7d92a6c32fb1bba0a162",
+    "production/flight/visual/r06/pass_art.py": "e605ec806b1262fb0ceb530f8ce1ee7c855a319939448ca27af3f4166574e68c",
+    "production/flight/visual/r06/patina.py": "d8d35faf5df6ee047951186316e7837b4ce1f9791590b2d8cf13b6e56037afdd",
+    "production/flight/visual/r06/tab_outline.py": "e624bbdee3b1ce42763183fdc5096062530468b459747607620292536d76a700"
+  },
+  "before": {
+    "objects": "6e8fd10427a3834bc72499e6b8dd2fbfb9affc2f16658328187d5ab90d44c361",
+    "shapes": "1a5468b50ec53ca0095827ea60678fc9edd3634ccd2ff2ea8412c79c67529cc9",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "1de68c729c2cc7c94a19568db5f96783c8bd8f42ec704b4629f3376751a194ba",
+    "slots": "d9436b0dc2b3f48136b1de082628b6d936349c215c002e4b99e69bac406cfe3a",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "79bbfdfd903415e11eb9c31333abe917a92c70553bd6a8fd3c93b1da4da6bb63"
+  },
+  "after": {
+    "objects": "6e8fd10427a3834bc72499e6b8dd2fbfb9affc2f16658328187d5ab90d44c361",
+    "shapes": "acf8f17b527926b2f19794b83282f807271788fc6096e4053470da4f93d9dbc7",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "1de68c729c2cc7c94a19568db5f96783c8bd8f42ec704b4629f3376751a194ba",
+    "slots": "45bcf9d7289cf4e90e8191b4c9755f806cb40fc5460765dc03d637227adb3935",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "8dc59c59e2e45a264ffcaa4051ca1f670d498d656e603eb17df133d821803a53"
+  },
+  "new_data_maps": {
+    "TJ • V06 Aft skin": "1dd8ff0ca09f6765c9d351c5b5b05eb32c5d74eb0103e2d5811474d7224209db"
+  }
+}

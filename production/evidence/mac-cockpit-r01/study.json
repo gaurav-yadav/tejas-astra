@@ -1,0 +1,256 @@
+{
+  "revision": "mac-cockpit-r01",
+  "source": "Tejas-Mk1.blend",
+  "source_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "file": "Tejas-Mk1-cockpit-r01.blend",
+  "sha256": "3d84e7415f723ed51dcf47c36b3393abcf43bdb6160a81250b3bc57762cfbe7e",
+  "blender": "5.1.1",
+  "eye_root": [
+    2.913,
+    0,
+    2.681
+  ],
+  "horizontal_fov_degrees": 92,
+  "forward_pitch_degrees": -17,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "cameras": {
+    "forward": [
+      0,
+      -17,
+      92
+    ],
+    "level-eye": [
+      0,
+      0,
+      92
+    ],
+    "panel": [
+      0,
+      -30,
+      63
+    ],
+    "left": [
+      99,
+      -8,
+      92
+    ],
+    "right": [
+      -99,
+      -8,
+      92
+    ],
+    "console-L": [
+      44,
+      -54,
+      92
+    ],
+    "console-R": [
+      -44,
+      -54,
+      92
+    ],
+    "lap": [
+      0,
+      -55,
+      92
+    ],
+    "turn-L": [
+      144,
+      -11,
+      92
+    ],
+    "turn-R": [
+      -144,
+      -11,
+      92
+    ]
+  },
+  "exterior_cameras": {
+    "quarter": [
+      [
+        0.646,
+        -1,
+        0.286
+      ],
+      [
+        -0.066,
+        0,
+        1.867
+      ],
+      14.887,
+      2000,
+      1046
+    ],
+    "ext-L": [
+      [
+        0.243,
+        1,
+        0.28
+      ],
+      [
+        3.067,
+        -0.13,
+        2.527
+      ],
+      3.78,
+      1536,
+      884
+    ],
+    "ext-R": [
+      [
+        0.243,
+        -1,
+        0.28
+      ],
+      [
+        3.067,
+        -0.13,
+        2.527
+      ],
+      3.78,
+      1536,
+      884
+    ],
+    "high": [
+      [
+        -0.027,
+        0.474,
+        1
+      ],
+      [
+        2.97,
+        0.048,
+        2.414
+      ],
+      2.71,
+      1256,
+      934
+    ],
+    "deck": [
+      [
+        -0.95,
+        0.5,
+        0.925
+      ],
+      [
+        3.22,
+        0.005,
+        2.457
+      ],
+      1.84,
+      1480,
+      1032
+    ]
+  },
+  "interior": [
+    "SM_TJ_In_AftBank_L",
+    "SM_TJ_In_AftBank_R",
+    "SM_TJ_In_ArchFixings",
+    "SM_TJ_In_Carrier",
+    "SM_TJ_In_CentreGrip",
+    "SM_TJ_In_CombinerFoot",
+    "SM_TJ_In_ConsoleRail_L",
+    "SM_TJ_In_ConsoleRail_R",
+    "SM_TJ_In_Display_centre",
+    "SM_TJ_In_Display_left",
+    "SM_TJ_In_Display_right",
+    "SM_TJ_In_Fascia",
+    "SM_TJ_In_Footwell_L",
+    "SM_TJ_In_Footwell_R",
+    "SM_TJ_In_Frame_centre",
+    "SM_TJ_In_Frame_left",
+    "SM_TJ_In_Frame_right",
+    "SM_TJ_In_GripPlinth",
+    "SM_TJ_In_InnerRail_L",
+    "SM_TJ_In_InnerRail_R",
+    "SM_TJ_In_KeyMarks",
+    "SM_TJ_In_KeypadButtons",
+    "SM_TJ_In_KeypadHousing",
+    "SM_TJ_In_Keys_centre",
+    "SM_TJ_In_Keys_left",
+    "SM_TJ_In_Keys_right",
+    "SM_TJ_In_PowerGrip",
+    "SM_TJ_In_Projector",
+    "SM_TJ_In_RailInsert_L",
+    "SM_TJ_In_RailInsert_R",
+    "SM_TJ_In_Shade",
+    "SM_TJ_In_ShoulderKeys_L",
+    "SM_TJ_In_ShoulderKeys_R",
+    "SM_TJ_In_SidePanel_L",
+    "SM_TJ_In_SidePanel_R",
+    "SM_TJ_In_Sidebox_L",
+    "SM_TJ_In_Sidebox_R",
+    "SM_TJ_In_Standby_L",
+    "SM_TJ_In_Standby_R",
+    "SM_TJ_In_ThumbRest",
+    "SM_TJ_In_ToePad_L",
+    "SM_TJ_In_ToePad_R"
+  ],
+  "screens": {
+    "left": {
+      "sha256": "7e4c6ea4f2b6f940075b01995d039ec65bc4957b3306966fdb46c0bda7aaba6b",
+      "file": "level-left.png",
+      "image": "TEST DATA · left"
+    },
+    "right": {
+      "sha256": "b567f5f583cd4710342fa5392b9a88fd59e42c06de47cb4c686cff09c1ff27c2",
+      "file": "level-right.png",
+      "image": "TEST DATA · right"
+    },
+    "centre": {
+      "sha256": "f72c90367f5093c9440bd009f63fb7b3274eea65eb8f9ea3df578593bb9b7c07",
+      "file": "level-centre.png",
+      "image": "TEST DATA · centre"
+    }
+  },
+  "presets": {
+    "level": {
+      "label": "Level",
+      "iasKt": 245,
+      "verticalSpeedFpm": 0
+    },
+    "climb": {
+      "label": "Climb",
+      "iasKt": 286,
+      "verticalSpeedFpm": 1500
+    },
+    "descent": {
+      "label": "Descent",
+      "iasKt": 312,
+      "verticalSpeedFpm": -1000
+    },
+    "zero": {
+      "label": "Zero",
+      "iasKt": 0,
+      "verticalSpeedFpm": 0
+    },
+    "lost": {
+      "label": "Lost",
+      "iasKt": null,
+      "verticalSpeedFpm": null
+    },
+    "restored": {
+      "label": "Restored",
+      "iasKt": 268,
+      "verticalSpeedFpm": 500
+    }
+  },
+  "frame": 1,
+  "glass": "Same surfaces. Object-level material on screen and canopy. Back-face reflection mix 0.065.",
+  "review_only": [
+    "Backdrop · Distant sheds",
+    "Backdrop · Meadow",
+    "Backdrop · Ridge 0",
+    "Backdrop · Ridge 1",
+    "Backdrop · Ridge 2",
+    "Backdrop · Rooflines",
+    "Backdrop · Shoulders",
+    "Backdrop · Tarmac",
+    "Review · canopy bounce",
+    "Review · side bounce",
+    "Review • Eye"
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "revision": "mac-visual-r04",
+  "file": "Tejas-Mk1-visual-r04.blend",
+  "sha256": "1b186135099876708b4b5220feaf7a237e649972f5c8bc946ef664f00a061c82",
+  "direct_parent": "production/evidence/mac-visual-r03/Tejas-Mk1-visual-r03.blend",
+  "direct_parent_sha256": "eb49712046d852492e5457c4184c2d1ddf78f4d854dfcdc88741ea3a98b0c220",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Photo-based legends and display surrounds, directional upper-wing type, fin strips and warnings. Static art. The fictional LA-5097 and both 97s remain.",
+  "changes": {
+    "exterior": {
+      "colour": {
+        "Fin": {
+          "plate": "TJ • V04 • Fin",
+          "users": [
+            "M_TJ_FinPaint",
+            "M_TJ_Rudder"
+          ],
+          "sha256": "52df58a540d10ebe8aa5864ea4c9169ca35e21590b0196b85a1abe19bc98fe69"
+        },
+        "Fuselage": {
+          "plate": "TJ • V04 • Fuselage",
+          "users": [
+            "M_TJ_Airframe"
+          ],
+          "sha256": "ef108ee6ec1767ec1d14dad3fa3f892cca554c721043aff360fb0bccbd48334b"
+        },
+        "Cheeks": {
+          "plate": "TJ • V04 • Cheeks",
+          "users": [
+            "M_TJ_IntakeLip",
+            "M_TJ_Shoulders"
+          ],
+          "sha256": "fbc696b05ca21328ed584b9e46f97497e76aeb8cbc71d01f9bd200e7168c67a6"
+        },
+        "Wings": {
+          "plate": "TJ • V04 • Wings",
+          "users": [
+            "M_TJ_Delta",
+            "M_TJ_EdgePanels"
+          ],
+          "sha256": "6896ba17c1137cc85b5c6a2d4a75bd0495a65ce75af84e900dafff8f91a4faec"
+        }
+      },
+      "fin": {
+        "L": {
+          "old_gap": [
+            -0.0021444,
+            -5.32e-05
+          ],
+          "new_gap": [
+            0.0010679,
+            0.00168
+          ],
+          "space": "artist coordinates",
+          "material": "M_TJ_V04_FinLight_L"
+        },
+        "R": {
+          "old_gap": [
+            0.0044531,
+            0.0065098
+          ],
+          "new_gap": [
+            0.0016799,
+            0.0016801
+          ],
+          "space": "artist coordinates",
+          "material": "M_TJ_V04_FinLight_R"
+        }
+      },
+      "stencils": {
+        "SM_TJ_OuterEdge_L": {
+          "upper_faces": 9,
+          "centre": [
+            -4.674,
+            3.314
+          ],
+          "slope": 0.128
+        },
+        "SM_TJ_InnerEdge_L": {
+          "upper_faces": 12,
+          "centre": [
+            -4.882,
+            1.719
+          ],
+          "slope": 0.149
+        },
+        "SM_TJ_OuterEdge_R": {
+          "upper_faces": 9,
+          "centre": [
+            -4.674,
+            -3.314
+          ],
+          "slope": 0.128
+        },
+        "SM_TJ_InnerEdge_R": {
+          "upper_faces": 12,
+          "centre": [
+            -4.882,
+            -1.719
+          ],
+          "slope": 0.149
+        },
+        "material": "M_TJ_EdgePanels"
+      },
+      "warning": {
+        "faces": {
+          "L": 276,
+          "R": 276
+        },
+        "uv": "UV_V04_Intake",
+        "layer": "TJ • V04 • Intake"
+      }
+    },
+    "cockpit": {
+      "control_panel": {
+        "image": "TJ • V04 • Key-legends",
+        "faces": 38,
+        "materials": [
+          "M_TJ_V04_SeaKey",
+          "M_TJ_V04_GreyKey",
+          "M_TJ_V04_BrickKey",
+          "M_TJ_V04_CoolKey"
+        ],
+        "removed_digit_blocks": 49,
+        "retained_raised_marks": 15
+      },
+      "main_displays": {
+        "left": {
+          "side_buttons": 8,
+          "rectangular_buttons": 10,
+          "leader_faces": 4
+        },
+        "right": {
+          "side_buttons": 8,
+          "rectangular_buttons": 10,
+          "leader_faces": 4
+        },
+        "centre": {
+          "side_buttons": 8,
+          "rectangular_buttons": 10,
+          "leader_faces": 4
+        }
+      },
+      "forward_plates": {
+        "L": {
+          "faces": 2,
+          "material": "M_TJ_V04_Plate_L"
+        },
+        "R": {
+          "faces": 2,
+          "material": "M_TJ_V04_Plate_R"
+        }
+      }
+    },
+    "gear": "Matched 97 to LA-5097 on both lower covers. Existing digits, seven recesses and fasteners retained.",
+    "proof": {
+      "inputs": {
+        "paint.py": "593576e9eebce61c6b2864d200b18015dcbaa9f980450c1f078b0b581c1c44e4",
+        "press.py": "0385578f627a30cb00eb0034cd17c4092dd12cdb7737df331b62c26f06dcbb40",
+        "forebody.py": "2b0f5c4323ccf13d4d11b57f4356bbdd0784fcd1b735b4081da6ac544a2db6a0"
+      },
+      "plates": {
+        "Cheeks.png": "fbc696b05ca21328ed584b9e46f97497e76aeb8cbc71d01f9bd200e7168c67a6",
+        "Covers.png": "46f689d1804588dcfa7006ea717a070c2b700577de88c4d345525bc61ee0968f",
+        "Fin.png": "52df58a540d10ebe8aa5864ea4c9169ca35e21590b0196b85a1abe19bc98fe69",
+        "Fuselage.png": "ef108ee6ec1767ec1d14dad3fa3f892cca554c721043aff360fb0bccbd48334b",
+        "Intake.png": "92222efe85cffa90f42bf2062e70d8514c184802028a910679b581af6f642b2e",
+        "Key-legends.png": "70d950f45d62f45c3aea8134ec40e5ced200163c83eb90714b5b791578c22586",
+        "No-step.png": "c5cf693a10804758a5d9fe14a4211d05c424f9e6a3d294a3f568bb68d6e3d481",
+        "Wings.png": "6896ba17c1137cc85b5c6a2d4a75bd0495a65ce75af84e900dafff8f91a4faec"
+      }
+    }
+  },
+  "delta": {
+    "objects": {
+      "new": [],
+      "changed": []
+    },
+    "shapes": {
+      "new": [],
+      "changed": [
+        "SM_TJ_FinStrip_L",
+        "SM_TJ_FinStrip_R",
+        "SM_TJ_In_KeyCollars",
+        "SM_TJ_In_KeyMarks",
+        "SM_TJ_In_Keys_centre",
+        "SM_TJ_In_Keys_left",
+        "SM_TJ_In_Keys_right"
+      ]
+    },
+    "uvs": {
+      "new": [
+        "SM_TJ_Cheek_L / UV_V04_Intake",
+        "SM_TJ_Cheek_R / UV_V04_Intake",
+        "SM_TJ_In_Frame_centre / UV_V04_Surround",
+        "SM_TJ_In_Frame_left / UV_V04_Surround",
+        "SM_TJ_In_Frame_right / UV_V04_Surround",
+        "SM_TJ_In_KeypadButtons / UV_V04_Labels",
+        "SM_TJ_In_KeypadHousing / UV_V04_Labels",
+        "SM_TJ_In_Keys_centre / UV_V04_Surround",
+        "SM_TJ_In_Keys_left / UV_V04_Surround",
+        "SM_TJ_In_Keys_right / UV_V04_Surround",
+        "SM_TJ_In_SidePanel_L / UV_V04_Group",
+        "SM_TJ_In_SidePanel_R / UV_V04_Group",
+        "SM_TJ_InnerEdge_L / UV_V04_EdgeLabel",
+        "SM_TJ_InnerEdge_R / UV_V04_EdgeLabel",
+        "SM_TJ_OuterEdge_L / UV_V04_EdgeLabel",
+        "SM_TJ_OuterEdge_R / UV_V04_EdgeLabel"
+      ],
+      "changed": []
+    },
+    "slots": {
+      "new": [],
+      "changed": [
+        "SM_TJ_FinStrip_L",
+        "SM_TJ_FinStrip_R",
+        "SM_TJ_In_Frame_centre",
+        "SM_TJ_In_Frame_left",
+        "SM_TJ_In_Frame_right",
+        "SM_TJ_In_KeyMarks",
+        "SM_TJ_In_KeypadButtons",
+        "SM_TJ_In_KeypadHousing",
+        "SM_TJ_In_SidePanel_L",
+        "SM_TJ_In_SidePanel_R"
+      ]
+    },
+    "packed": {
+      "new": [
+        "TJ • V04 • Bezel details",
+        "TJ • V04 • Cheeks",
+        "TJ • V04 • Console lines",
+        "TJ • V04 • Fin",
+        "TJ • V04 • Fuselage",
+        "TJ • V04 • Intake",
+        "TJ • V04 • Key-legends",
+        "TJ • V04 • No-step",
+        "TJ • V04 • Wings"
+      ],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/visual/finish_branch.py": "ea0ce19cf69031d1a2b33e9eff7c7e08b3580b9bc06a1fd2319a3a5e23a187ae",
+    "production/flight/visual/parts.py": "f7cd98159dcaffc588d74d542c1dc7e005abc570d0a9471d06240f100ead732e",
+    "production/flight/visual/r04/controls.py": "705f5918f1ae3127581fe0e754a8bdb4b10a44c44c3360a5dfb12467a3b22d91",
+    "production/flight/visual/r04/exterior.py": "ecf4a8d1e34c1604d061388e972e04cd970076a1ddae5e57d06bfe55d5be2c81",
+    "production/flight/visual/r04/forebody.py": "2b0f5c4323ccf13d4d11b57f4356bbdd0784fcd1b735b4081da6ac544a2db6a0",
+    "production/flight/visual/r04/paint_layers.py": "ce8d62564b9da9b0696fd514b72e6994597fe3f19f73401ceaffdac45ce24c43",
+    "production/flight/visual/r04/pass_art.py": "d2010fed25bc55ca44ae9cd0fd0923544a915a551315a35cf6bfd70000713c42",
+    "production/flight/visual/r04/press.py": "0385578f627a30cb00eb0034cd17c4092dd12cdb7737df331b62c26f06dcbb40"
+  },
+  "before": {
+    "objects": "f6d85f420c071e7628c560ff11cdf47abefce5cd2416d4d6ea1e398cd052cf97",
+    "shapes": "d0d709254455febb081ddc75287cb2bea236bd24ddd4db057a8389c80342b558",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "083aeda893a6e199c5f9d0b6cb2e64206d47ab28c8bf89f1ccea981c94ae3053",
+    "slots": "73110fa4325d5fdfe73314bfbaebca2ceebc071b8b1691f0e67c49191b3da500",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "0dfe53f9c050fc90a89d1edbcabce53aca9451c22bed92ef61b05fb5979aeb05"
+  },
+  "after": {
+    "objects": "f6d85f420c071e7628c560ff11cdf47abefce5cd2416d4d6ea1e398cd052cf97",
+    "shapes": "6de2fa33527ab558350dd3eb7190c3bee9f0cc83368e16ce64476f2f0f08d832",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "21d4b98633c6b223c418422c573149d87b8adc2df0505b28c7d7ac51c3cd21a2",
+    "slots": "0ea401c2dda2a2e54b4091f0d0ce7098efb98c5240b1949e868b8cb1a385207c",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "1d83ac36ba9e6e8b4592996c581d98784e82da04d9939e9c6a76bf4090310c5e"
+  },
+  "new_data_maps": {
+    "TJ • V04 • Bezel details": "bee68a3295c9e1e70241a5410481acafe8d0a1601470ad1948e8a7a538fc753e",
+    "TJ • V04 • Cheeks": "fbc696b05ca21328ed584b9e46f97497e76aeb8cbc71d01f9bd200e7168c67a6",
+    "TJ • V04 • Console lines": "5e12d1ff0b94b22e68dae85e3483525b56115e840fe453ecfbb3f8613c3b6e8f",
+    "TJ • V04 • Fin": "52df58a540d10ebe8aa5864ea4c9169ca35e21590b0196b85a1abe19bc98fe69",
+    "TJ • V04 • Fuselage": "ef108ee6ec1767ec1d14dad3fa3f892cca554c721043aff360fb0bccbd48334b",
+    "TJ • V04 • Intake": "92222efe85cffa90f42bf2062e70d8514c184802028a910679b581af6f642b2e",
+    "TJ • V04 • Key-legends": "70d950f45d62f45c3aea8134ec40e5ced200163c83eb90714b5b791578c22586",
+    "TJ • V04 • No-step": "c5cf693a10804758a5d9fe14a4211d05c424f9e6a3d294a3f568bb68d6e3d481",
+    "TJ • V04 • Wings": "6896ba17c1137cc85b5c6a2d4a75bd0495a65ce75af84e900dafff8f91a4faec"
+  }
+}

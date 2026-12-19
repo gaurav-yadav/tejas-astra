@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tejas Mk1 · Cockpit photographs</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10181f;color:#edf3f4;font:16px/1.5 system-ui,-apple-system,sans-serif}main{max-width:1620px;margin:auto;padding:clamp(16px,3.2vw,50px)}h1,h2,p{margin:0}h1{font-size:clamp(28px,3.4vw,48px);letter-spacing:-.045em;line-height:1.1;margin:.24em 0 .45em}h2{font-size:24px;letter-spacing:-.03em;line-height:1.22;margin:0 0 .4em}header,.tools,nav,footer{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}a{color:#99e0d5;text-underline-offset:4px}.eyebrow,small{font:600 12px/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em;color:#99e0d5}nav{justify-content:start;margin:20px 0 16px;gap:6px}button{cursor:pointer;color:#e1ebef;background:#1e2c36;font:inherit;border:1px solid #354852;padding:.53em .9em;border-radius:5px}button[aria-pressed=true]{background:#a2e2d6;color:#0b1d24;border-color:#a2e2d6}button:hover{border-color:#e7fff9}button:focus-visible,a:focus-visible{outline:3px solid #ffd992;outline-offset:3px}.content{display:grid;gap:clamp(16px,2vw,34px);grid-template-columns:minmax(0,1fr) minmax(300px,28%);align-items:start}.table{display:grid;place-items:center;background:#0a1117;min-height:360px;border-radius:6px;overflow:hidden}.frame{width:100%;position:relative}.frame img,svg{width:100%;display:block}svg{position:absolute;inset:0;pointer-events:none}svg g{pointer-events:auto;cursor:pointer}svg g.active text{fill:#fff}svg g.active circle:nth-of-type(2){fill:#193447}svg g.dim{opacity:.4}.tools{padding:14px 0;font-size:14px}.caption,#intro,.description,footer{color:#afc0cc;font-size:14px}.caption{max-width:86ch}#intro{margin-bottom:14px}.item{display:block;text-align:left;border:0;border-radius:0;background:none;border-top:1px solid #32404b;width:100%;padding:9px 4px 9px 0}.item:hover,.item.selected{background:#1a2b36}.num{display:inline-block;font:600 13px monospace;width:2.3em;color:#93e0d0}.q{color:#f5c37b}.item b{font-size:15px;font-weight:620}.item small{float:right;margin-top:4px;font-size:10px}.description{display:block;margin-left:2.25em}.off{visibility:hidden}footer{margin-top:26px;border-top:1px solid #34444d;padding-top:16px}#fallback{padding:18px}[hidden]{display:none!important}@media(max-width:920px){.content{grid-template-columns:1fr}.table{min-height:0}nav,button{font-size:14px}}@media(max-width:560px){.description{margin-left:0}.eyebrow{font-size:11px}}
+</style>
+<main>
+<header><span class="eyebrow">Tejas Mk1 &nbsp; / &nbsp; Original sheet &nbsp; 01</span><a href="footage.html#variants">Chosen layout · 09</a><a href="LAYOUT.md">Layout brief</a></header>
+<h1>From the sill to the panel</h1>
+<p class="caption">Select a photograph, then a note to isolate a landmark. All percentages refer to the full image, measured from its upper left. Position and depth in the aircraft remain estimates.</p>
+<nav aria-label="Reference views" id="tabs"></nav>
+<div class="content"><section>
+<div class="table"><div class="frame"><img id="photo" alt=""><svg id="overlay" aria-hidden="true"></svg></div><p id="fallback" hidden>Local photograph missing. See the source and notes below.</p></div>
+<div class="tools"><button id="toggle">Hide labels</button> <a id="full" href="#">Full photograph ↗</a></div>
+<p class="caption" id="credit"></p></section>
+<aside><h2 id="title"></h2><p id="intro"></p><div id="points"></div></aside></div>
+<footer><div>Mint marks visible features. Amber marks a proposal or an obscured area.</div><a href="../../../References/Cockpit-18/README.md">Source register</a><a href="../../../Tejas-Mk1-photo-guide.html">Exterior photographs</a></footer></main>
+<script>
+const R='../../../References/',C=R+'Cockpit-18/',P='../../evidence/P5-r04/';
+const rows=[
+['01 · Panel','Looking forward',C+'Udayblr-2016.jpg','High, almost centred. Configuration unconfirmed. The camera looks down past the opening and the lower cockpit is cropped.',
+'<a href="https://commons.wikimedia.org/wiki/File:Tejas_Cockpit_image_1.jpg">Udayblr · 3 Jan 2016</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Original photo with a separate, switchable annotation layer.',[
+[48.5,25,32,16,'HUD assembly','Green reflections at centre. The upper edge is partly hidden.'],
+[36.2,39,28,32,'Upper left face','Smaller than the main display. Another small face sits at right.'],
+[35.8,58,24,52,'Left display','The bezel spans about 12% of the width. Proposed airspeed location.'],
+[60,59,72,52,'Right display','Close to the same height. Proposed vertical-speed location.'],
+[46,54,53,43,'Keypad','A narrow grid of keys next to a small, wide screen.'],
+[48,69,57,75,'Lower display','Recessed below the keypad. The stick overlaps its lower edge.'],
+[46,78,39,87,'Centre grip','Dark foreground silhouette. Full base obscured.'],
+[27,90,16,79,'Left console','Forward portion only. Throttle position remains an estimate.','Partial'],
+[67,87,77,78,'Right console','A separate sloping bank. Aft controls are out of view.','Partial']]],
+['02 · Front','The hood and glass',C+'panel-wide.jpg','Earlier comparison only. Here the small pairs are horizontal below the displays. The chosen layout in 09 has vertical stacks outside them. The aircraft and date of this picture are unconfirmed.',
+'<a href="https://www.lcatejas.com/assets/avionics.JPG">LCA Tejas site</a> · Same composition as the <a href="'+C+'glass-2016.jpg">smaller photograph</a> credited to tejas.gov.in by the <a href="https://indianexpress.com/article/india/india-news-india/hal-tejas-light-combat-aircraft-features-indian-air-force-2887091/">Indian Express</a>. One view, two copies.',[
+[48,24,34,18,'Clear HUD pane','Narrow dark uprights surround an open forward view.'],
+[72,31,79,23,'Glare shield','Flat dark top with clipped outside corners.'],
+[48,48,58,39,'Control panel','Above the low centre display. The two outboard displays sit higher.'],
+[31,68,20,60,'Auxiliary windows','Below each main face here, outboard in 01.'],
+[20,83,10,73,'Left console end','Partial dark forward bank. Height cannot be recovered.','Partial'],
+[81,84,89,74,'Right console end','Forward portion only. No evidence for a mirrored layout.','Partial']]],
+['03 · Depth','A staggered panel',C+'panel-oblique.jpg','Oblique from aircraft left. The angle reveals overlap, with the right display cut off. Variant and photographer unconfirmed.',
+'<a href="https://x.com/strategicfront/status/1368765938586296325">Strategic Frontier · repost</a> · Use only for overlap. No assumption about a production batch.',[
+[46,14,25,9,'HUD supports','Open space between the uprights. Top of the assembly cropped.'],
+[22,27,10,18,'Brow','A dark overhang above the upper instrument.'],
+[65,36,83,27,'Keypad housing','Projects towards the viewer over the central screen.'],
+[48,66,27,75,'Lower screen','Different tilt from the side bezel. Keep independently adjustable.'],
+[69,63,81,55,'Grip','The stick breaks the outline of the lower face.'],
+[83,77,91,70,'Right bank','Only the forward end can be seen.','Partial']]],
+['07 · Closed','The forward bow',R+'AviationWall/AW_00-30.jpg','Starboard, shut, pilot present. Telephoto exterior with glare. The serial is unresolved in this crop.',
+'<a href="https://www.youtube.com/watch?v=og2wUpurALo&t=30s">Aviation Wall · 00:30</a> · Guide 07.',[
+[45.5,34.6,51,19,'Bow','A broad curved division between the fixed and moving glass.'],
+[33.7,37,26,22,'Headrest area','Dark structure aft of the helmet. Height hidden by reflections.','Inferred'],
+[37,45.6,29,55,'Sill','The low trim slopes toward the nose.'],
+[50.8,45.2,60,36,'Coaming area','Dark mass under the front pane. Exact top obscured.','Inferred']]],
+['08 · Sill','Shoulder clearance',R+'AviationWall/AW_00-34.jpg','Tighter starboard view. The shoulder of the occupant and overlapping reflections obscure the seat and side banks.',
+'<a href="https://www.youtube.com/watch?v=og2wUpurALo&t=34s">Aviation Wall · 00:34</a> · Guide 08.',[
+[68,31,59,19,'Seat behind helmet','The headrest outline is uncertain. Do not model the helmet.','Inferred'],
+[73,39.1,68,49,'Lower seal','Constrain the console tops below the moving rim.'],
+[84,33,91,22,'Forward division','The curved bow turns down into the sill.'],
+[74,44,84,53,'Console depth','Bodywork hides the inner wall and the player’s elbow space.','Unknown']]],
+['17 · Open','Single-seat LA-5022',R+'IAF_2024_LA5022_open.jpg','Front quarter, ground, 9 Sep 2024. A person obscures the lower windscreen and nose. Aircraft right is at the left of this photograph.',
+'<a href="https://commons.wikimedia.org/wiki/File:Air_Marshal_AP_SIngh_posing_with_HAL_Tejas_%28LA5022%29_of_18_squadron_during_Ex_Tarangshakti_2024.jpg">Indian Air Force · Tarang Shakti 2024</a> · GODL-India · Guide 17.',[
+[49,37,39,28,'Raised shell','Opens to aircraft right. The rim has a dark interior return.'],
+[57,37,64,25,'Front screen','Stays in place. The person conceals much of the lower edge.'],
+[53,44,42,50,'Near side','The rim gives a rough sill location. Hinge geometry remains hidden.','Partial']]],
+['P5 · Seat','Existing opening',P+'new_highSeat_073.png','Model render, open at 73. The nose points left. The seat is empty and the high view reveals both narrow side spaces.','P5-r04 · Model constraint only. The real cockpit dimensions cannot be derived from this view.',[
+[61,43,72,32,'Head pad','Start the eye forward of the front seam.'],
+[24,45,13,32,'Brow and plate','Keep the existing glass. Avoid a second HUD pane.'],
+[38,61,48,71,'Pilot’s left','Reserve space for a left-hand grip and console.','Proposed'],
+[38,36,45,23,'Pilot’s right','Separate bank below the moving canopy.','Proposed']]],
+['P5 · Glass','Existing enclosure',P+'new_skyGlass_001.png','Model render, closed at 1. Preserve the exterior silhouette while checking from the seat.','P5-r04 · Compare with guide 07 and 08. The projected widths differ with camera angle.',[
+[40,37,32,21,'Head pad','Check rear visibility from both shoulders.'],
+[59,42,66,27,'Bow','Check the width against a horizontal reference.'],
+[65,47,75,41,'Glare shield','Keep below the eye line. The forward view is the test.']]]];
+const $=id=>document.getElementById(id);let chosen=0,selected=-1;
+function isolate(i){selected=i===selected?-1:i;document.querySelectorAll('#overlay g').forEach((g,n)=>{g.setAttribute('class',selected<0?'':selected===n?'active':'dim');$('points').children[n].classList.toggle('selected',n===selected)})}
+function show(i){chosen=i;selected=-1;let [tag,title,url,intro,credit,pts]=rows[i];$('photo').alt=title;$('photo').src=url;$('title').textContent=title;$('intro').textContent=intro;$('credit').innerHTML=credit;$('full').href=url;$('points').replaceChildren();$('overlay').innerHTML='';[...$('tabs').children].forEach((b,n)=>b.setAttribute('aria-pressed',i===n));$('fallback').hidden=true;
+pts.forEach(([x,y,u,v,label,desc,q],n)=>{const b=document.createElement('button');b.className='item';b.innerHTML='<span class="num '+(q?'q':'')+'">'+('0'+(n+1)).slice(-2)+'</span><b>'+label+'</b><small class="'+(q?'q':'')+'">'+(q||'Visible')+'</small><span class="description">'+desc+'</span>';b.onclick=()=>{if($('overlay').classList.contains('off'))$('toggle').click();isolate(n)};$('points').appendChild(b)})}
+$('photo').onerror=()=>{$('fallback').hidden=false};
+$('photo').onload=()=>{const h=1000*$('photo').naturalHeight/$('photo').naturalWidth,svg=$('overlay');svg.setAttribute('viewBox','0 0 1000 '+h);svg.innerHTML=rows[chosen][5].map(([x,y,u,v,l,d,q],n)=>{const c=q?'#ffce85':'#9bffee';x*=10;y*=h/100;u*=10;v*=h/100;return '<g><path d="M'+x+' '+y+' L'+u+' '+v+'" stroke="#071923" stroke-width="5"/><path d="M'+x+' '+y+' L'+u+' '+v+'" stroke="'+c+'" stroke-width="2"/><circle cx="'+x+'" cy="'+y+'" r="6" stroke="#111b22" stroke-width="2" fill="'+c+'"/><circle cx="'+u+'" cy="'+v+'" r="17" stroke="#111b22" stroke-width="2" fill="'+c+'"/><text x="'+u+'" y="'+(v+6)+'" text-anchor="middle" font-size="18" font-weight="700" fill="#0d2027">'+(n+1)+'</text></g>'}).join('');[...svg.children].forEach((e,n)=>e.onclick=()=>isolate(n))};
+$('toggle').onclick=()=>{$('toggle').textContent=$('overlay').classList.toggle('off')?'Show labels':'Hide labels'};
+rows.forEach(([t],i)=>{let b=document.createElement('button');b.textContent=t;b.onclick=()=>show(i);$('tabs').append(b)});show(0);
+</script></html>

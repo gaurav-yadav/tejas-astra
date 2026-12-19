@@ -1,0 +1,499 @@
+{
+  "revision": "mac-cockpit-r04",
+  "source": "Tejas-Mk1.blend",
+  "source_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "file": "Tejas-Mk1-cockpit-r04.blend",
+  "sha256": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17",
+  "blender": "5.1.1",
+  "eye_root": [
+    2.913,
+    0,
+    2.681
+  ],
+  "horizontal_fov_degrees": 92,
+  "forward_pitch_degrees": -17,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "cameras": {
+    "forward": [
+      0,
+      -17,
+      92
+    ],
+    "level-eye": [
+      0,
+      0,
+      92
+    ],
+    "panel": [
+      0,
+      -30,
+      63
+    ],
+    "left": [
+      99,
+      -8,
+      92
+    ],
+    "right": [
+      -99,
+      -8,
+      92
+    ],
+    "console-L": [
+      44,
+      -54,
+      92
+    ],
+    "console-R": [
+      -44,
+      -54,
+      92
+    ],
+    "lap": [
+      0,
+      -55,
+      92
+    ],
+    "turn-L": [
+      144,
+      -11,
+      92
+    ],
+    "turn-R": [
+      -144,
+      -11,
+      92
+    ]
+  },
+  "exterior_cameras": {
+    "quarter": [
+      [
+        0.646,
+        -1,
+        0.286
+      ],
+      [
+        -0.066,
+        0,
+        1.867
+      ],
+      14.887,
+      2000,
+      1046
+    ],
+    "ext-L": [
+      [
+        0.243,
+        1,
+        0.28
+      ],
+      [
+        3.067,
+        -0.13,
+        2.527
+      ],
+      3.78,
+      1536,
+      884
+    ],
+    "ext-R": [
+      [
+        0.243,
+        -1,
+        0.28
+      ],
+      [
+        3.067,
+        -0.13,
+        2.527
+      ],
+      3.78,
+      1536,
+      884
+    ],
+    "high": [
+      [
+        -0.027,
+        0.474,
+        1
+      ],
+      [
+        2.97,
+        0.048,
+        2.414
+      ],
+      2.71,
+      1256,
+      934
+    ],
+    "deck": [
+      [
+        -0.95,
+        0.5,
+        0.925
+      ],
+      [
+        3.22,
+        0.005,
+        2.457
+      ],
+      1.84,
+      1480,
+      1032
+    ]
+  },
+  "interior": [
+    "SM_TJ_In_Adjuster_L",
+    "SM_TJ_In_Adjuster_R",
+    "SM_TJ_In_AftBank_L",
+    "SM_TJ_In_AftBank_R",
+    "SM_TJ_In_ArchFixings",
+    "SM_TJ_In_Boot",
+    "SM_TJ_In_BootBand",
+    "SM_TJ_In_BraceFlanges_L",
+    "SM_TJ_In_BraceFlanges_R",
+    "SM_TJ_In_Brace_L",
+    "SM_TJ_In_Brace_R",
+    "SM_TJ_In_Carrier",
+    "SM_TJ_In_CentreGrip",
+    "SM_TJ_In_CombinerFoot",
+    "SM_TJ_In_ConsoleRail_L",
+    "SM_TJ_In_ConsoleRail_R",
+    "SM_TJ_In_ConsoleReturn_L",
+    "SM_TJ_In_ConsoleReturn_R",
+    "SM_TJ_In_Crest",
+    "SM_TJ_In_CrownBushing_L",
+    "SM_TJ_In_CrownBushing_R",
+    "SM_TJ_In_CrownLink",
+    "SM_TJ_In_CrownUpright_L",
+    "SM_TJ_In_CrownUpright_R",
+    "SM_TJ_In_CushionBacking",
+    "SM_TJ_In_CushionSeam",
+    "SM_TJ_In_Display_centre",
+    "SM_TJ_In_Display_left",
+    "SM_TJ_In_Display_right",
+    "SM_TJ_In_EndCaps_centre",
+    "SM_TJ_In_EndCaps_left",
+    "SM_TJ_In_EndCaps_right",
+    "SM_TJ_In_Fascia",
+    "SM_TJ_In_Footwell_L",
+    "SM_TJ_In_Footwell_R",
+    "SM_TJ_In_Frame_centre",
+    "SM_TJ_In_Frame_left",
+    "SM_TJ_In_Frame_right",
+    "SM_TJ_In_GripCap",
+    "SM_TJ_In_GripCrown",
+    "SM_TJ_In_GripPlinth",
+    "SM_TJ_In_HeadBorder",
+    "SM_TJ_In_HeadCheek_L",
+    "SM_TJ_In_HeadCheek_R",
+    "SM_TJ_In_HeadCorners",
+    "SM_TJ_In_HousingSide_L",
+    "SM_TJ_In_HousingSide_R",
+    "SM_TJ_In_InnerRail_L",
+    "SM_TJ_In_InnerRail_R",
+    "SM_TJ_In_KeyCollars",
+    "SM_TJ_In_KeyMarks",
+    "SM_TJ_In_KeypadButtons",
+    "SM_TJ_In_KeypadHousing",
+    "SM_TJ_In_Keys_centre",
+    "SM_TJ_In_Keys_left",
+    "SM_TJ_In_Keys_right",
+    "SM_TJ_In_LapEdge_L",
+    "SM_TJ_In_LapEdge_R",
+    "SM_TJ_In_LapTab_L",
+    "SM_TJ_In_LapTab_R",
+    "SM_TJ_In_Lip",
+    "SM_TJ_In_LowerBead",
+    "SM_TJ_In_LowerReturn",
+    "SM_TJ_In_NeckFold_L",
+    "SM_TJ_In_NeckFold_R",
+    "SM_TJ_In_PadBinding",
+    "SM_TJ_In_PowerGrip",
+    "SM_TJ_In_Projector",
+    "SM_TJ_In_RailInsert_L",
+    "SM_TJ_In_RailInsert_R",
+    "SM_TJ_In_Shade",
+    "SM_TJ_In_ShoulderKeys_L",
+    "SM_TJ_In_ShoulderKeys_R",
+    "SM_TJ_In_ShoulderRail_L",
+    "SM_TJ_In_ShoulderRail_R",
+    "SM_TJ_In_ShoulderTrim_L",
+    "SM_TJ_In_ShoulderTrim_R",
+    "SM_TJ_In_ShoulderWeb_L",
+    "SM_TJ_In_ShoulderWeb_R",
+    "SM_TJ_In_SideHem_L",
+    "SM_TJ_In_SideHem_R",
+    "SM_TJ_In_SidePanel_L",
+    "SM_TJ_In_SidePanel_R",
+    "SM_TJ_In_Sidebox_L",
+    "SM_TJ_In_Sidebox_R",
+    "SM_TJ_In_SillLiner_L",
+    "SM_TJ_In_SillLiner_R",
+    "SM_TJ_In_Standby_L",
+    "SM_TJ_In_Standby_R",
+    "SM_TJ_In_ThumbRest",
+    "SM_TJ_In_ToePad_L",
+    "SM_TJ_In_ToePad_R",
+    "SM_TJ_In_TopRails",
+    "SM_TJ_In_TrimPanel_L",
+    "SM_TJ_In_TrimPanel_R",
+    "SM_TJ_In_VisorMount_C",
+    "SM_TJ_In_VisorMount_L",
+    "SM_TJ_In_VisorMount_R",
+    "SM_TJ_In_Visor_C",
+    "SM_TJ_In_Visor_L",
+    "SM_TJ_In_Visor_R",
+    "SM_TJ_In_WebSlider_L",
+    "SM_TJ_In_WebSlider_R",
+    "SM_TJ_In_WindowStrip_L",
+    "SM_TJ_In_WindowStrip_R"
+  ],
+  "screens": {
+    "left": {
+      "sha256": "7e4c6ea4f2b6f940075b01995d039ec65bc4957b3306966fdb46c0bda7aaba6b",
+      "file": "level-left.png",
+      "image": "TEST DATA · left"
+    },
+    "right": {
+      "sha256": "b567f5f583cd4710342fa5392b9a88fd59e42c06de47cb4c686cff09c1ff27c2",
+      "file": "level-right.png",
+      "image": "TEST DATA · right"
+    },
+    "centre": {
+      "sha256": "f72c90367f5093c9440bd009f63fb7b3274eea65eb8f9ea3df578593bb9b7c07",
+      "file": "level-centre.png",
+      "image": "TEST DATA · centre"
+    }
+  },
+  "presets": {
+    "level": {
+      "label": "Level",
+      "iasKt": 245,
+      "verticalSpeedFpm": 0
+    },
+    "climb": {
+      "label": "Climb",
+      "iasKt": 286,
+      "verticalSpeedFpm": 1500
+    },
+    "descent": {
+      "label": "Descent",
+      "iasKt": 312,
+      "verticalSpeedFpm": -1000
+    },
+    "zero": {
+      "label": "Zero",
+      "iasKt": 0,
+      "verticalSpeedFpm": 0
+    },
+    "lost": {
+      "label": "Lost",
+      "iasKt": null,
+      "verticalSpeedFpm": null
+    },
+    "restored": {
+      "label": "Restored",
+      "iasKt": 268,
+      "verticalSpeedFpm": 500
+    }
+  },
+  "frame": 1,
+  "glass": "Same surfaces. Original Fresnel outside. Back-face reflection mix 0.065 near the eye, fading to the parent response between 0.12 and 0.30 pane-local art units. Review only.",
+  "review_only": [
+    "Backdrop · Distant sheds",
+    "Backdrop · Meadow",
+    "Backdrop · Ridge 0",
+    "Backdrop · Ridge 1",
+    "Backdrop · Ridge 2",
+    "Backdrop · Rooflines",
+    "Backdrop · Shoulders",
+    "Backdrop · Tarmac",
+    "Review · canopy bounce",
+    "Review · side bounce",
+    "Review • Eye"
+  ],
+  "direct_parent": "production/evidence/mac-cockpit-r03/Tejas-Mk1-cockpit-r03.blend",
+  "direct_parent_sha256": "e4e1a6b3b7f8664b90dab1cf8fe48a1a0f8766959c4ab0755efa536aaa7587f8",
+  "capture_sizes": {
+    "forward and panel": [
+      1920,
+      1080
+    ],
+    "other eye views": [
+      1440,
+      810
+    ],
+    "quarter": [
+      1500,
+      784
+    ],
+    "other exterior": "as listed in exterior_cameras"
+  },
+  "r03_liner_check": {
+    "objects": [
+      "SM_TJ_In_SillLiner_L",
+      "SM_TJ_In_SillLiner_R"
+    ],
+    "source": "r02 closed flange paths and sill crowns",
+    "stationary": true,
+    "pose_1_objects_tested": 526,
+    "moving_objects_tested": 13,
+    "moving_frames": [
+      25,
+      73
+    ],
+    "surface_crossings": []
+  },
+  "r04_edits": {
+    "new": [
+      "SM_TJ_In_Adjuster_L",
+      "SM_TJ_In_Adjuster_R",
+      "SM_TJ_In_Boot",
+      "SM_TJ_In_BootBand",
+      "SM_TJ_In_BraceFlanges_L",
+      "SM_TJ_In_BraceFlanges_R",
+      "SM_TJ_In_Brace_L",
+      "SM_TJ_In_Brace_R",
+      "SM_TJ_In_ConsoleReturn_L",
+      "SM_TJ_In_ConsoleReturn_R",
+      "SM_TJ_In_Crest",
+      "SM_TJ_In_CrownBushing_L",
+      "SM_TJ_In_CrownBushing_R",
+      "SM_TJ_In_CrownLink",
+      "SM_TJ_In_CrownUpright_L",
+      "SM_TJ_In_CrownUpright_R",
+      "SM_TJ_In_CushionBacking",
+      "SM_TJ_In_CushionSeam",
+      "SM_TJ_In_EndCaps_centre",
+      "SM_TJ_In_EndCaps_left",
+      "SM_TJ_In_EndCaps_right",
+      "SM_TJ_In_GripCap",
+      "SM_TJ_In_GripCrown",
+      "SM_TJ_In_HeadBorder",
+      "SM_TJ_In_HeadCheek_L",
+      "SM_TJ_In_HeadCheek_R",
+      "SM_TJ_In_HeadCorners",
+      "SM_TJ_In_HousingSide_L",
+      "SM_TJ_In_HousingSide_R",
+      "SM_TJ_In_KeyCollars",
+      "SM_TJ_In_LapEdge_L",
+      "SM_TJ_In_LapEdge_R",
+      "SM_TJ_In_LapTab_L",
+      "SM_TJ_In_LapTab_R",
+      "SM_TJ_In_Lip",
+      "SM_TJ_In_LowerBead",
+      "SM_TJ_In_LowerReturn",
+      "SM_TJ_In_NeckFold_L",
+      "SM_TJ_In_NeckFold_R",
+      "SM_TJ_In_PadBinding",
+      "SM_TJ_In_ShoulderRail_L",
+      "SM_TJ_In_ShoulderRail_R",
+      "SM_TJ_In_ShoulderTrim_L",
+      "SM_TJ_In_ShoulderTrim_R",
+      "SM_TJ_In_ShoulderWeb_L",
+      "SM_TJ_In_ShoulderWeb_R",
+      "SM_TJ_In_SideHem_L",
+      "SM_TJ_In_SideHem_R",
+      "SM_TJ_In_TopRails",
+      "SM_TJ_In_TrimPanel_L",
+      "SM_TJ_In_TrimPanel_R",
+      "SM_TJ_In_VisorMount_C",
+      "SM_TJ_In_VisorMount_L",
+      "SM_TJ_In_VisorMount_R",
+      "SM_TJ_In_Visor_C",
+      "SM_TJ_In_Visor_L",
+      "SM_TJ_In_Visor_R",
+      "SM_TJ_In_WebSlider_L",
+      "SM_TJ_In_WebSlider_R",
+      "SM_TJ_In_WindowStrip_L",
+      "SM_TJ_In_WindowStrip_R"
+    ],
+    "replaced_or_reshaped": [
+      "SM_TJ_Backrest",
+      "SM_TJ_Bolster_L",
+      "SM_TJ_Bolster_R",
+      "SM_TJ_Brow",
+      "SM_TJ_CabinGlassEdge",
+      "SM_TJ_Coaming",
+      "SM_TJ_Cushion",
+      "SM_TJ_GlareShield",
+      "SM_TJ_HeadPad",
+      "SM_TJ_Headrest",
+      "SM_TJ_In_AftBank_L",
+      "SM_TJ_In_ArchFixings",
+      "SM_TJ_In_CentreGrip",
+      "SM_TJ_In_CombinerFoot",
+      "SM_TJ_In_ConsoleRail_L",
+      "SM_TJ_In_ConsoleRail_R",
+      "SM_TJ_In_GripPlinth",
+      "SM_TJ_In_KeyMarks",
+      "SM_TJ_In_KeypadButtons",
+      "SM_TJ_In_KeypadHousing",
+      "SM_TJ_In_Keys_centre",
+      "SM_TJ_In_Keys_left",
+      "SM_TJ_In_Keys_right",
+      "SM_TJ_In_PowerGrip",
+      "SM_TJ_In_Projector",
+      "SM_TJ_In_RailInsert_L",
+      "SM_TJ_In_RailInsert_R",
+      "SM_TJ_In_Shade",
+      "SM_TJ_In_ShoulderKeys_L",
+      "SM_TJ_In_ShoulderKeys_R",
+      "SM_TJ_In_SidePanel_L",
+      "SM_TJ_In_SidePanel_R",
+      "SM_TJ_In_Standby_L",
+      "SM_TJ_In_Standby_R",
+      "SM_TJ_In_ThumbRest",
+      "SM_TJ_In_ToePad_L",
+      "SM_TJ_In_ToePad_R",
+      "SM_TJ_Seat",
+      "SM_TJ_SeatRail_L",
+      "SM_TJ_SeatRail_R",
+      "SM_TJ_SeatSide_L",
+      "SM_TJ_SeatSide_R",
+      "SM_TJ_ShoulderPad_L",
+      "SM_TJ_ShoulderPad_R"
+    ],
+    "retired": [
+      "SM_TJ_BrowEdge_L",
+      "SM_TJ_BrowEdge_R",
+      "SM_TJ_CabinBrowLayer",
+      "SM_TJ_CabinDrape_L",
+      "SM_TJ_CabinDrape_R",
+      "SM_TJ_CabinGlassRim_L",
+      "SM_TJ_CabinGlassRim_R",
+      "SM_TJ_CabinLapFold_L",
+      "SM_TJ_CabinLapFold_R",
+      "SM_TJ_CabinShoulder_L",
+      "SM_TJ_CabinShoulder_R",
+      "SM_TJ_CabinUpperBorder_L",
+      "SM_TJ_CabinUpperBorder_R",
+      "SM_TJ_HeadPadSide_L",
+      "SM_TJ_HeadPadSide_R",
+      "SM_TJ_HeadSeam_L",
+      "SM_TJ_HeadSeam_R",
+      "SM_TJ_SeatCushionSeam_L",
+      "SM_TJ_SeatCushionSeam_R",
+      "SM_TJ_SeatFold_L",
+      "SM_TJ_SeatFold_R",
+      "SM_TJ_SeatTrim_L",
+      "SM_TJ_SeatTrim_R",
+      "SM_TJ_SeatWeb_L",
+      "SM_TJ_SeatWeb_R"
+    ],
+    "bevel_only": [
+      "SM_TJ_In_AftBank_L",
+      "SM_TJ_In_ArchFixings",
+      "SM_TJ_In_ConsoleRail_L",
+      "SM_TJ_In_ConsoleRail_R",
+      "SM_TJ_In_PowerGrip",
+      "SM_TJ_In_RailInsert_L",
+      "SM_TJ_In_RailInsert_R"
+    ]
+  },
+  "estimate": "Tejas Mk1 art. No measured dimensions. Evidence and visual limits in RESEARCH.md."
+}

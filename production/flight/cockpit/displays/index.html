@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Tejas · Instrument display study</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="displays.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="heading">
+      <div>
+        <p class="study">TEJAS MK1 / mac-cockpit-r01</p>
+        <h1>Instrument display study</h1>
+      </div>
+      <p class="page-caption" id="page-caption">Instrument page</p>
+    </header>
+
+    <section class="controls" aria-label="Display controls">
+      <div class="preset-control">
+        <h2 id="preset-label">Test preset</h2>
+        <div id="presets" class="presets" role="group" aria-labelledby="preset-label"></div>
+      </div>
+      <div class="brightness-control">
+        <label for="brightness">Brightness <output id="brightness-value" for="brightness">100%</output></label>
+        <div class="brightness-buttons">
+          <button type="button" id="dim" aria-label="Decrease brightness" title="Decrease brightness (−)">−</button>
+          <input id="brightness" type="range" min="60" max="100" step="10" value="100">
+          <button type="button" id="brighten" aria-label="Increase brightness" title="Increase brightness (+)">+</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Three instrument displays">
+      <article class="bezel left">
+        <div class="bezel-bar">
+          <span class="side-label">LEFT</span>
+          <button class="page-key" type="button" data-page aria-label="Change page from left bezel" title="Change page (P)">PAGE</button>
+        </div>
+        <canvas id="left-face" width="1024" height="1024" role="img" aria-label="Indicated airspeed test display"></canvas>
+      </article>
+      <article class="bezel right">
+        <div class="bezel-bar">
+          <span class="side-label">RIGHT</span>
+          <button class="page-key" type="button" data-page aria-label="Change page from right bezel" title="Change page (P)">PAGE</button>
+        </div>
+        <canvas id="right-face" width="1024" height="1024" role="img" aria-label="Vertical speed test display"></canvas>
+      </article>
+      <article class="bezel centre">
+        <div class="bezel-bar">
+          <span class="side-label">CENTRE</span>
+          <span class="blank-plate" aria-hidden="true"></span>
+        </div>
+        <canvas id="centre-face" width="1024" height="1024" role="img" aria-label="Centre test display unavailable"></canvas>
+      </article>
+    </section>
+
+    <footer class="review-bar">
+      <p id="status" role="status"></p>
+      <p class="shortcuts">
+        <span><kbd>1</kbd>–<kbd>6</kbd> Presets</span>
+        <span><kbd>P</kbd> Page</span>
+        <span><kbd>−</kbd> <kbd>+</kbd> Brightness</span>
+      </p>
+    </footer>
+    <noscript>Enable JavaScript to view the local test displays.</noscript>
+  </main>
+</body>
+</html>

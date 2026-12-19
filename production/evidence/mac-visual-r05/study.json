@@ -1,0 +1,469 @@
+{
+  "revision": "mac-visual-r05",
+  "file": "Tejas-Mk1-visual-r05.blend",
+  "sha256": "47ef95be50ddaf5267802f4a1eaeabfdb9bd568a77ad72f982683bd87e3346ff",
+  "direct_parent": "production/evidence/mac-visual-r04/Tejas-Mk1-visual-r04.blend",
+  "direct_parent_sha256": "1b186135099876708b4b5220feaf7a237e649972f5c8bc946ef664f00a061c82",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Looser seat straps with a woven surface, darker control boot, rounded details on the existing main covers and local airframe seams. Geometry and texture decisions are visual estimates.",
+  "changes": {
+    "airframe": {
+      "M_TJ_Airframe": {
+        "plates": [
+          "Fuselage",
+          "Deck"
+        ],
+        "applied": [
+          "Body",
+          "FinBase",
+          "Spine"
+        ],
+        "strength": 0.52,
+        "distance": 0.0054
+      },
+      "M_TJ_Shoulders": {
+        "plates": [
+          "Cheeks"
+        ],
+        "applied": [
+          "Cheek_L",
+          "Cheek_R"
+        ],
+        "strength": 0.46,
+        "distance": 0.0051
+      },
+      "M_TJ_FinPaint": {
+        "plates": [
+          "Fin"
+        ],
+        "applied": [
+          "Fin"
+        ],
+        "strength": 0.47,
+        "distance": 0.006
+      },
+      "M_TJ_Rudder": {
+        "plates": [
+          "Fin"
+        ],
+        "applied": [
+          "FinRear"
+        ],
+        "strength": 0.47,
+        "distance": 0.006
+      },
+      "M_TJ_Delta": {
+        "plates": [
+          "Wings"
+        ],
+        "applied": [
+          "Wing_L",
+          "Wing_R"
+        ],
+        "strength": 0.54,
+        "distance": 0.0067
+      },
+      "M_TJ_EdgePanels": {
+        "plates": [
+          "Wings"
+        ],
+        "applied": [
+          "InnerEdge_L",
+          "InnerEdge_R",
+          "OuterEdge_L",
+          "OuterEdge_R"
+        ],
+        "strength": 0.54,
+        "distance": 0.0067
+      }
+    },
+    "gear": {
+      "changed": {
+        "M_TJ_DoorDigits": {
+          "material": "M_TJ_DoorDigits",
+          "image": "TJ • V05 Cover relief",
+          "packed": true,
+          "size": [
+            1536,
+            768
+          ],
+          "uv": "UV_Covers",
+          "rounded_joins_per_side": 2,
+          "original_digit_texels": 11029,
+          "footprint_pixels": {
+            "L": [
+              12660,
+              7046
+            ],
+            "R": [
+              12660,
+              7046
+            ]
+          },
+          "strength": 0.45,
+          "distance": 0.004
+        },
+        "M_TJ_V01_CuffEnamel": {
+          "exposed_metal_roughness": [
+            0.16,
+            0.19
+          ]
+        }
+      },
+      "held": {}
+    },
+    "cover": {
+      "SM_TJ_V05_DoorFairing_L": {
+        "parent": "SM_TJ_MainDoor_L",
+        "profiles": [
+          [
+            [
+              -0.207,
+              -0.06
+            ],
+            [
+              -0.211,
+              0.411
+            ],
+            0.044,
+            0.0235
+          ],
+          [
+            [
+              0.204,
+              0.032
+            ],
+            [
+              0.133,
+              0.361
+            ],
+            0.0325,
+            0.017
+          ]
+        ],
+        "faces": 752,
+        "vertices": 756
+      },
+      "SM_TJ_V05_DoorFairing_R": {
+        "parent": "SM_TJ_MainDoor_R",
+        "profiles": [
+          [
+            [
+              -0.207,
+              -0.06
+            ],
+            [
+              -0.211,
+              0.411
+            ],
+            0.044,
+            0.0235
+          ],
+          [
+            [
+              0.204,
+              0.032
+            ],
+            [
+              0.133,
+              0.361
+            ],
+            0.0325,
+            0.017
+          ]
+        ],
+        "faces": 752,
+        "vertices": 756
+      }
+    },
+    "webbing": {
+      "L": {
+        "buckle": {
+          "centre": [
+            3.1070001125335693,
+            0.0560000017285347,
+            2.26295804977417
+          ],
+          "heading": -24.0,
+          "pitch": 4.65,
+          "bank": 2.15
+        },
+        "shoulder": {
+          "rows": 61,
+          "arc": 0.6851348276010819,
+          "end": [
+            3.1096270084381104,
+            0.05491165071725845,
+            2.261263132095337
+          ]
+        },
+        "layer": {
+          "rows": 28,
+          "arc": 0.18515972354597063,
+          "end": [
+            3.108520269393921,
+            0.05645555630326271,
+            2.26408314704895
+          ]
+        },
+        "neck": {
+          "rows": 7,
+          "arc": 0.2148340333016484,
+          "end": [
+            2.887977361679077,
+            0.11299999058246613,
+            2.580212354660034
+          ]
+        }
+      },
+      "R": {
+        "buckle": {
+          "centre": [
+            3.0759999752044678,
+            -0.09600000083446503,
+            2.265535593032837
+          ],
+          "heading": -9.6,
+          "pitch": 2.2,
+          "bank": -1.58
+        },
+        "shoulder": {
+          "rows": 56,
+          "arc": 0.6360179694032508,
+          "end": [
+            3.0788660049438477,
+            -0.09651883691549301,
+            2.263962507247925
+          ]
+        },
+        "layer": {
+          "rows": 24,
+          "arc": 0.14157657595660963,
+          "end": [
+            3.076984167098999,
+            -0.0971163809299469,
+            2.266700506210327
+          ]
+        },
+        "neck": {
+          "rows": 7,
+          "arc": 0.2148340333016484,
+          "end": [
+            2.887977361679077,
+            -0.11299999058246613,
+            2.580212354660034
+          ]
+        }
+      }
+    },
+    "grain": {
+      "Web": {
+        "colour": "434e50",
+        "roughness": [
+          0.44,
+          0.603
+        ],
+        "sheen": 0.187
+      },
+      "Belt": {
+        "colour": "3b4340",
+        "roughness": [
+          0.579,
+          0.734
+        ],
+        "sheen": 0.137
+      },
+      "WebEdge": {
+        "colour": "69716b",
+        "roughness": [
+          0.544,
+          0.692
+        ],
+        "sheen": 0.128
+      },
+      "HeadCloth": {
+        "colour": "494b45",
+        "users": [
+          "HeadPad"
+        ],
+        "folds": true
+      },
+      "PanCloth": {
+        "colour": "434639",
+        "users": [
+          "Cushion"
+        ],
+        "folds": true
+      },
+      "DeepCloth": {
+        "colour": "313a38",
+        "users": [
+          "Backrest"
+        ],
+        "folds": true
+      },
+      "SideCloth": {
+        "colour": "3c463b",
+        "users": [
+          "ShoulderPad_L",
+          "ShoulderPad_R",
+          "Bolster_L",
+          "Bolster_R"
+        ],
+        "folds": false
+      },
+      "fittings": [
+        "BuckleLock",
+        "BuckleSeatMetal",
+        "BuckleSpun"
+      ]
+    },
+    "boot": {
+      "mesh": "SM_TJ_In_Boot",
+      "unchanged_rings": [
+        0,
+        1,
+        6
+      ],
+      "roughness": 0.455,
+      "colour": "282c30"
+    }
+  },
+  "delta": {
+    "objects": {
+      "new": [
+        "SM_TJ_V05_DoorFairing_L",
+        "SM_TJ_V05_DoorFairing_R"
+      ],
+      "changed": []
+    },
+    "shapes": {
+      "new": [
+        "SM_TJ_V05_DoorFairing_L",
+        "SM_TJ_V05_DoorFairing_R"
+      ],
+      "changed": [
+        "SM_TJ_In_Boot",
+        "SM_TJ_In_LapEdge_L",
+        "SM_TJ_In_LapEdge_R",
+        "SM_TJ_In_LapTab_L",
+        "SM_TJ_In_LapTab_R",
+        "SM_TJ_In_ShoulderWeb_L",
+        "SM_TJ_In_ShoulderWeb_R"
+      ]
+    },
+    "uvs": {
+      "new": [
+        "SM_TJ_Backrest / UV_V05_Crease",
+        "SM_TJ_Backrest / UV_V05_Fabric",
+        "SM_TJ_Bolster_L / UV_V05_Crease",
+        "SM_TJ_Bolster_L / UV_V05_Fabric",
+        "SM_TJ_Bolster_R / UV_V05_Crease",
+        "SM_TJ_Bolster_R / UV_V05_Fabric",
+        "SM_TJ_Cushion / UV_V05_Crease",
+        "SM_TJ_Cushion / UV_V05_Fabric",
+        "SM_TJ_HeadPad / UV_V05_Crease",
+        "SM_TJ_HeadPad / UV_V05_Fabric",
+        "SM_TJ_In_LapEdge_L / UV_V05_Warp",
+        "SM_TJ_In_LapEdge_R / UV_V05_Warp",
+        "SM_TJ_In_NeckFold_L / UV_V05_Warp",
+        "SM_TJ_In_NeckFold_R / UV_V05_Warp",
+        "SM_TJ_In_ShoulderWeb_L / UV_V05_Warp",
+        "SM_TJ_In_ShoulderWeb_R / UV_V05_Warp",
+        "SM_TJ_ShoulderPad_L / UV_V05_Crease",
+        "SM_TJ_ShoulderPad_L / UV_V05_Fabric",
+        "SM_TJ_ShoulderPad_R / UV_V05_Crease",
+        "SM_TJ_ShoulderPad_R / UV_V05_Fabric"
+      ],
+      "changed": []
+    },
+    "slots": {
+      "new": [
+        "SM_TJ_V05_DoorFairing_L",
+        "SM_TJ_V05_DoorFairing_R"
+      ],
+      "changed": [
+        "SM_TJ_Backrest",
+        "SM_TJ_Bolster_L",
+        "SM_TJ_Bolster_R",
+        "SM_TJ_Cushion",
+        "SM_TJ_HeadPad",
+        "SM_TJ_In_Adjuster_L",
+        "SM_TJ_In_Adjuster_R",
+        "SM_TJ_In_LapEdge_L",
+        "SM_TJ_In_LapEdge_R",
+        "SM_TJ_In_LapTab_L",
+        "SM_TJ_In_LapTab_R",
+        "SM_TJ_In_NeckFold_L",
+        "SM_TJ_In_NeckFold_R",
+        "SM_TJ_In_ShoulderWeb_L",
+        "SM_TJ_In_ShoulderWeb_R",
+        "SM_TJ_In_WebSlider_L",
+        "SM_TJ_In_WebSlider_R",
+        "SM_TJ_ShoulderPad_L",
+        "SM_TJ_ShoulderPad_R"
+      ]
+    },
+    "packed": {
+      "new": [
+        "TJ • V05 Cover relief",
+        "TJ • V05 • Cheeks relief",
+        "TJ • V05 • Cushion folds",
+        "TJ • V05 • Deck relief",
+        "TJ • V05 • Fin relief",
+        "TJ • V05 • Fuselage relief",
+        "TJ • V05 • Upholstery",
+        "TJ • V05 • Web grain",
+        "TJ • V05 • Wings relief"
+      ],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/visual/finish_branch.py": "ea0ce19cf69031d1a2b33e9eff7c7e08b3580b9bc06a1fd2319a3a5e23a187ae",
+    "production/flight/visual/parts.py": "f7cd98159dcaffc588d74d542c1dc7e005abc570d0a9471d06240f100ead732e",
+    "production/flight/visual/r05/cover_shape.py": "6cfef9febee832c3731c113ac6f7cebacd6593a09ca1ae3b6729f5de47f121eb",
+    "production/flight/visual/r05/drape.py": "8b0a79fccf2297d072e75efd0d066f7f0c047eef1049498bd0b8e0f59942dd5f",
+    "production/flight/visual/r05/gaiter.py": "f2074438d7214ecfce7d73231f675c12025f7c3b3ff3efd4aa8dd91b61a85d1c",
+    "production/flight/visual/r05/gear_relief.py": "707ad3122807b9fe307966bdbc86f81cf94bbadcb032d2693ea1c6a9ba701910",
+    "production/flight/visual/r05/pass_art.py": "13c2763f23036c05d7e838af8cd28fd6920de9979a8e22a5ad6e5377cc579bfe",
+    "production/flight/visual/r05/press_relief.py": "dd32c774f1327dd2e3156be4d7c4448426a1d574c5c32e09757f2c59819f000d",
+    "production/flight/visual/r05/skin_relief.py": "0177eace8dffe604407f364179f7f38d423c4f4aab69305733423ea2fd7cb957",
+    "production/flight/visual/r05/textiles.py": "b3755424a10229fe7d3c40ad5bb305b603d37778ffaa6692120d8392bdb5296f"
+  },
+  "before": {
+    "objects": "f6d85f420c071e7628c560ff11cdf47abefce5cd2416d4d6ea1e398cd052cf97",
+    "shapes": "6de2fa33527ab558350dd3eb7190c3bee9f0cc83368e16ce64476f2f0f08d832",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "21d4b98633c6b223c418422c573149d87b8adc2df0505b28c7d7ac51c3cd21a2",
+    "slots": "0ea401c2dda2a2e54b4091f0d0ce7098efb98c5240b1949e868b8cb1a385207c",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "1d83ac36ba9e6e8b4592996c581d98784e82da04d9939e9c6a76bf4090310c5e"
+  },
+  "after": {
+    "objects": "6e8fd10427a3834bc72499e6b8dd2fbfb9affc2f16658328187d5ab90d44c361",
+    "shapes": "1a5468b50ec53ca0095827ea60678fc9edd3634ccd2ff2ea8412c79c67529cc9",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "1de68c729c2cc7c94a19568db5f96783c8bd8f42ec704b4629f3376751a194ba",
+    "slots": "d9436b0dc2b3f48136b1de082628b6d936349c215c002e4b99e69bac406cfe3a",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "79bbfdfd903415e11eb9c31333abe917a92c70553bd6a8fd3c93b1da4da6bb63"
+  },
+  "new_data_maps": {
+    "TJ • V05 Cover relief": "eef55df231495faa000469e18e532e694a1c27370f154f9019341ed95861e1a6",
+    "TJ • V05 • Cheeks relief": "a527e4db9611ec11322ce57192e94c675d0c79c5e2bb07a9ad24920807827c79",
+    "TJ • V05 • Cushion folds": "75ffdd9f540d00a23baabac1a9871734d551a5fbc16700a0c000f4cde3b691ee",
+    "TJ • V05 • Deck relief": "3525f43e7ca46cd944fd3519f1958c29640c3e892f6dbaf11e3b66d2eaf40b2a",
+    "TJ • V05 • Fin relief": "30b44c2b772d15ebfb63d5ecc8c54d990cd2b84b45278f3eb2b336501e38ce01",
+    "TJ • V05 • Fuselage relief": "f03882e0068d443864851ec371af5775d991d6a254fe1846fe98d326c4142aad",
+    "TJ • V05 • Upholstery": "6458c850c5a1cdb57d10971c40867cba274935258bb45f9915bf6847649afeed",
+    "TJ • V05 • Web grain": "2d1a5de4e0ae178d5e46809a3f0634ec7364a603fdc5b14a101d856b10cb9668",
+    "TJ • V05 • Wings relief": "60dcbf82734c866e0880ae0ede4e91f6683fbd1b1d43a8f69d9dc6889a82963e"
+  }
+}

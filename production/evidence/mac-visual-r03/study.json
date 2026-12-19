@@ -1,0 +1,1452 @@
+{
+  "revision": "mac-visual-r03",
+  "file": "Tejas-Mk1-visual-r03.blend",
+  "sha256": "eb49712046d852492e5457c4184c2d1ddf78f4d854dfcdc88741ea3a98b0c220",
+  "direct_parent": "production/evidence/mac-visual-r02/Tejas-Mk1-visual-r02.blend",
+  "direct_parent_sha256": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Cabin, gear wells and supports, outside paint and rear metal. Packed wing and fin satin maps. Colour and sheen are visual estimates.",
+  "changes": {
+    "cockpit": {
+      "Panel": {
+        "derived": "M_TJ_Study_Panel",
+        "material": "M_TJ_V03_Panel",
+        "assignments": 2,
+        "recipe": {
+          "label": "Panel",
+          "swatch_srgb": "a4acae",
+          "roughness": [
+            0.39,
+            0.54
+          ],
+          "specular": 0.365,
+          "metallic": 0.06,
+          "noise_scale": 132,
+          "bump_strength": 0.061,
+          "pigment_range": 0.026,
+          "coat": 0.025
+        }
+      },
+      "GreyBlue": {
+        "derived": "M_TJ_Study_GreyBlue",
+        "material": "M_TJ_V03_GreyBlue",
+        "assignments": 2,
+        "recipe": {
+          "label": "GreyBlue",
+          "swatch_srgb": "909b9e",
+          "roughness": [
+            0.41,
+            0.58
+          ],
+          "specular": 0.35,
+          "metallic": 0.09,
+          "noise_scale": 122,
+          "bump_strength": 0.062,
+          "pigment_range": 0.036,
+          "coat": 0.027
+        }
+      },
+      "Graphite": {
+        "derived": "M_TJ_Study_Graphite",
+        "material": "M_TJ_V03_Graphite",
+        "assignments": 16,
+        "recipe": {
+          "label": "Graphite",
+          "swatch_srgb": "252d33",
+          "roughness": [
+            0.445,
+            0.62
+          ],
+          "specular": 0.324,
+          "metallic": 0.075,
+          "noise_scale": 152,
+          "bump_strength": 0.073,
+          "pigment_range": 0.046,
+          "coat": 0.026
+        }
+      },
+      "Edge": {
+        "derived": "M_TJ_Study_Edge",
+        "material": "M_TJ_V03_Edge",
+        "assignments": 10,
+        "recipe": {
+          "label": "Edge",
+          "swatch_srgb": "515d62",
+          "roughness": [
+            0.395,
+            0.55
+          ],
+          "specular": 0.37,
+          "metallic": 0.085,
+          "noise_scale": 183,
+          "bump_strength": 0.082,
+          "pigment_range": 0.043,
+          "coat": 0.043
+        }
+      },
+      "Ash": {
+        "derived": "M_TJ_Study_Ash",
+        "material": "M_TJ_V03_Ash",
+        "assignments": 7,
+        "recipe": {
+          "label": "Ash",
+          "swatch_srgb": "3a4146",
+          "roughness": [
+            0.41,
+            0.58
+          ],
+          "specular": 0.345,
+          "metallic": 0.065,
+          "noise_scale": 154,
+          "bump_strength": 0.078,
+          "pigment_range": 0.037,
+          "coat": 0.038
+        }
+      },
+      "Hood": {
+        "derived": "M_TJ_Study_Hood",
+        "material": "M_TJ_V03_Hood",
+        "assignments": 1,
+        "recipe": {
+          "label": "Hood",
+          "swatch_srgb": "20272b",
+          "roughness": [
+            0.65,
+            0.798
+          ],
+          "specular": 0.28,
+          "metallic": 0.0,
+          "noise_scale": 191,
+          "bump_strength": 0.112,
+          "pigment_range": 0.061,
+          "coat": 0
+        }
+      },
+      "Floor": {
+        "derived": "M_TJ_Study_Floor",
+        "material": "M_TJ_V03_Floor",
+        "assignments": 2,
+        "recipe": {
+          "label": "Floor",
+          "swatch_srgb": "3b4246",
+          "roughness": [
+            0.59,
+            0.78
+          ],
+          "specular": 0.292,
+          "metallic": 0.018,
+          "noise_scale": 98,
+          "bump_strength": 0.17,
+          "pigment_range": 0.09,
+          "coat": 0
+        }
+      },
+      "Bezel": {
+        "derived": "M_TJ_Study_Bezel",
+        "material": "M_TJ_V03_Bezel",
+        "assignments": 15,
+        "recipe": {
+          "label": "Bezel",
+          "swatch_srgb": "1c2428",
+          "roughness": [
+            0.355,
+            0.49
+          ],
+          "specular": 0.395,
+          "metallic": 0.06,
+          "noise_scale": 215,
+          "bump_strength": 0.056,
+          "pigment_range": 0.048,
+          "coat": 0.055
+        }
+      },
+      "Gunmetal": {
+        "derived": "M_TJ_Study_Gunmetal",
+        "material": "M_TJ_V03_Gunmetal",
+        "assignments": 41,
+        "recipe": {
+          "label": "Gunmetal",
+          "swatch_srgb": "293134",
+          "roughness": [
+            0.35,
+            0.505
+          ],
+          "specular": 0.37,
+          "metallic": 0.195,
+          "noise_scale": 203,
+          "bump_strength": 0.079,
+          "pigment_range": 0.049,
+          "coat": 0.038
+        }
+      },
+      "Oxide": {
+        "derived": "M_TJ_Study_Oxide",
+        "material": "M_TJ_V03_Oxide",
+        "assignments": 38,
+        "recipe": {
+          "label": "Oxide",
+          "swatch_srgb": "394044",
+          "roughness": [
+            0.37,
+            0.52
+          ],
+          "specular": 0.36,
+          "metallic": 0.198,
+          "noise_scale": 194,
+          "bump_strength": 0.073,
+          "pigment_range": 0.054,
+          "coat": 0.034
+        }
+      },
+      "Key": {
+        "derived": "M_TJ_Study_Key",
+        "material": "M_TJ_V03_Key",
+        "assignments": 7,
+        "recipe": {
+          "label": "Key",
+          "swatch_srgb": "555e61",
+          "roughness": [
+            0.346,
+            0.48
+          ],
+          "specular": 0.423,
+          "metallic": 0.015,
+          "noise_scale": 248,
+          "bump_strength": 0.061,
+          "pigment_range": 0.035,
+          "coat": 0.068
+        }
+      },
+      "SeatMetal": {
+        "derived": "M_TJ_Study_SeatMetal",
+        "material": "M_TJ_V03_SeatMetal",
+        "assignments": 18,
+        "recipe": {
+          "label": "SeatMetal",
+          "swatch_srgb": "212629",
+          "roughness": [
+            0.33,
+            0.48
+          ],
+          "specular": 0.408,
+          "metallic": 0.121,
+          "noise_scale": 183,
+          "bump_strength": 0.064,
+          "pigment_range": 0.047,
+          "coat": 0.049
+        }
+      },
+      "BlueIron": {
+        "derived": "M_TJ_Study_BlueIron",
+        "material": "M_TJ_V03_BlueIron",
+        "assignments": 13,
+        "recipe": {
+          "label": "BlueIron",
+          "swatch_srgb": "32404b",
+          "roughness": [
+            0.34,
+            0.49
+          ],
+          "specular": 0.43,
+          "metallic": 0.28,
+          "noise_scale": 178,
+          "bump_strength": 0.056,
+          "pigment_range": 0.053,
+          "coat": 0.072
+        }
+      },
+      "Hide": {
+        "derived": "M_TJ_Study_Hide",
+        "material": "M_TJ_V03_Hide",
+        "assignments": 1,
+        "recipe": {
+          "label": "Hide",
+          "swatch_srgb": "282824",
+          "roughness": [
+            0.495,
+            0.715
+          ],
+          "specular": 0.342,
+          "metallic": 0.0,
+          "noise_scale": 232,
+          "bump_strength": 0.196,
+          "pigment_range": 0.081,
+          "coat": 0
+        }
+      },
+      "Seal": {
+        "derived": "M_TJ_Study_Seal",
+        "material": "M_TJ_V03_Seal",
+        "assignments": 4,
+        "recipe": {
+          "label": "Seal",
+          "swatch_srgb": "151a1d",
+          "roughness": [
+            0.615,
+            0.81
+          ],
+          "specular": 0.286,
+          "metallic": 0.0,
+          "noise_scale": 212,
+          "bump_strength": 0.102,
+          "pigment_range": 0.046,
+          "coat": 0
+        }
+      },
+      "RearPorcelain": {
+        "derived": "M_TJ_Study_RearPorcelain",
+        "material": "M_TJ_V03_RearPorcelain",
+        "assignments": 1,
+        "recipe": {
+          "label": "RearPorcelain",
+          "swatch_srgb": "b2b8b5",
+          "roughness": [
+            0.398,
+            0.525
+          ],
+          "specular": 0.374,
+          "metallic": 0.031,
+          "noise_scale": 202,
+          "bump_strength": 0.065,
+          "pigment_range": 0.024,
+          "coat": 0.041
+        }
+      },
+      "RearInset": {
+        "derived": "M_TJ_Study_RearInset",
+        "material": "M_TJ_V03_RearInset",
+        "assignments": 3,
+        "recipe": {
+          "label": "RearInset",
+          "swatch_srgb": "717779",
+          "roughness": [
+            0.497,
+            0.649
+          ],
+          "specular": 0.345,
+          "metallic": 0.033,
+          "noise_scale": 184,
+          "bump_strength": 0.083,
+          "pigment_range": 0.052,
+          "coat": 0
+        }
+      },
+      "Tub": {
+        "derived": "M_TJ_Graphite",
+        "material": "M_TJ_V03_Tub",
+        "assignments": 3,
+        "recipe": {
+          "label": "Tub",
+          "swatch_srgb": "363e43",
+          "roughness": [
+            0.53,
+            0.693
+          ],
+          "specular": 0.33,
+          "metallic": 0.04,
+          "noise_scale": 105,
+          "bump_strength": 0.101,
+          "pigment_range": 0.068,
+          "coat": 0.011
+        }
+      },
+      "Dash": {
+        "derived": "M_TJ_Graphite",
+        "material": "M_TJ_V03_Dash",
+        "assignments": 3,
+        "recipe": {
+          "label": "Dash",
+          "swatch_srgb": "242a2c",
+          "roughness": [
+            0.583,
+            0.767
+          ],
+          "specular": 0.29,
+          "metallic": 0.0,
+          "noise_scale": 172,
+          "bump_strength": 0.091,
+          "pigment_range": 0.043,
+          "coat": 0.0
+        }
+      },
+      "RearDeck": {
+        "derived": "M_TJ_Graphite",
+        "material": "M_TJ_V03_RearDeck",
+        "assignments": 1,
+        "recipe": {
+          "label": "RearDeck",
+          "swatch_srgb": "3c494f",
+          "roughness": [
+            0.53,
+            0.688
+          ],
+          "specular": 0.352,
+          "metallic": 0.057,
+          "noise_scale": 121,
+          "bump_strength": 0.091,
+          "pigment_range": 0.059,
+          "coat": 0.022
+        }
+      },
+      "RubberStops": {
+        "derived": "M_TJ_Graphite",
+        "material": "M_TJ_V03_RubberStops",
+        "assignments": 2,
+        "recipe": {
+          "label": "RubberStops",
+          "swatch_srgb": "1e2427",
+          "roughness": [
+            0.582,
+            0.753
+          ],
+          "specular": 0.338,
+          "metallic": 0.0,
+          "noise_scale": 216,
+          "bump_strength": 0.082,
+          "pigment_range": 0.06,
+          "coat": 0.0
+        }
+      },
+      "SidePadding": {
+        "derived": "M_TJ_Liner",
+        "material": "M_TJ_V03_SidePadding",
+        "assignments": 4,
+        "recipe": {
+          "label": "SidePadding",
+          "swatch_srgb": "2b3030",
+          "roughness": [
+            0.64,
+            0.817
+          ],
+          "specular": 0.314,
+          "metallic": 0.0,
+          "noise_scale": 187,
+          "bump_strength": 0.175,
+          "pigment_range": 0.097,
+          "coat": 0.0
+        }
+      },
+      "ThrottleRubber": {
+        "derived": "M_TJ_Study_Rubber",
+        "material": "M_TJ_V03_ThrottleRubber",
+        "assignments": 1,
+        "recipe": {
+          "label": "ThrottleRubber",
+          "swatch_srgb": "24282a",
+          "roughness": [
+            0.51,
+            0.723
+          ],
+          "specular": 0.362,
+          "metallic": 0.0,
+          "noise_scale": 271,
+          "bump_strength": 0.158,
+          "pigment_range": 0.079,
+          "coat": 0.0
+        }
+      },
+      "HeadCloth": {
+        "derived": "M_TJ_Study_HeadCloth",
+        "material": "M_TJ_V03_HeadCloth",
+        "assignments": 2,
+        "swatch": "464740",
+        "roughness": [
+          0.755,
+          0.889
+        ],
+        "sheen": 0.116
+      },
+      "DeepCloth": {
+        "derived": "M_TJ_Study_DeepCloth",
+        "material": "M_TJ_V03_DeepCloth",
+        "assignments": 4,
+        "swatch": "323938",
+        "roughness": [
+          0.788,
+          0.902
+        ],
+        "sheen": 0.123
+      },
+      "SideCloth": {
+        "derived": "M_TJ_Study_SideCloth",
+        "material": "M_TJ_V03_SideCloth",
+        "assignments": 4,
+        "swatch": "40483f",
+        "roughness": [
+          0.742,
+          0.878
+        ],
+        "sheen": 0.109
+      },
+      "Web": {
+        "derived": "M_TJ_Study_Web",
+        "material": "M_TJ_V03_Web",
+        "assignments": 4,
+        "swatch": "535349",
+        "roughness": [
+          0.63,
+          0.808
+        ],
+        "sheen": 0.158
+      },
+      "WebEdge": {
+        "derived": "M_TJ_Study_WebEdge",
+        "material": "M_TJ_V03_WebEdge",
+        "assignments": 6,
+        "swatch": "787865",
+        "roughness": [
+          0.67,
+          0.824
+        ],
+        "sheen": 0.148
+      },
+      "Belt": {
+        "derived": "M_TJ_Study_Belt",
+        "material": "M_TJ_V03_Belt",
+        "assignments": 12,
+        "swatch": "383f39",
+        "roughness": [
+          0.651,
+          0.816
+        ],
+        "sheen": 0.15
+      },
+      "FramePaint": {
+        "derived": "M_TJ_CanopyFrame",
+        "material": "M_TJ_V03_FramePaint",
+        "assignments": 7,
+        "swatch": "6b777f",
+        "roughness": [
+          0.352,
+          0.499
+        ]
+      },
+      "Aluminium": {
+        "derived": "M_TJ_Study_Aluminium",
+        "material": "M_TJ_V03_Aluminium",
+        "assignments": 7,
+        "swatch": "909b9e",
+        "metallic": 0.76,
+        "roughness": 0.29
+      },
+      "Spun": {
+        "derived": "M_TJ_Study_Spun",
+        "material": "M_TJ_V03_Spun",
+        "assignments": 43,
+        "swatch": "899295",
+        "metallic": 0.765,
+        "roughness": 0.286
+      },
+      "Lock": {
+        "derived": "M_TJ_Study_Lock",
+        "material": "M_TJ_V03_Lock",
+        "assignments": 8,
+        "swatch": "566060",
+        "metallic": 0.618,
+        "roughness": 0.306
+      }
+    },
+    "gear": {
+      "changed": {
+        "M_TJ_DoorPaint": {
+          "slots": 8,
+          "inputs": {
+            "Principled BSDF/Specular IOR Level": 0.34,
+            "Mix (Legacy)/Factor": 0.115,
+            "Noise Texture/Detail": 1.5,
+            "Map Range/To Min": 0.4,
+            "Map Range/To Max": 0.56,
+            "Bump/Strength": 0.065,
+            "Bump/Distance": 0.00025,
+            "Color/Color": [
+              0.14702726649759498,
+              0.18782077230067787,
+              0.2232279573168085,
+              1.0
+            ]
+          }
+        },
+        "M_TJ_DoorDigits": {
+          "slots": 2,
+          "inputs": {
+            "Principled BSDF/Specular IOR Level": 0.34,
+            "Mix (Legacy)/Factor": 0.115,
+            "Noise Texture/Detail": 1.5,
+            "Map Range/To Min": 0.4,
+            "Map Range/To Max": 0.56,
+            "Bump/Strength": 0.065,
+            "Bump/Distance": 0.00025,
+            "Color/Color": [
+              0.14702726649759498,
+              0.18782077230067787,
+              0.2232279573168085,
+              1.0
+            ]
+          }
+        },
+        "M_TJ_Cast": {
+          "slots": 16,
+          "inputs": {
+            "Principled BSDF/Metallic": 0.0,
+            "Principled BSDF/Specular IOR Level": 0.43,
+            "Mix (Legacy)/Factor": 0.115,
+            "Noise Texture/Detail": 1.5,
+            "Map Range/To Min": 0.4,
+            "Map Range/To Max": 0.56,
+            "Bump/Strength": 0.075,
+            "Bump/Distance": 0.00025
+          }
+        },
+        "M_TJ_InsertMetal": {
+          "slots": 8,
+          "inputs": {
+            "Principled BSDF/Metallic": 0.28,
+            "Principled BSDF/Specular IOR Level": 0.46
+          }
+        },
+        "M_TJ_Lining": {
+          "slots": 44,
+          "inputs": {
+            "Principled BSDF/Metallic": 0.0,
+            "Principled BSDF/Roughness": 0.53,
+            "Principled BSDF/Specular IOR Level": 0.39,
+            "Principled BSDF/Base Color": [
+              0.145,
+              0.184,
+              0.21,
+              1.0
+            ]
+          }
+        },
+        "M_TJ_LiningLip": {
+          "slots": 25,
+          "inputs": {
+            "Principled BSDF/Metallic": 0.03,
+            "Principled BSDF/Roughness": 0.49,
+            "Principled BSDF/Specular IOR Level": 0.4,
+            "Principled BSDF/Base Color": [
+              0.248,
+              0.291,
+              0.315,
+              1.0
+            ]
+          }
+        },
+        "M_TJ_BayShadow": {
+          "slots": 6,
+          "inputs": {
+            "Principled BSDF/Roughness": 0.58,
+            "Principled BSDF/Specular IOR Level": 0.38,
+            "Principled BSDF/Base Color": [
+              0.08,
+              0.111,
+              0.132,
+              1.0
+            ]
+          }
+        },
+        "M_TJ_WellRelief": {
+          "slots": 2,
+          "inputs": {
+            "Principled BSDF/Metallic": 0.0,
+            "Principled BSDF/Roughness": 0.52,
+            "Principled BSDF/Specular IOR Level": 0.44,
+            "Principled BSDF/Base Color": [
+              0.165,
+              0.196,
+              0.218,
+              1.0
+            ]
+          }
+        },
+        "M_TJ_V03_GearHardware": {
+          "slots": 24,
+          "inputs": {
+            "Principled BSDF/Metallic": 0.45,
+            "Principled BSDF/Specular IOR Level": 0.41,
+            "Mix (Legacy)/Factor": 0.11,
+            "Noise Texture/Detail": 1.5,
+            "Map Range/To Min": 0.36,
+            "Map Range/To Max": 0.54,
+            "Bump/Strength": 0.065,
+            "Bump/Distance": 0.00025
+          }
+        },
+        "M_TJ_V03_GearMetal": {
+          "slots": 15,
+          "inputs": {
+            "Principled BSDF/Specular IOR Level": 0.46,
+            "Mix (Legacy)/Factor": 0.07,
+            "Noise Texture/Detail": 1.5,
+            "Map Range/To Min": 0.19,
+            "Map Range/To Max": 0.34,
+            "Bump/Strength": 0.032,
+            "Bump/Distance": 0.00025
+          }
+        },
+        "M_TJ_V03_NoseInset": {
+          "slots": 18,
+          "inputs": {
+            "Principled BSDF/Roughness": 0.54,
+            "Principled BSDF/Specular IOR Level": 0.41,
+            "Principled BSDF/Base Color": [
+              0.048,
+              0.066,
+              0.082,
+              1.0
+            ]
+          }
+        }
+      },
+      "isolated": {
+        "M_TJ_V03_GearHardware": {
+          "source": "M_TJ_Hardware",
+          "slots": 24,
+          "objects": [
+            "SM_TJ_FrontDoorInset_L",
+            "SM_TJ_FrontDoorInset_R",
+            "SM_TJ_FrontDoor_L",
+            "SM_TJ_FrontDoor_R",
+            "SM_TJ_FrontLeafInset_L",
+            "SM_TJ_FrontLeafInset_R",
+            "SM_TJ_FrontLeaf_L",
+            "SM_TJ_FrontLeaf_R",
+            "SM_TJ_FrontStep_L",
+            "SM_TJ_FrontStep_R",
+            "SM_TJ_MainCoverReturn0_L",
+            "SM_TJ_MainCoverReturn0_R",
+            "SM_TJ_MainCoverReturn2_L",
+            "SM_TJ_MainCoverReturn2_R",
+            "SM_TJ_MainDoorInset_L",
+            "SM_TJ_MainDoorInset_R",
+            "SM_TJ_MainDoor_L",
+            "SM_TJ_MainDoor_R",
+            "SM_TJ_MainLeafInset_L",
+            "SM_TJ_MainLeafInset_R",
+            "SM_TJ_MainLeaf_L",
+            "SM_TJ_MainLeaf_R",
+            "SM_TJ_MainPad_L",
+            "SM_TJ_MainPad_R"
+          ]
+        },
+        "M_TJ_V03_GearMetal": {
+          "source": "M_TJ_Piston",
+          "slots": 15,
+          "objects": [
+            "SM_TJ_FrontBoss_L",
+            "SM_TJ_FrontBoss_R",
+            "SM_TJ_FrontBrace",
+            "SM_TJ_FrontCentreCap_L",
+            "SM_TJ_FrontCentreCap_R",
+            "SM_TJ_MainCentreCap_L",
+            "SM_TJ_MainCentreCap_R",
+            "SM_TJ_MainLinkUpper_L",
+            "SM_TJ_MainLinkUpper_R",
+            "SM_TJ_MainLink_L",
+            "SM_TJ_MainLink_R",
+            "SM_TJ_NoseBand0",
+            "SM_TJ_NoseBand2",
+            "SM_TJ_NoseBand3",
+            "SM_TJ_NoseBand4"
+          ]
+        },
+        "M_TJ_V03_NoseInset": {
+          "source": "M_TJ_Break",
+          "slots": 18,
+          "objects": [
+            "SM_TJ_FrontInset_L",
+            "SM_TJ_FrontInset_R",
+            "SM_TJ_HubInset1_0_L",
+            "SM_TJ_HubInset1_0_R",
+            "SM_TJ_HubInset1_1_L",
+            "SM_TJ_HubInset1_1_R",
+            "SM_TJ_HubInset1_2_L",
+            "SM_TJ_HubInset1_2_R",
+            "SM_TJ_HubInset1_3_L",
+            "SM_TJ_HubInset1_3_R",
+            "SM_TJ_HubInset1_4_L",
+            "SM_TJ_HubInset1_4_R",
+            "SM_TJ_HubInset1_5_L",
+            "SM_TJ_HubInset1_5_R",
+            "SM_TJ_HubInset1_6_L",
+            "SM_TJ_HubInset1_6_R",
+            "SM_TJ_HubInset1_7_L",
+            "SM_TJ_HubInset1_7_R"
+          ]
+        }
+      },
+      "held": {}
+    },
+    "exterior": {
+      "checkpoint": "mac-visual-r03",
+      "materials": {
+        "M_TJ_Delta": {
+          "roughness_min": 0.36,
+          "roughness_max": 0.51,
+          "pigment_factor": 0.115,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.065,
+          "specular_level": 0.34,
+          "base_linear": [
+            0.152926,
+            0.194618,
+            0.23074,
+            1.0
+          ],
+          "viewport_color": [
+            0.152926,
+            0.194618,
+            0.23074,
+            1.0
+          ],
+          "viewport_roughness": 0.435
+        },
+        "M_TJ_FinPaint": {
+          "roughness_min": 0.36,
+          "roughness_max": 0.51,
+          "pigment_factor": 0.115,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.065,
+          "specular_level": 0.34,
+          "base_linear": [
+            0.152926,
+            0.194618,
+            0.23074,
+            1.0
+          ],
+          "viewport_color": [
+            0.152926,
+            0.194618,
+            0.23074,
+            1.0
+          ],
+          "viewport_roughness": 0.435
+        },
+        "M_TJ_EdgePanels": {
+          "roughness_min": 0.38,
+          "roughness_max": 0.53,
+          "pigment_factor": 0.12,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.065,
+          "specular_level": 0.34,
+          "base_linear": [
+            0.141263,
+            0.184475,
+            0.219526,
+            1.0
+          ],
+          "viewport_color": [
+            0.141263,
+            0.184475,
+            0.219526,
+            1.0
+          ],
+          "viewport_roughness": 0.455
+        },
+        "M_TJ_Rudder": {
+          "roughness_min": 0.37,
+          "roughness_max": 0.52,
+          "pigment_factor": 0.12,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.065,
+          "specular_level": 0.34,
+          "base_linear": [
+            0.144128,
+            0.187821,
+            0.223228,
+            1.0
+          ],
+          "viewport_color": [
+            0.144128,
+            0.187821,
+            0.223228,
+            1.0
+          ],
+          "viewport_roughness": 0.445
+        },
+        "M_TJ_Satin": {
+          "roughness_min": 0.37,
+          "roughness_max": 0.52,
+          "pigment_factor": 0.115,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.065,
+          "specular_level": 0.34,
+          "base_linear": [
+            0.147027,
+            0.191202,
+            0.226966,
+            1.0
+          ],
+          "viewport_color": [
+            0.147027,
+            0.191202,
+            0.226966,
+            1.0
+          ],
+          "viewport_roughness": 0.445
+        },
+        "M_TJ_TankGrey": {
+          "roughness_min": 0.39,
+          "roughness_max": 0.54,
+          "pigment_factor": 0.115,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.065,
+          "specular_level": 0.34,
+          "coat_roughness": 0.3,
+          "base_linear": [
+            0.177888,
+            0.219526,
+            0.254152,
+            1.0
+          ],
+          "viewport_color": [
+            0.177888,
+            0.219526,
+            0.254152,
+            1.0
+          ],
+          "viewport_roughness": 0.465
+        },
+        "M_TJ_TitaniumA": {
+          "roughness_min": 0.41,
+          "roughness_max": 0.58,
+          "pigment_factor": 0.15,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.105,
+          "metallic": 0.66,
+          "base_linear": [
+            0.313989,
+            0.318547,
+            0.296138,
+            1.0
+          ],
+          "viewport_color": [
+            0.313989,
+            0.318547,
+            0.296138,
+            1.0
+          ],
+          "viewport_roughness": 0.495,
+          "viewport_metallic": 0.66
+        },
+        "M_TJ_TitaniumB": {
+          "roughness_min": 0.42,
+          "roughness_max": 0.59,
+          "pigment_factor": 0.15,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.105,
+          "metallic": 0.58,
+          "base_linear": [
+            0.250158,
+            0.258183,
+            0.266356,
+            1.0
+          ],
+          "viewport_color": [
+            0.250158,
+            0.258183,
+            0.266356,
+            1.0
+          ],
+          "viewport_roughness": 0.505,
+          "viewport_metallic": 0.58
+        },
+        "M_TJ_TitaniumC": {
+          "roughness_min": 0.39,
+          "roughness_max": 0.56,
+          "pigment_factor": 0.15,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.105,
+          "metallic": 0.68,
+          "base_linear": [
+            0.304987,
+            0.318547,
+            0.313989,
+            1.0
+          ],
+          "viewport_color": [
+            0.304987,
+            0.318547,
+            0.313989,
+            1.0
+          ],
+          "viewport_roughness": 0.475,
+          "viewport_metallic": 0.68
+        },
+        "M_TJ_TitaniumD": {
+          "roughness_min": 0.42,
+          "roughness_max": 0.6,
+          "pigment_factor": 0.15,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.105,
+          "metallic": 0.6,
+          "base_linear": [
+            0.270498,
+            0.270498,
+            0.258183,
+            1.0
+          ],
+          "viewport_color": [
+            0.270498,
+            0.270498,
+            0.258183,
+            1.0
+          ],
+          "viewport_roughness": 0.51,
+          "viewport_metallic": 0.6
+        },
+        "M_TJ_InnerPetal": {
+          "roughness_min": 0.58,
+          "roughness_max": 0.76,
+          "pigment_factor": 0.13,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.1,
+          "metallic": 0.28,
+          "base_linear": [
+            0.462077,
+            0.396755,
+            0.323143,
+            1.0
+          ],
+          "viewport_color": [
+            0.462077,
+            0.396755,
+            0.323143,
+            1.0
+          ],
+          "viewport_roughness": 0.67,
+          "viewport_metallic": 0.28
+        },
+        "M_TJ_InnerPetalLight": {
+          "roughness_min": 0.54,
+          "roughness_max": 0.72,
+          "pigment_factor": 0.13,
+          "tonal_detail": 2.2,
+          "bump_strength": 0.1,
+          "metallic": 0.31,
+          "base_linear": [
+            0.552011,
+            0.473531,
+            0.391572,
+            1.0
+          ],
+          "viewport_color": [
+            0.552011,
+            0.473531,
+            0.391572,
+            1.0
+          ],
+          "viewport_roughness": 0.63,
+          "viewport_metallic": 0.31
+        },
+        "M_TJ_ReturnGrey": {
+          "base_linear": [
+            0.122139,
+            0.168269,
+            0.205079,
+            1.0
+          ],
+          "roughness": 0.49,
+          "specular_level": 0.34,
+          "coat_weight": 0.035,
+          "coat_roughness": 0.32,
+          "viewport_color": [
+            0.122139,
+            0.168269,
+            0.205079,
+            1.0
+          ],
+          "viewport_roughness": 0.49
+        },
+        "M_TJ_TankCap": {
+          "base_linear": [
+            0.051269,
+            0.074214,
+            0.095307,
+            1.0
+          ],
+          "roughness": 0.44,
+          "metallic": 0.0,
+          "specular_level": 0.34,
+          "coat_weight": 0.035,
+          "coat_roughness": 0.32,
+          "viewport_color": [
+            0.051269,
+            0.074214,
+            0.095307,
+            1.0
+          ],
+          "viewport_roughness": 0.44
+        },
+        "M_TJ_RimIvory": {
+          "base_linear": [
+            0.545724,
+            0.473531,
+            0.391572,
+            1.0
+          ],
+          "metallic": 0.29,
+          "specular_level": 0.42,
+          "viewport_color": [
+            0.545724,
+            0.473531,
+            0.391572,
+            1.0
+          ],
+          "viewport_roughness": 0.56,
+          "viewport_metallic": 0.29
+        },
+        "M_TJ_RimLining": {
+          "base_linear": [
+            0.351533,
+            0.296138,
+            0.23074,
+            1.0
+          ],
+          "roughness": 0.6,
+          "metallic": 0.28,
+          "specular_level": 0.42,
+          "viewport_color": [
+            0.351533,
+            0.296138,
+            0.23074,
+            1.0
+          ],
+          "viewport_roughness": 0.6,
+          "viewport_metallic": 0.28
+        },
+        "M_TJ_RimRelief": {
+          "base_linear": [
+            0.219526,
+            0.181164,
+            0.14996,
+            1.0
+          ],
+          "roughness": 0.64,
+          "metallic": 0.24,
+          "specular_level": 0.42,
+          "viewport_color": [
+            0.219526,
+            0.181164,
+            0.14996,
+            1.0
+          ],
+          "viewport_roughness": 0.64,
+          "viewport_metallic": 0.24
+        }
+      }
+    },
+    "shared": {
+      "ShoulderBand": {
+        "swatch": "62666a",
+        "roughness": [
+          0.31,
+          0.49
+        ],
+        "metallic": 0.72,
+        "users": [
+          "SM_TJ_Collar",
+          "SM_TJ_Rim"
+        ]
+      },
+      "SteelBand": {
+        "swatch": "777b7d",
+        "roughness": [
+          0.32,
+          0.51
+        ],
+        "metallic": 0.71,
+        "users": [
+          "SM_TJ_CollarEdge",
+          "SM_TJ_Rim"
+        ]
+      },
+      "Wings": {
+        "image": "TJ • Wings sheen",
+        "space": "Non-Color",
+        "size": [
+          2048,
+          2048
+        ],
+        "uv": "UV_Wings",
+        "materials": [
+          "Delta",
+          "EdgePanels"
+        ],
+        "min_max": [
+          -0.067,
+          0.058
+        ],
+        "neutral": 128,
+        "affected_pixels": 621015
+      },
+      "Fin": {
+        "image": "TJ • Fin sheen",
+        "space": "Non-Color",
+        "size": [
+          1024,
+          1024
+        ],
+        "uv": "UV_Fin",
+        "materials": [
+          "FinPaint",
+          "Rudder"
+        ],
+        "min_max": [
+          -0.051,
+          0.062
+        ],
+        "neutral": 128,
+        "affected_pixels": 203226
+      }
+    }
+  },
+  "delta": {
+    "objects": {
+      "new": [],
+      "changed": []
+    },
+    "shapes": {
+      "new": [],
+      "changed": []
+    },
+    "uvs": {
+      "new": [],
+      "changed": []
+    },
+    "slots": {
+      "new": [],
+      "changed": [
+        "SM_TJ_AftDeck",
+        "SM_TJ_AftFrame",
+        "SM_TJ_Backrest",
+        "SM_TJ_Bolster_L",
+        "SM_TJ_Bolster_R",
+        "SM_TJ_Bow",
+        "SM_TJ_Brow",
+        "SM_TJ_CabinSide_L",
+        "SM_TJ_CabinSide_R",
+        "SM_TJ_CanopyArch",
+        "SM_TJ_CanopyFlange_L",
+        "SM_TJ_CanopyFlange_R",
+        "SM_TJ_Coaming",
+        "SM_TJ_CollarEdge",
+        "SM_TJ_Cushion",
+        "SM_TJ_FrontBoss_L",
+        "SM_TJ_FrontBoss_R",
+        "SM_TJ_FrontBrace",
+        "SM_TJ_FrontCentreCap_L",
+        "SM_TJ_FrontCentreCap_R",
+        "SM_TJ_FrontDoorInset_L",
+        "SM_TJ_FrontDoorInset_R",
+        "SM_TJ_FrontDoor_L",
+        "SM_TJ_FrontDoor_R",
+        "SM_TJ_FrontInset_L",
+        "SM_TJ_FrontInset_R",
+        "SM_TJ_FrontLeafInset_L",
+        "SM_TJ_FrontLeafInset_R",
+        "SM_TJ_FrontLeaf_L",
+        "SM_TJ_FrontLeaf_R",
+        "SM_TJ_FrontStep_L",
+        "SM_TJ_FrontStep_R",
+        "SM_TJ_GlareShield",
+        "SM_TJ_HeadPad",
+        "SM_TJ_Headrest",
+        "SM_TJ_HubInset1_0_L",
+        "SM_TJ_HubInset1_0_R",
+        "SM_TJ_HubInset1_1_L",
+        "SM_TJ_HubInset1_1_R",
+        "SM_TJ_HubInset1_2_L",
+        "SM_TJ_HubInset1_2_R",
+        "SM_TJ_HubInset1_3_L",
+        "SM_TJ_HubInset1_3_R",
+        "SM_TJ_HubInset1_4_L",
+        "SM_TJ_HubInset1_4_R",
+        "SM_TJ_HubInset1_5_L",
+        "SM_TJ_HubInset1_5_R",
+        "SM_TJ_HubInset1_6_L",
+        "SM_TJ_HubInset1_6_R",
+        "SM_TJ_HubInset1_7_L",
+        "SM_TJ_HubInset1_7_R",
+        "SM_TJ_In_Adjuster_L",
+        "SM_TJ_In_Adjuster_R",
+        "SM_TJ_In_AftBank_L",
+        "SM_TJ_In_AftBank_R",
+        "SM_TJ_In_ArchFixings",
+        "SM_TJ_In_BootBand",
+        "SM_TJ_In_BraceFlanges_L",
+        "SM_TJ_In_BraceFlanges_R",
+        "SM_TJ_In_Brace_L",
+        "SM_TJ_In_Brace_R",
+        "SM_TJ_In_Carrier",
+        "SM_TJ_In_CombinerFoot",
+        "SM_TJ_In_ConsoleRail_L",
+        "SM_TJ_In_ConsoleRail_R",
+        "SM_TJ_In_ConsoleReturn_L",
+        "SM_TJ_In_ConsoleReturn_R",
+        "SM_TJ_In_Crest",
+        "SM_TJ_In_CrownBushing_L",
+        "SM_TJ_In_CrownBushing_R",
+        "SM_TJ_In_CrownLink",
+        "SM_TJ_In_CrownUpright_L",
+        "SM_TJ_In_CrownUpright_R",
+        "SM_TJ_In_CushionBacking",
+        "SM_TJ_In_CushionSeam",
+        "SM_TJ_In_EndCaps_centre",
+        "SM_TJ_In_EndCaps_left",
+        "SM_TJ_In_EndCaps_right",
+        "SM_TJ_In_Fascia",
+        "SM_TJ_In_Footwell_L",
+        "SM_TJ_In_Footwell_R",
+        "SM_TJ_In_GripCrown",
+        "SM_TJ_In_GripPlinth",
+        "SM_TJ_In_HeadCheek_L",
+        "SM_TJ_In_HeadCheek_R",
+        "SM_TJ_In_HeadCorners",
+        "SM_TJ_In_HousingSide_L",
+        "SM_TJ_In_HousingSide_R",
+        "SM_TJ_In_InnerRail_L",
+        "SM_TJ_In_InnerRail_R",
+        "SM_TJ_In_KeyCollars",
+        "SM_TJ_In_KeypadHousing",
+        "SM_TJ_In_Keys_centre",
+        "SM_TJ_In_Keys_left",
+        "SM_TJ_In_Keys_right",
+        "SM_TJ_In_LapEdge_L",
+        "SM_TJ_In_LapEdge_R",
+        "SM_TJ_In_LapTab_L",
+        "SM_TJ_In_LapTab_R",
+        "SM_TJ_In_LowerBead",
+        "SM_TJ_In_LowerReturn",
+        "SM_TJ_In_NeckFold_L",
+        "SM_TJ_In_NeckFold_R",
+        "SM_TJ_In_PowerGrip",
+        "SM_TJ_In_Projector",
+        "SM_TJ_In_RailInsert_L",
+        "SM_TJ_In_RailInsert_R",
+        "SM_TJ_In_RearCover",
+        "SM_TJ_In_RearFront",
+        "SM_TJ_In_RearInset_L",
+        "SM_TJ_In_RearInset_R",
+        "SM_TJ_In_RearReturn_L",
+        "SM_TJ_In_RearReturn_R",
+        "SM_TJ_In_RearTop",
+        "SM_TJ_In_Shade",
+        "SM_TJ_In_ShoulderKeys_L",
+        "SM_TJ_In_ShoulderKeys_R",
+        "SM_TJ_In_ShoulderRail_L",
+        "SM_TJ_In_ShoulderRail_R",
+        "SM_TJ_In_ShoulderTrim_L",
+        "SM_TJ_In_ShoulderTrim_R",
+        "SM_TJ_In_ShoulderWeb_L",
+        "SM_TJ_In_ShoulderWeb_R",
+        "SM_TJ_In_SideHem_L",
+        "SM_TJ_In_SideHem_R",
+        "SM_TJ_In_SidePanel_L",
+        "SM_TJ_In_SidePanel_R",
+        "SM_TJ_In_Sidebox_L",
+        "SM_TJ_In_Sidebox_R",
+        "SM_TJ_In_Standby_L",
+        "SM_TJ_In_Standby_R",
+        "SM_TJ_In_ThumbRest",
+        "SM_TJ_In_ToePad_L",
+        "SM_TJ_In_ToePad_R",
+        "SM_TJ_In_TopRails",
+        "SM_TJ_In_TrimPanel_L",
+        "SM_TJ_In_TrimPanel_R",
+        "SM_TJ_In_VisorMount_C",
+        "SM_TJ_In_VisorMount_L",
+        "SM_TJ_In_VisorMount_R",
+        "SM_TJ_In_WebSlider_L",
+        "SM_TJ_In_WebSlider_R",
+        "SM_TJ_In_WindowStrip_L",
+        "SM_TJ_In_WindowStrip_R",
+        "SM_TJ_MainCentreCap_L",
+        "SM_TJ_MainCentreCap_R",
+        "SM_TJ_MainCoverReturn0_L",
+        "SM_TJ_MainCoverReturn0_R",
+        "SM_TJ_MainCoverReturn2_L",
+        "SM_TJ_MainCoverReturn2_R",
+        "SM_TJ_MainDoorInset_L",
+        "SM_TJ_MainDoorInset_R",
+        "SM_TJ_MainDoor_L",
+        "SM_TJ_MainDoor_R",
+        "SM_TJ_MainLeafInset_L",
+        "SM_TJ_MainLeafInset_R",
+        "SM_TJ_MainLeaf_L",
+        "SM_TJ_MainLeaf_R",
+        "SM_TJ_MainLinkUpper_L",
+        "SM_TJ_MainLinkUpper_R",
+        "SM_TJ_MainLink_L",
+        "SM_TJ_MainLink_R",
+        "SM_TJ_MainPad_L",
+        "SM_TJ_MainPad_R",
+        "SM_TJ_NoseBand0",
+        "SM_TJ_NoseBand2",
+        "SM_TJ_NoseBand3",
+        "SM_TJ_NoseBand4",
+        "SM_TJ_RearCushionEdge_L",
+        "SM_TJ_RearCushionEdge_R",
+        "SM_TJ_Rim",
+        "SM_TJ_Seat",
+        "SM_TJ_SeatRail_L",
+        "SM_TJ_SeatRail_R",
+        "SM_TJ_SeatSide_L",
+        "SM_TJ_SeatSide_R",
+        "SM_TJ_ShoulderPad_L",
+        "SM_TJ_ShoulderPad_R",
+        "SM_TJ_SillPad0",
+        "SM_TJ_SillPad1",
+        "SM_TJ_Sill_L",
+        "SM_TJ_Sill_R",
+        "SM_TJ_Tub",
+        "SM_TJ_TubSide_L",
+        "SM_TJ_TubSide_R"
+      ]
+    },
+    "packed": {
+      "new": [
+        "TJ • Fin sheen",
+        "TJ • Wings sheen"
+      ],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/visual/finish_branch.py": "ea0ce19cf69031d1a2b33e9eff7c7e08b3580b9bc06a1fd2319a3a5e23a187ae",
+    "production/flight/visual/parts.py": "f7cd98159dcaffc588d74d542c1dc7e005abc570d0a9471d06240f100ead732e",
+    "production/flight/visual/r03/cabin_coverage.py": "1c0c0d7a062f9ff99669c9eac7d336aeeb0d42d7b7a6c9f5461ef8aed263b82e",
+    "production/flight/visual/r03/exterior_coverage.py": "f7e2d63b0f1f4227bf49359fe111e87b2c13eba19f7de86e64741e3abc5fe475",
+    "production/flight/visual/r03/gear_coverage.py": "d84f48a5332348bdf1f80775cb18bcc5bbc4770c9c6dd2c2b4a8c2ec7b292c4b",
+    "production/flight/visual/r03/pass_art.py": "00f9c743de92ba264b08485a1c80fb98b2227742d6d1293a2da01c51df93f172",
+    "production/flight/visual/r03/satin.py": "e193930c88a2d64a169c2fd9be4f3a6798fa37e4baf2f4610c34e610fdfdf9e9"
+  },
+  "before": {
+    "objects": "f6d85f420c071e7628c560ff11cdf47abefce5cd2416d4d6ea1e398cd052cf97",
+    "shapes": "d0d709254455febb081ddc75287cb2bea236bd24ddd4db057a8389c80342b558",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "083aeda893a6e199c5f9d0b6cb2e64206d47ab28c8bf89f1ccea981c94ae3053",
+    "slots": "82e1d321ee963329ffee6038094abb1e86efbc545bb9b0677c0160cebe61f785",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "58349cea97471dbb4a442997c7016f29a7805cde130d6a86c2d9a39485dc9914"
+  },
+  "after": {
+    "objects": "f6d85f420c071e7628c560ff11cdf47abefce5cd2416d4d6ea1e398cd052cf97",
+    "shapes": "d0d709254455febb081ddc75287cb2bea236bd24ddd4db057a8389c80342b558",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "083aeda893a6e199c5f9d0b6cb2e64206d47ab28c8bf89f1ccea981c94ae3053",
+    "slots": "73110fa4325d5fdfe73314bfbaebca2ceebc071b8b1691f0e67c49191b3da500",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "0dfe53f9c050fc90a89d1edbcabce53aca9451c22bed92ef61b05fb5979aeb05"
+  },
+  "new_data_maps": {
+    "TJ • Fin sheen": "24c52bb86751bceacea506afb72c5f003faaa89ebee03b9ace6239511527cfb6",
+    "TJ • Wings sheen": "f04a55b866fa3511380aa65d80426fa9854b4fcca0295ef684ffaadb01f56d5c"
+  }
+}
