@@ -1,0 +1,90 @@
+{
+  "revision": "mac-visual-r36",
+  "file": "Tejas-Mk1-visual-r36.blend",
+  "sha256": "12290193fd4d87ac0d2e5a987d5588b4eee5fad1b11250b9f4aadd46cc942146",
+  "direct_parent": "production/evidence/mac-visual-r35/Tejas-Mk1-visual-r35.blend",
+  "direct_parent_sha256": "5583a22d0c5b8b19364547f6b9da68180602fe55d5da17f3bdb3ca483fedb423",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Add one removable striped loop on the empty seat, using the DDR photograph as a provisional visual reference.",
+  "changes": {
+    "added": "SM_TJ_In_PanLoop",
+    "tube_vertices": 1552,
+    "vertices": 1852,
+    "faces": 1784,
+    "limit": "Static visual approximation. Shape, angle, stripe count and seating unresolved. Webbing and grip untouched."
+  },
+  "delta": {
+    "objects": {
+      "changed": [],
+      "new": [
+        "SM_TJ_In_PanLoop"
+      ],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [],
+      "new": [
+        "SM_TJ_In_PanLoop"
+      ],
+      "removed": []
+    },
+    "curves": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "slots": {
+      "changed": [],
+      "new": [
+        "SM_TJ_In_PanLoop"
+      ],
+      "removed": []
+    },
+    "actions": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/next.py": "124f903c338a902c511a6dce2dcc524f54c35852423f5a260a1cb36a10d7c4db",
+    "production/flight/visual/r36/pass_art.py": "d048982f4b091725113ab7b502d62dfd601191c8403e6ec1b977de533a756fd3"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d0c7bafa29bd2b9ab30bea933d492253dd98bfc555a55815b6d0c8fe7430ecb1",
+    "shapes": "d08bd4c67d8805650ef6e60a0af00a681bb86d58f74e888fe6ceb00c01e7fa69",
+    "curves": "e1900931c45d541833b81b5d80929dd1e00292a4fe88702da0783738ae5a2a83",
+    "uvs": "107da0f77556346b12bd25d4779687e36ed2ab1efa69b7282d43bc9198b8b7ce",
+    "slots": "4327c616847009c6cec98bdeaee31b79060979fda5e0ad75117ef65e3943cdac",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "b76f16450e3a9bbc610bf20fae2ee5ffe476c1e124a828651c72b85315573ec6"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d7f2d33980e7cd3260cfac15e58eefe22cdf7e2d1482d085f65b51badc12f7be",
+    "shapes": "7c44e311b124482c2a3705e804f3807f9068e28a252caea9598c29c0ad98843b",
+    "curves": "e1900931c45d541833b81b5d80929dd1e00292a4fe88702da0783738ae5a2a83",
+    "uvs": "107da0f77556346b12bd25d4779687e36ed2ab1efa69b7282d43bc9198b8b7ce",
+    "slots": "0e26069be8c0f4cd55af8fdacd7c85c21eb2c67e2b970ead7a2eeadc4d0a0a99",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "b76f16450e3a9bbc610bf20fae2ee5ffe476c1e124a828651c72b85315573ec6"
+  },
+  "new_data_maps": {}
+}

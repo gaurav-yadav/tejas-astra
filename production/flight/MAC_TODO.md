@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · Selected 36.** [Blender copy](../evidence/mac-visual-r36/Tejas-Mk1-visual-r36.blend) · [Compare the empty seat](../evidence/mac-visual-r36/review.html#vacant/three/marks) · [Review](../evidence/mac-visual-r36/review.md). One removable striped loop. Keep the grip, webbing and earlier animations.
+
 **20 December 2026 IST · Selected 35.** [Blender copy](../evidence/mac-visual-r35/Tejas-Mk1-visual-r35.blend) · [Five photo crops](../evidence/mac-visual-r35/review.html#port/three/marks) · [Review](../evidence/mac-visual-r35/review.md). Check the upper and lower rows on both outer screens. The image openings and the centre unit stay fixed.
 
 **20 December 2026 IST · Selected 34.** [Blender copy](../evidence/mac-visual-r34/Tejas-Mk1-visual-r34.blend) · [Frontlines left](../evidence/mac-visual-r34/review.html#port/three/marks) · [Frontlines right](../evidence/mac-visual-r34/review.html#star/three/marks) · [Review](../evidence/mac-visual-r34/review.md). Keep the second lower-face study, with slightly less ledge height and more space around the ring. The reviewer checked 24 pairs, with five photo comparisons. Check the key spread and paired window positions separately.

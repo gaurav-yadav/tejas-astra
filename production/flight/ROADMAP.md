@@ -2,9 +2,9 @@
 
 **Build order · 19 December 2026**
 
-[Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Current aircraft](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
+[Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [P5-r04 master](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
 
-**Review the [current Mac study](MAC_TODO.md) and [r04 cockpit layout](../evidence/mac-cockpit-r04/review.html).** Check the chosen panel, forward sightline, digital airspeed and vertical-speed needle together. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior.
+**Review the [newest Mac candidate](MAC_MOTION.md) and the [r04 cockpit layout study](../evidence/mac-cockpit-r04/review.html).** Check the chosen panel, forward sightline and test indications together. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior.
 
 P5-r04 is the accepted exterior. The flight versions below are proposed milestones. The existing model includes the seat and surrounding shapes visible from outside. The separate Mac cockpit is a first-person visual study with test graphics. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
 
@@ -26,7 +26,7 @@ The existing [open cockpit](../evidence/P5-r04/new_highSeat_073.png) and [closed
 
 The [first photo sheet](cockpit/references.html) and [layout brief](cockpit/LAYOUT.md) guided r01–r03. The [r04 branch](../evidence/mac-cockpit-r04/Tejas-Mk1-cockpit-r04.blend) applies the [assembly research](cockpit/RESEARCH.md). [09 · Chosen panel](cockpit/footage.html#variants) and [10 · Panel depth](cockpit/footage.html#depth) show the same design. The 2019 IAF view resolves the right edge. The left side and housing depth remain provisional. Check the [before and after](../evidence/mac-cockpit-r04/review.html#mount/mix) and [independent findings](../evidence/mac-cockpit-r04/review.md#review-result).
 
-**Review the default eye.** The [seated view](../evidence/mac-cockpit-r04/review.html#forward) includes the centreline and both indications at 17° down. Looking [straight ahead](../evidence/mac-cockpit-r04/review.html#level-eye) crops the readings. Check how the [lower viewpoint](../evidence/mac-cockpit-r04/review.html#forward/lower) affects the grip overlap. The [offline instrument demo](cockpit/displays/index.html) supplied the **TEST DATA**. The [connection map](cockpit/CONNECTIONS.md) explains the separate Windows work.
+**Review the r04 default eye.** The [seated view](../evidence/mac-cockpit-r04/review.html#forward) includes the centreline and both indications at 17° down. Looking [straight ahead](../evidence/mac-cockpit-r04/review.html#level-eye) crops the readings. Check how the [lower viewpoint](../evidence/mac-cockpit-r04/review.html#forward/lower) affects the grip overlap. The [offline instrument demo](cockpit/displays/index.html) supplied the **TEST DATA**. The [connection map](cockpit/CONNECTIONS.md) records subsequent display milestones and the separate Windows work.
 
 ## Parallel work · Establish a playable test aircraft
 

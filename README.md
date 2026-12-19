@@ -8,10 +8,12 @@
 
 **Motion players** · [30 · Parked to rollout](production/evidence/mac-cycle-30/review.html#1/cycle/forward) · [21 · Four views](production/evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](production/evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](production/evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](production/evidence/mac-nose-28/review.html#241/nose/forward)
 
-**[Mac visual 35](production/evidence/mac-visual-r35/Tejas-Mk1-visual-r35.blend)** · [Left](production/evidence/mac-visual-r35/review.html#port/three/marks) · [Right](production/evidence/mac-visual-r35/review.html#star/three/marks) · [Review](production/evidence/mac-visual-r35/review.md). The square rows sit closer together and the paired windows move up. The centre display remains as before.
+**[Mac visual 36](production/evidence/mac-visual-r36/Tejas-Mk1-visual-r36.blend)** · [Seat comparison](production/evidence/mac-visual-r36/review.html#vacant/three/marks) · [Grip clearance](production/evidence/mac-visual-r36/review.html#gap/change) · [Review](production/evidence/mac-visual-r36/review.md). The small yellow loop is separate and provisional. This copy includes [35’s panel changes](production/evidence/mac-visual-r35/review.html#port/three/marks).
 
 <details>
-<summary>Earlier visual studies · 10 through 34</summary>
+<summary>Earlier visual studies · 10 through 35</summary>
+
+**[Mac visual 35](production/evidence/mac-visual-r35/Tejas-Mk1-visual-r35.blend)** · [Left](production/evidence/mac-visual-r35/review.html#port/three/marks) · [Right](production/evidence/mac-visual-r35/review.html#star/three/marks) · [Review](production/evidence/mac-visual-r35/review.md). The square rows sit closer together and the paired windows move up. The centre display remains as before.
 
 **[Mac visual 34](production/evidence/mac-visual-r34/Tejas-Mk1-visual-r34.blend)** · [Left ledge](production/evidence/mac-visual-r34/review.html#port/three/marks) · [Right face](production/evidence/mac-visual-r34/review.html#star/three/marks) · [Seated](production/evidence/mac-visual-r34/review.html#panel/change) · [Review and limits](production/evidence/mac-visual-r34/review.md). The two lower plates have different static faces and the pale strips are clearer below the five keys. This copy retains the moving port rim from 33. P5-r04 remains the accepted aircraft.
 

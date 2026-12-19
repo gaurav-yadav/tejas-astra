@@ -4,10 +4,12 @@
 
 **Motion players** · [30 · Parked to rollout](evidence/mac-cycle-30/review.html#1/cycle/forward) · [21 · Four views](evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
 
-**20 December 2026 · [Mac visual 35](evidence/mac-visual-r35/Tejas-Mk1-visual-r35.blend).** [Frontlines](evidence/mac-visual-r35/review.html#star/three/marks), [LIMA](evidence/mac-visual-r35/review.html#lima/three/marks) and [vacant view](evidence/mac-visual-r35/review.html#vacantL/three/marks) support closer key rows on the two outer bezels. The right windows still sit low in one view. [Camera and fit limits](evidence/mac-visual-r35/review.md).
+**20 December 2026 · [Mac visual 36](evidence/mac-visual-r36/Tejas-Mk1-visual-r36.blend).** [The loop](evidence/mac-visual-r36/review.html#loop/pair/marks) is a separate mesh. The [two profiles](evidence/mac-visual-r36/review.html#gap/change) show visible space behind the grip. The source does not establish the centre fitting or strap pose. [Review](evidence/mac-visual-r36/review.md).
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 34</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 35</summary>
+
+**20 December 2026 · [Mac visual 35](evidence/mac-visual-r35/Tejas-Mk1-visual-r35.blend).** [Frontlines](evidence/mac-visual-r35/review.html#star/three/marks), [LIMA](evidence/mac-visual-r35/review.html#lima/three/marks) and [vacant view](evidence/mac-visual-r35/review.html#vacantL/three/marks) support closer key rows on the two outer bezels. The right windows still sit low in one view. [Camera and fit limits](evidence/mac-visual-r35/review.md).
 
 **20 December 2026 · [Mac visual 34](evidence/mac-visual-r34/Tejas-Mk1-visual-r34.blend).** The [two ledges](evidence/mac-visual-r34/review.html#lower/change) are now visible between the projecting corners. The [left ring](evidence/mac-visual-r34/review.html#port/three/marks) and [right dark circle](evidence/mac-visual-r34/review.html#star/three/marks) replace the speculative pairs. [Independent review](evidence/mac-visual-r34/review.md) passed 24 pairs with reservations about colour and reflections. The upper artwork and actions carry through. P5-r04 remains unchanged.
 

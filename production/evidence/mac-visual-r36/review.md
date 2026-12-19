@@ -1,0 +1,23 @@
+# Tejas Mk1 · Empty seat
+
+[Open the 36 copy](Tejas-Mk1-visual-r36.blend) · [Whole seat](review.html#vacant/three/marks) · [Arc](review.html#loop/three/marks) · [Left profile](review.html#gap/change) · [Right profile](review.html#gapR/change) · [Head down](review.html#glance/change)
+
+**Keep the small striped loop as a provisional, removable detail.** In the [vacant DDR photograph](https://x.com/delhidefence/status/1088737396886302725), a striped oval stands between the seat cushion and the bottom of the grip. Sun catches the top. The dark stripes turn along both sides. A separate black circular fitting and folded straps obscure the lower end. The photo's airframe and exposure date are unverified.
+
+The [two crops](review.html#loop/pair/marks) come from **one image**. In the wide view the centre of the loop sits just ahead of the end of the left strap. The stripe spacing, section, tilt, low dark edging and colour are estimates. I chose the perspective, crop and points by eye. There is no camera calibration or measured size. The pins on 35 mark the empty area of the cushion where 36 adds the loop. **Full frame** restores each original view.
+
+The [evidence note](../../flight/cockpit/RESEARCH.md#vacant-seat-and-striped-loop--20-december-2026) distinguishes the [Martin-Baker Tejas identification](https://martin-baker.com/notice/7719/) from the [other seats](../../../References/Finish-19c/README.md#family-comparisons-only). The other variants support a visual motif and differ in fit. We still lack an independently identified vacant production seat from this angle. The study keeps its original loose straps. The large centre fitting, exact arrangement of buckles and visible writing in the photograph remain unresolved. No function or motion is assigned to the new shape.
+
+## Making the copy
+
+I used [Blender Python](../../flight/visual/r36/pass_art.py) to add a single mesh, `SM_TJ_In_PanLoop`, directly to a copy of [35](../mac-visual-r35/study.json). The centreline is a resampled curve. The dark and yellow materials follow a diagonal around the curved surface. The dark base is part of that mesh. All mesh and material changes were scripted. Reference picks and art direction were manual. The saved scene keeps the original eye and lighting.
+
+* The first trial showed the silhouette. Adding a low border and adjusting the curve brought the top close to the grip. A side view revealed a near-contact impression despite the surface test. I reduced the forward lean, then straightened the ends where the stripes meet the lower edging. The fourth trial keeps visible space on both [left](review.html#gap/36) and [right](review.html#gapR/36).
+* Compare [day](review.html#loop/36), [side light](review.html#loopSun/36) and [dim](review.html#loopDim/36). The yellow is easiest to see from the [downward eye](review.html#down/36). The covered upper view and bolsters make several exterior views inconclusive. The [grip view](review.html#hand/36) still makes the gap look small.
+* [Reopen](reopen.json) matches the [study](study.json) with 635 objects, 48 packed images, 32 actions and the same 673 frames. No existing shape, action, parent, display surface or packed image changed. The [seat check](seat-check.json) found no overlapping faces against the checked grip parts, lap fittings, straps or seam. The low edging and ends intentionally overlap the underlying cushion. These are evaluated surfaces in the artwork, with no conclusion about a real installation.
+
+## Review
+
+Euclid checked all 19 pairs at sheet scale and enlarged the seat, both profiles, light changes, down and canopy views. The reviewer verified both marked crops against the local source, the model identity and all 38 [image hashes](captures.json). The review passed with a slight jagged stripe edge in the left profile and uncertainty about the base and size. The [offline check](viewer-check.json) exercised both screen sizes, comparisons, wipes and crop changes. The photographs stay on the research machine. DCS rendering, seat position in the simulator, materials and binding are untested.
+
+The [seven display surfaces](display-check.json), [upper paint](paint-check.json), [canopy](canopy-check.json), [brakes](motion-check.json), [trailing edges](wing-check.json), [front linkage](link-check.json), [door edges](join-check.json), [main supports](brace-check.json), [clean](surface-check.json) and [paired](tank-check.json) surfaces and [mixed poses](mixed-check.json) passed their repeat checks on this copy. The two integer-frame scrubs ([clean](scrub-clean.json) and [tanks](scrub-pair.json)) cover both directions. These checks leave the continuous visual review separate.
