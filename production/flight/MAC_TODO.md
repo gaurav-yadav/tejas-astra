@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · 30 · Parked to rollout.** [Play](../evidence/mac-cycle-30/review.html#1/cycle/forward) · [Review](../evidence/mac-cycle-30/review.md). The clean flight display study and gear share one 673-frame cycle. The first part of the rear-panel deflection and the wheel contact during settle need alternate coverage. The canopy uses the earlier edge.
+
 **20 December 2026 IST · Selected 33.** [Blender copy](../evidence/mac-visual-r33/Tejas-Mk1-visual-r33.blend) · [Open](../evidence/mac-visual-r33/review.html#B-0073/three/marks) · [Closed](../evidence/mac-visual-r33/review.html#M-0337/three/marks) · [Report](../evidence/mac-visual-r33/review.md). Keep the new loop and port taper. The reviewer rechecked the closed edge under grazing light and two revised picks. The opening remains smaller than the WAC image suggests. Recheck this side in the combined motion review.
 
 **20 December 2026 IST · 21 · Four views.** [Play](../evidence/mac-combined-21/review.html#1/all/forward) · [Review](../evidence/mac-combined-21/review.md). All four views share a frame. Select a tile to watch in detail. The ground retest resolves the shadow question for five clean samples. This is the earlier 21 aircraft. Check the later front gear, seat and hood separately.

@@ -6,7 +6,7 @@
 
 **P5-r04 is the accepted exterior.** On 17 December 2026 the user selected this single-seat aircraft as the one working build. It wears the fictional Indian Air Force identity **LA-5097**. It opens parked with the canopy closed, the seat empty and the optional tanks hidden. The exterior includes a cockpit visible through the glass.
 
-**Motion players** · [21 · Four views](production/evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](production/evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](production/evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](production/evidence/mac-nose-28/review.html#241/nose/forward)
+**Motion players** · [30 · Parked to rollout](production/evidence/mac-cycle-30/review.html#1/cycle/forward) · [21 · Four views](production/evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](production/evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](production/evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](production/evidence/mac-nose-28/review.html#241/nose/forward)
 
 **[Mac visual 33](production/evidence/mac-visual-r33/Tejas-Mk1-visual-r33.blend)** · [Raised left rim](production/evidence/mac-visual-r33/review.html#B-0073/three/marks) · [Front quarter](production/evidence/mac-visual-r33/review.html#W-0073/three/marks) · [Closed in grazing light](production/evidence/mac-visual-r33/review.html#seamRake-0001/wipe) · [Review and limits](production/evidence/mac-visual-r33/review.md). The short loop follows the existing canopy action. The opening still reads smaller than in the WAC photo. This Mac study continues directly from 32. The accepted aircraft remains P5-r04.
 

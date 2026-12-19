@@ -1,0 +1,48 @@
+{
+ "verify": "936c593656bec656a4781687a36ea634937462459cdf0473f7c2d59c42b30471",
+ "source": "082d19aad674be1caae5887606605acf5652f5b3441b0f7914056bbe2fd02aea",
+ "encode": "d3448b4bfc851afd9072b7a626612b691330ebe27ffeb9e5df2106b5ca2f602d",
+ "results": {
+  "forward": {
+   "sha256": "8720b5b5d3b5c589bce5f306e46f7004aa1cb1d232c41f8f7cd6ac0737a0fe11",
+   "frame_count": 673,
+   "max_timestamp_error_seconds": 3.333333342681044e-07,
+   "raster_per_tile": [
+    480,
+    270
+   ],
+   "views": {
+    "cycle": {
+     "count": 673,
+     "mean_absolute_rgb": 2.3225,
+     "worst_mean": 2.5853,
+     "worst_mean_frame": 60,
+     "largest_single_channel_error": 64,
+     "most_channels_over_20_fraction": 0.0013606,
+     "most_over_20_frame": 78
+    }
+   }
+  },
+  "reverse": {
+   "sha256": "0bac2e4b28f18704209b5a806e0e9b8defc23590b64af46da122bfc5cfb83d84",
+   "frame_count": 673,
+   "max_timestamp_error_seconds": 3.333333342681044e-07,
+   "raster_per_tile": [
+    480,
+    270
+   ],
+   "views": {
+    "cycle": {
+     "count": 673,
+     "mean_absolute_rgb": 2.3228,
+     "worst_mean": 2.5819,
+     "worst_mean_frame": 61,
+     "largest_single_channel_error": 66,
+     "most_channels_over_20_fraction": 0.0013066,
+     "most_over_20_frame": 78
+    }
+   }
+  }
+ },
+ "note": "Half-width, half-height RGB. Error frame indices are 1-based positions in scene_frames in the forward order. These comparisons check delivery, not artistic quality."
+}

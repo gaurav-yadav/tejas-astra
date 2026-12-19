@@ -12,6 +12,7 @@ Select a film by the version that supplied its frames. Newer copies can differ. 
 
 | Film | Sequence | Scope |
 | --- | --- | --- |
+| [30 · Parked to rollout](../evidence/mac-cycle-30/review.html#1/cycle/forward) | 1–673 · 10 shots | One clean cycle including the revised nose gear and left instruments. Later seat and hood excluded. [Review](../evidence/mac-cycle-30/review.md) |
 | [21 · Four views](../evidence/mac-combined-21/review.html#1/all/forward) | 1–673 · 4 × 673 frames | Clean, seat, tanks and detail together. Earlier cockpit and front wheels. [Review](../evidence/mac-combined-21/review.md) |
 | [32 · Canopy inside and out](../evidence/mac-visual-r32/travel.html#25/all/forward) | 25–145 · 121 pairs | Seated and starboard views with the finer rim finish. Before the port edge change. [Review](../evidence/mac-visual-r32/review.md#inside-and-outside-in-motion) |
 | [27 · Cockpit scan](../evidence/mac-scan-27/review.html#277/scan/forward) | 277–505 · 229 frames | Forward, left, lower centre, right and back. Shows the earlier upper-left surround. [Review](../evidence/mac-scan-27/review.md) |
@@ -117,6 +118,7 @@ The inherited 601-frame presentation at 24 fps provides comparison poses, extend
 - [x] Revisit the broad shadow under 21 in [the five rollout views](../evidence/mac-combined-21/ground.html#601/all/marks). The [independent contact retest](../evidence/mac-combined-21/ground.md#independent-review) clears the main wheels in both close views and the rear angle. Keep the supporting angles available with the film. The wide shot alone remains hard to read.
 - [x] Inspect the continuous turning, folding and return ranges on 28. The reviewer covered seven sheets and 32 original images. Keep the floor projection, spin direction and hidden surfaces provisional. Both playback directions reached their endpoints. [Evidence](../evidence/mac-nose-28/review.md)
 - [x] Review the full 21 sequence from four synchronised cameras. Keep the five ground retests beside the distant view. Each track received independent review. [Evidence](../evidence/mac-combined-21/review.md)
+- [x] Review the 30 edit in ten shots. The reviewer examined 13 sheets and 70 enlarged originals. Preserve the three framing findings for the later joined review. [Evidence](../evidence/mac-cycle-30/review.md)
 - [ ] Complete the combined moving review with all groups covered on the integrated candidate. Keep the visual actions independently adjustable. Have an independent reviewer inspect the actual revision and record the supported movements, provisional choices and any remaining defects. The [P4-r08 reopened decision](../QA_REPORT.md#p4-reopened--17-december-2026) shows why body-relative direction matters even when the wheels disappear correctly.
 
 ## Cockpit · In parallel

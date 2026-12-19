@@ -2,7 +2,7 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [P5-r04 viewer](evidence/P5-r04/review.html) · [Independent findings](evidence/P5-r04/review.md) · [Archive](history/index.html#P5-r04)
 
-**Motion players** · [21 · Four views](evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
+**Motion players** · [30 · Parked to rollout](evidence/mac-cycle-30/review.html#1/cycle/forward) · [21 · Four views](evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
 
 **20 December 2026 · [Mac visual 33](evidence/mac-visual-r33/Tejas-Mk1-visual-r33.blend).** The [port edge](evidence/mac-visual-r33/review.html#B-0073/three/marks) tapers into a short dark loop below the first fittings. The previous glass, right side and actions carry through. [Independent review and retest](evidence/mac-visual-r33/review.md#independent-review) covered 35 pairs including [a second light](evidence/mac-visual-r33/review.html#seamRake-0001/wipe). The [WAC opening](evidence/mac-visual-r33/review.html#W-0073/three/marks) remains small. P5-r04 and pass status unchanged.
 
