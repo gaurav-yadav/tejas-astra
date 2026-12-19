@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · Selected 32.** [Blender copy](../evidence/mac-visual-r32/Tejas-Mk1-visual-r32.blend) · [Closed](../evidence/mac-visual-r32/review.html#A2-0001/three/marks) · [Lifted](../evidence/mac-visual-r32/review.html#Wflat-0073/three/marks) · [Review](../evidence/mac-visual-r32/review.md). The dark row stays with the moving shoulder. The fixed flange has paler marks. The independent reviewer passed 29 still pairs. The open end, exact count and DCS rendering remain uncertain.
+
 **20 December 2026 IST · Exterior recheck on 31.** [Compare the fin and profiles](../evidence/mac-visual-r31/airframe.html#AFP/pair/marks) · [Independent findings](../evidence/mac-visual-r31/airframe.md). Keep the normal-range shape. The small step on the cap face, dark foot line and exposed nose support remain estimates. No new aircraft for this review.
 
 **20 December 2026 IST · Selected 31.** [Blender copy](../evidence/mac-visual-r31/Tejas-Mk1-visual-r31.blend) · [Seat markings](../evidence/mac-visual-r31/review.html#sideL/pair/marks) · [Cloth](../evidence/mac-visual-r31/review.html#down/three/marks) · [Review](../evidence/mac-visual-r31/review.md). Both printed plates face outward with upright lettering. The colour, exact words, far side and loose belt arrangement remain estimates. Retain the 30 short joins and the earlier motion. Check both rims against open and closed views.
