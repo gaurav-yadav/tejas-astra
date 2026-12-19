@@ -2,6 +2,11 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [P5-r04 viewer](evidence/P5-r04/review.html) · [Independent findings](evidence/P5-r04/review.md) · [Archive](history/index.html#P5-r04)
 
+**20 December 2026 · [Mac visual 21](evidence/mac-visual-r21/Tejas-Mk1-visual-r21.blend).** [The test menu](evidence/mac-visual-r21/review.html#panel/373/change/crop) is clearer, and three screens now catch a stronger reflection. [Independent review](evidence/mac-visual-r21/review.md#independent-review) passed the sampled stills with a glare caveat. All 32 actions and the geometry carry forward from 20. The [2017 low view](evidence/mac-visual-r21/review.html#front/1/pair/marks) leaves the keypad and grip positions uncertain. P5-r04 remains accepted.
+
+<details>
+<summary>Earlier Mac studies · cockpit and exterior through visual 20</summary>
+
 **20 December 2026 · [Mac visual 20](evidence/mac-visual-r20/Tejas-Mk1-visual-r20.blend).** [Body alignment](evidence/mac-visual-r20/review.html#runR/1/overlay) and [floor alignment](evidence/mac-visual-r20/review.html#groundL/1/three) show the change from 19. The same wheels and crown keep the parked height. Both [ground films](evidence/mac-visual-r20/review.html#rollOut/205/split) and 43 pairs passed [sample review](evidence/mac-visual-r20/review.md#independent-review). Cap face, short visible front support, fore-and-aft wheel positions and real loading remain open. New main-screen finish and the combined motion review proceed together. P5-r04 stands.
 
 **20 December 2026 · [Mac visual 19](evidence/mac-visual-r19/Tejas-Mk1-visual-r19.blend).** [The combiner](evidence/mac-visual-r19/review.html#pane/373/wipe) now has a soft angle-dependent cast and a fine edge. The three glossy faces have a darker finish, and the paired stroke is thinner. [Paired film](evidence/mac-visual-r19/review.html#motion/49/split) · [Visual review](evidence/mac-visual-r19/review.md). The tone and visibility vary with light and exposure. All geometry and motion carry forward.
@@ -35,6 +40,8 @@
 **Exterior follow-up.** Two [open-canopy comparisons](../References/Cockpit-19/open-rim-check.png) show a larger apparent gap above the windscreen in the model. The [existing pose](evidence/mac-cockpit-r04/review.html#guide17/mix) is shared by r03 and r04. Resolve this with additional evidence before changing the opening motion.
 
 **18 December 2026 · [Mac cockpit study r03](evidence/mac-cockpit-r03/review.html).** The [separate branch](evidence/mac-cockpit-r03/Tejas-Mk1-cockpit-r03.blend) added a provisional seat view and original panel with static TEST DATA. [Try the instruments](flight/cockpit/displays/index.html) or review the [checklist](flight/MAC_TODO.md). The [glass retest](evidence/mac-cockpit-r02/review.md) retained the exterior response. Two new [inner liners](evidence/mac-cockpit-r03/review.html#forward-shade) blocked light from the runway that showed through the closed sills. The [independent review](evidence/mac-cockpit-r03/review.md#review-result) passed the seated visibility check at 17° down. This is the direct parent of the r04 study.
+
+</details>
 
 **17 December 2026 · The user selected P5-r04 as the single working exterior.** The root file is the reviewed aircraft, with a closed canopy, empty seat, fictional LA-5097 paint and the optional tanks off at frame 1. Both the clean and paired appearances use the same scene. The [pose viewer](evidence/P5-r04/review.html#poses) uses r04 renders. The older studio film shows r02.
 

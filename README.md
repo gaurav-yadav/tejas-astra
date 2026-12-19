@@ -6,6 +6,11 @@
 
 **P5-r04 is the accepted exterior.** On 17 December 2026 the user selected this single-seat aircraft as the one working build. It wears the fictional Indian Air Force identity **LA-5097**. It opens parked with the canopy closed, the seat empty and the optional tanks hidden. The exterior includes a cockpit visible through the glass.
 
+**[Mac visual 21](production/evidence/mac-visual-r21/Tejas-Mk1-visual-r21.blend)** · [Read the panel](production/evidence/mac-visual-r21/review.html#panel/373/change/crop) · [Test the glare](production/evidence/mac-visual-r21/review.html#rightCard/373/change) · [Check the footage](production/evidence/mac-visual-r21/review.html#front/1/pair/marks) · [Evidence](production/evidence/mac-visual-r21/review.md). Start here for the combined visual study. The updated glass and keypad reuse the existing cockpit, synthetic examples and 673-frame animation. In-simulator behaviour is still untested.
+
+<details>
+<summary>Earlier visual studies · 10 through 20</summary>
+
 **[Mac visual 20](production/evidence/mac-visual-r20/Tejas-Mk1-visual-r20.blend)** · [Stance](production/evidence/mac-visual-r20/review.html#runR/1/overlay) · [Fin](production/evidence/mac-visual-r20/review.html#finL/1/change) · [On the wheels](production/evidence/mac-visual-r20/review.html#settle/589/split) · [Evidence](production/evidence/mac-visual-r20/review.md). A lower parked body and taller exposed fin share the same 4.40-unit envelope. Both short films passed sampled review. The reduced nose support, cap end and simulated loading remain provisional.
 
 **[Mac visual 19](production/evidence/mac-visual-r19/Tejas-Mk1-visual-r19.blend)** · [Look through the HUD](production/evidence/mac-visual-r19/review.html#pane/373/wipe) · [Check the LIMA view](production/evidence/mac-visual-r19/review.html#A3Day/1/three) · [Compare canopy motion](production/evidence/mac-visual-r19/review.html#motion/49/split) · [Film](production/evidence/mac-visual-r19/views/together.mp4). The [finish study](production/evidence/mac-visual-r19/review.md) also tones down the inserts and narrows the crown line.
@@ -27,6 +32,8 @@
 **[Mac visual 11](production/evidence/mac-visual-r11/Tejas-Mk1-visual-r11.blend)** · [Play the air brakes](production/evidence/mac-visual-r11/review.html) · [Try the offline cockpit](production/flight/cockpit/instruments/index.html#close/climb) · [Read the handoff](production/flight/MAC_MOTION.md). The two brake curves are in Blender. The changing test readings are in the separate browser study. Open the HTML files in a local checkout.
 
 **[Mac visual candidate · 10](production/evidence/mac-visual-r10/Tejas-Mk1-visual-r10.blend)** · [Overview](production/evidence/mac-visual-r10/overview.png) · [Complete aircraft](production/evidence/mac-visual-r10/review.html#wholeR/day/after) · [Landing comparison](production/evidence/mac-visual-r10/brakes/review.html#pass19/day/three) · [Gear return](production/evidence/mac-visual-r10/return/review.html#wellR306/day/pair) · [Findings](production/evidence/mac-visual-r10/review.md). The candidate combines the Mac cockpit, finish and [09 silhouette work](production/evidence/mac-visual-r09/height.html) with separate upper air brakes. Both open by hand on a copy using the [static inspection poses](production/evidence/mac-visual-r10/brief.md#saved-selection). The [Mac review log](production/flight/MAC_TODO.md#review-log) links the earlier studies. The accepted exterior remains at the root.
+
+</details>
 
 **Review the cockpit.** On the original Mac, open [09 · Chosen panel](production/flight/cockpit/footage.html#variants) and [10 · Panel depth](production/flight/cockpit/footage.html#depth). Marker 1 follows the vertical windows outside the pilot’s right display. The [dated examples](production/flight/cockpit/footage.html#variants/dates) show why we chose the arrangement visible in the IAF film. The left strip and exact depth remain provisional.
 
