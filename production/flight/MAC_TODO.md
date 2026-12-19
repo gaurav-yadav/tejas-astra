@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · Selected 34.** [Blender copy](../evidence/mac-visual-r34/Tejas-Mk1-visual-r34.blend) · [Frontlines left](../evidence/mac-visual-r34/review.html#port/three/marks) · [Frontlines right](../evidence/mac-visual-r34/review.html#star/three/marks) · [Review](../evidence/mac-visual-r34/review.md). Keep the second lower-face study, with slightly less ledge height and more space around the ring. The reviewer checked 24 pairs, with five photo comparisons. Check the key spread and paired window positions separately.
+
 **20 December 2026 IST · 30 · Parked to rollout.** [Play](../evidence/mac-cycle-30/review.html#1/cycle/forward) · [Review](../evidence/mac-cycle-30/review.md). The clean flight display study and gear share one 673-frame cycle. The first part of the rear-panel deflection and the wheel contact during settle need alternate coverage. The canopy uses the earlier edge.
 
 **20 December 2026 IST · Selected 33.** [Blender copy](../evidence/mac-visual-r33/Tejas-Mk1-visual-r33.blend) · [Open](../evidence/mac-visual-r33/review.html#B-0073/three/marks) · [Closed](../evidence/mac-visual-r33/review.html#M-0337/three/marks) · [Report](../evidence/mac-visual-r33/review.md). Keep the new loop and port taper. The reviewer rechecked the closed edge under grazing light and two revised picks. The opening remains smaller than the WAC image suggests. Recheck this side in the combined motion review.
