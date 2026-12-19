@@ -2,10 +2,12 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [P5-r04 viewer](evidence/P5-r04/review.html) · [Independent findings](evidence/P5-r04/review.md) · [Archive](history/index.html#P5-r04)
 
-**20 December 2026 · [Mac visual 28](evidence/mac-visual-r28/Tejas-Mk1-visual-r28.blend).** Direct child of 27. [Registered views](evidence/mac-visual-r28/review.html#runR/three/marks) show a smaller front pair, more upright visible below the short door and a clearer diagonal. The [new joins](evidence/mac-visual-r28/review.html#under-0337/slide) are heavier than adjacent detail. Local sizes, stowed splits and the unloaded diagonal are provisional. [Checks](evidence/mac-visual-r28/review.md#motion-checks) include right and left sampling and both configurations on 28. Keep P5-r04, pass status and DCS gates unchanged.
+**20 December 2026 · [Mac visual 29](evidence/mac-visual-r29/Tejas-Mk1-visual-r29.blend).** The [left display surround](evidence/mac-visual-r29/review.html#rim/three/marks) now puts the striped cap inboard beside the keypad, with a dark return and pale ring outboard. [Independent review](evidence/mac-visual-r29/review.md#independent-review) passed the visual change. A narrow gap beside the screw remains visually crowded. The active display faces and 28 gear carry over. [Tests](evidence/mac-visual-r29/review.md#evidence-and-checks) apply to the saved copy. Keep P5-r04, pass status and Windows gates unchanged.
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 27</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 28</summary>
+
+**20 December 2026 · [Mac visual 28](evidence/mac-visual-r28/Tejas-Mk1-visual-r28.blend).** Direct child of 27. [Registered views](evidence/mac-visual-r28/review.html#runR/three/marks) show a smaller front pair, more upright visible below the short door and a clearer diagonal. The [new joins](evidence/mac-visual-r28/review.html#under-0337/slide) are heavier than adjacent detail. Local sizes, stowed splits and the unloaded diagonal are provisional. [Checks](evidence/mac-visual-r28/review.md#motion-checks) include right and left sampling and both configurations on 28. Keep P5-r04, pass status and DCS gates unchanged.
 
 **20 December 2026 · [Mac visual 27](evidence/mac-visual-r27/Tejas-Mk1-visual-r27.blend).** A [striped surround](evidence/mac-visual-r27/review.html#sun/pair/marks) appears on the right. [Independent review](evidence/mac-visual-r27/review.md#independent-review) kept the change with reservations about the pale marks and uncertain later fit. All prior display images, keys and mesh positions remain. The accepted root is unchanged.
 
