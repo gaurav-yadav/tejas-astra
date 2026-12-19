@@ -1,0 +1,49 @@
+{
+  "browser": "Chrome/159.0.8154.112",
+  "network": "offline, file URLs",
+  "revision": "mac-cockpit-r01",
+  "viewer_sha256": "1513f218bf16ef681b4cda50bf6cdb4e2e5b94e8459cf30bb41baec62375a83d",
+  "views": [
+    "forward.png",
+    "forward-climb.png",
+    "forward-descent.png",
+    "forward-zero.png",
+    "forward-lost.png",
+    "forward-restored.png",
+    "forward-shade.png",
+    "forward-lost-shade.png",
+    "panel.png",
+    "level-eye.png",
+    "left.png",
+    "right.png",
+    "turn-L.png",
+    "turn-R.png",
+    "console-L.png",
+    "console-R.png",
+    "lap.png",
+    "forward-open.png",
+    "ext-L.png",
+    "ext-L-open.png",
+    "ext-R.png",
+    "ext-R-open.png",
+    "high-open.png",
+    "deck-open.png",
+    "quarter.png",
+    "browser-climb.png",
+    "browser-lost.png"
+  ],
+  "pairs": [
+    "forward.png",
+    "ext-L.png",
+    "ext-L-open.png",
+    "ext-R.png",
+    "ext-R-open.png",
+    "high-open.png",
+    "quarter.png"
+  ],
+  "checks": [
+    "Every capture decoded and matched its full-size link and fixture.",
+    "Corresponding comparison dimensions matched. Original, study and mouse-driven split positions tested on every pair.",
+    "Section navigation, wraparound and keyboard stepping passed. No horizontal overflow at 390 or 1440 CSS pixels."
+  ]
+}

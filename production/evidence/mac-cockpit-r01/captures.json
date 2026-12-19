@@ -1,0 +1,347 @@
+{
+  "revision": "mac-cockpit-r01",
+  "master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "study_sha256": "3d84e7415f723ed51dcf47c36b3393abcf43bdb6160a81250b3bc57762cfbe7e",
+  "browser_record_sha256": "500a3fe597f8ae6e00c2d84a8fd1471f833f87f075080c9aed67b6c571e06511",
+  "notes": "The original views were rendered from the root file. They and the two identical offline demo captures are reused across revisions. Every study still was rendered from this revision. The preset identifies the face textures, including when hidden by the view. The test backdrop is off in the exterior views. Shade reduces the illumination. No simulator connection.",
+  "images": {
+    "before-ext-L-open.png": {
+      "source": "P5-r04",
+      "frame": 73,
+      "preset": null,
+      "pixels": [
+        1536,
+        884
+      ],
+      "sha256": "0c4f61a438b5a6c68981e8293fa5dea21e862d1f49dc3095b481b1c27deeb320"
+    },
+    "before-ext-L.png": {
+      "source": "P5-r04",
+      "frame": 1,
+      "preset": null,
+      "pixels": [
+        1536,
+        884
+      ],
+      "sha256": "998390f5314c923e14cb7d17c03aeed9065c98c04d18ec31e66883932cbe162e"
+    },
+    "before-ext-R-open.png": {
+      "source": "P5-r04",
+      "frame": 73,
+      "preset": null,
+      "pixels": [
+        1536,
+        884
+      ],
+      "sha256": "039aeda91c27d5915e37572fecadd6ef29fb962055ed44a48ece5062d35e037d"
+    },
+    "before-ext-R.png": {
+      "source": "P5-r04",
+      "frame": 1,
+      "preset": null,
+      "pixels": [
+        1536,
+        884
+      ],
+      "sha256": "0cbac48c7033aa8e04835e8860cab73166af004df732178104629099f05d24d3"
+    },
+    "before-forward.png": {
+      "source": "P5-r04",
+      "frame": 1,
+      "preset": null,
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "34c33f21aa7a599b1cb283f5d41dc23163219b321a19f1f35e329a7ae3b5e370"
+    },
+    "before-high-open.png": {
+      "source": "P5-r04",
+      "frame": 73,
+      "preset": null,
+      "pixels": [
+        1256,
+        934
+      ],
+      "sha256": "64b04478634cec0f2487ee29a2529fd067f818084535f55f8fc1c88b19587d51"
+    },
+    "before-quarter.png": {
+      "source": "P5-r04",
+      "frame": 1,
+      "preset": null,
+      "pixels": [
+        1500,
+        784
+      ],
+      "sha256": "7b16ca819700d9d910df6e3ff032c0b563280b0ca2dfe457ad4d09f34e008591"
+    },
+    "browser-climb.png": {
+      "source": "offline demo",
+      "preset": "climb",
+      "pixels": [
+        1360,
+        890
+      ],
+      "sha256": "8a0c676828fa1db061a6f941b99fef0124303a476423c7d1a96ef8df1969242d"
+    },
+    "browser-lost.png": {
+      "source": "offline demo",
+      "preset": "lost",
+      "pixels": [
+        1360,
+        890
+      ],
+      "sha256": "1a55342ec3527e220d648c5bec9d6f7a75e908c0340f6dce3161d46d110aff66"
+    },
+    "console-L.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1440,
+        810
+      ],
+      "sha256": "5cfd1c36c5fc25d0e308a8a26c097e2737f0909a57b8d167ededfd054c65d9ad"
+    },
+    "console-R.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1440,
+        810
+      ],
+      "sha256": "d6aff9cc99522b69a8080f689eb6f7fef4fd260708c1385ca442d5447a4cdf62"
+    },
+    "deck-open.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 73,
+      "preset": "level",
+      "pixels": [
+        1480,
+        1032
+      ],
+      "sha256": "dc5b2be0534f6374843885f1b77eef608c747759fa255719854e9f29ee0da615"
+    },
+    "ext-L-open.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 73,
+      "preset": "level",
+      "pixels": [
+        1536,
+        884
+      ],
+      "sha256": "f16f3e5244df6adf9358903f9fcb546a37684651820fb6ae4db17104a599df28"
+    },
+    "ext-L.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1536,
+        884
+      ],
+      "sha256": "ef8b9ecee8c761aa9cb1e6535a02464e56a671626dffcc36ca561f1caf48303b"
+    },
+    "ext-R-open.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 73,
+      "preset": "level",
+      "pixels": [
+        1536,
+        884
+      ],
+      "sha256": "31a6d58611524e27c2b01a0e29915b43c6341104d690c38c3c083cdca3062d7e"
+    },
+    "ext-R.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1536,
+        884
+      ],
+      "sha256": "1cd299d5b5cae3d8e222520c2cf4a3fb84414a6faa06586c0c091a8608f5b82f"
+    },
+    "forward-climb.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "climb",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "31a5e36a41adf7340a4fe54c525726f9a5d667b3ffb6c679fe295bccc53b6b3d"
+    },
+    "forward-descent.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "descent",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "3e35db96db05aa3f04e5949c6fba03c52fe8e039e2073f0f3c492fe1afb3e1a7"
+    },
+    "forward-lost-shade.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "lost",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "21eef402f67447823c6c40c096e45537e4954fd5c4e27e22a137a8e92bf61781"
+    },
+    "forward-lost.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "lost",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "f22459e615e15f8f0d17415e8e87fd5ddbd15ed44ca71bc874f5c829559c51f9"
+    },
+    "forward-open.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 73,
+      "preset": "level",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "08150a53658bd1d6d0eca1c9ede0b3ee77631abe2694a5408bc2f1863585622f"
+    },
+    "forward-restored.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "restored",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "944cc3774875f267a8259e1b1ecfa8e29db7f61d2c9c9620ec5fae54f1b3dcd0"
+    },
+    "forward-shade.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "4116452e0a27139fdc86a3d86d5397a517b77d6df380e7799b5742b0f34f049d"
+    },
+    "forward-zero.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "zero",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "aedfcbcda3bca7fd43c418342fc7226412bc1626452946fe376608b7ba6a083c"
+    },
+    "forward.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "4f20cdc280cafe1b9e39fc3ff5f93f0f4cfcbfcfb71bc61dcdaacc8701f24b1b"
+    },
+    "high-open.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 73,
+      "preset": "level",
+      "pixels": [
+        1256,
+        934
+      ],
+      "sha256": "fac2923c2ecc3fab8083961d364557e16c9ba75d63ce57d86852380622044818"
+    },
+    "lap.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1440,
+        810
+      ],
+      "sha256": "e033b9a5928deed4f24456fdd115169812262dffb1eb75a0a48ec489941f283c"
+    },
+    "left.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1440,
+        810
+      ],
+      "sha256": "78f77df61ad439748c54007f7f099f529523b33fd4121426ed8daa4bcf298255"
+    },
+    "level-eye.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1440,
+        810
+      ],
+      "sha256": "2debb75a21444b30b2a14843227e93104c238c62257fa8cd40b18340282ee046"
+    },
+    "panel.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "sha256": "2a5825629509b5fa40168a7b280e33e67f4bd631f8e4e175733fa2910e25683b"
+    },
+    "quarter.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1500,
+        784
+      ],
+      "sha256": "bd186c9133209868a5b566210cbf8a74bd07de3e89cee5d395374c807cc4fa76"
+    },
+    "right.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1440,
+        810
+      ],
+      "sha256": "1a887b2540ad4c86403f655d9e29face2755c5906a13136c3893aff3f1f246a1"
+    },
+    "turn-L.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1440,
+        810
+      ],
+      "sha256": "779b3fef0eb955f8fb169a94e79bfcf8b261a57e608d8b0fd3bc1353b9435669"
+    },
+    "turn-R.png": {
+      "source": "mac-cockpit-r01",
+      "frame": 1,
+      "preset": "level",
+      "pixels": [
+        1440,
+        810
+      ],
+      "sha256": "973d4fe4bb7750deb697db3620eea41eff5a4990e4bffb15ea8045ff9d9b4e64"
+    }
+  }
+}
