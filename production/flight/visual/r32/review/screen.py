@@ -18,8 +18,8 @@ for way,spec in film['files'].items():
     assert sha(d/(way+'.mp4'))==spec['sha256']==verified['results'][way]['sha256']
 chapters=[
     [25,'Together','Look at the two rims above the HUD. The narrow dark points follow the outer shoulder. The earlier bright points below it are now subdued.'],
-    [34,'First separation','The moving bow starts to travel to the right. Keep the forward windscreen edge in sight.'],
-    [49,'Halfway through the opening','Follow the two glossy side inserts, the trim below the crown and the trace on the glass.'],
+    [34,'Early separation','The bow has started to move to the right. Keep the forward windscreen edge in sight.'],
+    [49,'Halfway in time','Follow the two glossy side inserts, the trim below the crown and the trace on the glass.'],
     [65,'Raised rim','Two distinct arcs are visible. Choose the outside view to see how the edges separate above the sill.'],
     [73,'Open pause','The raised glass stays to starboard. Reflections can hide some of the small marks and overlap the seat.'],
     [97,'Returning','The same shoulder travels back with the glass. The dark rear face is the inner liner.'],

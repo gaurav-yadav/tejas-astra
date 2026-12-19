@@ -28,3 +28,20 @@ I applied the [Blender Python edit](../../flight/visual/r32/pass_art.py) to the 
 Euclid passed the finish on the actual 32 stills. All 29 pairs, the local photos and the five marked fits were inspected. The reviewer checked all 58 packaged hashes, six original renders and the saved file against its reopening record. No new visible reversal or clipping was found in these views. The repeats look more regular and somewhat stronger than in the photos. The open end is too solid in both WAC views. An ambiguous liner pin in the parallel projection was moved inward and the perspective pick checked at the same time. [Viewer checks](viewer-check.json) cover both desktop and phone widths.
 
 The saved file remains a Blender visual study. The eye, reflection strength, action timing and fit are provisional. The material graph, curve UVs, layered maps, clipping and drive of both views still need a Windows DCS test. The accepted exterior remains P5-r04.
+
+## Inside and outside in motion
+
+[Play both views](travel.html#25/all/forward) · [Look up from the seat](travel.html#49/seat/forward) · [Exterior, raised](travel.html#73/outside/forward) · [Reverse playback](travel.html#145/all/reverse)
+
+The two views come from **32**, before the next study of the moving port edge. They share a frame number in a single video. The seated camera on the left looks 32° right and 20° up relative to the aircraft with an estimated 102° horizontal view. The exterior on the right is a parallel projection from starboard. The two environments and reflections differ. The player can enlarge either half independently. For the lettering and the fine repeated marks, use the linked lossless stills.
+
+| Artist timeline | Look for |
+| --- | --- |
+| [25–49](travel.html#25/all/forward) | The narrow shoulder and the inserts lift together while the windscreen remains fixed. The centre insert catches the sky. |
+| [50–73](travel.html#50/all/forward) | The trace moves across the upper field of view. The pale reflections on the inserts and the bright reflected band on the glass are especially apparent here. |
+| [73–97](travel.html#73/all/forward) | Both views hold. The broad port return in this earlier copy can be seen over the seat. |
+| [98–145](travel.html#98/all/forward) | The moving rim passes back over the screen. The far junction stays partly hidden. A visual return leaves the real seal and operating limit unknown. |
+
+The [frame record](film-frames.json) identifies 121 renders at 1088 × 612 from each camera, inclusive of frames 25 and 145. Each [movie](film.json) is 2176 × 612 at 24 fps. Both directions are assembled from the same original images. There is no interpolated motion. The [decode comparison](decode.json) checked the time stamps and compared both tiles in both encodes with the original frames at half size. The [offline test](travel-check.json) checked the two focus choices, 20 seeks and both ends, as well as labels at 390 and 1470 pixels. Both playback directions reported zero dropped frames on the test browser. Actual playback depends on the machine.
+
+**Independent motion review.** Euclid passed the change after reading all seven paired sheets and checking the original pairs at 25, 35, 39, 48, 49, 60, 73, 97, 109, 121, 133 and 145. The source records and 24 original hashes matched, as did both MP4 hashes. The reviewer found no definite loss of surface or discontinuity in those images. Reflection changes make individual points hard to follow. The reviewer used the sheets and original images. The coordinator ran the separate encoded playback and decoder tests. Fleeting flicker, hidden contacts and the opposite exterior angle remain outside this paired verdict. Earlier [opposite-side movement](../mac-visual-r12/review.html#motion/A/25) uses a different aircraft revision.

@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · 32 canopy film.** [Play both views](../evidence/mac-visual-r32/travel.html#25/all/forward) · [Motion review](../evidence/mac-visual-r32/review.md#inside-and-outside-in-motion). The eye and the outside camera use the same 121 frames. The reviewer passed the sequence with reflection and hidden-contact caveats. Both playback directions passed the local browser test. This film predates the further port edge study.
+
 **20 December 2026 IST · Selected 32.** [Blender copy](../evidence/mac-visual-r32/Tejas-Mk1-visual-r32.blend) · [Closed](../evidence/mac-visual-r32/review.html#A2-0001/three/marks) · [Lifted](../evidence/mac-visual-r32/review.html#Wflat-0073/three/marks) · [Review](../evidence/mac-visual-r32/review.md). The dark row stays with the moving shoulder. The fixed flange has paler marks. The independent reviewer passed 29 still pairs. The open end, exact count and DCS rendering remain uncertain.
 
 **20 December 2026 IST · Exterior recheck on 31.** [Compare the fin and profiles](../evidence/mac-visual-r31/airframe.html#AFP/pair/marks) · [Independent findings](../evidence/mac-visual-r31/airframe.md). Keep the normal-range shape. The small step on the cap face, dark foot line and exposed nose support remain estimates. No new aircraft for this review.

@@ -1,0 +1,66 @@
+{
+ "source": "66ee78309b5fe3eb134c3062705fcae05ad131bc91fe23ffea0428b8ba0efca5",
+ "encode": "44e89e2dd7979022f60165f1ed0ea997bfc972c4580d4f513f578344c1d6f43b",
+ "decoder": "936c593656bec656a4781687a36ea634937462459cdf0473f7c2d59c42b30471",
+ "results": {
+  "forward": {
+   "sha256": "c1e0ef0017ff73a7cebc31ac13da779723b394fb47bac5a3bd1423a5a5564709",
+   "frame_count": 121,
+   "max_timestamp_error_seconds": 3.33333333379926e-07,
+   "raster_per_tile": [
+    544,
+    306
+   ],
+   "views": {
+    "seat": {
+     "count": 121,
+     "mean_absolute_rgb": 2.2629,
+     "worst_mean": 2.3833,
+     "worst_mean_frame": 60,
+     "largest_single_channel_error": 30,
+     "most_channels_over_20_fraction": 1.6e-05,
+     "most_over_20_frame": 59
+    },
+    "outside": {
+     "count": 121,
+     "mean_absolute_rgb": 2.2842,
+     "worst_mean": 2.3257,
+     "worst_mean_frame": 108,
+     "largest_single_channel_error": 55,
+     "most_channels_over_20_fraction": 0.0009652,
+     "most_over_20_frame": 72
+    }
+   }
+  },
+  "reverse": {
+   "sha256": "dbb5e4fe46748fe6e5fd1229ef1fb8c0be81e421abb1241ff8bc2e042edaebbe",
+   "frame_count": 121,
+   "max_timestamp_error_seconds": 3.33333333379926e-07,
+   "raster_per_tile": [
+    544,
+    306
+   ],
+   "views": {
+    "seat": {
+     "count": 121,
+     "mean_absolute_rgb": 2.2665,
+     "worst_mean": 2.3888,
+     "worst_mean_frame": 110,
+     "largest_single_channel_error": 26,
+     "most_channels_over_20_fraction": 1.8e-05,
+     "most_over_20_frame": 107
+    },
+    "outside": {
+     "count": 121,
+     "mean_absolute_rgb": 2.2844,
+     "worst_mean": 2.3265,
+     "worst_mean_frame": 98,
+     "largest_single_channel_error": 57,
+     "most_channels_over_20_fraction": 0.0009672,
+     "most_over_20_frame": 98
+    }
+   }
+  }
+ },
+ "limit": "Half-size RGB comparisons to verify frame transfer and pairing. Physical contact and appearance need separate review."
+}
