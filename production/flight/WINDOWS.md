@@ -2,19 +2,21 @@
 
 [Project guide](../../README.md) · [Flight roadmap](ROADMAP.md) · [First-flight checklist](FIRST_FLIGHT.md) · [Reuse research](README.md)
 
-**Start with the DCS control case.** The accepted P5-r04 exterior is ready to open in Blender. The first-person cockpit, DCS package, flight provider, viewer and simulator integration remain untested. There is no flyable Tejas mod to copy into DCS yet.
+**Start with the DCS control case.** The accepted P5-r04 exterior is ready to open in Blender. The [Mac studies](MAC_TODO.md#review-log) include cockpit r04 and later visual changes. The first-person cockpit, flight provider, package and simulator integration remain untested in DCS. There is no flyable Tejas mod to copy into DCS yet.
 
 ## 1. Verify the checkout
 
-In PowerShell, from a parent folder where you want to keep the project, use Git signed in to an account with access to the private repository. Skip the clone if you already have it.
+In PowerShell, from a parent folder where you want to keep the project, use Git to clone the repository. Skip the clone if you already have it.
 
 ```powershell
-git clone https://github.com/gaurav-yadav/tejas-astra.git
+git clone --branch codex/mac-visual-checkpoints https://github.com/gaurav-yadav/tejas-astra.git
 Set-Location .\tejas-astra
 git status --short --branch
 (Get-FileHash -Algorithm SHA256 .\Tejas-Mk1.blend).Hash
 py -3 -B .\production\check.py --gate 5
 ```
+
+This command checks out the [Mac checkpoint branch](https://github.com/gaurav-yadav/tejas-astra/tree/codex/mac-visual-checkpoints). To leave an existing checkout untouched, use a different parent directory for this clone. Both branches keep the same root aircraft. For the Mac artwork, use the Blender file linked from the [current checklist](MAC_TODO.md) and check its digest against its own `study.json`.
 
 The baseline SHA-256 is `c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3`. PowerShell may show uppercase letters. The checker uses standard Python 3 libraries. If your Python 3 command is `python`, substitute it for `py -3`. The original Mac virtual environment is unnecessary. Expect P5 to pass on record and P6 to have 0 of 21 groups ready. This verifies the saved review records and files.
 
@@ -24,7 +26,7 @@ The baseline SHA-256 is `c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7
 2. Use a separate permitted test aircraft for [flight and avionics experiments](FIRST_FLIGHT.md#2-decide-what-to-reuse). Keep the DCS installation and the packed Tejas master intact. Check whether the chosen flight provider, player controls and live indications [work together after restart](FIRST_FLIGHT.md#integration-check-before-the-tejas-export).
 3. Only after that test passes, move to the [export-copy and viewer checks](FIRST_FLIGHT.md#4-bring-in-the-reviewed-exterior). Use the actual Windows tool versions. The first circuit and [P6 runtime acceptance](../QUALITY_GATES.md) have separate success criteria.
 
-The [seated cockpit study](ROADMAP.md#first-build--cockpit-review-on-the-mac) can proceed separately in Blender on either workstation. Use an isolated copy and mark its two instrument demonstrations **TEST DATA** until they use live simulator values.
+The [seated cockpit study](ROADMAP.md#first-build--cockpit-review-on-the-mac) is separate from the Windows test. The checkpoint branch contains its selected Blender files, tests and rendered views. Source photos and videos stay local to the Mac. The two test instruments use **TEST DATA**. The root aircraft is still P5-r04.
 
 ## 3. What travels with the project
 

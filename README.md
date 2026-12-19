@@ -1,17 +1,24 @@
 # Tejas Mk1 · Exterior and first-flight plan
 
-**Moving to Windows?** [Start with the DCS handoff](production/flight/WINDOWS.md) for the checkout checks, simulator control case and files kept on the original workstation.
+[**Mac** · Visual checkpoints and cockpit checklist](production/flight/MAC_TODO.md) · [**Windows** · DCS handoff and simulator checks](production/flight/WINDOWS.md)
 
 **[Open the working aircraft](Tejas-Mk1.blend)** · [Inspect the current build](production/evidence/P5-r04/review.html) · [Read the review](production/evidence/P5-r04/review.md)
 
-**P5-r04 is the accepted exterior.** On 17 December 2026 the user selected this single-seat aircraft as the one working build. It wears the fictional Indian Air Force identity **LA-5097**. It opens parked with the canopy closed, the seat empty and the optional tanks hidden. The exterior includes a cockpit visible through the glass. A first-person cockpit is still to come.
+**P5-r04 is the accepted exterior.** On 17 December 2026 the user selected this single-seat aircraft as the one working build. It wears the fictional Indian Air Force identity **LA-5097**. It opens parked with the canopy closed, the seat empty and the optional tanks hidden. The exterior includes a cockpit visible through the glass.
 
-**Proposed next step.** Review the view from the seat, a complete panel blockout and two instruments driven by labelled test data. On an authorised Windows host, separately check player control and live indications on a test aircraft before converting the Tejas. [v0.1 is the proposed first flight](production/flight/ROADMAP.md). [P6](production/QUALITY_GATES.md) is the separate runtime review. Neither has started.
+**Mac visual study · 06.** [Open the local Blender study](production/evidence/mac-visual-r06/Tejas-Mk1-visual-r06.blend) or start with the [whole-aircraft viewer](production/evidence/mac-visual-r08/review.html). The [lighting comparison](production/evidence/mac-visual-r07/review.html) and [opposite profiles](production/evidence/mac-visual-r08/near/review.html) use that same file. The [first finish samples](production/evidence/mac-visual-r01/review.html) record where the work started. The [Mac review log](production/flight/MAC_TODO.md#review-log) records each later decision. The accepted exterior remains at the root.
+
+**Review the cockpit.** On the original Mac, open [09 · Chosen panel](production/flight/cockpit/footage.html#variants) and [10 · Panel depth](production/flight/cockpit/footage.html#depth). Marker 1 follows the vertical windows outside the pilot’s right display. The [dated examples](production/flight/cockpit/footage.html#variants/dates) show why we chose the arrangement visible in the IAF film. The left strip and exact depth remain provisional.
+
+Compare [r03 with r04](production/evidence/mac-cockpit-r04/review.html#mount/mix), then check the [seated view](production/evidence/mac-cockpit-r04/review.html#forward). At 17° down the runway and both readings fit. A [level gaze](production/evidence/mac-cockpit-r04/review.html#level-eye) crops the readings.
+
+The [offline instruments](production/flight/cockpit/displays/index.html) and Blender stills use the same test values. The [Mac checkpoint branch](https://github.com/gaurav-yadav/tejas-astra/tree/codex/mac-visual-checkpoints) includes the cockpit builds and original renders. The photo panes use local reference images. On Windows, check player control and live indications on a test aircraft before converting the Tejas. [First flight](production/flight/ROADMAP.md) and [P6 runtime acceptance](production/QUALITY_GATES.md) remain open.
 
 ## Where to look
 
 | If you want to… | Read |
 | --- | --- |
+| Review the local cockpit | [Interactive comparisons](production/evidence/mac-cockpit-r04/review.html) · [Findings](production/evidence/mac-cockpit-r04/review.md) · [Reference decisions](production/flight/cockpit/RESEARCH.md) · [Original exterior view from the seat](production/evidence/mac-cockpit-r03/before-forward.png) · [DCS connections](production/flight/cockpit/CONNECTIONS.md) |
 | See what was accepted and what is still uncertain | [Progress and revision history](production/PROGRESS.md) · [Process and lessons](PROCESS.md) |
 | Compare the Mk1 to photographs | [Numbered photo guide](Tejas-Mk1-photo-guide.html) · [Additional exterior views](References/Exterior-17/README.md) · [Gear references](References/Gear-17/README.md) |
 | Understand the visual choices | [Production specification](Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md) · [Accessories and motion](Tejas-Mk1-accessories-and-animation.md) · [P5 correction brief](production/exterior/BUILD_SPEC.md) |
@@ -20,7 +27,7 @@
 
 [![P5-r04 parked in the studio, starboard quarter, with the tank option off](production/evidence/P5-r04/new_qR_001.png)](production/evidence/P5-r04/review.html)
 
-## First look
+## First look at the exterior
 
 1. Open the root file in Blender. This handoff was reopened in **Blender 5.1.1**. All eight graphic sheets are packed. It needs no linked libraries, reference photos, add-ons or build scripts to display the aircraft.
 2. Press **Numpad 0** for the shot camera if you are outside camera view. Scrub the main timeline at 24 fps. **F12** renders the current shot. The text block `START HERE • Tejas Mk1` holds a short guide inside the file.
@@ -49,14 +56,17 @@ The editable meshes use `UV_Base` and a **Base sheet** property. Markings have l
 ## Starting the next change
 
 - Read [progress](production/PROGRESS.md) and the [production plan](production/MASTER_PLAN.md). From the project root run `.venv/bin/python -B production/check.py --gate 5` on the original Mac or `py -3 -B production/check.py --gate 5` on Windows. This checks review records and files. It cannot judge the shape or grant approval for the next stage.
-- Begin from **the current root file**, keep its digest with the new work and make edits in an isolated copy inside this project. Preserve the master until the integrated result has been reviewed. Older scripts in `production/`, `production/assembly/` and `production/exterior/` describe specific revisions. Running them from scratch can lose later corrections.
+- For **exterior work**, begin from the current root file. Keep its digest with the new work and make edits in an isolated copy inside this project. Preserve the master until the integrated result has been reviewed. Older scripts in `production/`, `production/assembly/` and `production/exterior/` describe specific revisions. Running them from scratch can lose later corrections.
+- For **Mac visual work**, follow the [current checklist](production/flight/MAC_TODO.md) and the [local review log](production/flight/MAC_TODO.md#review-log). The studies descend from the [r04 cockpit](production/evidence/mac-cockpit-r04/study.json). Verify the selected file against its study record and work in a fresh copy. The root file does not contain these studies.
 - Keep comparisons under a new revision in `production/evidence/`. Review the actual saved result on both sides, with the optional pair off and on. Promote only the approved file to the root. [The process notes](PROCESS.md) explain the checks and how to choose the next problem.
 
-**Open visual question.** The [runway](production/evidence/P5-r04/review.html#nw) and [climb](production/evidence/P5-r04/review.html#pf) fits disagree on main-wheel height. Preserve the approved nose gear. Recheck the main stance with better matched evidence before resizing anything. Lower intake creases, cover seams, the subtle shoulder slot and the upper tank transition are smaller items.
+**Open visual questions.** The [runway](production/evidence/P5-r04/review.html#nw) and [climb](production/evidence/P5-r04/review.html#pf) fits disagree on main-wheel height. Preserve the approved nose gear. Recheck the main stance with better matched evidence before resizing anything. The [raised canopy rim](References/Cockpit-19/open-rim-check.png) looks high from both sides. A continuous opening shot would help separate camera effects from the pose. Lower intake creases, cover seams, the subtle shoulder slot and the upper tank transition are smaller items.
 
 ## Handoff and recovery
 
-The [archive index](production/history/index.html#P5-r04) identifies the frozen P5-r04 checkpoint and 35 earlier production files. The same local ZIP holds 31 trials. It stays on the original workstation along with the photographic sources. See the [Windows checkout contents](production/flight/WINDOWS.md#3-what-travels-with-the-project). Leave it closed for normal work. If you need a comparison, [recover one checkpoint](production/history/index.html#recovery) in a separate folder. Source photos, existing renders, review records and authoring code remain in the project.
+**Mac checkpoints.** The [backup branch](https://github.com/gaurav-yadav/tejas-astra/tree/codex/mac-visual-checkpoints) keeps the selected cockpit and finish studies under `production/evidence/`. The root aircraft on both branches remains P5-r04. Read the [review log](production/flight/MAC_TODO.md#review-log) to choose a study. Check its SHA-256 against the adjacent `study.json` before working on a copy. Entries 07 and 08 inspect the same 06 file. Open the HTML viewers after checkout. The rendered comparisons travel with the branch, while the original photographs and footage remain on the research Mac.
+
+The [archive index](production/history/index.html#P5-r04) identifies the frozen P5-r04 checkpoint and 35 earlier production files. The same local ZIP holds 31 trials. It stays on the original workstation along with the photographic sources. See the [Windows checkout contents](production/flight/WINDOWS.md#3-what-travels-with-the-project). Leave it closed for normal work. If you need a comparison, [recover one checkpoint](production/history/index.html#recovery) in a separate folder. The research workspace retains the source photos, existing renders, review records and authoring code.
 
 The [early text draft](Tejas%20Mk1%20DCS%20Visual%20Specification.txt) and [illustrative sketch](Tejas-Mk1-visual-guide.svg) are preserved for context only. Use the production specification and numbered photographs above for visual decisions. Never take dimensions or outlines from the sketch.
 

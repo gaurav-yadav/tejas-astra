@@ -1,6 +1,6 @@
 # QA history
 
-[Current findings](evidence/P5-r04/review.md) · [Revision history](PROGRESS.md) · [Decision log](DECISIONS.md) · [Acceptance rules](QUALITY_GATES.md) · [Registry](COMPONENT_REGISTRY.json)
+[Accepted exterior](evidence/P5-r04/review.md) · [Mac cockpit study](evidence/mac-cockpit-r04/review.md) · [Mac visual reviews](flight/MAC_TODO.md#review-log) · [Revision history](PROGRESS.md) · [Decision log](DECISIONS.md) · [Acceptance rules](QUALITY_GATES.md) · [Registry](COMPONENT_REGISTRY.json)
 
 **How to read this record.** Reviews describe the evidence available at the time. P4-r08 was reopened after user feedback. P4-r10 superseded it. P5-r02 passed the earlier scope. P5-r04 passed the expanded exterior review and is the current handoff. No runtime or [first-flight test](flight/FIRST_FLIGHT.md) has passed.
 
@@ -81,9 +81,67 @@ Pascal independently accepted the full revision after checking both sides of all
 
 ## 17 December 2026 · P5-r04 consolidation check
 
-Coordinator verification of the same reviewed artwork. The [working aircraft](../Tejas-Mk1.blend) is the only standalone Blender file. Its SHA-256 still matches the [study](evidence/P5-r04/study.json) and frozen P5-r04 in the [archive](history/index.html#P5-r04). The archive passed its CRC check and all 67 model members matched their original SHA-256 values before removal of the standalone copies. A second check after cleanup confirmed all members and 2,940 unchanged reference and evidence files. The archive includes the earlier text and links for the relinked reviews.
+Coordinator verification of the same reviewed artwork. At that checkpoint the [working aircraft](../Tejas-Mk1.blend) was the only standalone Blender file. Its SHA-256 still matches the [study](evidence/P5-r04/study.json) and frozen P5-r04 in the [archive](history/index.html#P5-r04). The archive passed its CRC check and all 67 model members matched their original SHA-256 values before removal of the standalone copies. A second check after cleanup confirmed all members and 2,940 unchanged reference and evidence files. The archive includes the earlier text and links for the relinked reviews.
 
 Blender 5.1.1 reopened the root file in a separate background process after cleanup. The [reopen check](exterior/reopen.py) compared the working file and its archived parent with the recorded hashes, checked both tank states and reproduced the [existing report](evidence/P5-r04/reopen.json). The [214-image comparison](evidence/P5-r04/comparison.json) also reproduced the existing result. No geometry, motion, paint, review verdict or pass number changed.
+
+## 18 December 2026 · mac-cockpit-r03 · PASS for seated visibility
+
+[Review and limits](evidence/mac-cockpit-r03/review.md#review-result) · [Comparison viewer](evidence/mac-cockpit-r03/review.html) · [Check after reopening](evidence/mac-cockpit-r03/reopen.json) · [Mac checklist](flight/MAC_TODO.md)
+
+The coordinator authored and integrated the Blender branch. Zeno independently reviewed the exact saved r03 for interior, glass, display states and continuity of the clean exterior. This is a local fit study outside P1–P7. The master remains P5-r04.
+
+- **Visibility and state.** All six test states were legible in both lighting conditions at 92° horizontal field of view and 17° down. Looking straight ahead crops the readings. Deeper rearward turns are obstructed by the headrest.
+- **Retest.** [r01](evidence/mac-cockpit-r01/review.md) passed the initial fit question with lighter exterior glazing. The coordinator restored the exterior appearance in [r02](evidence/mac-cockpit-r02/review.md) and found a line of background below each closed rim. The [left liner](evidence/mac-cockpit-r03/review.html#console-L) and [right liner](evidence/mac-cockpit-r03/review.html#console-R) in r03 cover the visible gaps. Neither side shows a protrusion in the matched closed, part-open and open projections. The [quarter](evidence/mac-cockpit-r03/review.html#quarter) remains consistent with the master.
+- **No blocking visual issues observed.** Eye placement, exact configuration, fine detail, occupant fit, continuous motion clearance and simulator behaviour remain unverified. No promotion, first-flight result or change to P6.
+
+## 19 December 2026 · mac-cockpit-r04 · PASS for the visual study
+
+[Review and limits](evidence/mac-cockpit-r04/review.md#review-result) · [Model comparison](evidence/mac-cockpit-r04/review.html#mount/mix) · [Photo evidence](flight/cockpit/footage.html#variants) · [Saved file checks](evidence/mac-cockpit-r04/reopen.json)
+
+The coordinator edited a copy of r03 using Blender Python. Independent reviewers inspected the saved r04 stills. The [build record](evidence/mac-cockpit-r04/study.json) identifies the file. No blocking issue was reported in this scope.
+
+- **Layout.** Schrodinger confirmed the handedness of the keypad and the vertical outboard pair. Two oblique photographs suggest a deeper housing. After comparing two further depth trials, the reviewer preferred the saved r04 for its clearer off-axis view. Exact depth, the left strip and a later production fit remain open.
+- **Views 09 and 10.** Zeno checked that the [four pictures](../References/Cockpit-19/09-10-comparison.png) label the same three features. The [dated comparison](../References/Cockpit-19/panel-dates.png) shows two visible windows. The still cannot establish whether they were lit. The coordinator [tested the guide offline](evidence/mac-cockpit-r04/guide-check.json), selecting each number and note at desktop and phone widths, switching views and restoring all three marks.
+- **Interior and exterior.** Zeno checked the HUD, seat, grip and both sides with the canopy closed, part open and open. No obvious exterior break was visible. The supports still look heavy from some angles and the lap straps are very even. The coordinator reproduced the [sill check](evidence/mac-cockpit-r04/sill-check.json) and sampled the inherited canopy travel.
+- **Open silhouette.** In the [2021 front left](evidence/mac-cockpit-r04/review.html#bengaluru-open/photo) and [2024 front right](evidence/mac-cockpit-r04/review.html#guide17/photo) photos the top of the raised rim sits closer to the windscreen crown than in either model revision. Zeno independently confirmed this [apparent height discrepancy](../References/Cockpit-19/open-rim-check.png). Record it for the next exterior review. The stills do not establish the opening limit. The current task leaves inherited motion unchanged.
+- **Displays.** Carver read all six synthetic states in daylight and shade. Both readings and the needle cleared on data loss. The coordinator checked four [additional eye positions](evidence/mac-cockpit-r04/offsets/screen-check.json). A lower eye brings the grip close to the bottom label of the unassigned centre face. Looking level still crops the outer readings.
+
+User review is pending. These observations leave P5-r04, the exterior registry, P6 and first-flight status unchanged.
+
+## 19 December 2026 · mac-visual-r01 · HOLD then PASS for finish samples
+
+[Decisions and alternatives](evidence/mac-visual-r01/review.md#decision-for-this-stop) · [46 matched pairs](evidence/mac-visual-r01/review.html) · [Additional checks](evidence/mac-visual-r01/checks.html) · [File record](evidence/mac-visual-r01/study.json) · [Review log](flight/MAC_TODO.md#review-log)
+
+Mac checkpoint 01 covers samples on `interior`, `glass`, `maingear`, `nosegear`, `body`, `cheeks` and `finish`. Bernoulli authored the first gear treatment and Copernicus the first exterior treatment. The coordinator authored the cockpit treatment, refined the gear and exterior, and integrated the saved Blender copy. Euclid independently reviewed that copy’s evidence, confirmed its hash and repeated the baseline comparison.
+
+**Initial HOLD.** The reviewer could not separate overlapping painted areas from active sheen in the first UV survey. The forward bow views also left the rear ends of the two seals unverified. The coordinator supplied the missing views, evaluated map coverage, loaded the saved files again and [replayed 34 parent captures](evidence/mac-visual-r01/detail/baseline.json). The candidate stayed at SHA-256 `e78f8b85e4040ab3f4dd2ea30df7de7048e7d4840fa082ac9c156d48e22a197a` throughout.
+
+**Retest PASS for these samples.** No major finish issue remains in this scope.
+
+- **Body and cheeks.** [Left](evidence/mac-visual-r01/checks.html#maps/cheekL) and [right](evidence/mac-visual-r01/checks.html#maps/cheekR) grazing views, the upper view and both quarters show neutral overlaps. No duplicated active sheen appeared in the samples. The [left](evidence/mac-visual-r01/checks.html#strip/stripL) and [right](evidence/mac-visual-r01/checks.html#strip/stripR) light tests show a modest benefit. Keep it subtle. Stretch, filtered edges and shared artwork still matter for individual marks.
+- **Glass and interior.** Both seals are visible into the rear joint in day and shade. A short pale step below the liner appears in the sectioned survey. With the section removed the deck covers the sampled sites. Both static readings remain legible at the proposed downward gaze. Key borders improve in greyscale. The [lighter handhold](evidence/mac-visual-r01/checks.html#grip/grip/shade) is a preferred unsaved option for shade. The footage does not establish its material.
+- **Gear.** Both nose tyres remain distinct. The nearer hub is visible from each side. Both pale main faces separate more clearly from the tyres. Euclid preferred a [darker inner recess](evidence/mac-visual-r01/checks.html#recess/mainL/day) in the temporary render on each side. The polished band is weak in shade. [Apparent rim size](evidence/mac-visual-r01/review.html#diameter) and the [numbered cover](evidence/mac-visual-r01/review.html#legH/day/photo) need another shape comparison. Preserve the approved nose and hold any tyre change.
+
+**Rear sightline · unverified.** The reviewer initially flagged a possible major closure defect for wider cockpit use. [Left](evidence/mac-visual-r01/checks.html#rear/parentL) and [right](evidence/mac-visual-r01/checks.html#rear/parentR) displaced rearward turns show the same view of the wing beside the frame in r04 and the finish study. The head pad hides those points in the centred views. Euclid withdrew the severity judgement after rechecking the evidence. The view is real in the model. Its correctness on a late Mk1 remains unresolved.
+
+The reviewer challenged the coordinator’s original reading of a 2017 film. Helmet orientation and runway motion confirm a [forward view](evidence/mac-visual-r01/checks.html#arch/excluded). The coordinator removed the false rear comparison. Euclid verified the [2013 rear-facing context](evidence/mac-visual-r01/checks.html#arch/confirm) and the separate [off-seat glass control](evidence/mac-visual-r01/checks.html#arch/glare). The strong upper reflection is inherited. The control greatly reduces it without changing the shape. The optics of the installed simulator remain untested.
+
+The coordinator should compare the outline behind the seat with [SP05](evidence/mac-visual-r01/checks.html#rear/singh), [LA-5018](evidence/mac-visual-r01/checks.html#rear/hal) and the [opposite side](evidence/mac-visual-r01/checks.html#rear/aw) before considering any closure change. Both material alternatives remain outside the saved copy. User selection is pending. The accepted P5-r04, registry and P6 status are unchanged.
+
+## 19 December 2026 · Mac visual reviews 02–06
+
+These are local artwork reviews on the separate cockpit branch. The coordinator integrated the changes in Blender Python. Bernoulli and Copernicus contributed bounded gear and skin work. Euclid checked the integrated versions independently. The [decision log](flight/MAC_TODO.md#review-log) gives the elapsed intervals and exact Blender files. P5-r04 stays accepted and P6 stays open.
+
+| Checkpoint | Independent result | Material issue or limitation |
+| --- | --- | --- |
+| [02 · Shapes](evidence/mac-visual-r02/review.md#independent-decision) | PASS to continue | Both shoulders, main rims and rear cover improved. The inner arch and amount hidden by the seat remain provisional. |
+| [03 · Finish](evidence/mac-visual-r03/review.md#independent-decision) | HOLD, then PASS | Direct lamp views supplied the missing surface checks. The user selected the front-panel layout. |
+| [04 · Artwork](evidence/mac-visual-r04/review.md#independent-decision) | PASS | The new warning paint and button legends hold at normal size. Tiny text is crowded in close-up. |
+| [05 · Relief](evidence/mac-visual-r05/review.md#independent-decision) | HOLD, then PASS | Shaded eye and three gear silhouettes added. Closure is imperfect during travel. Empty-seat webbing remains an estimate. |
+| [06 · Wear](evidence/mac-visual-r06/review.md#independent-decision) | HOLD, then PASS | Added left and right shaded tank comparisons. The aft perimeter softens in close-up. |
+| [07 · Lighting](evidence/mac-visual-r07/review.md#independent-decision) | HOLD, then PASS | The [additional side views](evidence/mac-visual-r08/near/review.html) and shoulder turns resolved missing angles. The crown, strip and stance remain uncertain. |
+| [08 · Whole aircraft](evidence/mac-visual-r08/review.md#independent-decision) | HOLD for early finish | Three [corrections](evidence/mac-visual-r09/brief.md) selected. [Return comparisons](evidence/mac-visual-r08/return/review.md#independent-decision) subsequently passed. The user also identified the missing separate air brakes. |
 
 ## How to record subsequent reviews
 

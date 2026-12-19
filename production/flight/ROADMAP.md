@@ -1,11 +1,12 @@
 # Tejas Mk1 · From exterior to first flight
 
-**Proposed build order · 17 December 2026**  
+**Build order · 19 December 2026**
+
 [Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Current aircraft](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
 
-**Build the view from the seat next.** Give the player a clear view through the canopy, a readable instrument panel and two working indications. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior. This puts the largest visual uncertainty and the largest software uncertainty under review early.
+**Review the [current Mac study](MAC_TODO.md) and [r04 cockpit layout](../evidence/mac-cockpit-r04/review.html).** Check the chosen panel, forward sightline, digital airspeed and vertical-speed needle together. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior.
 
-P5-r04 is the accepted exterior. The flight versions below are proposed milestones. The existing model includes the seat and surrounding shapes visible from outside. The first-person cockpit, simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
+P5-r04 is the accepted exterior. The flight versions below are proposed milestones. The existing model includes the seat and surrounding shapes visible from outside. The separate Mac cockpit is a first-person visual study with test graphics. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
 
 ## Release plan
 
@@ -19,14 +20,13 @@ Keep the pilot, optional tanks, multiplayer, full systems simulation and further
 
 ## First build · Cockpit review on the Mac
 
+Use the [Mac checklist](MAC_TODO.md) to track tasks and evidence. The browser controls are a local design exercise. Their DCS integration remains a later milestone.
+
 The existing [open cockpit](../evidence/P5-r04/new_highSeat_073.png) and [closed canopy](../evidence/P5-r04/new_skyGlass_001.png) were judged from outside. They constrain the frame and sightlines. They leave the seated eye point and panel depth uncertain.
 
-- [ ] **Establish the view.** Work from an isolated copy of the current root file. Compare the forward view and both shoulders at one recorded field of view. Check the canopy bow, sill, wing roots and seat for obstruction or double surfaces. Mark the eye point as provisional.
-- [ ] **Block out the entire panel.** Place the glare shield, main display areas and side consoles together. Reserve space for the essential instruments. Keep switch banks simple until the forward view and reach of the panel read correctly.
-- [ ] **Try two indications.** Drive a [vertical-speed needle](SOURCES.md#experiment-1--one-moving-needle) and [digital airspeed readout](SOURCES.md#experiment-2--one-digital-airspeed-readout) from labelled local test values. Show level, climb and descent, then remove the data. The needle must change direction and the readout must distinguish zero from unavailable.
-- [ ] **Review the fit.** Supply forward, left, right and panel close-up views, a short sequence of the test states and the same exterior quarter [as P5-r04](../evidence/P5-r04/new_qR_001.png). Check open and closed glass from both sides. Retain the master until review.
+The [first photo sheet](cockpit/references.html) and [layout brief](cockpit/LAYOUT.md) guided r01–r03. The [r04 branch](../evidence/mac-cockpit-r04/Tejas-Mk1-cockpit-r04.blend) applies the [assembly research](cockpit/RESEARCH.md). [09 · Chosen panel](cockpit/footage.html#variants) and [10 · Panel depth](cockpit/footage.html#depth) show the same design. The 2019 IAF view resolves the right edge. The left side and housing depth remain provisional. Check the [before and after](../evidence/mac-cockpit-r04/review.html#mount/mix) and [independent findings](../evidence/mac-cockpit-r04/review.md#review-result).
 
-**First review decision** — can the player see ahead and read both indications without zooming or clipping? Fix the eye point and panel silhouette first if either fails. The demonstration must say **TEST DATA**. It makes no claim about DCS connectivity.
+**Review the default eye.** The [seated view](../evidence/mac-cockpit-r04/review.html#forward) includes the centreline and both indications at 17° down. Looking [straight ahead](../evidence/mac-cockpit-r04/review.html#level-eye) crops the readings. Check how the [lower viewpoint](../evidence/mac-cockpit-r04/review.html#forward/lower) affects the grip overlap. The [offline instrument demo](cockpit/displays/index.html) supplied the **TEST DATA**. The [connection map](cockpit/CONNECTIONS.md) explains the separate Windows work.
 
 ## Parallel work · Establish a playable test aircraft
 
