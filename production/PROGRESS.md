@@ -4,10 +4,12 @@
 
 **Motion players** · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
 
-**20 December 2026 · [Mac visual 30](evidence/mac-visual-r30/Tejas-Mk1-visual-r30.blend).** The [two short splits under the nose](evidence/mac-visual-r30/review.html#detail-0337/wipe) now read closer to the surrounding edges. [Independent review](evidence/mac-visual-r30/review.md#independent-review) covered both sides and six moving or parked samples. The [whole view](evidence/mac-visual-r30/review.html#plan-0337/change) changes little. The centre seam still has interruptions. The 29 cockpit and all actions carry over. The accepted root and DCS status are unchanged.
+**20 December 2026 · [Mac visual 31](evidence/mac-visual-r31/Tejas-Mk1-visual-r31.blend).** The [headrest graphics](evidence/mac-visual-r31/review.html#cheekL/three/marks) now sit flat on both sides. Darker cloth separates the [empty cushion](evidence/mac-visual-r31/review.html#over/wipe) from the webbing. [Independent review](evidence/mac-visual-r31/review.md#independent-review) covered 22 pairs and four photo crops. The second patch, centre loop, buckle and strap arrangement remain unresolved. The [30 underside](evidence/mac-visual-r30/review.html#detail-0337/wipe) and animation are unchanged. Keep P5-r04 and the Windows gates intact.
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 29</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 30</summary>
+
+**20 December 2026 · [Mac visual 30](evidence/mac-visual-r30/Tejas-Mk1-visual-r30.blend).** The [two short splits under the nose](evidence/mac-visual-r30/review.html#detail-0337/wipe) now read closer to the surrounding edges. [Independent review](evidence/mac-visual-r30/review.md#independent-review) covered both sides and six moving or parked samples. The [whole view](evidence/mac-visual-r30/review.html#plan-0337/change) changes little. The centre seam still has interruptions. The 29 cockpit and all actions carry over. The accepted root and DCS status are unchanged.
 
 **20 December 2026 · [Mac visual 29](evidence/mac-visual-r29/Tejas-Mk1-visual-r29.blend).** The [left display surround](evidence/mac-visual-r29/review.html#rim/three/marks) now puts the striped cap inboard beside the keypad, with a dark return and pale ring outboard. [Independent review](evidence/mac-visual-r29/review.md#independent-review) passed the visual change. A narrow gap beside the screw remains visually crowded. The active display faces and 28 gear carry over. [Tests](evidence/mac-visual-r29/review.md#evidence-and-checks) apply to the saved copy. Keep P5-r04, pass status and Windows gates unchanged.
 
