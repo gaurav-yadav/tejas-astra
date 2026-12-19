@@ -1,0 +1,135 @@
+{
+  "sha256": "ddfd7fc205baab843ef863a6bfb5c7c6da3eabaefebbbfe12542622c45ac5a18",
+  "test": "8e646becf8f16ec0a96c4de7634e1966a9eb4ced717835a29e7ee961b79ed868",
+  "mesh_pair_tests": 13320,
+  "decorative_base_contacts": {
+    "L": 222,
+    "R": 222
+  },
+  "examples": {
+    "1": {
+      "angle_deg": 0.0,
+      "root_z": -0.26600000262260437,
+      "crest": {
+        "L": 2.522106885910034,
+        "R": 2.522106885910034
+      }
+    },
+    "565": {
+      "angle_deg": 0.0,
+      "root_z": -0.029999997466802597,
+      "crest": {
+        "L": 2.522106885910034,
+        "R": 2.522106885910034
+      }
+    },
+    "577": {
+      "angle_deg": 0.0,
+      "root_z": -0.029999997466802597,
+      "crest": {
+        "L": 2.522106885910034,
+        "R": 2.522106885910034
+      }
+    },
+    "589": {
+      "angle_deg": 24.000000667860846,
+      "root_z": -0.14800000190734863,
+      "crest": {
+        "L": 2.768439292907715,
+        "R": 2.768439292907715
+      }
+    },
+    "601": {
+      "angle_deg": 50.0000002530119,
+      "root_z": -0.26600000262260437,
+      "crest": {
+        "L": 3.0155558586120605,
+        "R": 3.0155558586120605
+      }
+    },
+    "625": {
+      "angle_deg": 50.0000002530119,
+      "root_z": -0.26600000262260437,
+      "crest": {
+        "L": 3.0155558586120605,
+        "R": 3.0155558586120605
+      }
+    },
+    "641": {
+      "angle_deg": 24.000000667860846,
+      "root_z": -0.26600000262260437,
+      "crest": {
+        "L": 2.768439292907715,
+        "R": 2.768439292907715
+      }
+    },
+    "657": {
+      "angle_deg": 0.0,
+      "root_z": -0.26600000262260437,
+      "crest": {
+        "L": 2.522106885910034,
+        "R": 2.522106885910034
+      }
+    },
+    "673": {
+      "angle_deg": 0.0,
+      "root_z": -0.26600000262260437,
+      "crest": {
+        "L": 2.522106885910034,
+        "R": 2.522106885910034
+      }
+    }
+  },
+  "max_tip_offset": 4.805480091749757e-07,
+  "max_mirror_difference": 7.152557373046875e-07,
+  "axis": "Local X on each, degrees",
+  "fixed_surfaces": [
+    "Body",
+    "Spine",
+    "FinBase",
+    "Fin",
+    "Rim",
+    "Collar",
+    "AftStrip_L",
+    "AftStripEdge_L",
+    "Wing_L",
+    "AirBrakeLining_L",
+    "AftStrip_R",
+    "AftStripEdge_R",
+    "Wing_R",
+    "AirBrakeLining_R"
+  ],
+  "sample_count": 218,
+  "sampling": "Frame 1 and every half frame from 565 through 673. Both plates inert during 1\u2013577.",
+  "extra_unsaved_poses": [
+    [
+      373,
+      [
+        50,
+        50
+      ]
+    ],
+    [
+      421,
+      [
+        50,
+        50
+      ]
+    ],
+    [
+      601,
+      [
+        0,
+        50
+      ]
+    ],
+    [
+      601,
+      [
+        50,
+        0
+      ]
+    ]
+  ],
+  "limitations": "Triangle intersections on sampled exterior art. The accent base intentionally reaches the shadow insert. No continuous clearance, mechanism or deployment schedule is inferred."
+}
