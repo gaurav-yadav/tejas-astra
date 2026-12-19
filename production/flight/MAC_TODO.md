@@ -14,6 +14,8 @@
 
 **Save and continue.** The user delegated fine finish and colour choices on 19 December. Save the work and its evidence at least every two hours. Record the internal review, findings and next priority in the [review log](#review-log). Continue without waiting for feedback. Keep a usable previous version whenever a trial fails. The user can request a review at any point. Commit and push each completed checkpoint to the [Mac backup branch](https://github.com/gaurav-yadav/tejas-astra/tree/codex/mac-visual-checkpoints). Verify the remote commit and include the selected Blender file explicitly. Keep source photographs, footage and discarded trials local.
 
+**Two-hour save · 19 December, 15:17:52 UTC.** The accepted master and 11 selected Mac studies matched their recorded digests. The [09 comparison set](https://github.com/gaurav-yadav/tejas-astra/commit/03e38e9940909acba7f3571dfa8113a547596bde) is backed up on the Mac branch. The [air-brake study](../evidence/mac-visual-r10/brief.md) has a first local mesh trial with 36 packed images and 25 inherited actions. Its source is saved for recovery. Renders and review are still outstanding. The meter showed 40% remaining.
+
 **Two-hour save · 19 December, 13:18 UTC.** The accepted root and the six Mac visual study hashes matched their records. The 05 comparison review requested a shaded pilot pair and whole-aircraft silhouettes at three existing gear poses. The [06 study](../evidence/mac-visual-r06/Tejas-Mk1-visual-r06.blend) has reopened with 36 packed images. Its wear comparisons are in progress. The weekly meter showed 45% remaining. Work continues without a review pause.
 
 ### Three parallel workstreams
