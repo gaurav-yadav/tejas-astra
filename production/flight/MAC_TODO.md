@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**19 December 2026 · [11](../evidence/mac-visual-r11/review.html) passed [sampled motion review](../evidence/mac-visual-r11/review.md#independent-review).** [Blender study](../evidence/mac-visual-r11/Tejas-Mk1-visual-r11.blend) · [Separate offline instruments](cockpit/instruments/index.html#close/climb) · [Animation and cockpit checklist](MAC_MOTION.md). Continue the canopy and gear work in the next copies.
+
 **19 December 2026 · [10 passed visual handover review](../evidence/mac-visual-r10/Tejas-Mk1-visual-r10.blend).** [Whole aircraft](../evidence/mac-visual-r10/review.html#wholeR/day/after) · [Landing footage](../evidence/mac-visual-r10/brakes/review.html#pass19/day/three) · [Gear](../evidence/mac-visual-r10/return/review.html#downR306/day/pair) · [Findings](../evidence/mac-visual-r10/review.md) · [Review log](#review-log). Both upper air brakes are present. The approved [03 front layout](../evidence/mac-visual-r03/review.html#pilot/day/after), the [09 refinements](../evidence/mac-visual-r09/review.md) and original actions carry forward. Side switches await installed evidence. P5-r04 stays at the root.
 
 ## Two-hour checkpoints
@@ -156,7 +158,7 @@ Append a row at each checkpoint. Include actual elapsed work time, links to the 
 - **Change approach** when a fix harms another view, rests on conflicting evidence or adds substantial time. Show the trade-off and propose the smallest useful alternative.
 - **Stop** when the agreed views are convincing, evidence is insufficient for the next correction or the user wants to pause. Preserve the last selected build.
 
-This is a local visual study. Keep the [Mac scope](#5-reconcile-the-panel-and-refine-the-interior) below. No DCS export, runtime acceptance, new animation or live systems work is included.
+**Follow-up · 19 December 2026, 16:25:27 UTC.** The checklist through 10 covers the earlier visual study. The user has commissioned animation completion and evidence-led DCS-suitable cockpit art as parallel priorities, with remaining visual findings as feasible. The [motion and cockpit handoff](MAC_MOTION.md) covers the new work directly from 10 in a separate copy. Keep this Mac work local and artistic, with export, runtime acceptance and live systems outside scope.
 
 ## Cockpit study record
 

@@ -4,6 +4,8 @@
 
 **19 December follow-up.** The [r04 study](../../evidence/mac-cockpit-r04/review.md) uses one layout in [09 · Chosen panel](footage.html#variants) and [10 · Panel depth](footage.html#depth). Use the [assembly research](RESEARCH.md) for the latest decisions on the outboard windows, HUD, keypad, seat and grip. The original layout decisions below document r01–r03.
 
+**Study 02 · 19 December 2026.** The [new flight display lab](instruments/README.md) uses the selected 11 cockpit with fixed foreground projections. It assigns the centre display to heading and three-leg pose, superseding the blank-centre assignment below for this lab only. The original display study and Blender's static TEST DATA remain as recorded. Independent review of 11 is pending.
+
 **Layout from r01 through [r03](../../evidence/mac-cockpit-r03/review.html) · 18 December 2026.** Preserve the single-seat exterior, empty seat and canopy travel. A player at one fixed viewpoint should be able to look forward over the panel, read two test instruments and turn either way without finding an empty shell. The seated viewpoint and all interior depths are estimates for this game asset.
 
 ## What guides the shapes

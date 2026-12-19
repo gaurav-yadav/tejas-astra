@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file: data:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Tejas Mk1 · Flight displays</title>
+<link rel="stylesheet" href="deck.css">
+<script defer src="samples.js"></script>
+<script defer src="faces.js"></script>
+<script defer src="register.js"></script>
+<script defer src="deck.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <div class="sign">
+    <svg aria-hidden="true" viewBox="0 0 52 52" width="46" height="46" fill="none" stroke="currentColor" stroke-width="2">
+     <path d="M26 3 21 19 4 40 20 37 26 47 32 37 48 40 31 19Z"/><path d="M26 12V38M20 37L17 34M32 37L35 34"/>
+    </svg>
+    <h1><small>Tejas Mk1 <span> / </span> Study 02</small>Flight displays</h1>
+  </div>
+  <section id="views" role="group" aria-label="Viewing angle">
+    <button data-view="faces" aria-pressed="true">Displays</button>
+    <button data-view="close" aria-pressed="false">Panel</button>
+    <button data-view="forward" aria-pressed="false">Seat</button>
+  </section>
+</header>
+
+<div class="deck" id="deck" data-view="faces">
+  <div class="screens">
+    <canvas width="768" height="768" id="left" role="img" aria-label="Flight display"></canvas>
+    <canvas width="768" height="768" id="centre" role="img" aria-label="Heading and gear"></canvas>
+    <canvas width="768" height="768" id="right" role="img" aria-label="Vertical speed, engine and fuel"></canvas>
+    <img hidden id="plate" alt="" width="1920" height="1080" draggable="false">
+  </div>
+  <p class="seat-note" id="seat-note" hidden><strong>TEST DATA</strong> Fixed cockpit view. Select a display to read it at full size.</p>
+  <div id="faces-nav" role="group" aria-label="Select display">
+    <button data-focus="left" aria-pressed="true">Flight</button>
+    <button data-focus="centre" aria-pressed="false">Heading</button>
+    <button data-focus="right" aria-pressed="false">V/S + engine</button>
+  </div>
+</div>
+
+<section class="playback" aria-label="Synthetic playback">
+  <div class="transport">
+    <button id="play" aria-label="Play sequence"><span aria-hidden="true">▶</span> Play</button>
+    <button id="reset" aria-label="Return to first frame" title="First frame">↺</button>
+    <div class="scrub">
+      <div class="readout"><strong id="state">Level</strong><output id="frameNo" for="frame"></output></div>
+      <input id="frame" type="range" min="1" max="673" value="1" step="1" aria-label="Frame of the aircraft motion study">
+    </div>
+    <label class="rate"><span>Speed</span>
+      <select id="rate" aria-label="Playback speed"><option value=".25">¼×</option><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+    </label>
+  </div>
+  <div class="chapters" id="jump" role="group" aria-label="Jump to a frame"></div>
+</section>
+
+<div class="controls">
+  <section>
+    <h2>Test cases</h2>
+    <div class="line" id="cases" role="group" aria-label="Static presets"></div>
+  </section>
+  <section>
+    <h2>Presentation</h2>
+    <div class="line">
+      <button id="page" aria-pressed="false" title="Switch to an unassigned page">Page</button>
+      <label class="bright">Light <input type="range" id="brightness" min="18" max="100" step="1" value="100"><output id="intensity" for="brightness">100%</output></label>
+    </div>
+  </section>
+</div>
+
+<details id="manual">
+  <summary>Test individual inputs</summary>
+  <p>Moving a control pauses playback. Clear a check mark to lose one reading. Selecting a case or a frame restores the complete input set for that state.</p>
+  <div id="inputs"></div>
+  <div id="gear"></div>
+</details>
+<footer>
+  <div><b>TEST DATA</b> Synthetic values at 24 fps. The gear symbols show leg position only. The fixed view checks sightlines, independent of the animation.</div>
+  <div><a href="README.md">Notes</a><a href="../FLIGHT_INSTRUMENT_SOURCES.md">DCS evidence</a><a href="../displays/index.html">First study</a></div>
+</footer>
+<details class="keys">
+  <summary>Keyboard and scope</summary>
+  <p>Space plays or pauses. Left and right step a frame. Press 1–8 to select a test case, P to change page, + or − to adjust brightness. The presentation is original study artwork. Flight dynamics, actual instruments and DCS data connections remain unverified. The vertical speed pointer stops at ±2,000 ft/min. The number can exceed that range.</p>
+</details>
+<noscript>Local JavaScript is required to draw the synthetic instruments.</noscript>
+</main>
+</body>
+</html>

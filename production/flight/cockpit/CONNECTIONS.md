@@ -4,6 +4,8 @@
 
 **Mac study** · The [browser](displays/displays.js) owns six labelled presets. It draws a number on the left and a needle with a signed number on the right. Blender shows stills from those same screen images. There is no connection between a running browser and Blender or DCS.
 
+**Study 02 · 19 December 2026.** The [parallel flight display lab](instruments/README.md) adds heading, attitude, barometric altitude, RPM, fuel and per-leg indications to the original two readings, with eight synthetic fixtures and offline playback. See the [source evidence](FLIGHT_INSTRUMENT_SOURCES.md) and the local Lua conversion checks. The mappings below and all live Tejas bindings await Windows verification. The six-preset study remains available.
+
 ## Proposed game software responsibilities
 
 The visual mesh defines the shape the player sees. The game needs a separate provider for simulated flight behaviour. Controls request changes. Instruments and exterior animation should show the state the provider reports, even if it differs from the input. The table leaves unverified DCS bindings blank.
