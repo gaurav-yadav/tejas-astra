@@ -4,10 +4,12 @@
 
 **Motion players** · [21 · Four views](evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
 
-**20 December 2026 · [Mac visual 32](evidence/mac-visual-r32/Tejas-Mk1-visual-r32.blend).** Look above the [glossy inserts](evidence/mac-visual-r32/review.html#A3-0001/pair/marks), then along the [lifted edge](evidence/mac-visual-r32/review.html#W-0073/three/marks). Two paint rows, darker inner fittings and quieter inserts carry the original motion. [Independent review](evidence/mac-visual-r32/review.md#independent-review) passed the stills with spacing and open-end caveats. P5-r04 remains the accepted exterior.
+**20 December 2026 · [Mac visual 33](evidence/mac-visual-r33/Tejas-Mk1-visual-r33.blend).** The [port edge](evidence/mac-visual-r33/review.html#B-0073/three/marks) tapers into a short dark loop below the first fittings. The previous glass, right side and actions carry through. [Independent review and retest](evidence/mac-visual-r33/review.md#independent-review) covered 35 pairs including [a second light](evidence/mac-visual-r33/review.html#seamRake-0001/wipe). The [WAC opening](evidence/mac-visual-r33/review.html#W-0073/three/marks) remains small. P5-r04 and pass status unchanged.
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 31</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 32</summary>
+
+**20 December 2026 · [Mac visual 32](evidence/mac-visual-r32/Tejas-Mk1-visual-r32.blend).** Look above the [glossy inserts](evidence/mac-visual-r32/review.html#A3-0001/pair/marks), then along the [lifted edge](evidence/mac-visual-r32/review.html#W-0073/three/marks). Two paint rows, darker inner fittings and quieter inserts carry the original motion. [Independent review](evidence/mac-visual-r32/review.md#independent-review) passed the stills with spacing and open-end caveats. P5-r04 remains the accepted exterior.
 
 **20 December 2026 · [Mac visual 31](evidence/mac-visual-r31/Tejas-Mk1-visual-r31.blend).** The [headrest graphics](evidence/mac-visual-r31/review.html#cheekL/three/marks) now sit flat on both sides. Darker cloth separates the [empty cushion](evidence/mac-visual-r31/review.html#over/wipe) from the webbing. [Independent review](evidence/mac-visual-r31/review.md#independent-review) covered 22 pairs and four photo crops. The second patch, centre loop, buckle and strap arrangement remain unresolved. A separate [fin, stance and deflection review](evidence/mac-visual-r31/airframe.md) keeps the normal-range shape. The [30 underside](evidence/mac-visual-r30/review.html#detail-0337/wipe) and animation are unchanged. Keep P5-r04 and the Windows gates intact.
 

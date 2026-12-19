@@ -1,0 +1,29 @@
+# Tejas Mk1 · Raised port canopy edge
+
+[Open visual 33](Tejas-Mk1-visual-r33.blend) · [LA-5015](review.html#B-0073/three/marks) · [WAC](review.html#W-0073/three/marks) · [Grazing light](review.html#seamRake-0001/wipe) · [From the seat](review.html#port-0049/change) · [Full motion checklist](../../flight/MAC_MOTION.md)
+
+**Keep the slimmer taper and the short loop.** The dark projection below the first pair of fittings is visible on two aircraft. On 32 the raised edge was too heavy and the loop was missing. In 33 a sliver of light now shows through the raised corner in some views. The real opening appears larger in the WAC photograph. The broad dark inner face, fittings and closed junction could still improve.
+
+## What the photos establish
+
+| View | How to compare | Uncertainty |
+| --- | --- | --- |
+| [LA-5015](https://www.youtube.com/watch?v=Drj45_2o7Fc&t=96s) and [LA-5014](https://www.youtube.com/watch?v=DehzNw_W7CA&t=340s) | Follow the taper, the loop beneath the first fittings and the following pair in [the earlier frame](review.html#A-0073/three/marks). | The inherited LA-5014 estimate uses 343.4 s. At 340 s the loop is clearer and the camera position differs. The model fittings are dark. The far edge and the line of the bow register poorly. |
+| [WAC photo](https://pbs.twimg.com/media/F2BENK3aMAMLVd-?format=jpg&name=4096x4096) and [photo guide 17, LA-5022](https://commons.wikimedia.org/wiki/File:Air_Marshal_AP_SIngh_posing_with_HAL_Tejas_%28LA5022%29_of_18_squadron_during_Ex_Tarangshakti_2024.jpg) | Compare the narrow patch above the rail in the [oblique](review.html#W-0073/pair/marks) and [front-quarter](review.html#guide17-0073/pair/marks) views. | WAC serial uncertain. LA-5022 is tiny in the relevant crop. A [parallel projection](review.html#Wflat-0073/pair/marks) nearly hides the patch. The [lower](review.html#low-0073/change) and [lowest](review.html#below-0073/change) cameras reveal more light but fit other landmarks less well. |
+| [Banked LA-5018](https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg) and LA-5021 | Check the [closed corner](review.html#M-0337/pair/marks), [left sill](review.html#L-0001/pair/marks) and [right hinge side](review.html#R-0001/pair/marks). | The closed lip tapers more gradually than in 32. The dark wedge and some flat shading at the front corner remain stronger than in the banked photo. The vertical offsets in both LA-5021 fits limit judgement of the sill. |
+
+The [source notes](../../flight/cockpit/RESEARCH.md#raised-port-edge--20-december-2026) and [camera record](captures.json) identify seven local images across eight marked comparisons. Each reference has its own picks. The two model versions in a pair share the camera and illumination. A pin on an earlier copy identifies where to look even if the feature is absent. The photographs stay local. Different airframes, opening angles, framing, exposure and reflections limit the comparisons. The photos leave the precise section, size and method of attachment uncertain.
+
+## Change and verification
+
+The coordinator applied a [targeted Blender Python edit](../../flight/visual/r33/pass_art.py) directly to a copy of [32](../mac-visual-r32/study.json). I selected the shape and placed the comparison markers by eye. Nine forward sections of the existing left rim changed. A small curved loop with 250 vertices and 242 faces joins the existing left detail mesh. Both keep their trim maps, updated for the new geometry. No hand edits were made to the live scene. The glass, bow, right edge, pivot, seat, eye, display art and every action remain as saved.
+
+The first loop crossed the sill. Shortening it alone left the opening dark. A later return crossed the liner and another produced an objectionable trough when closed. The fifth trial gives the most continuous closed line of those that cleared the tested surfaces. [Local mesh checks](loop-check.json) found both attachment ends in the rim at source and after modifiers, without crossings of the other fittings. The [canopy sweep](canopy-check.json) sampled 248 poses for contact with the selected fixed parts. It cannot establish a continuous seal.
+
+The [study](study.json) and [reopen](reopen.json) agree on the saved aircraft. The [display](display-check.json), [gear](surface-check.json), [tanks](tank-check.json), [steering](link-check.json), [door joins](join-check.json), [main supports](brace-check.json), [air brakes](motion-check.json), [paint](paint-check.json), [trailing panels and rudder](wing-check.json), [mixed positions](mixed-check.json) and timeline checks with [clean](scrub-clean.json) and [paired](scrub-pair.json) appearances completed. The [earlier film](../mac-visual-r32/travel.html#25/all/forward) shows the rim before this edit. Numerical checks support continuity of the file and the sampled poses. Visual review and a future Windows DCS test remain separate.
+
+## Independent review
+
+Euclid examined the original 34 pairs at reduced size, enlarged examples from both sides, inside, outside and through travel, and compared all eight marked views with the photographs. The reviewer confirmed the saved file identity, all 68 initial image hashes and no clear blocking regression. Two concerns led to a further check. The guide 17 lower pin and WAC light pin moved onto the respective features. An extra matched pair shows the closed corner under grazing light. The [viewer check](viewer-check.json) covers all 35 pairs, eight marked comparisons and wipe modes on mobile and desktop.
+
+**Retest passed.** The reviewer checked both revised picks, compared the daylight and grazing images and verified the final 70 image hashes. In grazing light the taper reads as a continuous dark seam, with slight faceting. The available images do not establish physical contact.
