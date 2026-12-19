@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>22 · Centre grip · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--celadon:#abefde;--amber:#fed58f}
+main{max-width:1690px}
+h1{margin:16px 0 6px;font-size:clamp(1.7rem,3vw,2.7rem)}
+header{padding-bottom:10px}
+#sets{margin:14px 0 9px}
+#sets button{border-radius:40px;padding-inline:1.15em}
+#angles{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#angles button{font-size:.92rem;min-height:35px}
+#caption{margin:13px 0 4px;display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#caption h2{font-size:1.35rem}
+#desc{max-width:112ch}
+#tools{border-top:1px solid var(--rule);margin-top:12px;padding:11px 0 5px}
+#tools button,#tools select{min-height:35px;font-size:.91rem}
+#view{display:grid;gap:13px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#view.single{max-width:min(100%,960px);margin:auto}
+.media{background:#020609;border:1px solid #243543}
+.media>a{display:block;width:100%;height:100%;position:absolute;inset:0}
+.media img{object-fit:fill}
+.media a:focus-visible{outline-offset:-4px}
+.divider{position:absolute;top:0;bottom:0;width:2px;background:var(--mint);box-shadow:0 0 3px #0c131b;pointer-events:none}
+.media .edge{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:21px;height:21px;font-size:12px;font-weight:750;line-height:17px;text-align:center;color:#07171b;background:var(--celadon);border:2px solid #0b2526;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 5px #0007}
+.pin.warm{background:var(--amber)}
+.missing{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:5px;padding:12px;background:#101a23;text-align:center;font-size:.9rem}
+#legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0}
+#legend b{margin-right:.42rem}
+#range{display:flex;align-items:center;gap:12px;width:min(100%,800px);margin:12px auto}
+#range input{flex:1;min-width:45px}
+#leg{max-width:120ch}
+#foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#foot .mini{margin-left:auto}
+@media(max-width:1090px){#view[data-n="3"]{grid-template-columns:1fr 1fr}#view[data-n="3"] figure:first-child{grid-column:1/-1;width:65%;margin:auto}}
+@media(max-width:720px){#view,#view[data-n="3"]{grid-template-columns:1fr;gap:7px}#view[data-n="3"] figure:first-child{width:100%}#sets{gap:6px}#sets button,#angles button,#tools button{font-size:.835rem;padding:.46em .66em;min-height:34px}#tools{gap:8px}#caption{gap:4px}#foot .mini{margin-left:0}.pin{width:17px;height:17px;font-size:10px;line-height:13px}}
+
+#view.square.single{max-width:min(100%,760px)}
+#view.square[data-n="2"]{max-width:1370px;margin:auto}
+#angles{margin:8px 0 12px}#foot{margin-top:18px}
+img{display:block}
+span.key{color:var(--mint);font-weight:bold}
+</style></head><body>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL &nbsp; 22</b>
+<nav><a href="Tejas-Mk1-visual-r22.blend">Blender file</a><a href="review.md">Review notes</a><a href="../mac-visual-r21/review.html">21 · Display finish</a><a href="../mac-combined-21/poses.html">21 · Full aircraft</a></nav></header>
+<h1>The centre grip</h1>
+<p>Compare the circular stack in 21 with the lower, rounded face in 22. The stem, shell, blue accent and other controls stay in place.</p>
+<nav id="sets" aria-label="Camera family"></nav><nav id="angles" aria-label="Camera match"></nav>
+<div class="bar" id="tools"><nav id="modes" aria-label="Comparison type"></nav>
+<nav aria-label="View controls">
+<button id="marks">Landmarks</button><button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
+</nav></div><div id="caption"><h2 id="heading"></h2><output id="count"></output></div>
+<section id="view" aria-live="polite" aria-label="Grip comparison"></section>
+<label id="range" hidden>21<input type="range" min="0" max="100" value="50" aria-label="View divider">22</label>
+<div id="legend" hidden></div><p class="hint" id="explain"></p><p class="mini" id="extra"></p>
+<footer class="under" id="foot"><a href="captures.json">Camera fits</a><a href="grip-check.json">Surface checks</a><a href="display-check.json">Display checks</a><a href="../../flight/cockpit/RESEARCH.md">Cockpit research</a><span class="mini">Select an image to open the full frame. Arrow keys move between views.</span></footer>
+</main><script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const groups={'Reference crops':['F','B2','H1'],'Surface':['close','old','left','right'],'From the seat':['seat','lookdown','lap','panel']}
+const order=Object.values(groups).flat()
+const data={
+ F:['Frontlines · 03:26','Frontlines · lower angle','The front pad has soft corners around a small ribbed centre. The upper step in the model projects too high here. This is a local grip fit, different from the main display fit in 21. The filmed grip may be tilted.','https://www.youtube.com/watch?v=aneh4XkzOgY&t=206s'],
+ B2:['IAF · 00:54.8','IAF · over the left shoulder','The top overhang, stepped crest and central highlight are visible. A hand hides the lower part and strong reflected light brightens the shell. The camera sees less of the glove-side corner in the model.','https://www.youtube.com/watch?v=J8nTa081Ot8&t=54s'],
+ H1:['Airshow','Airshow · installation uncertain','A rounded dark outline, the small pale centre and the blue accent are visible. The grip stem sits at a different apparent angle. This display photograph has an uncertain date and fit.','https://fullafterburner.weebly.com/uploads/8/4/8/6/84869598/airshow-lca-cockpit_orig.jpg'],
+ close:['Face','Straight across the face','Look along the outer rim. Six existing rings now curve into the central ribbed insert. The contour and amount of relief are estimates.'],
+ old:['Earlier angle','Same left camera as the early cockpit studies','The broad shell, stem and neighbouring forms are unchanged. The pad catches a softer edge.'],
+ left:['Left','From the pilot’s left','Check the dark backing against the adjacent circular control and the high edge at the crown.'],
+ right:['Right','From the pilot’s right','The blue accent and the top step sit outside the change. Look at the silhouette of the lower rim.'],
+ seat:['Lower look','Lower look from the stored eye','Inspect the grip against the low central display. Its position and the eye point are the same as in 21.'],
+ lookdown:['Wide look','Wide cockpit view','The face is small at this distance. The surrounding instruments and console placeholders carry forward.'],
+ lap:['Lap','Looking toward the lap','A close downward look shows most of the handhold. The stem and lower housing keep their old profile.'],
+ panel:['Panel','Normal display test','Only a small fraction of the grip appears at this angle. This view checks for a change to the front panel or sightline. All indications are synthetic.']}
+const labels={three:'All three',pair:'Photo + 22',ref:'Photo',change:'21 + 22',wipe:'Wipe','21':'21 only','22':'22 only'}
+let key='F',mode='three',pins=false
+function elem(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+function button(id,title,active,action){
+ const btn=elem('button','',title);btn.setAttribute('aria-pressed',String(active));btn.onclick=action;$(id).append(btn)
+}
+function show(k,style,marks,write=true){
+ key=order.includes(k)&&pictures[k]?k:'F'
+ const p=pictures[key],set=Object.keys(groups).find(id=>groups[id].includes(key))
+ const allowed=p.ref?['three','pair','ref','change','wipe','21','22']:['change','wipe','21','22']
+ mode=allowed.includes(style)?style:allowed[0];pins=!!(marks&&p.ref)
+ const listing=mode==='three'?['ref','21','22']:mode==='pair'?['ref','22']:mode==='change'?['21','22']:[mode]
+ for(const id of ['sets','angles','modes','view','legend'])$(id).replaceChildren()
+ for(const group in groups)button('sets',group,set===group,()=>show(groups[group][0]))
+ for(const lens of groups[set])button('angles',data[lens][0],key===lens,()=>show(lens,mode,pins))
+ for(const kind of allowed)button('modes',labels[kind],mode===kind,()=>show(key,kind,pins))
+ $('marks').hidden=!p.ref;$('marks').setAttribute('aria-pressed',String(pins))
+ $('heading').textContent=data[key][1]
+ $('count').textContent='VIEW '+String(order.indexOf(key)+1).padStart(2,'0')+' / 11   ·   FRAME '+p.frame
+ const view=$('view');view.style.setProperty('--n',listing.length);view.dataset.n=listing.length
+ view.classList.toggle('single',listing.length===1);view.classList.toggle('square',key==='H1')
+ for(const kind of listing){
+   const ref=kind==='ref',wipe=kind==='wipe',plate=elem('figure'),cap=elem('figcaption'),media=elem('div','media')
+   const title=ref?'Reference crop':wipe?'21 · Previous   /   22 · Revised':kind==='21'?'21 · Circular stack':'22 · Rounded surround'
+   cap.append(elem('b','',title),elem('small','',ref?p.grid.join(' × '):p.size.join(' × ')))
+   plate.append(cap,media);view.append(plate);media.style.aspectRatio=p.size.join(' / ')
+   function picture(code,container){
+     const im=new Image(),link=elem('a');im.alt=title+' · '+data[key][1]
+     link.href=p[code];link.rel='noopener';link.target='_blank'
+     if(code==='ref'){
+       const [W,H]=p.native,[x,y,w,h]=p.crop
+       im.style.width=(100*W/w)+'%';im.style.height=(100*H/h)+'%'
+       im.style.left=(-100*x/w)+'%';im.style.top=(-100*y/h)+'%'
+     }
+     im.onerror=()=>{
+       const msg=elem('div','missing',ref?'Original image is local to the research machine.':'Render unavailable.')
+       if(ref){const a=elem('a','','Open the public source');a.href=data[key][3];a.target='_blank';a.rel='noopener';msg.append(a)}
+       media.replaceChildren(msg)
+     }
+     im.src=p[code]
+     if(container===media){link.append(im);container.append(link)}else container.append(im)
+   }
+   picture(wipe?'22':kind,media)
+   if(wipe){const layer=elem('div','edge');picture('21',layer);media.append(layer,elem('div','divider'))}
+   if(pins){
+     const marks=ref?p.reference:kind==='21'?p.marks21:p.marks22
+     for(const [i,pt]of marks.entries()){
+       const pin=elem('span','pin'+(ref?' warm':''),String(i+1))
+       pin.style.left=100*pt[0]/p.grid[0]+'%';pin.style.top=100*pt[1]/p.grid[1]+'%'
+       pin.setAttribute('aria-label',p.names[i]);media.append(pin)
+     }
+   }
+ }
+ $('range').hidden=mode!=='wipe';move()
+ $('legend').hidden=!pins
+ if(pins)for(const [i,t]of p.names.entries()){
+   const name=elem('span','mini');name.append(elem('b','tag',String(i+1)),document.createTextNode(t));$('legend').append(name)
+ }
+ $('explain').textContent=data[key][2]
+ $('extra').textContent=p.ref?'Camera estimated on 21 and kept for 22. Photo picks are approximate. The first mark follows the centre dot on each version. Other points follow the surrounding geometry. A wipe shows the revised marks.':'Same camera and lighting on the two saved copies. The panel cards are illustration only.'
+ if(write)history.replaceState(null,'','#'+key+'/'+mode+(pins?'/marks':''))
+}
+function move(){
+ const n=$('range').querySelector('input').value
+ if(mode==='wipe'){
+   document.querySelector('.edge').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+   document.querySelector('.divider').style.left=n+'%'
+ }
+}
+function step(i){
+ const n=order[(order.length+order.indexOf(key)+i)%order.length]
+ show(n,!!pictures[key].ref===!!pictures[n].ref?mode:'',pins)
+}
+function read(){
+ const [k,m,d]=location.hash.slice(1).split('/')
+ show(k,m,d==='marks',false)
+}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('marks').onclick=()=>show(key,mode,!pins)
+$('range').querySelector('input').oninput=move
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+})
+read()
+</script></body></html>

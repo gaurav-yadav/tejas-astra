@@ -1,0 +1,40 @@
+{
+ "source": "8c85dfed0ba8b6507c5e6c488bc09a60ed6f63d65874b5c587cc81d424952957",
+ "direct_parent": "b3448e1fab019f2a014a25a5a3d0be101e621e9718b42c5b29e3ab3d06997e94",
+ "check": "0948445b1abd6bddcf94dd2b324168de0ebe72007d6041c4c16ecd7c5b937300",
+ "pad_finish": "dcb849d5e7c077434e10bac644d813f6d7a0cadc2a63762a96143ca2aa07dbdf",
+ "untouched_faces": 208,
+ "moved": 284,
+ "tested": 113,
+ "earlier": {
+  "other_meshes": {
+   "SM_TJ_In_GripCap": 143,
+   "SM_TJ_In_GripCrown": 10
+  },
+  "neighbour_contact": 0,
+  "on_backing": 62,
+  "on_insert": 42,
+  "mesh": {
+   "vertices": 644,
+   "faces": 370,
+   "min_area": 2.799011440401955e-07,
+   "volume": 4.082205175916229e-05
+  }
+ },
+ "selected": {
+  "other_meshes": {
+   "SM_TJ_In_GripCap": 81,
+   "SM_TJ_In_GripCrown": 20
+  },
+  "neighbour_contact": 0,
+  "on_backing": 70,
+  "on_insert": 24,
+  "mesh": {
+   "vertices": 644,
+   "faces": 422,
+   "min_area": 1.625022321150027e-07,
+   "volume": 3.577249719104236e-05
+  }
+ },
+ "limit": "Original face triangles against their adjacent components and the evaluated neighbouring interior. The pad overlaps its common backing and centre insert deliberately. No assessment of handle operation or the hand position."
+}
