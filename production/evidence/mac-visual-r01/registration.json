@@ -1,0 +1,1514 @@
+{
+  "study_sha256": "e78f8b85e4040ab3f4dd2ea30df7de7048e7d4840fa082ac9c156d48e22a197a",
+  "method": "Picks by eye in the stated image grids, origin top left, +x right and +y down. Model points in artist scene coordinates. No aircraft measurements. Fit one global camera, with roll, translation and uniform scale. No photograph warped. RMS uses the 2D distance of fit anchors only. Nominal mesh positions can be hidden. Use the visible-edge comparisons separately.",
+  "sources": {
+    "Finish-19/HAL-LA5018.jpg": {
+      "size": [
+        2304,
+        1536
+      ],
+      "sha256": "d99efc4460879b1a18c7673f39187ba1319047be5120d6432d70e140cf3283d8"
+    },
+    "Finish-19/MoD-LA5018.jpg": {
+      "size": [
+        4000,
+        2668
+      ],
+      "sha256": "57174110cbf854759a6fa453b421a52d724b18b0d0c3d9208b633ed8abfdec0f"
+    },
+    "Finish-19/MoD-LA5018-first.jpg": {
+      "size": [
+        4096,
+        2731
+      ],
+      "sha256": "536cc17126155f8e7443c4a973934bf1e1901530a7079792cf5304edb46f1b69"
+    },
+    "Finish-19/IN-Milan.jpg": {
+      "size": [
+        1280,
+        851
+      ],
+      "sha256": "6b3d16303b7b94caa5404502122d7fb62ea693f5120a4de0c924fc07c852bceb"
+    },
+    "AviationWall/AW_00-25.jpg": {
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "2c23f6345171e3e830458090788103ff45d136ae963045478694e942af24ee44"
+    },
+    "AviationWall/AW_00-34.jpg": {
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "009efb30c84ee810d8313578df7d45f05349def5e2d4ac0f9201f97b4c022b64"
+    },
+    "AviationWall/AW_00-41.jpg": {
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "43c08209778d017ee62b5549df17bd8bfea0e05dbad4f066bb719d1d27fd0fbd"
+    },
+    "Cockpit-19/IAF-00m54s8.jpg": {
+      "size": [
+        2560,
+        1440
+      ],
+      "sha256": "3a1e9952dc52c0deb8a577b17c6a13c40948b131bab837049b17b8b1d806efb3"
+    },
+    "Cockpit-19/LIMA-03m07s5.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "5681a35512ec458d83c7e46a9172054fbd8f4589fedf2b5513e1176ce19c4bd9"
+    },
+    "Cockpit-19/airshow-panel.jpg": {
+      "size": [
+        660,
+        593
+      ],
+      "sha256": "23f1200479256e4a928535ea08e2cfc16fb3abc97ecd2c9d8d060515de76df00"
+    },
+    "Gear-17/AJ_052.jpg": {
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "4c0a749bf8a8360f041bb238b8c6a7ef70f1d099a7d37a80956e59881d54fa26"
+    },
+    "Gear-17/NW_0384.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "af6d5f0c2788ccfa7bf40893e0796fece6621e2d38d465f3c3ff9a386a4692ee"
+    },
+    "Gear-17/PF_0417.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "de19d1230920a3cfa7af29f13240c5bd9714a6b7afefb78514cb8ad8346cefd3"
+    }
+  },
+  "model_points": {
+    "nose": [
+      6.6,
+      0,
+      1.73
+    ],
+    "rim": [
+      -6.58,
+      0,
+      2.02
+    ],
+    "crown": [
+      2.917,
+      0,
+      2.979
+    ],
+    "roundel": [
+      3.115,
+      0.554,
+      2.058
+    ],
+    "fin": [
+      -6.39,
+      0,
+      4.358
+    ],
+    "flag": [
+      -4.918,
+      0.068,
+      3.101
+    ],
+    "port-tip": [
+      -4.283,
+      4.1,
+      1.789
+    ],
+    "wing-L": [
+      -3.947,
+      3.322,
+      1.89
+    ],
+    "wing-R": [
+      -3.947,
+      -3.322,
+      1.89
+    ],
+    "vent": [
+      1.039,
+      0.78,
+      2.354
+    ],
+    "main-L": [
+      -1.54,
+      1.498,
+      0.434
+    ],
+    "main-R": [
+      -1.54,
+      -1.35,
+      0.434
+    ],
+    "nose-L": [
+      2.725,
+      0.206,
+      0.311
+    ],
+    "forward-root": [
+      2.685,
+      0.39,
+      2.181
+    ],
+    "fin-top": [
+      -5.781,
+      0,
+      4.4
+    ]
+  },
+  "fits": {
+    "hal0": {
+      "size": [
+        1152,
+        420
+      ],
+      "distance": 0,
+      "projection": "orthographic",
+      "rms_px": 10.78,
+      "fit_anchors": {
+        "nose": {
+          "picked": [
+            89,
+            255
+          ],
+          "projected": [
+            103.77,
+            255.44
+          ],
+          "offset": [
+            14.77,
+            0.44
+          ]
+        },
+        "rim": {
+          "picked": [
+            1044,
+            238
+          ],
+          "projected": [
+            1048.24,
+            243.29
+          ],
+          "offset": [
+            4.24,
+            5.29
+          ]
+        },
+        "crown": {
+          "picked": [
+            387,
+            161
+          ],
+          "projected": [
+            367.8,
+            161.87
+          ],
+          "offset": [
+            -19.2,
+            0.87
+          ]
+        },
+        "roundel": {
+          "picked": [
+            368,
+            235
+          ],
+          "projected": [
+            369.47,
+            231.89
+          ],
+          "offset": [
+            1.47,
+            -3.11
+          ]
+        },
+        "fin": {
+          "picked": [
+            1027,
+            69
+          ],
+          "projected": [
+            1034.85,
+            62.64
+          ],
+          "offset": [
+            7.85,
+            -6.36
+          ]
+        },
+        "flag": {
+          "picked": [
+            939,
+            157
+          ],
+          "projected": [
+            931.2,
+            158.42
+          ],
+          "offset": [
+            -7.8,
+            1.42
+          ]
+        },
+        "port-tip": {
+          "picked": [
+            1003,
+            251
+          ],
+          "projected": [
+            1001.67,
+            252.46
+          ],
+          "offset": [
+            -1.33,
+            1.46
+          ]
+        }
+      },
+      "held_out": {
+        "main-L": {
+          "picked": [
+            733,
+            352
+          ],
+          "projected": [
+            730.07,
+            359.3
+          ],
+          "offset": [
+            -2.93,
+            7.3
+          ]
+        },
+        "main-R": {
+          "picked": [
+            690,
+            344
+          ],
+          "projected": [
+            648.06,
+            364.08
+          ],
+          "offset": [
+            -41.94,
+            20.08
+          ]
+        },
+        "nose-L": {
+          "picked": [
+            386,
+            360
+          ],
+          "projected": [
+            387.23,
+            367.65
+          ],
+          "offset": [
+            1.23,
+            7.65
+          ]
+        },
+        "vent": {
+          "picked": [
+            544,
+            204
+          ],
+          "projected": [
+            524.77,
+            210.27
+          ],
+          "offset": [
+            -19.23,
+            6.27
+          ]
+        },
+        "forward-root": {
+          "picked": [
+            425,
+            220
+          ],
+          "projected": [
+            395.58,
+            223.0
+          ],
+          "offset": [
+            -29.42,
+            3.0
+          ]
+        }
+      }
+    },
+    "hal40": {
+      "size": [
+        1152,
+        420
+      ],
+      "distance": 40,
+      "projection": "perspective",
+      "rms_px": 5.47,
+      "fit_anchors": {
+        "nose": {
+          "picked": [
+            89,
+            255
+          ],
+          "projected": [
+            95.22,
+            256.23
+          ],
+          "offset": [
+            6.22,
+            1.23
+          ]
+        },
+        "rim": {
+          "picked": [
+            1044,
+            238
+          ],
+          "projected": [
+            1044.35,
+            236.75
+          ],
+          "offset": [
+            0.35,
+            -1.25
+          ]
+        },
+        "crown": {
+          "picked": [
+            387,
+            161
+          ],
+          "projected": [
+            376.75,
+            162.09
+          ],
+          "offset": [
+            -10.25,
+            1.09
+          ]
+        },
+        "roundel": {
+          "picked": [
+            368,
+            235
+          ],
+          "projected": [
+            369.45,
+            231.22
+          ],
+          "offset": [
+            1.45,
+            -3.78
+          ]
+        },
+        "fin": {
+          "picked": [
+            1027,
+            69
+          ],
+          "projected": [
+            1031.54,
+            69.88
+          ],
+          "offset": [
+            4.54,
+            0.88
+          ]
+        },
+        "flag": {
+          "picked": [
+            939,
+            157
+          ],
+          "projected": [
+            934.82,
+            158.37
+          ],
+          "offset": [
+            -4.18,
+            1.37
+          ]
+        },
+        "port-tip": {
+          "picked": [
+            1003,
+            251
+          ],
+          "projected": [
+            1004.88,
+            251.46
+          ],
+          "offset": [
+            1.88,
+            0.46
+          ]
+        }
+      },
+      "held_out": {
+        "main-L": {
+          "picked": [
+            733,
+            352
+          ],
+          "projected": [
+            732.82,
+            355.55
+          ],
+          "offset": [
+            -0.18,
+            3.55
+          ]
+        },
+        "main-R": {
+          "picked": [
+            690,
+            344
+          ],
+          "projected": [
+            672.17,
+            349.7
+          ],
+          "offset": [
+            -17.83,
+            5.7
+          ]
+        },
+        "nose-L": {
+          "picked": [
+            386,
+            360
+          ],
+          "projected": [
+            393.76,
+            364.39
+          ],
+          "offset": [
+            7.76,
+            4.39
+          ]
+        },
+        "vent": {
+          "picked": [
+            544,
+            204
+          ],
+          "projected": [
+            528.64,
+            209.0
+          ],
+          "offset": [
+            -15.36,
+            5.0
+          ]
+        },
+        "forward-root": {
+          "picked": [
+            425,
+            220
+          ],
+          "projected": [
+            399.56,
+            222.1
+          ],
+          "offset": [
+            -25.44,
+            2.1
+          ]
+        }
+      }
+    },
+    "hal28": {
+      "size": [
+        1152,
+        420
+      ],
+      "distance": 28,
+      "projection": "perspective",
+      "rms_px": 5.17,
+      "fit_anchors": {
+        "nose": {
+          "picked": [
+            89,
+            255
+          ],
+          "projected": [
+            95.2,
+            256.12
+          ],
+          "offset": [
+            6.2,
+            1.12
+          ]
+        },
+        "rim": {
+          "picked": [
+            1044,
+            238
+          ],
+          "projected": [
+            1043.9,
+            235.22
+          ],
+          "offset": [
+            -0.1,
+            -2.78
+          ]
+        },
+        "crown": {
+          "picked": [
+            387,
+            161
+          ],
+          "projected": [
+            378.44,
+            162.57
+          ],
+          "offset": [
+            -8.56,
+            1.57
+          ]
+        },
+        "roundel": {
+          "picked": [
+            368,
+            235
+          ],
+          "projected": [
+            367.26,
+            230.97
+          ],
+          "offset": [
+            -0.74,
+            -4.03
+          ]
+        },
+        "fin": {
+          "picked": [
+            1027,
+            69
+          ],
+          "projected": [
+            1031.08,
+            71.43
+          ],
+          "offset": [
+            4.08,
+            2.43
+          ]
+        },
+        "flag": {
+          "picked": [
+            939,
+            157
+          ],
+          "projected": [
+            935.24,
+            158.34
+          ],
+          "offset": [
+            -3.76,
+            1.34
+          ]
+        },
+        "port-tip": {
+          "picked": [
+            1003,
+            251
+          ],
+          "projected": [
+            1005.89,
+            251.33
+          ],
+          "offset": [
+            2.89,
+            0.33
+          ]
+        }
+      },
+      "held_out": {
+        "main-L": {
+          "picked": [
+            733,
+            352
+          ],
+          "projected": [
+            730.28,
+            355.05
+          ],
+          "offset": [
+            -2.72,
+            3.05
+          ]
+        },
+        "main-R": {
+          "picked": [
+            690,
+            344
+          ],
+          "projected": [
+            678.45,
+            345.33
+          ],
+          "offset": [
+            -11.55,
+            1.33
+          ]
+        },
+        "nose-L": {
+          "picked": [
+            386,
+            360
+          ],
+          "projected": [
+            394.24,
+            362.78
+          ],
+          "offset": [
+            8.24,
+            2.78
+          ]
+        },
+        "vent": {
+          "picked": [
+            544,
+            204
+          ],
+          "projected": [
+            526.61,
+            208.63
+          ],
+          "offset": [
+            -17.39,
+            4.63
+          ]
+        },
+        "forward-root": {
+          "picked": [
+            425,
+            220
+          ],
+          "projected": [
+            398.77,
+            221.85
+          ],
+          "offset": [
+            -26.23,
+            1.85
+          ]
+        }
+      }
+    },
+    "hal21": {
+      "size": [
+        1152,
+        420
+      ],
+      "distance": 21,
+      "projection": "perspective",
+      "rms_px": 6.22,
+      "fit_anchors": {
+        "nose": {
+          "picked": [
+            89,
+            255
+          ],
+          "projected": [
+            97.56,
+            255.66
+          ],
+          "offset": [
+            8.56,
+            0.66
+          ]
+        },
+        "rim": {
+          "picked": [
+            1044,
+            238
+          ],
+          "projected": [
+            1043.78,
+            234.45
+          ],
+          "offset": [
+            -0.22,
+            -3.55
+          ]
+        },
+        "crown": {
+          "picked": [
+            387,
+            161
+          ],
+          "projected": [
+            378.73,
+            163.28
+          ],
+          "offset": [
+            -8.27,
+            2.28
+          ]
+        },
+        "roundel": {
+          "picked": [
+            368,
+            235
+          ],
+          "projected": [
+            363.42,
+            230.69
+          ],
+          "offset": [
+            -4.58,
+            -4.31
+          ]
+        },
+        "fin": {
+          "picked": [
+            1027,
+            69
+          ],
+          "projected": [
+            1030.76,
+            72.25
+          ],
+          "offset": [
+            3.76,
+            3.25
+          ]
+        },
+        "flag": {
+          "picked": [
+            939,
+            157
+          ],
+          "projected": [
+            934.67,
+            158.37
+          ],
+          "offset": [
+            -4.33,
+            1.37
+          ]
+        },
+        "port-tip": {
+          "picked": [
+            1003,
+            251
+          ],
+          "projected": [
+            1008.08,
+            251.31
+          ],
+          "offset": [
+            5.08,
+            0.31
+          ]
+        }
+      },
+      "held_out": {
+        "main-L": {
+          "picked": [
+            733,
+            352
+          ],
+          "projected": [
+            725.09,
+            355.39
+          ],
+          "offset": [
+            -7.91,
+            3.39
+          ]
+        },
+        "main-R": {
+          "picked": [
+            690,
+            344
+          ],
+          "projected": [
+            682.15,
+            341.88
+          ],
+          "offset": [
+            -7.85,
+            -2.12
+          ]
+        },
+        "nose-L": {
+          "picked": [
+            386,
+            360
+          ],
+          "projected": [
+            392.97,
+            361.01
+          ],
+          "offset": [
+            6.97,
+            1.01
+          ]
+        },
+        "vent": {
+          "picked": [
+            544,
+            204
+          ],
+          "projected": [
+            521.94,
+            208.29
+          ],
+          "offset": [
+            -22.06,
+            4.29
+          ]
+        },
+        "forward-root": {
+          "picked": [
+            425,
+            220
+          ],
+          "projected": [
+            396.19,
+            221.63
+          ],
+          "offset": [
+            -28.81,
+            1.63
+          ]
+        }
+      }
+    },
+    "mod0": {
+      "size": [
+        1000,
+        667
+      ],
+      "distance": 0,
+      "projection": "orthographic",
+      "rms_px": 14.73,
+      "fit_anchors": {
+        "nose": {
+          "picked": [
+            90,
+            355
+          ],
+          "projected": [
+            96.29,
+            351.07
+          ],
+          "offset": [
+            6.29,
+            -3.93
+          ]
+        },
+        "rim": {
+          "picked": [
+            823,
+            330
+          ],
+          "projected": [
+            826.19,
+            322.9
+          ],
+          "offset": [
+            3.19,
+            -7.1
+          ]
+        },
+        "roundel": {
+          "picked": [
+            338,
+            367
+          ],
+          "projected": [
+            325.23,
+            367.26
+          ],
+          "offset": [
+            -12.77,
+            0.26
+          ]
+        },
+        "fin": {
+          "picked": [
+            951,
+            193
+          ],
+          "projected": [
+            935.68,
+            198.57
+          ],
+          "offset": [
+            -15.32,
+            5.57
+          ]
+        },
+        "flag": {
+          "picked": [
+            808,
+            265
+          ],
+          "projected": [
+            794.24,
+            271.48
+          ],
+          "offset": [
+            -13.76,
+            6.48
+          ]
+        },
+        "wing-L": {
+          "picked": [
+            792,
+            547
+          ],
+          "projected": [
+            814.95,
+            554.33
+          ],
+          "offset": [
+            22.95,
+            7.33
+          ]
+        },
+        "wing-R": {
+          "picked": [
+            529,
+            119
+          ],
+          "projected": [
+            538.41,
+            110.4
+          ],
+          "offset": [
+            9.41,
+            -8.6
+          ]
+        }
+      },
+      "held_out": {
+        "vent": {
+          "picked": [
+            482,
+            336
+          ],
+          "projected": [
+            462.43,
+            364.59
+          ],
+          "offset": [
+            -19.57,
+            28.59
+          ]
+        },
+        "forward-root": {
+          "picked": [
+            390,
+            357
+          ],
+          "projected": [
+            348.03,
+            349.33
+          ],
+          "offset": [
+            -41.97,
+            -7.67
+          ]
+        }
+      }
+    },
+    "mod40": {
+      "size": [
+        1000,
+        667
+      ],
+      "distance": 40,
+      "projection": "perspective",
+      "rms_px": 21.58,
+      "fit_anchors": {
+        "nose": {
+          "picked": [
+            90,
+            355
+          ],
+          "projected": [
+            75.71,
+            351.44
+          ],
+          "offset": [
+            -14.29,
+            -3.56
+          ]
+        },
+        "rim": {
+          "picked": [
+            823,
+            330
+          ],
+          "projected": [
+            805.97,
+            316.42
+          ],
+          "offset": [
+            -17.03,
+            -13.58
+          ]
+        },
+        "roundel": {
+          "picked": [
+            338,
+            367
+          ],
+          "projected": [
+            347.42,
+            369.28
+          ],
+          "offset": [
+            9.42,
+            2.28
+          ]
+        },
+        "fin": {
+          "picked": [
+            951,
+            193
+          ],
+          "projected": [
+            928.22,
+            205.52
+          ],
+          "offset": [
+            -22.78,
+            12.52
+          ]
+        },
+        "flag": {
+          "picked": [
+            808,
+            265
+          ],
+          "projected": [
+            798.01,
+            270.66
+          ],
+          "offset": [
+            -9.99,
+            5.66
+          ]
+        },
+        "wing-L": {
+          "picked": [
+            792,
+            547
+          ],
+          "projected": [
+            823.49,
+            553.49
+          ],
+          "offset": [
+            31.49,
+            6.49
+          ]
+        },
+        "wing-R": {
+          "picked": [
+            529,
+            119
+          ],
+          "projected": [
+            552.18,
+            109.19
+          ],
+          "offset": [
+            23.18,
+            -9.81
+          ]
+        }
+      },
+      "held_out": {
+        "vent": {
+          "picked": [
+            482,
+            336
+          ],
+          "projected": [
+            494.36,
+            365.68
+          ],
+          "offset": [
+            12.36,
+            29.68
+          ]
+        },
+        "forward-root": {
+          "picked": [
+            390,
+            357
+          ],
+          "projected": [
+            373.16,
+            348.86
+          ],
+          "offset": [
+            -16.84,
+            -8.14
+          ]
+        }
+      }
+    },
+    "P5-r04 v08": {
+      "registration": "production/evidence/P5-r04/registration.json",
+      "sha256": "88267b166e9825091900c6804ab5addbb0d10a9c8f6c828fcef44f39e16d646d",
+      "source_key": "v08",
+      "rms_px": 28.62,
+      "pixel_grid_width": 1010,
+      "crop": [
+        138,
+        50,
+        1010,
+        464
+      ],
+      "scale": 217.59158368163193,
+      "direction": [
+        -0.18036079928976637,
+        -0.982708711523567,
+        0.04187565372919962
+      ],
+      "right": [
+        0.9831193562058271,
+        -0.17877761895549973,
+        0.03892164454442098
+      ],
+      "up": [
+        -0.030762209494714893,
+        0.04818870465465282,
+        0.9983644300608421
+      ],
+      "target": [
+        2.144697229983123,
+        -0.29647046601777016,
+        2.27996911013273
+      ],
+      "span": 4.007507943302911,
+      "picks": {
+        "glass": [
+          731,
+          107
+        ],
+        "aftSill": [
+          596,
+          210
+        ],
+        "back": [
+          571,
+          132
+        ],
+        "fwdSill": [
+          823,
+          261
+        ],
+        "rmark": [
+          806,
+          304
+        ],
+        "sideStripe": [
+          937,
+          396
+        ]
+      },
+      "errors": {
+        "glass": [
+          -15.1,
+          -0.6
+        ],
+        "aftSill": [
+          -2.1,
+          9.5
+        ],
+        "back": [
+          8.1,
+          -1.4
+        ],
+        "fwdSill": [
+          55.1,
+          -5.4
+        ],
+        "rmark": [
+          -15.3,
+          10.7
+        ],
+        "sideStripe": [
+          -30.7,
+          -12.9
+        ]
+      }
+    }
+  },
+  "chosen": {
+    "hal": "hal28",
+    "bank": "mod0",
+    "v08": "P5-r04 v08"
+  },
+  "photo_grids": {
+    "hal": "HAL-LA5018.jpg. Crop x=0, y=400, w=2304, h=840 at half resolution.",
+    "mod": "MoD-LA5018.jpg. Complete image reviewed on a 1000 x 667 grid.",
+    "v08": "AW_00-34.jpg. Original 3840 x 2160 frame on the inherited 1010-wide grid. Crop between (138,50) and (1010,464)."
+  },
+  "distance_note": "0 denotes orthographic. Other numbers are assumed camera distances in the Blender scene, with the lens adjusted to fit. They do not indicate actual camera range.",
+  "visible_edges": {
+    "method": "Read directly from the displayed crops, separately from nominal model-point projection. All positions are rough, in the named comparison grids. Ordering is [x,y]. Do not convert to physical units. Deck line, decal placement and following the apparent tip introduce ambiguity.",
+    "hal": {
+      "grid": [
+        610,
+        363
+      ],
+      "source_crop": [
+        601,
+        660,
+        733,
+        436
+      ],
+      "render_crop": [
+        601,
+        260,
+        733,
+        436
+      ],
+      "photo": {
+        "roundel": [
+          113,
+          175
+        ],
+        "root": [
+          209,
+          151
+        ],
+        "grille": [
+          405,
+          124
+        ]
+      },
+      "render": {
+        "roundel": [
+          110,
+          168
+        ],
+        "root": [
+          178,
+          153
+        ],
+        "grille": [
+          377,
+          131
+        ]
+      }
+    },
+    "bank": {
+      "grid": [
+        600,
+        330
+      ],
+      "source_crop": [
+        1230,
+        871,
+        1410,
+        775
+      ],
+      "render_crop": [
+        590,
+        418,
+        677,
+        372
+      ],
+      "photo": {
+        "roundel": [
+          50,
+          256
+        ],
+        "root": [
+          140,
+          236
+        ],
+        "grille": [
+          297,
+          201
+        ]
+      },
+      "render": {
+        "roundel": [
+          31,
+          249
+        ],
+        "root": [
+          88,
+          238
+        ],
+        "grille": [
+          264,
+          250
+        ]
+      }
+    },
+    "v08": {
+      "grid": [
+        872,
+        414
+      ],
+      "source_crop": [
+        525,
+        190,
+        3315,
+        1574
+      ],
+      "render_crop": [
+        0,
+        0,
+        1744,
+        828
+      ],
+      "photo": {
+        "roundel": [
+          667,
+          258
+        ],
+        "root": [
+          528,
+          220
+        ],
+        "grille": [
+          231,
+          177
+        ]
+      },
+      "render": {
+        "roundel": [
+          652,
+          264
+        ],
+        "root": [
+          539,
+          232
+        ],
+        "grille": [
+          219,
+          189
+        ]
+      }
+    }
+  },
+  "wheel_picks": {
+    "method": "Approximate edges in native pixels. Compare vertical spans close to the visible hub centre using the local value change as a guide. Outer pale rim included. Tyre edge includes ground-shadow uncertainty. Display marks are estimates and the clips differ in pose and exposure. These are not engineering dimensions.",
+    "H": {
+      "file": "References/Finish-19/HAL-LA5018.jpg",
+      "sha256": "d99efc4460879b1a18c7673f39187ba1319047be5120d6432d70e140cf3283d8",
+      "x": 1469,
+      "tyre_y": [
+        1053,
+        1154
+      ],
+      "rim_y": [
+        1073,
+        1139
+      ],
+      "apparent_fraction": 0.653,
+      "dark_marks": [
+        [
+          1459,
+          1089
+        ],
+        [
+          1468,
+          1124
+        ]
+      ],
+      "vertical_mark_span": 35,
+      "mark_span_over_tyre": 0.347
+    },
+    "model": {
+      "file": "production/evidence/mac-visual-r01/v01/hal-day.png",
+      "sha256": "6085f7d26cc34d04fb739e04ae31bc57b02438e17889336bfef491c73bc4d09a",
+      "x": 1460,
+      "tyre_y": [
+        656,
+        762
+      ],
+      "rim_y": [
+        681,
+        738
+      ],
+      "apparent_fraction": 0.538,
+      "dark_marks": [
+        [
+          1452,
+          693
+        ],
+        [
+          1460,
+          729
+        ]
+      ],
+      "vertical_mark_span": 36,
+      "mark_span_over_tyre": 0.34
+    },
+    "AJ": {
+      "file": "References/Gear-17/AJ_052.jpg",
+      "sha256": "4c0a749bf8a8360f041bb238b8c6a7ef70f1d099a7d37a80956e59881d54fa26",
+      "x": 2008,
+      "tyre_y": [
+        1624,
+        1794
+      ],
+      "rim_y": [
+        1658,
+        1762
+      ],
+      "apparent_fraction": 0.612,
+      "dark_marks": [
+        [
+          2013,
+          1680
+        ],
+        [
+          2008,
+          1739
+        ]
+      ],
+      "vertical_mark_span": 59,
+      "mark_span_over_tyre": 0.347
+    },
+    "NW": {
+      "file": "References/Gear-17/NW_0384.jpg",
+      "sha256": "af6d5f0c2788ccfa7bf40893e0796fece6621e2d38d465f3c3ff9a386a4692ee",
+      "x": 1228,
+      "tyre_y": [
+        719,
+        784
+      ],
+      "rim_y": [
+        735,
+        771
+      ],
+      "apparent_fraction": 0.554,
+      "dark_marks": null
+    },
+    "mark_method": "Approximate centres of the uppermost and lowermost dark marks picked on enlarged views. Checked locally for contrast. Take the vertical difference alone, not the diagonal or a diameter. Independent of pale-rim endpoints. Positions in native image pixels from top left. The choice of mark, wheel rotation, blur and unknown viewing angles limit this comparison. The NW frame is too soft."
+  }
+}

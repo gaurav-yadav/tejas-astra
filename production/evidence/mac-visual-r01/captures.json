@@ -1,0 +1,542 @@
+{
+  "parent": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17",
+  "candidate": "e78f8b85e4040ab3f4dd2ea30df7de7048e7d4840fa082ac9c156d48e22a197a",
+  "capture_script": "36bd9669656039c5040ae622181cbace9ad513ae1d7b306c75562661de6cdf22",
+  "method": "Compared every shared camera, framing, light and render field, PNG digest, source digest and resolution. Cross-checked cameras across light variants. Verified paired-tank framing against clean. These checks address comparability, not fidelity.",
+  "exposure": -0.27,
+  "matched": 46,
+  "defaults": {
+    "sun_direction": [
+      0.8056250214576721,
+      -2.3068686516580783e-08,
+      0.6585659384727478
+    ],
+    "sun_angle": 0.06981316953897476,
+    "shift": [
+      0.0,
+      0.0
+    ]
+  },
+  "metadata_note": "Early r04 daylight and shade batches predate explicit logging of zero lens shift, default sun orientation and angle. These three defaults are taken from the regular r04 grazing-light batch, checked against the new captures and separately replayed on the samples below. The original records have been preserved.",
+  "before_only_defaults": [
+    "bezel-day.png",
+    "bezel-shade.png",
+    "bowL-day.png",
+    "bowL-shade.png",
+    "bowR-day.png",
+    "bowR-shade.png",
+    "canopyL-day.png",
+    "canopyR-day.png",
+    "cheekL-day.png",
+    "cheekL-shade.png",
+    "cheekR-day.png",
+    "cheekR-shade.png",
+    "flight-day.png",
+    "grip-day.png",
+    "grip-shade.png",
+    "mainL-day.png",
+    "mainL-shade.png",
+    "mainR-day.png",
+    "mainR-shade.png",
+    "nose-day.png",
+    "nose-shade.png",
+    "noseL-day.png",
+    "noseL-shade.png",
+    "pilot-day.png",
+    "pilot-shade.png",
+    "shoulderL-day.png",
+    "shoulderL-shade.png",
+    "shoulderR-day.png",
+    "shoulderR-shade.png",
+    "top-day.png",
+    "wholeL-day.png",
+    "wholeL-shade.png",
+    "wholeR-day.png",
+    "wholeR-shade.png"
+  ],
+  "representative_r04_replays": {
+    "bezel-day.png": {
+      "rgb_sha256": "a93c8ccbf371f0deb5dd53fa4744317989a5bbadbec2c2a0111f27e09af2df5b",
+      "replay_rgb_sha256": "a93c8ccbf371f0deb5dd53fa4744317989a5bbadbec2c2a0111f27e09af2df5b",
+      "identical_pixels": true,
+      "max_channel_difference": 0,
+      "unequal_pixels": 0
+    },
+    "shoulderR-day.png": {
+      "rgb_sha256": "b4b0985c32a3fb0ac5f98e4c47d6440b6acd03acc16c079dafc9ced08a86fba0",
+      "replay_rgb_sha256": "8a1d1285ee0e7b43ce7460ca9a0bf85a3de0be8182b7ae7036c90e48ebeab420",
+      "identical_pixels": false,
+      "max_channel_difference": 1,
+      "unequal_pixels": 29
+    },
+    "mainR-shade.png": {
+      "rgb_sha256": "ccc99b02ea601d40ea674e7200d543960dae23114b16fd1dfd4ba22c3295b8b2",
+      "replay_rgb_sha256": "e7c41ccbba9c4f55675bf2016abf05b956cf430ced5567a946e2d22da68f6091",
+      "identical_pixels": false,
+      "max_channel_difference": 1,
+      "unequal_pixels": 14
+    }
+  },
+  "pairs": {
+    "bank-day.png": {
+      "r04": {
+        "batch": "day-hal.json",
+        "sha256": "8068383629167745c585b0b0ae0818bd72d37d7eab034d26269291d673c8708b"
+      },
+      "v01": {
+        "batch": "day-hal.json",
+        "sha256": "12590317cffa1101045e5d02447fe45de9df28149b57de9fe3cb18f91e10b2c1"
+      }
+    },
+    "bezel-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "8c1a640ca977b38398ac77ad00ab72a2f14400d62379917efee32c03921e0029"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "17b99798b5c8f200186bc837d2134c0508fc97245d5f2d234c746b0bf2ed80e4"
+      }
+    },
+    "bezel-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "2794e14f5d87e1829db1c38a220282621b7b81bd7dd8137b42a464165ee03edd"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "7305f7d360e9d726e77525f30078ec264e9d770b092770abfb4a0260ba4641d0"
+      }
+    },
+    "bowL-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "55c5e6aa369d9a87f35dd5ad4a479f3097ecf4c66709c8025c51107e218b408d"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "67871a6636f73f70a833e9f46578be4852663f3fd19a66037723eef2fc1c1771"
+      }
+    },
+    "bowL-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "6ec59a86a1290c28ce8dd4246a7de2126d2f4aff7b13a880cc0976698f6331b9"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "ba20d6ca0682cea8064e4018ec55c1727b61b117622f2840adaa0ccf4db0d359"
+      }
+    },
+    "bowR-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "8ce46406952abc38dda47db76e55a99f34bbfe4ec23390708b8d1178df471137"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "67d2b0d93560e65a291762377b16972fce509857c585c2b58f418e792df056ac"
+      }
+    },
+    "bowR-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "227b5040c7afc2421bc4707d0d74d318d75283b4b3a18e3c83804735569066ac"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "8bc0c7c5c9ad25415b1a4d1b2443f7a8ebcb7334c5a42f3bcfe4d75d7abee54c"
+      }
+    },
+    "canopyL-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "08d02bfe65dc9da6076bf3c96aae5a6a6c6d25282a4e930ba417086b19587b84"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "0d30d65c160fd337e532878660d6507fb3117339c25c81c807d0e9b3aa986a38"
+      }
+    },
+    "canopyR-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "c2b9cd2799b2c780e57d7978892004dad3a22666e51e1d974511c1ee56d9ceab"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "e10f81675c7b4a855b4709b425b757da7731fde789f61054ceb9c2e10d9fba0b"
+      }
+    },
+    "cheekL-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "29194783fbac14af410ba62f83f1804b9ea5c16f54801d47f86913bbf17ab12e"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "9eaeecd67f4843117447d38cbed603b85883234c98c35da71ac8a52837c87fa9"
+      }
+    },
+    "cheekL-rake.png": {
+      "r04": {
+        "batch": "rake-cheekR.json",
+        "sha256": "12649baa786c5f16e523b412d98ca24f8738db41551de3bc2adf72ef35d4e8c8"
+      },
+      "v01": {
+        "batch": "rake-cheekR.json",
+        "sha256": "46d7e000bfb2932c426d7862c0f70ed4cd03aa6446d9be3364bb09ef23182f9d"
+      }
+    },
+    "cheekL-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "87959408ca409fb8ab2d909fd8d1e4f03e81c744ad3135b9183e7e354009af03"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "81609e74f09e72391d7dc7d49949f9682b5613464ab5c5ada8841e540f73b11e"
+      }
+    },
+    "cheekR-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "201be3733b74383c68fc03cd57ce82ef2115aac184da753668838e0d632ef087"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "85097ac147738b0d5745a8f050bb2e58d7d3b456b28dfca87fbdae756fb06d33"
+      }
+    },
+    "cheekR-rake.png": {
+      "r04": {
+        "batch": "rake-cheekR.json",
+        "sha256": "4eec1e8a96602d7b1a20dba52ea7fdda74f6460854e0bea9a3ffabd9bca93de7"
+      },
+      "v01": {
+        "batch": "rake-cheekR.json",
+        "sha256": "32304f7d21476f5998d4d5e91eadfaff55da800f87d193b3a44e4975b6732390"
+      }
+    },
+    "cheekR-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "e9ec31c4f26275cc0fb0d1f3490f872578d5d854529972d8fd265b7bf7e1c54b"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "eabb0a3da92fb9c6d600f457ce71c9a7d1b5361ab3cf8f599bcf15c069fc8751"
+      }
+    },
+    "flight-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "fde9977c94300ffa51d0ec86ff47600a6e82d71eb5d29b46cd3eba1221541c3d"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "f3cc7619074a14c1459a9d5dcafa5e52521bc6536c8f45ccb8d9e59f416873eb"
+      }
+    },
+    "grip-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "e7c5ccd5419ecf43092300f55df388c5df09bea2c402820350420764f66c370f"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "628488310d139f04db09dd8e602d417f372b45642c4902646482af176fbd1a46"
+      }
+    },
+    "grip-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "40dc42e1743bd13bfeb32763545cd624222d316838c8d9935a4258886ca1a990"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "d686292481bdb65e41eaa7f908cd3ee70cfa8e8855083ed2c24ff4ce8a9939cd"
+      }
+    },
+    "hal-day.png": {
+      "r04": {
+        "batch": "day-hal.json",
+        "sha256": "8878436a2d7710d05fa17a5f90bbd1f9d13c193c1caf1c85ce9a6ae167996079"
+      },
+      "v01": {
+        "batch": "day-hal.json",
+        "sha256": "6085f7d26cc34d04fb739e04ae31bc57b02438e17889336bfef491c73bc4d09a"
+      }
+    },
+    "mainL-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "6c05e032a3234e74c6c4d16b93720c35c79c28195b15435c9b66d28963f8e04c"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "ca451211632cedffab45d3d2ff6924b79b718e0e2b19b4d1eac1ca39cbad9e44"
+      }
+    },
+    "mainL-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "5cfbe897f68afa412cef25298e7e9cf3532509292d031f533890e28a8a50ff54"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "64dff81aeff8da733176aad3a62652eb931e463d2f8fc76b8d2c8f57174e5b48"
+      }
+    },
+    "mainR-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "f580dba3a96774b8f4847eae8ce5ca49b28a59622696b47f70f23a0c13ecc062"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "89b06c2be5d625093ba6a5758d4352352706cfe4c1752431eaf916e93b99df5f"
+      }
+    },
+    "mainR-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "f1f91a3c5dbff1cc4770d235cc0d1ecb0041b83af03e044af923655f3dfd72ba"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "c4123a4f9e8ce2db52378526e2a0bb2beaecded60a4e967e1e5359ea5fd8a724"
+      }
+    },
+    "nose-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "eca91a24ce271b0102cbe4b9e412f39a642adb3a09faf6d3a07d717a8aea5cd3"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "5d062bb8a860498ca31ac72a77d9504d4ba67ea3c5389b4bf5b247875199f9b8"
+      }
+    },
+    "nose-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "0d97a2ded4481957945a4f8f0cdcc7051024b401c6cdc3e26ced119322d8c152"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "a588daa9b77707dc85d7f13881889c061098d5a08e0ee98a37e55b56918fc5b0"
+      }
+    },
+    "noseL-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "e5bbbc3607ee0a780cd1753669329bf7f11a29befa3283a371fbd77016ef6ea9"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "32bdcbe80a18d8750ddc2b2517bb17a48e97cdae13d64408ad81bd42c793edcc"
+      }
+    },
+    "noseL-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "3dfd263a8822022c11aef6182137c68455de3f7f7a3e924489aebdba413418a5"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "3abe98937f892b4b9e31757f791e6df3e28ef1c41e3ed5cd2bab80f1956f04cc"
+      }
+    },
+    "pilot-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "63040ecb6e5e4d2c0a23d70b9e1a327ec25501e66b6b990e0168b31c3f32b6a5"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "2f5d2fe21552abe91890e18eb1fdff5ff25611680bf747181d29f9d7c949fb4c"
+      }
+    },
+    "pilot-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "1422da4609b4393e9eaac6990b5bf24815042dd61aa88d09c9c95ac5d5dd064f"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "12f58b36d2a622d0527e30c13416008298383f7e5bfabe846f405a859e465f01"
+      }
+    },
+    "shoulderL-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "6f79745dec0018e72734170b99cf1231f5afb6d0021f98271186eec9736e7fc7"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "dd7b5c63e3b01fbed63c0dd34af48357751ff61fb0d48edbeb674d257c4d7c41"
+      }
+    },
+    "shoulderL-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "25c476d41e33954e131d6360c7340a23d68cd8f4a355e41e1b91c772c6aeb14f"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "566878f2dc8b44ebe6c23c11f2dd91a05ddb4816312e103333c396cfc3920f33"
+      }
+    },
+    "shoulderR-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "0d88faac0de5b138a1f1955ceb023b7229a5d4a9c43bab44179c37110aaa8efe"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "914d5c56a1f8b9c68606b58724dd5f47d310563912e626bf99459af91c88f4ca"
+      }
+    },
+    "shoulderR-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "261e4342a29cc00b40db833704dea1ce63692849aaf273a7316330bcefa2c8a7"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "cd1ef0e18b6de39d90a6cd371881fa16bea8801dd20b4126936245df94b9e0eb"
+      }
+    },
+    "tanksL-day.png": {
+      "r04": {
+        "batch": "day-tanksR.json",
+        "sha256": "3889893443b191dcc8379f01cfafec9936288c0b974b82cb14e2531dc953c643"
+      },
+      "v01": {
+        "batch": "day-tanksR.json",
+        "sha256": "57ce0427e0e7717d3a40748762f8d818637c1532707493b5c51dbbf935b4e325"
+      }
+    },
+    "tanksL-shade.png": {
+      "r04": {
+        "batch": "shade-tanksR.json",
+        "sha256": "303f0aa820da46178dddec2dd92fbeb0fe31e0909dcf65e4211358eac2b46ba9"
+      },
+      "v01": {
+        "batch": "shade-tanksR.json",
+        "sha256": "c71005226e2b5c7ebfbb2a90433207ac3f3da6b6d4f32e5cdb63d20e868e29dd"
+      }
+    },
+    "tanksR-day.png": {
+      "r04": {
+        "batch": "day-tanksR.json",
+        "sha256": "fe33115c1f3474c07fd597a1e05fb9de58e3f70370ab7d71b8ba60c668691f02"
+      },
+      "v01": {
+        "batch": "day-tanksR.json",
+        "sha256": "6cd1d971a8279ae42e79c5537c637dd772313602f2511b6379e0e67a425f8617"
+      }
+    },
+    "tanksR-shade.png": {
+      "r04": {
+        "batch": "shade-tanksR.json",
+        "sha256": "f249f8158dea9bc9b885ed292419917870d0a9d9386759bca10351d518fd8c09"
+      },
+      "v01": {
+        "batch": "shade-tanksR.json",
+        "sha256": "311466527bef0af0e90b5c269668ea8fd1e2ec5f575c4d9fba99153c2449c17e"
+      }
+    },
+    "top-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "12b0ac025bb43f02c61176a0ca5316f8d5de8f815b748b349b32fe0657f19735"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "07a7309367b6af945b0c78cfbe0859a3cdefc7e4098880d37e8f4a5b275ed5f7"
+      }
+    },
+    "v08-day.png": {
+      "r04": {
+        "batch": "day-v08.json",
+        "sha256": "8643f17571e9d153946d03999c2b53fc2a72bba342b50e07c02c35be8e855707"
+      },
+      "v01": {
+        "batch": "day-v08.json",
+        "sha256": "5f6a643089a3309e79d15cf743d74c0c91d4daad22a7f284406e0b5d47f5d1aa"
+      }
+    },
+    "v08-rake.png": {
+      "r04": {
+        "batch": "rake-v08.json",
+        "sha256": "2f0f3bce74bd79ef8fd3ff29219e6dabcdb0634484cdc96864bf01c9b48ef99a"
+      },
+      "v01": {
+        "batch": "rake-v08.json",
+        "sha256": "a0424c11b3ab94b3e2de4d390b043456d726a656327c503bf6f90d5219db68f5"
+      }
+    },
+    "v08-shade.png": {
+      "r04": {
+        "batch": "shade-v08.json",
+        "sha256": "803c52d76d589afbbc027ae7913e43771b607854790ab356d199ebebb929210d"
+      },
+      "v01": {
+        "batch": "shade-v08.json",
+        "sha256": "54b3ded60749e1932ae0ea535b4f11d453f3ae1734a255116d1e619edf91aed6"
+      }
+    },
+    "v08tanks-day.png": {
+      "r04": {
+        "batch": "day-tanksR.json",
+        "sha256": "35e7852c069ab5abb19d0257aa8ea8b9319df31d6fdb1cf1f3ec536fdeefe1ce"
+      },
+      "v01": {
+        "batch": "day-tanksR.json",
+        "sha256": "397d0b5b71ff63e88976cc2222853751496d50f7e2e1576f418ea22c6c3a339e"
+      }
+    },
+    "wholeL-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "51530d81090cad9b3ecd1cf3ce5ad6e605d08d6a0c372c29162d8dbed8b2fa7a"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "36fda49f8b9e9afb22004c5d4bcad214f65b6583ca45a6e8de4a95207f23b66c"
+      }
+    },
+    "wholeL-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "8cc23c1d15522f018650de256a8b3f7925d468e5669a470e0a02e8d753cfbd2b"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "72a69817fc178abe55360a74344fa5a6b187077661f3ff454062ab8f4b9d8a8b"
+      }
+    },
+    "wholeR-day.png": {
+      "r04": {
+        "batch": "day-pilot.json",
+        "sha256": "2412ea78c38a94a9e72b47eb9915007b464d718b8b3fd80756df64ef44febea1"
+      },
+      "v01": {
+        "batch": "day-pilot.json",
+        "sha256": "bbf90d16a43766cdfe2c4c6c8245cac60fe9b026d95f26c707371d6af0df1b76"
+      }
+    },
+    "wholeR-shade.png": {
+      "r04": {
+        "batch": "shade-pilot.json",
+        "sha256": "d6dfa4fa20d95a3bfde263f5e5b467e960b1273f830a15bdef47c17911622c9c"
+      },
+      "v01": {
+        "batch": "shade-pilot.json",
+        "sha256": "10cb2dd70f242dbe29856d719dc940d3a8a9134d3e98bbc79ba64bb7292457fe"
+      }
+    }
+  }
+}

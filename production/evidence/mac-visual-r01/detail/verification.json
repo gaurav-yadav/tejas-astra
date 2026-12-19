@@ -1,0 +1,84 @@
+{
+  "parent_sha256": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17",
+  "saved_sha256": "e78f8b85e4040ab3f4dd2ea30df7de7048e7d4840fa082ac9c156d48e22a197a",
+  "master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "method": "Every file digest checked against its batch. Matched render recipes checked exactly for sill, grip and strip comparisons. Hub tests use identical stored camera matrices, exposure, sun, dimensions and sample counts. Lamp powers compared to 4 decimals, as logged by the main capture script. Diagnostic mask poses differ by less than 0.00001 in any camera matrix entry. Inspection colours use nearest samples. For those diagnostic plates only, grey materials replace normal context and transparency.",
+  "r04_replays": {
+    "checked": 34,
+    "expected": 34,
+    "recipes_equal_to_v01": true,
+    "identical": 15,
+    "max_u8_difference": 1,
+    "unequal": 452,
+    "total": 62739968
+  },
+  "day_and_shade_sill_pairs": [
+    "aftL-day.png",
+    "aftL-shade.png",
+    "aftR-day.png",
+    "aftR-shade.png",
+    "insideL-day.png",
+    "insideL-shade.png",
+    "insideR-day.png",
+    "insideR-shade.png",
+    "railL-day.png",
+    "railL-shade.png",
+    "railR-day.png",
+    "railR-shade.png"
+  ],
+  "strip_light_pairs": [
+    "stripL-saved.png",
+    "stripR-saved.png"
+  ],
+  "temporary_hub_tests": [
+    "recessL-day.png",
+    "recessL-shade.png",
+    "recessR-day.png",
+    "recessR-shade.png"
+  ],
+  "temporary_grip_tests": [
+    "grip-day.png",
+    "grip-shade.png"
+  ],
+  "uv_views": [
+    "cheekL-rake-sheen.png",
+    "cheekR-rake-sheen.png",
+    "shoulderL-day-sheen.png",
+    "shoulderR-day-sheen.png",
+    "top-day-ink.png",
+    "top-day-sheen.png",
+    "v08-rake-sheen.png",
+    "wholeL-day-ink.png",
+    "wholeL-day-sheen.png",
+    "wholeR-day-ink.png",
+    "wholeR-day-sheen.png"
+  ],
+  "scripts": {
+    "detail_checks.py": "17517db64d26ef1b1b1a795ffcc8325d68ea3ca438b58512444db550b9c4122a",
+    "map_checks.py": "8234f2bc0890b79cc49c2c8bdcba4f7e1d0f08f301aba18a65cadac30c5edfe7",
+    "grip_check.py": "ec00b02834339f6ea3d61d670bcc7146f8dfcfbbe06c1072016078f4d7a03831",
+    "strip.py": "da982ff3a37a7e8d398d0991b94ace66f6e65145fa2e061cc46fdfb2aa2f3a76",
+    "capture.py": "36bd9669656039c5040ae622181cbace9ad513ae1d7b306c75562661de6cdf22",
+    "uv_review.py": "3b95e7a512d3a36b659dc1ed67dbc55efad2eddb359b3b5f3fd163d89788b095"
+  },
+  "manifests": {
+    "baseline.json": "4907468f6ebd0c94d7c83d57447312e4f1fab395324946fe9e8406a151b407df",
+    "grip/day-grip.json": "48725a46f1c3a68c92966ac5175aaac5ff2c994ec2ec7b10954851d5d8360224",
+    "grip/shade-grip.json": "6e97394027817065d17cf5835812d6902935ae04e369d3b745b8473390e6a5e8",
+    "maps/ink.json": "ce2c7ee8e90efd80305611e153d5bbf377d14ccaa636e9a7506a9e850b2cdbfa",
+    "maps/sheen.json": "a78d0e6dcb2637953020f45ec6d2ece3fadef45d0f07a3f938b99fbab8d7faf1",
+    "r04/aft-day.json": "5caad92605ff11f94008d84562d288a8c585e297f2b1504f4d06a5c83ad72007",
+    "r04/aft-shade.json": "449dfdf72d6b523c3a233c9f78e5a9974a495aeb91dfac69bb665ab6380c001a",
+    "r04/sills-day.json": "47d43cdd9e83cfb6b1a37def853d0ec51c3e3ab4ef9109f7bda744ae8d74a110",
+    "r04/sills-shade.json": "ccee1d82e76124dae158ce90e85fdaf2860e16005d4e0d20d644f2431656b6e2",
+    "sightlines.json": "9c7f71f6bea3e6dff888759a99e9ea81c794eb8ef6ab9a06836e119b8e231a84",
+    "strip/neutral.json": "ae1d4023364a546362f3d0535df394d3a52f81f25a0c373e836050300bfaccf2",
+    "strip/saved.json": "98ffa6cdd899d64b75824f79f86aeae7ac542e2ba14a9ee3571b88d5adf77b52",
+    "v01/aft-day.json": "c3d77a7bfd58d938576edcca86f118db71b3450f3729c7e8393526f823a16bc3",
+    "v01/aft-shade.json": "bfbe47c407006e26ce43bf1ee057efe8b97bc5224f5f233f1e307e5fb825e3a3",
+    "v01/recess-day.json": "5545e61a452df15a0be3bdc9150804021f9ea5310cdb42e33b961cc3926c1676",
+    "v01/recess-shade.json": "7544db7d84913ccce8443e3e0de186548c885f9128a15c5c8d7aa40faaec66b4",
+    "v01/sills-day.json": "bb35b44bf40b29dfab06d07848d85c4e5abb62e4183cbafb679ca7778c76b6f6",
+    "v01/sills-shade.json": "d85793a0215444cd0d9f47246c7b8dbcf3435c41c5febc9dd96a13442a3cc453"
+  }
+}

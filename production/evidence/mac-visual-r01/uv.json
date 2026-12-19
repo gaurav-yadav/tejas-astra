@@ -1,0 +1,1765 @@
+{
+  "revision": "Tejas-Mk1-visual-r01.blend",
+  "sha256": "e78f8b85e4040ab3f4dd2ea30df7de7048e7d4840fa082ac9c156d48e22a197a",
+  "method": "Raw authoring triangles at frame 1. Texel centres, half-open edges. Base is the Airframe group at a hypothetical 4096 square. Artwork uses actual packed size and alpha > 0.01. For sheen maps, ink means any non-neutral texel (128 is neutral). Counts include hidden returns and deliberate stacks. Each collision after the first is attributed to the first owner.",
+  "scale": "Geometric mean px per model metre, surface area weighted. Scale statistics use noncollapsed, nonnegative UV triangles before trimming the image bounds. Stretch is max/min singular value. No clearance or mips tested.",
+  "sheets": {
+    "Base": {
+      "probe_size": [
+        4096,
+        4096
+      ],
+      "texels_covered": 7994823,
+      "covered_multiple_times": 0,
+      "maximum_coverage": 1,
+      "collisions_by_pair": {},
+      "example_polygons": {},
+      "objects": {
+        "Body": {
+          "triangles": 3538,
+          "eligible": 3538,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            289.35,
+            304.01,
+            309.62
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.04,
+            1.15
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.004000000189989805,
+              0.004000000189989805
+            ],
+            [
+              0.9647669792175293,
+              0.9522178173065186
+            ]
+          ]
+        },
+        "Cheek_L": {
+          "triangles": 1469,
+          "eligible": 1469,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            286.08,
+            302.8,
+            310.0
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.01,
+            1.06,
+            1.28
+          ],
+          "area_over_2x_stretch_pct": 0.2,
+          "range": [
+            [
+              0.06419001519680023,
+              0.004000054206699133
+            ],
+            [
+              0.9650000333786011,
+              0.9396771192550659
+            ]
+          ]
+        },
+        "Cheek_R": {
+          "triangles": 1469,
+          "eligible": 1469,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            287.51,
+            302.6,
+            309.78
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.01,
+            1.06,
+            1.25
+          ],
+          "area_over_2x_stretch_pct": 0.45,
+          "range": [
+            [
+              0.13714450597763062,
+              0.004000050947070122
+            ],
+            [
+              0.9218651652336121,
+              0.9145234227180481
+            ]
+          ]
+        },
+        "FinBase": {
+          "triangles": 2476,
+          "eligible": 2476,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            288.81,
+            303.96,
+            309.34
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.01,
+            1.04,
+            1.15
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.4979608356952667,
+              0.004000070039182901
+            ],
+            [
+              0.9471525549888611,
+              0.9043148159980774
+            ]
+          ]
+        },
+        "Gap_L": {
+          "triangles": 120,
+          "eligible": 120,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            264.61,
+            277.84,
+            309.71
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.25,
+            1.37
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.3125503957271576,
+              0.8051121830940247
+            ],
+            [
+              0.7660821676254272,
+              0.9196633100509644
+            ]
+          ]
+        },
+        "Gap_R": {
+          "triangles": 120,
+          "eligible": 120,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            266.68,
+            277.15,
+            309.69
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.25,
+            1.35
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.1717444509267807,
+              0.6658857464790344
+            ],
+            [
+              0.7975029945373535,
+              0.9196633100509644
+            ]
+          ]
+        },
+        "Lip_L": {
+          "triangles": 400,
+          "eligible": 400,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            288.58,
+            333.7,
+            405.74
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.18,
+            1.49,
+            2.03
+          ],
+          "area_over_2x_stretch_pct": 11.2,
+          "range": [
+            [
+              0.06419000029563904,
+              0.32158228754997253
+            ],
+            [
+              0.9239182472229004,
+              0.9425308704376221
+            ]
+          ]
+        },
+        "Lip_R": {
+          "triangles": 400,
+          "eligible": 400,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            281.92,
+            336.48,
+            403.31
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.12,
+            1.48,
+            2.13
+          ],
+          "area_over_2x_stretch_pct": 14.01,
+          "range": [
+            [
+              0.04788665473461151,
+              0.37613630294799805
+            ],
+            [
+              0.9131826758384705,
+              0.9352573156356812
+            ]
+          ]
+        },
+        "Mouth_L": {
+          "triangles": 160,
+          "eligible": 160,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            259.35,
+            297.67,
+            355.42
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.13,
+            1.43,
+            2.09
+          ],
+          "area_over_2x_stretch_pct": 13.2,
+          "range": [
+            [
+              0.026571856811642647,
+              0.004000063519924879
+            ],
+            [
+              0.9425839185714722,
+              0.9353225827217102
+            ]
+          ]
+        },
+        "Mouth_R": {
+          "triangles": 160,
+          "eligible": 160,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            254.33,
+            303.56,
+            354.41
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.13,
+            1.47,
+            2.14
+          ],
+          "area_over_2x_stretch_pct": 13.84,
+          "range": [
+            [
+              0.047886595129966736,
+              0.3723616898059845
+            ],
+            [
+              0.8533957004547119,
+              0.9354296922683716
+            ]
+          ]
+        },
+        "Nose": {
+          "triangles": 1238,
+          "eligible": 1238,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            275.82,
+            296.88,
+            307.15
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.02,
+            1.09,
+            1.26
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.3628222644329071,
+              0.18013475835323334
+            ],
+            [
+              0.9243149757385254,
+              0.9318975806236267
+            ]
+          ]
+        },
+        "ShoulderWeb_L": {
+          "triangles": 16,
+          "eligible": 16,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            196.31,
+            228.85,
+            270.87
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.41,
+            1.88,
+            2.56
+          ],
+          "area_over_2x_stretch_pct": 30.86,
+          "range": [
+            [
+              0.09162801504135132,
+              0.8654829859733582
+            ],
+            [
+              0.572893500328064,
+              0.9349695444107056
+            ]
+          ]
+        },
+        "ShoulderWeb_R": {
+          "triangles": 16,
+          "eligible": 16,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            199.82,
+            229.13,
+            271.47
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.43,
+            1.81,
+            2.47
+          ],
+          "area_over_2x_stretch_pct": 30.86,
+          "range": [
+            [
+              0.2682265043258667,
+              0.8658007383346558
+            ],
+            [
+              0.8577098846435547,
+              0.937454342842102
+            ]
+          ]
+        },
+        "Spine": {
+          "triangles": 2476,
+          "eligible": 2476,
+          "outside_or_parked": 0,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            284.29,
+            303.68,
+            309.59
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.04,
+            1.17
+          ],
+          "area_over_2x_stretch_pct": 0.05,
+          "range": [
+            [
+              0.026571840047836304,
+              0.004000051878392696
+            ],
+            [
+              0.9604248404502869,
+              0.910584032535553
+            ]
+          ]
+        }
+      }
+    },
+    "Fuselage": {
+      "probe_size": [
+        6144,
+        2048
+      ],
+      "texels_covered": 7034768,
+      "covered_multiple_times": 1364224,
+      "maximum_coverage": 5,
+      "collisions_by_pair": {
+        "Body + Spine": 1195730,
+        "Body + FinBase": 294638,
+        "FinBase + Spine": 123092,
+        "Body + Body": 6530
+      },
+      "example_polygons": {
+        "Body + Body": [
+          [
+            "Body",
+            700
+          ],
+          [
+            "Body",
+            702
+          ]
+        ],
+        "Body + FinBase": [
+          [
+            "Body",
+            1155
+          ],
+          [
+            "FinBase",
+            0
+          ]
+        ],
+        "Body + Spine": [
+          [
+            "Body",
+            504
+          ],
+          [
+            "Spine",
+            0
+          ]
+        ],
+        "FinBase + Spine": [
+          [
+            "FinBase",
+            3
+          ],
+          [
+            "Spine",
+            763
+          ]
+        ]
+      },
+      "objects": {
+        "Body": {
+          "triangles": 3538,
+          "eligible": 3175,
+          "outside_or_parked": 360,
+          "zero_mapping": 3,
+          "area_weighted_density_p10_50_90": [
+            212.63,
+            416.18,
+            528.24
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.02,
+            1.65,
+            6.31
+          ],
+          "area_over_2x_stretch_pct": 40.42,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              0.9713043570518494,
+              0.9025166630744934
+            ]
+          ]
+        },
+        "FinBase": {
+          "triangles": 2476,
+          "eligible": 1344,
+          "outside_or_parked": 1132,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            293.26,
+            448.03,
+            531.1
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.01,
+            1.42,
+            3.32
+          ],
+          "area_over_2x_stretch_pct": 25.5,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              1.011582612991333,
+              0.95256507396698
+            ]
+          ]
+        },
+        "Spine": {
+          "triangles": 2476,
+          "eligible": 1992,
+          "outside_or_parked": 484,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            182.54,
+            407.94,
+            524.19
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.04,
+            1.71,
+            8.57
+          ],
+          "area_over_2x_stretch_pct": 42.62,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              0.8634783029556274,
+              0.9587759375572205
+            ]
+          ]
+        }
+      },
+      "ink_texels_sampled": 676742,
+      "ink_texels_shared": 123309
+    },
+    "Cheeks": {
+      "probe_size": [
+        2048,
+        1024
+      ],
+      "texels_covered": 1466792,
+      "covered_multiple_times": 1858,
+      "maximum_coverage": 2,
+      "collisions_by_pair": {
+        "Cheek_L + Lip_L": 491,
+        "Cheek_R + Lip_R": 491,
+        "Lip_L + Lip_L": 438,
+        "Lip_R + Lip_R": 438
+      },
+      "example_polygons": {
+        "Lip_L + Lip_L": [
+          [
+            "Lip_L",
+            71
+          ],
+          [
+            "Lip_L",
+            108
+          ]
+        ],
+        "Cheek_L + Lip_L": [
+          [
+            "Cheek_L",
+            6
+          ],
+          [
+            "Lip_L",
+            171
+          ]
+        ],
+        "Lip_R + Lip_R": [
+          [
+            "Lip_R",
+            68
+          ],
+          [
+            "Lip_R",
+            111
+          ]
+        ],
+        "Cheek_R + Lip_R": [
+          [
+            "Cheek_R",
+            12
+          ],
+          [
+            "Lip_R",
+            168
+          ]
+        ]
+      },
+      "objects": {
+        "Cheek_L": {
+          "triangles": 1469,
+          "eligible": 549,
+          "outside_or_parked": 919,
+          "zero_mapping": 1,
+          "area_weighted_density_p10_50_90": [
+            338.07,
+            467.09,
+            506.92
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.02,
+            1.21,
+            2.4
+          ],
+          "area_over_2x_stretch_pct": 14.65,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              1.0169999599456787,
+              0.5683740973472595
+            ]
+          ]
+        },
+        "Cheek_R": {
+          "triangles": 1469,
+          "eligible": 543,
+          "outside_or_parked": 924,
+          "zero_mapping": 2,
+          "area_weighted_density_p10_50_90": [
+            336.31,
+            465.98,
+            506.8
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.02,
+            1.24,
+            2.41
+          ],
+          "area_over_2x_stretch_pct": 15.37,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              1.0040767192840576,
+              1.0683741569519043
+            ]
+          ]
+        },
+        "Lip_L": {
+          "triangles": 400,
+          "eligible": 66,
+          "outside_or_parked": 334,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            325.59,
+            536.4,
+            700.68
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.27,
+            2.11,
+            2.87
+          ],
+          "area_over_2x_stretch_pct": 54.06,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              0.0908680185675621,
+              0.4387144446372986
+            ]
+          ]
+        },
+        "Lip_R": {
+          "triangles": 400,
+          "eligible": 88,
+          "outside_or_parked": 312,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            316.79,
+            470.61,
+            623.89
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.37,
+            2.31,
+            4.29
+          ],
+          "area_over_2x_stretch_pct": 65.98,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              1.0212479829788208,
+              0.9414892792701721
+            ]
+          ]
+        }
+      },
+      "ink_texels_sampled": 198465,
+      "ink_texels_shared": 0
+    },
+    "Deck": {
+      "probe_size": [
+        4096,
+        1536
+      ],
+      "texels_covered": 3755320,
+      "covered_multiple_times": 1082537,
+      "maximum_coverage": 3,
+      "collisions_by_pair": {
+        "Body + Spine": 932179,
+        "Body + FinBase": 396376
+      },
+      "example_polygons": {
+        "Body + FinBase": [
+          [
+            "Body",
+            1157
+          ],
+          [
+            "FinBase",
+            1
+          ]
+        ],
+        "Body + Spine": [
+          [
+            "Body",
+            504
+          ],
+          [
+            "Spine",
+            2
+          ]
+        ]
+      },
+      "objects": {
+        "Body": {
+          "triangles": 3538,
+          "eligible": 2845,
+          "outside_or_parked": 690,
+          "zero_mapping": 3,
+          "area_weighted_density_p10_50_90": [
+            233.61,
+            333.82,
+            355.76
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.14,
+            2.32
+          ],
+          "area_over_2x_stretch_pct": 13.32,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              0.9713043570518494,
+              0.9954502582550049
+            ]
+          ]
+        },
+        "FinBase": {
+          "triangles": 2476,
+          "eligible": 1312,
+          "outside_or_parked": 1164,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            240.69,
+            330.38,
+            355.34
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.16,
+            2.19
+          ],
+          "area_over_2x_stretch_pct": 13.73,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              0.32260867953300476,
+              0.8185755014419556
+            ]
+          ]
+        },
+        "Spine": {
+          "triangles": 2476,
+          "eligible": 2072,
+          "outside_or_parked": 404,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            237.51,
+            337.47,
+            355.8
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.11,
+            2.25
+          ],
+          "area_over_2x_stretch_pct": 11.31,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              0.7426956295967102,
+              0.8394967913627625
+            ]
+          ]
+        }
+      },
+      "ink_texels_sampled": 322500,
+      "ink_texels_shared": 172268
+    },
+    "Wheels": {
+      "probe_size": [
+        1536,
+        1536
+      ],
+      "texels_covered": 1710392,
+      "covered_multiple_times": 1710392,
+      "maximum_coverage": 24,
+      "collisions_by_pair": {
+        "Front_LTyre + Front_RTyre": 2715948,
+        "Front_LTyre + Main_LTyre": 2715948,
+        "Front_LTyre + Main_RTyre": 2715948,
+        "Front_LTyre + Front_LTyre": 1466286,
+        "Front_LHub + Front_RHub": 480636,
+        "Front_LHub + Main_LHub": 480636,
+        "Front_LHub + Main_RHub": 480636,
+        "Front_LCentre + Front_LHub": 440824,
+        "Front_LCentre + Front_RCentre": 440824,
+        "Front_LCentre + Front_RHub": 440824,
+        "Front_LCentre + Main_LCentre": 440824,
+        "Front_LCentre + Main_LHub": 440824,
+        "Front_LCentre + Main_RCentre": 440824,
+        "Front_LCentre + Main_RHub": 440824,
+        "Front_LHub + Front_LHub": 240318,
+        "Front_LCentre + Front_LCentre": 220412,
+        "Front_LHub + Front_LTyre": 197556,
+        "Front_LHub + Front_RTyre": 197556,
+        "Front_LHub + Main_LTyre": 197556,
+        "Front_LHub + Main_RTyre": 197556,
+        "Front_LTyre + Main_LHub": 87980,
+        "Front_LTyre + Main_RHub": 87980,
+        "Front_LHub + Main_LCentre": 42120,
+        "Front_LHub + Main_RCentre": 42120
+      },
+      "example_polygons": {
+        "Front_LCentre + Front_LCentre": [
+          [
+            "Front_LCentre",
+            0
+          ],
+          [
+            "Front_LCentre",
+            128
+          ]
+        ],
+        "Front_LHub + Front_LHub": [
+          [
+            "Front_LHub",
+            0
+          ],
+          [
+            "Front_LHub",
+            128
+          ]
+        ],
+        "Front_LCentre + Front_LHub": [
+          [
+            "Front_LCentre",
+            2
+          ],
+          [
+            "Front_LHub",
+            192
+          ]
+        ],
+        "Front_LHub + Front_LTyre": [
+          [
+            "Front_LHub",
+            0
+          ],
+          [
+            "Front_LTyre",
+            0
+          ]
+        ],
+        "Front_LTyre + Front_LTyre": [
+          [
+            "Front_LTyre",
+            192
+          ],
+          [
+            "Front_LTyre",
+            256
+          ]
+        ],
+        "Front_LCentre + Front_RCentre": [
+          [
+            "Front_LCentre",
+            0
+          ],
+          [
+            "Front_RCentre",
+            0
+          ]
+        ],
+        "Front_LHub + Front_RHub": [
+          [
+            "Front_LHub",
+            0
+          ],
+          [
+            "Front_RHub",
+            0
+          ]
+        ],
+        "Front_LCentre + Front_RHub": [
+          [
+            "Front_LCentre",
+            2
+          ],
+          [
+            "Front_RHub",
+            192
+          ]
+        ],
+        "Front_LHub + Front_RTyre": [
+          [
+            "Front_LHub",
+            0
+          ],
+          [
+            "Front_RTyre",
+            0
+          ]
+        ],
+        "Front_LTyre + Front_RTyre": [
+          [
+            "Front_LTyre",
+            0
+          ],
+          [
+            "Front_RTyre",
+            0
+          ]
+        ],
+        "Front_LCentre + Main_LCentre": [
+          [
+            "Front_LCentre",
+            0
+          ],
+          [
+            "Main_LCentre",
+            0
+          ]
+        ],
+        "Front_LHub + Main_LCentre": [
+          [
+            "Front_LHub",
+            192
+          ],
+          [
+            "Main_LCentre",
+            0
+          ]
+        ],
+        "Front_LHub + Main_LHub": [
+          [
+            "Front_LHub",
+            0
+          ],
+          [
+            "Main_LHub",
+            0
+          ]
+        ],
+        "Front_LTyre + Main_LHub": [
+          [
+            "Front_LTyre",
+            0
+          ],
+          [
+            "Main_LHub",
+            0
+          ]
+        ],
+        "Front_LCentre + Main_LHub": [
+          [
+            "Front_LCentre",
+            3
+          ],
+          [
+            "Main_LHub",
+            192
+          ]
+        ],
+        "Front_LHub + Main_LTyre": [
+          [
+            "Front_LHub",
+            0
+          ],
+          [
+            "Main_LTyre",
+            0
+          ]
+        ],
+        "Front_LTyre + Main_LTyre": [
+          [
+            "Front_LTyre",
+            0
+          ],
+          [
+            "Main_LTyre",
+            0
+          ]
+        ],
+        "Front_LCentre + Main_RCentre": [
+          [
+            "Front_LCentre",
+            0
+          ],
+          [
+            "Main_RCentre",
+            0
+          ]
+        ],
+        "Front_LHub + Main_RCentre": [
+          [
+            "Front_LHub",
+            192
+          ],
+          [
+            "Main_RCentre",
+            0
+          ]
+        ],
+        "Front_LHub + Main_RHub": [
+          [
+            "Front_LHub",
+            0
+          ],
+          [
+            "Main_RHub",
+            0
+          ]
+        ],
+        "Front_LTyre + Main_RHub": [
+          [
+            "Front_LTyre",
+            0
+          ],
+          [
+            "Main_RHub",
+            0
+          ]
+        ],
+        "Front_LCentre + Main_RHub": [
+          [
+            "Front_LCentre",
+            3
+          ],
+          [
+            "Main_RHub",
+            192
+          ]
+        ],
+        "Front_LHub + Main_RTyre": [
+          [
+            "Front_LHub",
+            0
+          ],
+          [
+            "Main_RTyre",
+            0
+          ]
+        ],
+        "Front_LTyre + Main_RTyre": [
+          [
+            "Front_LTyre",
+            0
+          ],
+          [
+            "Main_RTyre",
+            0
+          ]
+        ]
+      },
+      "objects": {
+        "Front_LCentre": {
+          "triangles": 508,
+          "eligible": 380,
+          "outside_or_parked": 0,
+          "zero_mapping": 128,
+          "area_weighted_density_p10_50_90": [
+            3244.06,
+            3244.07,
+            3282.05
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.02,
+            1.02
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.3274037837982178,
+              0.3274037837982178
+            ],
+            [
+              0.6725962162017822,
+              0.6725960969924927
+            ]
+          ]
+        },
+        "Front_LHub": {
+          "triangles": 508,
+          "eligible": 380,
+          "outside_or_parked": 0,
+          "zero_mapping": 128,
+          "area_weighted_density_p10_50_90": [
+            3212.15,
+            3282.05,
+            3282.05
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.0,
+            1.04
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.2504807114601135,
+              0.2504807114601135
+            ],
+            [
+              0.7495192885398865,
+              0.7495191693305969
+            ]
+          ]
+        },
+        "Front_LTyre": {
+          "triangles": 2432,
+          "eligible": 2048,
+          "outside_or_parked": 0,
+          "zero_mapping": 384,
+          "area_weighted_density_p10_50_90": [
+            837.96,
+            3202.15,
+            3278.16
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.05,
+            15.34
+          ],
+          "area_over_2x_stretch_pct": 25.11,
+          "range": [
+            [
+              0.019230961799621582,
+              0.01923072338104248
+            ],
+            [
+              0.9807690382003784,
+              0.9807692170143127
+            ]
+          ]
+        },
+        "Front_RCentre": {
+          "triangles": 508,
+          "eligible": 380,
+          "outside_or_parked": 0,
+          "zero_mapping": 128,
+          "area_weighted_density_p10_50_90": [
+            3244.06,
+            3244.07,
+            3282.05
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.02,
+            1.02
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.3274037837982178,
+              0.3274037837982178
+            ],
+            [
+              0.6725962162017822,
+              0.6725960969924927
+            ]
+          ]
+        },
+        "Front_RHub": {
+          "triangles": 508,
+          "eligible": 380,
+          "outside_or_parked": 0,
+          "zero_mapping": 128,
+          "area_weighted_density_p10_50_90": [
+            3212.15,
+            3282.05,
+            3282.05
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.0,
+            1.04
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.2504807114601135,
+              0.2504807114601135
+            ],
+            [
+              0.7495192885398865,
+              0.7495191693305969
+            ]
+          ]
+        },
+        "Front_RTyre": {
+          "triangles": 2432,
+          "eligible": 2048,
+          "outside_or_parked": 0,
+          "zero_mapping": 384,
+          "area_weighted_density_p10_50_90": [
+            837.96,
+            3202.15,
+            3278.16
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.05,
+            15.34
+          ],
+          "area_over_2x_stretch_pct": 25.11,
+          "range": [
+            [
+              0.019230961799621582,
+              0.01923072338104248
+            ],
+            [
+              0.9807690382003784,
+              0.9807692170143127
+            ]
+          ]
+        },
+        "Main_LCentre": {
+          "triangles": 508,
+          "eligible": 380,
+          "outside_or_parked": 0,
+          "zero_mapping": 128,
+          "area_weighted_density_p10_50_90": [
+            2103.32,
+            2103.32,
+            2124.49
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.02,
+            1.02
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.31935441493988037,
+              0.3193542957305908
+            ],
+            [
+              0.6806455850601196,
+              0.6806455850601196
+            ]
+          ]
+        },
+        "Main_LHub": {
+          "triangles": 508,
+          "eligible": 380,
+          "outside_or_parked": 0,
+          "zero_mapping": 128,
+          "area_weighted_density_p10_50_90": [
+            2085.4,
+            2124.49,
+            2124.5
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.0,
+            1.04
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.23884379863739014,
+              0.23884370923042297
+            ],
+            [
+              0.7611562013626099,
+              0.7611562013626099
+            ]
+          ]
+        },
+        "Main_LTyre": {
+          "triangles": 2432,
+          "eligible": 2048,
+          "outside_or_parked": 0,
+          "zero_mapping": 384,
+          "area_weighted_density_p10_50_90": [
+            550.88,
+            2075.73,
+            2122.13
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.05,
+            14.87
+          ],
+          "area_over_2x_stretch_pct": 24.66,
+          "range": [
+            [
+              0.01923087239265442,
+              0.01923072338104248
+            ],
+            [
+              0.9807692766189575,
+              0.9807692766189575
+            ]
+          ]
+        },
+        "Main_RCentre": {
+          "triangles": 508,
+          "eligible": 380,
+          "outside_or_parked": 0,
+          "zero_mapping": 128,
+          "area_weighted_density_p10_50_90": [
+            2103.32,
+            2103.32,
+            2124.49
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.02,
+            1.02
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.31935441493988037,
+              0.3193542957305908
+            ],
+            [
+              0.6806455850601196,
+              0.6806455850601196
+            ]
+          ]
+        },
+        "Main_RHub": {
+          "triangles": 508,
+          "eligible": 380,
+          "outside_or_parked": 0,
+          "zero_mapping": 128,
+          "area_weighted_density_p10_50_90": [
+            2085.4,
+            2124.49,
+            2124.5
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.0,
+            1.04
+          ],
+          "area_over_2x_stretch_pct": 0.0,
+          "range": [
+            [
+              0.23884379863739014,
+              0.23884370923042297
+            ],
+            [
+              0.7611562013626099,
+              0.7611562013626099
+            ]
+          ]
+        },
+        "Main_RTyre": {
+          "triangles": 2432,
+          "eligible": 2048,
+          "outside_or_parked": 0,
+          "zero_mapping": 384,
+          "area_weighted_density_p10_50_90": [
+            550.88,
+            2075.73,
+            2122.13
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.0,
+            1.05,
+            14.87
+          ],
+          "area_over_2x_stretch_pct": 24.66,
+          "range": [
+            [
+              0.01923087239265442,
+              0.01923072338104248
+            ],
+            [
+              0.9807692766189575,
+              0.9807692766189575
+            ]
+          ]
+        }
+      },
+      "ink_texels_sampled": 513619,
+      "ink_texels_shared": 513619
+    },
+    "Fuselage sheen": {
+      "probe_size": [
+        3072,
+        1024
+      ],
+      "texels_covered": 1758490,
+      "covered_multiple_times": 341137,
+      "maximum_coverage": 5,
+      "collisions_by_pair": {
+        "Body + Spine": 299061,
+        "Body + FinBase": 73634,
+        "FinBase + Spine": 30762,
+        "Body + Body": 1629
+      },
+      "example_polygons": {
+        "Body + Body": [
+          [
+            "Body",
+            700
+          ],
+          [
+            "Body",
+            702
+          ]
+        ],
+        "Body + FinBase": [
+          [
+            "Body",
+            1155
+          ],
+          [
+            "FinBase",
+            0
+          ]
+        ],
+        "Body + Spine": [
+          [
+            "Body",
+            504
+          ],
+          [
+            "Spine",
+            0
+          ]
+        ],
+        "FinBase + Spine": [
+          [
+            "FinBase",
+            3
+          ],
+          [
+            "Spine",
+            764
+          ]
+        ]
+      },
+      "objects": {
+        "Body": {
+          "triangles": 3538,
+          "eligible": 3175,
+          "outside_or_parked": 360,
+          "zero_mapping": 3,
+          "area_weighted_density_p10_50_90": [
+            106.32,
+            208.09,
+            264.12
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.02,
+            1.65,
+            6.31
+          ],
+          "area_over_2x_stretch_pct": 40.42,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              0.9713043570518494,
+              0.9025166630744934
+            ]
+          ]
+        },
+        "FinBase": {
+          "triangles": 2476,
+          "eligible": 1344,
+          "outside_or_parked": 1132,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            146.63,
+            224.02,
+            265.55
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.01,
+            1.42,
+            3.32
+          ],
+          "area_over_2x_stretch_pct": 25.5,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              1.011582612991333,
+              0.95256507396698
+            ]
+          ]
+        },
+        "Spine": {
+          "triangles": 2476,
+          "eligible": 1992,
+          "outside_or_parked": 484,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            91.27,
+            203.97,
+            262.09
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.04,
+            1.71,
+            8.57
+          ],
+          "area_over_2x_stretch_pct": 42.62,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              0.8634783029556274,
+              0.9587759375572205
+            ]
+          ]
+        }
+      },
+      "offset_min_max": [
+        -0.0451,
+        0.0667
+      ],
+      "changed_samples_by_first_owner": {
+        "Body": 28068
+      },
+      "changed_samples_outside_any_face": 0,
+      "shared_examples": [],
+      "ink_texels_sampled": 28068,
+      "ink_texels_shared": 0
+    },
+    "Cheeks sheen": {
+      "probe_size": [
+        1024,
+        512
+      ],
+      "texels_covered": 366686,
+      "covered_multiple_times": 470,
+      "maximum_coverage": 2,
+      "collisions_by_pair": {
+        "Cheek_L + Lip_L": 125,
+        "Cheek_R + Lip_R": 125,
+        "Lip_L + Lip_L": 110,
+        "Lip_R + Lip_R": 110
+      },
+      "example_polygons": {
+        "Lip_L + Lip_L": [
+          [
+            "Lip_L",
+            71
+          ],
+          [
+            "Lip_L",
+            108
+          ]
+        ],
+        "Cheek_L + Lip_L": [
+          [
+            "Cheek_L",
+            6
+          ],
+          [
+            "Lip_L",
+            171
+          ]
+        ],
+        "Lip_R + Lip_R": [
+          [
+            "Lip_R",
+            68
+          ],
+          [
+            "Lip_R",
+            111
+          ]
+        ],
+        "Cheek_R + Lip_R": [
+          [
+            "Cheek_R",
+            12
+          ],
+          [
+            "Lip_R",
+            168
+          ]
+        ]
+      },
+      "objects": {
+        "Cheek_L": {
+          "triangles": 1469,
+          "eligible": 549,
+          "outside_or_parked": 919,
+          "zero_mapping": 1,
+          "area_weighted_density_p10_50_90": [
+            169.03,
+            233.54,
+            253.46
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.02,
+            1.21,
+            2.4
+          ],
+          "area_over_2x_stretch_pct": 14.65,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              1.0169999599456787,
+              0.5683740973472595
+            ]
+          ]
+        },
+        "Cheek_R": {
+          "triangles": 1469,
+          "eligible": 543,
+          "outside_or_parked": 924,
+          "zero_mapping": 2,
+          "area_weighted_density_p10_50_90": [
+            168.16,
+            232.99,
+            253.4
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.02,
+            1.24,
+            2.41
+          ],
+          "area_over_2x_stretch_pct": 15.37,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              1.0040767192840576,
+              1.0683741569519043
+            ]
+          ]
+        },
+        "Lip_L": {
+          "triangles": 400,
+          "eligible": 66,
+          "outside_or_parked": 334,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            162.8,
+            268.2,
+            350.34
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.27,
+            2.11,
+            2.87
+          ],
+          "area_over_2x_stretch_pct": 54.06,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              0.0908680185675621,
+              0.4387144446372986
+            ]
+          ]
+        },
+        "Lip_R": {
+          "triangles": 400,
+          "eligible": 88,
+          "outside_or_parked": 312,
+          "zero_mapping": 0,
+          "area_weighted_density_p10_50_90": [
+            158.4,
+            235.3,
+            311.94
+          ],
+          "area_weighted_stretch_p10_50_90": [
+            1.37,
+            2.31,
+            4.29
+          ],
+          "area_over_2x_stretch_pct": 65.98,
+          "range": [
+            [
+              -1.0,
+              -1.0
+            ],
+            [
+              1.0212479829788208,
+              0.9414892792701721
+            ]
+          ]
+        }
+      },
+      "offset_min_max": [
+        -0.0853,
+        0.0735
+      ],
+      "changed_samples_by_first_owner": {
+        "Cheek_L": 39859,
+        "Cheek_R": 39859
+      },
+      "changed_samples_outside_any_face": 4484,
+      "shared_examples": [],
+      "ink_texels_sampled": 79718,
+      "ink_texels_shared": 0
+    }
+  }
+}

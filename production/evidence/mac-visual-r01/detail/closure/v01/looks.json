@@ -1,0 +1,649 @@
+{
+  "source": "Tejas-Mk1-visual-r01.blend",
+  "sha256": "e78f8b85e4040ab3f4dd2ea30df7de7048e7d4840fa082ac9c156d48e22a197a",
+  "blender": "5.1.1",
+  "script": "9d38bf6941f5da6af70110acadb7b0dbe7e45d9e7c9bb6a7b99e5034e99b5788",
+  "method": "Aft-day rays projected to an approximate section at local X 2.203 near the rear frame. Each target is reprojected solely to locate the opening from the normal eye and r04 offsets. Confirm with first-hit rays through the actual pixel centres in each new render. Native pixels from top left. Eye, gaze, section and offset are art coordinates. No physical fit or in-game visibility established.",
+  "photos": {
+    "centreR.png": {
+      "sha256": "788efa802cfc6469accfd3acba6deadf1fa21e24e2b5d2ed5fba6eabe2626029",
+      "recipe": {
+        "view": "turn-R",
+        "turn_deg": [
+          -144,
+          -11,
+          92
+        ],
+        "eye_root": [
+          2.9130001068115234,
+          0.0,
+          2.680999994277954
+        ],
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "frame": 1,
+        "matrix": [
+          [
+            -0.5877851843833923,
+            -0.15436768531799316,
+            0.794153094291687,
+            2.9130001068115234
+          ],
+          [
+            0.80901700258255,
+            -0.11215465515851974,
+            0.5769859552383423,
+            0.0
+          ],
+          [
+            -1.877880961842493e-08,
+            0.9816271662712097,
+            0.19080893695354462,
+            2.5950000286102295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens_mm": 17.38239860534668,
+        "clip": 0.012000000104308128,
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "exposure": -0.27000001072883606,
+        "resolution": [
+          1728,
+          972
+        ],
+        "lights": "v01/pilot-day",
+        "samples": 20,
+        "world": "Review • Sea haze"
+      },
+      "probes": [
+        {
+          "macro_pixel": [
+            778,
+            60
+          ],
+          "macro_hit": "AftFrame",
+          "xy": [
+            948,
+            489
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            803,
+            60
+          ],
+          "macro_hit": "Wing_R",
+          "xy": [
+            956,
+            489
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            816,
+            60
+          ],
+          "macro_hit": "Wing_R",
+          "xy": [
+            960,
+            488
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            827,
+            60
+          ],
+          "macro_hit": "Wing_R",
+          "xy": [
+            963,
+            488
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            850,
+            60
+          ],
+          "macro_hit": "AftCoaming",
+          "xy": [
+            970,
+            488
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            804,
+            116
+          ],
+          "macro_hit": "Wing_R",
+          "xy": [
+            957,
+            505
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            793,
+            161
+          ],
+          "macro_hit": "ShoulderRamp_R",
+          "xy": [
+            953,
+            519
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            789,
+            230
+          ],
+          "macro_hit": "CanopyLiner_R",
+          "xy": [
+            952,
+            541
+          ],
+          "hit": "HeadPad"
+        }
+      ]
+    },
+    "offsetR.png": {
+      "sha256": "715b53603acc2419967a40889ba3c37e8f059ebddcfeb1c21611321acbaa3b91",
+      "recipe": {
+        "view": "turn-R",
+        "turn_deg": [
+          -144,
+          -11,
+          92
+        ],
+        "eye_root": [
+          2.9130001068115234,
+          -0.054999999701976776,
+          2.680999994277954
+        ],
+        "delta": [
+          0,
+          -0.055,
+          0
+        ],
+        "frame": 1,
+        "matrix": [
+          [
+            -0.5877851843833923,
+            -0.15436768531799316,
+            0.794153094291687,
+            2.9130001068115234
+          ],
+          [
+            0.80901700258255,
+            -0.11215465515851974,
+            0.5769859552383423,
+            -0.054999999701976776
+          ],
+          [
+            -1.877880961842493e-08,
+            0.9816271662712097,
+            0.19080893695354462,
+            2.5950000286102295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens_mm": 17.38239860534668,
+        "clip": 0.012000000104308128,
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "exposure": -0.27000001072883606,
+        "resolution": [
+          1728,
+          972
+        ],
+        "lights": "v01/pilot-day",
+        "samples": 20,
+        "world": "Review • Sea haze"
+      },
+      "probes": [
+        {
+          "macro_pixel": [
+            778,
+            60
+          ],
+          "macro_hit": "AftFrame",
+          "xy": [
+            998,
+            495
+          ],
+          "hit": "AftFrame"
+        },
+        {
+          "macro_pixel": [
+            803,
+            60
+          ],
+          "macro_hit": "Wing_R",
+          "xy": [
+            1007,
+            495
+          ],
+          "hit": "Wing_R"
+        },
+        {
+          "macro_pixel": [
+            816,
+            60
+          ],
+          "macro_hit": "Wing_R",
+          "xy": [
+            1011,
+            495
+          ],
+          "hit": "Wing_R"
+        },
+        {
+          "macro_pixel": [
+            827,
+            60
+          ],
+          "macro_hit": "Wing_R",
+          "xy": [
+            1014,
+            495
+          ],
+          "hit": "Wing_R"
+        },
+        {
+          "macro_pixel": [
+            850,
+            60
+          ],
+          "macro_hit": "AftCoaming",
+          "xy": [
+            1022,
+            495
+          ],
+          "hit": "AftCoaming"
+        },
+        {
+          "macro_pixel": [
+            804,
+            116
+          ],
+          "macro_hit": "Wing_R",
+          "xy": [
+            1007,
+            513
+          ],
+          "hit": "Seat"
+        },
+        {
+          "macro_pixel": [
+            793,
+            161
+          ],
+          "macro_hit": "ShoulderRamp_R",
+          "xy": [
+            1003,
+            527
+          ],
+          "hit": "Seat"
+        },
+        {
+          "macro_pixel": [
+            789,
+            230
+          ],
+          "macro_hit": "CanopyLiner_R",
+          "xy": [
+            1001,
+            550
+          ],
+          "hit": "Seat"
+        }
+      ]
+    },
+    "centreL.png": {
+      "sha256": "113f75f3de09735778276f80d26872f49a6620e4e7d5094b78b658b2f28312ab",
+      "recipe": {
+        "view": "turn-L",
+        "turn_deg": [
+          144,
+          -11,
+          92
+        ],
+        "eye_root": [
+          2.9130001068115234,
+          0.0,
+          2.680999994277954
+        ],
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "frame": 1,
+        "matrix": [
+          [
+            0.5877851843833923,
+            -0.15436755120754242,
+            0.7941531538963318,
+            2.9130001068115234
+          ],
+          [
+            0.8090170621871948,
+            0.11215464770793915,
+            -0.5769858956336975,
+            0.0
+          ],
+          [
+            -6.318026635199203e-08,
+            0.9816272258758545,
+            0.19080881774425507,
+            2.5950000286102295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens_mm": 17.38239860534668,
+        "clip": 0.012000000104308128,
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "exposure": -0.27000001072883606,
+        "resolution": [
+          1728,
+          972
+        ],
+        "lights": "v01/pilot-day",
+        "samples": 20,
+        "world": "Review • Sea haze"
+      },
+      "probes": [
+        {
+          "macro_pixel": [
+            661,
+            60
+          ],
+          "macro_hit": "AftFrame",
+          "xy": [
+            779,
+            489
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            636,
+            60
+          ],
+          "macro_hit": "Wing_L",
+          "xy": [
+            771,
+            489
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            623,
+            60
+          ],
+          "macro_hit": "Wing_L",
+          "xy": [
+            767,
+            488
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            612,
+            60
+          ],
+          "macro_hit": "Wing_L",
+          "xy": [
+            764,
+            488
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            589,
+            60
+          ],
+          "macro_hit": "AftCoaming",
+          "xy": [
+            757,
+            488
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            635,
+            116
+          ],
+          "macro_hit": "Wing_L",
+          "xy": [
+            770,
+            505
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            646,
+            161
+          ],
+          "macro_hit": "ShoulderRamp_L",
+          "xy": [
+            774,
+            519
+          ],
+          "hit": "HeadPad"
+        },
+        {
+          "macro_pixel": [
+            650,
+            230
+          ],
+          "macro_hit": "CanopyLiner_L",
+          "xy": [
+            775,
+            541
+          ],
+          "hit": "HeadPad"
+        }
+      ]
+    },
+    "offsetL.png": {
+      "sha256": "fb43d026f20c98ffc10e6a47429a3553c5a06cd4c6e45670c25fd41a05973071",
+      "recipe": {
+        "view": "turn-L",
+        "turn_deg": [
+          144,
+          -11,
+          92
+        ],
+        "eye_root": [
+          2.9130001068115234,
+          0.054999999701976776,
+          2.680999994277954
+        ],
+        "delta": [
+          0,
+          0.055,
+          0
+        ],
+        "frame": 1,
+        "matrix": [
+          [
+            0.5877851843833923,
+            -0.15436755120754242,
+            0.7941531538963318,
+            2.9130001068115234
+          ],
+          [
+            0.8090170621871948,
+            0.11215464770793915,
+            -0.5769858956336975,
+            0.054999999701976776
+          ],
+          [
+            -6.318026635199203e-08,
+            0.9816272258758545,
+            0.19080881774425507,
+            2.5950000286102295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "lens_mm": 17.38239860534668,
+        "clip": 0.012000000104308128,
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "exposure": -0.27000001072883606,
+        "resolution": [
+          1728,
+          972
+        ],
+        "lights": "v01/pilot-day",
+        "samples": 20,
+        "world": "Review • Sea haze"
+      },
+      "probes": [
+        {
+          "macro_pixel": [
+            661,
+            60
+          ],
+          "macro_hit": "AftFrame",
+          "xy": [
+            729,
+            495
+          ],
+          "hit": "AftFrame"
+        },
+        {
+          "macro_pixel": [
+            636,
+            60
+          ],
+          "macro_hit": "Wing_L",
+          "xy": [
+            720,
+            495
+          ],
+          "hit": "Wing_L"
+        },
+        {
+          "macro_pixel": [
+            623,
+            60
+          ],
+          "macro_hit": "Wing_L",
+          "xy": [
+            716,
+            495
+          ],
+          "hit": "Wing_L"
+        },
+        {
+          "macro_pixel": [
+            612,
+            60
+          ],
+          "macro_hit": "Wing_L",
+          "xy": [
+            713,
+            495
+          ],
+          "hit": "Wing_L"
+        },
+        {
+          "macro_pixel": [
+            589,
+            60
+          ],
+          "macro_hit": "AftCoaming",
+          "xy": [
+            705,
+            495
+          ],
+          "hit": "AftCoaming"
+        },
+        {
+          "macro_pixel": [
+            635,
+            116
+          ],
+          "macro_hit": "Wing_L",
+          "xy": [
+            720,
+            513
+          ],
+          "hit": "Seat"
+        },
+        {
+          "macro_pixel": [
+            646,
+            161
+          ],
+          "macro_hit": "ShoulderRamp_L",
+          "xy": [
+            724,
+            527
+          ],
+          "hit": "Seat"
+        },
+        {
+          "macro_pixel": [
+            650,
+            230
+          ],
+          "macro_hit": "CanopyLiner_L",
+          "xy": [
+            726,
+            550
+          ],
+          "hit": "Seat"
+        }
+      ]
+    }
+  }
+}

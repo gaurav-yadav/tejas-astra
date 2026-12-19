@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>Tejas Mk1 · Finish review 01</title>
+<style>
+:root{color-scheme:dark;--bg:#0d141b;--card:#15212c;--line:#30414f;--copy:#edf4f8;--sub:#a8bdcc;--sea:#99eddb;--amber:#ffd799;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--copy)}
+main{max-width:1620px;margin:auto;padding:0 clamp(14px,3vw,48px) 28px}
+header,nav,.controls,.choices,.meta,.status,.footer,.title,.notes,.sliders{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.meta,.status,.footer{justify-content:space-between}
+header{padding:19px 0 17px}
+h1,h2,p,figure{margin:0}h1{font-size:24px;font-weight:700;letter-spacing:-.03em}h1 span{color:var(--sub);font-weight:440}
+h2{font-size:20px;font-weight:650;letter-spacing:-.02em} a{color:var(--sea);text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:#56786f}
+a:hover{color:white} .meta{font-size:13px;gap:20px}
+.badge{font:600 11px var(--mono);color:var(--sea);letter-spacing:.07em;border:1px solid #345950;border-radius:5px;padding:5px 7px}
+button,select{background:transparent;border:1px solid transparent;color:var(--sub);border-radius:7px;padding:7px 12px;font:inherit;font-size:14px;font-weight:550;cursor:pointer}
+button:hover,select:hover{color:white;background:#213443}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+button[aria-pressed=true]{background:#2a464a;color:var(--sea)}
+nav{gap:6px;border-top:1px solid var(--line);padding:12px 0 10px}
+nav button{font-size:15px;padding:8px 14px;white-space:nowrap;color:#d0dee7}
+nav button[aria-pressed=true]{background:var(--sea);color:#102427}
+nav .g{font:12px var(--mono);margin-right:7px;opacity:.7}
+#views{gap:5px}#views button{font-size:13px;padding:5px 12px;border-color:var(--line)}
+.status{margin:19px 0 10px;gap:8px}
+#info{font:12px var(--mono);color:var(--sub)}
+.controls{gap:8px 14px;justify-content:space-between;padding:8px 10px;background:#141e28;border:1px solid var(--line);border-bottom:none;border-radius:10px 10px 0 0}
+.controls .choices{gap:2px} .controls button{padding:6px 11px}
+#lights button[aria-pressed=true]{color:#0e2530;background:#c7d9e3}
+#tools button{border:1px solid var(--line)} #tools{gap:6px}
+#stage{position:relative;background:#090f14;border:1px solid var(--line);border-radius:0 0 10px 10px;overflow:hidden}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line)}
+.gallery.one,.gallery.tall{grid-template-columns:minmax(0,1fr)}
+.frame{background:#080d12;display:flex;justify-content:center;align-items:center;min-width:0}
+.pane{position:relative;overflow:hidden;width:100%;max-width:calc(var(--ratio)*min(62vh,1000px));background:#121d26;aspect-ratio:var(--ratio);isolation:isolate}
+.gallery.tall .pane{max-width:calc(var(--ratio)*min(33vh,620px))}
+.layer{position:absolute;inset:0;overflow:hidden}
+.photo{position:absolute;display:block;max-width:none;user-select:none;-webkit-user-drag:none}
+.mono .photo{filter:grayscale(1)}
+.ident{position:absolute;left:13px;top:12px;z-index:5;letter-spacing:.025em;color:#f4f7fa;background:rgba(7,16,22,.86);padding:6px 10px;font:600 12px/1.3 var(--mono);border-radius:5px;pointer-events:none}
+.ident.new{color:var(--sea)}.ident.real{color:var(--amber)}
+.ident.other{left:auto;right:13px}
+.pane.drag{cursor:ew-resize;touch-action:pan-y}.divider{width:2px;pointer-events:none;background:#fbfaf0;position:absolute;left:var(--split);top:0;bottom:0;z-index:4;box-shadow:0 0 7px #000}
+.divider:after{position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);content:'‹ ›';width:40px;height:40px;display:grid;place-items:center;border-radius:100%;border:1px solid #a1dbc9;background:#10202b;color:#ddfff7;font-size:22px}
+.sliders{justify-content:center;padding:9px 16px;background:#141e28;color:var(--sub);font-size:13px;border-top:1px solid var(--line)}
+.sliders input{width:min(45%,550px);accent-color:var(--sea);cursor:ew-resize}
+.sliders output{min-width:48px;font:12px var(--mono)}
+.caption{margin:14px 0 10px;max-width:1080px;color:#d7e3eb;font-size:16px}
+#details{color:var(--sub);max-width:1100px;font-size:14px}
+.footer{border-top:1px solid var(--line);padding-top:13px;margin-top:19px;font-size:13px;color:var(--sub);gap:9px 18px}
+.footer div{display:flex;flex-wrap:wrap;gap:6px 16px}
+.notes{margin-top:13px;gap:8px}
+.notes button{padding:5px 12px 5px 6px;border-color:var(--line);font-size:13px}
+.number,.flag{display:inline-grid;place-items:center;border-radius:50%;background:var(--amber);color:#241900;font:700 12px var(--mono);width:21px;height:21px;margin-right:7px}
+.flag{position:absolute;z-index:6;min-width:0;border:1px solid #291900;transform:translate(-50%,-50%);box-shadow:0 1px 4px #0008;pointer-events:none;color:#241900;background:var(--amber);margin:0}
+.flag:after{content:'';width:1px;background:var(--amber);height:15px;position:absolute;top:100%;box-shadow:0 1px 2px #000}
+.flag:before{content:'';width:5px;height:5px;background:var(--amber);border:1px solid #251904;border-radius:50%;position:absolute;top:calc(100% + 12px)}
+.flag.low:after{top:auto;bottom:100%}.flag.low:before{top:auto;bottom:calc(100% + 12px)}
+#noteFocus{margin-top:8px;color:var(--amber)}
+.flag.off,.rulers.off,[hidden]{display:none!important}
+.dim{color:var(--sub)}
+#rulers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line)}
+#rulers figure{background:var(--card)}
+#rulers .pane{max-width:none}
+figcaption{padding:13px 15px 16px}figcaption p{font:13px var(--mono);margin:7px 0}figcaption small{color:var(--sub);display:block;font-size:13px}figcaption strong{display:flex;align-items:center;justify-content:space-between}
+.markCentre{position:absolute;display:block;width:6.6%;aspect-ratio:1;border:1.5px solid #e8c1ff;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 2px #0b1017,0 0 2px #0b1017 inset}
+.markReading{color:#e3bff9;font-size:12px;margin:0 0 9px}
+.rulers{position:absolute;inset:0;pointer-events:none}
+.bracket{position:absolute;width:6%;border-block:2px solid currentColor;filter:drop-shadow(0 0 1.5px #000)}
+.bracket.tire{left:7%;border-left:2px solid var(--sea);color:var(--sea)}.bracket.rim{right:7%;border-right:2px solid var(--amber);color:var(--amber)}
+.tick{position:absolute;width:32%;height:1px;background:currentColor;filter:drop-shadow(0 0 1px #000);opacity:.84}
+.tick.tire{color:var(--sea);left:10%}.tick.rim{color:var(--amber);right:10%}
+.rimText{color:var(--amber)}.tireText{color:var(--sea)}
+.error{position:absolute;inset:0;display:grid;place-items:center;padding:25px;color:var(--amber);background:#16212c;font-size:14px}
+@media(min-width:1300px){.controls button{padding:7px 14px}}
+@media(max-width:950px){#rulers{grid-template-columns:repeat(2,minmax(0,1fr))}nav button{padding:7px 10px}.controls{gap:6px 9px}.controls button{padding:5px 8px}.meta{gap:14px}}
+@media(max-width:710px){
+header{padding:12px 0 10px;gap:7px}h1{font-size:20px}.title{gap:6px}h2{font-size:17px}nav{gap:3px;padding:9px 0 6px}nav button{font-size:13px;padding:6px 8px}nav .g{display:none}
+#views button,.controls button{font-size:12px;padding:5px 7px}#views{gap:4px}.status{margin:14px 0 8px}.controls{padding:7px;gap:6px}
+.gallery{grid-template-columns:minmax(0,1fr)}.gallery.tall .pane,.pane{max-width:none}
+.ident{font-size:10px;top:6px;left:6px;padding:4px 6px}.ident.other{right:6px}.caption{font-size:15px}
+figcaption{padding:8px}figcaption strong{display:block;font-size:13px}figcaption p,figcaption small{font-size:12px}
+.notes{gap:5px}.notes button{font-size:12px}.flag{width:18px;height:18px;font-size:10px}
+.footer{font-size:12px}.sliders{padding:9px;gap:5px}.sliders input{width:36%}.sliders output{min-width:34px}.sliders span{font-size:11px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="title"><h1>Tejas Mk1 <span>/ Finish review</span></h1><span class="badge">CHECKPOINT 01</span></div>
+ <div class="meta"><a href="overview.png">Overview</a><a href="checks.html">Detail checks</a><a href="review.md">Findings</a><a href="../../../References/Finish-19/README.md">Sources</a><a href="Tejas-Mk1-visual-r01.blend">Blender copy ↗</a></div>
+</header>
+<nav id="groups" aria-label="View groups"></nav>
+<div id="views" class="choices" role="group" aria-label="View"></div>
+<section class="status"><h2 id="heading"></h2><span id="info"></span></section>
+<section class="controls" aria-label="Comparison controls">
+ <div class="choices" id="modes" role="group" aria-label="Comparison"></div>
+ <div class="choices" id="lights" role="group" aria-label="Lighting"></div>
+ <div class="choices" id="tools" role="group" aria-label="Review aids">
+  <button id="mono" type="button" aria-pressed="false">Greyscale</button>
+  <button id="marks" type="button" aria-pressed="true">Marks</button>
+ </div>
+</section>
+<section id="stage" aria-label="Image comparison"></section>
+<div id="notes" class="notes"></div><p id="noteFocus" aria-live="polite"></p>
+<p class="caption" id="caption"></p>
+<p id="details"></p>
+<div class="footer">
+ <div id="files"></div>
+ <div><span>← → views</span><span>B before / after</span><span>G greyscale</span><a href="../../flight/MAC_TODO.md">Checklist</a></div>
+</div>
+<noscript>Enable local JavaScript to compare the stills, or open the <a href="review.md">linked report</a>.</noscript>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const root='../../../References/';
+const H='Finish-19/HAL-LA5018.jpg', M='Finish-19/MoD-LA5018.jpg', A='Cockpit-19/LIMA-03m07s5.jpg';
+const groups=[
+ ['Cockpit',['bezel','pilot','grip','bowR','bowL']],
+ ['Landing gear',['mainL','mainR','nose','noseL','diameter']],
+ ['Skin',['shoulderR','shoulderL','cheekR','cheekL','canopyR','canopyL']],
+ ['Whole jet',['wholeR','wholeL','tanksR','tanksL','flight','top']],
+ ['Photo fits',['hal','bank','v08','v08tanks','rootH','rootM','legH']]
+];
+const baseLight=['day','shade'],dayOnly=['day'],raking=['day','shade','rake'];
+const lights={day:'Daylight',shade:'Shade',rake:'Grazing'};
+const kinds={pair:'Pair',wipe:'Wipe',before:'r04',after:'Finish',photo:'Photo',overlay:'Overlay'};
+const views={};
+function view(key,title,heading,w,h,caption,limit,available=baseLight){
+ views[key]={key,title,heading,w,h,caption,limit,available,shot:key};
+}
+view('bezel','Bezel','Display surround',1536,1080,'Look at the grey key centres, pale borders and graphite frame around the right display. The vertical pair outside the display stays unchanged.','The IAF view shows four clear circular surrounds along the outer edge. The inherited row has five. The paint test keeps that geometry.');
+view('pilot','Seated','From the provisional eye',1920,1080,'Check the runway through the open centre and read both outer displays. The left reads 245 KT and the right 0 FT/MIN. The lower middle display remains unassigned.','Static test faces, 92° horizontal field and 17° down. The view, support shapes and background are inherited. Looking level would cut off the readings.');
+view('grip','Grip','Grip and cap',1504,1056,'Compare the smooth reflection across the cap with the softer handhold and thumb pad. Look at the lower row of bordered keys behind the grip.','An offset detail view. The hand obscures the stem in the real footage. The stem finish is an interpretation. Check overlap in the seated view.');
+for(const [side,title] of [['R','right'],['L','left']]){
+ const r=side==='R';
+ view('bow'+side,'Seal · '+title,'Canopy seal · '+title,1536,968,'Follow the dark rubber edge along the sill and up the painted bow. Look for a continuous joint with no bright gaps.','The rim, mirrors and glass keep the r04 shapes. Only the seal and sill treatments changed. The opening angle remains unresolved.');
+ view('main'+side,'Main · '+title,'Main wheel · '+title,1640,1152,'The broad leg is painted, with a short polished section low down. The outward face has a pale centre and a ring of seven shaded recesses. Compare the tread with the rim in greyscale.',r?'The right side follows the left pattern. An independent right-side view is consistent with it, through blur. The recesses are surface shading.':'The HAL photo shows a larger pale area, a different cover and more visible hardware. Check the wheel ratios before proposing a size change.');
+ view('shoulder'+side,'Nose · '+title,'Nose and shoulder · '+title,1920,1016,'Trace the softer pale nose into the satin skin. Compare the intake lip, cheek and upper body with the unchanged wing. The panel shifts are deliberately quiet.','The grille sits on the body above the narrow slot. See Photo fits for the remaining differences in the leading edge and slot shadow.');
+ view('cheek'+side,'Root · '+title,'Grille and wing root · '+title,1632,970,'Look across the body, grille, lower slot, lip and cheek. Switch to grazing light to check whether the broad highlight breaks into visible patches.','The wing keeps its existing finish. The sheen masks change roughness only. A narrow web and the curved lips still stretch the underlying UVs.',raking);
+ view('canopy'+side,'Glass · '+title,'Closed canopy · '+title,1568,928,'Trace the dark line under the glass and around the painted frame. Check the join beside the shoulder and the visibility of the empty cockpit.','The glass shader, closing path, seat and canopy shape are inherited. Reflections depend strongly on the viewing angle.',dayOnly);
+ view('whole'+side,'Clean · '+title,'Parked · '+title+' quarter',2176,1144,'Judge the whole aircraft at this size first. Compare the pale nose, dark intake, shoulder, cockpit and wheels. Switch to shade or greyscale to check the hierarchy.','Clean configuration, frame 1. Both quarters were rendered separately. The fictional LA-5097 livery and the accepted exterior remain intact.');
+ view('tanks'+side,'Tanks · '+title,'Tanks fitted · '+title+' quarter',2176,1144,'Compare the unchanged tank with the revised belly and cheek finish. The near tank hides much of the leg but leaves the bottom of the wheel visible.','The optional pair was visible only in this render process. The Blender copy still opens with both tanks hidden. Use Clean for the unobstructed stance.');
+}
+view('nose','Nose · right','Nose wheels · right quarter',1440,1280,'Compare tyre rubber, painted edges and a small bright band above the fork. The light housings and original front wheel graphics remain separate.','The front assembly is preserved. The source is closer to head-on, with bright lamps, a colour cast and external tanks.');
+view('noseL','Nose · left','Nose wheels · left quarter',1440,1280,'Check the opposite rim, tread, metal bands and the gap between the twin tyres. The pale edges should stay readable in shade.','One outer face is partly hidden by the near wheel from this angle. The nose gear motion is unchanged.');
+view('flight','In flight','Clean aircraft in flight',1920,1080,'Read the pale nose against the upper body at distance. The wing, rear collar, exhaust, markings and clean configuration carry over.','Frame 337 of the inherited scene. This is a still appearance check.',dayOnly);
+view('top','Upper view','Upper surfaces',1824,1176,'Compare the upper body and spine with the existing wing paint. Check that the new roughness patches stop on the intended surfaces.','Elevated oblique at frame 337. The wings have no new finish pass in this sample.',dayOnly);
+view('hal','Apron','LA-5018 · parked profile',2304,840,'The factory photo and the same camera on the model show similar wheel placement. The near door, depth of the visible fuselage, dark slot and forward root edge still differ.','Approximate perspective fit with seven anchors. The wheels, grille and root were withheld. The real aircraft has different equipment, illumination and markings.',dayOnly);
+view('bank','Bank','LA-5018 · upper quarter',1920,1280,'Compare the light nose, grille, dark pocket under it and relation of the leading edge to the canopy. The photograph shows deeper shadow under the grille and more finish variation.','Approximate orthographic fit with seven anchors. Lens, roll and lighting are uncertain. The Commons file used for alignment has a contrast edit. Open the earlier upload below.',dayOnly);
+view('rootH','Root · apron','Wing root · parked crop',733,436,'Use the roundel and the back of the glazing as local guides. The leading edge appears to meet the body farther forward on the model. Its narrow recess almost disappears.','An unchanged crop of the profile fit. The visible root edge is partly hidden by the body. A small change of view can move the apparent intersection.',dayOnly);
+view('rootM','Root · bank','Wing root · upper crop',677,372,'Compare the grille with the side roundel. In the model it appears lower and closer to the slot. The front of the root again reaches farther forward relative to the roundel.','The aircraft, view and illumination differ. The registration does not resolve a physical offset or the depth of the opening.',dayOnly);
+view('legH','Leg · apron','Main covers and visible leg',420,370,'The photographed number sits closer to the leg. In the render, 97 is on the far door and the nearer door partly covers it. Follow the short bright return down to the wheel.','Both door silhouettes overlap. This photograph alone cannot establish which face should carry the number. The wheel and doors were excluded from the camera fit.',dayOnly);
+view('v08','V08 · right','Shoulder and glass · right side',1744,828,'The oval grille is on the body in both views. Its shadow below is much thinner in the model. Compare the leading edge against the roundel and rear glazing before inferring any change in length.','Original Aviation Wall frame at 00:34. This reuses the P5-r04 fit with six approximate landmarks. The windscreen and lower stripe still miss. The aircraft in the film carries a tank.',raking);
+view('diameter','Wheel ratios','How much of the wheel looks painted?',1,1,'The pale face looks smaller in the study than in the HAL photograph. The dark marks span about a third of the tyre height in all three clear views. Inspect the rim outside those marks before changing the tyre.','Purple rings mark approximate centres. Compare their vertical separation, which varies with wheel rotation. The bars show the rim and tyre heights on each native image. Blur, shadow, loading, camera angle and edge choices matter. Toggle Marks for a clear view.',dayOnly);
+Object.assign(views.rootH,{shot:'hal',box:[601,260,733,436]});
+Object.assign(views.rootM,{shot:'bank',box:[590,418,677,372]});
+Object.assign(views.legH,{shot:'hal',box:[1180,440,420,370]});
+
+// Coordinates are percentages within the indicated crop. Label pointers terminate
+// at those landmarks. Paired video crops are contextual unless marked as fitted.
+function evidence(key, file, label, box, marks, fit=false){
+ views[key].ref={file:root+file,label,box,marks,fit};
+}
+evidence('bezel',A,'A2 · IAF 2019',[823,838,344,242],[
+ ['Bordered keys',44,34,49.5,24.8,'The pale square edge encloses a grey centre. The top row shows this most clearly.'],
+ ['Side rings',59.4,54.3,70,57,'Pale arcs surround darker buttons. Compare their finish separately from the number of buttons.'],
+ ['Two windows',71.5,58,74.5,46,'The vertical pair is preserved. Its projection from the panel remains an estimate.']]);
+evidence('grip','Cockpit-19/IAF-00m54s8.jpg','B2 · IAF 2023',[497,210,1500,1054],[
+ ['Cap',25,42,45,44,'The broad cap catches a smooth, bright reflection. Ignore the green cast of the film.'],
+ ['Top detail',43,21,55,33,'The top feature sits above the curved face. Its exact profile is unresolved.'],
+ ['Handhold',48,67,45,68,'The glove masks the shaft. Its dark matte surface on the model is provisional.']]);
+evidence('bowR',A,'A2 · IAF 2019',[717,473,631,398],[
+ ['Inner bow',43,23,44,47,'Follow the dark painted curve alongside the seal. The two cameras sit in different positions.'],
+ ['Mirror edge',58,62,37,19,'The rim stays distinct from the dark insert. The mirror shape is inherited.']]);
+evidence('mainL',H,'H · HAL 2020',[1225,903,365,257],[
+ ['Painted face',67,80,61,72,'Seven dark marks are visible around the pale face. The study suggests these recesses with paint and bump shading.'],
+ ['Bright return',51.6,57,43,48,'The near leg shows a small reflective section below painted surfaces.'],
+ ['Cover',36,58,22,37,'The near cover differs in size and overlap. Use the fitted side view for position.']]);
+evidence('mainR','Gear-17/AJ_052.jpg','AJ · Aero India 2023',[1770,1316,704,495],[
+ ['Outer hub',33.7,79.9,39,71,'A pale outer face with an apparent seven-mark ring. The airborne aircraft appears to be LA-5019.'],
+ ['Short highlight',37.2,50,57,48,'Compare the bright strip at the lower end of the thicker leg. The wheel and lighting angles differ.']]);
+evidence('nose','AviationWall/AW_00-25.jpg','V06 · 00:25',[2055,1344,913,812],[
+ ['Twin tyres',59,80,49,77,'The two dark tyre silhouettes should remain separate. The photograph is closer to head-on.'],
+ ['Lamp pair',46,49,45,37,'Bright rectangular areas sit above the tyres. The housings retain their earlier response.']]);
+evidence('cheekR','AviationWall/AW_00-34.jpg','V08 · 00:34',[0,108,3840,1944],[
+ ['Body grille',36.5,38.6,34,40,'The grille sits on the body, above a separate dark feature.'],
+ ['Lower slot',44.1,44.3,41,46,'A dark strip follows the top of the wing. Its apparent depth and darkness change with view.'],
+ ['Root edge',65.5,47.3,71,38,'The edge reaches beneath the back of the glazing. See the two registered crops for a closer comparison.']]);
+evidence('wholeL','Finish-19/IN-Milan.jpg','N · INS Dega 2024',[482,237,770,405],[
+ ['Pale nose',46.5,46,15.5,60,'Look at the value change between the nose and fuselage at this distance.'],
+ ['Intake',63.5,48,40,57,'The intake reads as a dark mark under the wing. Notice the differences in viewpoint and equipment.']]);
+evidence('hal',H,'H · HAL 2020',[0,400,2304,840],[
+ ['Roundel',31.9,55.9,31.8,54.9,'This was one of seven approximate fit anchors. Compare the canopy and grille relative to it.'],
+ ['Main wheel',63.7,84,63.4,84.5,'This wheel was outside the camera fit. Check the apparent centre and hub diameter separately.'],
+ ['Nose wheel',33.5,85.6,34.2,86.5,'The nose wheel was also held out. A small projected difference remains near the ground.']],true);
+evidence('bank',M,'M · Defence 2021',[0,0,4000,2668],[
+ ['Upper grille',48.25,50.4,46.4,54.6,'Compare the height relative to the side roundel and the base of the glazing.'],
+ ['Pale cone',14,52.5,14.2,52,'The broad colour division survives a very different direction of light.'],
+ ['Wing break',70.1,61.2,70.5,61,'The real wing has more local variation. The inherited wing finish stays in place for this test.']],true);
+evidence('rootH',H,'H · HAL 2020',[601,660,733,436],[
+ ['Roundel',18.6,48.3,18.1,46.5,'Use the centre as a local guide. A marking can move independently of the underlying form.'],
+ ['Forward edge',34.4,41.6,29.2,42.1,'The visible tip on the model is closer to the roundel. Lighting obscures the exact join.'],
+ ['Grille',66.4,34.3,61.9,36.1,'The model grille appears a little farther forward. The shallow slot beneath it almost vanishes in this light.']],true);
+evidence('rootM',M,'M · Defence 2021',[1230,871,1410,775],[
+ ['Roundel',8.2,77.5,5.4,75.6,'Use the roundel for a local comparison after checking the fit of the complete aircraft.'],
+ ['Forward edge',23.4,71.6,15,72,'This view again places the visible leading edge closer to the roundel on the model.'],
+ ['Grille',49.4,60.8,44,75.8,'In the photograph the grille appears well above the roundel centre. The model puts them at nearly the same image height.']],true);
+evidence('legH',H,'H · HAL 2020',[1180,840,420,370],[
+ ['Paint and metal',55.8,55.5,56.1,59.7,'The area and shape of the highlight change with the studio environment.'],
+ ['Numbered face',41.2,53.7,27,48,'The number appears farther forward in the render. The marked face in this view belongs to the far door. The near door hides its right edge.'],
+ ['Wheel centre',68.8,72,66.7,73,'The centre shifts by only a few pixels here. The fraction occupied by pale paint differs.']],true);
+evidence('v08','AviationWall/AW_00-34.jpg','V08 · 00:34',[138,50,872,414].map(n=>n*3840/1010),[
+ ['Grille',26.5,42.7,25.1,45.7,'Both ovals sit on the curved body above the wing. The dark feature below the grille is separate.'],
+ ['Lower slot',33.6,48.7,32.2,53.5,'The video shows a broader dark wedge. Compare grazing light in the render pair to test the effect of lighting.'],
+ ['Leading edge',60.5,53.2,61.8,56,'The visible point reaches closer to the roundel on the model. The apparent difference is comparable to the camera uncertainty.'],
+ ['Roundel',76.5,62.2,74.8,63.8,'Use the roundel together with the rear glazing. Neither painted markings nor the glass are precise datums.']],true);
+view('v08tanks','V08 · fitted','Shoulder with tank · right side',1744,828,'The same framing with the existing tank visible at the lower edge. Compare the wing and shoulder above it with V08. The tank partly covers the lower cheek.','The projected tank overlap differs from the film. Perspective, shape and mounting position can all change that overlap. No tank shape or paint changes were made.',dayOnly);
+views.v08tanks.ref=views.v08.ref;
+
+const wheelPoints=[[[1459,1089],[1468,1124]],[[1452,693],[1460,729]],[[2013,1680],[2008,1739]],null];
+const wheelSet=[
+ ['HAL · left',root+H,[1388,1024,158,158],1053,1154,1073,1139,'LA-5018 · parked. The chock touches the lower edge.'],
+ ['Study · left','v01/hal-day.png',[1377,627,166,166],656,762,681,738,'Same profile fit. The painted face occupies less of the tyre.'],
+ ['AJ · right',root+'Gear-17/AJ_052.jpg',[1877,1579,264,264],1624,1794,1658,1762,'Apparent LA-5019 · airborne. Blur softens the rim.'],
+ ['NW · left',root+'Gear-17/NW_0384.jpg',[1179,702,100,100],719,784,735,771,'Apparent LA-5009 · rolling. Low resolution and a dark contact patch.']
+];
+let key='wholeR',light='day',mode='after',mono=false,marks=true,focus=-1,amount=50;
+const order=groups.flatMap(g=>g[1]);
+function make(parent,type,cls='',content=''){
+ const e=document.createElement(type); if(cls)e.className=cls; if(content)e.textContent=content; parent.append(e);return e;
+}
+function button(parent,title,active,cb,k){
+ const b=make(parent,'button','',title);b.type='button';b.setAttribute('aria-pressed',String(active));b.onclick=cb;b.dataset.value=k;return b;
+}
+function link(parent,label,file){
+ const a=make(parent,'a','',label);a.href=file;a.target='_blank';a.rel='noopener';return a;
+}
+function groupOf(k){return groups.findIndex(g=>g[1].includes(k))}
+function modesFor(v){
+ if(v.key==='diameter')return [];
+ const choices=['pair','wipe','before','after'];
+ if(v.ref){choices.push('photo');if(v.ref.fit)choices.push('overlay')}
+ return choices;
+}
+function go(k,l=light,m=mode){
+ if(!Object.hasOwn(views,k))k='wholeR';
+ const v=views[k];key=k;light=v.available.includes(l)?l:'day';
+ if(key==='diameter'){mode='plate';light='day'}
+ else if(modesFor(v).includes(m))mode=m;
+ else mode=v.ref?.fit?'photo':'pair';
+ if(mode==='photo'||mode==='overlay')light='day';
+ amount=50;focus=-1;
+ const url='#'+(key==='diameter'?key:[key,light,mode].join('/'));
+ if(location.hash!==url)history.replaceState(null,'',url);
+ draw();
+}
+function readHash(){
+ const [k,l,m]=location.hash.slice(1).split('/');
+ go(k||'wholeR',l||'day',m||(views[k]?.ref?.fit?'photo':(k?'pair':'after')));
+}
+function pane(parent,w,h){
+ const frame=make(parent,'div','frame');
+ const el=make(frame,'div','pane');el.style.setProperty('--ratio',w/h);return el;
+}
+function imageLayer(el,file,alt,box){
+ const lay=make(el,'div','layer');
+ const im=make(lay,'img','photo');
+ im.alt=alt;im.draggable=false;
+ im.onload=()=>{
+  const [x,y,w,h]=box||[0,0,im.naturalWidth,im.naturalHeight];
+  im.style.cssText='left:'+(-100*x/w)+'%;top:'+(-100*y/h)+'%;width:'+(100*im.naturalWidth/w)+'%;height:'+(100*im.naturalHeight/h)+'%';
+  lay.dataset.ready='yes';
+ };
+ im.onerror=()=>{lay.dataset.ready='missing';make(lay,'p','error','Local source unavailable. Keep the evidence and References folders in place.')};
+ im.src=file;return lay;
+}
+function label(el,txt,cls=''){return make(el,'span','ident '+cls,txt)}
+function pins(el,v,ref){
+ const j=ref?1:3;
+ v.ref.marks.forEach((data,i)=>{
+  const pin=make(el,'span','flag',String(i+1)),y=data[j+1],low=y<24;
+  pin.style.left=data[j]+'%';pin.style.top='calc('+y+'% '+(low?'+':'-')+' 26px)';
+  pin.classList.toggle('low',low);pin.dataset.i=i;pin.setAttribute('aria-hidden','true');
+ });
+}
+function showMarks(){
+ $('marks').setAttribute('aria-pressed',String(marks));
+ document.querySelectorAll('.flag').forEach(el=>el.classList.toggle('off',!marks||(focus!==-1&&Number(el.dataset.i)!==focus)));
+ document.querySelectorAll('.rulers').forEach(el=>el.classList.toggle('off',!marks));
+ $('notes').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(marks&&focus===i)));
+ $('noteFocus').textContent=(marks&&focus>=0&&views[key].ref)?views[key].ref.marks[focus][5]:'';
+}
+function showMono(){
+ $('stage').classList.toggle('mono',mono);
+ $('mono').setAttribute('aria-pressed',String(mono));
+}
+function ratios(){
+ const plate=make($('stage'),'div');plate.id='rulers';
+ for(const [index,[name,file,box,top,bottom,rt,rb,note]] of wheelSet.entries()){
+  const fig=make(plate,'figure'),el=pane(fig,1,1);
+  imageLayer(el,file,name+' · near main wheel',box);
+  const g=make(el,'div','rulers');
+  for(const [kind,a,b] of [['tire',top,bottom],['rim',rt,rb]]){
+   const bracket=make(g,'div','bracket '+kind);
+   bracket.style.top=(a-box[1])/box[3]*100+'%';
+   bracket.style.height=(b-a)/box[3]*100+'%';
+   for(const y of [a,b])make(g,'div','tick '+kind).style.top=(y-box[1])/box[3]*100+'%';
+  }
+  const points=wheelPoints[index]
+  if(points)for(const [x,y] of points){
+   const mark=make(g,'span','markCentre')
+   mark.style.left=(x-box[0])/box[2]*100+'%'
+   mark.style.top=(y-box[1])/box[3]*100+'%'
+  }
+  const cap=make(fig,'figcaption'),row=make(cap,'strong');
+  link(row,name,file);make(row,'span','', ' ≈ '+Math.round(100*(rb-rt)/(bottom-top))+'%');
+  const values=make(cap,'p');
+  make(values,'span','rimText',String(rb-rt)+' px rim');values.append(' / ');make(values,'span','tireText',String(bottom-top)+' px tyre');
+  if(points){
+   const dy=points[1][1]-points[0][1]
+   make(cap,'p','markReading','Marks span '+dy+' px ≈ '+Math.round(100*dy/(bottom-top))+'%')
+  }else make(cap,'p','markReading','Marks too blurred')
+  make(cap,'small','',note);
+ }
+}
+function compareSlider(el,layer,overlay){
+ const bar=make($('stage'),'div','sliders');make(bar,'span','',overlay?'Photograph':'More finish');
+ const input=make(bar,'input');input.type='range';input.min='0';input.max='100';input.value=String(amount);
+ input.setAttribute('aria-label',overlay?'Finish opacity':'Wipe position');
+ make(bar,'span','',overlay?'Finish':'More r04');const val=make(bar,'output');
+ function update(){
+  amount=Number(input.value);val.textContent=amount+'%';
+  if(overlay)layer.style.opacity=amount/100;
+  else{layer.style.clipPath='inset(0 0 0 '+amount+'%)';el.style.setProperty('--split',amount+'%')}
+ }
+ if(!overlay){
+  make(el,'div','divider');el.classList.add('drag');
+  function slide(e){let rect=el.getBoundingClientRect();input.value=Math.round(100*(e.clientX-rect.left)/rect.width);update()}
+  el.onpointerdown=e=>{if(e.button===0){el.setPointerCapture(e.pointerId);slide(e)}};
+  el.onpointermove=e=>{if(el.hasPointerCapture(e.pointerId))slide(e)};
+ }
+ input.oninput=update;update();
+}
+function draw(){
+ const v=views[key],section=groupOf(key),photo=mode==='photo',overlay=mode==='overlay',plate=mode==='plate';
+ const focusEl=document.activeElement,focusId=focusEl.parentElement?.id,focusVal=focusEl.dataset.value;
+ for(const id of ['groups','views','modes','lights','stage','notes','files'])$(id).replaceChildren();
+ groups.forEach(([label,ids],i)=>{
+  const b=button($('groups'),label,section===i,()=>go(ids[0],light,i===4?'photo':(i===3?'after':'pair')),ids[0]);
+  const n=document.createElement('span');n.className='g';n.textContent='0'+(i+1);b.prepend(n);
+ });
+ for(const id of groups[section][1]){
+  button($('views'),views[id].title,id===key,()=>go(id,light,(mode==='plate'?'pair':mode)),id);
+ }
+ for(const id of modesFor(v))button($('modes'),kinds[id],mode===id,()=>go(key,light,id),id);
+ if(plate)make($('modes'),'span','dim','Pale outer rim  /  tyre height');
+ if(!plate)for(const id of v.available)button($('lights'),lights[id],light===id,()=>go(key,id,(photo||overlay)&&id!=='day'?'pair':mode),id);
+ $('marks').hidden=!(photo||plate);
+ $('heading').textContent=v.heading;
+ $('info').textContent=plate?'Three sources and one render':(photo||overlay?(v.ref.fit?'Approximate camera fit':'Different viewpoints'):(v.box?'Crop · ':'')+v.w+' × '+v.h+'   /   −0.27 EV');
+ $('caption').textContent=v.caption;
+ $('details').textContent=v.limit;
+ if(plate){
+  ratios();
+  link($('files'),'HAL profile','#hal/day/photo').removeAttribute('target');
+  link($('files'),'Main gear crop','#legH/day/photo').removeAttribute('target');
+  link($('files'),'Test the ring contrast','checks.html#recess');
+  link($('files'),'Source notes',root+'Finish-19/README.md');
+ }else{
+  const file=v.shot+'-'+light+'.png',before='r04/'+file,after='v01/'+file;
+  const gallery=make($('stage'),'div','gallery');
+  const pair=photo||mode==='pair';
+  if(!pair)gallery.classList.add('one');
+  if(pair&&key==='hal')gallery.classList.add('tall');
+  const left=pane(gallery,v.w,v.h),right=pair?pane(gallery,v.w,v.h):left;
+  if(mode!=='after'){
+   if(photo||overlay){
+    imageLayer(left,v.ref.file,v.ref.label,v.ref.box);
+    if(photo)pins(left,v,true);
+   }else imageLayer(left,before,'Cockpit r04 · '+v.heading,v.box);
+  }
+  if(mode!=='before'){
+   const b=imageLayer(right,after,'Visual 01 · '+v.heading,v.box);
+   if(mode==='wipe'||overlay)compareSlider(right,b,overlay);
+   if(photo)pins(right,v,false);
+  }
+  if(mode!=='after')label(left,photo||overlay?v.ref.label:'Cockpit r04',photo||overlay?'real':'');
+  if(mode!=='before')label(right,'Finish 01','new'+((overlay||mode==='wipe')?' other':''));
+  if(photo){
+   v.ref.marks.forEach((row,i)=>{
+    const b=button($('notes'),row[0],false,()=>{focus=focus===i?-1:i;marks=true;showMarks()},i);
+    const tag=document.createElement('span');tag.textContent=i+1;tag.className='number';b.prepend(tag);
+   });
+  }
+  link($('files'),'r04 PNG ↗',before);link($('files'),'Finish PNG ↗',after);
+  if(v.ref)link($('files'),v.ref.label+' ↗',v.ref.file);
+  if(v.shot==='bank')link($('files'),'Earlier upload ↗',root+'Finish-19/MoD-LA5018-first.jpg');
+  if(['mainL','mainR','legH','hal'].includes(key))link($('files'),'Wheel ratios','#diameter').removeAttribute('target');
+  if(['cheekR','shoulderR','rootH','rootM'].includes(key))link($('files'),'V08 fit','#v08/day/photo').removeAttribute('target');
+  if(v.box)link($('files'),'Full fit','#'+v.shot+'/day/photo').removeAttribute('target');
+ }
+ showMono();showMarks();
+ document.title=v.heading+' · Tejas Mk1';
+ if(focusId&&focusVal!==undefined&&$(focusId))Array.from($(focusId).querySelectorAll('button')).find(b=>b.dataset.value===focusVal)?.focus({preventScroll:true});
+}
+$('mono').onclick=()=>{mono=!mono;showMono()};
+$('marks').onclick=()=>{marks=!marks;focus=-1;showMarks()};
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target.tagName==='INPUT')return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+  e.preventDefault();const next=order[(order.indexOf(key)+(e.key==='ArrowRight'?1:-1)+order.length)%order.length];
+  go(next,light,groupOf(key)===groupOf(next)?mode:(views[next].ref?.fit?'photo':'pair'));
+ }
+ if(e.key.toLowerCase()==='b'&&key!=='diameter')go(key,light,mode==='before'?'after':'before');
+ if(e.key.toLowerCase()==='g')$('mono').click();
+});
+window.addEventListener('hashchange',readHash);
+readHash();
+</script>
+</body>
+</html>

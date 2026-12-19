@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>Tejas Mk1 · Finish checks 01</title>
+<style>
+:root{color-scheme:dark;--bg:#0d141b;--card:#15212c;--line:#30414f;--copy:#edf4f8;--sub:#a8bdcc;--sea:#99eddb;--amber:#ffd799;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--copy)}
+main{max-width:1620px;margin:auto;padding:0 clamp(14px,3vw,48px) 26px}
+header,nav,.row,.bar,footer,.legend,figcaption,.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+header,.bar,footer,figcaption{justify-content:space-between}
+header{padding:18px 0;border-bottom:1px solid var(--line)}h1,h2,h3,p,figure{margin:0}
+h1{font-size:24px;letter-spacing:-.03em}h1 span{color:var(--sub);font-weight:440}
+.row{gap:9px 18px;font-size:13px}a{color:var(--sea);text-decoration:underline solid #56786f 1px;text-underline-offset:4px}
+a:hover{color:#fff}button,nav a,.tools a{padding:6px 11px;border:1px solid var(--line);color:var(--sub);border-radius:7px;background:transparent;font:550 14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;cursor:pointer;text-decoration:none}
+nav{padding:12px 0 10px}nav a{color:#d0dee7;border-color:transparent;font-size:15px}
+nav a[aria-current=page]{background:var(--sea);color:#102427}
+nav a b{font:12px var(--mono);margin-right:7px;opacity:.72}
+button:hover,nav a:hover,.tools a:hover{color:#fff;background:#253646}
+button[aria-pressed=true],.tools a[aria-current=true]{background:#2a464a;color:var(--sea);border-color:#3c6467}
+a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+h2{font-size:20px;letter-spacing:-.02em;line-height:1.3}
+#intro{margin:12px 0 14px}#intro p{color:var(--sub);margin-top:4px;max-width:82ch}
+.bar{padding:8px 10px;border:1px solid var(--line);background:var(--card);border-radius:10px 10px 0 0}
+.tools{gap:5px}.tools a,.tools button{font-size:13px;padding:5px 10px}#controls{margin-left:auto}
+#pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;border:1px solid var(--line);border-top:none;overflow:hidden;border-radius:0 0 10px 10px;background:var(--line)}
+#pair.wide{grid-template-columns:minmax(0,1fr)}
+figure{background:#0c131a}figcaption{padding:8px 12px;color:#dbe7ee;font-size:13px;font-weight:600}
+figcaption a{font-size:12px;font-weight:450}
+#pair.wide .image{max-width:1320px;margin:auto}
+.image{position:relative;display:block;overflow:hidden;border-radius:0;line-height:0}
+.image img{display:block;width:100%;height:auto}
+.image.close{aspect-ratio:1.28}
+.close img{position:absolute;width:250%;left:50%;top:50%;transform:translate(var(--dx),-70.4%)}
+#pair.mono img{filter:grayscale(1)}
+#pair figure:last-child figcaption{color:var(--sea)}
+#pair.trial figure:last-child figcaption{color:var(--amber)}
+.legend{gap:8px 20px;margin:12px 0;font-size:13px;color:var(--sub)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid #ffffff24}
+#reading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 42px;margin:17px 0;padding:0 2px;font-size:14px;color:#bfd0da}
+#reading h3{font-size:15px;color:var(--copy);margin-bottom:4px}
+#reading p+p{margin-top:8px}
+small,footer{font-size:13px;color:var(--sub)}footer{border-top:1px solid var(--line);padding-top:14px}
+#status{color:var(--amber)}#status:empty{display:none}#extra{color:var(--amber)}
+@media(max-width:900px){#pair,#reading{grid-template-columns:minmax(0,1fr)}.tools a,.tools button{font-size:13px;padding:6px 8px}header{padding:12px 0}h1{font-size:22px}.bar{padding:8px}#controls{margin-left:0}#reading{gap:12px}#intro{margin:6px 0 12px}.row{gap:7px 13px}nav{gap:5px}nav a{font-size:14px;padding:6px 8px}.legend{gap:5px 16px}}
+@media(max-width:540px){nav{display:grid;grid-template-columns:1fr 1fr}nav a{text-align:center;border-color:#30414f}h2{font-size:18px}#intro p{font-size:14px}figcaption{font-size:12px;padding:7px 9px}figcaption a{font-size:12px}nav a b{margin-right:4px}.tools{gap:5px}#pair.wide .image{overflow:auto}#pair.wide .image img{min-width:620px}#pair.wide .image:focus{outline-offset:-2px}#pair.wide.scroll .image img{min-width:0}.legend{font-size:12px}}
+@media(max-width:355px){nav a{font-size:13px;padding:6px}nav a b{display:none}}
+.rearPair{align-items:start}.rearPair .rear{aspect-ratio:1.54}
+.rear img{position:absolute;display:block;max-width:none}
+.pick{position:absolute;border-radius:50%;width:clamp(14px,5.9%,39px);aspect-ratio:1;transform:translate(-50%,-50%);border:2px solid #ffdc7d;box-shadow:0 0 4px #08131e,inset 0 0 3px #08131e;pointer-events:none}
+.hideMarks .pick{display:none}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Tejas Mk1 <span>· Finish checks 01</span></h1><div class="row"><a href="review.html">Main review</a><a href="review.md">Findings</a><a href="../../../References/Finish-19/README.md">Sources</a></div></header>
+<nav aria-label="Inspection topic">
+<a href="#maps"><b>01</b>Panel sheen</a>
+<a href="#layers"><b>02</b>Existing paint</a>
+<a href="#sills"><b>03</b>Canopy rails</a>
+<a href="#recess"><b>04</b>Hub contrast</a>
+<a href="#grip"><b>05</b>Grip in shade</a>
+<a href="#strip"><b>06</b>Light test</a>
+<a href="#rear"><b>07</b>Rear frame</a>
+<a href="#arch"><b>08</b>Rear footage</a>
+</nav>
+<div id="intro" aria-live="polite"><h2 id="title"></h2><p id="brief"></p></div>
+<div class="bar">
+ <div id="views" class="tools" aria-label="Camera"></div>
+ <div id="controls" class="tools"></div>
+</div>
+<div id="pair"></div>
+<p id="status" role="alert"></p>
+<div class="legend" id="key"></div>
+<section id="reading"></section>
+<footer>
+<div class="row"><a id="mainView" href="review.html">Compare with r04</a><a id="records" href="detail/maps/sheen.json">Evidence</a><a href="detail/sightlines.json">Surface picks</a><a href="detail/verification.json">Checks</a></div>
+<small>Local study · LA-5097 · e78f8b85</small>
+</footer>
+<noscript>Open the <a href="review.md">review notes</a> for direct links to the local stills.</noscript>
+</main>
+<script>
+'use strict'
+const $=s=>document.getElementById(s)
+const topics={
+ maps:{
+  title:'Where does the new sheen land?',
+  brief:'Compare the saved finish with a colour key projected back onto the same surfaces. Look above and below the wing root.',
+  labels:['01 study · rendered finish','Inspection colours · new roughness maps'],
+  views:{cheekR:'Root R',cheekL:'Root L',v08:'V08',wholeR:'Whole R',wholeL:'Whole L',shoulderR:'Nose R',shoulderL:'Nose L',top:'Upper'},
+  legend:[['40efd7','Changed once'],['fbb75c','Shared, unchanged'],['ff3189','Shared and changed'],['5d7082','No local change or outside this layer']],
+  copy:[
+   ['Where to look','The amber band runs from behind the cockpit toward the exhaust. A sliver also appears at each intake. More than one surface uses these coordinates. The new masks leave them neutral. Teal identifies the new panel patches on the lower cheeks and the forward body. The intake lips have a separate material.'],
+   ['How close are they?','Of the changed texel centres on the model, none of the 28,068 fuselage or 79,718 cheek samples landed on a shared centre. The nearest shared centre was 16 pixels away on the body sheet and 120 on the cheeks, measured in square steps. The rendered finish uses linear filtering. This diagnostic uses the nearest sample and omits glass transparency. Lower resolutions remain untested.']
+  ]
+ },
+ layers:{
+  title:'Where is the older paint shared?',
+  brief:'The inherited markings have their own texture coordinates. Select Upper for the deck projection.',
+  labels:['01 study · rendered finish','Inspection colours · inherited artwork'],
+  views:{wholeR:'Whole R',wholeL:'Whole L',top:'Upper'},
+  legend:[['bf8bff','Shared artwork'],['d2e2ed','Single artwork'],['384958','Shared without ink'],['5d7082','Other surfaces']],
+  copy:[
+   ['Keep unique wear off the purple areas','The body, spine and fin base use common side and deck projections. They can receive the same stripe or panel. A unique streak painted into these coordinates could appear on more than one surface. The wheels use a separate shared projection.'],
+   ['What the colour means','Purple marks shared coordinates with artwork alpha above 0.01. A second face may be hidden. This view isolates the projection and ignores later compositing. The side layer contains 123,309 shared ink centres, the deck 172,268 and the cheeks none. These counts describe the existing paint.']
+  ]
+ },
+ sills:{
+  title:'Follow the dark line from bow to rear frame',
+  brief:'Inside shows the whole run in section. Aft looks back along it with the deck intact. Outside shows the closed frame.',
+  labels:['r04 · parent','01 · saved study'],
+  views:{insideR:'Inside R',insideL:'Inside L',aftR:'Aft R',aftL:'Aft L',railR:'Outside R',railL:'Outside L'},
+  copy:[
+   ['How to read the section','The inside camera starts beyond the seat. It clips the visor by the forward bow and part of the rear deck. The small pale slit under the bead appears where the camera cuts the deck. Check the same area in Aft with the usual near clip. The cabin receives soft local fill.'],
+   ['What is still open','The upper bead reaches the back post. The lower, flatter liner stops short of it. A fine bright edge runs higher up the back post. See <a href="#rear">Rear frame</a> for the separate line of sight through that post. These views cover only the closed position.']
+  ]
+ },
+ recess:{
+  title:'Does a darker inner ring help?',
+  brief:'Compare the saved main wheel with a temporary test of deeper contrast around the same seven marks.',
+  labels:['01 · saved study','Option B · temporary render only'],
+  views:{mainR:'Main R',mainL:'Main L'},
+  copy:[
+   ['Where to look','Follow the small concentric rings inside the seven marks. The outer recess and inset use 61% and 80% of the original linear base colour in the test. The broad pale face, tyre, camera and lighting stay fixed.'],
+   ['What stays provisional','The seven marks are a shading effect. Photographs support the pattern more strongly than the precise depth or hub diameter. Inspect the <a href="review.html#diameter">wheel crops and rulers</a> before deciding whether the perceived size issue is mostly paint or shape.']
+  ]
+ },
+ grip:{
+  title:'How light can the handhold be?',
+  brief:'Compare the same camera and lighting with one lighter pigment. The cap and its highlight stay fixed.',
+  labels:['01 · saved study','Lighter handhold · temporary render only'],
+  views:{grip:'Control grip'},
+  copy:[
+   ['Where to look','Follow the left outline of the handhold down to the boot in shade. Then check the cap against the handhold in daylight. The temporary version multiplies the grip and thumb rest pigment by 1.8 in linear colour. A separate roughness trial gave little extra definition.'],
+   ['What the source shows','The <a href="review.html#grip/day/photo">IAF close-up</a> shows the glint above a glove. The <a href="../../../References/Cockpit-18/panel-oblique.jpg">low oblique</a> and <a href="../../../References/Cockpit-19/airshow-panel.jpg">high oblique</a> give context for a dark handhold. Neither identifies a service installation or the exact surface finish.']
+  ]
+ },
+ strip:{
+  title:'What does the sheen map add on its own?',
+  brief:'Look below the wing, along the warning triangle and below the roundel. A long reflection crosses these surfaces from the side.',
+  labels:['Control · panel offsets disabled','01 · saved finish'],
+  views:{stripR:'Right side',stripL:'Left side'},
+  copy:[
+   ['One change at a time','Both renders use the finish study. For the control, the two new maps contribute zero extra roughness. The base paint, materials, normal detail and decals stay intact. The same narrow strip light skims the panel in both renders.'],
+   ['How to judge it','Look for a slight change in the width and brightness of the reflected light across a panel. The effect is most apparent on the cheek below the wing. A new dark outline at the grille or a hard stripe across the upper body would be a reason to hold the treatment. The light is an inspection aid.']
+  ]
+ },
+ rear:{
+  title:'Can you see through the closed rear frame?',
+  brief:'Check the same area beside the head pad on both sides.',
+  labels:['Seated view','Comparison'],
+  views:{offsetR:'Turn R',offsetL:'Turn L',parentR:'Versions R',parentL:'Versions L',macroR:'Detail R',macroL:'Detail L',singh:'J · Left',hal:'H · Left',aw:'00:31 · Right',v08:'V08 · Right'},
+  copy:[
+    ['Two separate lines','The short pale step under the liner in <a href="#sills/insideR/day">Inside R</a> is affected by sectioning. The bright vertical strip above the bead is visible without a cut. On both builds the camera rays pass between the aft frame and coaming and hit the wing. Check the <a href="#arch/film">older footage</a> before deciding what belongs here.'],
+    ['What the photos support','<a href="#rear/singh">J</a> shows the clearest pale border. Its full frame reads FIGHTER – SP05 below the Tejas script. <a href="#rear/hal">H</a> shows a similar rise on LA-5018. Neither gives the inner contour. <a href="#rear/v08">V08</a> has glare and a different angle. Compare <a href="#rear/aw">00:31</a> before assuming symmetry. The eye offsets come from the <a href="../mac-cockpit-r04/offsets/screen-check.json">r04 study</a>.']
+  ]
+ },
+ arch:{
+  title:'How much of the rear rim is visible?',
+  brief:'A rear-facing camera in an early Tejas film. Use the upper curve as a guide.',
+  views:{film:'2013 vs 01',confirm:'Confirm direction',poses:'Two cameras',parent:'r04 vs 01',glare:'Glass check',other:'Ground view',excluded:'Excluded · 2017',motion:'Check 2017 motion'},
+  copy:[
+   ['Read the shoulder first','The visor, mask and wing establish the <a href="#arch/confirm">rearward view</a>. The bright outer curve and darker inner form stay visible as the pilot moves. The 2013 film has strong lens distortion and no confirmed airframe ID. The <a href="#arch/excluded">2017 shot</a> faces forward.'],
+   ['What remains open','The seat and the frame overlap differently from each <a href="#arch/poses">camera</a>. The <a href="#rear/offsetL">displaced seated eye</a> sees the wing along one narrow strip. The early clip cannot settle what a later Mk1 occupant should see. Compare <a href="#rear/singh">SP05</a> and <a href="#rear/hal">LA-5018</a> for the external shape.']
+  ]
+ }
+}
+let mode,view,light,close=true,mono=false,fit=true
+function btn(label,on,go){
+ const b=document.createElement('button')
+ b.textContent=label
+ b.setAttribute('aria-pressed',on)
+ b.onclick=go
+ $('controls').append(b)
+}
+function setClasses(){
+ $('pair').className=[(mode==='sills'&&!view.startsWith('aft'))||mode==='strip'?'wide':'',['recess','grip'].includes(mode)?'trial':'',fit?'scroll':'',mono&&['sills','recess','grip','strip'].includes(mode)?'mono':''].join(' ')
+ document.querySelectorAll('.image').forEach(a=>a.classList.toggle('close',close&&mode==='recess'))
+}
+let fullRear=false,markRear=true
+function rearPair(){
+ const info=topics[mode], filmTab=mode==='arch', side=view.at(-1),right=side==='R'
+ const call=(label,path,box,point)=>({label,path,box,point})
+ const ref='../../../References/'
+ const box=[333,188,384,250]
+ const early=(later,box,point)=>call('Early Tejas · 2013 · '+(later?'01:05':'00:39'),ref+'Finish-19/Early-'+(later?'01m05s':'00m39s')+'.jpg',box,point)
+ const rendered=(tag,lens,xy)=>call((tag==='v01'?'01':tag)+' · inspection camera '+lens,'detail/early/'+tag+'/'+lens+'.png',box,xy)
+ const old=early(false,box,[536,316])
+ const a=rendered('v01','A',[514,302])
+ const b=rendered('v01','B',[543,327])
+ const ruledOut=['excluded','motion'].includes(view)
+ const forward=(t,key,xy)=>call('Forward · 2017 · '+t,ref+'Finish-19/Formation-00m'+key+'.jpg',[0,90,1730,970],xy)
+ const filmText={
+  film:'Look at the pale outer edge behind the shoulder. The empty model has a low, dark surface inside the curve. Compare silhouette and contrast only.',
+  confirm:'The sideways turn exposes the rear rim. At 01:05 the mask faces the camera. The wing lies behind the shoulder on screen right.',
+  poses:'The projected arc hardly moves. At the same pixel camera A sees the seat trim and B sees the runway beside it. Check both full frames.',
+  parent:'The same edge appears on parent and study from camera B. The narrow opening is sensitive to viewpoint.',
+  glare:'Same off-seat camera and light. A temporary test keeps the seated response on the inside of the glass. The bright arc becomes much fainter.',
+  other:'The early closed view and the IAF ground view show a rim and an inner surface behind the pad. The viewing angles and aircraft may differ.',
+  excluded:'Look at the visor on the far side of the helmet, then at the exposed neck. The camera looks over the pilot towards the front windscreen.',
+  motion:'Watch the two white dashes. A distant dash moves down and left as it grows. The camera looks forward along the runway.'
+ }
+ if(view==='glare')$('title').textContent='How much of the arc comes from the review glass?'
+ if(ruledOut)$('title').textContent='Excluded from rear evidence · forward windscreen'
+ const source={
+    film:[old,a],
+    confirm:[early(false,[12,52,898,600],[536,316]),early(true,[12,52,898,600],[344,336])],
+    poses:[rendered('v01','A',[543,327]),b],
+    parent:[rendered('r04','B',[543,327]),b],
+    glare:[call('01 · saved glass · camera A','detail/early/v01/A.png',[0,0,960,720],[467,154]),
+       call('Temporary seated response · camera A','detail/early/control.png',[0,0,960,720],[467,154])],
+    other:[old,call('IAF · 2023 publication · 00:32.8',ref+'Cockpit-19/IAF-00m32s8.jpg',[0,178,1152,750],[270,459])],
+    excluded:[forward('00:22','22s',[788,440]),forward('00:38','38s',[1140,873])],
+    motion:[forward('00:38','38s',[811,602]),forward('00:38.40','38s40',[420,673])],
+    singh:[call('J · SP05 · Angad Singh · port',ref+'Finish-19/Angad-Singh-port.jpg',[975,83,624,410],[1368,224]),
+      call('01 · left canopy','v01/canopyL-day.png',[812,215,472,310],[1065,429])],
+    hal:[call('H · HAL LA-5018 · port',ref+'Finish-19/HAL-LA5018.jpg',[772,695,193,128],[881,749]),
+      call('01 · HAL camera fit','v01/hal-day.png',[758,295,193,128],[837,388])],
+    aw:[call('Aviation Wall · 00:31.35 · starboard',ref+'Finish-19/AW-00m31s35.jpg',[1316,453,763,503],[1580,687]),
+      call('01 · right canopy','v01/canopyR-day.png',[300,215,472,310],[518,428])],
+    v08:[call('V08 · Aviation Wall · starboard',ref+'AviationWall/AW_00-34.jpg',[2036,389,830,539],[2298,638]),
+      call('01 · V08 camera fit','v01/v08-day.png',[779,71,471,306],[940,298])]
+ }
+ const photograph=Object.hasOwn(source,view)
+ const closeView=view.startsWith('macro')
+ const compare=view.startsWith('parent')
+ const pair=photograph?source[view]:['r04','v01'].map((tag,n)=>{
+   if(closeView)return call((n?'01':'r04')+' · rear post '+side,'detail/'+tag+'/aft'+side+'-day.png',
+        [right?468:348,6,624,405],[right?816:623,60])
+   const offset=n||compare
+   const role=compare?tag:'v01'
+   return call((role==='v01'?'01':'r04')+' · '+(offset?'lateral offset':'centred eye')+' '+side,
+      'detail/closure/'+role+'/'+(offset?'offset':'centre')+side+'.png',
+      [right?673:535,253,520,338],offset?[right?1011:716,495]:[right?960:767,488])
+ })
+ $('brief').textContent=filmTab?filmText[view]:photograph?(view==='aw'?'Two dark lines cross a rising surface behind the seat. Compare the upper edge with V08 later in the same taxi shot.':view==='v08'?'Look behind the uprights. Glare makes the right-hand contour hard to trace. Use the two left views for the outline.':'Compare the rise of the pale-edged panel behind the seat with the much lower sloped deck. These crops are for shape only.'):
+  closeView?'Look at the bright strip above the rear bead. This inspection lens is beside the headrest. The ordinary near clip is unchanged.':
+  compare?'The same narrow opening is visible on both builds with the closed canopy and the same displaced eye.':'The head pad hides the sampled location at centre. Shift the eye toward the side being inspected and the wing is visible through the rear frame.'
+ $('pair').className='rearPair'+(mono?' mono':'')+(markRear?'':' hideMarks')
+ $('pair').replaceChildren()
+ $('status').textContent=''
+ for(const item of pair){
+  const fig=document.createElement('figure')
+  const head=document.createElement('figcaption')
+  const a=document.createElement('a')
+  a.textContent='Full size ↗'
+  a.href=item.path;a.target='_blank';a.rel='noopener'
+  head.append(item.label,a)
+  const box=document.createElement('div')
+  box.className='image rear'
+  const im=new Image()
+  im.alt=item.label+' · rear frame inspection'
+  const ring=document.createElement('span')
+  ring.className='pick'
+  ring.setAttribute('aria-hidden','true')
+  im.onload=()=>{
+    const [x,y,w,h]=fullRear?[0,0,im.naturalWidth,im.naturalHeight]:item.box
+    box.style.aspectRatio=w+' / '+h
+    im.style.width=im.naturalWidth/w*100+'%'
+    im.style.top=-y/h*100+'%'
+    im.style.left=-x/w*100+'%'
+    ring.style.left=(item.point[0]+.5-x)/w*100+'%'
+    ring.style.top=(item.point[1]+.5-y)/h*100+'%'
+  }
+  im.onerror=()=>{if(im.isConnected)$('status').textContent='Unable to open '+item.path}
+  im.src=item.path
+  box.append(im,ring);fig.append(head,box);$('pair').append(fig)
+ }
+ $('key').textContent=filmTab?(ruledOut?'One forward-facing shot · excluded from rear geometry. Use Full frames to verify the direction.':view==='other'||view==='confirm'?'Reference views only. These aircraft and lighting conditions may differ from LA-5018.':'Rectilinear inspection cameras ahead of the eye. The 2013 film is wide and distorted. No calibrated fit.'):photograph?'Rings indicate areas to compare by eye. No dimensions are inferred.':closeView?'Rings identify rays that reach the wing on both builds.':'Rear gaze · 144° turn, 11° down · 92° horizontal field of view · sideways offset of 0.055 model units'
+ $('reading').innerHTML=info.copy.map(([heading,txt])=>'<div><h3>'+heading+'</h3><p>'+txt+'</p></div>').join('')
+ if(view==='glare'){
+  $('key').textContent='One temporary control · no change saved to the glass. The camera sits ahead of the normal seated eye.'
+  $('reading').innerHTML='<div><h3>Two effects</h3><p>Above the headrest, the bright arc also appears in <a href="detail/early/r04/A.png">cockpit r04</a>. The glass gradually returns to the exterior reflection away from the review eye. Keeping the interior response at this inspection lens reduces the glare. A faint edge remains.</p></div><div><h3>Do not infer a mesh line</h3><p>The bright area high above the rim changes with the review material. The <a href="#rear/offsetL">narrow sightline lower down</a> is a separate question. Recheck from the seated eye before acting on inspection views.</p></div>'
+ }
+ if(ruledOut)$('reading').innerHTML='<div><h3>Why this was excluded</h3><p>The initial comparison confused the windscreen with the rear rim. The helmet, ground motion and panel ahead identify the <a href="#arch/motion">forward view</a>. Runway markings inside this arch tell us nothing about the rear joint.</p></div><div><h3>Use the rear angle</h3><p>The <a href="#arch/confirm">2013 clip</a> shows the front of the mask and a wing behind the shoulder. See the <a href="../../../References/Finish-19/README.md#excluded-from-rear-evidence--formation-landing">source notes</a> for full frames and the correction.</p></div>'
+ $('mainView').href=filmTab?(ruledOut?'review.html#pilot/day/pair':'review.html#canopyL/day/pair'):photograph?'review.html#'+(view==='singh'?'canopyL/day/pair':view==='aw'?'canopyR/day/pair':view+'/day/photo'):'review.html#pilot/day/pair'
+ $('mainView').textContent=photograph?'Related full view':'Forward seated view'
+ $('records').href=view==='glare'?'detail/early/control.json':filmTab?'detail/early/v01/cameras.json':'detail/closure/verification.json'
+ $('records').textContent=view==='glare'?'Glass control':ruledOut?'Frame sources':'Rear camera checks'
+}
+
+function controls(){
+ $('controls').replaceChildren()
+ if(mode==='rear'||mode==='arch'){
+  const refresh=(el,value)=>{el.setAttribute('aria-pressed',value);rearPair()}
+  if(view!=='glare')btn('Full frames',fullRear,e=>refresh(e.currentTarget,fullRear=!fullRear))
+  btn('Marks',markRear,e=>{e.currentTarget.setAttribute('aria-pressed',markRear=!markRear);$('pair').classList.toggle('hideMarks',!markRear)})
+  btn('Greyscale',mono,e=>{e.currentTarget.setAttribute('aria-pressed',mono=!mono);$('pair').classList.toggle('mono',mono)})
+  return
+ }
+ if(mode==='maps'||mode==='layers'){
+   let label=document.createElement('small')
+   label.textContent=light==='rake'?'Grazing light':'Daylight'
+   $('controls').append(label)
+   return
+ }
+ if(mode!=='strip')for(const [k,n] of [['day','Daylight'],['shade','Shade']]) btn(n,light===k,()=>location.hash=mode+'/'+view+'/'+k)
+ const toggle=(node,yes)=>{node.setAttribute('aria-pressed',yes);setClasses()}
+ if(mode==='recess')btn('Close crop',close,e=>toggle(e.currentTarget,close=!close))
+ if(mode==='sills'&&!view.startsWith('aft')&&matchMedia('(max-width:540px)').matches)btn('Enlarge',!fit,e=>toggle(e.currentTarget,!(fit=!fit)))
+ btn('Greyscale',mono,e=>toggle(e.currentTarget,mono=!mono))
+}
+function draw(){
+ const [tab,k,l]=location.hash.slice(1).split('/')
+ mode=Object.hasOwn(topics,tab)?tab:'maps'
+ const t=topics[mode]
+ view=Object.hasOwn(t.views,k)?k:Object.keys(t.views)[0]
+ const mapped=['maps','layers','strip','rear','arch'].includes(mode)
+ light=(mode==='rear'||mode==='arch')?'day':mode==='strip'?'strip':mapped?(['cheekR','cheekL','v08'].includes(view)?'rake':'day'):(l==='shade'||(mode==='grip'&&!l)?'shade':'day')
+ $('title').textContent=t.title
+ $('brief').textContent=t.brief
+ document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+mode)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})
+ $('views').replaceChildren()
+ for(const [id,label] of Object.entries(t.views)){
+    const a=document.createElement('a')
+    a.href='#'+mode+'/'+id+(mapped?'':'/'+light)
+    if(id===view)a.setAttribute('aria-current','true')
+    a.textContent=label
+    $('views').append(a)
+ }
+ if(mode==='rear'||mode==='arch'){rearPair();controls();return}
+ const name=view+'-'+light
+ const suffix=mode==='maps'?'sheen':'ink'
+ let primary='v01/'+name+'.png',secondary='detail/maps/'+name+'-'+suffix+'.png'
+ let baseView=view
+ if(mode==='sills'){
+    primary='detail/r04/'+name+'.png'
+    secondary='detail/v01/'+name+'.png'
+    baseView=(view.startsWith('rail')?'canopy':'bow')+view.at(-1)
+ }
+ if(mode==='strip'){
+   primary='detail/strip/'+view+'-neutral.png'
+   secondary='detail/strip/'+view+'-saved.png'
+   baseView='cheek'+view.at(-1)
+ }
+ if(mode==='grip')secondary='detail/grip/'+name+'.png'
+ if(mode==='recess')secondary='detail/v01/recess'+view.at(-1)+'-'+light+'.png'
+ $('pair').replaceChildren()
+ $('status').textContent=''
+ $('pair').style.setProperty('--dx',view==='mainR'?'-38.4%':'-61.6%')
+ for(const [idx,path] of [primary,secondary].entries()){
+    const f=document.createElement('figure')
+    const cap=document.createElement('figcaption')
+    const a=document.createElement('a')
+    a.textContent='Full size ↗'
+    a.href=path
+    a.target='_blank'
+    a.rel='noopener'
+    cap.append(t.labels[idx],a)
+    const holder=document.createElement('div')
+    holder.className='image'
+    const im=new Image()
+    im.alt=t.views[view]+', '+light+', '+t.labels[idx]
+    im.onerror=()=>{if(im.isConnected)$('status').textContent='Unable to open '+path}
+    im.src=path
+    holder.append(im)
+    f.append(cap,holder)
+    $('pair').append(f)
+ }
+ $('key').replaceChildren()
+ for(const [color,text] of t.legend||[]){
+    const cell=document.createElement('span'),swatch=document.createElement('i')
+    swatch.style.background='#'+color
+    cell.append(swatch,text)
+    $('key').append(cell)
+ }
+ if(mode==='sills'){
+   const inside=view.startsWith('inside'),right=view.endsWith('R')
+   $('key').textContent=view.startsWith('aft')?'Looking aft beside the headrest   /   '+(right?'Starboard':'Port')+'   /   Standard near clip':(right===inside?'← Forward    ·    Aft →':'← Aft    ·    Forward →')+'   /   '+(inside?'Interior section':'Exterior view')+'   /   '+(right?'Starboard':'Port')
+ }
+ if(mode==='strip')$('key').textContent='Lower inspection camera   /   Narrow side light   /   Identical exposure   /   '+(view.endsWith('R')?'Starboard':'Port')
+ if(mode==='grip')$('key').textContent='The alternate colour is unsaved. Roughness, exposure and geometry are identical.'
+ if(mode==='recess')$('key').textContent='Both views use the same leg and wheel. The optional colour change is unsaved.'
+ $('reading').innerHTML=t.copy.map(([heading,txt])=>'<div><h3>'+heading+'</h3><p>'+txt+'</p></div>').join('')
+ $('mainView').href='review.html#'+baseView+'/'+(baseView.startsWith('canopy')?'day':mode==='strip'?'rake':light)+'/pair'
+ $('mainView').textContent=mode==='sills'?'Open related bow or frame':mode==='strip'?'Higher camera with r04':'Compare with r04'
+ $('records').href=mode==='strip'?'detail/strip/saved.json':mapped?'detail/maps/'+suffix+'.json':mode==='grip'?'detail/grip/'+light+'-grip.json':'detail/v01/'+(view.startsWith('aft')?'aft':mode)+'-'+light+'.json'
+ $('records').textContent=mode==='strip'?'Strip light record':mapped?'Texture evidence':'Render record'
+ setClasses()
+ controls()
+}
+window.addEventListener('hashchange',draw)
+matchMedia('(max-width:540px)').addEventListener('change',controls)
+draw()
+</script>
+</body>
+</html>
