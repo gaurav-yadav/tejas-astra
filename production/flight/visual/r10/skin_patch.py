@@ -11,6 +11,9 @@ LAYERS=('UV_Base','UV_Fuselage','UV_Deck')
 OPEN_X=(-5.014,-4.261)
 OPEN_T=(.044,4.946)
 DEPTH=.108
+# Two small cut-ins at the forward edge. The visible rectangles in M, P21
+# and V09 guide their sizes. A shallow return gives the raised silhouette.
+SLOTS={1:(-4.137,.938),2:(-4.137,2.218),3:(-4.166,2.757),4:(-4.166,4.)}
 
 def key(p):return tuple(round(z,6) for z in p)
 def perimeter(nx,ny):
@@ -95,25 +98,49 @@ class Patch:
                 for layer,coord in zip(uv,coords):l[layer].uv=coord
             return f
         def point(i,j,d,inside):
-            x,t=gx[i],gt[j]
+            x,t=gx[min(i,3)],gt[j]
+            if i>=3 and j in SLOTS:
+                if i==4:x=SLOTS[j][0]
+                t=SLOTS[j][1]
             if inside:
-                x+=inside*(1 if i==0 else -1 if i==3 else 0)
+                x+=inside*(1 if i==0 else -1 if i>=3 else 0)
                 t+=inside*10*(1 if j==0 else -1 if j==5 else 0)
             p,n,maps=self.sample(x,t,d)
             v=bm.verts.new(p)
             lookup[v]=(x,t)
             if not d:normalmap[key(p)]=n
             return v
+        # The old shell has no vertices between its last two rings.
+        # Resolve the U turns on the new ring, without T joins or global cuts.
+        boundary=[]
+        for a,b in zip(indices,indices[1:]+indices[:1]):
+            boundary.append(a)
+            if a[0]==b[0]==3 and a[1] in (1,3):
+                boundary.extend([(4,a[1]),(4,b[1])])
         for d,inset,slot in [(0.,0.,0),(.003,.0017,1),(.024,.002,2),(DEPTH,.014,3)]:
-            new={ij:point(*ij,d,inset)for ij in indices}
-            current=[new[ij] for ij in indices]
-            for i in range(len(ring)):
-                k=(i+1)%len(ring)
-                make([ring[i],ring[k],current[k],current[i]],slot,slot==0)
+            new={ij:point(*ij,d,inset)for ij in boundary}
+            current=[new[ij] for ij in boundary]
             if d==0.:
+                for a,b in zip(indices,indices[1:]+indices[:1]):
+                    va,vb=self.bv[a],self.bv[b]
+                    if a[0]==b[0]==3:
+                        j=a[1]
+                        p=new.get((4,j),new[a])
+                        q=new.get((4,j+1),new[b])
+                        if j in (0,2,4):
+                            if j==0:make([new[a],q,new[b]])
+                            if j==4:make([p,new[b],new[a]])
+                            if j==2:make([p,q,new[b],new[a]])
+                        make([va,vb,q,p])
+                    else:make([va,vb,new[b],new[a]])
                 for i,v in enumerate(current):
                     bm.edges.get((current[i-1],v)).smooth=False
+            else:
+                for i in range(len(ring)):
+                    k=(i+1)%len(ring)
+                    make([ring[i],ring[k],current[k],current[i]],slot,False)
             ring=current
+        for j in (1,3):make([new[3,j],new[4,j],new[4,j+1],new[3,j+1]],3,True)
         for i in range(1,3):
             for j in range(1,5):new[i,j]=point(i,j,DEPTH,0.)
         for i in range(3):
@@ -135,7 +162,7 @@ def cut(body,patches,mats):
     assert all(f.calc_area()>1.e-9 for f in new)
     assert all(f.normal.y*f.calc_center_median().y>0 for f in new if f.material_index==0 and abs(f.calc_center_median().y)>.31)
     after=(len(bm.faces),sum(not e.is_manifold for e in bm.edges))
-    assert start[1]==after[1] and after[0]-start[0]==128,(start,after)
+    assert start[1]==after[1] and after[0]-start[0]==162,(start,after)
     bm.to_mesh(m);bm.free();m.update()
     n=[(0.,0.,0.)]*len(m.loops)
     for f in m.polygons:

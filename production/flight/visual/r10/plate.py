@@ -11,7 +11,10 @@ from parts import finish
 ANGLE=50.
 AX=(-5.008,-4.854,-4.718,-4.582,-4.48,-4.270)
 TRANS=(.102,.85,1.,1.32,2.16,2.51,3.37,3.84,4.,4.887)
-GAPS={0:.471,3:1.814,5:2.935,8:4.394}
+GAPS={0:.471,3:1.917,5:2.835,8:4.394}
+NOSE_T={4:2.152,5:2.825,7:3.933}
+TABS=[(2,4,-4.145),(5,7,-4.174)]
+ORIGIN_SHIFT=.092
 THICK=.016
 def space(patch):
     a=patch.local(-4.252,.08)
@@ -20,7 +23,7 @@ def space(patch):
     y=V((-1,0,0))
     z=x.cross(y).normalized()
     T=Matrix((x,y,z)).transposed().to_4x4()
-    T.translation=patch.local(-4.252,2.47,-.002)
+    T.translation=patch.local(-4.252,2.47,-.002)+V((ORIGIN_SHIFT,0,0))
     return T
 def rounded(cx,ct,w,h):
     # Twelve points follow four short rounded corners. Width is longitudinal.
@@ -45,7 +48,7 @@ class Leaf:
         for i in range(len(a)):self.face([a[i-1],a[i],b[i],b[i-1]],slot)
     def shape(self):
         nx=len(AX);ny=len(TRANS)
-        sides=[{(i,j):self.add(x,t,d)for i,x in enumerate(AX)for j,t in enumerate(TRANS)}for d in (0.,THICK)]
+        sides=[{(i,j):self.add(x,NOSE_T.get(j,t) if i==nx-1 else t,d)for i,x in enumerate(AX)for j,t in enumerate(TRANS)}for d in (0.,THICK)]
         for i in range(nx-1):
             for j in range(ny-1):
                 edge=[(i,j),(i+1,j),(i+1,j+1),(i,j+1)]
@@ -64,7 +67,31 @@ class Leaf:
                         self.face([outer[q],inner[q*3],inner[q*3+1],inner[q*3+2]],r)
                         self.face([outer[q],outer[(q+1)%4],inner[(q*3+3)%12],inner[q*3+2]],r)
                 self.band(holes[0],holes[1],2);self.band(holes[1],holes[2],3)
-        outer,inner=[[grid[k] for k in perimeter(nx,ny)]for grid in sides]
+        # Keep each step on the moving surface. Wrap the inside and
+        # outside of both returns in the same closed quad mesh.
+        grid_edge=perimeter(nx,ny)
+        edge=[]
+        for a in grid_edge:
+            i,j=a
+            if i==nx-1:
+                tab=next((t for t in TABS if t[0]<=j<=t[1]),None)
+                if tab:
+                    lo,hi,x=tab
+                    if j==lo:edge.extend([a,(nx,j)])
+                    edge.append((nx+1,j))
+                    if j==hi:edge.extend([(nx,j),a])
+                    for r,grid in enumerate(sides):
+                        t=NOSE_T.get(j,TRANS[j])
+                        grid[nx,j]=self.add(AX[-1]+.00485,t,THICK*r)
+                        grid[nx+1,j]=self.add(x,t,THICK*r)
+                        if j>lo:
+                            # A fine line across the base of the tab survives
+                            # closing. The tip material catches a duller glint.
+                            self.face([grid[i,j-1],grid[nx,j-1],grid[nx,j],grid[i,j]],1 if r else 3)
+                            self.face([grid[nx,j-1],grid[nx+1,j-1],grid[nx+1,j],grid[nx,j]],1 if r else 4)
+                    continue
+            edge.append(a)
+        outer,inner=[[grid[k] for k in edge]for grid in sides]
         self.band(outer,inner,2)
     def finish(self,group,axis,mats):
         self.shape()
@@ -73,7 +100,7 @@ class Leaf:
         m.from_pydata(self.vert,[],self.quads)
         for material in mats:m.materials.append(material)
         for f,slot in zip(m.polygons,self.slot):
-            f.material_index=slot;f.use_smooth=slot in (0,1)
+            f.material_index=slot;f.use_smooth=slot in (0,1,4)
         bm=bmesh.new();bm.from_mesh(m)
         bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces))
         if bm.calc_volume(signed=True)<0:bmesh.ops.reverse_faces(bm,faces=list(bm.faces))
@@ -89,8 +116,8 @@ class Leaf:
             for li in f.loop_indices:
                 x,t,d=self.coord[m.loops[li].vertex_index]
                 p,n,maps=self.p.sample(x,t,upper=top)
-                if f.material_index in (0,1):
-                    local=self.inv.to_3x3()@n*(1 if f.material_index==0 else -1)
+                if f.material_index in (0,1,4):
+                    local=self.inv.to_3x3()@n*(-1 if f.material_index==1 else 1)
                     assert f.normal.dot(local)>.7,(name,f.index,f.normal,local,x,t)
                     normals[li]=local
                 for layer,co in zip(m.uv_layers,maps):layer.data[li].uv=co
@@ -112,6 +139,9 @@ def build(scene):
     under=finish('BrakeInner','555b60',.54,.22)
     wall=finish('BrakeWell','384048',.57,.24)
     dark=finish('BrakeDark','262e34',.67,.14)
+    tip=finish('BrakeTab','7e888c',.46,.25)
+    import pocket
+    pocket.palette();doors=[]
     patches=[Patch(body.data,sign)for sign in (1,-1)]
     response={'pose_degrees':ANGLE,'details':'Visual estimates. Review both sides independently, no timed motion.'}
     for p in patches:
@@ -119,8 +149,11 @@ def build(scene):
         ob=bpy.data.objects.new('REF_TJ_AirBrakeAxis_'+p.side,None)
         group.objects.link(ob);ob.parent=root
         ob.matrix_basis=tr;ob.empty_display_size=.028;ob.empty_display_type='PLAIN_AXES'
-        door=Leaf(p,tr).finish(group,ob,[base,under,rim,wall])
-        response[p.side]=dict(axis=[list(row)for row in tr],apertures=8,quads=len(door.data.polygons))
+        door=Leaf(p,tr).finish(group,ob,[base,under,rim,wall,tip])
+        doors.append(door)
+        interior=pocket.add(group,p,ob,door,ORIGIN_SHIFT)
+        response[p.side]=dict(interior=interior,axis=[list(row)for row in tr],apertures=8,quads=len(door.data.polygons))
     response['opening']=cut(body,patches,[rim,wall,dark])
+    response['finish']=pocket.temper(body,doors)
     bpy.context.view_layer.update()
     return response

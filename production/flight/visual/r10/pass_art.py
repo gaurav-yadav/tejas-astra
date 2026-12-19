@@ -4,15 +4,15 @@ PARENT='cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502'
 SCOPE='Aft air brakes. Two curved perforated plates above local recesses. Closed default, unkeyed local X for static comparison. Depth, hidden highlights and opening angle are estimates.'
 def retire():
     names=['RearMark'+str(i)+str(j)for i in range(2)for j in range(3)]
-    names+=['RearMarkTop','SkinBreak2','SkinBreak3']
+    names+=['RearMarkTop','SkinBreak2','SkinBreak3','AftSeam0','AftSeam1']
     return {'SM_TJ_'+n+'_'+s for n in names for s in 'LR'}
 def apply():
     scene=bpy.context.scene
     assert scene['Mac study']=='mac-visual-r09' and bpy.app.background and scene.frame_current==1
     import plate
     response=plate.build(scene)
-    # Only the old floating dark patches and the two partial vertical strokes
-    # per side are superseded by actual perforations and the recessed seam.
+    # The actual perforations and the two steps replace the old dark
+    # patches, tab outlines and two vertical strokes per side.
     for name in sorted(retire()):
         o=scene.objects[name]
         assert o.parent.name=='TJ • Root' and not o.children and not o.animation_data
