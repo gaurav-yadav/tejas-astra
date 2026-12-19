@@ -3,6 +3,7 @@ Run at the project root. Use --proof to check the early photographs in scratch o
 """
 from display import *
 import evidence as E
+import spacing
 
 f=Review('10 · Air brakes',brakes=True)
 proof='--proof'in sys.argv
@@ -41,7 +42,7 @@ def paired(group,k,name,title,note,limit,stem,photo=None,lights='day',mark=None,
         if mark:
             E.check(mark,a);E.check(mark,b)
         low,high=[int(r['air_brakes']) for r in [a,b]]
-        assert low<high
+        assert low!=high
         names=[titlemap[low],titlemap[high]]
         for im,pos,word in zip((x,y),(low,high),names):
             im.update(label=word+' · '+str(pos)+'°')
@@ -98,9 +99,9 @@ paired('Runway','dubai','Dubai · Port','A second view from the port side',
     'The warm light, low resolution and changing viewpoint obscure the attachments. Serial unresolved. The model pose is held at the same 50° in both lighting sets.',
     'lateL',ref('Airbrakes-19/Dubai-11843.png','C · Dubai • 6:34.77',[533,326,514,340],source=log),lights='day sunset')
 paired('Runway','l21','L21 · Port','The same serial with the panel flush',
-    'Use Closed to compare the shallow seam beside the fairing. Then switch to Raised and look at the exposed rim. Only the closed state is supported by this photograph.',
+    'Use Closed to compare the shallow seam beside the fairing. Then switch to Raised and look at the exposed rim. Only the closed state is supported by this photograph. The overlay uses that state.',
     'The source is much smaller than R21. Its date and credit remain unresolved. Treat the raised illustration here as a counterfactual.',
-    'cropL',ref('Finish-19f/LA5021-port.jpg','L21 · LA-5021 • closed',[824,211,288,194],True,source=log),start='three')
+    'cropL',ref('Finish-19f/LA5021-port.jpg','L21 · LA-5021 • closed',[824,211,288,194],True,source=log),start='reference',first='raisedCropL',last='cropL')
 for side,label in sides:
     k='run'+side
     title='LA-5021 · '+label.lower()
@@ -109,7 +110,7 @@ for side,label in sides:
     paired('Full aircraft',k,label+' · 21',title,
         'Use the full silhouette first. The tail and stance limit a local fit. The 09 crown, rudder edge and lower cheek strip remain in both states.',
         apron+(' The original shows the raised pose.' if side=='R'else ' The original shows the closed pose.'),
-        k+'@1',profiles.plate(k),start='three')
+        k+'@1',profiles.plate(k),start='three',first=('raisedRunL@1' if side=='L' else None),last=('runL@1' if side=='L'else None))
     f.items[-1]['marks']=profiles.pins(k,new)
     paired('Full aircraft','full'+side,label+' · apron',label+' · from ahead',
        'Compare how much of the panel remains visible above the rear shoulder at ordinary viewing distance. Try 320 px before enlarging it.',same,'whole'+side)
@@ -117,3 +118,67 @@ for side,label in sides:
        'The closed plates follow the curved shoulders beside the fairing. In the raised example, check where the two tips fall against the fin and delta.',
        'The original gear-up frame 337 is used only to expose both rear quarters. The panel setting is independent of that frame.','rearHi'+side+'@337')
 paired('Full aircraft','aft','Aft','Both panels from behind','The two plates should clear the fairing without crowding the outline of the fin or the rim.',same,'back')
+
+for side,label in sides:
+    paired('Both sides','plate'+side,label+' · face',label+' · plate and opening',
+        'The close pair of middle rows and the short tabs travel with the curved face. Try the wipe and the two low lights to check whether a printed edge remains.',
+        same,'plate'+side,lights='day rake reverse')
+    paired('Both sides','broad'+side,label+' · side',label+' · near profile',
+        'Look at the edge of the fairing, the red symbol and the strip. The two tabs close into their own steps.',
+        'A slight oblique view for reading the silhouette. The two shoulder cutouts are an artistic interpretation of the visible outlines.',
+        'broad'+side)
+    paired('Both sides','ports'+side,label+' · holes',label+' · spacing and thickness',
+        'The outer rows have more clearance. Some openings pick up a light reflection from the mass behind the face. Check for dark marks left on the aircraft after it lifts.',
+        'These apertures are modelled. Their exact radii, the lower lip and their apparent spacing under projection are estimates.',
+        'ports'+side)
+    paired('Both sides','glance'+side,label+' · forward',label+' · looking back along the body',
+        'Follow the perimeter and look through the plate at the surfaces behind the eight openings. The recess stays darker than the outer skin.',
+        interior,'glanceAft'+side)
+    paired('Both sides','late'+side,label+' · rear',label+' · looking into the opening',
+        'The end-on face narrows to an edge and reveals the pale diagonal in the shaded opening. The far side of the airframe is hidden.',
+        interior,'late'+side)
+    paired('Part open','start'+side,label+' · 0 to 24°',label+' · first illustration',
+        'Watch the narrow dark wedge along the rear of the plate. Both forward tabs begin to separate in the same view.',
+        'These are unkeyed static settings. The intermediate view gives no time, rate, opening sequence or aerodynamic effect.',
+        'plate'+side,last='partPlate'+side)
+    paired('Part open','end'+side,label+' · 24 to 50°',label+' · second illustration',
+        'Follow the highlight beneath the moving skin to the deeper recess. Use Wipe to check for a stationary duplicate plate.',
+        interior,'plate'+side,first='partPlate'+side)
+paired('Across the tail','axis','Straight back','Above the metal rim',
+   'In rear view, the two openings should remain separate from each other and from the spine. Both plates keep their curvature.',
+   'The equal heights are a deliberate visual choice. Neither the inner skin colour nor symmetry in a particular aircraft state is measured.',
+   'tailAxis',lights='day sunset')
+paired('Across the tail','roof','High rear','Either side of the fairing',
+   'Compare the four pairs of slots with the edge-on profile, then check how the front corners turn into the skin.',
+   interior,'tailRoof')
+# Return to the original M, P21 and V09 cameras. In these comparisons the
+# earlier and current states are two versions, both closed.
+for k,name,stem,source,title,limit in [
+ ('M','Port · M','bank',ref('Finish-19/MoD-LA5018-first.jpg','M · MoD • LA-5018',[2825,1150,507,394],True,source=log),
+    'LA-5018 · port in a bank','The plate is compressed along the fuselage in this bank. A strong curve at the front and rear is visible in the photograph.'),
+ ('P','Starboard · P21','p21@337',ref('Finish-19e/MoD-LA5020.jpg','P21 · MoD • LA-5020',[1574,1526,455,410],True,source=log),
+    'LA-5020 · starboard in a bank','The rear edge and the marks are foreshortened. The outline is more useful than individual hole widths.'),
+ ('V','Starboard · V09','v09',ref('AviationWall/AW_00-39.jpg','V09 · Aviation Wall • 00:39',[1550,604,900,560],True,source=ROOT/'Tejas-Mk1-photo-guide.html'),
+    'V09 · fuselage level','A green cast and soft focus affect the edges. The two outward rows are easier to distinguish than their actual size.')]:
+    shot='detail'+k+('@337' if k!='V'else '')
+    marks,old_marks=spacing.pins(k)
+    f.panel('Closed in photos','match'+k,name,title,
+        'Use Landmarks to compare the lower aft corner and the light strip. The strip lies farther aft relative to that corner in both models. Also compare the closer central rows and two steps on 10.',
+        limit+' The lens and pose are estimates. Alignment was held fixed across the edits.',
+        shot=shot,photo=source,earlier='09',marks=marks,start='three')
+    item=f.items[-1]
+    item['earlier_marks']=old_marks
+    p=item['pairs']['day']
+    p.update(first='Visual 09',last='Visual 10',pose='Both closed  /  frame '+str(f.recipe(p['after']['url'])['frame']))
+    r=f.recipe(p['after']['url']);whole=f.pick(stem,'day','10')[1]
+    for key in ['frame','type','transform','light','sun','lamps','world','look','background']:
+        assert r[key]==whole[key],(k,key)
+    label,full,box,multiple=r['source_inset']
+    assert box==source['crop'] and abs(whole['span']*box[2]/full[2]-r['span'])<1.e-5
+    x,y,w,h=full;u,v,a,b=box
+    sx=(whole['shift'][0]*w+u+a*.5-x-w*.5)/a
+    sy=(whole['shift'][1]*w+y+h*.5-v-b*.5)/a
+    assert max(abs(p-q)for p,q in zip((sx,sy),r['shift']))<1.e-5
+
+spacing.write(f)
+f.finish('10 in static hand-chosen settings. The paired render recipes differ only in air_brakes, except for the three closed comparisons across versions. Hard and soft lighting are separate studies. Video fits hold out the brake. The photos remain in local reference folders.')

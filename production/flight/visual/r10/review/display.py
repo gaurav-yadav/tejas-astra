@@ -27,8 +27,9 @@ class Review(Atlas):
             x,y=self.recipe(m['earlier']),self.recipe(m['current'])
             keys=(set(x)&set(y))-{'samples','resolution'}
             diff={k:(x[k],y[k])for k in keys if x[k]!=y[k]}
-            if self.is_brakes:
-                assert list(diff)==['air_brakes'] and m['angles']==list(diff['air_brakes']),(m['id'],diff)
+            if 'angles'in m:
+                assert x.get('air_brakes',0)==m['angles'][0] and y['air_brakes']==m['angles'][1]
+                assert not (set(diff)-{'air_brakes'}),(m['id'],diff)
             else:
                 assert not diff and not y['air_brakes'],(m['id'],diff)
             m.update(compared=sorted(keys),missing_in_one_record=sorted(set(x)^set(y)))
@@ -76,7 +77,7 @@ class Review(Atlas):
             s=s.replace("if(marked&&pins)item.marks.forEach(([text],i)=>{","""if(marked&&pins)item.marks.forEach(([text],i)=>{
     if(item.detail&&detail&&![...holder.querySelectorAll('.pin')].some(p=>p.title===text))return;""")
         else:
-            s=s.replace('<nav><a href="overview.png">','<nav><a href="brakes/review.html#r21/day/reference">Air brakes</a><a href="overview.png">')
+            s=s.replace('<nav><a href="overview.png">','<nav><a href="brakes/review.html#r21/day/reference">Air brakes</a><a href="return/review.html#downR306/day/pair">Gear return</a><a href="overview.png">')
         s=s.replace("←   →  '+book.after+' · approximate","←   →  '+from.after.label+' · approximate")
         s=s.replace("img.onerror=()=>{by('alert').textContent='Missing comparison file '+source.url};","""img.onerror=()=>{
   if(!frame.isConnected)return;

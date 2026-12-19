@@ -2,6 +2,8 @@
 
 [Mac checklist](../../production/flight/MAC_TODO.md#air-brakes--additional-user-finding) · [09 baseline](../../production/evidence/mac-visual-r09/review.html#rearJoinR/day/after) · [Runway fit](../Finish-19f/README.md) · [Numbered guide](../../Tejas-Mk1-photo-guide.html)
 
+[10 · Starboard landing](../../production/evidence/mac-visual-r10/brakes/review.html#pass19/day/three) · [10 · Port clip](../../production/evidence/mac-visual-r10/brakes/review.html#dubai/day/reference) · [Closed comparisons](../../production/evidence/mac-visual-r10/brakes/review.html#matchM/day/three) · [Placement and camera limits](../../production/evidence/mac-visual-r10/review.md#air-brake-evidence)
+
 **Visual decision.** Keep a pair on the upper rear fuselage, one on each side of the tail fairing. The perforated plate is the air brake. The pale inset below it and the red pictogram behind it remain on the body. When the plate lifts, the apertures lift with it. The recess is dark with a few light reflections. The two front tab outlines help locate the leading edge. The footage does not establish exact axes, opening angle, timing, internal mechanism or dimensions. This is a visual brief for the single-seat Mk1.
 
 Only the notes and source links travel with the repository. The source images, unaltered frames and privately held media remain in the local reference folders. Markers and cropping are review aids.

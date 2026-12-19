@@ -107,6 +107,14 @@ These are **proposed visual review poses**, independent of the gear track. No re
 
 Keep the preview transform editable. Use stepped poses before smoothing, then clamp the endpoints to prevent overshoot. Until the motion is verified, the two static looks are acceptable for review while the intermediate clip remains a study.
 
+## Upper air brakes · Mac visual study
+
+The original exterior treated the upper breaks as static. The [19 December evidence](References/Airbrakes-19/README.md) shows a raised plate on LA-5021 and four pairs of dark openings on both flanks of other production Mk1s. The [landing short](https://www.youtube.com/shorts/7BURXIhxDmM) turns from a bright starboard face to an almost edge-on view. The [Dubai sequence](https://www.youtube.com/watch?v=4owkriuLwHg&t=389s) supports the port-side reading. The video serials are uncertain.
+
+The [separate Mac 10 study](production/evidence/mac-visual-r10/Tejas-Mk1-visual-r10.blend) has a matching opening in the body under each curved panel. Check the [closed and raised silhouettes](production/evidence/mac-visual-r10/brakes/review.html#pass19/day/three) and [rear quarter](production/evidence/mac-visual-r10/brakes/review.html#pass22/day/reference). The pale strip remains on the aircraft. The perforations move with the face. Keep the panel easy to miss when it sits flush.
+
+On a disposable copy, use the two named panel objects and [inspection settings](production/evidence/mac-visual-r10/brief.md#saved-selection). The stills use 0°, 24° and 50° as visual choices. The new objects have no timeline keys. The apparent attachment, inside finish and opening angle remain estimates. No new motion has been assigned to the accepted exterior.
+
 ## 5 · Animation handoff
 
 These eight names describe proposed motion groups for planning. The [saved timeline and sampled checks](production/evidence/P5-r04/gear-checks.json) document the actual study. Do not assume eight Blender actions with these names or any verified mapping to DCS. The [animation guide](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.cursor/skills/animation/SKILL.md) informs the stepped review and interpolation pass.

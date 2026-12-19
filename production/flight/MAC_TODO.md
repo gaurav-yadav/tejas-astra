@@ -2,7 +2,7 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
-**19 December 2026 · [09 passed its retest](../evidence/mac-visual-r09/review.md#independent-decision).** [Current Blender study](../evidence/mac-visual-r09/Tejas-Mk1-visual-r09.blend) · [57 comparisons](../evidence/mac-visual-r09/review.html#runR/day/three) · [Where the height sits](../evidence/mac-visual-r09/height.html) · [Review log](#review-log). The [air brakes](#air-brakes--additional-user-finding) are the next visual priority on a separate copy. Preserve the [03 front layout](../evidence/mac-visual-r03/review.html#pilot/day/after). Extra side switches await installed evidence. P5-r04 and the [r04 cockpit](#5-reconcile-the-panel-and-refine-the-interior) remain intact.
+**19 December 2026 · [10 is the current Mac study](../evidence/mac-visual-r10/Tejas-Mk1-visual-r10.blend).** [Whole aircraft](../evidence/mac-visual-r10/review.html#wholeR/day/after) · [Landing footage](../evidence/mac-visual-r10/brakes/review.html#pass19/day/three) · [Gear](../evidence/mac-visual-r10/return/review.html#downR306/day/pair) · [Findings](../evidence/mac-visual-r10/review.md) · [Review log](#review-log). Both upper air brakes are present. The approved [03 front layout](../evidence/mac-visual-r03/review.html#pilot/day/after), the [09 refinements](../evidence/mac-visual-r09/review.md) and original actions carry forward. Side switches await installed evidence. P5-r04 stays at the root.
 
 ## Two-hour checkpoints
 
@@ -118,7 +118,7 @@ The hour labels are cumulative targets. Tick a task when its result has been che
 
 - [x] Inspect the [AFP view of LA-5021](../evidence/mac-visual-r08/near/review.html#runR/day/reference) against the [closed surface](../evidence/mac-visual-r06/v06/aftR-day.png). The existing marks sit on the body. The photo shows them on a raised panel over a shadowed opening.
 - [x] Verify both closed sides, visible apertures, front tabs and recess in the [photo and landing records](../../References/Airbrakes-19/README.md). Treat the less visible side when open, the pose angle, depth and obscured internal detail as provisional.
-- [ ] Keep 09 intact. Start the additional artwork on a separate copy, preserving the existing actions, front-panel layout and clean opening pose. Compare both sides up close and at full-aircraft scale. Show the raised position as a static visual check.
+- [x] Keep 09 intact. Start the additional artwork on a separate copy, preserving the existing actions, front-panel layout and clean opening pose. Compare both sides up close and at full-aircraft scale. Show the raised position as a static visual check.
 
 ### 10 · 20 h · Deliver one reviewed candidate
 

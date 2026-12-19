@@ -1,0 +1,68 @@
+# Mac 10 · Complete aircraft and upper air brakes
+
+[Open the study](Tejas-Mk1-visual-r10.blend) · [Overview](overview.png) · [Whole aircraft](review.html#wholeR/day/after) · [Air brakes](brakes/review.html#pass19/day/three) · [Gear](return/review.html#downR306/day/pair) · [19 inspection areas](coverage.md) · [Checklist](../../flight/MAC_TODO.md#10--20-h--deliver-one-reviewed-candidate)
+
+**Candidate for review.** This is a direct copy of [09](../mac-visual-r09/review.md) with one local change on both upper rear shoulders. In 09 the dark slots and most of the perimeter were fixed marks. In 10 the perforated surfaces lift away from actual openings. The closed appearance still matters most at ordinary viewing distances. The [accepted P5-r04 file](../../../Tejas-Mk1.blend) stays separate.
+
+Start at [19.4 s](brakes/review.html#pass19/day/three), then move to [22.4 s](brakes/review.html#pass22/day/reference). Choose **Tail crop** to follow the edge and **Landmarks** for the comparison points. The [direct rear view](brakes/review.html#axis/day/pair) shows both sides together. In [M](brakes/review.html#matchM/day/three), [P21](brakes/review.html#matchP/day/three) and [V09](brakes/review.html#matchV/day/three), all model images show closed surfaces. Each caption identifies the pose or version.
+
+## Air brake evidence
+
+[Source register and local frames](../../../References/Airbrakes-19/README.md) · [Camera fits](brakes/registration.json) · [Corner offsets](brakes/offsets.json) · [Local spacing](brakes/spacing.json)
+
+**What the photographs establish.** Both [LA-5018](https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg) and [LA-5020](https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5020%29_of_SQ18_Flying_Bullets_during_Air_Force_Day_2021.jpg) show a curved panel with four pairs of openings and two short forward steps. The centres of the two middle rows are closer together. The [AFP photograph of LA-5021](https://www.scmp.com/week-asia/politics/article/3360123/why-india-turning-retired-jets-sustain-its-depleted-air-force) and [ANI footage](https://www.youtube.com/watch?v=DqMSZUET4NU&t=420s) show a raised face, an opening beneath it and a fixed pale strip below. [Dubai](https://www.youtube.com/watch?v=4owkriuLwHg&t=394s) gives a less distinct view of a raised port panel. The serial in that clip is unresolved.
+
+**What the user’s [landing short](https://www.youtube.com/shorts/7BURXIhxDmM) adds.** The bright starboard panel narrows as the camera sees farther into the opening. The dark wedge remains visible when the top becomes difficult to see. The five views below show the same pass. They are correlated. The registration holds the brake out of the fit. The camera changes around the parked model to approximate the photographed attitude. The nose, rim and difference between main wheel positions set the primary view. At 22.4 s a foreground bank hides the wheels, so two approximate wing corners replace their separation. Orthographic fits cannot reproduce all perspective, wheel loading or external equipment. The serial is unreadable.
+
+| View | Closed corner | Raised corner | Visual cue |
+| --- | ---: | ---: | --- |
+| [18.8 s](brakes/review.html#pass18/day/three) | −5, +21 | −1, −1 | A light tab against the fin |
+| [19.4 s](brakes/review.html#pass19/day/three) | −13, +20 | −4, −2 | Raised face with dark space below |
+| [20.0 s](brakes/review.html#pass20/day/three) | −16, +21 | −5, +1 | The face narrows |
+| [21.4 s](brakes/review.html#pass21/day/three) | −21, +29 | −6, +7 | Dark wedge, increasingly edge-on plate |
+| [22.4 s](brakes/review.html#pass22/day/three) | −23, +30 | −5, +7 | Almost entirely a view into shadow |
+| [R21 · LA-5021](brakes/review.html#r21/day/three) | −29, +152 | −5, +15 | Separately photographed starboard side |
+
+Values are **approximate image offsets** of the model’s upper rear corner from a point picked by eye, rounded to native pixels. Right and down are positive. The first five use a 1,080 × 1,920 source. The last uses a separate 960 × 648 crop at the photograph’s native scale. In R21 a second plausible registration shifts the raised result to −23, −18. The height error changes sign. This supports a raised silhouette but cannot establish the true angle. The dots follow the corresponding point on each pose, even when a dark edge is hard to locate.
+
+**Variant limit.** These are Mk1 art decisions based primarily on identified single-seat aircraft. The user’s clip and the port clip corroborate the visible change. A view masked by a wing cannot establish that a panel was removed. The [Ministry of Defence Mk1A announcement](https://www.pib.gov.in/pressreleaseiframepage.aspx?lang=2&prid=2018282&reg=48) also mentions air brakes. It does not establish matching panel boundaries on every variant.
+
+### Where the closed view still differs
+
+Use **Landmarks** on the three comparisons below. Follow the lower aft corner to the centre of the fixed light. The photos consistently put the light closer to that corner. This was already visible in 09. The new edge makes it easier to see.
+
+| Source | Lower edge, photo → 10 | Aft edge, photo → 10 | Strip centre, photo → 10 | Start of collar, photo → 10 |
+| --- | ---: | ---: | ---: | ---: |
+| [M · 507 × 394](brakes/review.html#matchM/day/three) | 143 → 147 | 180 → 155 | −0.02 → 0.28 | 0.57 → 0.83 |
+| [P21 · 455 × 410](brakes/review.html#matchP/day/three) | 148 → 141 | 111 → 93 | 0.11 → 0.40 | 0.67 → 0.86 |
+| [V09 · 883 × 463](brakes/review.html#matchV/day/three) | 133 → 135 | 73 → 62 | 0.10 → 0.39 | 0.79 → 0.88 |
+
+The two edge lengths are distances between approximate endpoints in **display pixels**. The last columns use the visible lower edge as one unit, with zero at its aft end and positive towards the nozzle. The local second axis follows the aft edge. The [wider V09](review.html#v09/day/three) includes both ends and the collar, which the detail crop cuts off. A second projection directly onto the lower edge and a three-pixel perturbation of the picked points both retain the direction of the strip discrepancy. The [point record](brakes/spacing.json) gives grids, methods and sensitivity. Decimal places aid reproduction only.
+
+The projected lower-edge lengths are close, while the model’s aft edge reads shorter in all three views. The apparent excess light spacing is about **0.3 projected lower edges**. The difference to the collar varies more. Perspective, local curvature, foreshortening, and the difficulty of picking the start of the metal all matter. Moving only the brake would risk the raised fit. Keep this discrepancy open. A near-side photograph of one identified airframe showing the complete lower edge, strip, collar and fairing with the panel both shut and raised would be the most useful follow-up.
+
+## What changed in Blender
+
+- **How it was made.** Reference selection, visual landmarks, silhouette judgement, light and provisional poses were chosen by eye. The coordinator performed all mesh, material and scene edits through Blender Python in background copies. No direct hand edits in Blender. See the [branch](../../flight/visual/r10/branch.py), [body patch](../../flight/visual/r10/skin_patch.py), [plates](../../flight/visual/r10/plate.py), [lining](../../flight/visual/r10/pocket.py) and [integration](../../flight/visual/r10/pass_art.py). Early trials showed a conflict near the two short steps and a faint duplicate printed border. Later trials adjusted the returns and reduced the old paint, height and sheen locally.
+- **Visible geometry.** The two patterned faces each have eight real holes, curved thickness and matching forward cut-ins. A darker backing, a thin return and a few light shapes give depth. The red symbol and horizontal strip remain fixed. The dark ring and diagonal accent are simplified from glints in shadow. Exact internal appearance, attachment and recess depth remain unknown. A faint remnant of the earlier outline is easiest to see in [starboard grazing light](brakes/review.html#plateR/rake/pair).
+- **Static poses.** The [saved file](Tejas-Mk1-visual-r10.blend) opens at frame 1 with both shut, the canopy closed, the seat empty and the tanks hidden. The [inspection instructions](brief.md#saved-selection) describe the two independent local X channels. The [port](brakes/review.html#startL/day/pair) and [starboard](brakes/review.html#startR/day/pair) samples use 0° and +24°. [Port](brakes/review.html#endL/day/pair) and [starboard](brakes/review.html#endR/day/pair) then compare +24° and +50°. These are three artist-selected poses. A native constraint keeps the diagonal attached. No new keys, actuation sequence, timing, flight behaviour or simulator integration.
+- **Preservation.** [Study](study.json) and [reopen](reopen.json) identify SHA-256 `7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852`. The file contains 621 objects, 36 packed images and all 25 inherited actions. The packed images, actions, eye and lighting match 09. Reopen found no external file dependencies. [Shell comparison](shell-check.json) found 30 replaced body faces, 1,688 unchanged faces and 6,854 shared corners with matching normals and UVs. The original open boundaries remain. [Plate checks](plate-check.json) sample 101 positions. The internal diagonal intersects the simplified lining at its attachment. No sampled plate-to-shell conflict was reported. [Fin checks](edge-check.json) sample the original moving edge separately. None of these tests establishes continuous clearance or visual fidelity.
+
+## Gear and cockpit
+
+The [26 matched daylight pairs](return/review.html#downR306/day/pair) show the inherited motion in opposite directions. See the [twin nose opening](return/review.html#frontWell289/day/pair), [port](return/review.html#wellL306/day/pair) and [starboard](return/review.html#wellR306/day/pair) wells. The tyres travel forward at the nose and aft at the mains as they rise. The narrow dark gap at 306 and 500 is still visible. The [sampled poses](checks.json) retain the two end contacts. The actual weight on the wheels, rear tyre size and standing attitude are unresolved.
+
+The approved [forward layout](review.html#pilot/day/after) remains visible with [side](review.html#leftEye/shade/after) and [vertical](review.html#lowerEye/shade/after) offsets. The head box blocks much of the rear view. The [seat](review.html#openSeat/day/after) remains empty. The [raised canopy](review.html#archR/day/after) still has a generous gap. Extra side switches await stronger installed evidence.
+
+[Level](review.html#level/day/after) · [Climb](review.html#climb/day/after) · [Descent](review.html#descent/day/after) · [Zero](review.html#zero/shade/after) · [Unavailable](review.html#lost/shade/after) · [Restored](review.html#restored/shade/after). Day and shade use the [same test artwork and labels](card-comparison.json) as the earlier cockpit check. Zero retains valid digits and a pointer. Lost data removes both. Restoration brings back a single right-hand pointer. Only the level artwork is saved in the study. The centre remains unavailable. These are visual tests. [Pixel differences](pixel-check.json) are small in the repeat comparisons and were inspected alongside the actual views.
+
+## How the comparisons were checked
+
+- [Whole aircraft](pictures.json) covers 139 views with 204 matched pairs across the available lights, plus the 12 test cards. The left-hand controls are 93 captures of 09 and 111 of 06, the model used for the 07 and 08 lighting and gear studies. The result in each case and all cards come from 10. The labels identify the actual files. The two comparisons showing the brake raised against an earlier model explicitly change its static pose.
+- [Air brakes](brakes/pictures.json) covers 36 views and 42 pairs. Three compare the closed 09 and 10 surfaces. The other 39 use two static settings of 10. [Gear return](return/pictures.json) covers 26 pairs of 10 in matched phases of the original timeline. The three viewers share some stills. Together they repeat all 128 image and light combinations from the 08 main viewer and all 83 from 09, including the closed starboard runway view in the brake viewer.
+- Camera and light controls agree where both versions recorded them. Seventeen of the 204 main pairs differ in pixel dimensions. Ten earlier records lack a separate lamp-colour field. Sampling and the amount of detail visible at full size vary. Use **Photo overlay** to compare contours under an approximate registration. Lens calibration and absolute scale remain unknown.
+- The [whole-aircraft](viewer-check.json), [brake](brakes/viewer-check.json), [tail crop](brakes/detail-check.json) and [gear](return/viewer-check.json) pages were tested offline at desktop and phone widths. The [missing-photo check](offline-check.json) also exercised all 30 photo entries without their local originals. Use the full Mac checkout for photographic comparisons. The repository includes original Blender renders and source links. The local photographs and video files stay off the branch.
+
+## Independent decision
+
+Copernicus checked the selected file digest, landing pairs, both closed and raised plates, the roof, rear axis, joins, slots and the first starboard intermediate. He passed the local visual change with minor reservations about the pronounced seam, a faint starboard trace and the regularity of the recess. The port intermediate arrived after his check. Bernoulli compared the three closed fits with the raised aircraft. He recommended keeping the shape and retaining the strip-spacing issue. The integrated review includes the later port intermediate.

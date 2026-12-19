@@ -129,7 +129,7 @@ The reviewer challenged the coordinator’s original reading of a 2017 film. Hel
 
 The coordinator should compare the outline behind the seat with [SP05](evidence/mac-visual-r01/checks.html#rear/singh), [LA-5018](evidence/mac-visual-r01/checks.html#rear/hal) and the [opposite side](evidence/mac-visual-r01/checks.html#rear/aw) before considering any closure change. Both material alternatives remain outside the saved copy. User selection is pending. The accepted P5-r04, registry and P6 status are unchanged.
 
-## 19 December 2026 · Mac visual reviews 02–06
+## 19 December 2026 · Mac visual reviews 02–10
 
 These are local artwork reviews on the separate cockpit branch. The coordinator integrated the changes in Blender Python. Bernoulli and Copernicus contributed bounded gear and skin work. Euclid checked the integrated versions independently. The [decision log](flight/MAC_TODO.md#review-log) gives the elapsed intervals and exact Blender files. P5-r04 stays accepted and P6 stays open.
 
