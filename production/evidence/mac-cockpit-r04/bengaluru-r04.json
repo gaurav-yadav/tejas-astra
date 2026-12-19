@@ -1,0 +1,71 @@
+{
+  "revision": "r04",
+  "sha256": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17",
+  "test_graphics": false,
+  "views": {
+    "bengaluru-side": {
+      "file": "bengaluru-side.png",
+      "sha256": "461ba10625c9524c5c10c1e354b7bc51cf2e1924d8e607aec968abcce8995b53",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          7.980183,
+          12.343978,
+          1.933802
+        ],
+        "yaw": -111.567125,
+        "pitch": 2.918733,
+        "roll": -1.587209,
+        "hfov": 15.557368,
+        "source_crop": [
+          342,
+          275,
+          400,
+          224
+        ],
+        "shift": [
+          -0.07455434,
+          -0.00703352
+        ]
+      },
+      "full_frame": [
+        1600,
+        896
+      ],
+      "samples": 16
+    },
+    "bengaluru-open": {
+      "file": "bengaluru-open.png",
+      "sha256": "d9c16453d73230389c9729a64796b94bf791918a1888507ae74b7c5eaeb89bd8",
+      "f": 73,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          7.224154,
+          1.55601,
+          2.078276
+        ],
+        "yaw": -157.103137,
+        "pitch": 7.995264,
+        "roll": 2.289372,
+        "hfov": 26.542034,
+        "source_crop": [
+          106,
+          255,
+          1024,
+          822
+        ],
+        "shift": [
+          -0.07629032,
+          0.0878839
+        ]
+      },
+      "full_frame": [
+        1536,
+        1233
+      ],
+      "samples": 16
+    }
+  }
+}

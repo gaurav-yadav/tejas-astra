@@ -1,0 +1,126 @@
+{
+  "revision": "r03",
+  "sha256": "e4e1a6b3b7f8664b90dab1cf8fe48a1a0f8766959c4ab0755efa536aaa7587f8",
+  "test_graphics": false,
+  "views": {
+    "intact": {
+      "file": "r03-intact.png",
+      "sha256": "d79b960d455d34069515c6d1b26d1d1f27e4b54b723ff9f7cea23748077b30b4",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.8776,
+          0.3709,
+          2.4254
+        ],
+        "yaw": -35.6616,
+        "pitch": -2.262,
+        "roll": 0.8571,
+        "hfov": 44.808,
+        "hidden_from_camera": []
+      },
+      "full_frame": [
+        1112,
+        1508
+      ],
+      "samples": 16
+    },
+    "oblique": {
+      "file": "r03-oblique.png",
+      "sha256": "aafe6c99958a813be34f15584ca87ccfdab0696ec758e42abe2d7cd0fe3c57d0",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.8776,
+          0.3709,
+          2.4254
+        ],
+        "yaw": -35.6616,
+        "pitch": -2.262,
+        "roll": 0.8571,
+        "hfov": 44.808,
+        "hidden_from_camera": [
+          "SM_TJ_Backrest",
+          "SM_TJ_Bolster_L",
+          "SM_TJ_Bolster_R",
+          "SM_TJ_CabinDrape_L",
+          "SM_TJ_CabinDrape_R",
+          "SM_TJ_CabinLapFold_L",
+          "SM_TJ_CabinLapFold_R",
+          "SM_TJ_CabinShoulder_L",
+          "SM_TJ_CabinShoulder_R",
+          "SM_TJ_Cushion",
+          "SM_TJ_In_PowerGrip",
+          "SM_TJ_Seat",
+          "SM_TJ_SeatFold_L",
+          "SM_TJ_SeatFold_R",
+          "SM_TJ_SeatRail_L",
+          "SM_TJ_SeatRail_R",
+          "SM_TJ_SeatSide_L",
+          "SM_TJ_SeatSide_R",
+          "SM_TJ_SeatTrim_L",
+          "SM_TJ_SeatTrim_R",
+          "SM_TJ_SeatWeb_L",
+          "SM_TJ_SeatWeb_R",
+          "SM_TJ_ShoulderPad_L",
+          "SM_TJ_ShoulderPad_R"
+        ]
+      },
+      "full_frame": [
+        1112,
+        1508
+      ],
+      "samples": 16
+    },
+    "plane": {
+      "file": "r03-plane.png",
+      "sha256": "cd21f3ea7ffb55b200f2a840ab1f1347bb4f23cff65ae03af0d61205af5f9446",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.804,
+          0.3076,
+          2.3533
+        ],
+        "yaw": -28.8087,
+        "pitch": 4.5695,
+        "roll": -4.2516,
+        "hfov": 46.3925,
+        "hidden_from_camera": [
+          "SM_TJ_Backrest",
+          "SM_TJ_Bolster_L",
+          "SM_TJ_Bolster_R",
+          "SM_TJ_CabinDrape_L",
+          "SM_TJ_CabinDrape_R",
+          "SM_TJ_CabinLapFold_L",
+          "SM_TJ_CabinLapFold_R",
+          "SM_TJ_CabinShoulder_L",
+          "SM_TJ_CabinShoulder_R",
+          "SM_TJ_Cushion",
+          "SM_TJ_In_PowerGrip",
+          "SM_TJ_Seat",
+          "SM_TJ_SeatFold_L",
+          "SM_TJ_SeatFold_R",
+          "SM_TJ_SeatRail_L",
+          "SM_TJ_SeatRail_R",
+          "SM_TJ_SeatSide_L",
+          "SM_TJ_SeatSide_R",
+          "SM_TJ_SeatTrim_L",
+          "SM_TJ_SeatTrim_R",
+          "SM_TJ_SeatWeb_L",
+          "SM_TJ_SeatWeb_R",
+          "SM_TJ_ShoulderPad_L",
+          "SM_TJ_ShoulderPad_R"
+        ]
+      },
+      "full_frame": [
+        1112,
+        1508
+      ],
+      "samples": 16
+    }
+  }
+}

@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src 'self' file:;connect-src 'none';base-uri 'none'">
+<title>Tejas Mk1 · Cockpit study r04</title>
+<style>
+:root{color-scheme:dark;--ink:#edf3f3;--aqua:#a1e5d5;--light:#b3c5cf;--line:#32434f;--bg:#10181f;--muted:#8198a6;--amber:#f2bf81}
+*{box-sizing:border-box}body{margin:0;font:15px/1.48 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:1720px;margin:auto;padding:22px clamp(14px,3vw,50px) 34px}a{color:var(--aqua);text-underline-offset:4px}h1,h2,p,figure{margin:0}h1{letter-spacing:-.045em;font-size:clamp(28px,3vw,44px);line-height:1.15;margin:7px 0}h2{letter-spacing:-.02em;font-size:22px;line-height:1.25}
+header,.flex,.nav,.toolbar,.filebar,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.flex,.nav{justify-content:start}.kicker,.micro,.count,.tag{font:600 12px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.075em;text-transform:uppercase;color:var(--aqua)}.kicker{display:flex;gap:12px;align-items:center}.kicker:before{display:inline-block;content:"";width:26px;height:2px;background:var(--aqua)}.tag{color:var(--amber)}.micro{color:var(--muted);letter-spacing:.045em}.desc,footer,.filebar{color:var(--light);font-size:14px}
+button,a.primary,a.open{appearance:none;cursor:pointer;background:#1c2a34;display:inline-flex;align-items:center;justify-content:center;border-radius:5px;padding:.54em .86em;color:#e7eff2;border:1px solid #334652;font:inherit;white-space:nowrap;text-decoration:none;line-height:1.4}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f6bf7c;outline-offset:3px}a.primary,button[aria-pressed=true]{background:var(--aqua);color:#0c2124;border-color:var(--aqua)}button:hover,a.open:hover,a.primary:hover{border-color:white}
+.nav{gap:22px;border-bottom:1px solid var(--line);margin:10px 0 18px}
+.nav button{font-weight:550;color:#aebfca;border:none;border-radius:0;background:none;padding:11px 0;border-bottom:3px solid transparent}
+.nav button[aria-pressed=true]{color:var(--aqua);border-bottom-color:var(--aqua)}.nav button:hover{color:#fff}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(263px,21%);gap:clamp(18px,2.1vw,38px)}
+figure{min-width:0}.viewer{overflow:hidden;position:relative;border-radius:6px;background:#0a1116;isolation:isolate}.viewer img{width:100%;display:block}.layer{position:absolute;inset:0;overflow:hidden;pointer-events:none}.rule{position:absolute;cursor:ew-resize;height:100%;top:0;left:50%;width:2px;background:#f5ffff;box-shadow:0 0 3px #14252e;transform:translateX(-50%);pointer-events:none}.rule:after{content:"↔";display:grid;place-items:center;width:38px;height:38px;border:2px solid white;border-radius:50%;background:#11232dd9;color:white;position:absolute;top:48%;left:50%;font-size:22px;transform:translate(-50%,-50%)}input#reveal{margin:0;appearance:none;background:transparent;position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}input#reveal::-webkit-slider-thumb{appearance:none;width:2px;height:54px}.viewer:has(input:focus-visible){outline:3px solid var(--amber)}.marker{position:absolute;top:12px;background:#0d1720dd;padding:4px 10px;border-radius:3px;color:white;font:600 12px/1.5 ui-monospace,monospace;pointer-events:none}
+[hidden]{display:none!important}.toolbar{padding:12px 0;gap:12px;font-size:14px}.toolbar .flex{gap:6px}.toolbar button{font-size:13px}.toolbar #full{margin-left:auto}
+#deck{display:flex;flex-wrap:wrap;gap:6px;margin:15px 0 19px}#deck button{font-size:14px;flex:1;padding:.59em .64em}aside .head{display:flex;justify-content:space-between;align-items:center;padding:0 0 10px;border-bottom:1px solid var(--line)}aside .head button{font-size:16px;min-height:32px;min-width:34px;padding:2px 7px}.count{letter-spacing:.02em}#summary{margin:10px 0 12px;font-size:15px;color:#c9d6de}#meta{padding-top:14px;margin-top:14px;border-top:1px solid var(--line)}#lens{margin:7px 0;color:var(--light);font-variant-numeric:tabular-nums}#reading{margin:14px 0 0;color:var(--aqua);font:600 15px/1.4 ui-monospace,monospace}#reading.amber{color:var(--amber)}.filebar{border-top:1px solid var(--line);padding-top:16px;margin-top:14px}.filebar .flex{gap:18px}footer{align-items:start;gap:18px;margin:20px 0 0}footer p{max-width:84ch}kbd{font:13px/1 ui-monospace,monospace;border:1px solid #50626c;padding:1px 5px;border-radius:4px}#error{color:var(--amber);padding:18px}#hint{max-width:92ch}
+@media(max-width:1000px){article{grid-template-columns:1fr;gap:5px}.nav{gap:18px}#deck{margin:10px 0}aside .head{padding:8px 0}#meta{padding-top:10px;margin-top:10px}.filebar .flex{gap:12px}.tag{font-size:11px}}
+@media(max-width:610px){main{padding:16px 13px}header .flex{font-size:14px}.nav{gap:10px;margin:10px 0 12px}.nav button{font-size:13px;padding:7px 0}.toolbar{font-size:13px}.toolbar button{padding:.45em .65em}.marker{font-size:10px;top:6px}.kicker{font-size:11px}.filebar .flex{gap:12px}#deck button{padding:.5em .68em}h2{font-size:19px}}
+:root{--aqua:#9ef3df;--bg:#0e171f;--line:#344552}
+main{max-width:1680px;padding:21px clamp(15px,2.8vw,42px) 30px}
+header .flex{gap:8px}.kicker{font-family:inherit;letter-spacing:.13em;font-size:11px}
+h1{font-size:clamp(28px,2.9vw,42px);font-weight:660}
+.nav{margin:12px 0 18px;gap:10px 24px}.nav button{font-weight:600}
+article{grid-template-columns:minmax(0,1fr) clamp(260px,21vw,320px);gap:clamp(18px,2vw,36px)}
+.viewer{border:1px solid var(--line);border-radius:9px;background:#080e13;min-height:120px}
+#image,#prior{display:block;object-fit:contain;width:100%;height:100%}
+.frame{position:relative;width:100%;aspect-ratio:var(--aspect,16 / 9);max-height:76vh;margin:auto;overflow:hidden}
+#image{position:absolute;inset:0}
+.viewer #prior{position:absolute;inset:0}
+#match{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}
+#match>div{background:#081018;min-width:0}
+#match .side{height:clamp(240px,34vw,520px);position:relative}
+#match svg{width:100%;height:100%;display:block;position:absolute;inset:0}
+#match .legend{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;padding:9px 13px;font-size:13px;min-height:49px;color:var(--light);background:#15232d}
+#match .legend strong{color:var(--ink);font-weight:600}
+#match .legend a{font-size:12px}
+#match .fail{position:absolute;max-width:32ch;top:45%;left:10%;color:var(--amber)}
+#deck button{font-size:13px;background:#14202a;border:1px solid var(--line);border-radius:5px}
+#deck button[aria-pressed=true]{color:var(--aqua);background:#18332f;border-color:#7fcabc}
+#deck button:hover{border-color:var(--aqua)}#deck{margin:14px 0 22px}
+h2{font-weight:630}.toolbar #full{color:var(--aqua)}
+#hint{font-size:14px;max-width:88ch;line-height:1.52}
+#reading{font-size:14px;letter-spacing:.02em}
+#limits{color:#efc78f;line-height:1.46;font-size:14px}
+#sourceLink,#follow{display:block;margin:8px 0;font-size:14px}
+#stamp{font:650 11px/1.42 system-ui,sans-serif;letter-spacing:.075em}
+#reveal{touch-action:pan-y}
+#back,#next{font-size:19px}
+@media (max-width:1020px){article{grid-template-columns:1fr;gap:8px}#deck{margin:12px 0}#meta{margin-top:8px}#summary,#hint{max-width:72ch}.frame{max-height:72vh}}
+@media (max-width:730px){#match{grid-template-columns:1fr}.nav{gap:3px 16px}.nav button{padding:8px 0;font-size:14px}.toolbar,.toolbar .flex{gap:6px}.toolbar button{font-size:13px}.toolbar a{font-size:13px}#match .side{height:clamp(216px,63vw,400px)}#deck button{padding:7px 8px}#deck{gap:5px}.filebar .flex{gap:9px 15px}.kicker{font-size:10px}.frame{max-height:68vh}}
+@media(max-width:410px){.toolbar button{padding:7px 8px}header .flex{font-size:13px}.toolbar #full{margin-left:0}.nav button{font-size:13px}}
+#eyes{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:0 0 13px}
+#eyes button{font-size:13px;padding:5px 10px}
+#eyes .micro{font-size:12px;color:var(--light);margin-right:4px}
+#eyes a{font-size:13px;margin-left:5px}
+@media(max-width:600px){#eyes button{padding:5px 7px}#eyes .micro{width:100%}#eyes a{margin-left:0}}
+</style></head>
+<body><main>
+<header>
+<div><div class="kicker">Tejas Mk1 &nbsp; / &nbsp; Cockpit study &nbsp; / &nbsp; r04</div><h1>One model, two reference views</h1></div>
+<div class="flex"><a href="../../flight/cockpit/footage.html#variants" class="open">09 &nbsp; Chosen panel</a><a href="../../flight/cockpit/footage.html#depth" class="open">10 &nbsp; Panel depth</a><a class="primary" href="Tejas-Mk1-cockpit-r04.blend" download>Blender study ↓</a></div>
+</header>
+<nav id="nav" class="nav" aria-label="Review sections"></nav>
+<article><figure>
+<div class="viewer">
+<div class="frame" id="frame">
+<img id="image" alt="">
+<div id="layer" class="layer" hidden><img id="prior" alt=""></div>
+<div id="split" hidden>
+<div id="rule" class="rule"></div><span class="marker" style="left:12px">r03</span><span class="marker" style="right:12px">r04</span>
+<input type="range" min="0" max="100" value="50" id="reveal" aria-label="Drag to reveal r03 on the left and r04 on the right">
+</div></div>
+<div id="match" hidden>
+<div><div class="legend"><strong id="phTitle"></strong><a id="phFull" target="_blank" rel="noopener">Full source ↗</a></div><div id="photo" class="side"></div></div>
+<div><div class="legend"><strong id="artTitle"></strong><a id="artFull" target="_blank" rel="noopener">Full render ↗</a></div><div id="art" class="side"></div></div>
+</div>
+<p id="error" hidden>Image unavailable locally. Keep the two study folders together and see the source log for any missing photos.</p></div>
+<div class="toolbar"><div id="compare" class="flex" role="group" aria-label="Compare the studies or a reference">
+<button data-view="after">r04</button><button data-view="mix">Split</button><button data-view="before">r03</button><button id="photoButton" data-view="photo">Photo + r04</button>
+</div><a id="full" href="#" target="_blank" rel="noopener">Open full size ↗</a></div>
+<div id="eyes" role="group" aria-label="Try r04 eye positions" hidden>
+<span class="micro">r04 eye</span>
+<button data-eye="base">Centred</button><button data-eye="left">Left</button><button data-eye="right">Right</button><button data-eye="higher">Higher</button><button data-eye="lower">Lower</button>
+<a href="offsets/screen-check.json">Check record</a></div>
+<figcaption class="desc" id="hint"></figcaption></figure>
+<aside>
+<div class="head"><span class="count" id="count"></span><div class="flex"><button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></div></div>
+<div id="deck" aria-label="Views in this section"></div>
+<div aria-live="polite"><h2 id="title"></h2><div id="reading"></div><p id="summary"></p><p id="limits"></p></div>
+<div id="meta"><div class="tag" id="stamp"></div><p id="lens"></p><a id="sourceLink"></a><a id="follow"></a></div>
+</aside></article>
+<div class="filebar">
+<div class="flex"><a href="review.md">Review notes</a><a href="../../flight/cockpit/RESEARCH.md">Design decisions</a><a href="../../../References/Cockpit-19/README.md">Source log</a><a href="../../flight/cockpit/displays/index.html">Try test displays</a><a href="../mac-cockpit-r03/review.html">r03 history</a></div>
+<div class="flex"><a href="study.json">Build record</a><a href="reopen.json">Reopen checks</a><a href="captures.json">Render record</a></div>
+</div>
+<footer><p>Single-seat IAF Mk1 study. The selected layout follows the right side seen in flight at LIMA 2019. The left strip, console tops, seat details and exact depth remain provisional. The lower display has no assigned page. All readings are synthetic. No live systems or simulator tests.</p><span><kbd>←</kbd> <kbd>→</kbd> &nbsp; Change view</span></footer>
+<noscript>Enable JavaScript for the comparisons, or open <a href="layout.png">the panel</a> and <a href="mount.png">its angled view</a> directly.</noscript>
+</main><script>
+const $=id=>document.getElementById(id)
+const img=$('image'),old=$('prior')
+const guide='../../flight/cockpit/footage.html',log='../../../References/Cockpit-19/'
+const seatLens='92° horizontal · 17° down · seated estimate'
+const quiet='Synthetic pages hidden for inspection. The saved file still opens with labelled test data.'
+const fixtures=[
+ ['Level','',245,0,'Both readings are clear. The grip overlaps the bottom edge of the unassigned lower display. Look through the pane above the lip to the runway.'],
+ ['Climb','-climb',286,1500,'The right needle rises above centre. Check the plus sign as well as the angle.'],
+ ['Descent','-descent',312,-1000,'The needle falls below centre. Check the negative sign and the spacing around the digits.'],
+ ['Zero','-zero',0,0,'Both zeros are valid. Units and the centred needle remain visible.'],
+ ['Data loss','-lost',null,null,'Amber unavailable messages replace both readings. The needle disappears.'],
+ ['Restored','-restored',268,500,'Both readings and one needle return with new values.']
+]
+function states(shade){
+ return fixtures.map(([label,end,kt,vs,desc])=>[label,'forward'+end+(shade?'-shade':''),label+(shade?' in shade':' in daylight'),desc,'The scene stays parked. These are display fixtures.',seatLens,!end?'hud':null,
+ kt===null?'DATA LOST':kt+' KT  /  '+(vs>0?'+':'')+String(vs).replace('-','−')+' FT/MIN'])
+}
+// Label, file stem, headline, what to look at, limitation, lens, guide link, optional fixture.
+const sections=[
+ ['Panel',[
+ ['09 · Front','layout','Vertical outboard windows','Trace the outer strip, square main bezel and separate upper face on the pilot’s right. Repeat on the left, then follow the lower centre display behind the grip.','The HAL example is an exhibit. Only the right side is clear in the flying aircraft.','94° horizontal · near-frontal inspection','variants'],
+ ['10 · Depth','mount','The gap above the keys','Follow the same vertical strip, then the lower step and the junction of the HUD with the keypad. The broad shelf in r03 has gone.','The right bezel is closer to the photo than the central housing or bow. Helmet, lens and true eye point are unknown.','Over shoulder · 97.62° estimate · cropped','depth'],
+ ['From left','depth','One stepped centre assembly','A rounded lip covers the first key row. The keypad stands proud of the lower display. The outer windows stay vertical on the same model.','The camera here is wider and higher than the oblique photograph. Use Low angle to compare the side of the housing more closely.','84° horizontal · from pilot’s left','depth/close'],
+ ['Second fit','mount2','A second plausible camera','A slightly different offset brings the keypad nearer the film’s horizontal position. The shelf remains short in both r04 views.','This is a sensitivity check against the same film frame. It adds no independent evidence.','Over shoulder · 94° estimate · same crop','hud'],
+ ['Low angle','oblique','Does the housing reach far enough?','Look at the visible side of the keypad box and the lower screen behind the grip. The box appears shallower in the model.','Cutaway. Seat parts and throttle hidden from the camera. The photograph has no verified exposure date.','44.81° horizontal · low left · mixed landmarks','depth'],
+ ['High left','front-left','A second oblique photograph','The high-left photo shows the side of the dark housing and the lower face behind the grip. This angle also suggests more depth than the model.','Foreground cutaway. The article is dated 2017. The aircraft and exposure date remain unknown.','31.81° horizontal · older exhibit or rig','depth'],
+ ['Bezel fit','plane','Aligning the bezels first','This second fit uses the main and lower bezels, upper face and outer strip. The keypad was excluded from camera selection. Its left edge sits farther left in the render.','Cutaway. More of the near console is visible. No single projection aligns all the features.','46.39° horizontal · low left · bezel landmarks','depth'],
+ ['Intact','intact','What the seat hides','The same angle as Low angle, with the foreground restored. The bolster and left throttle obscure the lower half of the panel.','An inspection camera beside the seat cannot stand in for the player’s eye.','44.81° horizontal · low left · intact','depth']
+ ]],
+ ['Seated view',[
+ ['Unlit','unlit','Compare the bare faces','The same eye and gaze without the synthetic artwork. Compare the housing, clear pane, two side strips and grip.','The change in screen material is confined to this still.',seatLens,'variants'],
+ ['Level gaze','level-eye','Eye on the horizon','The centreline passes through the clear area. The lower displays leave the frame as the gaze comes up.','Use Forward for a combined view of the gauges and horizon.','92° horizontal · level gaze','hud'],
+ ['Panel','panel','The face below the glass','Three narrow key columns sit to the left of the small unlit window. The sides of the large bezels have darker circular buttons.','Key marks and colours are visual suggestions. Only the large test faces carry readings.','63° horizontal · 30° down','keys'],
+ ['Left','left','Left sill and rim','Look at the edge trim and the transition into the canopy. The shoulder fitting sits just above the rim in this projection.','The sidewall is a visual approximation.','92° horizontal · 99° left','side'],
+ ['Right','right','Right sill and rim','Check the closed glass and the inner rail along the lower edge.','Reflections vary with the angle to the glass.','92° horizontal · 99° right','side'],
+ ['Open','forward-open','Canopy raised','The moving enclosure carries the dark inner fittings. The front windscreen and the HUD stay in place.','This uses the original parked open pose.','92° horizontal · original frame 73','hud']
+ ]],
+ ['HUD and controls',[
+ ['Left brace','trim','Open plate from the left','Check the diagonal ribs, top bridge, bracket feet and the separation between the pane and the bow.','A catalogue product and a flying installation expose different details. Hole sizes and slopes are estimates.','59° horizontal · left inspection','unit'],
+ ['Right brace','trimR','Open plate from the right','The reverse view helps separate near and far edges. The braces become visually heavier when the openings overlap.','The exterior probe is a separate form beyond the windscreen.','59° horizontal · right inspection','side'],
+ ['Grip','grip','A broad asymmetric grip','The cap overhangs the neck. A raised ridge and uneven bosses break the top profile above a folded boot.','The close-up does not establish the stem or the exact grip identity on its own.','50° horizontal · low left','grip'],
+ ['Lap','lap','Grip, cushion and leg recesses','Inspect the shape of the grip below the centre display and the two loose lap straps on the cushion.','Both the vacant harness and the hidden boot folds are inferred.','92° horizontal · 55° down','grip'],
+ ['Left bank','console-L','Pale border and throttle','Look for a stepped light return, an inset bank and the existing left-hand grip.','The full throttle shape, hidden switches and legends are unresolved.','92° horizontal · left and down','depth'],
+ ['Right bank','console-R','Dark return on the right','The short front ledge and the switches behind it differ from the left bank.','Only the forward ends of the banks have useful photographic coverage.','92° horizontal · right and down','depth']
+ ]],
+ ['Seat',[
+ ['Headrest','seat','Pad, casing and upper link','Follow the separate cushion edge, rear profile, uprights and short bar. The shoulder fittings lie on the webbing.','The reference is occupied. The type and the visible shape have different levels of support.','72° horizontal · looking aft','seat'],
+ ['Harness','webbing','Webbing over the shoulders','The two loose straps turn over the shoulder and follow the back pad. Bright sliders and dark adjusters break the fabric.','Vacant drape, fittings and colour are estimates.','81° horizontal · left reverse angle','seat'],
+ ['Turn left','turn-L','Left shoulder','Inspect the near rail, upper seat and deck from the same seated eye as Forward.','The camera stays fixed for this comparison.','92° horizontal · 144° left','seat'],
+ ['Turn right','turn-R','Right shoulder','Compare the opposite shoulder, rim and deck. Check the near edge where it meets the seat.','Head movement is outside this review.','92° horizontal · 144° right','seat'],
+ ['From left','seatL','Raised shell from the left','Check the exposed side casing and the separation from the aft deck.','The dark supports can overlap in this projection.','Side inspection · frame 73','seat'],
+ ['From right','seatR','Raised shell from the right','Look past reflections on the near canopy to the inclined pad.','The raised shell lies between this camera and the seat.','Side inspection · frame 73','seat']
+ ]],
+ ['Airframe',[
+ ['Taxi right','taxi','Single-seat silhouette','Follow the short upper bar, inclined pad and open HUD braces through the canopy. Use Photo + r04 for the 2024 taxi shot.','The bar rises to the right in the photo. It stays level in the model. The pilot is omitted and the film does not identify the serial.','Orthographic approximation · 2024 side angle','seat'],
+ ['Taxi left','taxiL','Opposite-side check','The same inspection angle from the opposite side. The open truss remains visible below the bow.','This is a symmetry check. Only the right-hand camera was fitted to the taxi shot.','Orthographic · opposite side','side'],
+ ['2021 · Left','bengaluru-side','Seat height from the left','Compare the gap above the head pad and the slope of the front bow. The uprights come closer to the roof in the model. Check Split for the change from r03.','The side photo reads LA-5012. The light, occupant, markings and exterior probe differ. The glass, frame and seat do not all align in one camera.','2021 · estimated perspective · frame 1','installed'],
+ ['2021 · Open','bengaluru-open','The open rim sits high','Start with the fixed windscreen. The raised canopy in both Blender studies is higher and less far to the side than in the photograph. Look for two dark pieces on its inner edge.','Existing open pose. The photograph does not establish the stop, exact hinge or lens. The outer profile and motion are unchanged.','2021 · estimated perspective · frame 73','installed'],
+ ['17 · Open','guide17','Check the opposite angle','LA-5022 shows a smaller gap between the tops of the fixed windscreen and raised rim. The same difference appears in the 2021 comparison. Toggle Split to check the inherited outline.','The foreground hides much of the opening. The fit uses the bow and exterior landmarks. There is no view of the panel face here.','2024 · guide 17 · estimated perspective · frame 73','guide17'],
+ ...['L','R'].flatMap(side=>[['','closed',1],['-mid','part open',49],['-open','open',73]].map(([end,pose,f])=>[
+   (side==='L'?'Left':'Right')+' '+(f===49?'mid':pose),'ext-'+side+end,(side==='L'?'Left':'Right')+' · '+pose,
+   f===1?'Check the upper frame and headrest through the closed enclosure. Compare the outer seal and paint with r03.':f===49?'Check the moving shell against the seat and rails. The original front windscreen stays fixed.':'Compare the raised enclosure, near rim, deck and headrest. The moving shell opens to aircraft right.',
+   'The same inherited pose is shown for both studies.','Studio · frame '+f,'side'])),
+ ['High','high-open','Looking into the tub','Inspect the spacing between the banks, seat shoulders, lap folds and left and right sills.','This is the model’s existing open pose.','High oblique · frame 73','seat'],
+ ['Deck','deck-open','Panel from above','The sidewalls of the housing, top rails and stepped front banks can be checked together.','The rear cockpit and full console layout are estimates.','Over the deck · frame 73','depth'],
+ ['Quarter','quarter','At exterior scale','Look for changes to the outline or unwanted details above the canopy. The optional tanks remain off.','The accepted exterior file remains separate and unchanged.','Parked studio · frame 1']
+ ]],
+ ['Daylight', states(false)],
+ ['Shade', states(true)]
+]
+const extra=new Set('front-left layout depth mount mount2 intact oblique plane unlit trim trimR grip seat webbing taxi taxiL seatL seatR bengaluru-side bengaluru-open guide17'.split(' '))
+const A3=['A3 · IAF, 03:36','LIMA-03m36s.jpg',1920,1080,[440,386,920,694]]
+const lowPhoto=['Oblique · date unknown','../Cockpit-18/panel-oblique.jpg',834,1131,[0,0,834,1131]]
+// Compare a photograph beside a render. A wipe is reserved for two model revisions.
+const photos={
+ layout:['E1 · HAL exhibit, 2019','HAL-2019-00m15s.jpg',1920,1080,[593,163,617,423],[832,468,115,4,602,464]],
+ depth:['Oblique · date unknown','../Cockpit-18/panel-oblique.jpg',834,1131,[107,164,710,760],[832,468,137,21,508,447]],
+ 'front-left':['H1 · Installation unknown','airshow-panel.jpg',660,593,[0,0,660,593],[660,593,0,0,660,593]],
+ mount:A3,mount2:A3,oblique:lowPhoto,plane:lowPhoto,intact:lowPhoto,
+ unlit:['A2 · IAF, 03:07.5','LIMA-03m07s5.jpg',1920,1080,[608,540,708,540],[832,468,317,145,350,323]],
+ panel:['D3 · DELOPT','DELOPT-panel.jpg',460,355,[57,27,342,289],[832,468,278,70,276,226]],
+ trim:['D1 · CSIO, stored orientation','CSIO-AF.jpg',430,562,[38,8,392,331],[832,468,79,5,640,451]],
+ grip:['B2 · IAF, 00:54.8','IAF-00m54s8.jpg',736,414,[131,54,432,283],[832,468,224,29,469,344]],
+ seat:['B1 · IAF, 00:32.8','IAF-00m32s8.jpg',736,414,[42,52,488,307],[832,468,62,25,613,409]],
+ webbing:['B1 · IAF, occupied','IAF-00m32s8.jpg',736,414,[94,74,405,282]],
+ taxi:['F1 · Jodhpur, 00:06.9','TS-2024-00m06s9.jpg',1152,648,[50,84,575,322]],
+ taxiL:['B3 · IAF, 01:21','IAF-01m21s.jpg',736,414,[55,98,313,255],[1150,644,203,138,377,307]],
+ 'bengaluru-side':['I1 · Bengaluru, 2021','Bengaluru-2021-left.jpg',1280,853,[342,275,400,224],[400,224,0,0,400,224]],
+ 'bengaluru-open':['I2 · Bengaluru, 2021','Bengaluru-2021-open.jpg',1684,2048,[106,255,1024,822],[1024,822,0,0,1024,822]],
+ guide17:['17 · LA-5022, 2024','../IAF_2024_LA5022_open.jpg',1280,850,[480,160,464,324],[464,324,0,0,464,324]]
+}
+const seen=new Set()
+const idFor=(group,index)=>sections[group][1][index][1]
+let group=0,index=0,mode='after'
+function button(label,fn){
+ const b=document.createElement('button')
+ b.textContent=label;b.onclick=fn
+ return b
+}
+function active(id,n){[...$(id).children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n))}
+function wipe(){
+ const x=$('reveal').value+'%'
+ $('layer').style.clipPath='inset(0 calc(100% - '+x+') 0 0)'
+ $('rule').style.left=x
+}
+function crop(id,url,caption,w,h,x,y,cw,ch){
+ const space='http://www.w3.org/2000/svg'
+ const root=document.createElementNS(space,'svg')
+ root.setAttribute('viewBox',[x,y,cw,ch].join(' '))
+ root.setAttribute('aria-label',caption);root.setAttribute('role','img')
+ const image=document.createElementNS(space,'image')
+ image.setAttribute('width',w);image.setAttribute('height',h)
+ const clip=document.createElementNS(space,'clipPath')
+ clip.id='clip-'+id
+ const rect=document.createElementNS(space,'rect')
+ for(const [k,val] of Object.entries({x,y,width:cw,height:ch}))rect.setAttribute(k,val)
+ clip.append(rect);image.setAttribute('clip-path','url(#'+clip.id+')')
+ image.addEventListener('load',()=>root.dataset.loaded='yes')
+ image.addEventListener('error',()=>{
+   if(!root.isConnected)return
+   let p=document.createElement('p');p.className='fail'
+   p.textContent='Local file unavailable. See the source log for the reference.'
+   $(id).replaceChildren(p)
+ })
+ image.setAttribute('href',url)
+ root.append(clip,image);$(id).replaceChildren(root)
+}
+function comparePhoto(key,title){
+ const [name,path,w,h,rect,box]=photos[key]
+ const url=log+path,render=key+'.png'
+ $('phTitle').textContent=name;$('phFull').href=url
+ $('artTitle').textContent='r04 · '+title;$('artFull').href=render
+ crop('photo',url,name,w,h,...rect)
+ const [cw,ch]=key.startsWith('mount')?[920,694]:['intact','oblique','plane'].includes(key)?[834,1131]:key==='taxi'?[575,322]:[832,468]
+ crop('art',render,'r04 · '+title,...(box||[cw,ch,0,0,cw,ch]))
+}
+function locate(id){
+ for(let g=0;g<sections.length;g++){
+   const i=sections[g][1].findIndex(r=>r[1]===id)
+   if(i>=0)return [g,i]
+ }
+ return [0,0]
+}
+const offsets={
+ left:'The projection of the exterior probe moves into the right side of the HUD opening. Both primary readings remain clear.',
+ right:'The probe falls outside the opening. The centre grip now covers the lower-left corner of the centre face.',
+ higher:'The grip clears the visible centre face. Its lower bezel now lies almost on the frame edge.',
+ lower:'The grip rises almost to the bottom label on the centre face. The two side readings remain visible.'
+}
+function shiftEye(which){
+ if(idFor(group,index)!=='forward')return
+ show('after')
+ if(which==='base'||!Object.hasOwn(offsets,which))return
+ const file='offsets/'+which+'.png'
+ img.src=file
+ img.alt='r04 with eye shifted '+which
+ $('full').href=file
+ $('stamp').textContent='r04 only · test data · same gaze'
+ $('lens').textContent='92° horizontal · 17° down · 1440 × 810'
+ $('title').textContent='Eye shifted '+which
+ $('summary').textContent=offsets[which]
+ $('limits').textContent='Illustrative camera positions. No claim about real eye height, pilot fit or the DCS field of view.'
+ $('hint').textContent='The camera moves within r04. Selecting a revision or Split returns to the original centred eye.'
+ for(const b of $('eyes').querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.eye===which)
+ history.replaceState(null,'','#forward/'+which)
+}
+for(const b of $('eyes').querySelectorAll('button'))b.onclick=()=>shiftEye(b.dataset.eye)
+function show(which){
+ const [key,file,title,desc,limit,lens,source,reading]=sections[group][1][index]
+ mode=which==='photo'&&!photos[file]?'after':which
+ const cut=['plane','oblique','front-left'].includes(file),both=mode==='mix',pic=mode==='photo'
+ const after=file+'.png',parent=(extra.has(file)?'r03-':'../mac-cockpit-r03/')+after
+ const shown=mode==='before'?parent:after
+ $('eyes').hidden=!(file==='forward'&&mode==='after')
+ for(const b of $('eyes').querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.eye==='base')
+ $('error').hidden=true;$('frame').hidden=pic;$('match').hidden=!pic
+ $('split').hidden=$('layer').hidden=!both
+ $('photoButton').hidden=!photos[file]
+ for(const b of $('compare').children)b.setAttribute('aria-pressed',b.dataset.view===mode)
+ if(pic)comparePhoto(file,key)
+ if(!pic){
+  img.alt=(mode==='before'?'r03':'r04')+' · '+title
+  if(img.getAttribute('src')!==shown)img.src=shown
+  old.alt='r03 · '+title
+  if(both){if(old.getAttribute('src')!==parent)old.src=parent;wipe()}
+ }
+ $('full').hidden=pic;$('full').href=shown
+ $('title').textContent=mode==='before'?'r03 · '+key:title
+ $('summary').textContent=mode==='before'?'This is the earlier file at the same camera and pose. Use Split to inspect where the visible silhouettes diverge.':desc
+ $('limits').textContent=limit
+ $('stamp').textContent=(cut?'Cutaway · camera only':extra.has(file)?'Inspection · test pages hidden':reading?'Test data · still image':'Blender study · still image')
+ $('lens').textContent=lens
+ $('reading').hidden=!reading
+ $('reading').textContent=reading||''
+ $('reading').className=reading==='DATA LOST'?'amber':''
+ $('sourceLink').hidden=!source
+ if(source){
+   const angle=file==='front-left'
+   const target=file==='unlit'?'variants/model':(source==='depth'&&(cut||file==='intact'))?'depth/close':source
+   const reference=source==='installed'?'i--bengaluru-2021':source==='guide17'?'j--open-canopy-from-the-other-side':angle?'h--two-further-views-of-the-same-broad-layout':null
+   $('sourceLink').href=reference?log+'README.md#'+reference:guide+'#'+target
+   $('sourceLink').textContent=reference?'Source and limitations ↗':'Annotated evidence ↗'
+ }else $('sourceLink').removeAttribute('href')
+ const follow={
+   'bengaluru-side':['bengaluru-open','2021 · Check the open rim'],
+   'bengaluru-open':['guide17','2024 · Check LA-5022'],
+   guide17:['bengaluru-open','2021 · Compare the other side'],
+   layout:['mount','10 · See the step in depth'],depth:['oblique','Compare the low angle'],intact:['oblique','See through the foreground'],oblique:['intact','Restore the foreground'],plane:['oblique','See the other camera fit'],mount:['mount2','Try the second fit'],mount2:['mount','Back to the first fit'],unlit:['forward','Restore the test graphics'],forward:['unlit','Hide test graphics'],taxi:['taxiL','Check the opposite side'],taxiL:['taxi','See the fitted right side']}[file]
+ $('follow').hidden=!follow
+ if(follow){$('follow').href='#'+follow[0]+(pic&&photos[follow[0]]?'/photo':'');$('follow').textContent=follow[1]+' →'}
+ else $('follow').removeAttribute('href')
+ $('hint').textContent=pic?'Photo at left or above. Each image keeps its own proportions. Viewpoint, exposure, crop and configuration differ. Use Split for matched r03 and r04 renders.':both?'Drag the handle or focus the slider and press the arrow keys. The same camera shows r03 on the left and r04 on the right.':cut?'Foreground cutaway for depth comparison. The seat and throttle remain in the file. Intact shows the unmodified Low angle camera.':extra.has(file)?quiet:group>=5?'Use Daylight and Shade to keep this preset and switch the incident light. Test values do not come from the simulator.':'Switch to Split to compare the same camera in both studies. Choose another view with the left and right arrow keys.'
+ const hash='#'+file+(mode==='after'?'':'/'+mode)
+ if(location.hash!==hash)history.replaceState(null,'',hash)
+}
+function go(g,n,which=mode){
+ const list=sections[g][1]
+ const change=g!==group||!$('deck').childElementCount
+ group=g;index=(n+list.length)%list.length
+ if(change){
+   active('nav',group);$('deck').replaceChildren()
+   list.forEach(([label],k)=>$('deck').append(button(label,()=>go(group,k))))
+ }
+ $('count').textContent=String(index+1).padStart(2,'0')+' / '+String(list.length).padStart(2,'0')
+ active('deck',index);show(which)
+}
+sections.forEach(([label,rows],g)=>{
+ $('nav').append(button(label,()=>go(g,group>=5&&g>=5?index:0)))
+ for(const row of rows){if(seen.has(row[1]))throw Error('Duplicate view');seen.add(row[1])}
+})
+img.onload=()=>{$('frame').style.setProperty('--aspect',img.naturalWidth+' / '+img.naturalHeight)}
+for(const el of [old,img])el.onerror=()=>{$('error').hidden=false}
+$('back').onclick=()=>go(group,index-1)
+$('next').onclick=()=>go(group,index+1)
+$('reveal').oninput=wipe
+for(const b of $('compare').children)b.onclick=()=>show(b.dataset.view)
+document.addEventListener('keydown',e=>{
+ if(e.target.tagName==='INPUT'||e.metaKey||e.ctrlKey||e.altKey||!['ArrowLeft','ArrowRight'].includes(e.key))return
+ e.preventDefault();go(group,index+(e.key==='ArrowRight'?1:-1))
+})
+function jump(){
+ const [id,m]=location.hash.slice(1).split('/')
+ go(...locate(id),['before','mix','photo'].includes(m)?m:'after')
+ if(id==='forward'&&Object.hasOwn(offsets,m))shiftEye(m)
+}
+addEventListener('hashchange',jump)
+jump()
+</script></body></html>

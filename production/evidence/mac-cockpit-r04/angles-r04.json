@@ -1,0 +1,339 @@
+{
+  "revision": "r04",
+  "sha256": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17",
+  "test_graphics": false,
+  "views": {
+    "layout": {
+      "file": "layout.png",
+      "sha256": "785caf7a3fa81ef48243c924a7f29f0609b3d2ce15d2ec733c4274b93f7726fa",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.902,
+          0,
+          2.542
+        ],
+        "yaw": 0,
+        "pitch": -7.4,
+        "roll": 0,
+        "hfov": 94
+      },
+      "full_frame": [
+        1920,
+        1080
+      ],
+      "samples": 20
+    },
+    "depth": {
+      "file": "depth.png",
+      "sha256": "e1b13759d34f839afaca89cab6a464d8f69e79b61a39b404a7af69fff64297b3",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.923,
+          0.179,
+          2.598
+        ],
+        "yaw": -21,
+        "pitch": -15,
+        "roll": 1,
+        "hfov": 84
+      },
+      "full_frame": [
+        1920,
+        1080
+      ],
+      "samples": 20
+    },
+    "mount": {
+      "file": "mount.png",
+      "sha256": "73d6b945806f36f977a2b3d02c0a350475bfeed4492f32f75b32bbe492cde0e9",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.661,
+          -0.135,
+          2.845
+        ],
+        "yaw": -0.96,
+        "pitch": -3.99,
+        "roll": -3.46,
+        "hfov": 97.62,
+        "crop_at_1920": [
+          440,
+          386,
+          920,
+          694
+        ]
+      },
+      "full_frame": [
+        3840,
+        2160
+      ],
+      "samples": 20
+    },
+    "mount2": {
+      "file": "mount2.png",
+      "sha256": "123b5d04741b79a4a3ff944f344363a2ad4710b9c78890c1207c52c2f6f005e1",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.69,
+          -0.155,
+          2.83
+        ],
+        "yaw": -0.6,
+        "pitch": -3.35,
+        "roll": -0.95,
+        "hfov": 94,
+        "crop_at_1920": [
+          440,
+          386,
+          920,
+          694
+        ]
+      },
+      "full_frame": [
+        3840,
+        2160
+      ],
+      "samples": 16
+    },
+    "unlit": {
+      "file": "unlit.png",
+      "sha256": "18785efdd1de3235dfcc6bc005fd8ad8f9df9b9c63016e5503e842a79622c1e2",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.913,
+          0,
+          2.681
+        ],
+        "yaw": 0,
+        "pitch": -17,
+        "roll": 0,
+        "hfov": 92
+      },
+      "full_frame": [
+        1920,
+        1080
+      ],
+      "samples": 20
+    },
+    "trim": {
+      "file": "trim.png",
+      "sha256": "0aaed93dfcd1d06434aedfafc9e899c43ced41ba07d98ad5a95ec6deb10b7308",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          3.112,
+          0.287,
+          2.722
+        ],
+        "yaw": -39,
+        "pitch": -12,
+        "roll": 0,
+        "hfov": 59
+      },
+      "full_frame": [
+        1440,
+        810
+      ],
+      "samples": 16
+    },
+    "trimR": {
+      "file": "trimR.png",
+      "sha256": "a84387d1fcf25666b232f4b05f9edd7196ad2906aa8abab31c44fb4542e63b45",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          3.112,
+          -0.287,
+          2.722
+        ],
+        "yaw": 39,
+        "pitch": -12,
+        "roll": 0,
+        "hfov": 59
+      },
+      "full_frame": [
+        1440,
+        810
+      ],
+      "samples": 16
+    },
+    "grip": {
+      "file": "grip.png",
+      "sha256": "bd888ec3dd76cf1eb073aa83cecfb7a3f661806c456eb577d17762d6b73b2fd3",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.986,
+          0.152,
+          2.47
+        ],
+        "yaw": -28,
+        "pitch": -31,
+        "roll": 0,
+        "hfov": 50
+      },
+      "full_frame": [
+        1440,
+        810
+      ],
+      "samples": 16
+    },
+    "seat": {
+      "file": "seat.png",
+      "sha256": "b95602dbca8ff3543d0f1bb550102ef305d627587dae710a374a72f118695e49",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          3.315,
+          -0.26,
+          2.699
+        ],
+        "yaw": 154,
+        "pitch": -1.5,
+        "roll": 0,
+        "hfov": 72
+      },
+      "full_frame": [
+        1440,
+        810
+      ],
+      "samples": 16
+    },
+    "webbing": {
+      "file": "webbing.png",
+      "sha256": "a2b754d8e4f92157daeb390d2c0b0bbb388c2e3faa7aa875ab41970248c20639",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          3.277,
+          0.14,
+          2.672
+        ],
+        "yaw": -157,
+        "pitch": -21,
+        "roll": 0,
+        "hfov": 81
+      },
+      "full_frame": [
+        1440,
+        810
+      ],
+      "samples": 16
+    },
+    "taxi": {
+      "file": "taxi.png",
+      "sha256": "7e5a503347579e532ca8788b6f01899a88a4937d3c190afca1c0287c91d9fb7d",
+      "f": 1,
+      "camera": {
+        "projection": "ortho",
+        "direction": [
+          -0.47862,
+          -0.878,
+          0.00643
+        ],
+        "target": [
+          3.10541,
+          -0.03004,
+          2.58338
+        ],
+        "span": 2.11969,
+        "roll": 1.708
+      },
+      "full_frame": [
+        1725,
+        966
+      ],
+      "samples": 16
+    },
+    "taxiL": {
+      "file": "taxiL.png",
+      "sha256": "1e8662efa0837a2743c6d8a0ba3642e9b41a4515db03b458521294cc4583eb4a",
+      "f": 1,
+      "camera": {
+        "projection": "ortho",
+        "direction": [
+          -0.47862,
+          0.878,
+          0.00643
+        ],
+        "target": [
+          3.10541,
+          0.03004,
+          2.58338
+        ],
+        "span": 2.11969,
+        "roll": -1.708
+      },
+      "full_frame": [
+        1725,
+        966
+      ],
+      "samples": 16
+    },
+    "seatL": {
+      "file": "seatL.png",
+      "sha256": "0642f28975eb279f640c72df78f6ed7f3cdb961c73b683883c48f2254c3ad7a8",
+      "f": 73,
+      "camera": {
+        "projection": "ortho",
+        "direction": [
+          -0.1,
+          1,
+          0.146
+        ],
+        "target": [
+          2.677,
+          0,
+          2.658
+        ],
+        "span": 1.078,
+        "roll": 0
+      },
+      "full_frame": [
+        1488,
+        1044
+      ],
+      "samples": 16
+    },
+    "seatR": {
+      "file": "seatR.png",
+      "sha256": "56a8d7ac8096e8262f5756e191d7ea43c5e2fa766db6d0361bbfb0c8609e9eeb",
+      "f": 73,
+      "camera": {
+        "projection": "ortho",
+        "direction": [
+          -0.1,
+          -1,
+          0.146
+        ],
+        "target": [
+          2.677,
+          0,
+          2.658
+        ],
+        "span": 1.078,
+        "roll": 0
+      },
+      "full_frame": [
+        1488,
+        1044
+      ],
+      "samples": 16
+    }
+  }
+}

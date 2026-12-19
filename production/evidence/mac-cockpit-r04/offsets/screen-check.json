@@ -1,0 +1,127 @@
+{
+  "revision": "mac-cockpit-r04",
+  "sha256": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17",
+  "eye_root": [
+    2.913,
+    0,
+    2.681
+  ],
+  "yaw_pitch_hfov": [
+    0,
+    -17,
+    92
+  ],
+  "size": [
+    1440,
+    810
+  ],
+  "method": "Four camera displacements chosen for this art review, with gaze fixed. Same geometry and original test data as the seated view. Values in model coordinates only. Each face is sampled at the centres of 21 rows and 21 columns. Classify a ray outside the camera bounds first, then report the first object hit inside the frame. An unobstructed sample cannot establish text legibility or validate an eye position on a real aircraft.",
+  "shots": {
+    "baseline": {
+      "delta_root": [
+        0,
+        0,
+        0
+      ],
+      "first_hits": {
+        "SM_TJ_In_Display_left": {
+          "SM_TJ_In_Display_left": 441
+        },
+        "SM_TJ_In_Display_right": {
+          "SM_TJ_In_Display_right": 441
+        },
+        "SM_TJ_In_Display_centre": {
+          "SM_TJ_In_Display_centre": 425,
+          "SM_TJ_In_GripCap": 9,
+          "SM_TJ_In_GripCrown": 7
+        }
+      }
+    },
+    "left": {
+      "delta_root": [
+        0,
+        0.055,
+        0
+      ],
+      "first_hits": {
+        "SM_TJ_In_Display_left": {
+          "SM_TJ_In_Display_left": 441
+        },
+        "SM_TJ_In_Display_right": {
+          "SM_TJ_In_Display_right": 441
+        },
+        "SM_TJ_In_Display_centre": {
+          "SM_TJ_In_Display_centre": 427,
+          "SM_TJ_In_GripCap": 6,
+          "SM_TJ_In_GripCrown": 8
+        }
+      },
+      "file": "left.png",
+      "sha256": "179b440786f9f1e51602388174fb6c522255eebdc25fb846b161a6d26e2f103c"
+    },
+    "right": {
+      "delta_root": [
+        0,
+        -0.055,
+        0
+      ],
+      "first_hits": {
+        "SM_TJ_In_Display_left": {
+          "SM_TJ_In_Display_left": 441
+        },
+        "SM_TJ_In_Display_right": {
+          "SM_TJ_In_Display_right": 441
+        },
+        "SM_TJ_In_Display_centre": {
+          "SM_TJ_In_Display_centre": 424,
+          "SM_TJ_In_GripCap": 10,
+          "SM_TJ_In_GripCrown": 7
+        }
+      },
+      "file": "right.png",
+      "sha256": "0d10600fab97752704200d2107507c78a58f5f2a2e20f2de4fe0af4b82a3b7cf"
+    },
+    "higher": {
+      "delta_root": [
+        0,
+        0,
+        0.028
+      ],
+      "first_hits": {
+        "SM_TJ_In_Display_left": {
+          "SM_TJ_In_Display_left": 441
+        },
+        "SM_TJ_In_Display_right": {
+          "SM_TJ_In_Display_right": 441
+        },
+        "SM_TJ_In_Display_centre": {
+          "SM_TJ_In_Display_centre": 441
+        }
+      },
+      "file": "higher.png",
+      "sha256": "4bdbd38d5d2c4c216be69f22e94deea6f91b3a33db076f39e017ab018bbb8825"
+    },
+    "lower": {
+      "delta_root": [
+        0,
+        0,
+        -0.028
+      ],
+      "first_hits": {
+        "SM_TJ_In_Display_left": {
+          "SM_TJ_In_Display_left": 441
+        },
+        "SM_TJ_In_Display_right": {
+          "SM_TJ_In_Display_right": 441
+        },
+        "SM_TJ_In_Display_centre": {
+          "SM_TJ_In_Display_centre": 401,
+          "SM_TJ_In_GripCap": 26,
+          "SM_TJ_In_GripCrown": 14
+        }
+      },
+      "file": "lower.png",
+      "sha256": "f96b1a90a41e98098184bed9ba65195dc9928c55b4dd90821486c1a5066ff472"
+    }
+  }
+}
