@@ -1,0 +1,959 @@
+{
+  "source": "Tejas-Mk1-visual-r03.blend",
+  "sha256": "eb49712046d852492e5457c4184c2d1ddf78f4d854dfcdc88741ea3a98b0c220",
+  "blender": "5.1.1",
+  "script": "6b8a38616f57dc2021f7ce86dff370565a403b7077ecb5be5ed697289fd7f306",
+  "base_recipe": "613195ae3d0d0d80bf71b19929610e2192a15e95b0d2f98fd53aced4da9a53b8",
+  "quality": "medium",
+  "photos": {
+    "finL-day.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "day",
+        "resolution": [
+          1389,
+          851
+        ],
+        "samples": 14,
+        "sweep": true,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            -0.9968152642250061,
+            0.003969740122556686,
+            -0.07964645326137543,
+            -7.658621788024902
+          ],
+          [
+            -0.07974531501531601,
+            -0.04962051659822464,
+            0.9955794811248779,
+            34.85327911376953
+          ],
+          [
+            9.376100251756725e-08,
+            0.9987602829933167,
+            0.04977905750274658,
+            5.17626428604126
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 3.7699999809265137,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "4d4cf1243847c280bb5586d2a00f6f4c0cecfee142cd542da232ae24cc69dbc8",
+      "seconds": 15.68
+    },
+    "finR-day.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "day",
+        "resolution": [
+          1389,
+          851
+        ],
+        "samples": 14,
+        "sweep": true,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            0.9968152642250061,
+            0.003969638142734766,
+            -0.07964637130498886,
+            -7.658621788024902
+          ],
+          [
+            -0.07974523305892944,
+            0.04962052404880524,
+            -0.9955794811248779,
+            -34.85327911376953
+          ],
+          [
+            4.505528394815883e-09,
+            0.9987602829933167,
+            0.04977905750274658,
+            5.17626428604126
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 3.7699999809265137,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "50637a4e7688ab95d667373511bea7a50958aea5e621f91c7bff6367f275192e",
+      "seconds": 16.14
+    },
+    "flashL-day.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "day",
+        "resolution": [
+          1248,
+          752
+        ],
+        "samples": 14,
+        "sweep": true,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            -0.9916556477546692,
+            -0.005492094438523054,
+            0.12879818677902222,
+            -0.4140639305114746
+          ],
+          [
+            0.1289152204990387,
+            -0.0422469824552536,
+            0.9907553195953369,
+            34.68443298339844
+          ],
+          [
+            1.3002749987833795e-08,
+            0.9990921020507812,
+            0.04260247200727463,
+            4.869086742401123
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 1.9470000267028809,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "220234273f3659257c942971f2f3755f756270feb1c15b932efaad319d76766f",
+      "seconds": 14.6
+    },
+    "flashR-day.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "day",
+        "resolution": [
+          1248,
+          752
+        ],
+        "samples": 14,
+        "sweep": true,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            0.9916555881500244,
+            -0.005492110271006823,
+            0.12879818677902222,
+            -0.4140639305114746
+          ],
+          [
+            0.1289152354001999,
+            0.0422469824552536,
+            -0.9907553195953369,
+            -34.68443298339844
+          ],
+          [
+            2.694395817570694e-09,
+            0.9990921020507812,
+            0.04260247200727463,
+            4.869086742401123
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 1.9470000267028809,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "f621cc18c1f95898c1e4ede040c0c5e95db91a0de3e0a55cd0a17304c1623e07",
+      "seconds": 13.1
+    },
+    "edgeL-day.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "day",
+        "resolution": [
+          1446,
+          738
+        ],
+        "samples": 14,
+        "sweep": true,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            -0.3127506971359253,
+            0.8720601201057434,
+            -0.37642815709114075,
+            -17.848983764648438
+          ],
+          [
+            -0.9498352408409119,
+            -0.2871418297290802,
+            0.12394581735134125,
+            6.878104209899902
+          ],
+          [
+            -6.46778772761536e-08,
+            0.39630886912345886,
+            0.9181172251701355,
+            34.03610610961914
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 3.869999885559082,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "c6aeac749a9aca881c2343eeb1e3645740e51570dfda715c33664d7db834718a",
+      "seconds": 16.41
+    },
+    "edgeR-day.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "day",
+        "resolution": [
+          1446,
+          738
+        ],
+        "samples": 14,
+        "sweep": true,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            0.3127504885196686,
+            0.872060239315033,
+            -0.3764280676841736,
+            -17.848983764648438
+          ],
+          [
+            -0.9498353004455566,
+            0.2871416211128235,
+            -0.12394581735134125,
+            -6.878104209899902
+          ],
+          [
+            -4.944611831092516e-08,
+            0.3963088095188141,
+            0.9181172847747803,
+            34.03610610961914
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 3.869999885559082,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "2e1c3e992e7838a2ebf18e0896c171153a5240cd1a2b1d3a8de3623858e9bd7f",
+      "seconds": 16.6
+    },
+    "tipViewL-day.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "day",
+        "resolution": [
+          1312,
+          723
+        ],
+        "samples": 14,
+        "sweep": true,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            -0.9785909652709961,
+            0.15542778372764587,
+            -0.1349145919084549,
+            -9.142011642456055
+          ],
+          [
+            -0.20581482350826263,
+            -0.739014744758606,
+            0.6414806842803955,
+            25.242828369140625
+          ],
+          [
+            3.514035640250768e-08,
+            0.6555145978927612,
+            0.7551825046539307,
+            28.24738311767578
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 4.802999973297119,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "7b83558f0ad5ae0ae1e2672529902184f0d4edc1fb920a2e27c19755c1ef80c8",
+      "seconds": 15.04
+    },
+    "tipViewR-day.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "day",
+        "resolution": [
+          1312,
+          723
+        ],
+        "samples": 14,
+        "sweep": true,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            0.9785909652709961,
+            0.15542764961719513,
+            -0.13491462171077728,
+            -9.142011642456055
+          ],
+          [
+            -0.20581474900245667,
+            0.7390145659446716,
+            -0.6414808630943298,
+            -25.242828369140625
+          ],
+          [
+            2.3898500955965574e-09,
+            0.6555148363113403,
+            0.7551823258399963,
+            28.24738311767578
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 4.802999973297119,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "e923170fa47a2b6384046df54a2f7ce999c8e8833cebfb03c4b856fc2c384317",
+      "seconds": 15.89
+    },
+    "plateCloseL-day.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "day",
+        "resolution": [
+          1210,
+          990
+        ],
+        "samples": 14,
+        "sweep": true,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            -0.10934053361415863,
+            -0.03949042037129402,
+            0.9932196140289307,
+            33.76268768310547
+          ],
+          [
+            0.9940043687820435,
+            -0.0043440586887300014,
+            0.10925420373678207,
+            4.5738959312438965
+          ],
+          [
+            1.1011270828475972e-07,
+            0.9992104768753052,
+            0.03972863033413887,
+            2.334507465362549
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 1.434000015258789,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "d9f3545b5b672b91f3d1426312a8c2528b32787a9d3ee49afdb23e77a33a9b58",
+      "seconds": 23.89
+    },
+    "plateCloseR-day.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "day",
+        "resolution": [
+          1210,
+          990
+        ],
+        "samples": 14,
+        "sweep": true,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            0.10934056341648102,
+            -0.03949067369103432,
+            0.9932195544242859,
+            33.76268768310547
+          ],
+          [
+            0.9940043687820435,
+            0.004343904089182615,
+            -0.10925424098968506,
+            -4.5738959312438965
+          ],
+          [
+            7.303759019805511e-08,
+            0.9992104768753052,
+            0.03972886875271797,
+            2.334507465362549
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 1.434000015258789,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "087f8a9ef4d6532c714849e24e936d882acc27c7bb8dba98e4ebf3c7f7a79d88",
+      "seconds": 24.35
+    },
+    "fromAft-day.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "day",
+        "resolution": [
+          1690,
+          902
+        ],
+        "samples": 14,
+        "sweep": true,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            -0.0023148476611822844,
+            0.9179987907409668,
+            -0.39657649397850037,
+            -16.950180053710938
+          ],
+          [
+            -0.9999973177909851,
+            -0.0021250757854431868,
+            0.000917917350307107,
+            0.03213004395365715
+          ],
+          [
+            -1.0813261752673498e-07,
+            0.3965775668621063,
+            0.9180012345314026,
+            34.05404281616211
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 9.38700008392334,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "5ccbca8a4b6fe1c15601a51c3b62d8a9ca6e8b2d718c342206e99ad4ba94559b",
+      "seconds": 33.57
+    },
+    "v03-day.png": {
+      "recipe": {
+        "frame": 337,
+        "light": "day",
+        "resolution": [
+          1530,
+          682
+        ],
+        "samples": 14,
+        "sweep": false,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            -0.9821307063102722,
+            -0.010028286837041378,
+            0.18793286383152008,
+            6.227254867553711
+          ],
+          [
+            0.1255754679441452,
+            -0.7786999344825745,
+            0.6147009134292603,
+            20.32737922668457
+          ],
+          [
+            0.14017890393733978,
+            0.6273163557052612,
+            0.7660444378852844,
+            27.82012939453125
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 15.415718078613281,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "e8d579b508b774c916df7e92c512118225fcd0568161e48e6ed45db30e10cd23",
+      "seconds": 9.74
+    },
+    "event-day.png": {
+      "recipe": {
+        "frame": 337,
+        "light": "day",
+        "resolution": [
+          1746,
+          669
+        ],
+        "samples": 14,
+        "sweep": false,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 1.5399999618530273,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            0.8265114426612854,
+            0.093309685587883,
+            -0.5551325678825378,
+            -19.10920524597168
+          ],
+          [
+            -0.5615810751914978,
+            0.20465242862701416,
+            -0.801713228225708,
+            -27.69939613342285
+          ],
+          [
+            0.03880162537097931,
+            0.9743770956993103,
+            0.22154852747917175,
+            9.831887245178223
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 12.300715446472168,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.46000000834465027,
+        "lamps": {
+          "Key": 907.0,
+          "Edge": 909.0,
+          "Fill": 421.0,
+          "Review \u2022 long white card": 333.0,
+          "Review \u2022 low fill": 159.0,
+          "Review \u2022 rim": 149.0,
+          "Review \u2022 well bounce": 145.0,
+          "Studio \u2022 low card R": 54.0,
+          "Studio \u2022 low card L": 63.0,
+          "Review \u00b7 canopy bounce": 4.4,
+          "Review \u00b7 side bounce": 9.5
+        }
+      },
+      "sha256": "9f8b1708b66202d5cf19289c71c39a82f32be955bf784d4280fc3d9243a10afa",
+      "seconds": 10.48
+    }
+  }
+}
