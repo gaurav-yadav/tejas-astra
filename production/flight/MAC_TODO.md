@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · 21 · Four views.** [Play](../evidence/mac-combined-21/review.html#1/all/forward) · [Review](../evidence/mac-combined-21/review.md). All four views share a frame. Select a tile to watch in detail. The ground retest resolves the shadow question for five clean samples. This is the earlier 21 aircraft. Check the later front gear, seat and hood separately.
+
 **20 December 2026 IST · 32 canopy film.** [Play both views](../evidence/mac-visual-r32/travel.html#25/all/forward) · [Motion review](../evidence/mac-visual-r32/review.md#inside-and-outside-in-motion). The eye and the outside camera use the same 121 frames. The reviewer passed the sequence with reflection and hidden-contact caveats. Both playback directions passed the local browser test. This film predates the further port edge study.
 
 **20 December 2026 IST · Selected 32.** [Blender copy](../evidence/mac-visual-r32/Tejas-Mk1-visual-r32.blend) · [Closed](../evidence/mac-visual-r32/review.html#A2-0001/three/marks) · [Lifted](../evidence/mac-visual-r32/review.html#Wflat-0073/three/marks) · [Review](../evidence/mac-visual-r32/review.md). The dark row stays with the moving shoulder. The fixed flange has paler marks. The independent reviewer passed 29 still pairs. The open end, exact count and DCS rendering remain uncertain.

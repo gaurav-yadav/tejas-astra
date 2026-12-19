@@ -2,7 +2,7 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [P5-r04 viewer](evidence/P5-r04/review.html) · [Independent findings](evidence/P5-r04/review.md) · [Archive](history/index.html#P5-r04)
 
-**Motion players** · [32 · Canopy inside and out](evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
+**Motion players** · [21 · Four views](evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
 
 **20 December 2026 · [Mac visual 32](evidence/mac-visual-r32/Tejas-Mk1-visual-r32.blend).** Look above the [glossy inserts](evidence/mac-visual-r32/review.html#A3-0001/pair/marks), then along the [lifted edge](evidence/mac-visual-r32/review.html#W-0073/three/marks). Two paint rows, darker inner fittings and quieter inserts carry the original motion. [Independent review](evidence/mac-visual-r32/review.md#independent-review) passed the stills with spacing and open-end caveats. P5-r04 remains the accepted exterior.
 
