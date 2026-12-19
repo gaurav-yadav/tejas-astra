@@ -1,0 +1,389 @@
+{
+ "sha256": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852",
+ "script": "37cf65683ad5876ef224f56f5c756247956670b9dcb57016022d065275651675",
+ "meaning": "Decoded 8-bit RGB. The mean is over all pixels and colours. The count above eight is a descriptive check for outliers. Poses, visibility and labels still need visual inspection.",
+ "gear": {
+  "downL@241-day.png / downL@565-day.png": {
+   "size": [
+    1434,
+    691
+   ],
+   "decoded_identical": true,
+   "mean_channel_difference": 0.0,
+   "largest_difference": 0,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "downR@241-day.png / downR@565-day.png": {
+   "size": [
+    1434,
+    691
+   ],
+   "decoded_identical": true,
+   "mean_channel_difference": 0.0,
+   "largest_difference": 0,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "downL@274-day.png / downL@532-day.png": {
+   "size": [
+    1434,
+    691
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 4.3e-05,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "downR@274-day.png / downR@532-day.png": {
+   "size": [
+    1434,
+    691
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 5.3e-05,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "downL@289-day.png / downL@517-day.png": {
+   "size": [
+    1434,
+    691
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.000947,
+   "largest_difference": 4,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "downR@289-day.png / downR@517-day.png": {
+   "size": [
+    1434,
+    691
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.00125,
+   "largest_difference": 34,
+   "pixels_with_a_channel_differing_by_more_than_8": 3
+  },
+  "downL@306-day.png / downL@500-day.png": {
+   "size": [
+    1434,
+    691
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 1.8e-05,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "downR@306-day.png / downR@500-day.png": {
+   "size": [
+    1434,
+    691
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 1.5e-05,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "downL@337-day.png / downL@469-day.png": {
+   "size": [
+    1434,
+    691
+   ],
+   "decoded_identical": true,
+   "mean_channel_difference": 0.0,
+   "largest_difference": 0,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "downR@337-day.png / downR@469-day.png": {
+   "size": [
+    1434,
+    691
+   ],
+   "decoded_identical": true,
+   "mean_channel_difference": 0.0,
+   "largest_difference": 0,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "wellL@274-day.png / wellL@532-day.png": {
+   "size": [
+    1325,
+    928
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.000146,
+   "largest_difference": 2,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "wellR@274-day.png / wellR@532-day.png": {
+   "size": [
+    1325,
+    928
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.00023,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "wellL@289-day.png / wellL@517-day.png": {
+   "size": [
+    1325,
+    928
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.001934,
+   "largest_difference": 6,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "wellR@289-day.png / wellR@517-day.png": {
+   "size": [
+    1325,
+    928
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.001887,
+   "largest_difference": 4,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "wellL@306-day.png / wellL@500-day.png": {
+   "size": [
+    1325,
+    928
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 5e-05,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "wellR@306-day.png / wellR@500-day.png": {
+   "size": [
+    1325,
+    928
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 5.5e-05,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "silL@274-day.png / silL@532-day.png": {
+   "size": [
+    1510,
+    669
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 1.5e-05,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "silR@274-day.png / silR@532-day.png": {
+   "size": [
+    1510,
+    669
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 2e-05,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "silL@289-day.png / silL@517-day.png": {
+   "size": [
+    1510,
+    669
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.000209,
+   "largest_difference": 2,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "silR@289-day.png / silR@517-day.png": {
+   "size": [
+    1510,
+    669
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.000362,
+   "largest_difference": 3,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "silL@306-day.png / silL@500-day.png": {
+   "size": [
+    1510,
+    669
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 1.1e-05,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "silR@306-day.png / silR@500-day.png": {
+   "size": [
+    1510,
+    669
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 1.3e-05,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "frontWell@241-day.png / frontWell@565-day.png": {
+   "size": [
+    1325,
+    858
+   ],
+   "decoded_identical": true,
+   "mean_channel_difference": 0.0,
+   "largest_difference": 0,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "frontWell@274-day.png / frontWell@532-day.png": {
+   "size": [
+    1325,
+    858
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 1.1e-05,
+   "largest_difference": 1,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "frontWell@289-day.png / frontWell@517-day.png": {
+   "size": [
+    1325,
+    858
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.001154,
+   "largest_difference": 6,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "frontWell@306-day.png / frontWell@500-day.png": {
+   "size": [
+    1325,
+    858
+   ],
+   "decoded_identical": true,
+   "mean_channel_difference": 0.0,
+   "largest_difference": 0,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  }
+ },
+ "cards": {
+  "level-day.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.002831,
+   "largest_difference": 14,
+   "pixels_with_a_channel_differing_by_more_than_8": 15
+  },
+  "climb-day.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.002813,
+   "largest_difference": 14,
+   "pixels_with_a_channel_differing_by_more_than_8": 15
+  },
+  "descent-day.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.002822,
+   "largest_difference": 14,
+   "pixels_with_a_channel_differing_by_more_than_8": 15
+  },
+  "zero-day.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.002826,
+   "largest_difference": 14,
+   "pixels_with_a_channel_differing_by_more_than_8": 15
+  },
+  "lost-day.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.002819,
+   "largest_difference": 14,
+   "pixels_with_a_channel_differing_by_more_than_8": 15
+  },
+  "restored-day.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.002813,
+   "largest_difference": 14,
+   "pixels_with_a_channel_differing_by_more_than_8": 15
+  },
+  "level-shade.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.001424,
+   "largest_difference": 7,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "climb-shade.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.001426,
+   "largest_difference": 7,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "descent-shade.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.00143,
+   "largest_difference": 7,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "zero-shade.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.001413,
+   "largest_difference": 7,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "lost-shade.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.001425,
+   "largest_difference": 7,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  },
+  "restored-shade.png": {
+   "size": [
+    1920,
+    1080
+   ],
+   "decoded_identical": false,
+   "mean_channel_difference": 0.001421,
+   "largest_difference": 7,
+   "pixels_with_a_channel_differing_by_more_than_8": 0
+  }
+ }
+}

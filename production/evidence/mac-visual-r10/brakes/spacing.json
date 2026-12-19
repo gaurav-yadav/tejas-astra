@@ -1,0 +1,252 @@
+{
+ "sha256": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852",
+ "method": "Manually read on the indicated grids. The lower edge runs from 0 to 1. Take the aft corner as origin. The aft edge supplies the second axis. Positive values mean farther aft. A second check uses a simple orthogonal projection on the lower edge. Each surface is curved and at a different depth.",
+ "order": [
+  "forward lower",
+  "aft lower",
+  "aft upper",
+  "strip centre",
+  "collar near extension of lower edge"
+ ],
+ "sensitivity": "For the strip, move both coordinates of every contributing point by plus or minus three display pixels in all 256 combinations. These are corner samples only. The exercise excludes camera, depth and source ambiguity. It is not a confidence interval.",
+ "units": "Projected lower-edge lengths in the image. No physical distance or correction follows from these numbers.",
+ "plates": {
+  "M": {
+   "grid": [
+    507,
+    394
+   ],
+   "source_crop": [
+    2825,
+    1150,
+    507,
+    394
+   ],
+   "shot": "detailM@337",
+   "photo": {
+    "points": [
+     [
+      191,
+      324
+     ],
+     [
+      334,
+      314
+     ],
+     [
+      361,
+      136
+     ],
+     [
+      325,
+      357
+     ],
+     [
+      416,
+      308
+     ]
+    ],
+    "lower_px": 143.3,
+    "aft_px": 180.0,
+    "strip": -0.018,
+    "collar": 0.573,
+    "strip_by_dot_product": -0.084,
+    "strip_corners_3px": [
+     -0.076,
+     0.048
+    ]
+   },
+   "visual10": {
+    "points": [
+     [
+      135,
+      310
+     ],
+     [
+      279,
+      282
+     ],
+     [
+      292,
+      128
+     ],
+     [
+      317,
+      296
+     ],
+     [
+      399,
+      258
+     ]
+    ],
+    "lower_px": 146.7,
+    "aft_px": 154.5,
+    "strip": 0.277,
+    "collar": 0.833,
+    "strip_by_dot_product": 0.236,
+    "strip_corners_3px": [
+     0.217,
+     0.348
+    ]
+   }
+  },
+  "P": {
+   "grid": [
+    455,
+    410
+   ],
+   "source_crop": [
+    1574,
+    1526,
+    455,
+    410
+   ],
+   "shot": "detailP@337",
+   "photo": {
+    "points": [
+     [
+      330,
+      186
+     ],
+     [
+      238,
+      302
+     ],
+     [
+      143,
+      244
+     ],
+     [
+      252,
+      330
+     ],
+     [
+      176,
+      380
+     ]
+    ],
+    "lower_px": 148.1,
+    "aft_px": 111.3,
+    "strip": 0.113,
+    "collar": 0.673,
+    "strip_by_dot_product": 0.089,
+    "strip_corners_3px": [
+     0.04,
+     0.194
+    ]
+   },
+   "visual10": {
+    "points": [
+     [
+      347,
+      130
+     ],
+     [
+      249,
+      232
+     ],
+     [
+      168,
+      186
+     ],
+     [
+      224,
+      281
+     ],
+     [
+      164,
+      320
+     ]
+    ],
+    "lower_px": 141.4,
+    "aft_px": 93.2,
+    "strip": 0.401,
+    "collar": 0.864,
+    "strip_by_dot_product": 0.372,
+    "strip_corners_3px": [
+     0.312,
+     0.501
+    ]
+   }
+  },
+  "V": {
+   "grid": [
+    883,
+    463
+   ],
+   "source_crop": [
+    266.13861386138615,
+    0,
+    3516.831683168317,
+    1843.960396039604
+   ],
+   "shot": "v09",
+   "photo": {
+    "points": [
+     [
+      515,
+      251
+     ],
+     [
+      382,
+      261
+     ],
+     [
+      355,
+      193
+     ],
+     [
+      377,
+      284
+     ],
+     [
+      277,
+      269
+     ]
+    ],
+    "lower_px": 133.4,
+    "aft_px": 73.2,
+    "strip": 0.103,
+    "collar": 0.79,
+    "strip_by_dot_product": 0.05,
+    "strip_corners_3px": [
+     0.027,
+     0.205
+    ]
+   },
+   "visual10": {
+    "points": [
+     [
+      565,
+      231
+     ],
+     [
+      430,
+      241
+     ],
+     [
+      406,
+      184
+     ],
+     [
+      384,
+      262
+     ],
+     [
+      311,
+      250
+     ]
+    ],
+    "lower_px": 135.4,
+    "aft_px": 61.8,
+    "strip": 0.394,
+    "collar": 0.882,
+    "strip_by_dot_product": 0.35,
+    "strip_corners_3px": [
+     0.304,
+     0.517
+    ]
+   }
+  }
+ }
+}
