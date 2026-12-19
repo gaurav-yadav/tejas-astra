@@ -6,10 +6,12 @@
 
 **P5-r04 is the accepted exterior.** On 17 December 2026 the user selected this single-seat aircraft as the one working build. It wears the fictional Indian Air Force identity **LA-5097**. It opens parked with the canopy closed, the seat empty and the optional tanks hidden. The exterior includes a cockpit visible through the glass.
 
-**[Mac visual 24](production/evidence/mac-visual-r24/Tejas-Mk1-visual-r24.blend)** · [Inspect the hood](production/evidence/mac-visual-r24/review.html#shoulderR/change) · [Compare LIMA](production/evidence/mac-visual-r24/review.html#A3/pair/marks) · [Look from the seat](production/evidence/mac-visual-r24/review.html#forward/24) · [Review notes](production/evidence/mac-visual-r24/review.md). The softer outer brow keeps the instruments, grip, rear details and visual animation together. [Cockpit connections](production/flight/cockpit/CONNECTIONS.md) explains which indications are synthetic and what remains for Windows.
+**[Mac visual 25](production/evidence/mac-visual-r25/Tejas-Mk1-visual-r25.blend)** · [Compare the exhaust](production/evidence/mac-visual-r25/review.html#P-0337/three) · [Review notes](production/evidence/mac-visual-r25/review.md) · [Cockpit in 24](production/evidence/mac-visual-r24/review.html#upper/24) · [Combined poses in 21](production/evidence/mac-combined-21/poses.html#landing/rear/clean). Two local finishes separate the pale rim from the skin. The latest copy carries the cockpit and animated parts forward. [Cockpit connections](production/flight/cockpit/CONNECTIONS.md) identifies which indications are synthetic.
 
 <details>
-<summary>Earlier visual studies · 10 through 23</summary>
+<summary>Earlier visual studies · 10 through 24</summary>
+
+**[Mac visual 24](production/evidence/mac-visual-r24/Tejas-Mk1-visual-r24.blend)** · [Inspect the hood](production/evidence/mac-visual-r24/review.html#shoulderR/change) · [Compare LIMA](production/evidence/mac-visual-r24/review.html#A3/pair/marks) · [Look from the seat](production/evidence/mac-visual-r24/review.html#forward/24) · [Review notes](production/evidence/mac-visual-r24/review.md). The softer outer brow keeps the instruments, grip, rear details and visual animation together. [Cockpit connections](production/flight/cockpit/CONNECTIONS.md) explains which indications are synthetic and what remains for Windows.
 
 **[Mac visual 23](production/evidence/mac-visual-r23/Tejas-Mk1-visual-r23.blend)** · [Below the air brake](production/evidence/mac-visual-r23/review.html#M-0337/three) · [Raised view](production/evidence/mac-visual-r23/review.html#R-0601/pair) · [Rejected and selected trials](production/evidence/mac-visual-r23/diagnosis.html) · [Findings](production/evidence/mac-visual-r23/review.md). The two fixed tapers and a cleaner seam carry the cockpit and motion studies forward. Their exact outline remains uncertain.
 

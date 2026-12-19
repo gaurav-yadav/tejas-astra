@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>25 · Exhaust finish · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--celadon:#abefde;--amber:#fed58f}
+main{max-width:1690px}
+h1{margin:16px 0 6px;font-size:clamp(1.7rem,3vw,2.7rem)}
+header{padding-bottom:10px}
+#sets{margin:14px 0 9px}
+#sets button{border-radius:40px;padding-inline:1.15em}
+#angles{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#angles button{font-size:.92rem;min-height:35px}
+#caption{margin:13px 0 4px;display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#caption h2{font-size:1.35rem}
+#desc{max-width:112ch}
+#tools{border-top:1px solid var(--rule);margin-top:12px;padding:11px 0 5px}
+#tools button,#tools select{min-height:35px;font-size:.91rem}
+#view{display:grid;gap:13px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#view.single{max-width:min(100%,960px);margin:auto}
+.media{background:#020609;border:1px solid #243543}
+.media>a{display:block;width:100%;height:100%;position:absolute;inset:0}
+.media img{object-fit:fill}
+.media a:focus-visible{outline-offset:-4px}
+.divider{position:absolute;top:0;bottom:0;width:2px;background:var(--mint);box-shadow:0 0 3px #0c131b;pointer-events:none}
+.media .edge{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:21px;height:21px;font-size:12px;font-weight:750;line-height:17px;text-align:center;color:#07171b;background:var(--celadon);border:2px solid #0b2526;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 5px #0007}
+.pin.warm{background:var(--amber)}
+.missing{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:5px;padding:12px;background:#101a23;text-align:center;font-size:.9rem}
+#legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0}
+#legend b{margin-right:.42rem}
+#range{display:flex;align-items:center;gap:12px;width:min(100%,800px);margin:12px auto}
+#range input{flex:1;min-width:45px}
+#leg{max-width:120ch}
+#foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#foot .mini{margin-left:auto}
+@media(max-width:1090px){#view[data-n="3"]{grid-template-columns:1fr 1fr}#view[data-n="3"] figure:first-child{grid-column:1/-1;width:65%;margin:auto}}
+@media(max-width:720px){#view,#view[data-n="3"]{grid-template-columns:1fr;gap:7px}#view[data-n="3"] figure:first-child{width:100%}#sets{gap:6px}#sets button,#angles button,#tools button{font-size:.835rem;padding:.46em .66em;min-height:34px}#tools{gap:8px}#caption{gap:4px}#foot .mini{margin-left:0}.pin{width:17px;height:17px;font-size:10px;line-height:13px}}
+
+#view.square.single{max-width:min(100%,760px)}
+#view.square[data-n="2"]{max-width:1370px;margin:auto}
+#angles{margin:8px 0 12px}#foot{margin-top:18px}
+img{display:block}
+span.key{color:var(--mint);font-weight:bold}
+</style></head><body>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL &nbsp; 25</b>
+<nav><a href="Tejas-Mk1-visual-r25.blend">Blender file</a><a href="review.md">Review notes</a><a href="../mac-visual-r24/review.html#shoulderR/change">24 · Hood</a><a href="../mac-combined-21/poses.html">21 · Full aircraft</a></nav></header>
+<h1>Two bands ahead of the exhaust</h1>
+<p>Follow the narrow satin edge from the petals toward the dark strip on the body. Use Wipe for the same lighting on each finish.</p>
+<nav id="sets" aria-label="Camera family"></nav><nav id="angles" aria-label="Camera match"></nav>
+<div class="bar" id="tools"><nav id="modes" aria-label="Comparison type"></nav>
+<nav aria-label="View controls">
+<button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
+</nav></div><div id="caption"><h2 id="heading"></h2><output id="count"></output></div>
+<section id="view" aria-live="polite" aria-label="Collar comparison"></section>
+<label id="range" hidden>24<input type="range" min="0" max="100" value="50" aria-label="View divider">25</label>
+<div id="legend" hidden></div><p class="hint" id="explain"></p><p class="mini" id="extra"></p>
+<footer class="under" id="foot"><a href="captures.json">Camera fits</a><a href="finish-check.json">Material check</a><a href="../mac-visual-r23/review.html#M-0337/three">23 · Aft skin</a><a href="motion-check.json">Motion checks</a><a href="wing-check.json">Combined poses</a><span class="mini">Select an image to open the full frame. Arrow keys move between views.</span></footer>
+</main><script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const groups={
+ "Photo match": [
+  "P-0337",
+  "V-0001",
+  "R-0601",
+  "L-0001",
+  "M-0337"
+ ],
+ "Daylight": [
+  "broadL-0349",
+  "broadR-0349",
+  "stern-0349"
+ ],
+ "Grazing light": [
+  "grazeL-0349",
+  "grazeR-0349"
+ ],
+ "Underside": [
+  "underL-0349",
+  "underR-0349"
+ ],
+ "Whole aircraft": [
+  "landL-0601",
+  "landR-0601"
+ ]
+}
+const data={
+ "P-0337": [
+  "LA-5020 · R",
+  "Right · LA-5020",
+  "The narrow edge catches the light. A darker line separates it from the grey skin on LA-5020. The model still has a wider painted margin around the red marking.",
+  "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5020%29_of_SQ18_Flying_Bullets_during_Air_Force_Day_2021.jpg"
+ ],
+ "V-0001": [
+  "V09 · R",
+  "Right · Aviation Wall at 00:39",
+  "The thin bright ring lies aft of a dark strip. The video is cool, pale and blurred. Compare the order of tones. It cannot establish the metal colour.",
+  "https://www.youtube.com/watch?v=og2wUpurALo&t=39s"
+ ],
+ "R-0601": [
+  "LA-5021 · R",
+  "Right · LA-5021 on the runway",
+  "A bright edge is visible below the chute housing. The exposed strip looks much narrower than in the model, particularly at the top. The brake, lighting and crop also differ.",
+  "https://www.scmp.com/week-asia/politics/article/3360123/why-india-turning-retired-jets-sustain-its-depleted-air-force"
+ ],
+ "L-0001": [
+  "LA-5021 · L",
+  "Left · LA-5021",
+  "Small left-side view of the same serial. This is useful for checking how subtle the join is at a distance. The narrowest stripe is only a few pixels across.",
+  "https://news.careers360.com/afcat-2025-registration-from-june-2-afcat-cdac-in-for-284-flying-ground-staff-posts"
+ ],
+ "M-0337": [
+  "LA-5018 · L",
+  "Left · LA-5018",
+  "The shaded rim on LA-5018 has a dark forward boundary. The light is much stronger on the model. The trailing edge is partly outside this crop.",
+  "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+ ],
+ "stern-0349": [
+  "Direct rear",
+  "End view",
+  "Check that the finish stays on the collar and the petals retain their darker inner face."
+ ],
+ "broadL-0349": [
+  "Left",
+  "Daylight · left",
+  "The satin strip reflects a broader patch of daylight. Check where the darker band meets the upper skin."
+ ],
+ "broadR-0349": [
+  "Right",
+  "Daylight · right",
+  "The satin strip reflects a broader patch of daylight. Check where the darker band meets the upper skin."
+ ],
+ "grazeL-0349": [
+  "Left",
+  "Grazing light · left",
+  "Follow the highlight around the two bands. Look for any new false seam on the nozzle or upper fairing."
+ ],
+ "grazeR-0349": [
+  "Right",
+  "Grazing light · right",
+  "Follow the highlight around the two bands. Look for any new false seam on the nozzle or upper fairing."
+ ],
+ "underL-0349": [
+  "Left",
+  "Below · left",
+  "Check the continuity of the two bands below the wing in shadow."
+ ],
+ "underR-0349": [
+  "Right",
+  "Below · right",
+  "Check the continuity of the two bands below the wing in shadow."
+ ],
+ "landL-0601": [
+  "Left",
+  "Rollout · left",
+  "The difference should be slight at this distance. The aircraft is in the same raised-brake pose in both views."
+ ],
+ "landR-0601": [
+  "Right",
+  "Rollout · right",
+  "The difference should be slight at this distance. The aircraft is in the same raised-brake pose in both views."
+ ]
+}
+const order=Object.values(groups).flat()
+const labels={three:'All three',pair:'Photo + 25',ref:'Photo',change:'24 + 25',wipe:'Wipe','24':'24 only','25':'25 only'}
+let key='P-0337',mode='three',pins=false
+function elem(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+function button(id,title,active,action){
+ const btn=elem('button','',title);btn.setAttribute('aria-pressed',String(active));btn.onclick=action;$(id).append(btn)
+}
+function show(k,style,marks,write=true){
+ key=order.includes(k)&&pictures[k]?k:'P-0337'
+ const p=pictures[key],set=Object.keys(groups).find(id=>groups[id].includes(key))
+ const allowed=p.ref?['three','pair','ref','change','wipe','24','25']:['change','wipe','24','25']
+ mode=allowed.includes(style)?style:allowed[0];pins=!!(marks&&p.names)
+ const listing=mode==='three'?['ref','24','25']:mode==='pair'?['ref','25']:mode==='change'?['24','25']:[mode]
+ for(const id of ['sets','angles','modes','view','legend'])$(id).replaceChildren()
+ for(const group in groups)button('sets',group,set===group,()=>show(groups[group][0]))
+ for(const lens of groups[set])button('angles',data[lens][0],key===lens,()=>show(lens,mode,pins))
+ for(const kind of allowed)button('modes',labels[kind],mode===kind,()=>show(key,kind,pins))
+ $('heading').textContent=data[key][1]
+ $('count').textContent='VIEW '+String(order.indexOf(key)+1).padStart(2,'0')+' / 14   ·   FRAME '+p.frame
+ const view=$('view');view.style.setProperty('--n',listing.length);view.dataset.n=listing.length
+ view.classList.toggle('single',listing.length===1);view.classList.toggle('square',['M-0337','P-0337'].includes(key))
+ for(const kind of listing){
+   const ref=kind==='ref',wipe=kind==='wipe',plate=elem('figure'),cap=elem('figcaption'),media=elem('div','media')
+   const title=ref?'Reference crop':wipe?'24 · Previous   /   25 · Revised':kind==='24'?'24 · Previous':'25 · Revised'
+   cap.append(elem('b','',title),elem('small','',ref?p.grid.join(' × '):p.size.join(' × ')))
+   plate.append(cap,media);view.append(plate);media.style.aspectRatio=p.size.join(' / ')
+   function picture(code,container){
+     const im=new Image(),link=elem('a');im.alt=title+' · '+data[key][1]
+     link.href=p[code];link.rel='noopener';link.target='_blank'
+     if(code==='ref'){
+       const [W,H]=p.native,[x,y,w,h]=p.crop
+       im.style.width=(100*W/w)+'%';im.style.height=(100*H/h)+'%'
+       im.style.left=(-100*x/w)+'%';im.style.top=(-100*y/h)+'%'
+     }
+     im.onerror=()=>{
+       const msg=elem('div','missing',ref?'Original image is local to the research machine.':'Render unavailable.')
+       if(ref){const a=elem('a','','Open the public source');a.href=data[key][3];a.target='_blank';a.rel='noopener';msg.append(a)}
+       media.replaceChildren(msg)
+     }
+     im.src=p[code]
+     if(container===media){link.append(im);container.append(link)}else container.append(im)
+   }
+   picture(wipe?'25':kind,media)
+   if(wipe){const layer=elem('div','edge');picture('24',layer);media.append(layer,elem('div','divider'))}
+ }
+ $('range').hidden=mode!=='wipe';move()
+ $('explain').textContent=data[key][2]
+
+ $('extra').textContent=p.ref?'The orthographic fit is approximate. The crop, pose, exposure and viewing direction change the reflections.':'The two renders use the same camera, frame and lighting. Arrow keys step between views.'
+ if(write)history.replaceState(null,'','#'+key+'/'+mode+(pins?'/marks':''))
+}
+function move(){
+ const n=$('range').querySelector('input').value
+ if(mode==='wipe'){
+   document.querySelector('.edge').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+   document.querySelector('.divider').style.left=n+'%'
+ }
+}
+function step(i){
+ const n=order[(order.length+order.indexOf(key)+i)%order.length]
+ show(n,!!pictures[key].ref===!!pictures[n].ref?mode:'',pins)
+}
+function read(){
+ const [k,m,d]=location.hash.slice(1).split('/')
+ show(k,m,d==='marks',false)
+}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1)
+$('range').querySelector('input').oninput=move
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+})
+read()
+</script></body></html>

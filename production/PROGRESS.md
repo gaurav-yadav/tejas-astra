@@ -2,10 +2,12 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [P5-r04 viewer](evidence/P5-r04/review.html) · [Independent findings](evidence/P5-r04/review.md) · [Archive](history/index.html#P5-r04)
 
-**20 December 2026 · [Mac visual 24](evidence/mac-visual-r24/Tejas-Mk1-visual-r24.blend).** The [shoulder highlight](evidence/mac-visual-r24/review.html#shoulderR/change) curves more smoothly. [Independent inspection](evidence/mac-visual-r24/review.md#independent-review) found no obvious change to sightlines. The [folded edge](evidence/mac-visual-r24/review.html#A3/pair) still looks broad. [Connections](flight/cockpit/CONNECTIONS.md) separates earlier browser fixtures, current Blender artwork and pending simulator tests. The [accepted P5-r04](../Tejas-Mk1.blend) stays at the root.
+**20 December 2026 · [Mac visual 25](evidence/mac-visual-r25/Tejas-Mk1-visual-r25.blend).** The [narrow edge](evidence/mac-visual-r25/review.html#P-0337/three) catches light beside a darker band. [Independent review](evidence/mac-visual-r25/review.md#independent-review) favoured it with a caveat about bright reflections. The [hood and panel in 24](evidence/mac-visual-r24/review.html#upper/24) carry forward with [checked visual indications](evidence/mac-visual-r25/display-check.json). The accepted P5-r04 at the root remains unchanged.
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 23</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 24</summary>
+
+**20 December 2026 · [Mac visual 24](evidence/mac-visual-r24/Tejas-Mk1-visual-r24.blend).** The [shoulder highlight](evidence/mac-visual-r24/review.html#shoulderR/change) curves more smoothly. [Independent inspection](evidence/mac-visual-r24/review.md#independent-review) found no obvious change to sightlines. The [folded edge](evidence/mac-visual-r24/review.html#A3/pair) still looks broad. [Connections](flight/cockpit/CONNECTIONS.md) separates earlier browser fixtures, current Blender artwork and pending simulator tests. The [accepted P5-r04](../Tejas-Mk1.blend) stays at the root.
 
 **20 December 2026 · [Mac visual 23](evidence/mac-visual-r23/Tejas-Mk1-visual-r23.blend).** [The fixed taper](evidence/mac-visual-r23/review.html#P-0337/three) now appears under both brakes. The [paint test](evidence/mac-visual-r23/diagnosis.html) isolates the extra return under the seam and shows the rejected low placement. [Independent inspection](evidence/mac-visual-r23/review.md#independent-review) passed the selected stills. The model reads slightly higher and crisper than the estimates. The existing movement and cockpit repeat passed.
 
