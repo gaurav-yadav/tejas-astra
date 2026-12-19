@@ -1,0 +1,68 @@
+{
+  "revision": "mac-cockpit-r03",
+  "sha256": "e4e1a6b3b7f8664b90dab1cf8fe48a1a0f8766959c4ab0755efa536aaa7587f8",
+  "frame": 1,
+  "grid": {
+    "L": {
+      "first_hit": {
+        "SM_TJ_HeadPad": 154,
+        "SM_TJ_HeadSeam_L": 22,
+        "SM_TJ_HeadPadSide_L": 30,
+        "SM_TJ_Seat": 55,
+        "SM_TJ_SeatWeb_L": 168,
+        "SM_TJ_Backrest": 88,
+        "SM_TJ_CabinShoulder_L": 28,
+        "SM_TJ_SeatFold_L": 170,
+        "SM_TJ_In_SillLiner_L": 616
+      },
+      "outside_count": 0
+    },
+    "R": {
+      "first_hit": {
+        "SM_TJ_HeadPad": 154,
+        "SM_TJ_HeadSeam_R": 22,
+        "SM_TJ_HeadPadSide_R": 30,
+        "SM_TJ_Seat": 55,
+        "SM_TJ_SeatWeb_R": 168,
+        "SM_TJ_Backrest": 88,
+        "SM_TJ_CabinShoulder_R": 28,
+        "SM_TJ_SeatFold_R": 170,
+        "SM_TJ_In_SillLiner_R": 616
+      },
+      "outside_count": 0
+    }
+  },
+  "sample_pixels": [
+    [
+      100,
+      929,
+      "SM_TJ_In_SillLiner_L"
+    ],
+    [
+      200,
+      864,
+      "SM_TJ_In_SillLiner_L"
+    ],
+    [
+      315,
+      790,
+      "SM_TJ_In_SillLiner_L"
+    ],
+    [
+      1595,
+      787,
+      "SM_TJ_In_SillLiner_R"
+    ],
+    [
+      1718,
+      867,
+      "SM_TJ_In_SillLiner_R"
+    ],
+    [
+      1835,
+      943,
+      "SM_TJ_In_SillLiner_R"
+    ]
+  ],
+  "method": "1920 x 1080 pixel centres from top left. Additional rays from the closed review eye toward the existing left and right flanges at x 2.26 to 3.46, every 0.01. Sample 0.011 to 0.021 below the path in 0.001 steps. All values are art coordinates. The test excludes the ends and different eye positions. No continuous seal or physical fit claim."
+}
