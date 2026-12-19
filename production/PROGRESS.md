@@ -2,10 +2,12 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [P5-r04 viewer](evidence/P5-r04/review.html) · [Independent findings](evidence/P5-r04/review.md) · [Archive](history/index.html#P5-r04)
 
-**20 December 2026 · [Mac visual 25](evidence/mac-visual-r25/Tejas-Mk1-visual-r25.blend).** The [narrow edge](evidence/mac-visual-r25/review.html#P-0337/three) catches light beside a darker band. [Independent review](evidence/mac-visual-r25/review.md#independent-review) favoured it with a caveat about bright reflections. The [hood and panel in 24](evidence/mac-visual-r24/review.html#upper/24) carry forward with [checked visual indications](evidence/mac-visual-r25/display-check.json). [Two lights on the main covers](evidence/mac-doors-24/review.html#both/302) show the opening narrowing to a seam in 24. The accepted P5-r04 at the root remains unchanged.
+**20 December 2026 · [Mac visual 26](evidence/mac-visual-r26/Tejas-Mk1-visual-r26.blend).** The [new upper test face](evidence/mac-visual-r26/review.html#A3/pair/marks) removes repeated numbers. The [packed comparison](evidence/mac-visual-r26/cards.html#373) uses the same synthetic values. The [smaller scales](evidence/mac-visual-r26/review.html#forward/change) lose contrast at a distance. A [corrected perspective](evidence/mac-visual-r26/review.html#high/change) replaces the initial high comparison in 26. The old high view in 24 is exterior. The accepted root remains unchanged.
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 24</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 25</summary>
+
+**20 December 2026 · [Mac visual 25](evidence/mac-visual-r25/Tejas-Mk1-visual-r25.blend).** The [narrow edge](evidence/mac-visual-r25/review.html#P-0337/three) catches light beside a darker band. [Independent review](evidence/mac-visual-r25/review.md#independent-review) favoured it with a caveat about bright reflections. The [hood and panel in 24](evidence/mac-visual-r24/review.html#upper/24) carry forward with [checked visual indications](evidence/mac-visual-r25/display-check.json). [Two lights on the main covers](evidence/mac-doors-24/review.html#both/302) show the opening narrowing to a seam in 24. The accepted P5-r04 at the root remains unchanged.
 
 **20 December 2026 · [Mac visual 24](evidence/mac-visual-r24/Tejas-Mk1-visual-r24.blend).** The [shoulder highlight](evidence/mac-visual-r24/review.html#shoulderR/change) curves more smoothly. [Independent inspection](evidence/mac-visual-r24/review.md#independent-review) found no obvious change to sightlines. The [folded edge](evidence/mac-visual-r24/review.html#A3/pair) still looks broad. [Connections](flight/cockpit/CONNECTIONS.md) separates earlier browser fixtures, current Blender artwork and pending simulator tests. The [accepted P5-r04](../Tejas-Mk1.blend) stays at the root.
 
