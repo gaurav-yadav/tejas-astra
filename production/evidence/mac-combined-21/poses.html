@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>21 · Whole aircraft pose checks</title>
+<link href="../mac-visual-r12/look.css" rel="stylesheet">
+<style>
+:root{--rail:#101b25}
+main{max-width:1760px}
+header a{font-size:.905rem}
+h1{font-size:clamp(1.75rem,3.05vw,2.8rem);margin:16px 0 7px}
+p{max-width:107ch}
+#shots{margin:10px auto 14px;gap:6px}
+#shots button,#modes button{font-size:.905rem;padding:.41em .76em;min-height:36px}
+#shots span{color:var(--sub);font-variant-numeric:tabular-nums;font-weight:400;margin-left:.42em}
+#shots button[aria-pressed=true] span{color:#215c5a}
+.bar{padding:11px 0}
+#tools{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:4px 0 4px}
+#tools nav{gap:7px}
+#style{font-size:.91rem;min-height:36px;max-width:100%}
+#board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:13px;row-gap:10px}
+#board.one{grid-template-columns:1fr;max-width:1190px;margin:auto}
+#board img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+#board figure{position:relative}
+figcaption{font-size:1.03rem}
+figcaption small{font-size:.9rem}
+.mix b{color:var(--gold)}
+.plate{display:block;overflow:hidden;border-radius:7px;background:#111c29}
+.plate:focus-visible{box-shadow:0 0 0 2px var(--mint)}
+#tag{color:var(--gold);letter-spacing:.045em}
+#comment{margin-top:18px}
+#other{gap:18px}
+#other .mini{margin-left:auto}
+.dim{color:var(--sub)}
+button[aria-pressed=true] .dim{color:#26514c}
+@media(max-width:740px){#board{grid-template-columns:1fr}.bar{gap:8px}#shots button,#modes button,#style{font-size:.828rem;min-height:33px;padding:.35em .55em}#other .mini{margin-left:0}#other{gap:10px}#shots{gap:5px}#shots span{display:none}h1{margin-top:12px}#title{font-size:1.13rem}#tag{font-size:.75rem}}
+</style></head>
+<body><main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; 21 &nbsp;·&nbsp; WHOLE AIRCRAFT</b>
+<nav><a href="../mac-visual-r21/Tejas-Mk1-visual-r21.blend">Open aircraft</a><a href="poses.md">Findings</a><a href="../mac-visual-r21/review.html">Cockpit</a><a href="../../flight/MAC_MOTION.md">Motion notes</a></nav></header>
+<h1>Which parts move together?</h1>
+<p>Keep the camera still while you switch tanks or compare rear positions. <strong>Saved</strong> follows the aircraft timeline. <strong style="color:var(--gold)">Mixed</strong> borrows the rear poses from other frames for a temporary visual check.</p>
+<nav id="shots" aria-label="Aircraft view"></nav>
+<div id="tools" class="bar"><nav id="modes" aria-label="Comparison type"></nav>
+<nav aria-label="Options"><select id="style" aria-label="Appearance"></select><button id="flip" aria-label="Switch appearance">Swap</button><button id="back" aria-label="Previous camera">←</button><button id="next" aria-label="Next camera">→</button></nav></div>
+<div class="bar"><h2 id="title"></h2><output id="tag"></output></div>
+<div id="board" aria-live="polite"></div>
+<p class="hint" id="comment"></p>
+<p class="mini" id="limit"></p>
+<footer class="row under" id="other"><a href="scrub-clean.json">Clean scrub</a><a href="scrub-pair.json">Paired scrub</a><a href="mixed-check.json">Separation checks</a><a href="pose-records.json">Capture log</a><span class="mini">Arrow keys change camera. Select a render to see its original size.</span></footer>
+</main><script src="poses.js"></script>
+<script>
+const catalogue={
+ port:['Open L','Canopy and left rear quarter','The open canopy stays on its right support. Check the left brake recess against the near wing edge and the fixed pale strip.'],
+ right:['Open R','Canopy and right rear quarter','The view across the hinge reverses what is visible inside the cockpit. Check the near root and the angle of the rear edge.'],
+ wheel:['Turn L','Wheel roll with the carrier turned left','Check the bright forward lamps and both tyre faces as the rack turns. The mixed setting puts the rear surfaces under a different silhouette.'],
+ turn:['Turn R','Wheel roll with the carrier turned right','The second angle looks back across the nose. The lights have dimmed. The two wheels share the carrier.'],
+ rise:['Rise','Body rising above the wheels','Compare the far leg below the body and the near tyre against the floor. This is an illustrated loading change.'],
+ tuck:['Retract','Nose moving forward and mains moving aft','The near tank masks part of the main opening. Swap to the clean view to see the attached cover and the body flap.'],
+ keel:['Below','Main closures from below','Both sets of panels approach the belly. The narrow main-door line is easier to judge here. The upper brakes are hidden.'],
+ unfold:['Extend','Gear emerging on the opposite side','Check the return through the two forward openings and the near main slot. Look at the attached covers and independent body flaps.'],
+ lamp:['Extended','Legs fully extended','Inspect the returned doors, lit forward cluster and near main tyre below the wing. The body has yet to settle.'],
+ cross:['Settle','Midway through the settling pose','The floor stays fixed in height. The two brakes are partly raised. Compare the rudder and inner and outer wing edges.'],
+ landing:['Brakes','Raised brakes and gear down','The saved frame already has raised upper brakes. The mixed view adds the opposite rear-edge pose and lets you check the opening against the fin.'],
+ plan:['Above','Both raised brakes from above','Check both brake panels, their recesses and the separation at each wing root. The wing hides most of the tanks.'],
+ rear:['Behind','Rear silhouette with the wheels down','Read the upper brakes against the fin, both trailing edges, the wheel centres and the lower tank profiles.']
+}
+const keys=Object.keys(catalogue).filter(k=>variants[k])
+const modes={loads:'Clean + tanks',rear:'Saved + mixed',grid:'All four',single:'One frame'}
+const opts={loads:{saved:'Saved pose',mixed:'Mixed pose'},rear:{clean:'Clean aircraft',pair:'With tanks'},single:{saved:'Saved · clean',pair:'Saved · tanks',mixed:'Mixed · clean',both:'Mixed · tanks'},grid:{}}
+const $=id=>document.getElementById(id),el=(tag,str)=>{const n=document.createElement(tag);if(str)n.textContent=str;return n}
+let name,mode,choice
+function tab(box,label,active,run){
+ const n=el('button',label);n.setAttribute('aria-pressed',String(active));n.onclick=run;$(box).append(n);return n
+}
+function change(k,m,c,write=true){
+ name=keys.includes(k)?k:keys.includes('landing')?'landing':keys[0]
+ mode=Object.keys(modes).includes(m)?m:'rear'
+ const list=Object.keys(opts[mode])
+ choice=list.includes(c)?c:list[0]||'all'
+ const r=variants[name],[label,title,info]=catalogue[name]
+ for(const s of ['shots','modes','style','board'])$(s).replaceChildren()
+ for(const key of keys)tab('shots',catalogue[key][0],name===key,()=>change(key,mode,choice)).append(el('span',String(variants[key].frame)))
+ for(const [m,txt]of Object.entries(modes))tab('modes',txt,m===mode,()=>change(name,m,choice))
+ for(const key of list)$('style').append(new Option(opts[mode][key],key,false,choice===key))
+ $('style').hidden=$('flip').hidden=!list.length
+ $('title').textContent=title
+ const [base,edges,brakes]=r.sources
+ $('tag').textContent='FRAME  '+base+'   ·   '+(keys.indexOf(name)+1)+' / '+keys.length
+ let styles=[]
+ if(mode==='loads')styles=choice==='saved'?['Saved','SavedPair']:['Mix','MixPair']
+ if(mode==='rear')styles=choice==='clean'?['Saved','Mix']:['SavedPair','MixPair']
+ if(mode==='grid')styles=['Saved','SavedPair','Mix','MixPair']
+ if(mode==='single')styles=[{saved:'Saved',pair:'SavedPair',mixed:'Mix',both:'MixPair'}[choice]]
+ $('board').classList.toggle('one',styles.length===1)
+ for(const id of styles){
+   const mixed=id.startsWith('Mix'),paired=id.endsWith('Pair')
+   const caption=(mixed?'Mixed':'Saved')+' · '+(paired?'With tanks':'Clean')
+   const f=el('figure'),desc=el('figcaption'),a=el('a'),pic=new Image()
+   if(mixed)f.className='mix'
+   desc.append(el('b',caption),el('small',mixed?'Edges '+edges+' · brakes '+brakes:'All parts at '+base))
+   a.href=pic.src=r.views[id];a.target='_blank';a.rel='noopener';a.className='plate'
+   pic.alt=caption+' · '+title;a.append(pic);f.append(desc,a);$('board').append(f)
+ }
+ $('comment').textContent=info
+ $('limit').textContent='Mixed views keep the gear, wheel turn, canopy and body at frame '+base+'. The rudder and four rear wing panels use frame '+edges+'. The two upper brakes use frame '+brakes+'. These combinations are for visual inspection only.'
+ if(write)history.replaceState(null,'','#'+[name,mode,choice].join('/'))
+}
+function read(){const [k,m,c]=location.hash.slice(1).split('/');change(k,m,c,false)}
+function step(d){change(keys[(keys.indexOf(name)+keys.length+d)%keys.length],mode,choice)}
+$('style').onchange=e=>change(name,mode,e.target.value)
+$('flip').onclick=()=>{const vals=Object.keys(opts[mode]);change(name,mode,vals[(vals.indexOf(choice)+1)%vals.length])}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1)
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.metaKey||e.ctrlKey||e.altKey)return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
+})
+read()
+</script></body></html>

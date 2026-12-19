@@ -2,7 +2,7 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [P5-r04 viewer](evidence/P5-r04/review.html) · [Independent findings](evidence/P5-r04/review.md) · [Archive](history/index.html#P5-r04)
 
-**20 December 2026 · [Mac visual 21](evidence/mac-visual-r21/Tejas-Mk1-visual-r21.blend).** [The test menu](evidence/mac-visual-r21/review.html#panel/373/change/crop) is clearer, and three screens now catch a stronger reflection. [Independent review](evidence/mac-visual-r21/review.md#independent-review) passed the sampled stills with a glare caveat. All 32 actions and the geometry carry forward from 20. The [2017 low view](evidence/mac-visual-r21/review.html#front/1/pair/marks) leaves the keypad and grip positions uncertain. P5-r04 remains accepted.
+**20 December 2026 · [Mac visual 21](evidence/mac-visual-r21/Tejas-Mk1-visual-r21.blend).** [The test menu](evidence/mac-visual-r21/review.html#panel/373/change/crop) is clearer, and three screens now catch a stronger reflection. [Independent review](evidence/mac-visual-r21/review.md#independent-review) passed the sampled stills with a glare caveat. All 32 actions and the geometry carry forward from 20. [52 combined-pose images](evidence/mac-combined-21/poses.html#landing/rear/pair) passed [independent inspection](evidence/mac-combined-21/poses.md#independent-review). The [2017 low view](evidence/mac-visual-r21/review.html#front/1/pair/marks) leaves the keypad and grip positions uncertain. P5-r04 remains accepted.
 
 <details>
 <summary>Earlier Mac studies · cockpit and exterior through visual 20</summary>

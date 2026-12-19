@@ -6,7 +6,7 @@
 
 **P5-r04 is the accepted exterior.** On 17 December 2026 the user selected this single-seat aircraft as the one working build. It wears the fictional Indian Air Force identity **LA-5097**. It opens parked with the canopy closed, the seat empty and the optional tanks hidden. The exterior includes a cockpit visible through the glass.
 
-**[Mac visual 21](production/evidence/mac-visual-r21/Tejas-Mk1-visual-r21.blend)** · [Read the panel](production/evidence/mac-visual-r21/review.html#panel/373/change/crop) · [Test the glare](production/evidence/mac-visual-r21/review.html#rightCard/373/change) · [Check the footage](production/evidence/mac-visual-r21/review.html#front/1/pair/marks) · [Evidence](production/evidence/mac-visual-r21/review.md). Start here for the combined visual study. The updated glass and keypad reuse the existing cockpit, synthetic examples and 673-frame animation. In-simulator behaviour is still untested.
+**[Mac visual 21](production/evidence/mac-visual-r21/Tejas-Mk1-visual-r21.blend)** · [Read the panel](production/evidence/mac-visual-r21/review.html#panel/373/change/crop) · [Test the glare](production/evidence/mac-visual-r21/review.html#rightCard/373/change) · [Check the footage](production/evidence/mac-visual-r21/review.html#front/1/pair/marks) · [Compare the moving groups](production/evidence/mac-combined-21/poses.html#landing/rear/pair) · [Evidence](production/evidence/mac-visual-r21/review.md). Start here for the combined visual study. The updated glass and keypad reuse the existing cockpit, synthetic examples and 673-frame animation. In-simulator behaviour is still untested.
 
 <details>
 <summary>Earlier visual studies · 10 through 20</summary>
