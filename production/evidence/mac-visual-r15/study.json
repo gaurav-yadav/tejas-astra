@@ -1,0 +1,164 @@
+{
+  "revision": "mac-visual-r15",
+  "file": "Tejas-Mk1-visual-r15.blend",
+  "sha256": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+  "direct_parent": "production/evidence/mac-visual-r14/Tejas-Mk1-visual-r14.blend",
+  "direct_parent_sha256": "85f82ce22545b5eb7356a441c52e9f7c1b65e2dfe6b3e3271205036a5f90beb2",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Synthetic upper instruments, a five-cap row, subdued keypad test card and paired outboard windows. No control assignments or inferred real menu. All flight values match the existing study.",
+  "changes": {
+    "left_row": {
+      "name": "SM_TJ_In_ShoulderKeys_L",
+      "finish": "M_TJ_Study_Pearl",
+      "visible": 5,
+      "prior": 3,
+      "centre_y": [
+        0.114,
+        0.1305,
+        0.14700000000000002,
+        0.1635,
+        0.18
+      ]
+    },
+    "manifest": "4df127a136423f1cf4bf049fa020886c187cd1de26d93d24d53ff2bc674f60ca",
+    "mounts": {
+      "SM_TJ_In_Standby_L": {
+        "caps": [
+          31
+        ],
+        "slot": 3,
+        "mat": "M_TJ_Study15_left",
+        "uv": "Test face"
+      },
+      "SM_TJ_In_Standby_R": {
+        "caps": [
+          31
+        ],
+        "slot": 3,
+        "mat": "M_TJ_Study15_right",
+        "uv": "Test face"
+      },
+      "SM_TJ_In_WindowStrip_L": {
+        "caps": [
+          31,
+          111
+        ],
+        "slot": 3,
+        "mat": "M_TJ_Study15_strip",
+        "uv": "Test face"
+      },
+      "SM_TJ_In_WindowStrip_R": {
+        "caps": [
+          31,
+          111
+        ],
+        "slot": 3,
+        "mat": "M_TJ_Study15_strip",
+        "uv": "Test face"
+      },
+      "SM_TJ_In_KeypadHousing": {
+        "caps": [
+          51
+        ],
+        "slot": 5,
+        "mat": "M_TJ_Study15_key",
+        "uv": "Test face"
+      }
+    },
+    "emission": {
+      "left": 1.19,
+      "right": 1.22,
+      "key": 0.55,
+      "strip": 0.33
+    }
+  },
+  "delta": {
+    "objects": {
+      "new": [],
+      "changed": []
+    },
+    "shapes": {
+      "new": [],
+      "changed": [
+        "SM_TJ_In_ShoulderKeys_L"
+      ]
+    },
+    "curves": {
+      "new": [],
+      "changed": []
+    },
+    "uvs": {
+      "new": [
+        "SM_TJ_In_KeypadHousing / Test face",
+        "SM_TJ_In_Standby_L / Test face",
+        "SM_TJ_In_Standby_R / Test face",
+        "SM_TJ_In_WindowStrip_L / Test face",
+        "SM_TJ_In_WindowStrip_R / Test face"
+      ],
+      "changed": []
+    },
+    "slots": {
+      "new": [],
+      "changed": [
+        "SM_TJ_In_KeypadHousing",
+        "SM_TJ_In_Standby_L",
+        "SM_TJ_In_Standby_R",
+        "SM_TJ_In_WindowStrip_L",
+        "SM_TJ_In_WindowStrip_R"
+      ]
+    },
+    "actions": {
+      "new": [
+        "AN_TJ_Study15_left",
+        "AN_TJ_Study15_right"
+      ],
+      "changed": []
+    },
+    "packed": {
+      "new": [
+        "UPPER TEST • key",
+        "UPPER TEST • left",
+        "UPPER TEST • right",
+        "UPPER TEST • strip"
+      ],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/study.py": "b0192adb84cf88bd9e92ccaac0c11fa5c5e1acf6b2ceb7dbebcacc53cd846f9a",
+    "production/flight/visual/r15/pass_art.py": "eb5f5720aaa6e2f959af86c390fb7980e5eb6e504b37ee7c2fa38f70a54e2765",
+    "production/flight/visual/r15/row.py": "0d7fb8a2723833cc180e0d60c8b7a0de6c40e2674f94838e904ca2908849a364"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "dbdc517bddd971b3f955ed274b0af00a9a30f22df0144b29db254a12ba5e394a",
+    "shapes": "7cd48ed6582c29aed59690bdd8ee1426a33976e5366392ee8262243878716997",
+    "curves": "b2e017bf829e2b5ca30bf9c3cbfd1daa6adc483b6051a421873f41cfe4736285",
+    "uvs": "a56e15affbac881df1c8aeff3159a2db3c3882ba7e20cb51eb98e6cb33267f8d",
+    "slots": "5df86626e23ca7c80c43a5771cfc1a14af58dc51c499536baf728a1ab5a5cd7a",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "06f06da20ab76ed1cb93b4ddd791c3028c2d898f765fe0ff069dc0df396ec4f6",
+    "packed": "3d8d599bc19026b13f0b7daaf634958a470877a01887e4c012774da7278465cf"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "dbdc517bddd971b3f955ed274b0af00a9a30f22df0144b29db254a12ba5e394a",
+    "shapes": "ce1f6f1e27f85806c9016a9d29b037b653f3b27629c710f51457c6f8314d94fd",
+    "curves": "b2e017bf829e2b5ca30bf9c3cbfd1daa6adc483b6051a421873f41cfe4736285",
+    "uvs": "fbd6a266ee32dbc783780a7e353ca76f7a84a3f2c8ebc32f96e72aeee4edfd52",
+    "slots": "cb1b9556ab469f5b7a202af88bbf2355e026db63453a70aca55539b0127cf5ad",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "d55a8d6c7ecef1de9259a079de88934d3af203418acfe744f94972cd8b294e1b",
+    "packed": "5292d33deac5b09f86d9547af28289447a3e92677281e760e8c5ef85e57c3d96"
+  },
+  "new_data_maps": {
+    "UPPER TEST • key": "66cc73458130ca5525a3a93e2c9fb9aecd5e2be89936438b618a60e91adebbb1",
+    "UPPER TEST • left": "4f2315536012b33cd46c38b14184d146a4f52f4782a4abfab9897f58716929b2",
+    "UPPER TEST • right": "50035280d4e6019c54d46be8090dd3a1847a515b7a745ac2a93074083db467c2",
+    "UPPER TEST • strip": "c7d6d6beb987a1176d3561429bf2cde7f7366db6639558f4f662036ae219c9a7"
+  }
+}
