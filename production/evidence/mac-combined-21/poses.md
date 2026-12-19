@@ -1,6 +1,6 @@
 # Tejas Mk1 · Combined poses on visual 21
 
-[Open the comparison](poses.html#landing/rear/clean) · [Selected aircraft](../mac-visual-r21/Tejas-Mk1-visual-r21.blend) · [Cockpit comparison](../mac-visual-r21/review.html#panel/373/change) · [Motion checklist](../../flight/MAC_MOTION.md)
+[Open the comparison](poses.html#landing/rear/clean) · [Contact retest](ground.html#601/all/marks) · [Selected aircraft](../mac-visual-r21/Tejas-Mk1-visual-r21.blend) · [Cockpit comparison](../mac-visual-r21/review.html#panel/373/change) · [Motion checklist](../../flight/MAC_MOTION.md)
 
 **One aircraft, no new animation keys.** These are original renders of the [verified r21 file](../mac-visual-r21/reopen.json). Choose **Saved + mixed** to compare rear positions. **Clean + tanks** toggles only the optional appearance at a fixed pose. **All four** shows both comparisons from one camera. The work took place in separate background Blender sessions. No review overrides, ground strip or cameras were saved into the aircraft.
 

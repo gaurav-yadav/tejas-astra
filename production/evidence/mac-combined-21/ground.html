@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rollout contact · Tejas Mk1 · 21</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#0d151c;color:#eef4f8;font:16px/1.48 system-ui,-apple-system,sans-serif}
+body{max-width:1460px;padding:clamp(14px,2.3vw,34px);margin:auto}a{color:#99e4d6;text-underline-offset:.2em}
+nav,header,.line,.group{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}nav,header,.line{justify-content:space-between}
+nav{font-size:.85rem}nav b,#frame,.tag{color:#8cdbca;font:600 .79rem/1.4 ui-monospace,monospace;letter-spacing:.08em}
+nav a{margin-left:.68rem}h1{font-size:clamp(1.6rem,3.5vw,2.36rem);font-weight:680;line-height:1.1;letter-spacing:-.035em;margin:1.1rem 0 .72rem}
+p{margin:.55rem 0;color:#b4c2cc;font-size:.94rem;max-width:96ch}button{color:inherit;cursor:pointer;background:#15232f;border:1px solid #354b5e;border-radius:.44rem;padding:.44rem .84rem;font-family:inherit;font-weight:600;font-size:.9rem;min-height:38px}
+button:hover{border-color:#94ded0}button[aria-pressed=true]{color:#112824;background:#9ceedd;border-color:#9ceedd}button:focus-visible,a:focus-visible{outline:3px solid #fec785;outline-offset:3px}
+.line{border-top:1px solid #273845;padding:.85rem 0 .45rem;margin-top:.65rem}#frame{font-size:1rem;letter-spacing:.03em}
+#views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem .9rem;margin:1rem 0}
+#views.solo{grid-template-columns:minmax(0,1fr);max-width:1100px;margin-inline:auto}
+figure{margin:0;min-width:0}figcaption{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.89rem;margin-bottom:.4rem}
+figcaption a{font-size:.79rem}span.tag{font-size:.78rem;margin-right:.5rem}
+.box{position:relative;aspect-ratio:16/9;padding:0;display:block;overflow:hidden;min-height:0;width:100%;border-radius:.32rem;border:1px solid #374550;cursor:zoom-in}
+.solo .box{cursor:zoom-out}.box img{display:block;width:100%;height:100%}
+.marker{position:absolute;width:12%;border-bottom:1.5px solid #91ffe9;transform:translate(-50%,0);filter:drop-shadow(0 1px 1px #061627)}
+.marker:before{content:"";position:absolute;left:50%;top:.42rem;width:6px;height:6px;border:solid #91ffe9;border-width:2px 2px 0 0;transform:translateX(-50%)rotate(-45deg)}
+aside{border-top:1px solid #304351;padding:.7rem 0;color:#b7c9d2;font-size:.88rem}aside strong{color:#ecf6f7}#reading{margin-bottom:.4rem}
+@media(min-width:950px) and (min-height:740px){#views:not(.solo){max-width:clamp(790px,calc(177.77vh - 562px),100%);margin-inline:auto}.line{margin-top:.38rem;padding-top:.6rem}#views{margin-top:.55rem}body{padding-top:18px}}
+@media(max-width:700px){#views{grid-template-columns:minmax(0,1fr)}button{padding:.4rem .64rem}.group{gap:.35rem}nav a{margin:0 .7rem 0 0}.line{gap:.75rem}#frame{font-size:.9rem}}
+</style></head>
+<body>
+<nav><b>TEJAS MK1　/　VISUAL 21</b><div><a href="poses.html#landing/rear/clean">Combined poses</a><a href="ground.md">Review notes</a><a href="../mac-visual-r21/Tejas-Mk1-visual-r21.blend">Blender 21</a></div></nav>
+<header><h1>Main wheels on rollout</h1><div id="frame"></div></header>
+<p id="reading" aria-live="polite"></p>
+<div class="line">
+<div id="frames" class="group" role="group" aria-label="Rollout frame"></div>
+<div class="group" role="group" aria-label="View"><button data-v="all">All</button><button data-v="W">Wide</button><button data-v="X">Aft</button><button data-v="L">Left</button><button data-v="R">Right</button></div>
+<button id="marks" aria-pressed="false">Floor guides</button></div>
+<div id="views"></div>
+<aside><strong>Read the edge of the tyre.</strong> The broad shadow under the aircraft makes contact difficult to judge in the wide view. Match the bottom of each main wheel to the same moving studio floor. The guides mark its projected height directly under the lowest sampled tread points. Left and right refer to the seated pilot.
+<p>Use ← and → for the five saved poses. Click any image to enlarge. Press G for guides or Esc to return. The aircraft, lights and floor are the same across each set. These views check appearance at selected instants. They leave hidden gaps and real loading unresolved.</p></aside>
+<script src="ground.js"></script>
+<script>
+const $=id=>document.getElementById(id),labels={W:"Original wide frame",X:"Aft · both mains",L:"Port · left main",R:"Starboard · right main"}
+const captions=["The body is high at the start of the return. Compare the tyres with the two small patches of shade underneath.","The body settles and the brakes rise. Follow the marks on the rims.","The body is down, the brakes raised and the wheels still turning.","The brakes are flush and wheel travel stops. Compare the contact edges with frame 601.","The final held pose keeps the same stance as frame 657."]
+let f=601,view="all",marks=false
+for(const n of checks.frames){const b=document.createElement('button');b.textContent=n;b.dataset.f=n;b.onclick=()=>{f=n;draw()};$('frames').append(b)}
+function draw(push=true){
+ const i=checks.frames.indexOf(f)
+ $('reading').textContent=captions[i]
+ $('frame').textContent="FRAME "+f+"　/　"+(i+1)+" OF 5"
+ document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.f===f))
+ document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view))
+ $('marks').setAttribute('aria-pressed',marks)
+ const host=$('views');host.replaceChildren();host.classList.toggle('solo',view!=='all')
+ for(const k of view==='all'?['W','X','L','R']:[view]){
+  const id=k+'-'+f,d=checks.views[id],src='ground/'+id+'.webp',fig=document.createElement('figure')
+  fig.innerHTML='<figcaption><b><span class="tag">'+f+'</span>'+labels[k]+'</b><a href="'+src+'">Original size</a></figcaption><button class="box"><img src="'+src+'" alt="'+labels[k]+' at frame '+f+'"></button>'
+  const box=fig.querySelector('button')
+  box.onclick=()=>{view=view==='all'?k:'all';draw()}
+  box.setAttribute('aria-label',view==='all'?'Enlarge '+labels[k]:'Return to all views')
+  if(marks)for(const a of Object.values(d.feet||{})){
+   const line=document.createElement('span');line.className='marker'
+   line.style.left=a.floor[0]*100/d.size[0]+'%';line.style.top=a.floor[1]*100/d.size[1]+'%'
+   box.append(line)
+  }
+  host.append(fig)
+ }
+ if(push)history.replaceState(null,'','#'+f+'/'+view+(marks?'/marks':''))
+}
+function read(){
+ const [n,v,g]=location.hash.slice(1).split('/')
+ f=checks.frames.includes(+n)?+n:601;view=Object.hasOwn(labels,v)?v:'all';marks=g==='marks';draw(false)
+}
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{view=b.dataset.v;draw()})
+$('marks').onclick=()=>{marks=!marks;draw()}
+onhashchange=read
+onkeydown=e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey)return
+ if(e.key==='Escape')view='all'
+ else if(e.key.toLowerCase()==='g')marks=!marks
+ else if(['ArrowLeft','ArrowRight'].includes(e.key))f=checks.frames[(checks.frames.indexOf(f)+(e.key==='ArrowRight'?1:4))%5]
+ else return
+ e.preventDefault();draw()
+}
+read()
+</script></body></html>
