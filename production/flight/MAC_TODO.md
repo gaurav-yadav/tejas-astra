@@ -2,7 +2,7 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
-**19 December 2026 · [09](#09--18-h--correct-the-agreed-priorities) in progress.** The [08 review](../evidence/mac-visual-r08/review.md#independent-decision) identified a low crown, heavy fin outline and high forward inserts. [Correction brief](../evidence/mac-visual-r09/brief.md) · [Current selected 06 Blender study](../evidence/mac-visual-r06/Tejas-Mk1-visual-r06.blend) · [91 views](../evidence/mac-visual-r08/review.html) · [Both sides of LA-5021](../evidence/mac-visual-r08/near/review.html) · [Review log](#review-log). Preserve the [03 front layout](../evidence/mac-visual-r03/review.html#pilot/day/after). Extra side switches await installed evidence. P5-r04 and the [r04 cockpit](#5-reconcile-the-panel-and-refine-the-interior) remain intact.
+**19 December 2026 · [09 passed its retest](../evidence/mac-visual-r09/review.md#independent-decision).** [Current Blender study](../evidence/mac-visual-r09/Tejas-Mk1-visual-r09.blend) · [57 comparisons](../evidence/mac-visual-r09/review.html#runR/day/three) · [Where the height sits](../evidence/mac-visual-r09/height.html) · [Review log](#review-log). The [air brakes](#air-brakes--additional-user-finding) are the next visual priority on a separate copy. Preserve the [03 front layout](../evidence/mac-visual-r03/review.html#pilot/day/after). Extra side switches await installed evidence. P5-r04 and the [r04 cockpit](#5-reconcile-the-panel-and-refine-the-interior) remain intact.
 
 ## Two-hour checkpoints
 
@@ -108,14 +108,14 @@ The hour labels are cumulative targets. Tick a task when its result has been che
 ### 09 · 18 h · Correct the agreed priorities
 
 - [x] Assign only the issues selected in 08. The [three corrections](../evidence/mac-visual-r09/brief.md) name the owner, references, target views and stop conditions.
-- [ ] Compare each correction with the 16 h build under the same lighting. Revert changes that hurt other views.
+- [x] Compare each correction with the 16 h build under the same lighting. Revert changes that hurt other views.
 
-**Review** · Keep, revise or drop each correction. Stop if the remaining differences depend on unavailable evidence.
+**Review** · [HOLD then PASS](../evidence/mac-visual-r09/review.md#independent-decision). Keep all three. The fin is still short above its foot, while the [standing height](../evidence/mac-visual-r09/height.html) is close. Revisit stance and exposed fin together if stronger evidence emerges.
 
 ### Air brakes · Additional user finding
 
 - [x] Inspect the [AFP view of LA-5021](../evidence/mac-visual-r08/near/review.html#runR/day/reference) against the [closed surface](../evidence/mac-visual-r06/v06/aftR-day.png). The existing marks sit on the body. The photo shows them on a raised panel over a shadowed opening.
-- [ ] Verify both closed sides, visible apertures, front tabs and recess. Treat the less visible side when open, the pose angle, depth and obscured internal detail as provisional.
+- [x] Verify both closed sides, visible apertures, front tabs and recess in the [photo and landing records](../../References/Airbrakes-19/README.md). Treat the less visible side when open, the pose angle, depth and obscured internal detail as provisional.
 - [ ] Keep 09 intact. Start the additional artwork on a separate copy, preserving the existing actions, front-panel layout and clean opening pose. Compare both sides up close and at full-aircraft scale. Show the raised position as a static visual check.
 
 ### 10 · 20 h · Deliver one reviewed candidate
@@ -145,6 +145,7 @@ Append a row at each checkpoint. Include actual elapsed work time, links to the 
 | 06 · 19 Dec | 30 min 2 s since 05 · 13:23:46–13:53:48 UTC | [Blender study](../evidence/mac-visual-r06/Tejas-Mk1-visual-r06.blend) · [Overview](../evidence/mac-visual-r06/overview.png) · [87 pairs](../evidence/mac-visual-r06/review.html) · [Independent findings](../evidence/mac-visual-r06/review.md#independent-decision) | Scripted rear outline, metal, tread, touch and display-glass treatment. Selected by eye. HOLD for two missing shaded pairs, then PASS. Slightly soft rear perimeter and a dark inherited door opening at 306. | Keep. Two planned blocks to 08. | Delegated finish. Keep the 03 front panel and defer side switches. Check existing poses and the photos in several lights. |
 | 07 · 19 Dec | 30 min 10 s to first decision · 13:53:48–14:23:58 UTC | [Same 06 file](../evidence/mac-visual-r07/study.json) · [Overview](../evidence/mac-visual-r07/overview.png) · [149 lighting pairs](../evidence/mac-visual-r07/review.html) · [Additional views](../evidence/mac-visual-r08/near/review.html) | Scripted lights and captures, manual photo picks. [HOLD for another angle, then PASS](../evidence/mac-visual-r07/review.md#independent-decision) with LA-5021 and the eye-turn tests. The fin still reads low. | Retest overlapped 08. No new model saved for 07. | Keep the finish. Confirm the affected shapes before closure. |
 | 08 · 19 Dec | 14 min 10 s since the 07 decision · 14:23:58–14:38:08 UTC | [Same 06 file](../evidence/mac-visual-r08/study.json) · [Overview](../evidence/mac-visual-r08/overview.png) · [91 views](../evidence/mac-visual-r08/review.html) · [Findings](../evidence/mac-visual-r08/review.md#independent-decision) | Scripted reopen, cards and cameras. Hand-reviewed profiles. Excluded two incorrectly offset renders. PASS on the 07 retest and HOLD for early finish. Return-direction frames needed. | Use the two remaining planned blocks. The weekly meter shows 42% remaining. | Proceed with the [three selected corrections](../evidence/mac-visual-r09/brief.md). Hold the seat, wing root, aft strip and gear. |
+| 09 · 19 Dec | 34 min 24 s since 08 · 14:38:08–15:12:32 UTC | [Study](../evidence/mac-visual-r09/Tejas-Mk1-visual-r09.blend) · [Overview](../evidence/mac-visual-r09/overview.png) · [83 pairs](../evidence/mac-visual-r09/review.html) · [Height](../evidence/mac-visual-r09/height.html) | Scripted rise, edge return and lower inserts. Hand-selected profile picks. [HOLD on height, then PASS](../evidence/mac-visual-r09/review.md#independent-decision). The division between standing height and exposed fin remains open. | Keep all three and review the additional visual finding in the final candidate. | User identified the raised brake and supplied [landing footage](https://www.youtube.com/shorts/7BURXIhxDmM). Keep checkpoint backups on the separate branch. |
 
 - **Continue** when the improvement is visible and the other views hold up.
 - **Change approach** when a fix harms another view, rests on conflicting evidence or adds substantial time. Show the trade-off and propose the smallest useful alternative.

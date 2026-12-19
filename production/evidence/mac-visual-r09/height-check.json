@@ -1,0 +1,43 @@
+{
+  "page": "f503042b3a0db3807cd4b0165333bcffe425dced9383c174c665d413c3689379",
+  "method": "Offline images, five markers per side, marker toggle, angle sensitivity, table and viewport bounds.",
+  "checks": [
+    {
+      "width": 1480,
+      "height": 982,
+      "crop": "#runR",
+      "angleChangesReading": true
+    },
+    {
+      "width": 1480,
+      "height": 982,
+      "crop": "#runL",
+      "angleChangesReading": true
+    },
+    {
+      "width": 1480,
+      "height": 982,
+      "crop": "#hal",
+      "angleChangesReading": true
+    },
+    {
+      "width": 390,
+      "height": 910,
+      "crop": "#runR",
+      "angleChangesReading": true
+    },
+    {
+      "width": 390,
+      "height": 910,
+      "crop": "#runL",
+      "angleChangesReading": true
+    },
+    {
+      "width": 390,
+      "height": 910,
+      "crop": "#hal",
+      "angleChangesReading": true
+    }
+  ],
+  "errors": []
+}

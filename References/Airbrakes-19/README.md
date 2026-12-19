@@ -1,0 +1,29 @@
+# Tejas Mk1 · Air brakes
+
+[Mac checklist](../../production/flight/MAC_TODO.md#air-brakes--additional-user-finding) · [09 baseline](../../production/evidence/mac-visual-r09/review.html#rearJoinR/day/after) · [Runway fit](../Finish-19f/README.md) · [Numbered guide](../../Tejas-Mk1-photo-guide.html)
+
+**Visual decision.** Keep a pair on the upper rear fuselage, one on each side of the tail fairing. The perforated plate is the air brake. The pale inset below it and the red pictogram behind it remain on the body. When the plate lifts, the apertures lift with it. The recess is dark with a few light reflections. The two front tab outlines help locate the leading edge. The footage does not establish exact axes, opening angle, timing, internal mechanism or dimensions. This is a visual brief for the single-seat Mk1.
+
+Only the notes and source links travel with the repository. The source images, unaltered frames and privately held media remain in the local reference folders. Markers and cropping are review aids.
+
+## Clearly visible on production aircraft
+
+| ID and aspect | Source | What the image supports |
+| --- | --- | --- |
+| M · port · closed | [Ministry of Defence · LA-5018](https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg) · [Local file](../Finish-19/MoD-LA5018-first.jpg) · [Source notes](../Finish-19/README.md) | The user's closed-panel crop corresponds to this view. Broad curved panel, four pairs of dark openings with uneven row spacing, thin perimeter and two small rectangular outlines at the forward edge. Strongest closed port view. |
+| P21 · starboard · closed | [Ministry of Defence · LA-5020](https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5020%29_of_SQ18_Flying_Bullets_during_Air_Force_Day_2021.jpg) · [Original](../Finish-19e/MoD-LA5020.jpg) | Opposite flank, the same arrangement, and a subtle curved break at both ends. The bank foreshortens the plate. Smoke masks part of the metal rim. |
+| V09 · starboard · closed | [Aviation Wall at 00:39](https://www.youtube.com/watch?v=og2wUpurALo&t=39s) · [Local image](../AviationWall/AW_00-39.jpg) | Useful near-side reading of row spacing, spacing from the pale inset, two forward tabs and thin dark lower edge. Strong colour cast. |
+| R21 · starboard · raised | [AFP via SCMP](https://www.scmp.com/week-asia/politics/article/3360123/why-india-turning-retired-jets-sustain-its-depleted-air-force) · [Original LA-5021](../Finish-19f/AFP-LA5021.jpg) | Raised outer face, shadow, edge thickness, irregular glints in the recess and bright spots in the shadow consistent with openings. A trailing line and external fit differ from the clean asset. The caption alone is unreliable for phase of flight. |
+| L21 · port · closed | [Original LA-5021](../Finish-19f/LA5021-port.jpg) · [Source notes](../Finish-19f/README.md) | Same serial with a lower-contrast closed surface. Do not count two serials or infer an opening rule from the two photographs. |
+
+## Landing sequences checked frame by frame
+
+**A · Starboard approach to rear quarter.** [Ankit Meena · user-supplied short](https://www.youtube.com/shorts/7BURXIhxDmM), uploaded 11 September 2026. Original frame size 1,080 × 1,920. [17.0 s](Ankit-17.000.png) · [18.8 s](Ankit-18.800.png) · [19.4 s](Ankit-19.400.png) · [20.0 s](Ankit-20.000.png) · [21.4 s](Ankit-21.400.png) · [22.4 s](Ankit-22.400.png). The starboard face appears bright from the side and nearly edge-on as the aircraft recedes. The darker space and glints beneath it become visible. The main wheels are low and the nose wheel is raised. Background obstructions and compression obscure contact and small details. A serial and the actual recording date could not be established reliably. This is one continuous pass, even when several angles agree.
+
+**B · Raised with the nose down.** [ANI News · Aero India, Bengaluru](https://www.youtube.com/watch?v=DqMSZUET4NU&t=416s), uploaded 11 February 2025. [6:56.36](ANI-416.360.png) · [6:58.76](ANI-418.760.png) · [7:00.68](ANI-420.680.png). The last two frames read LA-5021. The plate stands above a visible recess and the trailing line is already out. This may be the same event or even the same run as R21. Count it as another angle on the same serial. The source shots include occluding aircraft in the foreground.
+
+**C · Port, flush to raised.** [TEJAS JET• · Dubai Airshow 2023](https://www.youtube.com/watch?v=4owkriuLwHg&t=389s), uploaded 14 November 2023. [6:29.87](Dubai-11696.png) · [6:30.33](Dubai-11710.png) · [6:31.03](Dubai-11731.png) · [6:34.07](Dubai-11822.png) · [6:34.77](Dubai-11843.png). Native 1,278 × 720 at 30 frames per second. The rear edge separates and a dark wedge grows above the pale fuselage strip. In the rear quarter the light changes across the underside. Serial unresolved. The change of camera, warm light and limited pixels make exact deployment or detail matching unreliable.
+
+**D · Limits of a low angle.** [TEJAS JET• · Sulur approach](https://www.youtube.com/watch?v=NM6LquTDEM8&t=11s), uploaded 4 December 2026. [11.9 s](Sulur-11.900.png). The wing obscures much of the panel. The nearly flush appearance is insufficient evidence for removal. The [CNBC-TV18 report on the Nashik Mk1A](https://www.youtube.com/watch?v=5heJBCfFtpM) gives no comparably clear panel view in the sampled shots. The [Ministry of Defence announcement of 19 April 2024](https://www.pib.gov.in/pressreleaseiframepage.aspx?lang=2&prid=2018282&reg=48) names air brakes for the Mk1A. It does not establish identical geometry across variants.
+
+Dates above are publication dates. The selected frames were decoded locally from public videos with FFmpeg. No transcript or upload title was used to assign a deployment pose. The non-serial clips corroborate the visual reading. The Ministry of Defence images and LA-5021 runway evidence govern the Mk1 artwork.

@@ -142,6 +142,7 @@ These are local artwork reviews on the separate cockpit branch. The coordinator 
 | [06 · Wear](evidence/mac-visual-r06/review.md#independent-decision) | HOLD, then PASS | Added left and right shaded tank comparisons. The aft perimeter softens in close-up. |
 | [07 · Lighting](evidence/mac-visual-r07/review.md#independent-decision) | HOLD, then PASS | The [additional side views](evidence/mac-visual-r08/near/review.html) and shoulder turns resolved missing angles. The crown, strip and stance remain uncertain. |
 | [08 · Whole aircraft](evidence/mac-visual-r08/review.md#independent-decision) | HOLD for early finish | Three [corrections](evidence/mac-visual-r09/brief.md) selected. [Return comparisons](evidence/mac-visual-r08/return/review.md#independent-decision) subsequently passed. The user also identified the missing separate air brakes. |
+| [09 · Corrections](evidence/mac-visual-r09/review.md#independent-decision) | HOLD, then PASS | After [checking the height distribution](evidence/mac-visual-r09/height.html) Euclid accepted retaining all three changes. The residual proportion issue stays open. |
 
 ## How to record subsequent reviews
 
