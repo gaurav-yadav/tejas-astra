@@ -2,7 +2,7 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [P5-r04 viewer](evidence/P5-r04/review.html) · [Independent findings](evidence/P5-r04/review.md) · [Archive](history/index.html#P5-r04)
 
-**20 December 2026 · [Mac visual 25](evidence/mac-visual-r25/Tejas-Mk1-visual-r25.blend).** The [narrow edge](evidence/mac-visual-r25/review.html#P-0337/three) catches light beside a darker band. [Independent review](evidence/mac-visual-r25/review.md#independent-review) favoured it with a caveat about bright reflections. The [hood and panel in 24](evidence/mac-visual-r24/review.html#upper/24) carry forward with [checked visual indications](evidence/mac-visual-r25/display-check.json). The accepted P5-r04 at the root remains unchanged.
+**20 December 2026 · [Mac visual 25](evidence/mac-visual-r25/Tejas-Mk1-visual-r25.blend).** The [narrow edge](evidence/mac-visual-r25/review.html#P-0337/three) catches light beside a darker band. [Independent review](evidence/mac-visual-r25/review.md#independent-review) favoured it with a caveat about bright reflections. The [hood and panel in 24](evidence/mac-visual-r24/review.html#upper/24) carry forward with [checked visual indications](evidence/mac-visual-r25/display-check.json). [Two lights on the main covers](evidence/mac-doors-24/review.html#both/302) show the opening narrowing to a seam in 24. The accepted P5-r04 at the root remains unchanged.
 
 <details>
 <summary>Earlier Mac studies · cockpit and exterior through visual 24</summary>

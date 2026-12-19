@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Main doors · Tejas Mk1 · 24</title>
+<style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{color-scheme:dark;--paper:#0b131a;--rule:#2a4251;--type:#e3edf1;--soft:#a6b9c5;--mint:#97e9d4;--amber:#f2d090}
+body{margin:0;background:var(--paper);color:var(--type);font:15px/1.45 system-ui,sans-serif}main{max-width:1550px;margin:auto;padding:19px 3vw 32px}
+header,nav,.row,.ctrl,footer,figcaption,.title{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,footer,.row,figcaption,.title{justify-content:space-between}
+header,footer{gap:15px;padding:10px 0 15px;border-bottom:1px solid var(--rule)}footer{border-top:1px solid var(--rule);border-bottom:none;margin-top:14px}
+header b,.label,output{font:600 13px/1.25 ui-monospace,monospace;letter-spacing:.055em;color:var(--mint)}
+a{color:var(--mint);text-underline-offset:4px}header a,footer a{margin-left:11px}
+h1{margin:13px 0 0;font-size:clamp(24px,3vw,34px);letter-spacing:-.03em}p{margin:7px 0 13px;color:var(--soft)}
+button,select{border:1px solid #344d5c;background:#101d27;color:var(--type);padding:7px 12px;border-radius:7px;font:600 14px/1.25 system-ui,sans-serif;cursor:pointer;min-height:36px}
+button:hover,select:hover{border-color:var(--mint)}button[aria-pressed=true],#run{background:var(--mint);border-color:var(--mint);color:#103b36}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+output{color:var(--amber);min-width:100px;text-align:right}#run{min-width:90px}
+.ctrl{padding:12px 0 8px}input{accent-color:var(--mint);flex:1;min-width:90px;cursor:ew-resize}
+#wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}#wall.single{grid-template-columns:minmax(0,1fr);max-width:1120px;margin:auto}
+figure{margin:0;min-width:0}figcaption{padding:7px 2px 5px;font-size:14px}.label{font-size:12px;color:var(--amber)}
+canvas{display:block;width:100%;height:auto;border-radius:5px;background:#16252e}
+#wall.four{max-width:min(100%,max(764px,calc((100vh - 365px)*1.778)));margin:0 auto}
+#state{color:var(--soft);font:13px/1.3 ui-monospace,monospace}#detail{font-size:16px;margin:14px 0 6px}
+@media(max-width:780px){#wall{grid-template-columns:minmax(0,1fr)}.row{gap:10px}main{padding:8px 4vw 23px}header nav{gap:10px}header a,footer a{margin:0}button,select{padding:7px 9px}.ctrl input{order:7;flex-basis:100%}#wall.four{max-width:100%}output{font-size:11px;min-width:72px}}
+</style></head><body><main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MOTION &nbsp; 24</b><nav><a href="../mac-visual-r24/Tejas-Mk1-visual-r24.blend">Aircraft 24</a><a href="../mac-visual-r14/review.html#wellR306">Door study 14</a><a href="review.md">Review notes</a></nav></header>
+<div class="title"><h1>When the main covers meet</h1><span id="state" role="status">Loading lossless frames…</span></div>
+<p id="intro">Follow the edge above each 97 marking through two short windows of the gear motion.</p>
+<div class="row"><nav id="modes" aria-label="Compare views"></nav><nav id="jumps" aria-label="Positions"></nav></div>
+<div class="ctrl" id="controls">
+<button id="run">Play</button><button id="prev" aria-label="Previous frame">←</button><button id="next" aria-label="Next frame">→</button>
+<input type="range" id="time" step="1" min="0" max="20" value="0" aria-label="Frame in each window">
+<select id="speed" aria-label="Rate"><option value="3">⅛ speed</option><option selected value="6">¼ speed</option><option value="12">½ speed</option><option value="24">24 fps</option></select><output id="index"></output>
+</div><section id="wall"></section>
+<div id="detail"></div><p id="limits"></p>
+<footer><span>Space plays or pauses. Use ← and → to inspect individual frames.</span><nav><a href="captures.json">Capture record</a><a href="../mac-visual-r25/review.html">Finish 25</a><a href="../../flight/MAC_MOTION.md">Motion notes</a></nav></footer>
+</main><script>
+'use strict'
+const el=id=>document.getElementById(id)
+const modes={both:'Both lights',day:'Daylight',cross:'Low light',closing:'Closing',opening:'Opening',wide:'Whole aircraft'}
+const wide=[['lit',302],['lit',306],['lit',312],['lit',337],['return',469],['return',494],['return',500],['return',504]]
+const cache=new Map(),wall=el('wall'),time=el('time')
+const name=(lens,f)=>lens+'-'+String(f).padStart(4,'0')
+function items(k,n){
+  if(k==='wide')return [[...wide[n],n<4?'Closing or stowed':'Stowed or opening']]
+  let views=[]
+  for(const [a,light] of [['valley','Daylight'],['valleyAlt','Low cross-light']]){
+    if(k==='day'&&a==='valleyAlt'||k==='cross'&&a==='valley')continue
+    if(k!=='opening')views.push([a,295+n,'Closing · '+light])
+    if(k!=='closing')views.push([a,491+n,'Opening · '+light])
+  }
+  return views
+}
+let key='both',idx=0,playing=false,ready=false,clock,start,loop,pane=[]
+const max=()=>key==='wide'?7:20
+function halt(){
+  playing=false;cancelAnimationFrame(loop);el('run').textContent='Play'
+}
+function button(p,text,action,value){
+  const b=document.createElement('button');b.textContent=text
+  b.onclick=action;b.dataset.id=value;p.append(b)
+}
+function draw(n,write=true){
+  idx=Math.max(0,Math.min(max(),Number.isInteger(n)?n:0))
+  time.value=idx
+  const slots=items(key,idx)
+  for(const [j,[lens,f,title]]of slots.entries()){
+    const [ctx,tag,sub]=pane[j]
+    const token=name(lens,f),img=cache.get(token)
+    tag.textContent=title;sub.textContent='FRAME '+f
+    if(img&&img.complete&&img.naturalWidth){
+      ctx.drawImage(img,0,0)
+      ctx.canvas.dataset.file=token
+    }
+  }
+  for(const b of el('jumps').children)b.setAttribute('aria-pressed',String(Number(b.dataset.id)===idx))
+  el('index').textContent=key==='wide'?'Still '+(idx+1)+' / 8':'Step '+(idx+1)+' / 21'
+  if(write)history.replaceState(null,'','#'+key+'/'+(key==='wide'?wide[idx][1]:(key==='opening'?491:295)+idx))
+}
+function choose(k,n,write=true){
+  halt()
+  key=Object.hasOwn(modes,k)?k:'both'
+  const wideMode=key==='wide'
+  el('intro').textContent=wideMode?'Eight daylight stills put the near-closure line in context. The slider advances between selected views.':['closing','opening'].includes(key)?'Follow the edge above each 97 marking in daylight and low cross-light. The same frame appears in both views.':'Follow the edge above each 97 marking. Closing and opening advance together in separate 21-frame windows.'
+  for(const b of el('modes').children)b.setAttribute('aria-pressed',String(key===b.dataset.id))
+  el('jumps').replaceChildren()
+  for(const i of wideMode?[0,1,2,3,4,5,6,7]:[0,7,11,15,20]){
+    let label=wideMode?wide[i][1]:key==='closing'?295+i:key==='opening'?491+i:(295+i)+' / '+(491+i)
+    button(el('jumps'),String(label),()=>{halt();draw(i)},i)
+  }
+  time.max=max();el('run').hidden=el('speed').hidden=wideMode
+  wall.replaceChildren()
+  pane=items(key,0).map(([lens,f,t])=>{
+    const fig=document.createElement('figure'),cap=document.createElement('figcaption')
+    const tag=document.createElement('b'),sub=document.createElement('span')
+    sub.className='label';cap.append(tag,sub)
+    const canvas=document.createElement('canvas')
+    canvas.width=864;canvas.height=486
+    canvas.setAttribute('aria-label',t+' · both main covers')
+    fig.append(cap,canvas);wall.append(fig)
+    return [canvas.getContext('2d',{alpha:false}),tag,sub]
+  })
+  wall.className=pane.length===4?'four':wideMode?'single':''
+  el('detail').textContent=wideMode?'Check the line at 302 and 504, then compare the seated covers at 337 and 469.':'The dark opening narrows to a fine seam. Both covers carry their markings through the move.'
+  el('limits').textContent=wideMode?'These views look aft from opposite sides. The studio floor is hidden. There are no optional tanks.':'Closing covers frames 295–315. Opening covers 491–511. These are separate passes through the saved motion with different easing. The window numbers advance together. The lighting comparison holds the pose and camera fixed.'
+  draw(n,write)
+}
+function tick(now){
+  if(!playing)return
+  const i=(start+Math.floor((now-clock)*Number(el('speed').value)/1000))%21
+  if(i!==idx)draw(i,false)
+  loop=requestAnimationFrame(tick)
+}
+function run(){
+  if(!ready||key==='wide')return
+  if(playing){halt();draw(idx);return}
+  clock=performance.now();start=idx;playing=true;el('run').textContent='Pause'
+  loop=requestAnimationFrame(tick)
+}
+function step(n){halt();draw((idx+max()+1+n)%(max()+1))}
+for(const [k,t] of Object.entries(modes))button(el('modes'),t,()=>{
+  const next=k==='wide'?Math.max(0,wide.findIndex(v=>v[1]===(key==='opening'?491:295)+idx)):
+    key==='wide'?Math.max(0,Math.min(20,wide[idx][1]-(idx<4?295:491))):idx
+  choose(k,next)
+},k)
+el('run').onclick=run;el('next').onclick=()=>step(1);el('prev').onclick=()=>step(-1)
+el('speed').onchange=()=>{clock=performance.now();start=idx}
+time.oninput=()=>{halt();draw(Number(time.value),false)}
+time.onchange=()=>draw(Number(time.value))
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||['SELECT','INPUT'].includes(e.target.tagName))return
+ if(e.code==='Space'&&!['BUTTON','A'].includes(e.target.tagName)){e.preventDefault();run()}
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
+})
+function read(){
+ let [k,f]=location.hash.slice(1).split('/')
+ if(!Object.hasOwn(modes,k))k='both'
+ const n=k==='wide'?wide.findIndex(v=>v[1]===Number(f)):Number(f)-(k==='opening'?491:295)
+ choose(k,n>=0&&n<=(k==='wide'?7:20)?n:7,false)
+}
+window.addEventListener('hashchange',read)
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing){halt();draw(idx)}})
+read()
+el('run').disabled=true
+async function preload(){
+ const frames=[...Array.from({length:21},(_,i)=>items('both',i)).flat(),...wide]
+ for(let i=0;i<frames.length;i+=12){
+   await Promise.all(frames.slice(i,i+12).map(async([lens,f])=>{
+     const id=name(lens,f),im=new Image()
+     im.src='frames/'+id+'.webp';await im.decode()
+     if(im.naturalWidth!==864||im.naturalHeight!==486)throw new Error(id)
+     cache.set(id,im)
+   }))
+   el('state').textContent=cache.size+' / 92 frames';draw(idx,false)
+ }
+ ready=true;el('state').textContent='92 views · lossless';el('run').disabled=false
+}
+preload().catch(()=>el('state').textContent='Frame missing. Keep frames/ with this viewer.')
+</script></body></html>
