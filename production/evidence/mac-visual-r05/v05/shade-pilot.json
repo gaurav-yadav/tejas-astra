@@ -1,0 +1,93 @@
+{
+  "source": "Tejas-Mk1-visual-r05.blend",
+  "sha256": "47ef95be50ddaf5267802f4a1eaeabfdb9bd568a77ad72f982683bd87e3346ff",
+  "blender": "5.1.1",
+  "script": "d0733012f2eeb97135c98a2b70de86b5e3e2c695e3c7f540f4a1387b9f64212e",
+  "base_recipe": "613195ae3d0d0d80bf71b19929610e2192a15e95b0d2f98fd53aced4da9a53b8",
+  "more_lenses": "6b8a38616f57dc2021f7ce86dff370565a403b7077ecb5be5ed697289fd7f306",
+  "quality": "medium",
+  "photos": {
+    "pilot-shade.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "shade",
+        "light_position": [
+          3.062000036239624,
+          0.27399998903274536,
+          2.7360000610351562
+        ],
+        "window_size": [
+          0.48500001430511475,
+          0.11500000208616257
+        ],
+        "resolution": [
+          1536,
+          864
+        ],
+        "samples": 17,
+        "sweep": false,
+        "clip_start": 0.012000000104308128,
+        "world": "Review \u2022 Sea haze",
+        "sun": 0.0,
+        "window": 0.0,
+        "type": "PERSP",
+        "sun_direction": [
+          0.8056250214576721,
+          -2.3068686516580783e-08,
+          0.6585659384727478
+        ],
+        "sun_angle": 0.06981316953897476,
+        "transform": [
+          [
+            7.549790126404332e-08,
+            0.2923717796802521,
+            -0.9563047289848328,
+            2.9130001068115234
+          ],
+          [
+            -1.0,
+            -1.0752509638223273e-07,
+            -1.1182125803088638e-07,
+            0.0
+          ],
+          [
+            -1.3552013911066751e-07,
+            0.9563047289848328,
+            0.2923717796802521,
+            2.5950000286102295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": null,
+        "lens_mm": 17.38239860534668,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.13223999738693237,
+        "lamps": {
+          "Key": 184.24,
+          "Edge": 213.615,
+          "Fill": 100.345,
+          "Review \u2022 long white card": 78.255,
+          "Review \u2022 low fill": 37.365,
+          "Review \u2022 rim": 35.015,
+          "Review \u2022 well bounce": 34.075,
+          "Studio \u2022 low card R": 12.69,
+          "Studio \u2022 low card L": 14.805,
+          "Review \u00b7 canopy bounce": 1.034,
+          "Review \u00b7 side bounce": 2.2325
+        }
+      },
+      "sha256": "b44e335c777fe8d1f3d872c10f141b7b77e2f30a184474a19c0d5bc9f7fd68fb",
+      "seconds": 38.47
+    }
+  }
+}

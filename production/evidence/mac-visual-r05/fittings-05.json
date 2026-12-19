@@ -1,0 +1,42 @@
+{
+  "file": "Tejas-Mk1-visual-r05.blend",
+  "sha256": "47ef95be50ddaf5267802f4a1eaeabfdb9bd568a77ad72f982683bd87e3346ff",
+  "script": "78857f97211fed7d575b115f5d45d1098390a2d731dcd8e230e3e4a4ce7cb2f1",
+  "tests": {
+    "SM_TJ_In_LapTab_L": {
+      "parts": 5,
+      "vertices": 392,
+      "triangles": 772,
+      "same_piece": 3,
+      "between_pieces": 317,
+      "pairs": {
+        "3/4": 83,
+        "3/3": 3,
+        "0/3": 60,
+        "0/4": 55,
+        "0/2": 68,
+        "0/1": 51
+      }
+    },
+    "SM_TJ_In_LapTab_R": {
+      "parts": 8,
+      "vertices": 520,
+      "triangles": 1012,
+      "same_piece": 0,
+      "between_pieces": 426,
+      "pairs": {
+        "3/4": 34,
+        "3/5": 18,
+        "3/6": 38,
+        "3/7": 20,
+        "4/6": 54,
+        "4/5": 34,
+        "0/3": 44,
+        "4/7": 49,
+        "0/2": 70,
+        "0/1": 65
+      }
+    }
+  },
+  "note": "Evaluated triangles in actual local coordinate space. Non-adjacent triangle contacts are counted separately by connected shell. Overlap counts vary with bevels and tessellation."
+}
