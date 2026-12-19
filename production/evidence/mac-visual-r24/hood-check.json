@@ -1,0 +1,129 @@
+{
+ "sha256": "f299a0b62205e8c4b9cbaf6433e78c13a3f7e243ac0d458eceb56e66bab6ac6a",
+ "parent": "02a9001c1c1f2449d5043f4be6fda3cc4684b17de45719a0c54ec09faddf5ac6",
+ "script": "f4f1cb67e93775af9c2c6df462694fe30746a837170102b3ec8416028649c57b",
+ "tested": 74,
+ "surfaces": {
+  "SM_TJ_In_Shade": {
+   "before": {
+    "points": 560,
+    "triangles": 1104,
+    "nonmanifold": 0,
+    "span": [
+     [
+      3.3642020225524902,
+      3.4684231281280518
+     ],
+     [
+      -0.27300000190734863,
+      0.27300000190734863
+     ],
+     [
+      2.295339584350586,
+      2.536590576171875
+     ]
+    ],
+    "disjoint_hits": 175,
+    "crossings": {
+     "SM_TJ_In_Carrier": 154,
+     "SM_TJ_In_Fascia": 72,
+     "SM_TJ_In_Projector": 445,
+     "SM_TJ_Brow": 70
+    },
+    "vertex_distance_to_other": 0.0
+   },
+   "after": {
+    "points": 560,
+    "triangles": 1104,
+    "nonmanifold": 0,
+    "span": [
+     [
+      3.3642020225524902,
+      3.4684231281280518
+     ],
+     [
+      -0.27300000190734863,
+      0.27300000190734863
+     ],
+     [
+      2.295339584350586,
+      2.536590576171875
+     ]
+    ],
+    "disjoint_hits": 175,
+    "crossings": {
+     "SM_TJ_In_Carrier": 154,
+     "SM_TJ_In_Fascia": 72,
+     "SM_TJ_In_Projector": 445,
+     "SM_TJ_Brow": 78
+    },
+    "vertex_distance_to_other": 0.0
+   },
+   "new_contacts": [],
+   "lost_contacts": []
+  },
+  "SM_TJ_Brow": {
+   "before": {
+    "points": 130,
+    "triangles": 256,
+    "nonmanifold": 0,
+    "span": [
+     [
+      3.4570000171661377,
+      3.6059999465942383
+     ],
+     [
+      -0.28600001335144043,
+      0.28600001335144043
+     ],
+     [
+      2.425039529800415,
+      2.538527488708496
+     ]
+    ],
+    "disjoint_hits": 0,
+    "crossings": {
+     "SM_TJ_Coaming": 69,
+     "SM_TJ_GlareShield": 88,
+     "SM_TJ_In_Carrier": 69,
+     "SM_TJ_In_Projector": 139,
+     "SM_TJ_In_CombinerFoot": 60,
+     "SM_TJ_In_Shade": 70
+    },
+    "vertex_distance_to_other": 0.005138320382684469
+   },
+   "after": {
+    "points": 412,
+    "triangles": 820,
+    "nonmanifold": 0,
+    "span": [
+     [
+      3.4570000171661377,
+      3.6059999465942383
+     ],
+     [
+      -0.28600001335144043,
+      0.28600001335144043
+     ],
+     [
+      2.426344394683838,
+      2.5374083518981934
+     ]
+    ],
+    "disjoint_hits": 0,
+    "crossings": {
+     "SM_TJ_Coaming": 91,
+     "SM_TJ_GlareShield": 97,
+     "SM_TJ_In_Carrier": 93,
+     "SM_TJ_In_Projector": 139,
+     "SM_TJ_In_CombinerFoot": 84,
+     "SM_TJ_In_Shade": 78
+    },
+    "vertex_distance_to_other": 0.003780656959861517
+   },
+   "new_contacts": [],
+   "lost_contacts": []
+  }
+ },
+ "limits": "Vertex distances to the opposite evaluated surface. Existing joins and nested pieces can intersect. No continuous clearance or real world dimension is implied."
+}

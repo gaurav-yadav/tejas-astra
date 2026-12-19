@@ -6,14 +6,16 @@
 
 **P5-r04 is the accepted exterior.** On 17 December 2026 the user selected this single-seat aircraft as the one working build. It wears the fictional Indian Air Force identity **LA-5097**. It opens parked with the canopy closed, the seat empty and the optional tanks hidden. The exterior includes a cockpit visible through the glass.
 
+**[Mac visual 24](production/evidence/mac-visual-r24/Tejas-Mk1-visual-r24.blend)** · [Inspect the hood](production/evidence/mac-visual-r24/review.html#shoulderR/change) · [Compare LIMA](production/evidence/mac-visual-r24/review.html#A3/pair/marks) · [Look from the seat](production/evidence/mac-visual-r24/review.html#forward/24) · [Review notes](production/evidence/mac-visual-r24/review.md). The softer outer brow keeps the instruments, grip, rear details and visual animation together. [Cockpit connections](production/flight/cockpit/CONNECTIONS.md) explains which indications are synthetic and what remains for Windows.
+
+<details>
+<summary>Earlier visual studies · 10 through 23</summary>
+
 **[Mac visual 23](production/evidence/mac-visual-r23/Tejas-Mk1-visual-r23.blend)** · [Below the air brake](production/evidence/mac-visual-r23/review.html#M-0337/three) · [Raised view](production/evidence/mac-visual-r23/review.html#R-0601/pair) · [Rejected and selected trials](production/evidence/mac-visual-r23/diagnosis.html) · [Findings](production/evidence/mac-visual-r23/review.md). The two fixed tapers and a cleaner seam carry the cockpit and motion studies forward. Their exact outline remains uncertain.
 
 **[Mac visual 22](production/evidence/mac-visual-r22/Tejas-Mk1-visual-r22.blend)** · [Compare the grip](production/evidence/mac-visual-r22/review.html#F/three/marks) · [Look down from the seat](production/evidence/mac-visual-r22/review.html#seat/change) · [Review notes](production/evidence/mac-visual-r22/review.md). The shallower grip face keeps the panel, exterior and animation from 21. The upper step and grip angle are still estimates.
 
 **[Mac visual 21](production/evidence/mac-visual-r21/Tejas-Mk1-visual-r21.blend)** · [Read the panel](production/evidence/mac-visual-r21/review.html#panel/373/change/crop) · [Test the glare](production/evidence/mac-visual-r21/review.html#rightCard/373/change) · [Check the footage](production/evidence/mac-visual-r21/review.html#front/1/pair/marks) · [Compare the moving groups](production/evidence/mac-combined-21/poses.html#landing/rear/pair) · [Evidence](production/evidence/mac-visual-r21/review.md). This is the source of the combined movement study. The updated glass and keypad reuse the existing cockpit, synthetic examples and 673-frame animation. In-simulator behaviour is still untested.
-
-<details>
-<summary>Earlier visual studies · 10 through 20</summary>
 
 **[Mac visual 20](production/evidence/mac-visual-r20/Tejas-Mk1-visual-r20.blend)** · [Stance](production/evidence/mac-visual-r20/review.html#runR/1/overlay) · [Fin](production/evidence/mac-visual-r20/review.html#finL/1/change) · [On the wheels](production/evidence/mac-visual-r20/review.html#settle/589/split) · [Evidence](production/evidence/mac-visual-r20/review.md). A lower parked body and taller exposed fin share the same 4.40-unit envelope. Both short films passed sampled review. The reduced nose support, cap end and simulated loading remain provisional.
 

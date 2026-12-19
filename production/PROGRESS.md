@@ -2,14 +2,16 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [P5-r04 viewer](evidence/P5-r04/review.html) · [Independent findings](evidence/P5-r04/review.md) · [Archive](history/index.html#P5-r04)
 
+**20 December 2026 · [Mac visual 24](evidence/mac-visual-r24/Tejas-Mk1-visual-r24.blend).** The [shoulder highlight](evidence/mac-visual-r24/review.html#shoulderR/change) curves more smoothly. [Independent inspection](evidence/mac-visual-r24/review.md#independent-review) found no obvious change to sightlines. The [folded edge](evidence/mac-visual-r24/review.html#A3/pair) still looks broad. [Connections](flight/cockpit/CONNECTIONS.md) separates earlier browser fixtures, current Blender artwork and pending simulator tests. The [accepted P5-r04](../Tejas-Mk1.blend) stays at the root.
+
+<details>
+<summary>Earlier Mac studies · cockpit and exterior through visual 23</summary>
+
 **20 December 2026 · [Mac visual 23](evidence/mac-visual-r23/Tejas-Mk1-visual-r23.blend).** [The fixed taper](evidence/mac-visual-r23/review.html#P-0337/three) now appears under both brakes. The [paint test](evidence/mac-visual-r23/diagnosis.html) isolates the extra return under the seam and shows the rejected low placement. [Independent inspection](evidence/mac-visual-r23/review.md#independent-review) passed the selected stills. The model reads slightly higher and crisper than the estimates. The existing movement and cockpit repeat passed.
 
 **20 December 2026 · [Mac visual 22](evidence/mac-visual-r22/Tejas-Mk1-visual-r22.blend).** The [grip face](evidence/mac-visual-r22/review.html#F/three/marks) has a softer surround. [Independent still review](evidence/mac-visual-r22/review.md#independent-review) passed with a dark edge caveat. The [seat view](evidence/mac-visual-r22/review.html#seat/change) retains the display layout. Animation and exterior carry over from 21. The step height, tilt and exact relief are unresolved.
 
 **20 December 2026 · [Mac visual 21](evidence/mac-visual-r21/Tejas-Mk1-visual-r21.blend).** [The test menu](evidence/mac-visual-r21/review.html#panel/373/change/crop) is clearer, and three screens now catch a stronger reflection. [Independent review](evidence/mac-visual-r21/review.md#independent-review) passed the sampled stills with a glare caveat. All 32 actions and the geometry carry forward from 20. [52 combined-pose images](evidence/mac-combined-21/poses.html#landing/rear/pair) passed [independent inspection](evidence/mac-combined-21/poses.md#independent-review). The [2017 low view](evidence/mac-visual-r21/review.html#front/1/pair/marks) leaves the keypad and grip positions uncertain. P5-r04 remains accepted.
-
-<details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 20</summary>
 
 **20 December 2026 · [Mac visual 20](evidence/mac-visual-r20/Tejas-Mk1-visual-r20.blend).** [Body alignment](evidence/mac-visual-r20/review.html#runR/1/overlay) and [floor alignment](evidence/mac-visual-r20/review.html#groundL/1/three) show the change from 19. The same wheels and crown keep the parked height. Both [ground films](evidence/mac-visual-r20/review.html#rollOut/205/split) and 43 pairs passed [sample review](evidence/mac-visual-r20/review.md#independent-review). Cap face, short visible front support, fore-and-aft wheel positions and real loading remain open. New main-screen finish and the combined motion review proceed together. P5-r04 stands.
 

@@ -1,0 +1,255 @@
+{
+ "original_test": "d14993f5a8005a2a3c75c182d9f7434cfe0091281fce2d789444248fbabd97be",
+ "reference": "957ee86503537fe0c0b670667e6c24c554240b0d6f2d2981a147857535715fb6",
+ "surface": {
+  "faces": {
+   "left": {
+    "mesh": "SM_TJ_In_Display_left",
+    "material": "M_TJ_V21_Display_left",
+    "source": "TEST FLIGHT \u2022 left",
+    "weight": 0.43,
+    "roughness": 0.153,
+    "power": 2.83,
+    "specular": 0.49,
+    "base": [
+     0.003,
+     0.01,
+     0.015
+    ],
+    "card_factor": 1.6131
+   },
+   "centre": {
+    "mesh": "SM_TJ_In_Display_centre",
+    "material": "M_TJ_V21_Display_centre",
+    "source": "TEST FLIGHT \u2022 centre",
+    "weight": 0.43,
+    "roughness": 0.153,
+    "power": 2.83,
+    "specular": 0.49,
+    "base": [
+     0.003,
+     0.01,
+     0.015
+    ],
+    "card_factor": 1.6131
+   },
+   "right": {
+    "mesh": "SM_TJ_In_Display_right",
+    "material": "M_TJ_V21_Display_right",
+    "source": "TEST FLIGHT \u2022 right",
+    "weight": 0.43,
+    "roughness": 0.153,
+    "power": 2.83,
+    "specular": 0.49,
+    "base": [
+     0.003,
+     0.01,
+     0.015
+    ],
+    "card_factor": 1.6131
+   }
+  },
+  "mode": "mid",
+  "original_card": "66cc73458130ca5525a3a93e2c9fb9aecd5e2be89936438b618a60e91adebbb1",
+  "menu": "91ad046b472a973fd9e233062b4878957f53e7ac92b5e3f534b743e5a8bc22cc",
+  "drawing": "d2b49e4481af146bc185d9498e417ab819e2549c0a8d4ae40d084d60a934c466",
+  "level": 0.6850000023841858,
+  "previous": 0.55,
+  "previous_glass": [
+   0.145,
+   0.195,
+   2.05,
+   0.5,
+   [
+    0.003,
+    0.008,
+    0.009
+   ]
+  ],
+  "scope": "The four ON labels are static test artwork. No switch behaviour, extra menus, avionics or real data."
+ },
+ "inherited": "681a2d5354297d6450b402d7bccfa7d6c5bb896e087d120b572ec697afe176b7",
+ "surface_source": "504417d0201be7b15e55ba474296d9825d95f8d9df31522e90686bb97a444bcb",
+ "source": "f299a0b62205e8c4b9cbaf6433e78c13a3f7e243ac0d458eceb56e66bab6ac6a",
+ "script": "2b7edd66209a3f429d8eef64b22ed53d9b4c36ac77bea53ec4857820b1257752",
+ "checked": 673,
+ "sample_count": 235,
+ "shuffled": [
+  657,
+  517,
+  373,
+  1,
+  445,
+  349,
+  289,
+  1
+ ],
+ "meshes": {
+  "SM_TJ_In_Standby_L": 1,
+  "SM_TJ_In_Standby_R": 1,
+  "SM_TJ_In_WindowStrip_L": 2,
+  "SM_TJ_In_WindowStrip_R": 2,
+  "SM_TJ_In_KeypadHousing": 1
+ },
+ "caps": {
+  "caps": [
+   0.114,
+   0.1305,
+   0.147,
+   0.1635,
+   0.18
+  ],
+  "narrowest_gap": 0.005970001220703125,
+  "neighbor_meshes": 113,
+  "face_intersections": []
+ },
+ "drawings": {
+  "upper_left": 173,
+  "upper_right": 84,
+  "upper_strip": 1,
+  "upper_key": 1,
+  "main_left": 175,
+  "main_centre": 41,
+  "main_right": 165
+ },
+ "max_error_in_pixels": 0.0001068115234375,
+ "mismatches": [],
+ "selections": {
+  "1": {
+   "upper_left": 0,
+   "upper_right": 0,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 0,
+   "main_centre": 0,
+   "main_right": 0
+  },
+  "169": {
+   "upper_left": 8,
+   "upper_right": 8,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 8,
+   "main_centre": 0,
+   "main_right": 10
+  },
+  "251": {
+   "upper_left": 36,
+   "upper_right": 25,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 36,
+   "main_centre": 1,
+   "main_right": 38
+  },
+  "289": {
+   "upper_left": 50,
+   "upper_right": 32,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 50,
+   "main_centre": 2,
+   "main_right": 52
+  },
+  "316": {
+   "upper_left": 61,
+   "upper_right": 36,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 61,
+   "main_centre": 4,
+   "main_right": 63
+  },
+  "349": {
+   "upper_left": 72,
+   "upper_right": 40,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 72,
+   "main_centre": 4,
+   "main_right": 74
+  },
+  "373": {
+   "upper_left": 80,
+   "upper_right": 43,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 80,
+   "main_centre": 12,
+   "main_right": 82
+  },
+  "397": {
+   "upper_left": 86,
+   "upper_right": 49,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 88,
+   "main_centre": 20,
+   "main_right": 90
+  },
+  "421": {
+   "upper_left": 92,
+   "upper_right": 55,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 96,
+   "main_centre": 28,
+   "main_right": 98
+  },
+  "445": {
+   "upper_left": 100,
+   "upper_right": 60,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 104,
+   "main_centre": 36,
+   "main_right": 106
+  },
+  "517": {
+   "upper_left": 124,
+   "upper_right": 72,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 130,
+   "main_centre": 38,
+   "main_right": 132
+  },
+  "556": {
+   "upper_left": 138,
+   "upper_right": 76,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 145,
+   "main_centre": 40,
+   "main_right": 147
+  },
+  "589": {
+   "upper_left": 148,
+   "upper_right": 79,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 156,
+   "main_centre": 40,
+   "main_right": 158
+  },
+  "657": {
+   "upper_left": 172,
+   "upper_right": 83,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 0,
+   "main_centre": 40,
+   "main_right": 164
+  },
+  "673": {
+   "upper_left": 172,
+   "upper_right": 83,
+   "upper_strip": 0,
+   "upper_key": 0,
+   "main_left": 0,
+   "main_centre": 40,
+   "main_right": 164
+  }
+ },
+ "limit": "Precomputed tile selection and five cap surface tests against nearby base meshes. Hidden housings, actual instruments and real-time behaviour remain outside the check."
+}

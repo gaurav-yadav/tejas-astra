@@ -1,10 +1,25 @@
 # Who supplies each cockpit value?
 
-[Mac checklist](../MAC_TODO.md) · [Try the instruments](displays/index.html) · [Read the r04 seated review](../../evidence/mac-cockpit-r04/review.md) · [Windows checks](../FIRST_FLIGHT.md)
+[Mac checklist](../MAC_TODO.md) · [Selected 23](../../evidence/mac-visual-r23/Tejas-Mk1-visual-r23.blend) · [Study 02 lab](instruments/index.html#close/climb) · [First demo](displays/index.html) · [r04 seated review](../../evidence/mac-cockpit-r04/review.md) · [Windows checks](../FIRST_FLIGHT.md)
 
-**Mac study** · The [browser](displays/displays.js) owns six labelled presets. It draws a number on the left and a needle with a signed number on the right. Blender shows stills from those same screen images. There is no connection between a running browser and Blender or DCS.
+**First Mac study · 18–19 December 2026.** The [six-preset browser](displays/displays.js) draws a number on the left and a needle with a signed number on the right. The early Blender studies use static images from those presets, with the centre unavailable. The demo and original cards remain available as historical evidence.
 
-**Study 02 · 19 December 2026.** The [parallel flight display lab](instruments/README.md) adds heading, attitude, barometric altitude, RPM, fuel and per-leg indications to the original two readings, with eight synthetic fixtures and offline playback. See the [source evidence](FLIGHT_INSTRUMENT_SOURCES.md) and the local Lua conversion checks. The mappings below and all live Tejas bindings await Windows verification. The six-preset study remains available.
+**Study 02 · 19 December 2026.** The [parallel flight display lab](instruments/README.md) adds heading, attitude, barometric altitude, RPM, fuel and per-leg indications, with eight synthetic fixtures and offline playback over two frozen projections of 11. Its keyboard, page, brightness, manual input and loss/recovery exercises operate independently of Blender. The [local Node and Lua fixture checks](instruments/README.md#local-fixtures-and-verification) passed. These establish synthetic sample and conversion behaviour. See the [source evidence](FLIGHT_INSTRUMENT_SOURCES.md) for the candidate live mappings.
+
+## Current local outputs · 20 December 2026 IST
+
+The [13 display study](../../evidence/mac-visual-r13/review.md) brings the lab's three main faces into Blender through packed image sheets and constant keyed material offsets. The [manifest](../../evidence/mac-visual-r13/manifest.json) and [inputs](../../evidence/mac-visual-r13/inputs.json) record 235 synthetic artwork samples over 673 frames. Visual studies 13–23 inherit this playback. The original static cards remain packed as provenance. The selected [23 copy](../../evidence/mac-visual-r23/reopen.json) opens at frame 1 with all 45 images packed and 32 actions. See the [panel appearance in 21](../../evidence/mac-visual-r21/review.html#panel/373/change) and the [motion and cockpit checklist](../MAC_MOTION.md).
+
+| Face | Current visual output |
+| --- | --- |
+| Left · Flight | Attitude, IAS (KT) and barometric altitude (FT). |
+| Centre · Heading / Gear | Magnetic heading in degrees and three separate leg-pose indications (UP, DOWN, TRANSIT). This is the new assignment from Study 02 and 13. |
+| Right · Vertical / Engine | Signed vertical speed (FT/MIN), RPM (%) and fuel (KG). |
+| Upper and keypad | [15](../../evidence/mac-visual-r15/review.md) adds synthetic attitude and engine/fuel indications on two upper faces, plus static outboard marks and a static keypad card. [21](../../evidence/mac-visual-r21/study.json) refines the three main finishes and replaces the keypad card with larger TEST DATA artwork. The four ON labels are static drawing elements. |
+
+The [23 display repeat](../../evidence/mac-visual-r23/display-check.json) reports no tile-selection mismatches at all 673 frames and eight shuffled reads. The [leg-link repeat](../../evidence/mac-visual-r23/link-check.json) agrees with the synthetic support endpoint states through the gear sequence. Lock, door completion and weight-on-wheels need separate verified inputs. The five animated faces and two static sheets are precomputed artwork, with no live browser or simulator connection.
+
+The [grip face in 22](../../evidence/mac-visual-r22/review.html#F/three/marks), throttle, console and hood details are visual artwork. Canopy opening follows the [separate visual keys](../../evidence/mac-visual-r12/review.md). The [HUD combiner in 19](../../evidence/mac-visual-r19/review.md) is a clear visual pane, with projected symbology and actual controls unimplemented. Page, brightness, switch and grip or hood control bindings await game-side work. Sensor pages remain unavailable pending the later [synthetic sensor-page study](../SOURCES.md#sensor-and-targeting-displays) and a permitted data provider.
 
 ## Proposed game software responsibilities
 
@@ -21,6 +36,8 @@ The visual mesh defines the shape the player sees. The game needs a separate pro
 
 ## Try the state changes
 
+These instructions apply to the historical [six-preset demo](displays/index.html). For the eight fixtures and individual field loss or recovery, open the [Study 02 lab](instruments/README.md#open-the-lab).
+
 1. Press **1 → 2 → 3 → 1**. The needle centres, rises, falls and recentres.
 2. Press **4 → 5 → 6**. Zero retains its units and needle. Loss clears both readings and the needle. Recovery shows 268 KT and +500 FT/MIN once. The centre face always has no assigned page.
 3. Press **P** or either **PAGE** bezel twice. The unavailable page gives way to the current preset. Use **− / +** to dim or brighten while keeping the same values. These are local controls. A missing sample is simulated with an explicit empty value. Real timeouts and source validation remain open.
@@ -32,3 +49,5 @@ The proposed split follows [the A-4E-C walkthrough](../SOURCES.md#a-4e-c--where-
 - [Control case](../FIRST_FLIGHT.md#1-establish-a-control-case) — Can a player enter and control the test aircraft from a fresh session?
 - [Reuse decision](../FIRST_FLIGHT.md#2-decide-what-to-reuse) — Which [flight provider](../SOURCES.md#flight-behaviour-and-cockpit-fidelity-are-independent-choices) works with player control? Standard Flight Model and External Flight Model are untested candidates. Evaluate any [installed avionics dependency](../SOURCES.md#the-closest-precedent-for-borrowing-avionics) separately.
 - [Combined restart test](../FIRST_FLIGHT.md#integration-check-before-the-tejas-export) — Which sources, units and bindings are valid? Do visuals and indications agree with reported state after loss, reload and restart?
+- [Instrument verification](FLIGHT_INSTRUMENT_SOURCES.md#verification-checklist) and [Study 02 Windows probe](instruments/README.md#windows-probe--later-authorised-work) — Verify raw values, units, signs, validity and freshness on the chosen provider. Confirm each leg, door and lock independently, then page and brightness behaviour where supported. Resolve control and animation arguments for grip, throttle and the internal/external canopy together.
+- [Windows export and viewer checks](../FIRST_FLIGHT.md#4-bring-in-the-reviewed-exterior) — Test the actual display rendering path, glass order and reflections, material response, reload, LOD and performance on the target build. The Mac atlases and local fixture results leave these and [P6 runtime acceptance](../../QUALITY_GATES.md) open.
