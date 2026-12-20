@@ -39,7 +39,8 @@ window.H01 = {
     "clean",
     "used",
     "off",
-    "dark"
+    "dark",
+    "black"
    ]
   },
   "profile": {
@@ -62,7 +63,8 @@ window.H01 = {
    "looks": [
     "original",
     "used",
-    "dark"
+    "dark",
+    "black"
    ]
   },
   "edge": {
@@ -75,7 +77,8 @@ window.H01 = {
     "clay",
     "clean",
     "used",
-    "dark"
+    "dark",
+    "black"
    ]
   },
   "stem": {
@@ -89,7 +92,8 @@ window.H01 = {
     "clean",
     "used",
     "dark",
-    "check"
+    "check",
+    "black"
    ]
   },
   "dial": {
@@ -101,7 +105,8 @@ window.H01 = {
     "original",
     "used",
     "dark",
-    "check"
+    "check",
+    "black"
    ]
   },
   "fixing": {
@@ -123,7 +128,8 @@ window.H01 = {
     "original",
     "used",
     "dark",
-    "check"
+    "check",
+    "black"
    ]
   },
   "action": {
@@ -134,7 +140,8 @@ window.H01 = {
    "looks": [
     "original",
     "used",
-    "dark"
+    "dark",
+    "black"
    ]
   },
   "pilot": {
@@ -150,6 +157,7 @@ window.H01 = {
     "off",
     "dark",
     "low",
+    "black",
     "wide"
    ]
   },
@@ -171,7 +179,8 @@ window.H01 = {
    "looks": [
     "original",
     "used",
-    "dark"
+    "dark",
+    "black"
    ]
   },
   "glass": {
@@ -214,7 +223,10 @@ window.H01 = {
    "looks": [
     "original",
     "clay",
-    "used"
+    "clean",
+    "used",
+    "dark",
+    "black"
    ]
   },
   "bRight": {
@@ -224,7 +236,10 @@ window.H01 = {
    ],
    "looks": [
     "original",
+    "clay",
+    "clean",
     "used",
+    "dark",
     "black",
     "print"
    ]
@@ -235,7 +250,8 @@ window.H01 = {
     1101
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "bank": {
@@ -244,7 +260,8 @@ window.H01 = {
     587
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "bFace": {
@@ -253,7 +270,10 @@ window.H01 = {
     1436
    ],
    "looks": [
-    "original"
+    "original",
+    "used",
+    "dark",
+    "black"
    ]
   },
   "bLow": {
@@ -262,7 +282,8 @@ window.H01 = {
     1178
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "bBottom": {
@@ -271,7 +292,8 @@ window.H01 = {
     565
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "glint": {
@@ -280,7 +302,8 @@ window.H01 = {
     1042
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "plate": {
@@ -440,5 +463,5 @@ window.H01 = {
    ]
   }
  },
- "partial": true
+ "partial": false
 }
