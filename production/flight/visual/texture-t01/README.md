@@ -24,6 +24,22 @@ tejas_review "$T/x2/Tejas-Mk1-texture-t01.blend" study.py verify x2
 
 The `build` arguments are a new tag, finish strength from above zero to one, `sample` or `full`, and the livery folder name. Use `final` only for a fresh evidence folder. The `verify` step checks the reopened file against the original object, topology, UV, slot, action, light, camera and packed data records. The paint swap operates directly on the reopened study and keeps the original save intact. The only variable images in these two schemes are Tail and Covers. Use the node group **TJ • Livery • paint** to inspect the shared colour swatches.
 
+### Choose a finish separately from the identity
+
+The [Line service profile](../../../art/Tejas-Mk1/Finishes/Line-service.json) adjusts two wing material inputs and the opacity of the boundary and lettering. The other layers keep their values from the full study. All values are artist controls. No image is replaced when applying this profile. Use a freshly built full study as `A` or the [saved full trial](../../../evidence/texture-t01/Tejas-Mk1-texture-t01.blend).
+
+```sh
+tejas_review "$A" treatment.py apply Line-service x3
+C="$T/x3/Tejas-Mk1-texture-t01.blend"
+tejas_review "$C" treatment.py check Line-service
+tejas_review "$C" study.py verify x3
+tejas_review "$C" swap.py Slate-5086 x4
+tejas_review "$T/x4/Tejas-Mk1-texture-t01.blend" treatment.py check Line-service
+tejas_review "$T/x4/Tejas-Mk1-texture-t01.blend" study.py verify x4
+```
+
+You can also start from the [saved service proposal](../../../evidence/texture-t01/line/Tejas-Mk1-texture-t01.blend) as `C` and run just the last three commands. Keep its adjacent `study.json` with the file. This is a Blender paint change. The livery JSON stays in the artwork tree.
+
 ### Compare from saved files
 
 Run one lighting family per process. Here the camera, frame, samples and lighting are repeated at the same width on the two files. The temporary review cameras and lights are discarded on process exit.
