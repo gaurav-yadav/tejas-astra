@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · Selected 41.** [Blender copy](../evidence/mac-visual-r41/Tejas-Mk1-visual-r41.blend) · [Intake repair](../evidence/mac-visual-r41/review.html#Rlow/pair) · [Review](../evidence/mac-visual-r41/review.md). Four control points per side moved into the existing plate. Compare the separate surface traces and wider views.
+
 **20 December 2026 IST · Selected 40.** [Blender copy](../evidence/mac-visual-r40/Tejas-Mk1-visual-r40.blend) · [Three layouts](../evidence/mac-visual-r40/review.html#transit/three) · [Review](../evidence/mac-visual-r40/review.md). The selected column clears the sampled grip overlap. Retest small lettering at wide angles and real game framing on Windows.
 
 **20 December 2026 IST · Selected 39.** [Blender copy](../evidence/mac-visual-r39/Tejas-Mk1-visual-r39.blend) · [Head on](../evidence/mac-visual-r39/review.html#both/change) · [Profile](../evidence/mac-visual-r39/review.html#v08/three/marks) · [Review](../evidence/mac-visual-r39/review.md). The shoulder shape is closer. Test the exposed shading strip separately and continue the centre display work. No new measurement claim.

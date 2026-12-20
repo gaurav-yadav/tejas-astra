@@ -10,10 +10,12 @@
 
 **36 · From the seat** · [Read the displays](production/evidence/mac-eye-36/review.html#forward/day/1280/centre/marks) · [Panel scan](production/evidence/mac-eye-36/review.html#panel/day/1920/menu) · [Evidence and limits](production/evidence/mac-eye-36/review.md) · [Four-view opening stills](production/evidence/mac-flight-36/opening.md)
 
-**[Mac visual 40](production/evidence/mac-visual-r40/Tejas-Mk1-visual-r40.blend)** · [Compare the three layouts](production/evidence/mac-visual-r40/review.html#transit/three) · [Full panel](production/evidence/mac-visual-r40/review.html#panel/40/native) · [Review](production/evidence/mac-visual-r40/review.md). The centre display now groups the three leg readings in a column beside the compass.
+**[Mac visual 41](production/evidence/mac-visual-r41/Tejas-Mk1-visual-r41.blend)** · [Right tip](production/evidence/mac-visual-r41/review.html#Rlow/pair) · [Left tip](production/evidence/mac-visual-r41/review.html#Lhigh/pair) · [Review](production/evidence/mac-visual-r41/review.md) · [Centre display](production/evidence/mac-visual-r40/review.html#transit/three). Recessed both shading curves without moving the plates.
 
 <details>
-<summary>Earlier visual studies · 10 through 39</summary>
+<summary>Earlier visual studies · 10 through 40</summary>
+
+**[Mac visual 40](production/evidence/mac-visual-r40/Tejas-Mk1-visual-r40.blend)** · [Compare the three layouts](production/evidence/mac-visual-r40/review.html#transit/three) · [Full panel](production/evidence/mac-visual-r40/review.html#panel/40/native) · [Review](production/evidence/mac-visual-r40/review.md). The centre display now groups the three leg readings in a column beside the compass.
 
 **[Mac visual 39](production/evidence/mac-visual-r39/Tejas-Mk1-visual-r39.blend)** · [Port](production/evidence/mac-visual-r39/review.html#meena/three/marks) · [Right](production/evidence/mac-visual-r39/review.html#taxi/three/marks) · [V08](production/evidence/mac-visual-r39/review.html#v08/three/marks) · [Review](production/evidence/mac-visual-r39/review.md). The intake now sits lower beneath the wing. The band is still shallow against photos. A [thin exposed strip](production/evidence/mac-visual-r39/tip.html#R/low/blend) remains at the foot.
 

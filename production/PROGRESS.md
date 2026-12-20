@@ -6,10 +6,12 @@
 
 **20 December 2026 · [From the seat on 36](evidence/mac-eye-36/review.html#forward/day/1280/centre/marks).** Five glances at two resolutions and two light levels distinguish [frame clipping, grip overlap and small type](evidence/mac-eye-36/review.md). [Opening stills](evidence/mac-flight-36/opening.md) show the same canopy lift in four views. These are inspections of the 36 copy. The eye position, actual gestures and DCS visibility remain open.
 
-**20 December 2026 · [Mac visual 40](evidence/mac-visual-r40/Tejas-Mk1-visual-r40.blend).** [Compare the centre display](evidence/mac-visual-r40/review.html#transit/three) · [Review](evidence/mac-visual-r40/review.md). One packed image changes the synthetic heading and leg layout. Saved pairs include both lateral head shifts, mixed states, wide framing and dim light.
+**20 December 2026 · [Mac visual 41](evidence/mac-visual-r41/Tejas-Mk1-visual-r41.blend).** [Intake repair](evidence/mac-visual-r41/review.html#Rlow/pair) · [Review](evidence/mac-visual-r41/review.md). The lower dark streak cleared in all four close pairs. The sharper lower toe remains provisional.
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 39</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 40</summary>
+
+**20 December 2026 · [Mac visual 40](evidence/mac-visual-r40/Tejas-Mk1-visual-r40.blend).** [Compare the centre display](evidence/mac-visual-r40/review.html#transit/three) · [Review](evidence/mac-visual-r40/review.md). One packed image changes the synthetic heading and leg layout. Saved pairs include both lateral head shifts, mixed states, wide framing and dim light.
 
 **20 December 2026 · [Mac visual 39](evidence/mac-visual-r39/Tejas-Mk1-visual-r39.blend).** [Intake matches](evidence/mac-visual-r39/review.html#meena/three/marks) · [Review](evidence/mac-visual-r39/review.md). Narrower openings leave a more visible band below both shoulders. Keep the shape. The independent review identified a [visible strip](evidence/mac-visual-r39/tip.html#R/low/id) on each lower plate.
 
