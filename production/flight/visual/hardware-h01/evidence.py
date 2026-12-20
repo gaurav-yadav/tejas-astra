@@ -32,6 +32,7 @@ plan={
     "bank": "original used",
     "bFace": "original used dark black",
     "bLow": "original used",
+    "chart": "original used dark black print",
     "bBottom": "original used",
     "glint": "original used",
     "plate": "original clay clean used",
@@ -44,6 +45,12 @@ plan={
     "aft": "original used",
     "tail": "original used"
 }
+# Recapture each whole series whose camera could see the changed chart.
+# Keep the other shots attributed to the original saved H01, including
+# the independent studies and all unchanged key and light isolation tests.
+chart_views={'bLow','pilot','sunSeat','detail','glass','bBottom'}
+capture_folder={'first':'selected','selected':'adjusted'}
+first_commit='6931f51e7d244bb06d86af4b10dbdf265c6a5204'
 early=('keys','profile','face','bezel','rake')
 night={'low','dark','black','check','keys','print'}
 test={'A':'d4','B':'d5'}
@@ -63,7 +70,8 @@ def write(p,text):
 def entries():
     for view,looks in plan.items():
         for variant in looks.split():
-            yield view,variant,'r45' if variant=='original' else 'selected',variant
+            origin='selected' if view in chart_views or view=='chart' else 'first'
+            yield view,variant,'r45' if variant=='original' else origin,variant
     for view in early:
         for look in ('clean','clay'):
             for profile in test:
@@ -76,9 +84,17 @@ def generate(folder,partial=False):
     s=work/'proof'
     target=folder/'frames'
     target.mkdir(parents=True,exist_ok=True)
-    record=read(work/'audit/compare-review.json')
-    sources={'r45':sha(master),'selected':sha(public/model_name)}
-    assert sources['r45']==record['r45'] and sources['selected']==record['branch']
+    record=read(work/'audit/compare-trim2.json')
+    before=read(work/'audit/review.json')
+    after=read(work/'audit/trim2.json')
+    sources={'r45':sha(master),'selected':sha(public/model_name),'first':sha(work/'prior'/model_name)}
+    assert sources['r45']==record['r45'] and sources['selected']==record['branch']==after['source']
+    assert sources['first']==before['source']
+    assert set(before)==set(after) and {k for k in before if before[k]!=after[k]}=={'source','packed'}
+    chart='H01 • test-centre.png'
+    assert set(before['packed'])==set(after['packed'])
+    assert {k for k,v in before['packed'].items() if v!=after['packed'][k]}=={chart}
+    assert after['packed'][chart]==sha(root/'production/art/Tejas-Mk1/Hardware/test-centre.png')
     for tag,path in test.items():
         sources[tag]=sha(work/path/model_name)
     by_view={}
@@ -88,7 +104,7 @@ def generate(folder,partial=False):
     missing=[]
     for name,mode,origin,look in entries():
         view=name.removeprefix('study')
-        src=s/origin/(view+'.'+look+'.png')
+        src=s/capture_folder.get(origin,origin)/(view+'.'+look+'.png')
         sidecar=src.with_suffix('.json')
         if not sidecar.is_file():
             missing.append(name+'.'+mode)
@@ -96,6 +112,9 @@ def generate(folder,partial=False):
         shot=read(sidecar)
         assert shot['view']==view and shot['style']==look
         assert shot['source']==sources[origin] and shot['sha256']==sha(src),src
+        if origin=='selected' and view in chart_views:
+            old=read(s/'selected'/sidecar.name)
+            assert old['recipe']==shot['recipe'] and old['source']==sources['first']
         r=shot['recipe']
         assert r['samples']==25 and r['size'][0]==1552 and r['frame']==1 and r['engine']=='CYCLES'
         key=view+('/night' if mode in night else '/day')
@@ -115,9 +134,10 @@ def generate(folder,partial=False):
             out.load()
         rel=dst.relative_to(folder).as_posix()
         frames[rel]=dict(origin=origin,view=name,mode=mode,rig=key,png=shot['sha256'],webp=sha(dst))
-        card=by_view.setdefault(name,dict(shape=r['size'],looks=[]))
+        card=by_view.setdefault(name,dict(shape=r['size'],looks=[],origins={}))
         assert card['shape']==r['size'] and mode not in card['looks']
         card['looks'].append(mode)
+        card['origins'][mode]=origin
     if not partial:
         assert not missing,missing
         assert len(frames)==len(set(x for x in entries()))
@@ -129,8 +149,11 @@ def generate(folder,partial=False):
     write(folder/'plates.js','window.H01 = '+json.dumps(data,ensure_ascii=False,indent=1)+'\n')
     if not missing:
         complete={**data,'blender':'5.1.1','shader_controls':'See the README for controls and assumptions',
+                  'centre_chart':{'first_commit':first_commit,'retaken_views':sorted(chart_views),
+                                  'first':before['packed'][chart],'selected':after['packed'][chart]},
                   'capture_recipes':recipes,'frames':frames,'audit':record,
-                  'photo_script':sha(Path(__file__).with_name('photo.py'))}
+                  'photo_script':sha(work/'prior/photo.py'),
+                  'chart_photo_script':sha(Path(__file__).with_name('photo.py'))}
         write(folder/'study.json',json.dumps(complete,ensure_ascii=False,indent=1)+'\n')
     print(len(by_view),'viewpoints,',len(frames),'frames,',len(recipes),'lighting setups,',len(missing),'pending')
     return frames

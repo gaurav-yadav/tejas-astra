@@ -64,7 +64,7 @@ window.guides = (() => {
   const groups = [
     ['head','Control head',['panel','edge','keys','profile','legend','action','fixing']],
     ['bank','Knobs & switches',['stem','dial','grip']],
-    ['display','Display frames',['glass','bezel','mount','bRight','bank','rake','glint','bFace','bLow','bBottom']],
+    ['display','Display frames',['glass','bezel','mount','bRight','bank','rake','glint','bFace','bLow','chart','bBottom']],
     ['seat','Pilot view',['pilot','sunSeat','detail']],
     ['body','Service panel',['plate','rivet','line','sill','nose']],
     ['metal','Rear metal',['metal','lip','aft','tail']],
@@ -91,6 +91,7 @@ window.guides = (() => {
     glint:entry('Cover glass reflection','Glass reflection','A second lighting angle tests the cover and the small leader strokes. Compare the change in reflection with the stationary display artwork.','Fl F'),
     bFace:entry('Right display surround','Right display','Check the five upper and lower keys against the row at the top of the glass. The small window strip sits outboard.','A2 Fr U'),
     bLow:entry('Lower centre display','Centre','The control head and stick partly hide this display in the photographs. Repeating the square surround is provisional. The existing central screen plane stays in place.','P U F'),
+    chart:entry('Centre display inspection','Bottom row','The camera sits between the stick and the centre panel. Its short lens exaggerates depth. Check the five keys and the gap above LOW on the test chart. Choose Plate only to isolate the fixed marks. Use Pilot view to judge visibility from the seat.','P U F'),
     bBottom:entry('Lower edge of left display','Lower edge','A shallow lower lip carries the five leader marks. The two lower corner paddles show only directional marks. Their centre captions remain unresolved.','Ul Fl P'),
     pilot:entry('From the pilot’s seat','Seat','The original r45 eye point and lens keep the framing comparable. Check the balance between keys, glass and three test displays at normal viewing distance.','F A2 U'),
     sunSeat:entry('Warm side light','In sunlight','A warmer light from the right and a broad sky reflection reveal the key profiles. Both versions use the same lighting setup. This is a studio sky approximation.','F U'),

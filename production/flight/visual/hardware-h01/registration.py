@@ -39,13 +39,17 @@ def guide(name,pitch):
             x,y=.5+.38*s,.5+.386*t
             line(2,[(x-s*.059,y),(x,y),(x,y-t*.058)],.00214,207)
             line(1,[(x+s*.012,y),(x+s*.024,y)],.00219,242)
-    # A short five-step ramp at lower left, a neutral field number on the right.
+    # On the centre screen the outer keys are nearer the corners. Keep
+    # TEST and LOW centred on the keys, moving only the chart and its ID.
+    centre=name=='02'
+    ramp_y=.9055 if centre else .917
     for j in range(5):
         x=.045+j*.0218
-        ImageDraw.Draw(rgb[1]).rectangle([p(x,.917),p(x+.0161,.939)],fill=(26,61,105,169,244)[j])
-    ink(0,'T-'+name,.916,.927,.0204)
-    frame(2,.081,.063,.077,.046)
-    ink(1,{'01':'LH','02':'CTR','03':'RH'}[name],.081,.063,.0192,231)
+        ImageDraw.Draw(rgb[1]).rectangle([p(x,ramp_y),p(x+.0161,ramp_y+.022)],fill=(26,61,105,169,244)[j])
+    ink(0,'T-'+name,.916,ramp_y+.010,.0204)
+    tag_x=.058 if centre else .081
+    frame(2,tag_x,.063,.068 if centre else .077,.046)
+    ink(1,{'01':'LH','02':'CTR','03':'RH'}[name],tag_x,.063,.0192,231)
     return Image.merge('RGB',rgb).filter(ImageFilter.GaussianBlur(1.04)).resize((1024,1024),Image.Resampling.LANCZOS)
 
 if __name__=='__main__':

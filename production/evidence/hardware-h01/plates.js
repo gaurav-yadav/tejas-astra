@@ -3,7 +3,8 @@ window.H01 = {
  "model": "Tejas-Mk1-hardware-h01.blend",
  "sources": {
   "r45": "4ecc6ab7d798943d5d62cf6757e0e5c3bbd5b6f4d576543ca705380c385a9d67",
-  "selected": "00ea3000b8396e4e5016e9da8f5daa5e4967c1758f0adb0322b18bff374427c1",
+  "selected": "7b16ab70783ee5f54790ff20eb01d1c75f73c2b6cc6a066f69d8203a557de39d",
+  "first": "00ea3000b8396e4e5016e9da8f5daa5e4967c1758f0adb0322b18bff374427c1",
   "A": "1c640390be38a96809a0cd25d024276130b420375a8a4d385b0345147ec9d8a2",
   "B": "ef594d27bab3968bd007c9f1d0cf5742e0d4c614133ba8e004a1d4a7f28b96d2"
  },
@@ -26,7 +27,21 @@ window.H01 = {
     "black",
     "keys",
     "print"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "first",
+    "clean": "first",
+    "used": "first",
+    "off": "first",
+    "lit": "first",
+    "dark": "first",
+    "low": "first",
+    "check": "first",
+    "black": "first",
+    "keys": "first",
+    "print": "first"
+   }
   },
   "keys": {
    "shape": [
@@ -41,7 +56,16 @@ window.H01 = {
     "off",
     "dark",
     "black"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "first",
+    "clean": "first",
+    "used": "first",
+    "off": "first",
+    "dark": "first",
+    "black": "first"
+   }
   },
   "profile": {
    "shape": [
@@ -53,7 +77,13 @@ window.H01 = {
     "clay",
     "clean",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "first",
+    "clean": "first",
+    "used": "first"
+   }
   },
   "legend": {
    "shape": [
@@ -65,7 +95,13 @@ window.H01 = {
     "used",
     "dark",
     "black"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first",
+    "dark": "first",
+    "black": "first"
+   }
   },
   "edge": {
    "shape": [
@@ -79,7 +115,15 @@ window.H01 = {
     "used",
     "dark",
     "black"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "first",
+    "clean": "first",
+    "used": "first",
+    "dark": "first",
+    "black": "first"
+   }
   },
   "stem": {
    "shape": [
@@ -94,7 +138,16 @@ window.H01 = {
     "dark",
     "check",
     "black"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "first",
+    "clean": "first",
+    "used": "first",
+    "dark": "first",
+    "check": "first",
+    "black": "first"
+   }
   },
   "dial": {
    "shape": [
@@ -107,7 +160,14 @@ window.H01 = {
     "dark",
     "check",
     "black"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first",
+    "dark": "first",
+    "check": "first",
+    "black": "first"
+   }
   },
   "fixing": {
    "shape": [
@@ -117,7 +177,11 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first"
+   }
   },
   "grip": {
    "shape": [
@@ -130,7 +194,14 @@ window.H01 = {
     "dark",
     "check",
     "black"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first",
+    "dark": "first",
+    "check": "first",
+    "black": "first"
+   }
   },
   "action": {
    "shape": [
@@ -142,7 +213,13 @@ window.H01 = {
     "used",
     "dark",
     "black"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first",
+    "dark": "first",
+    "black": "first"
+   }
   },
   "pilot": {
    "shape": [
@@ -159,7 +236,18 @@ window.H01 = {
     "low",
     "black",
     "wide"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "selected",
+    "clean": "selected",
+    "used": "selected",
+    "off": "selected",
+    "dark": "selected",
+    "low": "selected",
+    "black": "selected",
+    "wide": "selected"
+   }
   },
   "sunSeat": {
    "shape": [
@@ -169,7 +257,11 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "selected"
+   }
   },
   "detail": {
    "shape": [
@@ -181,7 +273,13 @@ window.H01 = {
     "used",
     "dark",
     "black"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "selected",
+    "dark": "selected",
+    "black": "selected"
+   }
   },
   "glass": {
    "shape": [
@@ -198,7 +296,18 @@ window.H01 = {
     "black",
     "print",
     "wide"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "selected",
+    "clean": "selected",
+    "used": "selected",
+    "off": "selected",
+    "dark": "selected",
+    "black": "selected",
+    "print": "selected",
+    "wide": "selected"
+   }
   },
   "bezel": {
    "shape": [
@@ -213,7 +322,16 @@ window.H01 = {
     "dark",
     "black",
     "print"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "first",
+    "clean": "first",
+    "used": "first",
+    "dark": "first",
+    "black": "first",
+    "print": "first"
+   }
   },
   "mount": {
    "shape": [
@@ -227,7 +345,15 @@ window.H01 = {
     "used",
     "dark",
     "black"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "first",
+    "clean": "first",
+    "used": "first",
+    "dark": "first",
+    "black": "first"
+   }
   },
   "bRight": {
    "shape": [
@@ -242,7 +368,16 @@ window.H01 = {
     "dark",
     "black",
     "print"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "first",
+    "clean": "first",
+    "used": "first",
+    "dark": "first",
+    "black": "first",
+    "print": "first"
+   }
   },
   "rake": {
    "shape": [
@@ -252,7 +387,11 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first"
+   }
   },
   "bank": {
    "shape": [
@@ -262,7 +401,11 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first"
+   }
   },
   "bFace": {
    "shape": [
@@ -274,7 +417,13 @@ window.H01 = {
     "used",
     "dark",
     "black"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first",
+    "dark": "first",
+    "black": "first"
+   }
   },
   "bLow": {
    "shape": [
@@ -284,7 +433,31 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "selected"
+   }
+  },
+  "chart": {
+   "shape": [
+    1552,
+    581
+   ],
+   "looks": [
+    "original",
+    "used",
+    "dark",
+    "black",
+    "print"
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "selected",
+    "dark": "selected",
+    "black": "selected",
+    "print": "selected"
+   }
   },
   "bBottom": {
    "shape": [
@@ -294,7 +467,11 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "selected"
+   }
   },
   "glint": {
    "shape": [
@@ -304,7 +481,11 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first"
+   }
   },
   "plate": {
    "shape": [
@@ -316,7 +497,13 @@ window.H01 = {
     "clay",
     "clean",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "first",
+    "clean": "first",
+    "used": "first"
+   }
   },
   "rivet": {
    "shape": [
@@ -327,7 +514,12 @@ window.H01 = {
     "original",
     "clean",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clean": "first",
+    "used": "first"
+   }
   },
   "line": {
    "shape": [
@@ -337,7 +529,11 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first"
+   }
   },
   "sill": {
    "shape": [
@@ -347,7 +543,11 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first"
+   }
   },
   "nose": {
    "shape": [
@@ -357,7 +557,11 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first"
+   }
   },
   "metal": {
    "shape": [
@@ -369,7 +573,13 @@ window.H01 = {
     "clay",
     "clean",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clay": "first",
+    "clean": "first",
+    "used": "first"
+   }
   },
   "lip": {
    "shape": [
@@ -380,7 +590,12 @@ window.H01 = {
     "original",
     "clean",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "clean": "first",
+    "used": "first"
+   }
   },
   "aft": {
    "shape": [
@@ -390,7 +605,11 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first"
+   }
   },
   "tail": {
    "shape": [
@@ -400,7 +619,11 @@ window.H01 = {
    "looks": [
     "original",
     "used"
-   ]
+   ],
+   "origins": {
+    "original": "r45",
+    "used": "first"
+   }
   },
   "studykeys": {
    "shape": [
@@ -412,7 +635,13 @@ window.H01 = {
     "Bclean",
     "Aclay",
     "Bclay"
-   ]
+   ],
+   "origins": {
+    "Aclean": "A",
+    "Bclean": "B",
+    "Aclay": "A",
+    "Bclay": "B"
+   }
   },
   "studyprofile": {
    "shape": [
@@ -424,7 +653,13 @@ window.H01 = {
     "Bclean",
     "Aclay",
     "Bclay"
-   ]
+   ],
+   "origins": {
+    "Aclean": "A",
+    "Bclean": "B",
+    "Aclay": "A",
+    "Bclay": "B"
+   }
   },
   "studyface": {
    "shape": [
@@ -436,7 +671,13 @@ window.H01 = {
     "Bclean",
     "Aclay",
     "Bclay"
-   ]
+   ],
+   "origins": {
+    "Aclean": "A",
+    "Bclean": "B",
+    "Aclay": "A",
+    "Bclay": "B"
+   }
   },
   "studybezel": {
    "shape": [
@@ -448,7 +689,13 @@ window.H01 = {
     "Bclean",
     "Aclay",
     "Bclay"
-   ]
+   ],
+   "origins": {
+    "Aclean": "A",
+    "Bclean": "B",
+    "Aclay": "A",
+    "Bclay": "B"
+   }
   },
   "studyrake": {
    "shape": [
@@ -460,7 +707,13 @@ window.H01 = {
     "Bclean",
     "Aclay",
     "Bclay"
-   ]
+   ],
+   "origins": {
+    "Aclean": "A",
+    "Bclean": "B",
+    "Aclay": "A",
+    "Bclay": "B"
+   }
   }
  },
  "partial": false

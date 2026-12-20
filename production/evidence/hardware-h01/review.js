@@ -130,6 +130,13 @@
     }
     for(const id of ['compareRow','leftTag','split'])$(id).hidden=!compare
     press($('compare'),compare)
+    const record=inventory[current].origins
+    const source=m=>record?.[m]||'selected'
+    const names={r45:'r45',first:'H01',selected:'H01 · chart revision',A:'Trial A',B:'Trial B'}
+    const stamp=m=>names[source(m)]+' / '+hashes[source(m)].slice(0,10)
+    const pair=compare && source(left)!==source(mode)
+    text('version',(pair?stamp(left)+'  →  ':'')+stamp(mode)+'   ·   '+(partial?'Render set in progress':'RGB preview'))
+    $('version').title=pair?'Left and right Blender sources':'Blender source'
     hash()
   }
   function setMode(m,base){
@@ -499,6 +506,5 @@
     }
   })
   window.addEventListener('hashchange',restore)
-  text('version','H01   /   '+hashes.selected.slice(0,10)+'   ·   '+(partial?'Render set in progress':'Visual study · RGB preview'))
   restore()
 })()
