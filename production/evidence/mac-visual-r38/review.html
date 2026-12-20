@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>38 · Outer display corners · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--celadon:#abefde;--amber:#fed58f}
+main{max-width:1690px}
+h1{margin:16px 0 6px;font-size:clamp(1.7rem,3vw,2.7rem)}
+header{padding-bottom:10px}
+#sets{margin:14px 0 9px}
+#sets button{border-radius:40px;padding-inline:1.15em}
+#angles{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#angles button{font-size:.92rem;min-height:35px}
+#caption{margin:13px 0 4px;display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#caption h2{font-size:1.35rem}
+#desc{max-width:112ch}
+#tools{border-top:1px solid var(--rule);margin-top:12px;padding:11px 0 5px}
+#tools button,#tools select{min-height:35px;font-size:.91rem}
+#view{display:grid;gap:13px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#view.single{max-width:min(100%,960px);margin:auto}
+.media{background:#020609;border:1px solid #243543}
+.media>a{display:block;width:100%;height:100%;position:absolute;inset:0}
+.media img{object-fit:fill}
+.media a:focus-visible{outline-offset:-4px}
+.divider{position:absolute;top:0;bottom:0;width:2px;background:var(--mint);box-shadow:0 0 3px #0c131b;pointer-events:none}
+.media .edge{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:21px;height:21px;font-size:12px;font-weight:750;line-height:17px;text-align:center;color:#07171b;background:var(--celadon);border:2px solid #0b2526;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 5px #0007}
+.pin.warm{background:var(--amber)}
+.missing{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:5px;padding:12px;background:#101a23;text-align:center;font-size:.9rem}
+#legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0}
+#legend b{margin-right:.42rem}
+#range{display:flex;align-items:center;gap:12px;width:min(100%,800px);margin:12px auto}
+#range input{flex:1;min-width:45px}
+#leg{max-width:120ch}
+#foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#foot .mini{margin-left:auto}
+@media(max-width:1090px){#view[data-n="3"]{grid-template-columns:1fr 1fr}#view[data-n="3"] figure:first-child{grid-column:1/-1;width:65%;margin:auto}}
+@media(max-width:720px){#view,#view[data-n="3"]{grid-template-columns:1fr;gap:7px}#view[data-n="3"] figure:first-child{width:100%}#sets{gap:6px}#sets button,#angles button,#tools button{font-size:.835rem;padding:.46em .66em;min-height:34px}#tools{gap:8px}#caption{gap:4px}#foot .mini{margin-left:0}.pin{width:17px;height:17px;font-size:10px;line-height:13px}}
+
+#view.square.single{max-width:min(100%,760px)}
+#view.square[data-n="2"]{max-width:1370px;margin:auto}
+#angles{margin:8px 0 12px}#foot{margin-top:18px}
+img{display:block}
+span.key{color:var(--mint);font-weight:bold}
+#view.detail{margin:auto;max-width:min(100%,calc(var(--n)*clamp(285px, 34vh, 465px)))}
+#view.oblique{margin:auto;max-width:min(100%,calc(var(--n)*clamp(365px, 56vh, 610px)))}
+#view.detail.single{max-width:min(100%,480px)}#view.oblique.single{max-width:min(100%,820px)}
+@media(max-width:780px){#view.detail,#view.oblique{max-width:100%}}
+</style></head><body>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL &nbsp; 38</b>
+<nav><a href="Tejas-Mk1-visual-r38.blend">Blender file</a><a href="review.md">Review notes</a><a href="../mac-visual-r37/review.html#taxi/three/marks">37 · Intakes</a><a href="#panel/change">Seated ↗</a></nav></header>
+<h1>Outer display corners</h1>
+<p>Inspect the dark edge between the glass and the keys. Choose an upper or lower corner to magnify it, or use Wipe to move between the two models.</p>
+<nav id="sets" aria-label="Camera family"></nav><nav id="angles" aria-label="Camera match"></nav>
+<div class="bar" id="tools"><nav id="modes" aria-label="Comparison type"></nav>
+<nav aria-label="View controls">
+<button id="upper" hidden>Upper corner</button><button id="bottom" hidden>Lower corner</button><button id="crop" hidden>Full frame</button><button id="marks">Landmarks</button><button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
+</nav></div><div id="caption"><h2 id="heading"></h2><output id="count"></output></div>
+<section id="view" aria-live="polite" aria-label="Outer display corners comparisons"></section>
+<label id="range" hidden>37<input type="range" min="0" max="100" value="50" aria-label="View divider">38</label>
+<div id="legend" hidden></div><p class="hint" id="explain"></p><p class="mini" id="extra"></p>
+<footer class="under" id="foot"><a id="credit" hidden target="_blank" rel="noopener noreferrer">Public source ↗</a><a href="readout-check.json">Grip coverage</a><a href="captures.json">Camera records</a><a href="aperture-check.json">Edge checks</a><a href="canopy-check.json">Canopy</a><a href="display-check.json">Displays</a><a href="../../flight/cockpit/RESEARCH.md">Cockpit research</a><span class="mini">Select an image to open the full frame. Arrow keys move between views.</span></footer>
+</main><script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const groups={
+ "Photos": [
+  "port",
+  "star",
+  "vacantL",
+  "vacantR",
+  "lima"
+ ],
+ "Edge and light": [
+  "portFace",
+  "starFace",
+  "portFaceSun",
+  "starFaceSun",
+  "acrossL",
+  "acrossR",
+  "aboveL",
+  "aboveR"
+ ],
+ "From the seat": [
+  "panel",
+  "forward",
+  "pilot",
+  "panelDim",
+  "lower",
+  "cornerL",
+  "cornerR"
+ ],
+ "Position and time": [
+  "low",
+  "left",
+  "right",
+  "open",
+  "retract",
+  "rest"
+ ]
+}
+const order=Object.values(groups).flat()
+const data={
+ "port": [
+  "Frontlines · L",
+  "Left display · installed view",
+  "Look at the slight rounding below and above the column of four circular keys. A dark reflection moves across the glass in the footage. The test card in the model is original artwork.",
+  "https://www.youtube.com/watch?v=aneh4XkzOgY&t=208s"
+ ],
+ "star": [
+  "Frontlines · R",
+  "Outer right corners",
+  "The grip obscures some of the inner edge. Compare the dark opening just to the left of the four round keys. The change is easiest to see at the lower right.",
+  "https://www.youtube.com/watch?v=aneh4XkzOgY&t=208s"
+ ],
+ "lima": [
+  "LIMA",
+  "Right display during flight",
+  "The window pair to the right helps locate the corner. At this scale the dark upper edge nearly disappears. This is a layout check. It supplies little information about the radius.",
+  "https://www.youtube.com/watch?v=osG6GuHuBPg&t=198s"
+ ],
+ "vacantL": [
+  "Vacant · L",
+  "Empty cockpit · left opening",
+  "The upper edge turns softly near the small round fastener. The vacant photo has a strong reflection. Its airframe and exact configuration remain uncertain.",
+  "https://x.com/delhidefence/status/1088737396886302725"
+ ],
+ "vacantR": [
+  "Vacant · R",
+  "Empty cockpit · right opening",
+  "The vacant photograph shows a particularly clear curve at the lower right. The upper glass is more difficult to judge. It is the same photo as Vacant · L.",
+  "https://x.com/delhidefence/status/1088737396886302725"
+ ],
+ "panel": [
+  "Panel",
+  "Seated view of all three main displays",
+  "Left and right corners catch a fine highlight in 38. The lower centre opening retains its original edge."
+ ],
+ "pilot": [
+  "Wider",
+  "All three faces and the brow",
+  "Check the overall balance of the test cards. Upper lettering and the centre menu are small at this distance."
+ ],
+ "forward": [
+  "Forward",
+  "View past the head-up display",
+  "The corner change is subtle at this size. The large readings matter more than the shape of a few pixels around them."
+ ],
+ "panelDim": [
+  "Dim",
+  "Reduced ambient light",
+  "The dark insert blends into the surround. The printed titles should clear the corner rolls. The display emissions are the same as in daylight."
+ ],
+ "lower": [
+  "Low centre",
+  "Lower face between the two corners",
+  "The centre aperture remains square. The narrow surface above its upper key row still reads dark."
+ ],
+ "low": [
+  "Lower eye",
+  "Head lowered from the provisional eye",
+  "The grip covers some of the synthetic gear words. Both copies show this obstruction. The new inserts affect only the outer faces."
+ ],
+ "left": [
+  "Lean L",
+  "View from a left offset",
+  "Compare the far right display at a shallower angle. The corner must not take a bite out of its border text."
+ ],
+ "right": [
+  "Lean R",
+  "View from a right offset",
+  "Across the panel the left screen is more oblique. Look for an extra ledge along its upper edge."
+ ],
+ "open": [
+  "Canopy open",
+  "Canopy raised · displays down",
+  "View of the synthetic DOWN cues and the outside corners with the canopy open."
+ ],
+ "retract": [
+  "In transit",
+  "All three transit cues",
+  "The centre face uses longer words during this part of the cycle. Its card and the grip are unchanged."
+ ],
+ "rest": [
+  "At rest",
+  "End of the visual cycle",
+  "Compare the left and right titles and the fuel bar at the final frame."
+ ],
+ "portFace": [
+  "Face · L",
+  "Left screen · face",
+  "Study the bottom corner and the fine dark seam between the screen and buttons."
+ ],
+ "starFace": [
+  "Face · R",
+  "Right screen · face",
+  "Study the bottom corner and the fine dark seam between the screen and buttons."
+ ],
+ "portFaceSun": [
+  "Sun · L",
+  "Left screen · sun",
+  "Light angled across the raised edge tests whether the dark bevel becomes distracting."
+ ],
+ "starFaceSun": [
+  "Sun · R",
+  "Right screen · sun",
+  "Light angled across the raised edge tests whether the dark bevel becomes distracting."
+ ],
+ "aboveL": [
+  "High · L",
+  "Left screen · high",
+  "The glass sits below a narrow rim. Check the return along the lower row of keys."
+ ],
+ "aboveR": [
+  "High · R",
+  "Right screen · high",
+  "The glass sits below a narrow rim. Check the return along the lower row of keys."
+ ],
+ "cornerL": [
+  "Glance · L",
+  "Left screen · glance",
+  "The outer bottom corner is visible next to the console. The switches are still placeholders."
+ ],
+ "cornerR": [
+  "Glance · R",
+  "Right screen · glance",
+  "The outer bottom corner is visible next to the console. The switches are still placeholders."
+ ],
+ "acrossL": [
+  "Oblique · L",
+  "Left screen · oblique",
+  "The camera is looking across the panel. Inspect the highlight and the lettering nearest the edge."
+ ],
+ "acrossR": [
+  "Oblique · R",
+  "Right screen · oblique",
+  "The camera is looking across the panel. Inspect the highlight and the lettering nearest the edge."
+ ]
+}
+const labels={three:'All three',pair:'Photo + 38',ref:'Photo',change:'37 + 38',wipe:'Wipe','37':'37 only','38':'38 only'}
+let key='port',mode='change',pins=false,wide=false,corner=0
+function elem(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+function button(id,title,active,action){
+ const btn=elem('button','',title);btn.setAttribute('aria-pressed',String(active));btn.onclick=action;$(id).append(btn)
+}
+function cropAt(p,ref){
+ const box=ref?p.crop:p.zone, [w,h]=ref?p.native:p.size
+ if(!corner)return box
+ // Both model crops stay fixed on the same pre-change location.
+ const [x,y]=(ref?p.reference:p.location['37'])[corner-1]
+ const dx=3*Math.round(box[2]*.084),dy=dx*2/3
+ const cut=(n,max)=>Math.round(Math.min(max,Math.max(0,n)))
+ return [cut(x+box[0]-dx*.5,w-dx),cut(y+box[1]-dy*.5,h-dy),dx,dy]
+}
+function show(k,style,marks,write=true,full=false,zoom=0){
+ key=order.includes(k)&&pictures[k]?k:'port'
+ const p=pictures[key],set=Object.keys(groups).find(id=>groups[id].includes(key))
+ const allowed=p.ref?['three','pair','ref','change','wipe','37','38']:['change','wipe','37','38']
+ mode=allowed.includes(style)?style:allowed[0];corner=p.ref&&!full?zoom:0;pins=!!(!corner&&marks&&p.ref&&mode!=='wipe');wide=!!(full&&p.ref)
+ const listing=mode==='three'?['ref','37','38']:mode==='pair'?['ref','38']:mode==='change'?['37','38']:[mode]
+ for(const id of ['sets','angles','modes','view','legend'])$(id).replaceChildren()
+ for(const group in groups)button('sets',group,set===group,()=>show(groups[group][0]))
+ for(const lens of groups[set])button('angles',data[lens][0],key===lens,()=>show(lens,mode,pins,true,wide,corner))
+ for(const kind of allowed)button('modes',labels[kind],mode===kind,()=>show(key,kind,pins,true,wide,corner))
+ for(const [index,id]of ['upper','bottom'].entries()){
+   const b=$(id)
+   b.hidden=!p.ref;b.setAttribute('aria-pressed',String(corner===index+1))
+   b.onclick=()=>show(key,mode,false,true,false,corner===index+1?0:index+1)
+ }
+ $('crop').hidden=!p.ref;$('crop').setAttribute('aria-pressed',String(wide));$('crop').textContent=wide?'Close crop':'Full frame'
+ $('marks').hidden=!p.ref||mode==='wipe'||!!corner;$('marks').setAttribute('aria-pressed',String(pins))
+ $('heading').textContent=data[key][1]
+ $('count').textContent='VIEW '+String(order.indexOf(key)+1).padStart(2,'0')+' / '+order.length+'   ·   FRAME '+p.frame
+ const credit=$('credit');credit.hidden=!data[key][3];if(data[key][3])credit.href=data[key][3]
+ const view=$('view');view.style.setProperty('--n',listing.length);view.dataset.n=listing.length
+ view.classList.toggle('single',listing.length===1);view.classList.toggle('detail',!!corner);view.classList.toggle('oblique',!corner&&!wide&&!!p.ref)
+ for(const kind of listing){
+   const ref=kind==='ref',wipe=kind==='wipe',plate=elem('figure'),cap=elem('figcaption'),media=elem('div','media')
+   const title=ref?(wide?'Reference frame':'Reference crop'):wipe?'37 · Previous   /   38 · Revised':kind==='37'?'37 · Previous':'38 · Revised'
+   const dimensions=p.ref&&!wide?cropAt(p,ref).slice(2):ref?p.native:p.size
+   cap.append(elem('b','',title),elem('small','',dimensions.join(' × ')))
+   plate.append(cap,media);view.append(plate);media.style.aspectRatio=dimensions.join(' / ')
+   function picture(code,container){
+     const im=new Image(),link=elem('a');im.alt=title+' · '+data[key][1]
+     link.href=p[code];link.rel='noopener';link.target='_blank'
+     if(p.ref&&!wide){
+       const [W,H]=code==='ref'?p.native:p.size,[x,y,w,h]=cropAt(p,code==='ref')
+       im.style.width=(100*W/w)+'%';im.style.height=(100*H/h)+'%'
+       im.style.left=(-100*x/w)+'%';im.style.top=(-100*y/h)+'%'
+     }
+     im.onerror=()=>{
+       const msg=elem('div','missing',ref?'Original image is local to the research machine.':'Render unavailable.')
+       if(ref){const a=elem('a','','Open the public source');a.href=data[key][3];a.target='_blank';a.rel='noopener';msg.append(a)}
+       media.replaceChildren(msg)
+     }
+     im.src=p[code]
+     if(container===media){link.append(im);container.append(link)}else container.append(im)
+   }
+   picture(wipe?'38':kind,media)
+   if(wipe){const layer=elem('div','edge');picture('37',layer);media.append(layer,elem('div','divider'))}
+   if(pins){
+     const marks=ref?p.reference:p.location[kind],part=ref?p.crop:p.zone
+     for(const [i,pt]of marks.entries()){
+       const pin=elem('span','pin'+(ref?' warm':''),String(i+1))
+       pin.style.left=100*(pt[0]+(wide?part[0]:0))/dimensions[0]+'%';pin.style.top=100*(pt[1]+(wide?part[1]:0))/dimensions[1]+'%'
+       pin.setAttribute('aria-label',p.names[i]);media.append(pin)
+     }
+   }
+ }
+ $('range').hidden=mode!=='wipe';move()
+ $('legend').hidden=!pins
+ if(pins)for(const [i,t]of p.names.entries()){
+   const name=elem('span','mini');name.append(elem('b','tag',String(i+1)),document.createTextNode(t));$('legend').append(name)
+ }
+ $('explain').textContent=data[key][2]
+ $('extra').textContent=p.ref?"The first two photos share a Frontlines frame. Both vacant views come from a single DDR photograph. LIMA is a separate flight view. The small corner marks are estimates. Exact radii and glass depth remain uncertain.":"The cameras and light match between copies. Display content is synthetic. These frames show the Mac model. Eye position and simulator appearance remain unverified."
+ if(corner)$('extra').textContent='Both model crops are centred on the same position in 37. Toggle the selected corner to return to the panel. This enlarged photo crop is too soft for an exact radius.'
+ if(write)history.replaceState(null,'','#'+key+'/'+mode+(pins?'/marks':'')+(wide?'/full':corner===1?'/upper':corner===2?'/lower':''))
+}
+function move(){
+ const n=$('range').querySelector('input').value
+ if(mode==='wipe'){
+   document.querySelector('.edge').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+   document.querySelector('.divider').style.left=n+'%'
+ }
+}
+function step(i){
+ const n=order[(order.length+order.indexOf(key)+i)%order.length]
+ show(n,!!pictures[key].ref===!!pictures[n].ref?mode:'',pins,true,wide,corner)
+}
+function read(){
+ const [k,m,...d]=location.hash.slice(1).split('/')
+ show(k,m,d.includes('marks'),false,d.includes('full'),d.includes('upper')?1:d.includes('lower')?2:0)
+}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('marks').onclick=()=>show(key,mode,!pins,true,wide)
+$('crop').onclick=()=>show(key,mode,pins,true,!wide)
+$('range').querySelector('input').oninput=move
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+})
+read()
+</script></body></html>

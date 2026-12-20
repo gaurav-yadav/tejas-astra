@@ -10,10 +10,12 @@
 
 **36 · From the seat** · [Read the displays](production/evidence/mac-eye-36/review.html#forward/day/1280/centre/marks) · [Panel scan](production/evidence/mac-eye-36/review.html#panel/day/1920/menu) · [Evidence and limits](production/evidence/mac-eye-36/review.md) · [Four-view opening stills](production/evidence/mac-flight-36/opening.md)
 
-**[Mac visual 37](production/evidence/mac-visual-r37/Tejas-Mk1-visual-r37.blend)** · [Photo match](production/evidence/mac-visual-r37/review.html#taxi/three/marks) · [Left in raking light](production/evidence/mac-visual-r37/review.html#crossL/change) · [Review](production/evidence/mac-visual-r37/review.md). Both lower tips are shorter. The gap above each intake still looks shallow in the front comparisons. The cockpit and moving parts carry over from 36.
+**[Mac visual 38](production/evidence/mac-visual-r38/Tejas-Mk1-visual-r38.blend)** · [Left](production/evidence/mac-visual-r38/review.html#port/three/upper) · [Right](production/evidence/mac-visual-r38/review.html#star/three/lower) · [Review](production/evidence/mac-visual-r38/review.md). The dark outer surrounds now curve into both displays. Lowering the eye still lets the grip obscure the middle and right gear words on the centre test card.
 
 <details>
-<summary>Earlier visual studies · 10 through 36</summary>
+<summary>Earlier visual studies · 10 through 37</summary>
+
+**[Mac visual 37](production/evidence/mac-visual-r37/Tejas-Mk1-visual-r37.blend)** · [Photo match](production/evidence/mac-visual-r37/review.html#taxi/three/marks) · [Left in raking light](production/evidence/mac-visual-r37/review.html#crossL/change) · [Review](production/evidence/mac-visual-r37/review.md). Both lower tips are shorter. The gap above each intake still looks shallow in the front comparisons. The cockpit and moving parts carry over from 36.
 
 **[Mac visual 36](production/evidence/mac-visual-r36/Tejas-Mk1-visual-r36.blend)** · [Seat comparison](production/evidence/mac-visual-r36/review.html#vacant/three/marks) · [Grip clearance](production/evidence/mac-visual-r36/review.html#gap/change) · [Review](production/evidence/mac-visual-r36/review.md). The small yellow loop is separate and provisional. This copy includes [35’s panel changes](production/evidence/mac-visual-r35/review.html#port/three/marks).
 

@@ -6,10 +6,12 @@
 
 **20 December 2026 · [From the seat on 36](evidence/mac-eye-36/review.html#forward/day/1280/centre/marks).** Five glances at two resolutions and two light levels distinguish [frame clipping, grip overlap and small type](evidence/mac-eye-36/review.md). [Opening stills](evidence/mac-flight-36/opening.md) show the same canopy lift in four views. These are inspections of the 36 copy. The eye position, actual gestures and DCS visibility remain open.
 
-**20 December 2026 · [Mac visual 37](evidence/mac-visual-r37/Tejas-Mk1-visual-r37.blend).** [Taxi view](evidence/mac-visual-r37/review.html#taxi/three/marks) · [Earlier aircraft](evidence/mac-visual-r37/review.html#early/three/marks) · [Review and limitations](evidence/mac-visual-r37/review.md). The lower hooks now taper closer to the openings. Both sides passed visual review with the sharp lower line and shallow upper band still open. The 36 cockpit and motion are unchanged. P5-r04 remains the accepted exterior.
+**20 December 2026 · [Mac visual 38](evidence/mac-visual-r38/Tejas-Mk1-visual-r38.blend).** [Corners](evidence/mac-visual-r38/review.html#port/three/marks) · [Lowered eye](evidence/mac-visual-r38/review.html#low/38) · [Review](evidence/mac-visual-r38/review.md). Both outer apertures retain all sampled ink. An independent reviewer checked all 26 pairs. The central card needs a separate visibility pass.
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 36</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 37</summary>
+
+**20 December 2026 · [Mac visual 37](evidence/mac-visual-r37/Tejas-Mk1-visual-r37.blend).** [Taxi view](evidence/mac-visual-r37/review.html#taxi/three/marks) · [Earlier aircraft](evidence/mac-visual-r37/review.html#early/three/marks) · [Review and limitations](evidence/mac-visual-r37/review.md). The lower hooks now taper closer to the openings. Both sides passed visual review with the sharp lower line and shallow upper band still open. The 36 cockpit and motion are unchanged. P5-r04 remains the accepted exterior.
 
 **20 December 2026 · [Mac visual 36](evidence/mac-visual-r36/Tejas-Mk1-visual-r36.blend).** [The loop](evidence/mac-visual-r36/review.html#loop/pair/marks) is a separate mesh. The [two profiles](evidence/mac-visual-r36/review.html#gap/change) show visible space behind the grip. The source does not establish the centre fitting or strap pose. [Review](evidence/mac-visual-r36/review.md).
 
