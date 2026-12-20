@@ -1,0 +1,40 @@
+# First Light · camera and animation notes
+
+This 70-second film follows the fictional **LA-5097** from the illuminated keypad to the runway, into a bank over the hills and home again. The first 360 of 1,680 frames stay inside the cockpit. The [cut list](cut.py) is in zero-based film frames at 24 fps. The two pose columns there refer to the original 1–673 timeline of the [packed H01 aircraft](../../../../Tejas-Mk1.blend).
+
+| Movie time | Camera and movement |
+| --- | --- |
+| 0–6.25 s | A focus pull across the keys, then an amber lamp check |
+| 6.25–15 s | Display study, pull back past the controls and look up at the runway |
+| 15–25 s | Watch the canopy close, the lights change, the paired nose wheels steer and the exhaust brighten |
+| 25–35 s | Rotate in profile, then follow the nose gear forward and the mains aft as they stow |
+| 35–47.5 s | Tracking pass, trailing edges and rudder, then the delta in a bank |
+| 47.5–58.75 s | Reverse angle on gear extension, approach, tyre contact and strut compression |
+| 58.75–70 s | Dorsal airbrakes open, then close on rollout. The parked canopy opens again |
+
+## What is in the film
+
+- [render.py](render.py) checks the packed file and retimes its existing animation curves in a background Blender process. The changing attitude display is a **test pattern**. The display, brake and last canopy shots use independent time ranges so the movements read at screen speed. See [the original motion guide](../../MAC_MOTION.md) for the source animation.
+- [lenses.py](lenses.py) and [flight.py](flight.py) control the camera, focus, shutter travel and an extra parent for the whole aircraft. The taxi insert keeps the original wheel animation. The travel shots add spin to match the moving ground. Copies of wheel parts have their local origins at the axles so the blur follows the rim. Original material coordinates stay fixed to the surface.
+- [light.py](light.py) directs the six editable H01 lighting groups. [airfield.py](airfield.py) builds the apron and a warm light cue on the existing exhaust face. [heights.py](heights.py) builds a fictional valley, water and layered cloud cover. Sun direction and distances are composed for each shot. The clean aircraft carries no tanks or pilot.
+- These are illustrative poses and time cuts. Neither the imagined route nor the test graphics, exhaust cue or animation timing describe aircraft operation. This is a Blender presentation, with DCS integration still open. No generated scene is saved to the aircraft.
+
+## Rebuild the picture
+
+Run from the project root with Blender 5.1.1, Python with NumPy and Pillow, and FFmpeg available. Output goes under the ignored `.research/tejas-film/` directory. The optional `--fetch` flag requests public media from the [map manifest](maps.json). Omit it to check local files offline. Only a matching hash is accepted.
+
+```sh
+K=production/flight/visual/tejas-film
+P=.venv/bin/python
+B=/Applications/Blender.app/Contents/MacOS/Blender
+mkdir -p .research/tejas-film/tmp
+export TMPDIR="$PWD/.research/tejas-film/tmp"
+"$P" -B "$K/inputs.py" maps --fetch
+
+"$B" -b --factory-startup --disable-autoexec --offline-mode "$PWD/Tejas-Mk1.blend" \
+  --threads 9 --python-exit-code 2 -P "$K/render.py" -- negative 1920 40 all --cycles-device METAL
+```
+
+For a CPU draft, replace the arguments after `--` with `test-print 640 4 all@3 --draft --cycles-device CPU`. This samples each shot three times without shutter blur. Select a name like `fold`, inclusive range like `720-839` or single frame in place of `all`. The renderer skips completed PNG and JSON pairs. Use `--again` for changed shots or a fresh destination for changed settings.
+
+The four maps come from Poly Haven under [CC0](https://polyhaven.com/en/license). [Grasslands Sunset](https://polyhaven.com/a/grasslands_sunset) by Dimitrios Savva and Jarod Guest lights the runway. [Wasteland Clouds](https://polyhaven.com/a/wasteland_clouds) by Sergej Majboroda lights the airborne shots. The apron uses the colour and roughness of [Asphalt 02](https://polyhaven.com/a/asphalt_02) by Rob Tuytel.
