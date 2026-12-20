@@ -77,13 +77,22 @@ def keypad():
         thumb=bell((x-dx)/rng.uniform(.021,.034))*bell((y-dy)/rng.uniform(.021,.030))
         g=scuff[zone]
         hot=unit(thumb*(.97+.19*g)*rng.uniform(.54,1.10)+.075*g)
-        lip=bell((inside-.0023-.00055*g)/.00275)*unit(.46+.63*g)
+        # Wear is concentrated on a fraction of a rim. Both orientation
+        # and use differ from button to button, even within a single key row.
+        theta=rng.uniform(-np.pi,np.pi)
+        reach=((x-mid[0])*np.sin(theta)+(y-mid[1])*np.cos(theta))/.035
+        patch=unit(.52+.71*reach+.22*g)*rng.uniform(.17,1.28)
+        lip=bell((inside-.0018-.0006*g)/.00235)*unit(.48+.79*g)*patch
         # Small diffuse outer contact marks, briefer at the cleaner corners.
-        rim=bell((inside+.0034)/.006)*unit(.67+.33*g)
+        rim=bell((inside+.0042)/.0061)*unit(.65+.55*g)*rng.uniform(.55,1.26)
         np.maximum(rubbed[zone],hot*fade((inside+.002)/.004),out=rubbed[zone])
         np.maximum(edge[zone],lip,out=edge[zone])
         np.maximum(seat[zone],rim,out=seat[zone])
     assert found==38
+    # Faint, interrupted marks at the existing screen aperture and lower lip.
+    for ylo,yhi,xlo,xhi in [(.364,.809,.354,.839),(.176,.938,.015,.98)]:
+        d=np.maximum(np.maximum(u-xhi,xlo-u),np.maximum(v-yhi,ylo-v))
+        seat+=bell((d-.0018)/.0053)*unit(.42+.82*scuff)
     return pack('Key contacts',(rubbed,edge,seat))
 
 def surrounds():
@@ -108,7 +117,15 @@ def surrounds():
         seats+=bell((dd-.027)/.012)
         tops+=bell(dd/.023)
     a=np.maximum(x,y)
-    at_edge=bell((a-.492+.00093*q)/.0033)+.74*bell((a-.401-.001*q)/.0032)
+    at_edge=bell((a-.492+.00093*q)/.0037)+.74*bell((a-.401-.001*q)/.0036)
+    # Brief scuffs on handled corners, sparse along the undisturbed straights.
+    for _ in range(76):
+        vertical=rng.random()>.5
+        s,t=(u,v) if vertical else (v,u)
+        px=rng.choice((.009,.098,.902,.991))+rng.normal(0,.0025)
+        py=rng.uniform(.033,.966)
+        rise=rng.uniform(-.28,.28)
+        at_edge+=bell((s-px+rise*(t-py))/.00096)*bell((t-py)/rng.uniform(.004,.028))*rng.uniform(.3,1.)
     return pack('Bezel contact',(seats*unit(.77+.27*q),at_edge*unit(.29+.82*q),tops*unit(.86+.13*q)))
 
 def petals():
@@ -133,13 +150,15 @@ def petals():
     dull=bell((x-.686)/.14)*unit(.47+.55*shade)
     roots=bell((x-.731)/.038)
     strip=bell((a-per(-.33,.33))/.15)*per(-.09,.078)
-    body=.55+per(-.080,.115)+.081*shade+.112*strand+strip
-    body-=.224*tail+.144*side+.108*edge+.053*dull
+    patch=.6*noise(9,76)+.4*noise(21,181)
+    bristle=strand*per(.35,1.14)*unit(.55+.68*patch+.36*shade)
+    body=.566+per(-.083,.105)+.054*shade+.057*bristle+.046*patch+.8*strip
+    body-=.202*tail+.169*side+.095*edge+.073*dull
     # Intermittent rubbed stripes run along, never across, the panel.
     polish=bell((turn-.337)/.046)*unit(.57+.4*shade)
     body+=.078*polish+.038*roots
-    rough=.45+.119*shade-.085*strand+.181*tail-.23*polish+.15*side
-    deposit=.58*tail+.13*shade+.15*strand+.34*dull+.25*side
+    rough=.43+.089*shade-.061*bristle+.055*patch+.156*tail-.186*polish+.136*side
+    deposit=.58*tail+.16*shade+.08*bristle+.42*dull+.23*side
     return pack('Petal grain',(body,rough,deposit))
 
 # Same coordinates as the model's inherited paint.py and UV_Wings projection.
@@ -180,21 +199,44 @@ def wings():
             j=slice(max(0,int((px+5.56-dx*3.6)*w/8.46)),min(w,int((px+5.56+dx*3.6)*w/8.46)))
             cross=(x[:,j]-px+.092*t+.046*soft[:,j])/dx
             run[:,j]+=wt*bell(cross)*bell(t)*rng.uniform(.77,1.3)
-        run*=fade((distance-.15)/.24)
-        rubbed=run*unit(.56+.87*brush+.23*sweep)
+        run*=fade((distance-.18)/.34)
+        rubbed=run*unit(.64+.57*brush+.48*sweep)
         # Duller inboard strips and a thin broken band behind the leading edge.
         edge=fade((.24-distance)/.012)
         rub=bell((distance-.292)/.047)*unit(.6+.8*sweep+.19*speck)
         roots=bell((boundary+.165)/.27)
-        warm=unit(1.08*rubbed+.46*roots*unit(.32+soft*.49+brush*.49))
+        warm=unit(1.21*rubbed+.5*roots*unit(.37+soft*.49+brush*.49))
+        # Rubbed access returns along the painted root. The shapes and breaks
+        # are estimated from M, with placement relative to the inherited rule.
+        halo=np.zeros_like(soft)
+        layer=np.zeros_like(soft)
+        for px,py,dx,dy in [(-.941,.138,.183,.119),(-2.359,.157,.213,.139),
+                            (-3.551,-.126,.191,.083),(-.312,-.144,.179,.105)]:
+            s=x-px+(y-1.35)*.206
+            t=boundary-py
+            d=np.maximum(abs(s)-dx,abs(t)-dy)
+            halo+=.122*bell(d/.0054)+.038*bell(d/.035)*unit(.51+brush)
+            layer+=fade(-d/.006)*rng.uniform(-.021,.03)
+            for f in (-1,1):
+                for pos in np.linspace(-dx+.018,dx-.018,6):
+                    halo+=.20*bell((s-pos)/.0041)*bell((t-f*(dy-.012))/.0039)
+        # Soft bands follow the existing root, slat return and trailing join.
+        rear=interp(y,[(1.,-4.627),(2.03,-4.448),(2.514,-4.359),(3.705,-4.187),(3.921,-4.158)])
+        halo+=.090*bell((x-rear-.019)/.067)*unit(.60+.82*brush+.32*speck)
+        halo+=.125*bell((distance-.231)/.014)*unit(.52+.31*soft+.87*speck)
+        # Unequal flats, covering a small subset of panels only.
+        seam1=(x+3.31)-(y-1.64)*.248
+        seam2=(x+1.684)-(y-1.69)*.208
+        panel=fade((y-1.665-.038*(x+3.33))/.008)*fade((2.504-y+.017*(x+3.31))/.009)
+        layer+=panel*fade(seam1/.012)*fade(-seam2/.013)*rng.uniform(.013,.026)
         # A handful of local returns near access covers, independent left/right.
         trace=0.
         for cx,cy,span in [(.223,1.711,.28),(-.711,1.464,.18),
                            (-2.96,1.209,.314),(-3.81,1.356,.216),(-4.34,2.49,.211)]:
             trace+=bell((x-cx+.05)/span)*bell((y-cy+.016)/.044)*unit(.58+.45*speck)
-        val=.492+.057*soft+.047*speck+.033*sweep-.135*warm-.092*roots*unit(.42+brush)
-        val+=.22*rub-.122*edge+.043*edge*speck-.16*trace
-        rough=.635+.044*sweep+.052*soft-.047*edge-.14*rub-.066*roots+.139*warm+.057*speck
+        val=.501+.024*soft+.013*speck+.027*sweep-.148*warm-.106*roots*unit(.38+brush)-halo+layer
+        val+=.32*rub-.102*edge+.021*edge*speck-.197*trace
+        rough=.597+.061*sweep+.043*soft-.039*edge-.167*rub-.076*roots+.17*warm+.025*speck+.3*halo
         valid=fade((distance+.12)/.11)*fade((y-.46)/.33)*fade((4.176-y)/.065)
         valid*=fade((x+5.53)/.135)
         sides.append([.5+(val-.5)*valid,.62+(rough-.62)*valid,valid*warm])
@@ -271,7 +313,7 @@ def flank():
                 shift+=rng.uniform(.12,.58)*bell(t*np.where(t<0,11.,1.))*bell((y-cy+t*rng.uniform(-.019,.02))/rad)
         roll=fade((x+5.787)/.08)*fade((4.87-x)/.08)*fade((y-1.29)/.14)*fade((2.741-y)/.19)
         wear=unit((marks+shift)*unit(.71+.52*feather+.28*fleck))
-        val=.5+roll*(.045*soft+.025*fleck+.024*feather-.29*wear)
-        rough=.615+roll*(.054*soft+.053*fleck+.055*feather-.12*wear)
+        val=.5+roll*(.032*soft+.016*fleck+.023*feather-.39*wear)
+        rough=.596+roll*(.047*soft+.036*fleck+.055*feather-.146*wear)
         sides.append((val,rough,wear*roll))
     return pack('Flank returns',[np.vstack(q)for q in zip(*sides)])

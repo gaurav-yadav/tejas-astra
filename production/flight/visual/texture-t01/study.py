@@ -22,8 +22,10 @@ def sha(p):
 def hashdata(data):
     return hashlib.sha256(json.dumps(data,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
 def write(p,d):
-    assert not p.exists()
-    p.write_text(json.dumps(d, indent=1, ensure_ascii=False)+'\n')
+    if p.exists():
+        assert p.name=='reopen.json' and read(p)==d,p
+    else:
+        p.write_text(json.dumps(d, indent=1, ensure_ascii=False)+'\n')
 def guard():
     assert sha(master)==base==read(ev/'mac-visual-r45/study.json')['sha256']
     assert (s.frame_start,s.frame_current,s.frame_end)==(1,1,673)
@@ -79,7 +81,8 @@ def report():
     return {k:dict(count=len(v),sha256=hashdata(v)) for k,v in data.items()},additions
 
 record=folder/'study.json'
-recipe={p.name:sha(p) for p in sorted(code.glob('*.py')) if p.name in ('study.py','finish.py','fields.py','hood.py','tanks.py','livery.py')}
+modules=('study.py','finish.py','fields.py','hood.py','tanks.py','livery.py','gear.py','cloth.py')
+recipe={p.name:sha(p) for p in sorted(code.glob('*.py')) if p.name in modules}
 if mode=='build':
     import finish,livery
     assert src==master and not target.exists() and not record.exists()
@@ -107,18 +110,24 @@ elif mode=='verify':
     assert packed==a['packed_additions']
     assert s['T01 livery']==a['livery']['skin']
     import livery
+    active=livery.check(a['livery'])
+    digests={hashlib.sha256(im.packed_file.data).hexdigest() for im in bpy.data.images if im.packed_file}
     for relative,expected in a['livery']['sources'].items():
-        assert sha(livery.ART/relative)==expected and (relative.endswith('.json') or expected in {sha for sha in [hashlib.sha256(im.packed_file.data).hexdigest() for im in bpy.data.images if im.packed_file]})
+        assert sha(livery.ART/relative)==expected and (relative.endswith('.json') or expected in digests),relative
     for n in packed:
         im=bpy.data.images[n]
         ink=n.split(' • ')[-1].split(' ')[0] in ('Trim','Livery')
         assert im.colorspace_settings.name==('sRGB' if ink else 'Non-Color') and im.users and im.packed_file
         assert im.filepath.startswith('//paint/')
-    for name in a['materials']:
+        assert a['livery']['sources'][im.filepath.removeprefix('//paint/')]==packed[n]
+    for name,layer in a['materials'].items():
         mat=bpy.data.materials[name]
-        assert mat.users and mat.node_tree.nodes['Principled BSDF'].inputs['Base Color'].is_linked
+        node=mat.node_tree.nodes[layer['group']]
+        assert mat.users and abs(node.inputs['Amount'].default_value-layer['amount'])<1e-6
+        for channel in ('Base Color','Roughness','Normal'):
+            assert mat.node_tree.nodes['Principled BSDF'].inputs[channel].links[0].from_node==node
     write(folder/'reopen.json',dict(sha256=sha(src),parent=base,unchanged=preserved,
-        packed=len(packed)+48, new_packed=packed,materials=len(a['materials']),
+        packed=len(packed)+48, new_packed=packed,materials=len(a['materials']),livery=active,
         missing_external_files=[], optional_tank_pair='excluded', frame=1))
 else:
     raise ValueError(mode)

@@ -94,9 +94,15 @@ class Layer:
         wire(self.tree,height,n.inputs['Height'])
         wire(self.tree,self.normal if origin is None else origin,n.inputs['Normal'])
         return n.outputs['Normal']
-    def finish(self,col,rgh,nrm):
+    def finish(self,col,rgh,nrm,printing=None):
         for i,result in enumerate((col,rgh,nrm)):
-            wire(self.tree,self.mix(self.amount,self.source.outputs[i],result,label='Layer strength'),self.out.inputs[i])
+            output=self.mix(self.amount,self.source.outputs[i],result,label='Layer strength')
+            if i==0 and printing is not None:
+                # Service printing is independent of the selected wear strength.
+                red,black=printing
+                output=self.mix(red,output,(.365,.017,.031,1.),label='Root boundary')
+                output=self.mix(black,output,(.005,.009,.012,1.),label='No step')
+            wire(self.tree,output,self.out.inputs[i])
         # Place each node upstream of all of its consumers, leaving space for edits.
         depths={}
         def walk(n,j):
@@ -147,9 +153,10 @@ def skin(key,wing,letters,flank):
     broad=g.noise(3.66,4,'Paint fades')
     mist=g.noise(25.,3.4,'Spray variation')
     grain=g.noise(212.,2.5,'Paint grain')
-    var=g.mad(broad,.476,g.mad(mist,.346,.589))
+    printing=None
+    var=g.mad(broad,.285,g.mad(mist,.149,.783)) if is_wing else g.mad(broad,.361,g.mad(mist,.204,.716))
     pigment=g.tint(g.pigment,var,label='Uneven pigment')
-    base=.905 if panels else .978
+    base=.842 if panels else .949
     pigment=g.tint(pigment,(base*.976,base,base*.985,1))
     rough=g.mad(g.rough,.44,g.mad(broad,.185,g.mad(mist,.146,.255)),'Satin paint')
     finish=grain
@@ -168,14 +175,13 @@ def skin(key,wing,letters,flank):
             wall=g.uv('UV_Fuselage')
             val,gloss,warm=g.data(flank,wall)
             mask=g.calc('GREATER_THAN',g.sep(wall)[0],0.)
-        pigment=g.tint(pigment,g.mad(val,1.39,.305),mask,'Airframe variations')
-        tint=(1.126,.981,.777,1.) if is_wing else (1.072,.99,.883,1.)
+        pigment=g.tint(pigment,g.mad(val,1.27,.365),mask,'Airframe variations')
+        tint=(1.124,.958,.732,1.) if is_wing else (1.105,.975,.81,1.)
         pigment=g.tint(pigment,tint,g.mul(warm,mask),'Warm surface film')
         rough=g.mix(g.mul(mask,.78),rough,gloss,label='Local sheen')
         finish=g.add(finish,g.mul(g.mul(mask,gloss),.64))
         if is_wing:
-            pigment=g.mix(g.mul(red,g.mul(top,.81)),pigment,(.365,.017,.031,1.),label='Root boundary')
-            pigment=g.mix(g.mul(word,g.mul(top,.94)),pigment,(.005,.009,.012,1.),label='No step')
+            printing=(g.mul(red,g.mul(top,.81)),g.mul(word,g.mul(top,.94)))
     if panels:
         # Keep the r10 blanking of superseded hatches. The body has two additive
         # relief plates, so its neutral input is twice the 8-bit midpoint.
@@ -185,7 +191,7 @@ def skin(key,wing,letters,flank):
         pigment=g.tint(pigment,(.096,.108,.118,1.),joint,'Dust in existing joins')
         rough=g.add(rough,g.mul(joint,.105))
     normal=g.bump(finish,.00079,.185,'Fine sprayed coat')
-    return g.finish(pigment,rough,normal)
+    return g.finish(pigment,rough,normal,printing)
 
 def nozzle(image):
     g=Layer('Petal finish')
@@ -195,10 +201,10 @@ def nozzle(image):
     phase=g.calc('ARCTAN2',g.mad(z,1/.937,-2.02/.937),y)
     v=g.mad(phase,1/(2*math.pi),1.)
     value,rough,oxide=g.data(image,g.xy(g.add(x,6.63),v),True)
-    tone=g.mad(value,1.292,.128)
+    tone=g.mad(value,1.196,.182)
     col=g.tint(g.pigment,tone,label='Individual petals')
     col=g.tint(col,(.968,.992,1.03,1))
-    col=g.tint(col,(.839,.832,.812,1),oxide,'Oxide at returns')
+    col=g.tint(col,(.938,.864,.795,1),oxide,'Oxide at returns')
     r=g.mad(rough,.48,g.mad(g.rough,.28,.196))
     n=g.bump(value,.00089,.31,'Drawn metal grain')
     return g.finish(col,r,n)
@@ -223,7 +229,7 @@ def buttons(plate,bezel):
     colour=g.mad(spot,.941,g.mad(fleck,.503,.292))
     col=g.tint(pigment,colour,label='Uneven base colour')
     col=g.tint(col,(.792,.784,.749,1),touch,'Rubbed centres')
-    col=g.mix(g.mul(lip,.49),col,(.32,.311,.286,1),label='Broken lip polish')
+    col=g.mix(g.mul(lip,.625),col,(.32,.311,.286,1),label='Broken lip polish')
     r=g.mad(touch,-.246,g.mad(fleck,.321,.445),'Finger contact')
     r=g.mad(lip,-.13,r)
     n=g.bump(fleck,.000188,.21,'Pressed polymer')
@@ -235,7 +241,7 @@ def buttons(plate,bezel):
     speck=g.noise(804.,2.,'Coating stipple')
     col=powder(g,speck,m)
     dust=g.mul(seat,clamp(g,g.mad(speck,2.9,-1.06)))
-    col=g.mix(g.mul(dust,.438),col,(.145,.126,.109,1.),label='Dust around caps')
+    col=g.mix(g.mul(dust,.563),col,(.145,.126,.109,1.),label='Dust around caps')
     col=g.tint(col,(.924,.894,.838,1.))
     n=g.bump(speck,.000183,.24,'Rough housing')
     housing=g.finish(col,g.mad(seat,.139,g.mad(m,.434,.343)),n)
@@ -246,7 +252,7 @@ def buttons(plate,bezel):
     grit=g.noise(669.,2.8,'Finish stipple')
     col=powder(g,grit,dust)
     abrasion=g.mul(edge,clamp(g,g.mad(dust,3.21,-1.172)))
-    pale=g.add(g.mul(contact,g.mad(grit,.21,.083)),g.mul(abrasion,.796))
+    pale=g.add(g.mul(contact,g.mad(grit,.302,.112)),g.mul(abrasion,.862))
     col=g.mix(pale,col,(.166,.155,.13,1.),label='Dust and edge wear')
     n=g.bump(grit,.000217,.231,'Fine enamel')
     frames=g.finish(col,g.mad(dust,.33,g.mad(contact,.093,.42)),n)
@@ -257,7 +263,7 @@ def buttons(plate,bezel):
     tone=g.noise(186.,2.6,'Subtle colour variation')
     col=g.tint(g.pigment,g.mad(tone,.51,g.mad(skin,.419,.363)))
     col=g.tint(col,(1.,.98,.926,1))
-    col=g.tint(col,(.77,.775,.78,1.),touch,'Contact centres')
+    col=g.tint(col,(.799,.79,.786,1.),touch,'Contact centres')
     col=g.mix(g.mul(seat,.185),col,(.302,.27,.232,1.),label='Outer rims')
     r=g.mad(touch,-.254,g.mad(skin,.34,.403))
     rims=g.finish(col,r,g.bump(skin,.000167,.152,'Key surface'))
@@ -270,8 +276,8 @@ def topcoat():
     film=g.noise(22.,3.2,'Low contrast wear')
     tone=g.mad(film,.562,g.mad(speck,.725,g.mad(broad,.751,.003)))
     col=g.tint(g.pigment,tone,label='Powdercoat pigment')
-    col=g.tint(col,(1.083,1.023,.93,1))
-    col=g.mix(g.mul(clamp(g,g.mad(speck,4.85,-2.746)),.093),col,(.161,.151,.13,1),label='Small dry flecks')
+    col=g.tint(col,(1.065,1.021,.95,1))
+    col=g.mix(g.mul(clamp(g,g.mad(speck,5.63,-3.051)),.133),col,(.161,.151,.13,1),label='Small dry flecks')
     r=g.mad(g.rough,.405,g.mad(speck,.33,g.mad(broad,.238,.095)))
     return g.finish(col,r,g.bump(speck,.000232,.235,'Powder texture'))
 
@@ -302,13 +308,15 @@ def apply(amount=1.,scope='sample'):
     painted=topcoat()
     for name in ('V01_DisplayPaint','V03_Bezel','V03_Oxide','V03_Gunmetal','V03_Graphite','Study_GreyKey',
                  'V03_Edge','Study_EdgeLit','V01_KeyBorders','V03_Panel','Study_Pearl','V03_Key'):
-        weight=.70 if name in ('V01_KeyBorders','Study_Pearl','V03_Panel') else 1.
+        weight={'V01_KeyBorders':.65,'Study_Pearl':.53,'V03_Panel':.436}.get(name,1.)
         painted.place(name,amount*weight,.349,.008)
     import hood
     hood.hood(Layer,amount)
     if scope=='full':
-        import tanks
+        import tanks, gear, cloth
         tanks.tanks(Layer,amount)
+        gear.gear(Layer,amount)
+        cloth.cloth(Layer,amount)
         coat('Accessories','Satin V03_FramePaint Study_BrakePaint Study_BrakeEdge V20_Cap',.69)
         coat('Light paint','PaleNose DoorPaint DoorDigits IntakeLip',.525)
     return dict(changes)

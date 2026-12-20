@@ -28,6 +28,7 @@ TRIM={
 }
 PALETTE='TJ • Livery • paint'
 LABEL='TJ • T01 • '
+IDENTITY={'Tail':('UV_Fin',('FinPaint','Rudder')), 'Covers':('UV_Covers',('DoorDigits',))}
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 def pack(path,title,raw):
@@ -97,7 +98,11 @@ def overlay(material,uv_name,im):
 def replace_image(path,title):
     name=LABEL+title
     old=bpy.data.images[name]
-    if sha(old.packed_file.data)==sha(path.read_bytes()):return old
+    if sha(old.packed_file.data)==sha(path.read_bytes()):
+        # Two palettes may share one registration.
+        old.filepath='//paint/'+path.relative_to(ART).as_posix()
+        for p in old.packed_files:p.filepath=old.filepath
+        return old
     new=pack(path,title,False)
     assert new.size[:]==old.size[:]
     old.user_remap(new)
@@ -122,21 +127,20 @@ def select(folder,initial=False):
     for label,old in TRIM.items():
         source=common/(label+'.png')
         sources.add(source)
+        original=bpy.data.images[old]
         if initial:
-            original=bpy.data.images[old]
-            if label in ('Tail','Covers'):
+            # Share identical plates. Preserve r45 art separately if the artist
+            # has revised a common marking, or stripped its serial for overlay.
+            if label in IDENTITY or sha(original.packed_file.data)!=sha(source.read_bytes()):
                 ink=pack(source,'Trim '+label,False)
                 assert ink.size[:]==original.size[:]
                 original.user_remap(ink)
                 original.use_fake_user=True
-            else:
-                # The common art is already present in the master. Reuse its bytes.
-                assert sha(original.packed_file.data)==sha(source.read_bytes())
-        elif label in ('Tail','Covers'):
-            replace_image(source,'Trim '+label)
-        elif sha(bpy.data.images[old].packed_file.data)!=sha(source.read_bytes()):
-            raise ValueError('Another marking family requires a fresh trim set')
-    for label,key,names in [('Tail','UV_Fin',['FinPaint','Rudder']),('Covers','UV_Covers',['DoorDigits'])]:
+        else:
+            active=bpy.data.images.get(LABEL+'Trim '+label,original)
+            if sha(active.packed_file.data)!=sha(source.read_bytes()):
+                raise ValueError('A change of common markings needs a fresh build')
+    for label,(key,names) in IDENTITY.items():
         path=directory/(label+'.png')
         sources.add(path)
         title='Livery '+label
@@ -148,3 +152,33 @@ def select(folder,initial=False):
     sources.update(ART/n for n in MASKS.values())
     return dict(skin=folder,registration=spec['registration'],door_digits=spec['door_digits'],
                 sources={p.relative_to(ART).as_posix():sha(p.read_bytes()) for p in sorted(sources)})
+
+def check(proof):
+    """Check the active shader links after reopening, including all ten swatches."""
+    folder=proof['skin']
+    desc=json.loads((ART/'Liveries'/folder/'livery.json').read_text())
+    assert bpy.context.scene['T01 livery']==folder
+    assert proof['door_digits']==desc['door_digits']==desc['registration'][-2:]
+    assert proof['registration']==desc['registration']
+    group=bpy.data.node_groups[PALETTE]
+    for family,names in FAMILIES.items():
+        rgb=group.nodes[family].outputs[0]
+        target=swatch(desc['swatches_srgb'][family])
+        assert rgb.is_linked and all(abs(x-y)<1e-6 for x,y in zip(rgb.default_value,target))
+        for name in names.split():
+            tree=bpy.data.materials['M_TJ_'+name].node_tree
+            node,=[n for n in tree.nodes if n.type=='GROUP' and n.node_tree==group]
+            assert node.outputs[family].is_linked, (family,name)
+    for label,(key,names) in IDENTITY.items():
+        img=bpy.data.images[LABEL+'Livery '+label]
+        path='Liveries/'+folder+'/'+label+'.png'
+        assert img.filepath=='//paint/'+path and sha(img.packed_file.data)==proof['sources'][path]
+        for name in names:
+            tree=bpy.data.materials['M_TJ_'+name].node_tree
+            node=tree.nodes['Livery • registration']
+            assert node.image==img and node.inputs['Vector'].links[0].from_node.uv_map==key
+            assert node.outputs['Color'].is_linked and node.outputs['Alpha'].is_linked
+    for label,old in TRIM.items():
+        active=bpy.data.images.get(LABEL+'Trim '+label,bpy.data.images[old])
+        assert active.users and sha(active.packed_file.data)==proof['sources']['Textures/'+desc['trim']+'/'+label+'.png']
+    return dict(skin=folder,swatches=len(FAMILIES),identity_materials=[n for _,names in IDENTITY.values() for n in names])

@@ -55,6 +55,9 @@ views = {
     'port': (1, False,(.12,1,.09),117,0,None),
     'open': (73, False,(.74,1,.29),79,0,None),
     'front': (1, True,(1,0,.036),94,0,None),
+    'seat': (73,False,(.44,1,.48),70,0,((3.18,0,2.78),4.62)),
+    'web': (73,False,(.79,.26,1.11),44,0,((2.714,0,2.43),1.51)),
+    'leg': (1,False,(.44,-1,-.041),77,0,((3.316,-.02,1.096),4.45)),
     'blade': (337,False,(.33,-1,.70),90,9,None),
     'edge': (373,False,(-.78,1,.57),71,-6,None),
     'belly': (337,True,(.22,-.85,-.78),89,-10,None),
@@ -157,7 +160,7 @@ def exterior(k):
         sun.data.energy = .34
         sun.data.angle = math.radians(17)
         s.objects['Key'].data.color=(1,.912,.814)
-        levels = 1395,1780,356,810,130,385,(285 if k.startswith('door') else 57)
+        levels = 1395,1780,356,810,(255 if k=='leg' else 130),385,(285 if k.startswith('door') or k=='leg' else 57)
     else:
         sky.default_value = .46
         grad[0].color,grad[1].color = (.226,.39,.59,1),(.029,.058,.122,1)
@@ -207,7 +210,30 @@ def match(k):
     for name,power in row['lamps'].items():
         if name in s.objects: s.objects[name].data.energy = power
 
+seat_studies = {
+    # Local artist coordinates and horizontal field of view from the r31 seat study.
+    'pad': (73,(3.349,.365,2.979),(2.788,.08,2.672),30.),
+    'pan': (73,(3.01,.059,2.94),(3.021,0,2.249),48.),
+    'panSun': (73,(3.01,.059,2.94),(3.021,0,2.249),48.),
+    'down': (373,(2.913,0,2.681),(3.041,0,2.252),76.),
+}
 def cabin(k):
+    if k in seat_studies:
+        frame,here,there,angle=seat_studies[k]
+        update(frame)
+        d.clip_start=.009
+        cam.matrix_basis=Matrix.Translation(Vector(here)) @ (Vector(there)-Vector(here)).to_track_quat('-Z','Y').to_matrix().to_4x4()
+        d.lens=18/math.tan(math.radians(angle*.5))
+        if k=='panSun':
+            lamp=bpy.data.objects.new('T01 cabin daylight',bpy.data.lights.new('T01 cabin daylight','AREA'))
+            s.collection.objects.link(lamp)
+            lamp.data.color=(1.,.906,.778)
+            lamp.data.shape='DISK'
+            lamp.data.size=.16
+            lamp.data.energy=3.8
+            lamp.location=root.matrix_world@Vector((3.29,-.295,2.642))
+            lamp.rotation_euler=Vector((-.29,.295,-.392)).to_track_quat('-Z','Y').to_euler()
+        return
     name = {'touch':'panel','touchSun':'panel','sun':'panel','rim':'panel'}.get(k,k)
     info = eye[f'views/45-{name}.webp']['render']
     assert info['source']==master
@@ -252,7 +278,7 @@ for key in keys:
     r.filepath=str(target)
     bpy.ops.render.render(write_still=True)
     target.with_suffix('.json').write_text(json.dumps(dict(source=sig,recipe=setup,sha256=sha(target),script=sha(Path(__file__))),indent=1)+'\n')
-    if mode=='inside' and key in ('sun','touchSun'):
+    if mode=='inside' and key in ('sun','touchSun','panSun'):
         light=s.objects['T01 cabin daylight']
         bpy.data.objects.remove(light,do_unlink=True)
 assert sha(source)==sig
