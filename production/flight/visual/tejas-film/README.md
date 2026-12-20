@@ -38,3 +38,11 @@ export TMPDIR="$PWD/.research/tejas-film/tmp"
 For a CPU draft, replace the arguments after `--` with `test-print 640 4 all@3 --draft --cycles-device CPU`. This samples each shot three times without shutter blur. Select a name like `fold`, inclusive range like `720-839` or single frame in place of `all`. The renderer skips completed PNG and JSON pairs. Use `--again` for changed shots or a fresh destination for changed settings.
 
 The four maps come from Poly Haven under [CC0](https://polyhaven.com/en/license). [Grasslands Sunset](https://polyhaven.com/a/grasslands_sunset) by Dimitrios Savva and Jarod Guest lights the runway. [Wasteland Clouds](https://polyhaven.com/a/wasteland_clouds) by Sergej Majboroda lights the airborne shots. The apron uses the colour and roughness of [Asphalt 02](https://polyhaven.com/a/asphalt_02) by Rob Tuytel.
+
+## Colour and titles
+
+[finish.py](finish.py) checks the frame index, source, PNG depth and hash against the per-frame receipt. It reads the display-referred 16-bit RGB values, grades the cockpit and outside separately, diffuses the highlights, draws the end lettering from outlines and dithers the result to 8-bit RGB. The opening fades up over 13 frame intervals. The last 25 intervals fade to black. Add `--out clean --untitled` for a separate print without lettering. A new destination or `--again` prevents reuse after a grade change.
+
+```sh
+"$P" -B "$K/finish.py" all
+```

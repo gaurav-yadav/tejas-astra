@@ -67,7 +67,7 @@ def track(shot,frame,z):
         h=4.84*(1.-u)+.62
         pose(-114.+t*27.,h,6.7+1.61*k,hinge=True)
         targ=local((-.374,0.,1.912))
-        p=V((57.,-31.2,2.084))
+        p=V((57.,-31.2,1.24))
         return view(p,targ,273.-56.*k,5.36,.42)
     if name=='settle':
         x=-11.+27.064*t-1.017*t*t
