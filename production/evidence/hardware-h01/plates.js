@@ -35,6 +35,8 @@ window.H01 = {
    ],
    "looks": [
     "original",
+    "clay",
+    "clean",
     "used"
    ]
   },
@@ -71,7 +73,8 @@ window.H01 = {
     735
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "dial": {
@@ -100,6 +103,8 @@ window.H01 = {
    "looks": [
     "original",
     "used",
+    "off",
+    "wide",
     "dark",
     "low"
    ]
@@ -110,7 +115,8 @@ window.H01 = {
     873
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "detail": {
@@ -119,7 +125,8 @@ window.H01 = {
     1042
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "glass": {
@@ -148,7 +155,8 @@ window.H01 = {
     1373
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "bRight": {

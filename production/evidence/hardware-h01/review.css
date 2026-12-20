@@ -126,11 +126,14 @@ figcaption a,.sourceFallback a{color:var(--accent)}
 .pageSwitch,.lightLinks{display:flex;align-items:center;gap:9px;margin-top:16px;flex-wrap:wrap}
 #exposures{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin:16px 0}
 #exposures button{display:flex;flex-direction:column;text-align:left;align-items:stretch;justify-content:flex-start;padding:0 0 16px;overflow:hidden;border-radius:9px;gap:0;min-width:0}
-#exposures img{display:block;aspect-ratio:1552/1436;width:100%;max-height:min(38svh,410px);object-fit:contain;background:#07090a}
+.pageSwitch label{margin-left:auto;display:flex;align-items:center;gap:10px;color:var(--sub);font-size:13px}
+#inspectNote{color:#d1e3da;font-size:14px;margin:13px 0 0}
+#exposures img,#exposures canvas{display:block;aspect-ratio:auto 1552/1436;width:100%;max-height:min(38svh,410px);object-fit:contain;background:#07090a}
 #exposures strong{color:var(--ink);padding:14px 14px 5px;font-size:16px}
 #exposures span{color:var(--sub);padding:0 14px;line-height:1.46;font-size:13px;font-weight:400}
-#lightEvidence{max-width:92ch;color:#cbd5d7;font-size:14px}
+#lightEvidence,#surfaceEvidence{max-width:92ch;color:#cbd5d7;font-size:14px}
 .lightLinks{gap:16px;margin-top:10px;font-size:13px;color:var(--accent)}
 @media(max-width:820px){#exposures{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#exposures strong{font-size:14px;padding:8px 9px 3px}#exposures span{font-size:12px;padding:0 9px}#exposures button{padding-bottom:9px}}
+@media(max-width:590px){.pageSwitch label{margin:0;width:100%}.pageSwitch select{flex:1}.pageSwitch button{font-size:12px;min-height:32px;padding:6px 8px}.pageSwitch{gap:7px}.pageSwitch label,#inspectNote,#lightEvidence,#surfaceEvidence{font-size:12px}.lightLinks{gap:6px 14px;font-size:12px}}
 @media(max-width:510px){.links{gap:9px}.links>a:not(.blend){display:none}.links .blend,#lightsButton{font-size:11px;padding-inline:7px}.identity{gap:6px}.identity strong{font-size:14px}.identity svg{width:24px}}
 @media(max-width:355px){.identity svg{display:none}.links{gap:4px}}

@@ -97,7 +97,7 @@
       if($('sources').open)$('sources').close()
       compare=false
       choose('panel',thumb('panel'))
-      openLights(l==='zones')
+      openLights(l,sub)
       return
     }
     if($('lights').open)$('lights').close()
@@ -347,22 +347,71 @@
     if(!$('sources').open)$('sources').showModal()
     displaySource(typeof which==='string'?which:views[current].links[0])
   }
-  function showLights(isolated){
+  // Coordinates on the same 1552 × 1436 panel shot, repeated at each exposure.
+  // A crop changes the presentation only. No brightness or hue adjustment.
+  const regions={
+    whole:['Whole panel',null,'Compare the legends, the fixed printing and the screen. Select an image to open the full panel.'],
+    caps:['Three key shapes',[166,665,451,950],'The round VAL, square 0 and triangular arrow have separate dark sleeves. The fine line around 0 belongs to the faceplate.'],
+    text:['Letters and numerals',[164,258,584,530],'ABC and DEF are fixed panel marks. The digits and lower symbols are on the keycaps. Look for the different lighting across that gap.'],
+    arrows:['Directional keys',[163,805,591,1084],'The triangle is the cap itself. The narrower arrow is a light-transmitting insert in this interpretation.'],
+    rim:['LCD edge',[1010,257,1384,677],'The dark return around the recessed glass separates it from the square plus key and the round minus key. The screen uses synthetic test data.'],
+    dials:['Dial pointers',[557,1076,937,1333],'The narrow index strokes share the fixed lettering’s light. The red dial keeps its own colour under ambient illumination.'],
+    lamp:['Amber lens',[962,1079,1329,1340],'The ridged lens only lights in the Indicator view. The caption and the dial index stay on the same lighting control in this visual study.']
+  }
+  for(const [id,[label]] of Object.entries(regions)){
+    const opt=element('option',label)
+    opt.value=id
+    $('lightDetail').append(opt)
+  }
+  const tests=['surface','levels','zones']
+  let currentTest='levels'
+  function showLights(test,detail=$('lightDetail').value){
+    if(!tests.includes(test))test='levels'
+    currentTest=test
+    if(!Object.hasOwn(regions,detail))detail='whole'
+    $('lightDetail').value=detail
+    const [name,area,note]=regions[detail]
+    const surf=test==='surface'
+    text('lightTitle',surf?'How the hardware changed':'What lights up?')
+    $('lightEvidence').hidden=surf
+    $('surfaceEvidence').hidden=!surf
+    const geometry={
+      whole:'Look for less prominent borders, clearer cap shapes, a recessed LCD and a lower bank of distinct controls.',
+      caps:'Compare the rolled shoulder on VAL with the old straight bevel. The thin frame printing is independent of the key shape.',
+      text:'The alphabet groups sit between keys. The smaller numerals leave more of the rounded face visible.',
+      arrows:'The arrow outline belongs to the triangular key. Its raised edges turn gently into the flat face.',
+      rim:'The shallow return surrounds the glass. Compare the square plus key and round minus key beside it.',
+      dials:'Look at the width of each metal ferrule and the contact wear at the edge of each knob.',
+      lamp:'The amber cap sits inside its own dark rim. A fine grid appears below the curved lens.'
+    }
+    text('inspectNote',surf?geometry[detail]:note)
     const exposures=$('exposures')
     exposures.replaceChildren()
-    const chosen=isolated?[
-      ['keys','Key legends','The inserts illuminate within each cap.'],
-      ['print','Printed plate','Outlines and fixed legends light separately.'],
-      ['dark','Combined','The LCD lights independently of the keys.'],
-      ['check','Indicator','Only the amber lens changes from Combined.']
-    ]:[
-      ['off','Unlit','The daylight rig shows the passive resin and print.'],
-      ['lit','Bright','The same daylight with boosted legends and LCD.'],
-      ['dark','Night','Dim surroundings reveal the illuminated lettering.'],
-      ['low','Dim','Reduced emission under the same night lighting.']
+    const passive=['off','Unlit','Daylight reveals the body colour and print.']
+    const ambient=['black','Ambient only','The night rig with all six sources at zero.']
+    const keys=['keys','Key legends','Only the inserts within the caps emit.']
+    const plate=['print','Printed plate','Fixed lettering, outlines and dial marks emit.']
+    const all=['dark','Combined','Normal night levels with the indicator off.']
+    const dim=['low','Dim','Lower emission in the same night lighting.']
+    const lamp=['check','Indicator','Only the amber lens changes from Combined.']
+    const zones={
+      whole:[keys,plate,all,lamp],
+      rim:[ambient,keys,dim,all],
+      dials:[passive,ambient,dim,all],
+      lamp:[passive,ambient,all,lamp]
+    }
+    const chosen=surf?[
+      ['original','r45 original','The original aircraft under the same lights.'],
+      ['clay','Clay','Neutral material reveals the geometry.'],
+      ['clean','Clean','H01 with handling and wear at zero.'],
+      ['used','In use','The same shapes with local wear enabled.']
+    ]:test==='zones'?(zones[detail]||[ambient,keys,plate,all]):[
+      passive,
+      ['lit','Bright','The same daylight with the lighting turned up.'],
+      ['dark','Night','Low ambient light with the legends lit.'],
+      dim
     ]
-    press($('levels'),!isolated)
-    press($('zones'),isolated)
+    for(const id of tests)press($(id),id===test)
     for(const [key,label,note] of chosen){
       const item=button(null,()=>{
         $('lights').close()
@@ -374,21 +423,34 @@
       const preview=element('img')
       const ready=inventory.panel.looks.includes(key)
       preview.alt=ready?label+' · panel render':''
-      if(ready)preview.src=file('panel',key)
-      else item.disabled=true
+      if(ready){
+        if(area){
+          const [x,y,r,b]=area
+          const field=element('canvas')
+          field.width=r-x
+          field.height=b-y
+          field.setAttribute('role','img')
+          field.setAttribute('aria-label',name+' · '+label)
+          preview.onload=()=>{
+            field.getContext('2d').drawImage(preview,x,y,r-x,b-y,0,0,r-x,b-y)
+            preview.replaceWith(field)
+          }
+        }
+        preview.src=file('panel',key)
+      }else item.disabled=true
       item.append(preview,element('strong',label),element('span',ready?note:'Rendering'))
       exposures.append(item)
     }
-    history.replaceState(null,'','#panel/light-test/'+(isolated?'zones':'levels'))
+    history.replaceState(null,'','#panel/light-test/'+test+(detail==='whole'?'':'/'+detail))
   }
-  function openLights(isolated){
+  function openLights(test,detail='whole'){
     if(!$('lights').open)$('lights').showModal()
-    showLights(isolated)
+    showLights(test,detail)
   }
-  $('lightsButton').onclick=()=>openLights(false)
+  $('lightDetail').onchange=()=>showLights(currentTest)
+  $('lightsButton').onclick=()=>openLights('levels')
   $('closeLights').onclick=()=>$('lights').close()
-  $('levels').onclick=()=>showLights(false)
-  $('zones').onclick=()=>showLights(true)
+  for(const id of tests)$(id).onclick=()=>showLights(id)
   $('lights').onclose=()=>{if(!$('lights').open)hash()}
   for(const [code,name,items] of available){
     const el=button(name,()=>choose(items[0],thumb(items[0])))

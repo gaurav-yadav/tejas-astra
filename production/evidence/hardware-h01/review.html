@@ -98,8 +98,13 @@
 <dialog id="lights" aria-labelledby="lightTitle">
  <div class="dialogHead"><div><span class="tag">H01 &nbsp; / &nbsp; control head</span><h2 id="lightTitle">What lights up?</h2></div>
  <button id="closeLights" aria-label="Close illumination guide">×</button></div>
- <div class="pageSwitch"><button id="levels" aria-pressed="true">Day to night</button><button id="zones" aria-pressed="false">Isolate the lights</button></div>
+ <div class="pageSwitch">
+  <button id="surface" aria-pressed="false">Finish</button><button id="levels" aria-pressed="true">Day to night</button><button id="zones" aria-pressed="false">Light zones</button>
+  <label for="lightDetail">Inspect <select id="lightDetail"></select></label>
+ </div>
+ <p id="inspectNote" role="status"></p>
  <div id="exposures"></div>
+ <p id="surfaceEvidence" hidden>r45 is the saved base. Clay shows shape only. Clean and In use share the same H01 geometry, camera and lights. Cap depth, finish and wear are artist estimates from a front photograph and installed views.</p>
  <p id="lightEvidence">DELOPT confirms illuminated keys and a day/night LCD. DRDO describes a goggle-compatible cockpit. The RGB levels here are artistic choices. Spectral performance and the view through goggles remain unknown.</p>
  <div class="lightLinks">
  <a href="https://www.delopt.co.in/avionics-solutions-lca-tejas-aircraft-solution-cockpit-display-vme-i-o-card/" target="_blank" rel="noreferrer">DELOPT · control head ↗</a>

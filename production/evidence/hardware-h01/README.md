@@ -1,6 +1,6 @@
 # Tejas Mk1 · H01 cockpit hardware
 
-[Open the comparison locally](review.html#panel/used/original) · [Lighting tests](review.html#panel/light-test/zones) · [Packed Blender study](Tejas-Mk1-hardware-h01.blend) · [How it was made](../../flight/visual/hardware-h01/README.md)
+[Open the comparison locally](review.html#panel/used/original) · [Key shapes](review.html#panel/light-test/surface/caps) · [Lighting tests](review.html#panel/light-test/levels/caps) · [Packed Blender study](Tejas-Mk1-hardware-h01.blend) · [How it was made](../../flight/visual/hardware-h01/README.md)
 
 **Recommendation for review.** Keep the shallow key profile, the three distinct cap shapes and the separate legend lighting. The real panel is recognisable by the way those shapes fit together. The parts most worth judging in the render are the clearance around a cap, the small highlight at its edge and what remains readable when the cockpit lights are dimmed.
 
@@ -18,11 +18,13 @@ The study branches from the selected [r45 aircraft](../../../Tejas-Mk1.blend). I
 |---|---|
 | Do the controls look like the manufacturer's panel? | [DELOPT and H01 with landmarks](review.html#panel/used/source-D3) · [r45 before](frames/panel.original.webp) · [H01 day](frames/panel.used.webp) · [H01 night](frames/panel.dark.webp) |
 | Which key profile reads better? | [A versus B in clay](review.html#studyprofile/Aclay/Bclay) · [Chosen face and letter treatment](review.html#keys/used/original) |
-| What glows? | [Day and night](review.html#panel/light-test/levels) · [Isolated lighting](review.html#panel/light-test/zones) · [Indicator only change](review.html#panel/check/dark) |
+| What glows? | [Day and night](review.html#panel/light-test/levels) · [Digits and fixed letters](review.html#panel/light-test/zones/text) · [LCD edge](review.html#panel/light-test/zones/rim) · [Amber lens](review.html#panel/light-test/zones/lamp) |
 | Does the model still work at seat distance? | [Eye point](review.html#pilot/used/original) · [Dimmed](review.html#pilot/low/dark) · [Original test film framing](review.html#pilot/wide/used) |
 | How did the two exterior samples change? | [Starboard access panel](review.html#plate/used/original) · [Rear sheet metal](review.html#metal/used/original) |
 
-Open `review.html` from a local checkout. Compare places the current render on the right. Choose the left render below it and drag the divider. Use **C** for comparison, **F** for a larger view, **R** for the reference and the arrow keys for adjacent views. The ↗ beside the image opens the full-size frame. The reference card reads the existing local library when available. A clone without the library keeps the comparison renders and links to the original publishers. The viewer makes no automatic internet requests.
+Open `review.html` from a local checkout. **Light test** compares four actual renders at the same crop. Use **Inspect** to switch between the full face, three cap shapes, two-line labels, arrows, screen edge, dials and indicator. Switch between **Finish**, **Day to night** and **Light zones** to keep the selected detail in view. Select any image to open the full shot.
+
+For two-way inspection, **Compare** places the current render on the right. Choose the left render below it and drag the divider. Use **C** for comparison, **F** for a larger view, **R** for the reference and the arrow keys for adjacent views. The ↗ beside the image opens the full-size frame. The reference card reads the existing local library when available. A clone without the library keeps the comparison renders and links to the original publishers. The viewer makes no automatic internet requests.
 
 ## Why the buttons differ
 
@@ -49,8 +51,11 @@ Look closely at the [daylight comparison](review.html#panel/lit/off). The letter
 
 The [Su-30MKI cockpit comparison](https://www.ajaishukla.com/2012/01/samtel-poised-to-take-off-with-air.html), the [community Su-30MK previews](https://forum.dcs.world/topic/247098-dcs-su-30mk-mod/page/54/) and [Charvi94’s Hornet treatment](https://files.digitalcombatsimulator.com/en/files/3307484/) informed visual familiarity, dark surrounds and the balance between wear and readability. The shapes were built for this scene. No other module's meshes, textures, cockpit code or screenshots are included.
 
+At the [pilot’s seat](review.html#pilot/dark/low), **Night** is the preferred presentation. In the full-resolution dim view, the main legends are still recognisable, while the small alphabet groups and fine display marks are difficult to read. The [matched lower-row test](review.html#panel/light-test/zones/lamp) shows how much attention the orange lamp attracts. It stays off in normal presentations.
+
 ## What remains provisional
 
+- In the [installed comparison](review.html#pilot/used/source-F), the stick obscures more of the lower centre area in flight footage than in the r45 camera. The shot has a different angle and crop. The discrepancy cannot establish a mounting error. The [two short controls](review.html#stem/used/source-Fk) are also poorly resolved in flight.
 - The new test border and edge identifiers are synthetic alignment artwork. The three existing moving films remain packed. **Full film** restores their original extent. No controls are wired to an aircraft system or to DCS.
 - The first independent review favoured the shallower crown. A later check prompted slimmer strokes, less diffuse glass, brighter low-ambient fill and clearer lower labels. The final cockpit reviewer still saw a broad reflection crossing the left display, small marks losing contrast in the dim seat preview and bright outlines competing with some keys. Check [glass](review.html#glass/used), [dim seat](review.html#pilot/low) and [nine keys](review.html#keys/used) before committing those settings to the master.
 - Only the starboard access-panel area below the shoulder and the rear metal were sampled outside. [V08 at 00:34](https://www.youtube.com/watch?v=og2wUpurALo&t=34s) supplied the tapered outline and witness marks. The model shoulder hides more of the upper edge. The 23 painted heads are artist placements. [V09 at 00:39](https://www.youtube.com/watch?v=og2wUpurALo&t=39s) and [V10 at 00:41](https://www.youtube.com/watch?v=og2wUpurALo&t=41s) show a brighter collar, darker returns and varied sheet tones. The 20 model sectors and ten larger returns are inherited approximations. The moving footage has a strong colour cast.
