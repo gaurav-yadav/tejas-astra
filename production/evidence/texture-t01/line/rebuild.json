@@ -1,0 +1,46 @@
+{
+ "git_source": "d0da48f178b91d06a50c289b24d58302b397c808",
+ "r45": "4ecc6ab7d798943d5d62cf6757e0e5c3bbd5b6f4d576543ca705380c385a9d67",
+ "method": "Isolated Git archive with master, r45 records, Tejas source art and material scripts. Build Full, check the reopened study, apply Line service and check the result after a new Blender launch. Compare records to the saved proposals.",
+ "note": "Different binary hashes after saving. Checks cover listed records and selected shader properties, not visual approval or DCS.",
+ "studies": {
+  "Full": {
+   "proposal": "bf4fc7407c17f53294c3ddc9d5c0f181270532786e7b7d917fc8fb2e88aed814",
+   "rebuilt": "dd07aa64f5174d4a8a27879a49522eeb795f4011a9b2d6c5bb5b4af05d6cab9a",
+   "matched_fields": [
+    "amount",
+    "binary",
+    "blender",
+    "inherited",
+    "livery",
+    "materials",
+    "packed_additions",
+    "parent",
+    "recipe",
+    "scope",
+    "study"
+   ]
+  },
+  "Service": {
+   "proposal": "8afabfd21a13e502cddbbfd954155b36805ff66d1a5b22856c0a87157b8c1bb4",
+   "rebuilt": "ed07b31785e668d5a8f1e3374ae027eaa695c98cf814544cb89728fd28dcef6a",
+   "matched_fields": [
+    "amount",
+    "binary",
+    "blender",
+    "inherited",
+    "livery",
+    "materials",
+    "packed_additions",
+    "parent",
+    "recipe",
+    "scope",
+    "study"
+   ],
+   "profile_difference": "Parent Full binary hash only",
+   "same_graph_summaries": 262,
+   "same_palette_consumers": 17,
+   "same_packed_additions": 10
+  }
+ }
+}
