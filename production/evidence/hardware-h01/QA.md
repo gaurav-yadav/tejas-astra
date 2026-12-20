@@ -1,0 +1,57 @@
+
+# H01 · Visual review
+
+[Start with the keys](review.html#panel/light-test/surface/caps) · [Compare the illuminated legends](review.html#panel/light-test/zones/text) · [Check the seat](review.html#pilot/dark/low) · [Sources and decisions](README.md)
+
+**Recommendation.** Use the low crown, the three distinct key shapes and the dark gaps around them as the working direction. Prefer Night for the seated presentation. Keep Dim for low-light inspection and the amber lamp for a separate check. These are recommendations for a visual study. The production aircraft stays at r45.
+
+## Proportions in the front view
+
+The [DELOPT photograph](https://www.delopt.co.in/wp-content/uploads/2022/10/up-front-control-panel.jpg) is close to frontal. The [paired view](review.html#panel/used/source-D3) uses the same photograph. I estimated the spacing between key centres from the span of eight intervals across the top row and six down the left column. I used the horizontal spacing for widths and the vertical spacing for heights. This provides a scale common to the images without inferring the physical size of the hardware.
+
+| Image-space comparison | DELOPT | H01 | Interpretation |
+|---|---:|---:|---|
+| Top-row span divided by left-column span | ~1.33 | ~1.34 | Very similar grid proportions. The difference is too small to justify a change. |
+| Visible LCD width in key spacings | ~4.1 | ~4.3 | The model window appears slightly wider. |
+| Visible LCD height in key spacings | ~4.1 | ~4.3 | A little taller too. The dark inner returns make the glass boundary uncertain. |
+| Last key row to red dial centre in key spacings | ~1.4 | ~1.8 | More of the lower row is exposed on the model. This is sensitive to the overhang, camera height and dial projection. |
+
+I read the front photograph in the 671 × 610 crop beginning at pixel (160, 76). Approximate centres for SP, the upper-right key and the bottom-left arrow were (78, 86), (585, 85) and (76, 467). The dark window extended roughly from (262, 149) to (524, 407). The red dial centre was around y = 554. On the 776 × 718 half-size H01 front render, the corresponding centres were about (119, 102), (659, 102) and (119, 504), with glass from (306, 161) to (595, 446) and a dial centre near y = 622.
+
+These are rounded readings of visible features. Changing a dark glass boundary by a few pixels changes the estimate. There is no camera calibration, verified lens distortion model or identified part revision. The [flight crop](review.html#stem/used/source-Fk) shows a more exposed lower row than the face-on product photo. The [other oblique view](review.html#panel/used/source-Early) has different right-column markings. I would keep the current layout for review and check the opening and lower ledge against a straight-on installed photo before moving them.
+
+## Lighting and handling
+
+| Check | What I saw | Remaining question |
+|---|---|---|
+| [Key geometry in clay](review.html#keys/clay/used) and [profile A/B](review.html#studyprofile/Aclay/Bclay) | The lower profile catches a thin line along the rolled edge. The round VAL and square 0 remain distinct at an angle. The triangular key has a separate arrow insert. | The supplier photo does not resolve the exact height, cap composition or internal optical path. |
+| [Daylight](review.html#panel/light-test/levels/caps) | A pale legend survives with the lights off. A faint glow follows the stroke under the bright preset. Contact polish and small scratches are most apparent at an angle. | The lit product photograph has brighter rims and more saturated green. Capture exposure and colour grading differ. |
+| [Letters and numerals](review.html#panel/light-test/zones/text) | The printed groups and key legends remain visually distinct. The numeral cap body stays dark. | Independent dimming groups are an art choice. The exact light distribution is unknown. |
+| [Lens and pointer](review.html#panel/light-test/zones/lamp) | Light appears through the amber window. The dark rim stays visible around it. | The strong amber accent is distracting during normal viewing. The check is a separate state. |
+| [Seat at night](review.html#pilot/dark/low) | The main legends remain distinguishable. Small alphabet groups fade in Dim. Night gives the main display and key labels more contrast. | The smallest markings are marginal even at the recorded seat. A different field of view, downsampling or display exposure can change that impression. |
+| [Display cover](review.html#glass/used) | A broad reflection reduces the contrast of the left display near the upper edge. The brighter group outlines can compete with the key edges. | Check glare and lettering again under representative game lighting before keeping these strengths. |
+
+The first independent review favoured A. An intermediate review led to slimmer strokes, revised glass, more ambient fill at night and clearer lower lettering. Another reviewer examined the saved H01 daytime and night images. A separate follow-up examined the complete full-resolution night series, including the isolated lights and the pilot view at both levels. Neither found a blocking visual problem in the sampled cockpit views. The small lettering, reflection and amber accent remain visible limitations.
+
+### What was tested
+
+- In an offline reopen of the saved file, I traced the six output sockets on **H01 • Cockpit illumination** to 24 material graphs assigned to render-enabled objects. The saved values match the day preset. [The control table](../../flight/visual/hardware-h01/README.md#study-controls) gives the relative values.
+- I compared the original 1552 × 1436 night PNGs before WebP encoding. All the night shots of the panel share the same camera, exposure, ambient light, seed and sample limit. Comparing **Keys only** with **All dark**, every one of the 38 key regions showed a change. All pixels with a change above 32 levels in any 8-bit channel fell within those regions. This is a threshold for finding stray bright pixels in these images.
+- Comparing **Lamp test** with **Night**, all changes above 16 levels fell inside a 112 × 112 crop around the amber lens. The fixed letters, key faces and screen showed no similarly large change outside it. Low-level differences can occur from indirect light, sampling and denoising.
+- These checks apply only to the submitted RGB preview. They establish neither luminance nor spectral compatibility, a view through goggles or how a DCS renderer would reproduce the materials.
+
+## Secondary exterior samples
+
+The [access panel](review.html#plate/used/source-V08) has a broad taper and a lower fastener row closer to the [runway reference](https://www.youtube.com/watch?v=og2wUpurALo&t=34s) than the smaller r45 panel. The [context view](review.html#nose/used/original) keeps it visually subordinate. At [close range](review.html#rivet/used/clean), several pale chipped rings are more visible than the soft dots in the photo. The shoulder hides more of the upper edge on the model.
+
+The [rear metal study](review.html#metal/used/source-V09) shows a cool collar, dark folds and local sheet variation. The [grazing view](review.html#lip/used/clean) brings out a repeated rectangular pattern and dark seams which are less prominent in [the film](https://www.youtube.com/watch?v=og2wUpurALo&t=39s). The highlight crosses the far side of the [rim](review.html#aft/used/original) cleanly. These are appearance choices within the inherited outline.
+
+The exterior reviewer checked seven H01 captures from the same saved file and found no disruptive artifact at normal viewing distance. If selected later, soften the most conspicuous chips and repeated small marks. The original photos are soft and have a strong colour cast. Neither fastener dimensions nor sheet counts can be settled from them.
+
+## Rebuild and reopen
+
+H01 was built from a saved r45 copy by script. The source and study hashes are in the [notes](README.md#provenance). Each was reopened in a new background Blender 5.1.1 process. The comparison retained the 640 original object transforms, original camera and lighting setup, timeline and 32 actions. The three existing display sequences remain assigned to their respective surfaces. Ten superseded objects are hidden in the study. The original material slots, geometry and UVs changed locally where the new artwork and components required it.
+
+I regenerated all 15 authoring masks into a fresh scratch directory. All 15 matched their source files byte for byte on this Mac. Fourteen are packed into the chosen H01 file in addition to the 48 original packed images. The first display-frame mask belongs to the earlier trials.
+
+I replayed the build from the r45 source into two fresh scratch files and compared the result with the saved H01. The two Blender files and raw mesh digests differ. Sorting the vertex pairs of each edge showed identical edge sets for all 32 new meshes. The differences were confined to edge storage order in the compared mesh fields. Coordinates, face vertex order, smooth flags, corner normals, material indices and UV data matched. The frame, action, visibility, screen, lighting and packing checks also agreed. Only the named H01 file supplies the selected renders.

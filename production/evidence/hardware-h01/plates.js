@@ -37,7 +37,9 @@ window.H01 = {
     "original",
     "clay",
     "clean",
-    "used"
+    "used",
+    "off",
+    "dark"
    ]
   },
   "profile": {
@@ -46,7 +48,10 @@ window.H01 = {
     1093
    ],
    "looks": [
-    "original"
+    "original",
+    "clay",
+    "clean",
+    "used"
    ]
   },
   "legend": {
@@ -55,7 +60,9 @@ window.H01 = {
     1178
    ],
    "looks": [
-    "original"
+    "original",
+    "used",
+    "dark"
    ]
   },
   "edge": {
@@ -64,7 +71,11 @@ window.H01 = {
     1199
    ],
    "looks": [
-    "original"
+    "original",
+    "clay",
+    "clean",
+    "used",
+    "dark"
    ]
   },
   "stem": {
@@ -74,7 +85,11 @@ window.H01 = {
    ],
    "looks": [
     "original",
-    "used"
+    "clay",
+    "clean",
+    "used",
+    "dark",
+    "check"
    ]
   },
   "dial": {
@@ -83,7 +98,27 @@ window.H01 = {
     922
    ],
    "looks": [
+    "original",
+    "used"
+   ]
+  },
+  "fixing": {
+   "shape": [
+    1552,
+    1149
+   ],
+   "looks": [
     "original"
+   ]
+  },
+  "grip": {
+   "shape": [
+    1552,
+    875
+   ],
+   "looks": [
+    "original",
+    "used"
    ]
   },
   "action": {
@@ -92,7 +127,8 @@ window.H01 = {
     993
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "pilot": {
@@ -229,7 +265,10 @@ window.H01 = {
     1145
    ],
    "looks": [
-    "original"
+    "original",
+    "clay",
+    "clean",
+    "used"
    ]
   },
   "rivet": {
@@ -238,7 +277,9 @@ window.H01 = {
     1154
    ],
    "looks": [
-    "original"
+    "original",
+    "clean",
+    "used"
    ]
   },
   "line": {
@@ -247,7 +288,8 @@ window.H01 = {
     1101
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "sill": {
@@ -256,7 +298,8 @@ window.H01 = {
     1121
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "nose": {
@@ -265,7 +308,8 @@ window.H01 = {
     821
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "metal": {
@@ -274,7 +318,10 @@ window.H01 = {
     1117
    ],
    "looks": [
-    "original"
+    "original",
+    "clay",
+    "clean",
+    "used"
    ]
   },
   "lip": {
@@ -283,7 +330,9 @@ window.H01 = {
     1045
    ],
    "looks": [
-    "original"
+    "original",
+    "clean",
+    "used"
    ]
   },
   "aft": {
@@ -292,7 +341,8 @@ window.H01 = {
     1067
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "tail": {
@@ -301,7 +351,8 @@ window.H01 = {
     852
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "studykeys": {
@@ -332,6 +383,30 @@ window.H01 = {
    "shape": [
     1552,
     1464
+   ],
+   "looks": [
+    "Aclean",
+    "Bclean",
+    "Aclay",
+    "Bclay"
+   ]
+  },
+  "studybezel": {
+   "shape": [
+    1552,
+    1141
+   ],
+   "looks": [
+    "Aclean",
+    "Bclean",
+    "Aclay",
+    "Bclay"
+   ]
+  },
+  "studyrake": {
+   "shape": [
+    1552,
+    1101
    ],
    "looks": [
     "Aclean",

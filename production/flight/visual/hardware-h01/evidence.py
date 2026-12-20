@@ -44,7 +44,7 @@ plan={
     "aft": "original used",
     "tail": "original used"
 }
-early=('keys','profile','face')
+early=('keys','profile','face','bezel','rake')
 night={'low','dark','black','check','keys','print'}
 test={'A':'d4','B':'d5'}
 def read(p):

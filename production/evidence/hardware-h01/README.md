@@ -1,6 +1,6 @@
 # Tejas Mk1 · H01 cockpit hardware
 
-[Open the comparison locally](review.html#panel/used/original) · [Key shapes](review.html#panel/light-test/surface/caps) · [Lighting tests](review.html#panel/light-test/levels/caps) · [Packed Blender study](Tejas-Mk1-hardware-h01.blend) · [How it was made](../../flight/visual/hardware-h01/README.md)
+[Open the comparison locally](review.html#panel/used/original) · [Key shapes](review.html#panel/light-test/surface/caps) · [Lighting tests](review.html#panel/light-test/levels/caps) · [Packed Blender study](Tejas-Mk1-hardware-h01.blend) · [Visual checks](QA.md) · [How it was made](../../flight/visual/hardware-h01/README.md)
 
 **Recommendation for review.** Keep the shallow key profile, the three distinct cap shapes and the separate legend lighting. The real panel is recognisable by the way those shapes fit together. The parts most worth judging in the render are the clearance around a cap, the small highlight at its edge and what remains readable when the cockpit lights are dimmed.
 
@@ -17,8 +17,10 @@ The study branches from the selected [r45 aircraft](../../../Tejas-Mk1.blend). I
 | Question | Comparison |
 |---|---|
 | Do the controls look like the manufacturer's panel? | [DELOPT and H01 with landmarks](review.html#panel/used/source-D3) · [r45 before](frames/panel.original.webp) · [H01 day](frames/panel.used.webp) · [H01 night](frames/panel.dark.webp) |
+| How closely do the proportions match? | [Photo estimates and limits](QA.md#proportions-in-the-front-view) · [Alternate face](review.html#panel/used/source-Sheet) · [Illuminated bench photo](review.html#panel/dark/source-Bench) |
 | Which key profile reads better? | [A versus B in clay](review.html#studyprofile/Aclay/Bclay) · [Chosen face and letter treatment](review.html#keys/used/original) |
 | What glows? | [Day and night](review.html#panel/light-test/levels) · [Digits and fixed letters](review.html#panel/light-test/zones/text) · [LCD edge](review.html#panel/light-test/zones/rim) · [Amber lens](review.html#panel/light-test/zones/lamp) |
+| How did the display controls change? | [Early A and B](review.html#studybezel/Aclean/Bclean) · [Revised upper left](review.html#bezel/used/original) · [Projecting BRT knob](review.html#bRight/used/source-C) |
 | Does the model still work at seat distance? | [Eye point](review.html#pilot/used/original) · [Dimmed](review.html#pilot/low/dark) · [Original test film framing](review.html#pilot/wide/used) |
 | How did the two exterior samples change? | [Starboard access panel](review.html#plate/used/original) · [Rear sheet metal](review.html#metal/used/original) |
 
@@ -28,7 +30,7 @@ For two-way inspection, **Compare** places the current render on the right. Choo
 
 ## Why the buttons differ
 
-**The evidence for the centre panel is particularly good.** [DELOPT's company history](https://www.delopt.co.in/about-us/) ties its multifunction up-front control panel to the LCA Tejas programme. Its [product description](https://www.delopt.co.in/avionics-solutions-lca-tejas-aircraft-solution-cockpit-display-vme-i-o-card/) identifies illuminated programmable keys and a colour LCD intended for day and night use. The [front photograph](https://www.delopt.co.in/wp-content/uploads/2022/10/up-front-control-panel.jpg) supports a visual count of 38 faces, arranged in groups around a dark window. The [flight frame at 03:26](https://www.youtube.com/watch?v=aneh4XkzOgY&t=206s) supports the family resemblance in an installed cockpit. CEMILAC's type approval compendium lists two Deepti Electronics panel entries, [1601 on page 20](https://www.drdo.gov.in/drdo/sites/default/files/inline-files/TA_Compendium_New-23.09.2019.pdf#page=20) and [1880 on page 23](https://www.drdo.gov.in/drdo/sites/default/files/inline-files/TA_Compendium_New-23.09.2019.pdf#page=23). Neither entry establishes which face is visible in the photograph or which revision flew in a particular aircraft.
+**The evidence for the centre panel is particularly good.** [DELOPT's company history](https://www.delopt.co.in/about-us/) ties its multifunction up-front control panel to the LCA Tejas programme. Its [product description](https://www.delopt.co.in/avionics-solutions-lca-tejas-aircraft-solution-cockpit-display-vme-i-o-card/) identifies illuminated programmable keys and a colour LCD intended for day and night use. The [front photograph](https://www.delopt.co.in/wp-content/uploads/2022/10/up-front-control-panel.jpg) supports a visual count of 38 faces, arranged in groups around a dark window. The [flight frame at 03:26](https://www.youtube.com/watch?v=aneh4XkzOgY&t=206s) supports the family resemblance in an installed cockpit. Indexed copies of CEMILAC’s 2019 type approval compendium list two Deepti Electronics panel entries, [1601 on page 20](https://www.drdo.gov.in/drdo/sites/default/files/inline-files/TA_Compendium_New-23.09.2019.pdf#page=20) and [1880 on page 23](https://www.drdo.gov.in/drdo/sites/default/files/inline-files/TA_Compendium_New-23.09.2019.pdf#page=23). Neither entry establishes which face is visible in the photograph or which revision flew in a particular aircraft. The original PDF addresses have returned errors. The page and approval numbers are included for lookup.
 
 | Part | Observed cue | H01 interpretation and limits |
 |---|---|---|
@@ -40,6 +42,14 @@ For two-way inspection, **Compare** places the current render on the right. Choo
 | Surround and auxiliary windows | [Udayblr's cockpit exhibit](https://commons.wikimedia.org/wiki/File:Tejas_Cockpit_image_1.jpg) shows ear fixings and lower corner inserts. The flight view shows the divided windows over the left display. | Separate slotted fittings, split windows and two vertical strips with smaller caps. Their captions, individual illumination and precise hardware remain unverified. The small adjacent windows are deliberately quiet. |
 
 The small plus and minus signs and BRT marking are clearer in [Arunachaleswaran et al., figure 2, page 3](https://conference.ptu.ac.in/CNRE21/59.pdf#page=3). The paper does not establish an exact Mk1 production installation. [The 2016 exhibit of three display units](https://commons.wikimedia.org/wiki/File:Tejas_MFD_1.jpg) includes naval signage and taller outer units. The square centre unit informed the shapes only where other views corroborate them. H01 keeps the project’s three square screen planes. The centre surround is the least certain of the three.
+
+## Which face did we choose?
+
+The [current manufacturer face](review.html#panel/used/source-D3) governs this test. It shows marked controls to the right of the LCD. The [installed controls](review.html#stem/used/source-Fk) support a red centre control and a distinct circular element at the right. The three observations below help separate what is visible from what changes across examples.
+
+- **Illumination.** The [DELOPT test equipment page](https://www.delopt.co.in/test-automation/) identifies the instrument on the [bench](https://www.delopt.co.in/wp-content/uploads/2022/10/MF-UFCP-Test-Rig.jpg). The [enlarged crop](review.html#panel/dark/source-Bench) shows green legends on dark keys and multiple colours on the LCD. The panel occupies only 130 × 127 source pixels. It illustrates separation of the light sources. It cannot determine night brightness or match an installed aircraft.
+- **Key legends.** A [reposted MFUFCP sheet](https://pbs.twimg.com/media/Ev7VXfkWgAAXrdJ.jpg) describes 38 fixed-legend keys with variable day/night illumination, three rotary adjusters and a separate lamp. Fixed lettering can coexist with programmable controls. That supports drawing the key names on the caps and using a separate display texture. It does not establish the mechanical design of each switch. The original publication, part number and date of this sheet were not recovered.
+- **Variant difference.** The same sheet describes a monochrome LCD. [DELOPT’s current description](https://www.delopt.co.in/avionics-solutions-lca-tejas-aircraft-solution-cockpit-display-vme-i-o-card/) says colour. The [alternate face](review.html#panel/used/source-Sheet) and [related oblique photo](review.html#panel/used/source-Early) both lack several visible right-column legends. Both are from [one Strategic Frontier post](https://x.com/strategicfront/status/1368765938586296325). Reflections could obscure faint marks. There is no basis to assign either face to a particular airframe. H01’s green test menu is a choice of artwork.
 
 ## Daylight, dim light and night vision
 

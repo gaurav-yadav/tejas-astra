@@ -13,9 +13,17 @@ window.guides = (() => {
   const d3 = inside+'DELOPT-panel.jpg'
   const flight = inside+'Frontlines-03m26s.png', flight2 = inside+'Frontlines-03m28s6.png'
   const proof = (name,kind,src,url,area,limit) => ({name,kind,src,url,area,limit})
+  const archive = '../../../.research/hardware-h01/references/'
+  const repost = 'https://pbs.twimg.com/media/Ev7VXfkWgAAXrdJ.jpg'
   const refs = {
     D3:proof('DELOPT · control head','Manufacturer',d3,delopt,[160,76,831,686],
       'The product photo establishes the key groups, shapes and lighted lettering. It does not identify the panel revision installed in every Mk1.'),
+    Bench:proof('DELOPT · illuminated','Manufacturer · bench',archive+'DELOPT-stand.jpg','https://www.delopt.co.in/wp-content/uploads/2022/10/MF-UFCP-Test-Rig.jpg',[675,478,805,605],
+      'Only 130 × 127 source pixels. The green legends, dark key bodies and multicolour display are visible. This bench photo cannot establish flight settings, brightness, exact hue or how goggles would respond.'),
+    Sheet:proof('Alternate face','Reposted sheet',archive+'source-Ev7VXfkWgAAXrdJ.jpg',repost,[575,770,943,1148],
+      'A reposted product sheet describes adjustable backlighting but shows a monochrome display and several right-hand keys without visible legends. The part number, date and installation are unknown. Use it for depth and variant comparison.'),
+    Early:proof('Earlier oblique','Strategic Frontier · repost','../../../References/Cockpit-18/panel-oblique.jpg','https://pbs.twimg.com/media/Ev7VXePXAAIwnHw.jpg',[402,285,681,563],
+      'Several right column keys also appear blank in this other image from the same post. The exposure, aircraft identity and date are unknown. The oblique photo supports shape and relative placement only.'),
     D3k:proof('DELOPT · nine keys','Manufacturer',d3,delopt,[200,319,389,510],
       'The face-on image resolves circular, triangular and rounded-square caps. Their depth and edge radius are estimates.'),
     D3b:proof('DELOPT · lower row','Manufacturer',d3,delopt,[202,504,786,671],
@@ -60,18 +68,18 @@ window.guides = (() => {
     ['seat','Pilot view',['pilot','sunSeat','detail']],
     ['body','Service panel',['plate','rivet','line','sill','nose']],
     ['metal','Rear metal',['metal','lip','aft','tail']],
-    ['ab','Key trials',['studyprofile','studykeys','studyface']]
+    ['ab','Key trials',['studyprofile','studykeys','studyface','studybezel','studyrake']]
   ]
   const entry=(title,thumb,note,links)=>({title,thumb,note,links:links.split(' ')})
   const views={
-    panel:entry('Up-front control panel','Full panel','The 38 keys use three different shapes. Compare their edge highlights, dark gaps and letter weight with the illuminated manufacturer panel.','D3 F Fk'),
-    edge:entry('Control head at an angle','Oblique','The caps sit proud of individual wells. The LCD sits behind a continuous chamfer. Watch how their edges respond differently to light.','D3 F'),
+    panel:entry('Up-front control panel','Full panel','The 38 keys use three different shapes. Compare their edge highlights, dark gaps and letter weight with the illuminated manufacturer panel.','D3 Bench Sheet Early F'),
+    edge:entry('Control head at an angle','Oblique','The caps sit proud of individual wells. The LCD sits behind a continuous chamfer. Watch how their edges respond differently to light.','Sheet D3 Early F'),
     keys:entry('Nine-key cluster','Nine keys','Check the turn from the satin centre to the polished shoulder. The legend, shallow scratches and contact polish follow the key, clear of its black sleeve.','D3k D3 F'),
     profile:entry('Cap height and roll','Profile','A shallow crown produces a thin moving highlight. Deep black wells keep the keys separate when the face is oblique. Use Key trials for the two earlier profiles.','D3k D3'),
     legend:entry('Two-line legends','Lettering','Small alphabet groups belong on the plate. Numerals and secondary marks belong to the moulded keys. Their strokes are slimmer than in the first test.','D3 F'),
-    action:entry('Key edges beside the glass','Across the keys','Look across the triangular arrow and round VAL and CAN faces toward the recessed LCD. The reflection is produced by the scene lights.','D3k D3'),
+    action:entry('Key edges beside the glass','Across the keys','Look across the triangular arrow and round VAL and CAN faces toward the recessed LCD. The reflection is produced by the scene lights.','D3k Sheet D3'),
     fixing:entry('Panel attachment','Side fixing','A small slotted head sits behind the lip of the case. Compare the lip overlap and the different profiles of the plus and minus keys.','D3s D3'),
-    stem:entry('Lower control bank','Lower row','Two short dark controls, three indexed knobs and a separate amber lens sit below the lower plate. The pointer angles are for appearance only.','D3b Fk D3'),
+    stem:entry('Lower control bank','Lower row','Two short dark controls, three indexed knobs and a separate amber lens sit below the lower plate. The pointer angles are for appearance only.','D3b Fk D3 Early'),
     dial:entry('Dial skirts and ferrules','Knobs','The dial faces, fluted walls, flared skirts and narrow metal rings catch different highlights. Exact projection and flute count remain estimates.','D3b Fk'),
     grip:entry('Index marks and lamp','Amber lens','Look for the grid under the curved amber lens. The lamp preview changes only the indicator. It does not assert a fault or a real operating state.','D3b Fk'),
     glass:entry('Left display surround','Left display','Five square keys on each horizontal edge, four annular keys on each side and a separate set of corner controls. The graphic is an adjustable test pattern.','Fl Ul C'),
@@ -98,6 +106,8 @@ window.guides = (() => {
     tail:entry('Rear finish at aircraft scale','In context','Look for a quieter transition from painted skin to metal. This local material test leaves the rest of the airframe on r45.','V10w V09'),
     studyprofile:entry('Early trials · cap depth','Side profile','Compare two earlier nine-key models in the same light. A has a low crown and B a higher, rounder shoulder. A informed the full control head. The surrounding keys here are still r45.','D3k D3'),
     studykeys:entry('Early trials · oblique view','Nine keys','The early studies share the same lettering. Inspect the bright edge and gap on VAL and CAN. These early trials predate the independent backlights.','D3k D3'),
+    studybezel:entry('Early trials · display corner','Display keys','The first surround tests had seven top controls. A used lighter inserts. B tested a darker insert and a taller profile. The later H01 surround replaces the two end buttons with corner controls.','Flx Fl C'),
+    studyrake:entry('Early trials · display key depth','Grazing light','Compare the height and rounding of the display keys. Their early corner fastening and surrounding features have since been revised. See Display frames for the selected design.','Flx C'),
     studyface:entry('Early trials · face-on view','Face-on','Front views alone make the two profiles look similar. The side view reveals the additional projection in B. The reference gives no precise depth.','D3k D3')
   }
   // [caption, reference x and y, model x and y], fractions of the visible crop.
@@ -109,16 +119,21 @@ window.guides = (() => {
       ['LCD surround',.791,.251,.779,.235],
       ['Red dial',.439,.907,.432,.865],
       ['Amber lens',.791,.907,.778,.864]],
+    'panel.Bench':[['Left keypad',.252,.414,.24,.327],['Screen',.568,.459,.614,.414],['Bottom row',.596,.755,.598,.705]],
+    'panel.Sheet':[['Numeric group',.136,.414,.24,.327],['Right column',.565,.247,.851,.235],['Side fixing',.72,.291,.912,.334],['Lower controls',.282,.919,.324,.864]],
+    'edge.Sheet':[['Round key',.081,.257,.17,.225],['Numeric group',.136,.414,.264,.394],['Right column',.565,.247,.704,.125],['Arrow',.124,.673,.29,.744]],
+    'panel.Early':[['Round key',.213,.156,.155,.144],['Right column',.774,.293,.851,.235],['Arrow',.3,.638,.239,.607],['End lens',.636,.87,.778,.864]],
     'keys.D3k':[['VAL',.191,.502,.27,.484],['0',.522,.499,.497,.493],['CAN',.857,.498,.741,.505],['Arrow',.522,.84,.504,.776]],
     'glass.Fl':[['Five split windows',.536,.154,.537,.052],['CON insert',.178,.306,.201,.149],['Square key',.52,.25,.505,.115],['Side key',.166,.55,.207,.414]],
     'bezel.Flx':[['Mounting ear',.364,.307,.294,.155],['CON',.29,.475,.222,.35],['First square key',.616,.367,.57,.284],['Round key',.259,.7,.243,.694]],
     'pilot.F':[['Round VAL key',.408,.174,.4,.437],['Red dial',.549,.422,.481,.582],['Split windows',.26,.483,.282,.399],['Left window',.097,.589,.15,.47],['Right window',.91,.54,.848,.467]],
     'stem.D3b':[['Down arrow',.167,.23,.288,.42],['Red dial',.434,.755,.473,.733],['Dark dial',.705,.761,.722,.727],['End lens',.84,.737,.843,.735]],
     'stem.Fk':[['Down arrow',.244,.389,.288,.42],['Red dial',.495,.747,.473,.733],['Dark dial',.745,.723,.722,.727],['End lens',.878,.71,.843,.735]],
+    'grip.D3b':[['Left index',.587,.766,.265,.509],['Right index',.711,.761,.493,.495],['End lens',.84,.737,.675,.593]],
     'mount.C':[['Upper fixing',.151,.15,.501,.251],['Contrast mark',.117,.285,.339,.621]],
     'bRight.C':[['Upper fixing',.835,.162,.565,.143],['Knob face',.888,.276,.795,.411],['BRT mark',.88,.354,.669,.602],['Square key',.678,.261,.062,.414]],
     'plate.V08':[['Triangle',.707,.199,.758,.184],['Dark witness mark',.449,.304,.481,.276],['Yellow mark',.459,.457,.495,.467],['Stencil',.491,.62,.533,.664],['Lower edge',.43,.813,.527,.866]],
-    'metal.V09':[['Rear edge',.145,.535,.118,.519],['Dark return',.329,.331,.231,.394],['Sheet',.586,.433,.448,.426],['Collar',.856,.435,.644,.444]]
+    'metal.V09':[['Rear edge',.145,.535,.118,.519],['Dark return',.354,.365,.231,.394],['Sheet',.586,.433,.448,.426],['Collar',.856,.435,.644,.444]]
   }
   return {groups,views,refs,points}
 })()

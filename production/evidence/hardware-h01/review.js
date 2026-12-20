@@ -19,8 +19,8 @@
     print:['Plate only','#a9c7c0','Only the printed marks and dial indexes emit.'],
     black:['All dark','#303942','Night rig with the six study lighting controls at zero.'],
     wide:['Full film','#85b9d4','Original full-frame test artwork with H01 cover glass and brightness.'],
-    Aclean:['A · shallow','#bfd5be','Early nine-key study A, before the lighting pass.'],
-    Bclean:['B · raised','#bfb8d5','Early nine-key study B, before the lighting pass.'],
+    Aclean:['A · shallow','#bfd5be','Lower early profile, before the lighting pass.'],
+    Bclean:['B · raised','#bfb8d5','Taller early profile, before the lighting pass.'],
     Aclay:['A · clay','#c6d4dc','Neutral geometry view of the lower crown.'],
     Bclay:['B · clay','#e6dcdc','Neutral geometry view of the higher crown.']
   }
@@ -36,6 +36,7 @@
   const pad=n=>('0'+n).slice(-2)
   let current,mode,left,group,compare=false,enlarged=false,ref,showMarks=true,activePoint=-1
   let sourceSerial=0,previewSerial=0
+  let sourcePath='',lightPath=''
   const text=(id,str)=>$(id).textContent=str
   const element=(tag,str,cl)=>{
     const el=document.createElement(tag)
@@ -87,6 +88,7 @@
   }
   function hash(){
     const path='#'+current+'/'+mode+(compare?'/'+left:'')+($('sources').open?'/source-'+ref:'')
+    if($('sources').open)sourcePath=path
     if(location.hash!==path)history.replaceState(null,'',path)
   }
   function restore(){
@@ -255,7 +257,7 @@
     if(img && epoch===previewSerial)$('sourcePreview').replaceChildren(crop(k,img,true))
   }
   function lines(){
-    if(mode==='original'||!points[current+'.'+ref])return []
+    if(mode==='original'||mode==='clay'||!points[current+'.'+ref])return []
     return points[current+'.'+ref]
   }
   function selectPoint(idx){
@@ -441,7 +443,8 @@
       item.append(preview,element('strong',label),element('span',ready?note:'Rendering'))
       exposures.append(item)
     }
-    history.replaceState(null,'','#panel/light-test/'+test+(detail==='whole'?'':'/'+detail))
+    lightPath='#panel/light-test/'+test+(detail==='whole'?'':'/'+detail)
+    if(location.hash!==lightPath)history.replaceState(null,'',lightPath)
   }
   function openLights(test,detail='whole'){
     if(!$('lights').open)$('lights').showModal()
@@ -451,7 +454,12 @@
   $('lightsButton').onclick=()=>openLights('levels')
   $('closeLights').onclick=()=>$('lights').close()
   for(const id of tests)$(id).onclick=()=>showLights(id)
-  $('lights').onclose=()=>{if(!$('lights').open)hash()}
+  // A dialog close event can arrive after navigation to a different comparison.
+  // Restore the base path only if the address still belongs to that dialog.
+  function returnToView(path){
+    if(!$('lights').open&&!$('sources').open&&location.hash===path)hash()
+  }
+  $('lights').onclose=()=>returnToView(lightPath)
   for(const [code,name,items] of available){
     const el=button(name,()=>choose(items[0],thumb(items[0])))
     el.dataset.key=code
@@ -469,7 +477,7 @@
   $('next').onclick=()=>next(1)
   $('marks').onclick=()=>{showMarks=!showMarks;togglePoints()}
   $('evidence').onclick=evidence
-  $('sources').onclose=()=>{if(!$('lights').open)hash()}
+  $('sources').onclose=()=>returnToView(sourcePath)
   $('closeSource').onclick=()=>$('sources').close()
   $('sources').onclick=e=>{if(e.target===$('sources')){
     const box=e.currentTarget.getBoundingClientRect()

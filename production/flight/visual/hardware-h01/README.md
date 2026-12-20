@@ -8,6 +8,8 @@ I reviewed the source frames, chose the profiles, adjusted local coordinates, dr
 
 The initial pair used the same nine key centres on r45. A has the lower crown. B has a taller rim and a rounder shoulder. Both are preserved in [matching early profiles](../../../evidence/hardware-h01/review.html#studyprofile/Aclay/Bclay). The centre panel photo establishes the shapes and spacing more strongly than depth. A gave the cleaner transition into the surrounding panel. The full study carries that choice across all 38 positions.
 
+The same two files include early display-corner studies. The [front comparison](../../../evidence/hardware-h01/review.html#studybezel/Aclean/Bclean) changes the insert tone and button profile. [Grazing clay](../../../evidence/hardware-h01/review.html#studyrake/Aclay/Bclay) removes the colour variable. These studies retain seven controls along the upper edge. Subsequent photo review led to five square keys and separate corner controls. The selected display surround uses the lower projection, a narrower insert and a revised finish.
+
 The selected geometry was integrated with an access panel and rear metal sample, saved and reopened before extending the cockpit. That intermediate file had SHA-256 `07b9ac64017489f1b7ade7285b76acc5497839367a26a0941e216cf5a23835d6`. The control pass retained the selected nine crowns, reassigned their atlas coordinates, added the remaining 29 and retired the superseded objects inside the study. The nine-key comparison predates the new illumination and display treatments. The three original screen planes, their UVs, the moving test films and the action curves remain intact.
 
 | Location | How the edit works | Where to look |
@@ -30,6 +32,21 @@ The three controls below are shared Blender shader node groups. The value nodes 
 - **H01 • Surface condition** contains **Condition**. Zero shows fresh surfaces and one shows the selected service finish.
 - **H01 • Cockpit illumination** exposes six independent values. **Key legends** changes the illuminated characters. **Lightplate** changes the fixed lettering, outlines and knob marks. **Keypad LCD** controls the central test menu. **Other screens** covers the adjacent test displays. **Bezel marks** controls selected surround marks and ancillary printing. **Lamp test** controls only the single amber lens. The preset values are defined in [backlight.py](backlight.py).
 - **H01 • Test framing** contains **Framing**. One fits the original test films inside the optional calibration artwork. Zero restores their full extent on the H01 optical covers. Neither position adds a new display sequence.
+
+To compare the appearance presets in a copy, the six values below are in the same order as the corresponding group outputs. They are unitless preview values. The matching camera and ambient-light recipes are separate.
+
+| Render | Key legends | Lightplate | Keypad LCD | Other screens | Bezel marks | Lamp test |
+|---|---:|---:|---:|---:|---:|---:|
+| Unlit or All dark | 0 | 0 | 0 | 0 | 0 | 0 |
+| In use | 0.346 | 0.025 | 0.697 | 0.654 | 0.027 | 0 |
+| Bright | 1.574 | 0.103 | 1.167 | 0.715 | 0.082 | 0 |
+| Night | 0.633 | 0.279 | 0.698 | 0.263 | 0.205 | 0 |
+| Dim | 0.227 | 0.114 | 0.249 | 0.106 | 0.089 | 0 |
+| Keys only | 0.633 | 0 | 0 | 0 | 0 | 0 |
+| Plate only | 0 | 0.279 | 0 | 0 | 0.205 | 0 |
+| Lamp test | 0.633 | 0.279 | 0.698 | 0.263 | 0.205 | 0.872 |
+
+Unlit and All dark differ in the ambient lighting. Plate only includes the fixed surround marks. Night and Lamp test differ only in the last column. To see the differences without opening Blender, try the [lettering comparison](../../../evidence/hardware-h01/review.html#panel/light-test/zones/text) and [indicator comparison](../../../evidence/hardware-h01/review.html#panel/light-test/zones/lamp).
 
 The saved study opens on frame 1 in the day preset. Review lights, night ambience, comparison cameras and the clay material exist only in the separate photography process. The saved camera and lighting remain r45's. These RGB values describe no certified luminance or night-vision response.
 
@@ -60,7 +77,7 @@ tejas_hardware_blender Tejas-Mk1.blend photo x304/before 1552 25 panel.original 
 tejas_hardware_blender "$trial" photo x304/after 1552 25 panel.used panel.dark panel.low panel.keys panel.print panel.check pilot.used
 ```
 
-Use another fresh photo destination for exterior views. A single call to [photo.py](photo.py) uses either interior or exterior lighting. For example, use `plate.used rivet.used metal.used` as another batch. The [reopen audit](audit.py) checks transforms, original and edited mesh names, UV scope, animation and timeline, screen assignments, packing and new mesh connectivity. Hidden original objects have their transform recomposed from the saved basis and parent because Blender can return identity matrices for unevaluated hidden objects. A pass here does not establish visual fidelity. Rebuilt .blend bytes can differ between saves.
+Use another fresh photo destination for exterior views. A single call to [photo.py](photo.py) uses either interior or exterior lighting. For example, use `plate.used rivet.used metal.used` as another batch. The [reopen audit](audit.py) checks transforms, original and edited mesh names, UV scope, animation and timeline, screen assignments, packing and new mesh connectivity. Hidden original objects have their transform recomposed from the saved basis and parent because Blender can return identity matrices for unevaluated hidden objects. A pass here does not establish visual fidelity. Rebuilt .blend bytes can differ between saves. The raw mesh digest includes edge order, which varied in a [separate rebuild check](../../../evidence/hardware-h01/QA.md#rebuild-and-reopen). Compare the vertex pairs after sorting edges if this field differs.
 
 ## Original texture sources
 
