@@ -86,6 +86,11 @@ inside={
     'keys':(key,(-48,-13.6,23.5),(.296,.245,1),.061,71,-3,1.,False,1.225),
     'face':(key,(-48,-13.5,23.6),(.013,.005,1),.056,95,0,1.,False,1.06),
     'profile':(key,(-48,-13.,23.8),(-1.,.488,.58),.064,81,-5,1.,True,1.42),
+    'panel':(key,(0,-10.7,22.94),(.028,.018,1.),.17,89,0,1.67,False,1.081),
+    'edge':(key,(0,-8.74,22.6),(-.725,.411,1),.185,74,-5,1.364,True,1.294),
+    'stem':(key,(-8.,-53.65,23.346),(.214,-.324,1.),.165,74,1,1.55,False,2.113),
+    'dial':(key,(12.3,-69.2,23.81),(.508,-.307,1),.087,78,0,1.18,False,1.684),
+    'legend':(key,(-46.35,25.16,23.67),(-.312,.44,1.),.069,71,3,1.055,False,1.317),
     'group':(key,(0,-.6,23.),(.19,.148,1),.179,64,-2,1.53,False,1.26),
     'bezel':(panel,(-192.3,27.3,29),(.31,.24,1),.094,82,-5,1.35,False,1.36),
     'rake':(panel,(-193,27,29),(.716,-.292,.734),.099,60,-4,1.35,True,1.41),
@@ -174,9 +179,36 @@ def lamp_record(o):
     return dict(type=o.data.type,angle=o.data.angle if o.data.type=='SUN' else None,pose=[list(v)for v in o.matrix_basis],watts=o.data.energy,
                 tint=list(o.data.color),size=[o.data.size,o.data.size_y] if o.data.type=='AREA' else None)
 assert len({task.split('.')[0] in inside for task in jobs})==1
+day_world=s.world
+dark_world=None
+nominal=[]
+def illuminate(style):
+    global dark_world
+    if 'Lighting study' not in s:
+        return
+    import backlight
+    backlight.set_look(style if style in backlight.looks else 'day')
+    night=style in ('dark','low','check')
+    bpy.data.collections['Review • Horizon and fill'].hide_render=night
+    s.objects['Studio • matte sweep'].hide_render=night
+    if night:
+        if dark_world is None:
+            dark_world=bpy.data.worlds.new('H01 night preview')
+            dark_world.color=(.0011,.0018,.0033)
+        s.world=dark_world
+    elif current in inside:
+        s.world=day_world
+    for lamp,(power,c) in zip(lamps,nominal):
+        if night:
+            lamp.data.energy=power*.131
+            lamp.data.color=(c[0]*.436,c[1]*.665,c[2])
+        else:
+            lamp.data.energy=power
+            lamp.data.color=c
+
 current=None
 for task in jobs:
-    assert re.fullmatch('[A-Za-z0-9]+[.](original|clay|clean|used)',task)
+    assert re.fullmatch('[A-Za-z0-9]+[.](original|clay|clean|used|off|lit|dark|low|check)',task)
     k,style=task.split('.')
     assert original==(style=='original')
     if current!=k:
@@ -186,9 +218,12 @@ for task in jobs:
         ratio=cabin(k) if k in inside else outside(k)
         r.resolution_x=int(width)
         r.resolution_y=round(int(width)/ratio)
+        nominal=[(o.data.energy,list(o.data.color)) for o in lamps]
         current=k
+    if k in inside:
+        illuminate(style)
     if not original:
-        switch(1. if style=='used' else 0.)
+        switch(0. if style in ('clean','clay') else 1.)
     bpy.context.view_layer.material_override=clay if style=='clay' else None
     bpy.context.view_layer.update()
     r.filepath=str(dest/(task+'.png'))

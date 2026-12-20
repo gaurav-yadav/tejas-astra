@@ -73,20 +73,26 @@ def build(alt=False):
     cut('In_KeypadButtons',800,selected)
     cut('In_KeyCollars',856,selected)
     cut('In_KeyMarks',120,[(0,24)])
+    tops={name:cap(name) for name in palette}
+    def packet():
+        for i,(kind,name) in enumerate(zip(shapes,hues)):
+            row,col=divmod(i,3)
+            place=local(key,-64+16*col,2.5-16*row)
+            def uv(x,y):
+                return ((col+.5+x/16)/3,1-(row+.5-y/16)/3)
+            yield kind,name,place,uv
+    press(packet(),tops,alt,'Crowned keys '+('B' if alt else 'A'),'Recesses and retainers')
+
+def press(packet,tops,alt,keyname,wellname):
     socket=plain('Light trap',(.0054,.0062,.0075),.66,spec=.251)
     gasket=plain('Captive elastomer',(.014,.016,.021),.563,spec=.318)
     lip=plain('Ferrule  /  black',(.031,.035,.042),.412,.19)
-    tops={name:cap(name) for name in palette}
-    keys=Part(group,'Crowned keys'+(' B' if alt else ' A'))
-    surround=Part(group,'Recesses and retainers')
+    keys=Part(group,keyname)
+    surround=Part(group,wellname)
     frost=[]
-    for i,(kind,name) in enumerate(zip(shapes,hues)):
-        row,col=divmod(i,3)
-        place=local(key,-64+16*col,2.5-16*row)
+    for kind,name,place,uv in packet:
         def plan(t):
             return path(kind,t,alt)
-        def uv(x,y):
-            return ((col+.5+x/16)/3,1-(row+.5-y/16)/3)
         # Bottom of the simulated well is proud of the original uncut fascia.
         surround.loft(place,[(plan(t),z,m)for t,z,m in [
             (.626,22.122,gasket),(.63,22.264,gasket),(.591,22.356,lip),(.522,22.403,lip),

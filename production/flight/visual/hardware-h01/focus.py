@@ -1,0 +1,29 @@
+"""Extend the selected nine-key study from its saved binary. Never run on r45."""
+from pathlib import Path
+import re,sys,bpy
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from hardware import master,sha,parent_sha,scene,scratch,ev,prefix
+import backlight
+
+before=Path(bpy.data.filepath)
+assert bpy.app.background and before.is_relative_to(scratch) and sha(master)==parent_sha
+assert scene['Hardware study']=='H01 / A / keypad, bezel, panel, nozzle'
+assert scene.objects.get(prefix+'Crowned keys A') and 'Lighting study' not in scene
+assert (scene.frame_current,scene.frame_end)==(1,673)
+tag,*parts=sys.argv[sys.argv.index('--')+1:]
+assert re.fullmatch('[a-z][0-9]{1,3}|final',tag)
+dest=ev if tag=='final' else scratch/tag
+dest.mkdir(parents=True,exist_ok=True)
+binary=dest/'Tejas-Mk1-hardware-h01.blend'
+assert not binary.exists()
+scene['Lighting study']='Full control head'
+scene['Hardware source']=sha(before)
+backlight.build()
+if 'dials' in parts:
+    import controls
+    controls.build()
+bpy.context.view_layer.update()
+assert not bpy.data.libraries and len(bpy.data.actions)==32
+assert all(i.packed_file for i in bpy.data.images if i.source=='FILE' and i.users)
+bpy.ops.wm.save_as_mainfile(filepath=str(binary),compress=True,relative_remap=False)
+print('Saved',sha(binary))
