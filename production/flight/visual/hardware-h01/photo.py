@@ -124,9 +124,10 @@ def cabin(k):
 outside_views={
     # Local targets derived from the visible service panel and rear rim.
     'body':((2.695,-.591,1.93),(.077,-1,.038),1.46,135,0,1.662),
+    'sill':((2.571,-.598,1.912),(.075,-1,-.182),1.039,103,0,1.384),
     'plate':((2.531,-.587,1.888),(.252,-1,.146),.945,87,0,1.356),
     'line':((2.546,-.596,1.902),(.898,-.758,-.027),.998,83,0,1.41),
-    'rivet':((2.548,-.591,2.088),(.29,-1,.242),.313,92,-5,1.345),
+    'rivet':((2.745,-.592,1.93),(.361,-1,.033),.314,92,-5,1.345),
     'nose':((2.842,-.558,2.123),(.168,-1,.112),3.91,97,0,1.89),
     'metal':((-5.962,-.227,2.065),(-.416,-1,.146),1.942,86,0,1.389),
     'lip':((-6.227,-.431,2.158),(-.653,-1,.445),.976,79,4,1.485),
@@ -151,15 +152,15 @@ def outside(k):
     low=k in ('line','lip')
     sun=bpy.data.lights.new('Field sun','SUN')
     sun.color=(1,.90,.786)
-    sun.angle=radians(3.38 if low else 7.25)
-    sun.energy=3.06 if low else 2.42
+    sun.angle=radians(3.38 if low else (7.25 if metal else 23))
+    sun.energy=3.06 if low else (2.42 if metal else 1.81)
     o=bpy.data.objects.new('Field sun',sun)
     s.collection.objects.link(o)
     o.parent=root
-    o.matrix_basis=aim(t+V((.92,lateral*.139,.333) if low else (.38,lateral*.72,1.264)),t)
+    o.matrix_basis=aim(t+V((.92,lateral*.139,.333) if low else ((.38,lateral*.72,1.264) if metal else (.251,lateral,.44))),t)
     lamps.append(o)
     a=1 if metal else -1
-    box(t,t+V((a*1.44,lateral*2.13,1.86)),3.29,1.22,43.6 if metal else 17.0,(.883,.94,1.),-8)
+    box(t,t+V((a*1.44,lateral*2.13,1.86)),3.29,1.22,43.6 if metal else 23.6,(.883,.94,1.),-8)
     box(t,t+V((-2.98*a,lateral*.92,-.146)),1.12,2.35,19.7 if metal else 9.8,(1.,.941,.831),2)
     box(t,t+V((.03,lateral*.86,-1.982)),4.53,1.53,13.73,(.835,.802,.76),3)
     return ratio
