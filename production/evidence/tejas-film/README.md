@@ -6,6 +6,8 @@
 
 Start among the illuminated controls, pull back to the runway and follow LA-5097 through takeoff, a bank and touchdown. Both versions use the first **15 seconds** for the cockpit. In the longer film, sunlight catches the canopy, a second aircraft comes into view and the two separate over the hills. The return begins 20 seconds later. All 1,680 original pictures remain in order.
 
+**[Watch Return · 92.5 seconds](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/codex/first-light-return/production/evidence/tejas-film/return/Tejas-Mk1-First-Light-Return-Web.mp4)** · [15-second excerpt and higher bitrate copy](return/README.md). A close shot identifies LA-5097 between the breakaway and gear extension. Both films above remain unchanged.
+
 ## Watch locally
 
 Open [the player](review.html) with the MP4s and JPEGs in this folder. Choose **Original** or **Extended**, click a thumbnail, or use the keys below. [Jump to the new sequence](review.html#formation). The two MP4s also play alone with embedded chapters. A [local ProRes master](../../flight/visual/tejas-film/README.md#local-editing-master) is available to rebuild from the original renders.

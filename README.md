@@ -28,6 +28,8 @@
 
 ## Review without Blender
 
+**[Watch First Light · Return · 92.5 seconds](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/codex/first-light-return/production/evidence/tejas-film/return/Tejas-Mk1-First-Light-Return-Web.mp4)** · [15-second excerpt, new camera and full quality assembly](production/evidence/tejas-film/return/README.md). The camera finds LA-5097’s tail before the gear comes down.
+
 [![Two Tejas Mk1 aircraft flying above a cloud layer](production/evidence/tejas-film/formation.jpg)](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4)
 
 [**Watch First Light · 90 seconds**](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4) · [Original · 70 seconds](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Local player](production/evidence/tejas-film/review.html) · [Shot times and downloads](production/evidence/tejas-film/README.md)
