@@ -1,0 +1,187 @@
+{
+ "source": "057732b1332ee449ed876c43fe467bc78dfdb736cdad28e8b19fb437e49bf278",
+ "script": "dc6e0d00eb6f42533dee9e306f2364faebf08812eb7bcf6d5bc6a5b775586b1f",
+ "parent": "12290193fd4d87ac0d2e5a987d5588b4eee5fad1b11250b9f4aadd46cc942146",
+ "frame": 1,
+ "attachments": {
+  "L": {
+   "parts": {
+    "ShoulderReturn": {
+     "triangles": 140,
+     "min_triangle_area": 6.859659015429848e-07,
+     "nonadjacent_self_crossings": 0
+    },
+    "ShoulderShade": {
+     "triangles": 140,
+     "min_triangle_area": 3.3344522960032134e-10,
+     "nonadjacent_self_crossings": 0
+    },
+    "ShoulderWeb": {
+     "triangles": 336,
+     "min_triangle_area": 0.00013094505345037617,
+     "nonadjacent_self_crossings": 0
+    },
+    "DividerHeel": {
+     "triangles": 156,
+     "min_triangle_area": 5.653114726155217e-05,
+     "nonadjacent_self_crossings": 0
+    },
+    "DividerMarks": {
+     "triangles": 240,
+     "min_triangle_area": 9.898924131902795e-06,
+     "nonadjacent_self_crossings": 0
+    }
+   },
+   "joins": {
+    "leading_web": 111,
+    "shade_web": 35,
+    "web_cheek": 79,
+    "web_lip": 25,
+    "heel_cheek": 80,
+    "heel_body": 82
+   },
+   "mouth_intersections": {
+    "ShoulderReturn": 0,
+    "ShoulderShade": 0,
+    "ShoulderWeb": 0,
+    "DividerHeel": 0,
+    "DividerMarks": 0
+   },
+   "spans": [
+    {
+     "hits": {
+      "web": 18,
+      "body": 16
+     },
+     "both_faces_margin": 0.004553556442260742,
+     "body_margin": 0.007216453552246094
+    },
+    {
+     "hits": {
+      "web": 20,
+      "body": 16
+     },
+     "both_faces_margin": 0.004525423049926758,
+     "body_margin": 0.0070081353187561035
+    },
+    {
+     "hits": {
+      "web": 22,
+      "body": 16
+     },
+     "both_faces_margin": 0.004525303840637207,
+     "body_margin": 0.0070378780364990234
+    },
+    {
+     "hits": {
+      "web": 20,
+      "body": 18
+     },
+     "both_faces_margin": 0.00460970401763916,
+     "body_margin": 0.007004141807556152
+    }
+   ]
+  },
+  "R": {
+   "parts": {
+    "ShoulderReturn": {
+     "triangles": 140,
+     "min_triangle_area": 6.859659015429848e-07,
+     "nonadjacent_self_crossings": 0
+    },
+    "ShoulderShade": {
+     "triangles": 140,
+     "min_triangle_area": 3.3344522960032134e-10,
+     "nonadjacent_self_crossings": 0
+    },
+    "ShoulderWeb": {
+     "triangles": 336,
+     "min_triangle_area": 0.000139913708525043,
+     "nonadjacent_self_crossings": 0
+    },
+    "DividerHeel": {
+     "triangles": 156,
+     "min_triangle_area": 5.653113482215123e-05,
+     "nonadjacent_self_crossings": 0
+    },
+    "DividerMarks": {
+     "triangles": 240,
+     "min_triangle_area": 9.898929320756026e-06,
+     "nonadjacent_self_crossings": 0
+    }
+   },
+   "joins": {
+    "leading_web": 109,
+    "shade_web": 35,
+    "web_cheek": 79,
+    "web_lip": 25,
+    "heel_cheek": 100,
+    "heel_body": 70
+   },
+   "mouth_intersections": {
+    "ShoulderReturn": 0,
+    "ShoulderShade": 0,
+    "ShoulderWeb": 0,
+    "DividerHeel": 0,
+    "DividerMarks": 0
+   },
+   "spans": [
+    {
+     "hits": {
+      "web": 18,
+      "body": 16
+     },
+     "both_faces_margin": 0.004553616046905518,
+     "body_margin": 0.006358981132507324
+    },
+    {
+     "hits": {
+      "web": 20,
+      "body": 16
+     },
+     "both_faces_margin": 0.004525423049926758,
+     "body_margin": 0.006982147693634033
+    },
+    {
+     "hits": {
+      "web": 22,
+      "body": 16
+     },
+     "both_faces_margin": 0.004525303840637207,
+     "body_margin": 0.006914734840393066
+    },
+    {
+     "hits": {
+      "web": 20,
+      "body": 18
+     },
+     "both_faces_margin": 0.00460970401763916,
+     "body_margin": 0.0069693922996521
+    }
+   ]
+  }
+ },
+ "mirror": {
+  "ShoulderReturn": {
+   "points": 9,
+   "max_nearest_delta": 0.0
+  },
+  "ShoulderShade": {
+   "points": 9,
+   "max_nearest_delta": 0.0
+  },
+  "ShoulderWeb": {
+   "points": 170,
+   "max_nearest_delta": 2.384185791015625e-07
+  },
+  "DividerHeel": {
+   "points": 80,
+   "max_nearest_delta": 0.0
+  },
+  "DividerMarks": {
+   "points": 128,
+   "max_nearest_delta": 1.1920928955078125e-07
+  }
+ },
+ "limit": "Root space, evaluated render-visible meshes. Intentional intersections secure the static artwork. Tests cover edited surfaces and their immediate joins. Numerical checks do not judge silhouette or the identity and number of details on another aircraft."
+}

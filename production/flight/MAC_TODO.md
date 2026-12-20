@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · Selected 37.** [Blender copy](../evidence/mac-visual-r37/Tejas-Mk1-visual-r37.blend) · [Front comparison](../evidence/mac-visual-r37/review.html#taxi/three/marks) · [Below](../evidence/mac-visual-r37/review.html#lowerL/change) · [Review](../evidence/mac-visual-r37/review.md). Eight trials narrowed the lower ends of the dividers. Four perspective comparisons still show a shallow upper band. Check another side and several camera elevations before testing that transition. No overall rescaling.
+
 **20 December 2026 IST · 36 · From the seat.** [Forward](../evidence/mac-eye-36/review.html#forward/day/1280/centre/marks) · [Dim menu](../evidence/mac-eye-36/review.html#panel/dim/1920/menu) · [Evidence](../evidence/mac-eye-36/review.md) · [Opening stills](../evidence/mac-flight-36/opening.md). Keep the eye provisional and separate clipping, grip coverage and legibility at the Windows check.
 
 **20 December 2026 IST · Selected 36.** [Blender copy](../evidence/mac-visual-r36/Tejas-Mk1-visual-r36.blend) · [Compare the empty seat](../evidence/mac-visual-r36/review.html#vacant/three/marks) · [Review](../evidence/mac-visual-r36/review.md). One removable striped loop. Keep the grip, webbing and earlier animations.

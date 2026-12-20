@@ -1,0 +1,229 @@
+{
+  "revision": "mac-visual-r37",
+  "file": "Tejas-Mk1-visual-r37.blend",
+  "sha256": "057732b1332ee449ed876c43fe467bc78dfdb736cdad28e8b19fb437e49bf278",
+  "direct_parent": "production/evidence/mac-visual-r36/Tejas-Mk1-visual-r36.blend",
+  "direct_parent_sha256": "12290193fd4d87ac0d2e5a987d5588b4eee5fad1b11250b9f4aadd46cc942146",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Shorten the lower turns of both intake dividers and recess the shadow behind each one. Add faint cross marks on separate meshes. Estimates from taxi footage and still photographs.",
+  "changes": {
+    "edits": {
+      "R": {
+        "edge": 9,
+        "web_triangles": 128,
+        "return_rows": 8,
+        "shadow": "M_TJ_ReturnGrey",
+        "accents": {
+          "added": "SM_TJ_DividerMarks_R",
+          "spans": [
+            [
+              [
+                1.9529999494552612,
+                -0.7461145520210266,
+                2.0230000019073486
+              ],
+              [
+                1.9529999494552612,
+                -0.6535465121269226,
+                2.0280001163482666
+              ]
+            ],
+            [
+              [
+                1.9670000076293945,
+                -0.7441991567611694,
+                1.902999997138977
+              ],
+              [
+                1.9670000076293945,
+                -0.6513499617576599,
+                1.906000018119812
+              ]
+            ],
+            [
+              [
+                1.968000054359436,
+                -0.7440658211708069,
+                1.7350000143051147
+              ],
+              [
+                1.968000054359436,
+                -0.6099368333816528,
+                1.7419999837875366
+              ]
+            ],
+            [
+              [
+                1.9520000219345093,
+                -0.741158127784729,
+                1.5829999446868896
+              ],
+              [
+                1.9520000219345093,
+                -0.5292012095451355,
+                1.6119999885559082
+              ]
+            ]
+          ],
+          "vertices": 128,
+          "faces": 104
+        }
+      },
+      "L": {
+        "edge": 9,
+        "web_triangles": 128,
+        "return_rows": 8,
+        "shadow": "M_TJ_ReturnGrey",
+        "accents": {
+          "added": "SM_TJ_DividerMarks_L",
+          "spans": [
+            [
+              [
+                1.9529999494552612,
+                0.7461143732070923,
+                2.0230000019073486
+              ],
+              [
+                1.9529999494552612,
+                0.6535465121269226,
+                2.0280001163482666
+              ]
+            ],
+            [
+              [
+                1.9670000076293945,
+                0.7441990971565247,
+                1.902999997138977
+              ],
+              [
+                1.9670000076293945,
+                0.6513499617576599,
+                1.906000018119812
+              ]
+            ],
+            [
+              [
+                1.968000054359436,
+                0.7440658211708069,
+                1.7350000143051147
+              ],
+              [
+                1.968000054359436,
+                0.6099368333816528,
+                1.7419999837875366
+              ]
+            ],
+            [
+              [
+                1.9520000219345093,
+                0.741158127784729,
+                1.5829999446868896
+              ],
+              [
+                1.9520000219345093,
+                0.5292012095451355,
+                1.6119999885559082
+              ]
+            ]
+          ],
+          "vertices": 128,
+          "faces": 104
+        }
+      }
+    },
+    "limit": "Apparent contours only. Exact taper, shadow, construction and aircraft differences remain uncertain."
+  },
+  "delta": {
+    "objects": {
+      "changed": [],
+      "new": [
+        "SM_TJ_DividerMarks_L",
+        "SM_TJ_DividerMarks_R"
+      ],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [
+        "SM_TJ_DividerHeel_L",
+        "SM_TJ_DividerHeel_R",
+        "SM_TJ_ShoulderWeb_L",
+        "SM_TJ_ShoulderWeb_R"
+      ],
+      "new": [
+        "SM_TJ_DividerMarks_L",
+        "SM_TJ_DividerMarks_R"
+      ],
+      "removed": []
+    },
+    "curves": {
+      "changed": [
+        "SM_TJ_ShoulderReturn_L",
+        "SM_TJ_ShoulderReturn_R",
+        "SM_TJ_ShoulderShade_L",
+        "SM_TJ_ShoulderShade_R"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [
+        "SM_TJ_ShoulderWeb_L / UV_Base",
+        "SM_TJ_ShoulderWeb_R / UV_Base"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "slots": {
+      "changed": [
+        "SM_TJ_DividerHeel_L",
+        "SM_TJ_DividerHeel_R"
+      ],
+      "new": [
+        "SM_TJ_DividerMarks_L",
+        "SM_TJ_DividerMarks_R"
+      ],
+      "removed": []
+    },
+    "actions": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/next.py": "124f903c338a902c511a6dce2dcc524f54c35852423f5a260a1cb36a10d7c4db",
+    "production/flight/visual/r37/pass_art.py": "bdd4835b6accfa58cabe79e8a41a958342778118520bdff1dbe34f0c90d80914"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d7f2d33980e7cd3260cfac15e58eefe22cdf7e2d1482d085f65b51badc12f7be",
+    "shapes": "7c44e311b124482c2a3705e804f3807f9068e28a252caea9598c29c0ad98843b",
+    "curves": "e1900931c45d541833b81b5d80929dd1e00292a4fe88702da0783738ae5a2a83",
+    "uvs": "107da0f77556346b12bd25d4779687e36ed2ab1efa69b7282d43bc9198b8b7ce",
+    "slots": "0e26069be8c0f4cd55af8fdacd7c85c21eb2c67e2b970ead7a2eeadc4d0a0a99",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "b76f16450e3a9bbc610bf20fae2ee5ffe476c1e124a828651c72b85315573ec6"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "462db2856f5b9612d21d0f63ac83165bb36e798fc89d793bfe873e9f110eb250",
+    "shapes": "0af0f07eba8cd49ff82102e09ea2bc01b2c976ad9dee9d5b76a9b7c9e75203dd",
+    "curves": "ba4a01a2c43e16bd981989f053804d22fda1211c5c717d5a4b88b01e8d652d8b",
+    "uvs": "f38abb33c90cc6f118bfaabae3d88923309b19f80df6759f2cf5eee2dc7fda82",
+    "slots": "c981ba301c02aea7e1ee8402d8819932bdd11b2686103ef85623fb77b6875686",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "b76f16450e3a9bbc610bf20fae2ee5ffe476c1e124a828651c72b85315573ec6"
+  },
+  "new_data_maps": {}
+}
