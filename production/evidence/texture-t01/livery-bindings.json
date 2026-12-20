@@ -1,0 +1,149 @@
+{
+ "scope": "Blender material node names and types, socket values and connections, packed texture digests, nested groups and selected node parameters. These records do not test simulator bindings or pixel equality.",
+ "sources": {
+  "full": {
+   "aircraft_sha256": "bf4fc7407c17f53294c3ddc9d5c0f181270532786e7b7d917fc8fb2e88aed814",
+   "graph_summary_sha256": "131eb7b8096e0a87bde1c858ab061d7d0bea93f6d97854897850274cac410619"
+  },
+  "slate": {
+   "aircraft_sha256": "25a5bd4d966d0f706043570947cfdf9629a251069eaed055f238ded5d37ff854",
+   "graph_summary_sha256": "d75a12e9b59b7adfcc63182b2e4800c8353b9fc9a4717d1c1fbfc98d7f43483e"
+  },
+  "return": {
+   "aircraft_sha256": "42e94ac8413ce465518e881068e177166343420ba00e86966401be2b458e6f1d",
+   "graph_summary_sha256": "131eb7b8096e0a87bde1c858ab061d7d0bea93f6d97854897850274cac410619"
+  },
+  "service": {
+   "aircraft_sha256": "8afabfd21a13e502cddbbfd954155b36805ff66d1a5b22856c0a87157b8c1bb4",
+   "graph_summary_sha256": "591125d335ae63b563cbd789caa2e4ca0b5399c314913db2631c57a0405659fe"
+  },
+  "wear_then_paint": {
+   "aircraft_sha256": "15e6f82a90cfb7c55878dcf513bf1f2d4a02da9e00d4bc7d20f3c282fe6c378e",
+   "graph_summary_sha256": "4676ec3a38650ffd5c54c231800fe7a0fe10dc1001baa88b291c1730297dfdd2"
+  },
+  "paint_then_wear": {
+   "aircraft_sha256": "0819d19db7d9885dd59bda1cf5a778c3667cdca1374fac8f67d642de69b8bee2",
+   "graph_summary_sha256": "4676ec3a38650ffd5c54c231800fe7a0fe10dc1001baa88b291c1730297dfdd2"
+  }
+ },
+ "inspected_materials": 262,
+ "swatches": {
+  "M_TJ_Airframe": [
+   "body"
+  ],
+  "M_TJ_Delta": [
+   "body"
+  ],
+  "M_TJ_DoorDigits": [
+   "door"
+  ],
+  "M_TJ_DoorPaint": [
+   "door"
+  ],
+  "M_TJ_EdgePanels": [
+   "edge"
+  ],
+  "M_TJ_FinPaint": [
+   "body"
+  ],
+  "M_TJ_IntakeLip": [
+   "lip"
+  ],
+  "M_TJ_PaleNose": [
+   "nose"
+  ],
+  "M_TJ_Rudder": [
+   "rudder"
+  ],
+  "M_TJ_Satin": [
+   "lip"
+  ],
+  "M_TJ_Shoulders": [
+   "shoulder"
+  ],
+  "M_TJ_TankGrey": [
+   "tank"
+  ],
+  "M_TJ_V01_CuffEnamel": [
+   "cuff"
+  ],
+  "M_TJ_V03_FramePaint": [
+   "frame"
+  ],
+  "M_TJ_V06_SillPaint": [
+   "frame"
+  ],
+  "M_TJ_V32_MovingBow": [
+   "frame"
+  ],
+  "M_TJ_V32_Screen": [
+   "frame"
+  ]
+ },
+ "comparison": [
+  {
+   "start": "full",
+   "end": "slate",
+   "changed": [
+    "M_TJ_Airframe",
+    "M_TJ_Delta",
+    "M_TJ_DoorDigits",
+    "M_TJ_DoorPaint",
+    "M_TJ_EdgePanels",
+    "M_TJ_FinPaint",
+    "M_TJ_IntakeLip",
+    "M_TJ_PaleNose",
+    "M_TJ_Rudder",
+    "M_TJ_Satin",
+    "M_TJ_Shoulders",
+    "M_TJ_TankGrey",
+    "M_TJ_V01_CuffEnamel",
+    "M_TJ_V03_FramePaint",
+    "M_TJ_V06_SillPaint",
+    "M_TJ_V32_MovingBow",
+    "M_TJ_V32_Screen"
+   ]
+  },
+  {
+   "start": "full",
+   "end": "return",
+   "changed": []
+  },
+  {
+   "start": "full",
+   "end": "service",
+   "changed": [
+    "M_TJ_Delta",
+    "M_TJ_EdgePanels"
+   ]
+  },
+  {
+   "start": "service",
+   "end": "wear_then_paint",
+   "changed": [
+    "M_TJ_Airframe",
+    "M_TJ_Delta",
+    "M_TJ_DoorDigits",
+    "M_TJ_DoorPaint",
+    "M_TJ_EdgePanels",
+    "M_TJ_FinPaint",
+    "M_TJ_IntakeLip",
+    "M_TJ_PaleNose",
+    "M_TJ_Rudder",
+    "M_TJ_Satin",
+    "M_TJ_Shoulders",
+    "M_TJ_TankGrey",
+    "M_TJ_V01_CuffEnamel",
+    "M_TJ_V03_FramePaint",
+    "M_TJ_V06_SillPaint",
+    "M_TJ_V32_MovingBow",
+    "M_TJ_V32_Screen"
+   ]
+  },
+  {
+   "start": "wear_then_paint",
+   "end": "paint_then_wear",
+   "changed": []
+  }
+ ]
+}

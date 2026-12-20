@@ -71,6 +71,7 @@ views = {
     'wingL': (337,False,(.23,.5,1),90,-4,((-2.26,2.03,2.14),6.43)),
     'wing': (337,False,(.23,-.5,1),90,4,((-2.26,-2.03,2.14),6.43)),
     'rake': (337,False,(.23,-.5,1),90,4,((-2.26,-2.03,2.14),6.43)),
+    'rakeL': (337,False,(.23,.5,1),90,-4,((-2.26,2.03,2.14),6.43)),
     'nose': (1,False,(.35,-1,.15),94,0,((2.811,-.57,2.137),5.59)),
     'metal': (337,False,(-.45,1,.37),85,0,((-5.707,.357,2.147),2.36)),
     'tanks': (1,True,(.49,1,-.045),85,0,((.076,1.779,1.347),6.97)),
@@ -79,7 +80,7 @@ eye = json.loads((ev/'mac-visual-r45/captures.json').read_text())['images']
 
 def family(k):
     if k in ('bank','runR','runL','aft'): return 'match'
-    if k in ('blade','belly','edge','wing','wingL','rake','metal'): return 'air'
+    if k in ('blade','belly','edge','wing','wingL','rake','rakeL','metal'): return 'air'
     if k in views: return 'studio'
     return 'inside'
 mode = family(keys[0])
@@ -167,13 +168,14 @@ def exterior(k):
         sun.data.energy = 1.31
         sun.data.angle = math.radians(9)
         levels = 765,1010,(926 if k=='belly' else 375),455,112,260,63
-        if k in ('wing','wingL','rake','metal'):
+        if k in ('wing','wingL','rake','rakeL','metal'):
             # Same wing camera, grey environment, a broad overhead source or a low raking one.
             grad[0].color,grad[1].color = (.56,.59,.62,1),(.255,.284,.32,1)
             sky.default_value = .65
-            sun.data.angle = math.radians(8 if k!='rake' else 3)
-            sun.data.energy = 1.94 if k!='rake' else 3.25
-            sun.rotation_euler = Vector((-.044,-1,-.17) if k=='rake' else (-.5,.35,-1.8)).to_track_quat('-Z','Y').to_euler()
+            low=k in ('rake','rakeL')
+            sun.data.angle = math.radians(3 if low else 8)
+            sun.data.energy = 3.25 if low else 1.94
+            sun.rotation_euler = Vector((-.044,-flip,-.17) if low else (-.5,.35,-1.8)).to_track_quat('-Z','Y').to_euler()
             levels = 163,150,69,49,29,60,7
     for name,power in zip(['Key','Edge','Fill','Review • long white card','Review • low fill','Review • rim','Studio • low card L','Studio • low card R'],[*levels,levels[-1]]):
         s.objects[name].data.energy=power
