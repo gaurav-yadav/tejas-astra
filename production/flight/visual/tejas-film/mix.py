@@ -23,7 +23,7 @@ def follow(values,decay):
 
 def gain_curve(reduction,block):
     g=db(-reduction)
-    return np.interp(np.arange(TOTAL)/block-.5,np.arange(len(g)),g).astype('f')[:,None]
+    return np.interp(np.arange(len(g)*block)/block-.5,np.arange(len(g)),g).astype('f')[:,None]
 
 def glue(a):
     # Broad, slow control. The short mechanical transients still cut through.

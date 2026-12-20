@@ -79,3 +79,32 @@ The four maps come from Poly Haven under [CC0](https://polyhaven.com/en/license)
 ```
 
 Watch the full movie at normal speed, then step through the key lighting cues, the end of the cockpit shot, the gear doors, both mains at touchdown, both airbrakes and the fade. Technical checks alone cannot judge continuity.
+
+## Extended cut
+
+The extended timeline contains the 18 original shots in the same order. Three new air-to-air shots add eight musical bars before the gear comes down. [The edit](cut.py) maps every frame of the longer version to the corresponding full-size print. [The encoder](encode.py) reads those PNGs directly and makes a separate MP4.
+
+| Time in the 90-second edit | Shot | What changes |
+| --- | --- | --- |
+| 00:47.50–00:52.50 | Glint | The camera tracks the shoulder of LA-5097 as sunlight moves across the canopy. |
+| 00:52.50–01:00 | In company | Pull back to see a second aircraft. The view rises to reveal the river below the cloud layer. |
+| 01:00–01:07.50 | Break | Look forward from behind the two aircraft as the farther one banks away. |
+| 01:07.50–01:30 | Return | The original extension, landing, rollout and title move 20 seconds later. |
+
+[Formation photography](formation.py) runs on CPU in an offline Blender process. The second aircraft shares H01 geometry and uses the [project's LA-5086 fin and cover numerals](../../../art/Tejas-Mk1/Liveries/Slate-5086/) over the [common markings](../../../art/Tejas-Mk1/Textures/IAF/). It keeps the original grey paint. Both registrations are fictional. The render copy preserves the parent transforms and redirects the second set of brake constraints and the cockpit cut to its own objects. No second aircraft is stored in the master.
+
+The two paths, camera and sky are composed for individual shots. The extended shots use the same sunset HDRI seen on the apron, with a graduated horizon above the 3D valley. The shot changes compress time and adjust the light. These images do not establish exact formation distances, flight behaviour or a real route.
+
+[The added music](interlude.py) uses the same instruments as the short film. A quieter piano phrase passes to the two sides of the orchestra, with a second jet layer moving across the stereo field as the camera moves behind the aircraft. The new mix blends into the original PCM track just before both musical downbeats. The touchdown, brake sounds and last chord stay locked to their original pictures.
+
+After producing the original frames and mix, run these additional commands from the project root. The optional shot selectors are `glint`, `company` and `break`. A draft like `formationdraft 768 4 all@3 --proof --cycles-device CPU` samples three frames per shot. Keep drafts separate from the full-resolution negative.
+
+```sh
+"$B" -b --factory-startup --disable-autoexec --offline-mode "$PWD/Tejas-Mk1.blend" \
+  --threads 9 --python-exit-code 2 -P "$K/formation.py" -- formationhd 1920 16 all --cycles-device CPU
+"$P" -B "$K/finish.py" --formation all
+"$P" -B "$K/interlude.py"
+"$P" -B "$K/encode.py" --extended
+```
+
+The long edit writes `Tejas-Mk1-First-Light-Extended.mp4` alongside the original inside `.research/tejas-film/`. It uses temporary hard links to sequence the prints on the same filesystem. Use `--extended --verify path/to/movie.mp4` to verify a long print.

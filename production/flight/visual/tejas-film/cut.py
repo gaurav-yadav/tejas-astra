@@ -58,3 +58,27 @@ def ramp(a,b,u):
 
 def ease(u,portion=.56):
     return mix(u,ramp(0,1,u),portion)
+
+# Additional air-to-air photography has its own negative numbers. Keep the
+# 1,680 original renders independent so the short and long cuts share them.
+FORMATION=[
+    Shot('glint',   0,120,405,442),
+    Shot('company',120,300,398,444),
+    Shot('break',  300,480,426,467),
+]
+AT=next(s.start for s in SHOTS if s.name=='extend')
+EXTRA=FORMATION[-1].stop
+def shift(s,frames):
+    return s._replace(start=s.start+frames,stop=s.stop+frames)
+
+EXTENDED=([s for s in SHOTS if s.stop<=AT]+[shift(s,AT) for s in FORMATION]+
+          [shift(s,EXTRA) for s in SHOTS if s.start>=AT])
+assert AT==1140 and EXTRA==FPS*20 and EXTENDED[-1].stop==90*FPS
+assert all(a.stop==b.start for a,b in zip(EXTENDED,EXTENDED[1:]))
+
+def source_frame(i):
+    """Print directory and local frame corresponding to one long-cut frame."""
+    if not 0<=i<N+EXTRA:raise IndexError(i)
+    if i<AT:return 'graded',i
+    if i<AT+EXTRA:return 'formationpositive',i-AT
+    return 'graded',i-EXTRA

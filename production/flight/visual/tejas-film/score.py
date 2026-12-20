@@ -59,9 +59,8 @@ def record(part,file):
     raw=decode('score/'+file)
     return colour(raw,lo,hi)
 
-def orchestra():
-    rng=np.random.default_rng(84822)
-    orchestra,ostinato,low,shots=bus(),bus(),bus(),bus()
+def voices(rng,orchestra,low,shots):
+    """Bind the players to either the original cue or the formation interlude."""
     def play(part,at,pitch,seconds,level,attack=.015,release=.39,pan=None,spread=0.,
              dest=orchestra,lean=0.,detune=0.):
         tune,_,_,p=PARTS[part]
@@ -126,6 +125,13 @@ def orchestra():
             bright=noise(rng,len(t),970.,10660.,-.42)
             mid=noise(rng,len(t),129.,1018.,-.58)
             put(shots,end-seconds,.83*amp*(bright*.42+mid),level,pan)
+    return play,foundation,strike,sweep
+
+
+def orchestra():
+    rng=np.random.default_rng(84822)
+    orchestra,ostinato,low,shots=bus(),bus(),bus(),bus()
+    play,foundation,strike,sweep=voices(rng,orchestra,low,shots)
     for i,(symbol,lift) in enumerate(zip(BARS,SWELL)):
         bass,fifth,inner,middle,tenor,sop=notes=CHORDS[symbol].split()
         at=i*BAR

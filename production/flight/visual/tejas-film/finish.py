@@ -10,11 +10,12 @@ import os
 import subprocess
 import numpy as np
 from PIL import Image,ImageDraw,ImageFilter
-from cut import SHOTS,WIDTH,HEIGHT,N,FPS,INSIDE,UP,AIRCRAFT,ramp
+from cut import SHOTS,WIDTH,HEIGHT,N,FPS,INSIDE,UP,AIRCRAFT,ramp,FORMATION
 
 ROOT=Path(os.environ.get('TEJAS_FILM_ROOT',Path.cwd())).resolve()
 BASE=ROOT/'.research/tejas-film'
 BY_FRAME=[s for s in SHOTS for _ in range(s.count)]
+BY_INSERT=[s for s in FORMATION for _ in range(s.count)]
 
 # Letter outlines in a 72 unit cap height. The slight rake follows the fin.
 MARK=[
@@ -98,7 +99,7 @@ def glow(im,shot):
     h,w=im.shape[:2]
     scale=w/1920
     inner=shot in INSIDE
-    lit=shot in ('pair','rotate','jetpipe','settle','home','short','coast')
+    lit=shot in ('pair','rotate','jetpipe','settle','home','short','coast','glint','company','break')
     small=(round(w/3),round(h/3))
     src=Image.fromarray((im*255.).clip(0.,255.).astype('uint8')).resize(small,Image.Resampling.BOX)
     s=np.asarray(src,dtype=np.float32)/255.
@@ -116,12 +117,12 @@ def glow(im,shot):
     img=Image.fromarray(fringe.clip(0,255).astype('uint8')).resize((w,h),Image.Resampling.BILINEAR)
     return np.asarray(img,dtype=np.float32)/255.
 
-def grade(im,idx,credits=True):
+def grade(im,idx,credits=True,insert=False):
     """Input is float RGB with display values in 0..1."""
     h,w=im.shape[:2]
-    shot=BY_FRAME[idx].name
+    shot=(BY_INSERT if insert else BY_FRAME)[idx].name
     inside=shot in INSIDE
-    sky=shot in UP
+    sky=shot in UP or insert
     bloom=glow(im,shot)
     r,g,b=im.transpose(2,0,1)
     lum=.2126*r+.7152*g+.0722*b
@@ -130,6 +131,11 @@ def grade(im,idx,credits=True):
     curve=(a*(lum-.44)*(.21 if inside else .404)+(.011 if inside else .007)*(1.-lum))
     if inside:
         curve+=.088*a
+    if insert:
+        # Hold the chrome highlight on the glass against a warm, low sun.
+        # Give the two more distant jets some separation from the haze.
+        contrast=.237 if shot=='glint' else .353
+        curve+=a*(contrast*(lum-.593)-.024)
     chroma=.02 if inside else .106 if sky else .081
     shadow=.96 if inside else 1.08
     warm=.49 if inside else .85 if sky else 1.13
@@ -144,25 +150,27 @@ def grade(im,idx,credits=True):
     # Very fine monochrome dither on the 16-to-8 bit conversion.
     grain=np.random.default_rng(idx+619).standard_normal((h,w),dtype=np.float32)
     im+=(grain*(.00193+lum*(1-lum)*.0031))[:,:,None]
-    fade=ramp(0,13,idx)*ramp(N-1,N-26,idx)
+    fade=1. if insert else ramp(0,13,idx)*ramp(N-1,N-26,idx)
     return Image.fromarray((im*(255.*fade)+.5).clip(0.,255.).astype('uint8'))
 
-def develop(folder,destination,idx,draft=False,untitled=False):
+def develop(folder,destination,idx,draft=False,untitled=False,insert=False):
     src=folder/f'{idx:04d}.png'
-    shot=BY_FRAME[idx]
+    shot=(BY_INSERT if insert else BY_FRAME)[idx]
     info=json.loads(src.with_suffix('.json').read_text())
+    if insert:
+        assert info['device']=='CPU' and abs(info['frame']-shot.pose(idx))<.00001
     assert info['index']==idx and info['shot']==shot.name and info['source']==AIRCRAFT
     assert sha256(src.read_bytes()).hexdigest()==info['sha256']
     if draft:
         im=np.array(Image.open(src).convert('RGB'),np.float32)/255.
     else:
-        assert info['motion_blur'] and (info['width'],info['height'])==(WIDTH,HEIGHT)
+        assert info['blur' if insert else 'motion_blur'] and (info['width'],info['height'])==(WIDTH,HEIGHT)
         with src.open('rb') as file:
             assert file.read(25)[24]==16
         px=subprocess.check_output(['ffmpeg','-v','error','-nostdin','-threads','1','-i',str(src),
                                    '-threads','1','-f','rawvideo','-pix_fmt','rgb48le','-'])
         im=np.frombuffer(px,dtype='<u2').reshape(HEIGHT,WIDTH,3).astype('f')/65535.
-    out=grade(im,idx,not untitled)
+    out=grade(im,idx,not untitled,insert)
     tmp=destination/f'{idx:04d}.part.png'
     out.save(tmp,compress_level=2)
     tmp.replace(destination/src.name)
@@ -170,34 +178,39 @@ def develop(folder,destination,idx,draft=False,untitled=False):
 def run():
     parser=ArgumentParser()
     parser.add_argument('frames',nargs='*',help='Inclusive frame range, number, shot name or all')
-    parser.add_argument('--src',default='negative')
-    parser.add_argument('--out',default='graded')
+    parser.add_argument('--src')
+    parser.add_argument('--out')
+    parser.add_argument('--formation',action='store_true',help='Print the new air-to-air shots only')
     parser.add_argument('--draft',action='store_true')
     parser.add_argument('--untitled',action='store_true')
     parser.add_argument('--again',action='store_true')
     a=parser.parse_args()
-    src=BASE/a.src
-    dst=BASE/a.out
+    src=BASE/(a.src or ('formationhd' if a.formation else 'negative'))
+    dst=BASE/(a.out or ('formationpositive' if a.formation else 'graded'))
+    sequence=FORMATION if a.formation else SHOTS
+    limit=sequence[-1].stop
     assert BASE.resolve()==src.resolve().parent==dst.resolve().parent and src.resolve()!=dst.resolve()
-    assert dst.name!='negative' and not (dst.name=='graded' and (a.draft or a.untitled))
+    assert dst.name not in ('negative','formationhd')
+    if dst.name in ('graded','formationpositive'):
+        assert a.formation==(dst.name=='formationpositive') and not (a.draft or a.untitled)
     dst.mkdir(exist_ok=True)
     numbers=set()
     for arg in a.frames or ['all']:
         if arg=='all':
-            numbers.update(range(N))
+            numbers.update(range(limit))
         elif arg[0].isdigit():
             first,_,last=arg.partition('-')
             numbers.update(range(int(first),int(last or first)+1))
         else:
-            shot=next(s for s in SHOTS if s.name==arg)
+            shot=next(s for s in sequence if s.name==arg)
             numbers.update(range(shot.start,shot.stop))
-    assert numbers and min(numbers)>=0 and max(numbers)<N
+    assert numbers and min(numbers)>=0 and max(numbers)<limit
     for idx in sorted(numbers):
         if not a.again and (dst/f'{idx:04d}.png').is_file():
             continue
         if a.draft and not (src/f'{idx:04d}.json').is_file():
             continue
-        develop(src,dst,idx,a.draft,a.untitled)
+        develop(src,dst,idx,a.draft,a.untitled,a.formation)
         print('Print',idx,flush=True)
 
 if __name__=='__main__':
