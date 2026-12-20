@@ -1,8 +1,8 @@
 # First Light · camera and animation notes
 
-[Film](../../../evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Playback notes](../../../evidence/tejas-film/README.md) · [Shot and file record](../../../evidence/tejas-film/print.json)
+[Extended](../../../evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4) · [Original](../../../evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Playback notes](../../../evidence/tejas-film/README.md) · [Shot and file record](../../../evidence/tejas-film/print.json)
 
-This 70-second film follows the fictional **LA-5097** from the illuminated keypad to the runway, into a bank over the hills and home again. The first 360 of 1,680 frames stay inside the cockpit. The [cut list](cut.py) is in zero-based film frames at 24 fps. The two pose columns there refer to the original 1–673 timeline of the [packed H01 aircraft](../../../../Tejas-Mk1.blend).
+The original 70-second film follows the fictional **LA-5097** from the illuminated keypad to the runway, into a bank over the hills and home again. The first 360 of 1,680 frames stay inside the cockpit. The [cut list](cut.py) is in zero-based film frames at 24 fps. The two pose columns there refer to the original 1–673 timeline of the [packed H01 aircraft](../../../../Tejas-Mk1.blend).
 
 | Movie time | Camera and movement |
 | --- | --- |
@@ -82,6 +82,8 @@ Watch the full movie at normal speed, then step through the key lighting cues, t
 
 ## Extended cut
 
+[Watch the extended edit](../../../evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4) · [Production settings and timings](../../../evidence/tejas-film/extended.json)
+
 The extended timeline contains the 18 original shots in the same order. Three new air-to-air shots add eight musical bars before the gear comes down. [The edit](cut.py) maps every frame of the longer version to the corresponding full-size print. [The encoder](encode.py) reads those PNGs directly and makes a separate MP4.
 
 | Time in the 90-second edit | Shot | What changes |
@@ -101,10 +103,20 @@ After producing the original frames and mix, run these additional commands from 
 
 ```sh
 "$B" -b --factory-startup --disable-autoexec --offline-mode "$PWD/Tejas-Mk1.blend" \
-  --threads 9 --python-exit-code 2 -P "$K/formation.py" -- formationhd 1920 16 all --cycles-device CPU
+  --threads 9 --python-exit-code 2 -P "$K/formation.py" -- formationhd 1920 16 glint --cycles-device CPU
+"$B" -b --factory-startup --disable-autoexec --offline-mode "$PWD/Tejas-Mk1.blend" \
+  --threads 9 --python-exit-code 2 -P "$K/formation.py" -- formationhd 1920 16 company --cycles-device CPU
+"$B" -b --factory-startup --disable-autoexec --offline-mode "$PWD/Tejas-Mk1.blend" \
+  --threads 9 --python-exit-code 2 -P "$K/formation.py" -- formationhd 1920 18 break --cycles-device CPU
 "$P" -B "$K/finish.py" --formation all
 "$P" -B "$K/interlude.py"
 "$P" -B "$K/encode.py" --extended
 ```
 
 The long edit writes `Tejas-Mk1-First-Light-Extended.mp4` alongside the original inside `.research/tejas-film/`. It uses temporary hard links to sequence the prints on the same filesystem. Use `--extended --verify path/to/movie.mp4` to verify a long print.
+
+## Local editing master
+
+For a Mac editing copy of the long cut, run `"$P" -B "$K/master.py"` after making the extended mix. [The master encoder](master.py) checks the 16-bit Blender renders, applies the same colour grade and titles in floating point and sends 16-bit RGB to the software ProRes encoder. It takes the sound from the 48 kHz stereo mix. This step skips the web print’s 8-bit conversion and AAC compression.
+
+The output is `.research/tejas-film/Tejas-Mk1-First-Light-Extended-ProRes.mov`, with 10-bit ProRes 422 HQ picture, 24-bit PCM and ten chapters. The encoder decodes the result and checks the picture count, chapter times and PCM samples before replacing the local file. The large MOV and the source frames remain local. Both MP4 editions travel with the project.

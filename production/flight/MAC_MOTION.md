@@ -8,9 +8,11 @@
 
 ## First Light · H01
 
-[Film](../evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Local chapter player](../evidence/tejas-film/review.html) · [Shot list and checked file](../evidence/tejas-film/README.md) · [Camera and sound sources](visual/tejas-film/README.md)
+[Extended · 90 seconds](../evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4) · [Original · 70 seconds](../evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Local chapter player](../evidence/tejas-film/review.html) · [Shot list and checked file](../evidence/tejas-film/README.md) · [Camera and sound sources](visual/tejas-film/README.md)
 
-The 70-second film uses separate camera paths and retimes the original actions. It holds the first 360 frames inside the cockpit and stages the exterior for the next 1,320. The display test, upper airbrakes and final canopy reveal have independent cues. Use the original 1–673 timeline for the motion studies below.
+The original 70-second film uses separate camera paths and retimes the original actions. It holds the first 360 frames inside the cockpit and stages the exterior for the next 1,320. The display test, upper airbrakes and final canopy reveal have independent cues. Use the original 1–673 timeline for the motion studies below.
+
+The [formation sequence](../evidence/tejas-film/review.html#formation) starts at 00:47.50 in the extended edit. The return sequence shifts 20 seconds later. Both edits share the original cockpit opening, with the second aircraft appearing only in the longer film.
 
 ## Moving reviews by source aircraft
 

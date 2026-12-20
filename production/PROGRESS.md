@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft · H01](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**21 December 2026 · [First Light, extended](evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4).** Three CPU-rendered shots add 20 seconds of air-to-air footage to the original film. The [two cuts](evidence/tejas-film/README.md) share the same 15-second cockpit opening. The second aircraft is local to the film. [Picture and sound review](QA_REPORT.md#first-light-extended).
+
 **20 December 2026 · [First Light](evidence/tejas-film/Tejas-Mk1-First-Light.mp4).** The [chaptered film](evidence/tejas-film/README.md) presents the selected H01 in 18 shots. Camera, terrain, motion retiming and the [score](flight/visual/tejas-film/README.md#sound) are specific to the film. The root file and existing review gates are unchanged. [Picture and sound checks](QA_REPORT.md#first-light).
 
 **20 December 2026 · H01 selected for main.** [The working aircraft](../Tejas-Mk1.blend) is the approved [H01 chart revision](https://github.com/gaurav-yadav/tejas-astra/blob/ab28925ea51f6b15cdb1405a0b88cf677cc99fc9/production/evidence/hardware-h01/Tejas-Mk1-hardware-h01.blend). It retains r45 motion and adds the rebuilt control head, lower controls, display surrounds, separate lighting channels, starboard panel and rear metal. [Reopen check](evidence/hardware-h01/reopen.json) · [Lighting comparison](evidence/hardware-h01/review.html#panel/light-test/levels/caps) · [Review and uncertainties](evidence/hardware-h01/QA.md) · [Consolidation](QA_REPORT.md#h01-consolidation).

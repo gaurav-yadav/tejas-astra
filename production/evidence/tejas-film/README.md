@@ -1,31 +1,39 @@
 # First Light · Tejas Mk1
 
-[Watch the MP4](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Local player](review.html) · [Movie file](Tejas-Mk1-First-Light.mp4) · [Cameras, credits and rebuild notes](../../flight/visual/tejas-film/README.md) · [File checks](print.json)
+[**Extended film · 90 seconds**](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4) · [Original film · 70 seconds](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Offline player](review.html) · [Cameras, score and credits](../../flight/visual/tejas-film/README.md)
 
-[![LA-5097 at sunrise, with the canopy beginning to open](poster.jpg)](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light.mp4)
+[![LA-5097 and LA-5086 in formation at first light](formation.jpg)](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4)
 
-The fictional **LA-5097** wakes up on the apron. The camera pulls back from the illuminated keys, follows the takeoff and catches the aircraft again at touchdown. This film was rendered from the selected [H01 aircraft](../../../Tejas-Mk1.blend). Its first **15 seconds** stay inside the cockpit and the next **55 seconds** cover the exterior.
+Start among the illuminated controls, pull back to the runway and follow LA-5097 through takeoff, a bank and touchdown. Both versions use the first **15 seconds** for the cockpit. In the longer film, sunlight catches the canopy, a second aircraft comes into view and the two separate over the hills. The return begins 20 seconds later. All 1,680 original pictures remain in order.
 
-On a local copy, keep the MP4 and both JPEGs next to `review.html`. Open it in a browser, then click a thumbnail or press **1–9**. The MP4 also plays on its own and carries the same nine chapters.
+## Watch locally
 
-| Key | Start | Look for |
+Open [the player](review.html) with the MP4s and JPEGs in this folder. Choose **Original** or **Extended**, click a thumbnail, or use the keys below. [Jump to the new sequence](review.html#formation). The two MP4s also play alone with embedded chapters. A [local ProRes master](../../flight/visual/tejas-film/README.md#local-editing-master) is available to rebuild from the original renders.
+
+| Scene | Original · key and time | Extended · key and time |
 | --- | --- | --- |
-| 1 | 00:00 | Key legends, amber lamp check, display motion and the seated view |
-| 2 | 00:15 | Canopy closing, landing lights and the steering of the paired nose wheels |
-| 3 | 00:22.50 | Exhaust light, heat shimmer, nose lift and main wheels leaving the runway |
-| 4 | 00:30 | Nose gear folding forward, mains folding aft and doors closing |
-| 5 | 00:35 | Close pass, wing edges, rudder and the full delta in a bank |
-| 6 | 00:47.50 | Gear extending, doors, landing lights and the approach |
-| 7 | 00:56.25 | Wheel contact, spin-up and the aircraft settling onto the gear |
-| 8 | 00:58.75 | Perforated upper airbrakes rising and closing on rollout |
-| 9 | 01:05 | Return to the apron, title and canopy reopening |
+| Key legends, lamp check, test display and view from the seat | 1 · 00:00 | 1 · 00:00 |
+| Canopy, nose lights and steering | 2 · 00:15 | 2 · 00:15 |
+| Engine light, heat shimmer and takeoff | 3 · 00:22.50 | 3 · 00:22.50 |
+| Nose wheels forward, mains aft, doors closing | 4 · 00:30 | 4 · 00:30 |
+| Flyby, wing movement and bank | 5 · 00:35 | 5 · 00:35 |
+| Canopy tracking, two aircraft at 00:52.50 and breakaway at 01:00 | — | 6 · 00:47.50 |
+| Gear extension and approach | 6 · 00:47.50 | 7 · 01:07.50 |
+| Touchdown, wheel motion and settling | 7 · 00:56.25 | 8 · 01:16.25 |
+| Dorsal airbrakes and rollout | 8 · 00:58.75 | 9 · 01:18.75 |
+| Parked aircraft, opening canopy and title | 9 · 01:05 | 0 · 01:25 |
 
-## Reading the film
+## What the pictures establish
 
-This is a staged Blender sequence. The shot timing, flight path, runway, landscape and optical effects are artistic choices. The selected aircraft is shown clean and empty, with the pilot and tank pair omitted. The displays show synthetic test data. The [original motion sequence](../../flight/MAC_MOTION.md) remains in the Blender file. DCS export, simulator performance and flight behaviour remain untested here.
+Both films are original Blender animations of the [packed H01 aircraft](../../../Tejas-Mk1.blend). The scene omits the pilot and tanks. Both identities and the valley are fictional. The flight path, optical effects, cut timing and test graphics are illustrative. The [original Blender actions](../../flight/MAC_MOTION.md) stay intact. DCS integration and simulator performance remain open.
 
-The score was written for these cuts. The sound effects use synthesised layers and licensed recordings from other sources, including F-16s. Treat the mix as sound design. The [source notes](../../flight/visual/tejas-film/README.md#sound) identify the recordings, instruments and lighting maps.
+A score written for the film accompanies a composite of synthesised sounds and recordings from other sources, including F-16s. The [credits](../../flight/visual/tejas-film/README.md#sound) identify the public recordings, instruments and sky maps. The [extended edit](../../flight/visual/tejas-film/README.md#extended-cut) adds eight bars and two moving jet sound layers.
 
-## Delivery check · 20 December 2026
+## Checked files · 21 December 2026
 
-The film contains 1,680 individually rendered frames at 24 fps, **1920 × 804**, encoded as H.264 with 48 kHz stereo AAC. A complete decode checked both streams, the 70-second running time and all nine chapter starts. The decoded audio measured -16.2 LUFS integrated and -2.8 dBTP. The [print record](print.json) contains the file digest, shot boundaries and the digest of the original H01 model. The [visual review](../../QA_REPORT.md#first-light) covers the picture checks and limits.
+Both MP4s are 1920 × 804, 24 fps, H.264 with 48 kHz stereo AAC. A full decode verified each file. The records include file hashes, source hashes, cut points and chapter times.
+
+| Film | Shots | Frames | Chapters | Audio | Evidence |
+| --- | ---: | ---: | ---: | --- | --- |
+| [Extended](Tejas-Mk1-First-Light-Extended.mp4) | 21 | 2,160 | 10 | -15.9 LUFS · -2.8 dBTP | [Print](extended.json) · [Review](../../QA_REPORT.md#first-light-extended) |
+| [Original](Tejas-Mk1-First-Light.mp4) | 18 | 1,680 | 9 | -16.2 LUFS · -2.8 dBTP | [Print](print.json) · [Review](../../QA_REPORT.md#first-light) · [Poster](poster.jpg) · [Chapter stills](chapters.jpg) |

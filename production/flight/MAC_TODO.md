@@ -10,6 +10,7 @@
 
 - [x] Carry the reviewed chart revision, physical control shapes, light masks and exterior detail into a single root file. Verify the [saved result](../evidence/hardware-h01/QA.md).
 - [x] Render and review [First Light](../evidence/tejas-film/Tejas-Mk1-First-Light.mp4) from H01. The opening 15 seconds stay inside the cockpit, followed by 55 seconds outside. [Chapters](../evidence/tejas-film/review.html) · [Film checks](../QA_REPORT.md#first-light).
+- [x] Add the CPU-rendered [two-aircraft sequence](../evidence/tejas-film/review.html#formation) and a longer score to a [90-second edit](../evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4). Retain the short film for comparison. [Checks](../QA_REPORT.md#first-light-extended).
 - [ ] On an export copy, assess the cost of the new hardware. Preserve cap silhouettes and dial edges when baking small details. Recheck [dim lettering](../evidence/hardware-h01/review.html#pilot/dark/low) and [cover reflections](../evidence/hardware-h01/review.html#glass/used) at the intended viewing size.
 
 ## Checkpoint history

@@ -4,6 +4,25 @@
 
 **How to read this record.** Reviews describe the evidence available at the time. P4-r08 was reopened after user feedback. P4-r10 superseded it. P5-r02 passed the earlier scope. P5-r04 passed the expanded exterior review. The user selected [H01](../Tejas-Mk1.blend) as the working file. No runtime or [first-flight test](flight/FIRST_FLIGHT.md) has passed.
 
+<a id="first-light-extended"></a>
+## 21 December 2026 · First Light, extended
+
+[90-second film](evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4) · [Shot and file record](evidence/tejas-film/extended.json) · [Compare cuts](evidence/tejas-film/review.html)
+
+The source-frame digest for the original 1,680 frames matches the 70-second print record. The edit inserts 480 individually rendered CPU frames at 00:47.50. The original gear extension starts at 01:07.50. FFmpeg decoded the two streams, and all 2,160 picture timestamps, 21 shot-start keyframes and ten chapter starts matched the edit. The original MP4 has the same SHA-256 as before.
+
+The layout test exposed displaced parts on the second aircraft. Retaining its parent transforms and rebinding its brake constraints and cockpit cut removed the detached elements. The rear view was moved closer to the cloud deck to give the separation a clearer backdrop. These changes are confined to the extra shots.
+
+I compared decoded pictures across all 21 shots, inspected the cuts into and out of the formation sequence and listened through the encoded soundtrack in sections. The amber lamp and display test still lead into the view from the seat. The camera leaves the cockpit at exactly 00:15. The extended score carries the bank into the return, with the gear and wheel sounds still on their cues.
+
+A second reviewer sampled 12 decoded frames across the four new cuts. Both jets read separately in the wide view and the breakaway. No detached parts were evident at the sampled resolution. There are two continuity questions for a first viewing. At 01:00 the rear angle swaps the aircraft’s screen positions. At 01:07.50 the underside view reverses travel across the screen, so it takes a moment to tell which aircraft continues. These cuts remain in the film for review. The sun and valley are staged independently for each camera.
+
+The local player switched cuts and sought to the corresponding point on either side of the insert in a software-only Chrome test. Both files played through at normal speed with the sound muted. Chrome counted 2,160 and 1,680 frames, zero drops, and ten and nine chapters respectively on this Mac. Separate checks covered each link and number key. Other devices may play differently.
+
+The local [ProRes editing copy](flight/visual/tejas-film/README.md#local-editing-master) has 2,160 frames of 10-bit picture and 4,320,000 stereo sample pairs. Its full decode passed. The largest frame-average RGB difference from the MP4 at 480 × 201 was 0.91 levels or less out of 255. The 24-bit audio matched the float mix to within one quantisation step. This compares the two deliveries of the same edit.
+
+The aircraft master, export status and game-side review gates are unchanged.
+
 <a id="first-light"></a>
 ## 20 December 2026 · First Light
 

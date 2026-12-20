@@ -117,7 +117,7 @@ def glow(im,shot):
     img=Image.fromarray(fringe.clip(0,255).astype('uint8')).resize((w,h),Image.Resampling.BILINEAR)
     return np.asarray(img,dtype=np.float32)/255.
 
-def grade(im,idx,credits=True,insert=False):
+def grade(im,idx,credits=True,insert=False,*,rgb48=False):
     """Input is float RGB with display values in 0..1."""
     h,w=im.shape[:2]
     shot=(BY_INSERT if insert else BY_FRAME)[idx].name
@@ -151,6 +151,9 @@ def grade(im,idx,credits=True,insert=False):
     grain=np.random.default_rng(idx+619).standard_normal((h,w),dtype=np.float32)
     im+=(grain*(.00193+lum*(1-lum)*.0031))[:,:,None]
     fade=1. if insert else ramp(0,13,idx)*ramp(N-1,N-26,idx)
+    if rgb48:
+        # Preserve the floating-point grade through to the 10-bit edit master.
+        return (im*(65535.*fade)+.5).clip(0.,65535.).astype('<u2')
     return Image.fromarray((im*(255.*fade)+.5).clip(0.,255.).astype('uint8'))
 
 def develop(folder,destination,idx,draft=False,untitled=False,insert=False):

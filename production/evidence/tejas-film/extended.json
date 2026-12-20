@@ -1,0 +1,237 @@
+{
+  "bytes": 82249440,
+  "sha256": "757a344dcf8cde1629148b482f8f01b19f8227a1096cfc4d2b088c03443398b5",
+  "model_sha256": "7b16ab70783ee5f54790ff20eb01d1c75f73c2b6cc6a066f69d8203a557de39d",
+  "frames": 2160,
+  "seconds": 90.0,
+  "width": 1920,
+  "height": 804,
+  "fps": 24,
+  "video": "h264",
+  "audio": "aac",
+  "sample_rate": 48000,
+  "channels": 2,
+  "integrated_lufs": -15.9,
+  "range_lu": 7.2,
+  "true_peak_dbtp": -2.8,
+  "chapters": [
+    {
+      "seconds": 0.0,
+      "title": "First light in the cockpit"
+    },
+    {
+      "seconds": 15.0,
+      "title": "Canopy and taxi"
+    },
+    {
+      "seconds": 22.5,
+      "title": "Takeoff"
+    },
+    {
+      "seconds": 30.0,
+      "title": "Gear retraction"
+    },
+    {
+      "seconds": 35.0,
+      "title": "Flyby and bank"
+    },
+    {
+      "seconds": 47.5,
+      "title": "In formation"
+    },
+    {
+      "seconds": 67.5,
+      "title": "Gear down and approach"
+    },
+    {
+      "seconds": 76.25,
+      "title": "Touchdown"
+    },
+    {
+      "seconds": 78.75,
+      "title": "Airbrakes and rollout"
+    },
+    {
+      "seconds": 85.0,
+      "title": "Home"
+    }
+  ],
+  "source_frame_hashes_sha256": "72ff508a9470ac606e06aeb99ae68ffc067bc62e5d2e4063777d67fa7bb92a05",
+  "file": "Tejas-Mk1-First-Light-Extended.mp4",
+  "original_movie": "Tejas-Mk1-First-Light.mp4",
+  "original_sha256": "c0238c135f444f2ca2d89d8aa6c6d59da96a236206cea2778f0795b326d000de",
+  "cockpit_frames": 360,
+  "exterior_frames": 1800,
+  "original_frames": 1680,
+  "original_negative_set": "95b489903404bdedbb1675ba98e40eb17fc4af63c073e527c995e6e779070332",
+  "formation_frames": 480,
+  "formation_source_frame_hashes_sha256": "061bef5defe4f79b09e873e0fbfbd8e4376262f8f92f5aa6651725f5c682ce01",
+  "poster_frame": 1285,
+  "thumbnail_frames": [
+    316,
+    392,
+    674,
+    767,
+    1080,
+    1285,
+    1719,
+    1856,
+    1960,
+    2054
+  ],
+  "shots": [
+    {
+      "name": "insert",
+      "first": 0,
+      "last": 89,
+      "frames": 90,
+      "original_start": 0
+    },
+    {
+      "name": "test",
+      "first": 90,
+      "last": 149,
+      "frames": 60,
+      "original_start": 90
+    },
+    {
+      "name": "horizon",
+      "first": 150,
+      "last": 239,
+      "frames": 90,
+      "original_start": 150
+    },
+    {
+      "name": "eye",
+      "first": 240,
+      "last": 359,
+      "frames": 120,
+      "original_start": 240
+    },
+    {
+      "name": "canopy",
+      "first": 360,
+      "last": 464,
+      "frames": 105,
+      "original_start": 360
+    },
+    {
+      "name": "pair",
+      "first": 465,
+      "last": 539,
+      "frames": 75,
+      "original_start": 465
+    },
+    {
+      "name": "jetpipe",
+      "first": 540,
+      "last": 599,
+      "frames": 60,
+      "original_start": 540
+    },
+    {
+      "name": "rotate",
+      "first": 600,
+      "last": 719,
+      "frames": 120,
+      "original_start": 600
+    },
+    {
+      "name": "fold",
+      "first": 720,
+      "last": 839,
+      "frames": 120,
+      "original_start": 720
+    },
+    {
+      "name": "pass",
+      "first": 840,
+      "last": 929,
+      "frames": 90,
+      "original_start": 840
+    },
+    {
+      "name": "edges",
+      "first": 930,
+      "last": 1019,
+      "frames": 90,
+      "original_start": 930
+    },
+    {
+      "name": "delta",
+      "first": 1020,
+      "last": 1139,
+      "frames": 120,
+      "original_start": 1020
+    },
+    {
+      "name": "glint",
+      "first": 1140,
+      "last": 1259,
+      "frames": 120,
+      "device": "CPU",
+      "formation_start": 0,
+      "samples": 16
+    },
+    {
+      "name": "company",
+      "first": 1260,
+      "last": 1439,
+      "frames": 180,
+      "device": "CPU",
+      "formation_start": 120,
+      "samples": 16
+    },
+    {
+      "name": "break",
+      "first": 1440,
+      "last": 1619,
+      "frames": 180,
+      "device": "CPU",
+      "formation_start": 300,
+      "samples": 18
+    },
+    {
+      "name": "extend",
+      "first": 1620,
+      "last": 1739,
+      "frames": 120,
+      "original_start": 1140
+    },
+    {
+      "name": "short",
+      "first": 1740,
+      "last": 1829,
+      "frames": 90,
+      "original_start": 1260
+    },
+    {
+      "name": "settle",
+      "first": 1830,
+      "last": 1889,
+      "frames": 60,
+      "original_start": 1350
+    },
+    {
+      "name": "brakes",
+      "first": 1890,
+      "last": 1979,
+      "frames": 90,
+      "original_start": 1410
+    },
+    {
+      "name": "coast",
+      "first": 1980,
+      "last": 2039,
+      "frames": 60,
+      "original_start": 1500
+    },
+    {
+      "name": "home",
+      "first": 2040,
+      "last": 2159,
+      "frames": 120,
+      "original_start": 1560
+    }
+  ]
+}
