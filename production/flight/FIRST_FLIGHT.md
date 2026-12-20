@@ -1,7 +1,7 @@
 # First flyable version · Test plan
 
 **v0.1 proposal · All simulator checks are outstanding.**  
-[Build order](ROADMAP.md) · [Reuse decisions](README.md) · [Code and licence references](SOURCES.md) · [r45 handoff](../../README.md)
+[Build order](ROADMAP.md) · [Reuse decisions](README.md) · [Code and licence references](SOURCES.md) · [H01 handoff](../../README.md)
 
 The first demonstration should let a player select a clean Tejas from a fresh DCS session, see through a usable cockpit, control the aircraft, complete a circuit, land, stop and reload. A second person should be able to repeat that result using only declared dependencies. Handling is provisional. No pilot model, tank option, targeting, multiplayer or full cockpit simulation is needed for this demonstration.
 
@@ -54,7 +54,7 @@ If the combination fails, keep the simple exterior and isolate the missing sourc
 
 ## 4. Bring in the reviewed exterior
 
-Keep [Tejas-Mk1.blend](../../Tejas-Mk1.blend) as the only authoring master. Its [r45 reopen record](../evidence/mac-visual-r45/reopen.json) identifies the source. Use the [r45 timeline](../../README.md#open-the-aircraft) for the actual poses, including frame 673 for the return. The P5 images below illustrate earlier failure checks. The Blender animation has no simulator bindings.
+Keep [Tejas-Mk1.blend](../../Tejas-Mk1.blend) as the only authoring master. Its [H01 reopen record](../evidence/hardware-h01/reopen.json) identifies the source. Use the [H01 timeline](../../README.md#open-the-aircraft) for the actual poses, including frame 673 for the return. The P5 images below illustrate earlier failure checks. The Blender animation has no simulator bindings.
 
 - [ ] **Local authoring.** Plan an isolated export copy. Keep the studio lights, shot camera, floor and construction helper out of the runtime package while preserving the evaluated cockpit aperture. Check curve conversion, packed artwork, unique identifiers, transforms and the clean default.
 - [ ] **Windows and viewer.** Confirm the [exporter platform check](https://github.com/EagleDynamics/Blender-EDM-Exporter/blob/8562a71d07707a3194ddee4ad1fcf8e4a44ab50b/io_scene_edm/pyedm_platform_selector.py#L7-L20) on the exact tool version. Test its sample and a simple asymmetric object first. Inspect orientation, scale, ground alignment, materials, transparency and a moving child before the Tejas. Keep a viewer capture.

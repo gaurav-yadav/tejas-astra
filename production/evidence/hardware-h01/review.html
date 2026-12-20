@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file: data:; style-src 'self' file: 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Tejas Mk1 · H01 hardware study</title>
+<link rel="stylesheet" href="review.css">
+<script defer src="plates.js"></script>
+<script defer src="guide.js"></script>
+<script defer src="review.js"></script>
+</head>
+<body>
+<header class="mast">
+ <div class="identity">
+  <svg width="34" height="34" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="7" stroke="currentColor" stroke-width="1.4"/><path d="m16 5 3.3 10.7 7.2 9-9.3-3.9-1.2 4.3-1.2-4.3-9.3 3.9 7.2-9Z" fill="currentColor"/></svg>
+  <strong>TEJAS <span>Mk1</span></strong><i></i><span class="tag">H01 &nbsp;/&nbsp; Hardware study</span>
+ </div>
+ <nav class="links" aria-label="Study files"><button id="lightsButton">Light test</button><a href="README.md" target="_blank">Notes ↗</a><a class="blend" href="../../../Tejas-Mk1.blend" download>Blender file ↓</a></nav>
+</header>
+<main>
+ <nav id="groups" aria-label="Subject"></nav>
+ <section class="workspace">
+  <div class="viewer">
+   <div class="heading">
+    <h1 id="title">Control head</h1>
+    <div class="actions">
+     <button id="compare" aria-pressed="false" title="Drag to compare two renders, or press C">
+      <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1v16M7 4H2v10h5m4 0h5V4h-5"/></svg>Compare
+     </button>
+     <button id="enlarge" aria-pressed="false" title="Larger view (F)">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 7V2h5m4 0h5v5M2 11v5h5m9-5v5h-5"/></svg><span class="sr">Enlarge</span>
+     </button>
+     <a id="full" target="_blank" title="Open the full-resolution render" aria-label="Open the full-resolution render">↗</a>
+    </div>
+   </div>
+   <div id="stage" aria-label="Blender render">
+    <div id="fit">
+     <img id="front" draggable="false" alt="">
+     <div id="split" hidden>
+      <img id="back" draggable="false" alt="">
+      <div class="divider"><span>‹&nbsp; ›</span></div>
+      <input id="cut" aria-label="Comparison divider" type="range" min="0" max="100" value="48">
+     </div>
+    </div>
+    <div id="leftTag" hidden></div><div id="rightTag"></div>
+    <div id="trouble" role="alert" hidden></div>
+   </div>
+   <div id="compareRow" hidden><label for="baseline">Compare with</label><select id="baseline"></select><span>Drag the divider to reveal each render.</span></div>
+   <div class="under">
+    <div id="lightNote" role="status"></div><span id="size"></span>
+   </div>
+  </div>
+  <aside>
+   <div id="finishes"></div>
+   <div class="block brief">
+    <h2>What to look for</h2>
+    <p id="note"></p>
+   </div>
+   <div class="block">
+    <h2>Photographic reference</h2>
+    <button id="evidence"><span id="sourcePreview"></span>
+     <span id="sourceText"></span><span class="sourceArrow">↗</span>
+    </button>
+    <p id="caveat"></p>
+   </div>
+  </aside>
+  <div id="film">
+    <div class="stripHead">
+     <h2 id="number"></h2>
+     <span><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></span>
+    </div>
+    <div id="thumbnails" role="group" aria-label="Views"></div>
+  </div>
+ </section>
+ <footer><span id="version"></span><span>← → views &nbsp; · &nbsp; C compare &nbsp; · &nbsp; F enlarge &nbsp; · &nbsp; R reference</span></footer>
+</main>
+<dialog id="sources" aria-labelledby="sourceTitle">
+ <div class="dialogHead"><div><span class="tag">Visual evidence</span><h2 id="sourceTitle"></h2></div>
+  <button id="closeSource" aria-label="Close reference">×</button></div>
+ <div class="dialogTools"><div id="sourceTabs"></div><button id="marks" aria-pressed="true">Landmarks</button></div>
+ <div id="pair">
+  <figure>
+   <div class="holder" id="photoHolder"><div class="thumbfield" id="photoField"></div></div>
+   <figcaption><a target="_blank" rel="noopener noreferrer" id="evidenceURL"></a></figcaption>
+  </figure>
+  <figure>
+   <div class="holder" id="renderHolder"><div class="thumbfield" id="renderField"></div></div>
+   <figcaption id="renderCaption"></figcaption>
+  </figure>
+ </div>
+ <div id="points"></div>
+ <p id="description"></p>
+ <div class="finePrint">Source and model are independently framed. Markers identify visible features. Perspective, crop, lighting and aircraft configuration can differ.</div>
+</dialog>
+<dialog id="lights" aria-labelledby="lightTitle">
+ <div class="dialogHead"><div><span class="tag">H01 &nbsp; / &nbsp; control head</span><h2 id="lightTitle">What lights up?</h2></div>
+ <button id="closeLights" aria-label="Close illumination guide">×</button></div>
+ <div class="pageSwitch">
+  <button id="surface" aria-pressed="false">Finish</button><button id="levels" aria-pressed="true">Day to night</button><button id="zones" aria-pressed="false">Light zones</button>
+  <label for="lightDetail">Inspect <select id="lightDetail"></select></label>
+ </div>
+ <p id="inspectNote" role="status"></p>
+ <div id="exposures"></div>
+ <p id="surfaceEvidence" hidden>r45 is the saved base. Clay shows shape only. Clean and In use share the same H01 geometry, camera and lights. Cap depth, finish and wear are artist estimates from a front photograph and installed views.</p>
+ <p id="lightEvidence">DELOPT confirms illuminated keys and a day/night LCD. DRDO describes a goggle-compatible cockpit. The RGB levels here are artistic choices. Spectral performance and the view through goggles remain unknown.</p>
+ <div class="lightLinks">
+ <a href="https://www.delopt.co.in/avionics-solutions-lca-tejas-aircraft-solution-cockpit-display-vme-i-o-card/" target="_blank" rel="noreferrer">DELOPT · control head ↗</a>
+ <a href="https://drdo.gov.in/drdo/sites/default/files/schemes_services/DRDO-Product-for-Export-2021_web.pdf#page=22" target="_blank" rel="noreferrer">DRDO · LCA cockpit ↗</a>
+ </div>
+</dialog>
+<noscript>Use a browser with local JavaScript enabled, or open the frames folder directly.</noscript>
+</body></html>

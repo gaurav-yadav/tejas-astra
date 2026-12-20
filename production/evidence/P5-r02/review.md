@@ -4,7 +4,7 @@
 
 17 December 2026 · **PASS for the visual exterior** · Coordinator authored the model. Pascal (Terra) inspected this revision independently. Kant supplied a separate photographic comparison. User assessment of rear size is still open.
 
-[Working aircraft · P5-r04](../../../Tejas-Mk1.blend) · [Interactive comparisons](review.html) · [Parked](parked_001.png) · [Airborne](clean_337.png) · [Review film](Tejas-Mk1.mp4)
+[Working aircraft](../../../Tejas-Mk1.blend) · [Interactive comparisons](review.html) · [Parked](parked_001.png) · [Airborne](clean_337.png) · [Review film](Tejas-Mk1.mp4)
 
 **Reviewed IDs** — body, glass, wings, cheeks, tail, rear, profile, nosegear, maingear, doors, interior, edges, small, panels, motion, state, finish, livery.
 

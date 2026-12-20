@@ -1,16 +1,18 @@
 # Tejas Mk1 · Current state and revision history
 
-[Project guide](../README.md) · [Working aircraft · r45](../Tejas-Mk1.blend) · [r45 comparisons](evidence/mac-visual-r45/review.html#forward/45) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+[Project guide](../README.md) · [Working aircraft · H01](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
-**20 December 2026 · r45 selected for main.** The root aircraft now matches the saved [Mac visual 45](evidence/mac-visual-r45/study.json). The exterior, seated cockpit, synthetic instruments and 673-frame presentation are in the same file. The [reopen record](evidence/mac-visual-r45/reopen.json) identifies the original file. The [consolidation check](QA_REPORT.md#r45-consolidation) covers the promoted copy. The [P5-r04 review](evidence/P5-r04/review.md) remains the registry baseline. P6 and first flight remain open.
+**20 December 2026 · H01 selected for main.** [The working aircraft](../Tejas-Mk1.blend) is the approved [H01 chart revision](https://github.com/gaurav-yadav/tejas-astra/blob/ab28925ea51f6b15cdb1405a0b88cf677cc99fc9/production/evidence/hardware-h01/Tejas-Mk1-hardware-h01.blend). It retains r45 motion and adds the rebuilt control head, lower controls, display surrounds, separate lighting channels, starboard panel and rear metal. [Reopen check](evidence/hardware-h01/reopen.json) · [Lighting comparison](evidence/hardware-h01/review.html#panel/light-test/levels/caps) · [Review and uncertainties](evidence/hardware-h01/QA.md) · [Consolidation](QA_REPORT.md#h01-consolidation).
 
-**Current scope.** Use r45 as the next starting point. Later trials and unfinished films are outside this milestone. The [motion and cockpit record](flight/MAC_MOTION.md) separates the earlier films from the remaining visual questions. The chronology below records the status at each checkpoint.
+**Previous selection.** The [r45 master](https://github.com/gaurav-yadav/tejas-astra/blob/7c5f028fcdb93625bd0c1e638cced18bea993146/Tejas-Mk1.blend) and its [reopen record](evidence/mac-visual-r45/reopen.json) remain available. The [T01 finish proposal](evidence/texture-t01/README.md) is a separate branch of r45. H01 retains its own control and surface materials.
+
+**Current scope.** Branch future artwork from H01. The [motion and cockpit record](flight/MAC_MOTION.md) identifies the source of each earlier film. P5-r04 remains the [last accepted exterior](evidence/P5-r04/review.md). P6 and first flight remain open. The chronology below describes each checkpoint at its own date.
 
 **Motion players** · [36 · Wheels and doors](evidence/mac-flight-36/close.html#door/319/marks) · [30 · Parked to rollout](evidence/mac-cycle-30/review.html#1/cycle/forward) · [21 · Four views](evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
 
 **20 December 2026 · [From the seat on 36](evidence/mac-eye-36/review.html#forward/day/1280/centre/marks).** Five glances at two resolutions and two light levels distinguish [frame clipping, grip overlap and small type](evidence/mac-eye-36/review.md). [Opening stills](evidence/mac-flight-36/opening.md) show the same canopy lift in four views. These are inspections of the 36 copy. The eye position, actual gestures and DCS visibility remain open.
 
-**20 December 2026 · [Mac visual 45](../Tejas-Mk1.blend).** [Shroud](evidence/mac-visual-r45/review.html#brow/pair) · [Eye samples](evidence/mac-visual-r45/sight.html#low) · [Review](evidence/mac-visual-r45/review.md). Two cockpit meshes changed. The nominal key centres remain clear in five provisional views.
+**20 December 2026 · [Mac visual 45](https://github.com/gaurav-yadav/tejas-astra/blob/7c5f028fcdb93625bd0c1e638cced18bea993146/Tejas-Mk1.blend).** [Shroud](evidence/mac-visual-r45/review.html#brow/pair) · [Eye samples](evidence/mac-visual-r45/sight.html#low) · [Review](evidence/mac-visual-r45/review.md). Two cockpit meshes changed. The nominal key centres remain clear in five provisional views.
 
 <details>
 <summary>Earlier Mac studies · cockpit and exterior through visual 44</summary>
@@ -105,7 +107,7 @@
 | --- | --- | --- |
 | Which exterior passed? | P5-r04 passed independent visual review across 19 required groups. The user accepted it as the foundation. | [Registry](COMPONENT_REGISTRY.json) · [Reopen check](evidence/P5-r04/reopen.json) · [Motion checks](evidence/P5-r04/gear-checks.json) |
 | What still needs proof in DCS? | P6 is open. None of its 21 required groups has runtime acceptance. Viewer, simulator, reload, LOD and performance evidence are outstanding. | [Gate definitions](QUALITY_GATES.md) · [Handoff requirements](../Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md#7--dcs-handoff-and-verification) |
-| What is proposed next? | Use the [r45 review and open findings](flight/MAC_MOTION.md) when planning further visual work. Separately test player control and live indications on Windows before converting the Tejas. | [Flight roadmap](flight/ROADMAP.md) · [Reuse research](flight/README.md) · [Acceptance checks](flight/FIRST_FLIGHT.md) |
+| What is proposed next? | Use the [H01 findings](evidence/hardware-h01/QA.md) and [motion record](flight/MAC_MOTION.md) when planning further visual work. Separately test player control and live indications on Windows before converting the Tejas. | [Flight roadmap](flight/ROADMAP.md) · [Reuse research](flight/README.md) · [Acceptance checks](flight/FIRST_FLIGHT.md) |
 
 **How to read the numbers.** P1–P7 are exterior production passes. Within a pass, `r` identifies a saved revision. An intermediate study can inform a later build without changing the registered pass. The proposed v0.1–v0.3 versions describe playable features. The Mac study covers appearance and synthetic readings. Export and simulator tests remain open.
 

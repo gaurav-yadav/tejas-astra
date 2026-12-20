@@ -4,7 +4,7 @@
 
 [Project guide](README.md) · [Main visual specification](Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md) · [Numbered photo guide](Tejas-Mk1-photo-guide.html) · [P5 poses](production/evidence/P5-r04/review.html#poses) · [Review findings](production/evidence/P5-r04/review.md)
 
-**Working aircraft · 20 December 2026.** [r45](Tejas-Mk1.blend) carries the 673-frame [presentation](README.md#open-the-aircraft). The [motion record](production/flight/MAC_MOTION.md) covers the later gear and canopy changes, moving upper brakes, cockpit test screens and outer wing tips. On rollout the plates rise at 577–601, hold through 625 and close by 657. The final parked frame is 673.
+**Working aircraft · 20 December 2026.** [H01](Tejas-Mk1.blend) carries the 673-frame [presentation](README.md#open-the-aircraft). The [motion record](production/flight/MAC_MOTION.md) covers the later gear and canopy changes, moving upper brakes, cockpit test screens and outer wing tips. On rollout the plates rise at 577–601, hold through 625 and close by 657. The final parked frame is 673.
 
 **P5 archive.** P5-r04 has a 601-frame visual study at 24 fps. The tank pair is hidden by default. The empty seat remains visible through the glass. Frame numbers describe this presentation. They give no real aircraft timings or simulator argument values.
 
@@ -144,7 +144,7 @@ These eight names describe proposed motion groups for planning. The [saved timel
 
 ## Mac addendum · 19 December 2026
 
-The original [P5-r04 poses](production/evidence/P5-r04/review.html#poses) predate these changes. This addendum follows the Mac studies through 15. Later work carried the presentation into the selected [r45 build](Tejas-Mk1.blend). Frame numbers and angles are visual choices.
+The original [P5-r04 poses](production/evidence/P5-r04/review.html#poses) predate these changes. This addendum follows the Mac studies through 15. Later work carried the presentation through [r45](https://github.com/gaurav-yadav/tejas-astra/blob/7c5f028fcdb93625bd0c1e638cced18bea993146/Tejas-Mk1.blend) to the selected [H01 build](Tejas-Mk1.blend). Frame numbers and angles are visual choices.
 
 - **10 → 11 · Air brakes.** The [10 study](production/evidence/mac-visual-r10/brief.md#saved-selection) records the unkeyed static poses described above. [11](production/evidence/mac-visual-r11/review.md) adds a separate keyed curve for each plate, rising during the 577–601 settle, holding through 625 and returning flush at 657. The 673-frame presentation and keyed brakes carry through 15. The pale strips remain fixed. Exact angles, synchronisation, recess details and timings remain provisional.
 - **12 · Canopy.** The [open and closing comparisons](production/evidence/mac-visual-r12/review.html#A73) use the [additional motion sources](References/Motion-19/README.md#canopy), including the LA-5014 closing view. The [12 study](production/evidence/mac-visual-r12/review.md) retains the rigid glazing and revises the moving rims, pivot and separate opening and closing curves. The artist's 79° open pose at 73 still appears high in several comparisons. The sampled clearance checks do not establish continuous clearance or actual travel limits.

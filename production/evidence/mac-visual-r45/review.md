@@ -1,6 +1,6 @@
 # Visual 45 · Shroud below the HUD glass
 
-[Flatter centre](review.html#brow/pair) · [Low eye and visibility](sight.html#low/edge/marks) · [LIMA](review.html#a3Sun/three/marks) · [Vacant cockpit](review.html#vacantSun/three/marks) · [Selected Blender file](../../../Tejas-Mk1.blend)
+[Flatter centre](review.html#brow/pair) · [Low eye and visibility](sight.html#low/edge/marks) · [LIMA](review.html#a3Sun/three/marks) · [Vacant cockpit](review.html#vacantSun/three/marks) · [Archived r45 file](https://github.com/gaurav-yadav/tejas-astra/blob/7c5f028fcdb93625bd0c1e638cced18bea993146/Tejas-Mk1.blend)
 
 **Keep trial F for visual review.** The low, wide shoulders and flatter centre look closer to the available photographs. The small round return behind the crest is visible from above. The change costs a narrow band at the bottom of the glass, most apparent in the [lower eye](sight.html#low/full/marks). Leave the keypad, glass and eye positions in place until the actual in-game views are available.
 

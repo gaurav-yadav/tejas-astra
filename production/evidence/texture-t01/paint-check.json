@@ -1,0 +1,83 @@
+{
+ "scope": "Three paint and number checks from the same saved Service aircraft. Grey-5086 and Slate-5097 are temporary combinations of the existing palettes and registration plates. Material summaries use the method described in livery-bindings.json. The test does not load DCS.",
+ "service": "8afabfd21a13e502cddbbfd954155b36805ff66d1a5b22856c0a87157b8c1bb4",
+ "inspected_materials": 262,
+ "profile": "Line-service.json",
+ "controls_per_file": 55,
+ "checks": {
+  "grey86": {
+   "sha256": "1de2233f1677d66a4968589c342a1c0dc1b376ca52f0889376d2e75a0ea3579c",
+   "colour_from": "IAF-5097",
+   "numbers_from": "Slate-5086",
+   "changed_images": [
+    "TJ • T01 • Livery Covers",
+    "TJ • T01 • Livery Tail"
+   ],
+   "material_summaries_changed": [
+    "M_TJ_DoorDigits",
+    "M_TJ_FinPaint",
+    "M_TJ_Rudder"
+   ],
+   "unchanged_shared_sources": 12,
+   "same_finish": true
+  },
+  "slate97": {
+   "sha256": "3eb276766a663cd70252c2627e93ca940cbdc0cabad6accde0ab7c12b85c2ac2",
+   "colour_from": "Slate-5086",
+   "numbers_from": "IAF-5097",
+   "changed_images": [],
+   "material_summaries_changed": [
+    "M_TJ_Airframe",
+    "M_TJ_Delta",
+    "M_TJ_DoorDigits",
+    "M_TJ_DoorPaint",
+    "M_TJ_EdgePanels",
+    "M_TJ_FinPaint",
+    "M_TJ_IntakeLip",
+    "M_TJ_PaleNose",
+    "M_TJ_Rudder",
+    "M_TJ_Satin",
+    "M_TJ_Shoulders",
+    "M_TJ_TankGrey",
+    "M_TJ_V01_CuffEnamel",
+    "M_TJ_V03_FramePaint",
+    "M_TJ_V06_SillPaint",
+    "M_TJ_V32_MovingBow",
+    "M_TJ_V32_Screen"
+   ],
+   "unchanged_shared_sources": 12,
+   "same_finish": true
+  },
+  "slate86": {
+   "sha256": "15e6f82a90cfb7c55878dcf513bf1f2d4a02da9e00d4bc7d20f3c282fe6c378e",
+   "colour_from": "Slate-5086",
+   "numbers_from": "Slate-5086",
+   "changed_images": [
+    "TJ • T01 • Livery Covers",
+    "TJ • T01 • Livery Tail"
+   ],
+   "material_summaries_changed": [
+    "M_TJ_Airframe",
+    "M_TJ_Delta",
+    "M_TJ_DoorDigits",
+    "M_TJ_DoorPaint",
+    "M_TJ_EdgePanels",
+    "M_TJ_FinPaint",
+    "M_TJ_IntakeLip",
+    "M_TJ_PaleNose",
+    "M_TJ_Rudder",
+    "M_TJ_Satin",
+    "M_TJ_Shoulders",
+    "M_TJ_TankGrey",
+    "M_TJ_V01_CuffEnamel",
+    "M_TJ_V03_FramePaint",
+    "M_TJ_V06_SillPaint",
+    "M_TJ_V32_MovingBow",
+    "M_TJ_V32_Screen"
+   ],
+   "unchanged_shared_sources": 12,
+   "same_finish": true
+  }
+ },
+ "redrawn_plates_matched": 10
+}

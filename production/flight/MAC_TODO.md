@@ -2,13 +2,21 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
-**Consolidated · 20 December 2026.** The user selected [r45 on main](../../Tejas-Mk1.blend) as the working aircraft. Compare its SHA-256 with the [r45 study](../evidence/mac-visual-r45/study.json) before branching. Keep work after 45 separate. The earlier time blocks, budgets and continuation instructions below describe the previous session. Model work is paused at this handoff.
+**Consolidated · 20 December 2026.** The user selected [H01 on main](../../Tejas-Mk1.blend). Check its SHA-256 against the [reopen record](../evidence/hardware-h01/reopen.json) and work on an isolated copy. Prior time blocks, budgets and continuation instructions below describe earlier sessions.
 
-[Current review](../evidence/mac-visual-r45/review.html#forward/45) · [Motion and open questions](MAC_MOTION.md) · [Archived source files](../history/index.html#mac)
+[Current review](../evidence/hardware-h01/review.html#pilot/used/original) · [Motion and open questions](MAC_MOTION.md) · [Archived source files](../history/index.html#mac)
+
+## H01 handoff
+
+- [x] Carry the reviewed chart revision, physical control shapes, light masks and exterior detail into a single root file. Verify the [saved result](../evidence/hardware-h01/QA.md).
+- [ ] Produce a 70-second film from the selected model. Open with 15 seconds inside the cockpit, then show the exterior animation.
+- [ ] On an export copy, assess the cost of the new hardware. Preserve cap silhouettes and dial edges when baking small details. Recheck [dim lettering](../evidence/hardware-h01/review.html#pilot/dark/low) and [cover reflections](../evidence/hardware-h01/review.html#glass/used) at the intended viewing size.
 
 ## Checkpoint history
 
-**20 December 2026 IST · Selected 45.** [Blender copy](../../Tejas-Mk1.blend) · [LIMA](../evidence/mac-visual-r45/review.html#a3Sun/three/marks) · [Visibility](../evidence/mac-visual-r45/sight.html#low) · [Review](../evidence/mac-visual-r45/review.md). Verify the deck beyond the glass from the installed aircraft before refining it. The in-game sightline is open.
+**20 December 2026 IST · Selected H01.** [Control head](../evidence/hardware-h01/README.md) · [Lighting](../evidence/hardware-h01/review.html#panel/light-test/zones/text) · [Source files](visual/hardware-h01/README.md). T01 remains a separate paint trial.
+
+**20 December 2026 IST · Selected 45.** [Blender copy](https://github.com/gaurav-yadav/tejas-astra/blob/7c5f028fcdb93625bd0c1e638cced18bea993146/Tejas-Mk1.blend) · [LIMA](../evidence/mac-visual-r45/review.html#a3Sun/three/marks) · [Visibility](../evidence/mac-visual-r45/sight.html#low) · [Review](../evidence/mac-visual-r45/review.md). Verify the deck beyond the glass from the installed aircraft before refining it. The in-game sightline is open.
 
 **20 December 2026 IST · Selected 44.** [Blender copy](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r44/Tejas-Mk1-visual-r44.blend) · [Both sides](../evidence/mac-visual-r44/review.html#highL/pair) · [Local bank comparison](../evidence/mac-visual-r44/review.html#bankL/three/marks) · [Review](../evidence/mac-visual-r44/review.md). Check the exposed corner and pale rim in continuous motion. The earlier [36 tip](../evidence/mac-flight-36/edges.html#wingPick/410) is preserved.
 
@@ -270,7 +278,7 @@ Append a row at each checkpoint. Include actual elapsed work time, links to the 
 
 ## 1. Establish the cockpit layout
 
-- [x] **Confirm the starting file.** The first cockpit study used the [P5-r04 study](../evidence/P5-r04/study.json) to verify its then-current root. The [r45 study](../evidence/mac-visual-r45/study.json) identifies the current file.
+- [x] **Confirm the starting file.** The first cockpit study used the [P5-r04 study](../evidence/P5-r04/study.json) to verify its then-current root. The [H01 reopen record](../evidence/hardware-h01/reopen.json) identifies the current file.
 - [x] **Gather matched views.** Start with the [numbered guide](../../Tejas-Mk1-photo-guide.html) views 07, 08 and 17, the [open seat](../evidence/P5-r04/new_highSeat_073.png) and [closed canopy](../evidence/P5-r04/new_skyGlass_001.png). Seek a single-seat Mk1 forward view and both consoles. Label each source by variant, angle and obstruction. Keep photographs local.
 - [x] **Mark the landmarks on the photographs.** Identify the canopy bow, sill, seat headrest, glare shield, head-up display glass, display faces, keypad and side consoles. Mark each observation as visible, inferred or unknown. Record proportions in the source view. Leave eye height and panel depth provisional.
 - [x] **Write a short layout brief.** Use [Martin-Baker’s IN16G reference](https://martin-baker.com/ejection-notices/) for seat identity. Check the three main display positions against [Udayblr’s cockpit photo](https://commons.wikimedia.org/wiki/File:Tejas_Cockpit_image_1.jpg). Its exact configuration is unconfirmed. Use Su-30 examples only for visual inspiration. Flag trainer and Mk1A differences.

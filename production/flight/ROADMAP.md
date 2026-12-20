@@ -2,11 +2,11 @@
 
 **Build order · handoff updated 20 December 2026**
 
-[Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [r45 master](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
+[Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [H01 master](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
 
-**Review the [r45 motion and cockpit record](MAC_MOTION.md) and the [r04 cockpit layout study](../evidence/mac-cockpit-r04/review.html).** Check the chosen panel, forward sightline and test indications together. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior.
+**Review the [H01 motion and cockpit record](MAC_MOTION.md) and the [r04 cockpit layout study](../evidence/mac-cockpit-r04/review.html).** Check the chosen panel, forward sightline and test indications together. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior.
 
-The selected r45 file contains the P5-derived exterior and first-person cockpit with synthetic graphics. The flight versions below are proposed milestones. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
+The selected [H01 file](../evidence/hardware-h01/README.md) contains the P5-derived exterior and first-person cockpit with synthetic graphics. The flight versions below are proposed milestones. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
 
 ## Release plan
 
@@ -40,7 +40,7 @@ The local cockpit review can proceed without Windows. The following tests need a
 ## Finish v0.1
 
 - [ ] **Viewer.** After the combined test succeeds, validate the exporter with a sample. On an export copy, isolate the clean aircraft from the studio and construction helpers. Check scale, orientation, glass, markings and independent motion in the viewer.
-- [ ] **Simulator.** Compare the [r45 gear and canopy poses](../../README.md#open-the-aircraft) with both in-game views. The nose gear travels forward and up, the mains aft, inward and up. The nose pair passes through two stepped openings. Each marked main cover follows its leg beside a separate body slot. Check glass and frame movement together while parked. Check tyre contact before revisiting rear stance.
+- [ ] **Simulator.** Compare the [H01 gear and canopy poses](../../README.md#open-the-aircraft) with both in-game views. The nose gear travels forward and up, the mains aft, inward and up. The nose pair passes through two stepped openings. Each marked main cover follows its leg beside a separate body slot. Check glass and frame movement together while parked. Check tyre contact before revisiting rear stance.
 - [ ] **Independent review.** Run the [flight and restart checklist](FIRST_FLIGHT.md#5-accept-or-hold). Record the exact package, dependencies, cockpit and exterior captures, observed failures and the second reviewer's result. Leave handling labelled provisional.
 
 **Keep the two milestones separate.** A successful circuit demonstrates playability. [P6 exterior acceptance](../QUALITY_GATES.md) also needs full component coverage, LOD and optional-state comparisons, measured performance, viewer evidence and simulator reload evidence.

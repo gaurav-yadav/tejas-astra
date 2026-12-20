@@ -1,0 +1,147 @@
+{
+ "scope": "Blender inspection of the active livery group on mesh and curve material slots. Names show where the paint can appear. They do not establish which polygons are visible from a given camera.",
+ "service": "8afabfd21a13e502cddbbfd954155b36805ff66d1a5b22856c0a87157b8c1bb4",
+ "slate_full": "25a5bd4d966d0f706043570947cfdf9629a251069eaed055f238ded5d37ff854",
+ "consumers_match": true,
+ "materials": {
+  "nose": {
+   "M_TJ_PaleNose": [
+    "SM_TJ_Nose",
+    "SM_TJ_DividerMarks_R",
+    "SM_TJ_DividerMarks_L"
+   ]
+  },
+  "body": {
+   "M_TJ_Airframe": [
+    "SM_TJ_Body",
+    "SM_TJ_Spine",
+    "SM_TJ_FinBase",
+    "SM_TJ_AirBrake_L",
+    "SM_TJ_AirBrake_R"
+   ],
+   "M_TJ_Delta": [
+    "SM_TJ_Wing_L",
+    "SM_TJ_Wing_R"
+   ],
+   "M_TJ_FinPaint": [
+    "SM_TJ_Fin",
+    "SM_TJ_Fin"
+   ]
+  },
+  "shoulder": {
+   "M_TJ_Shoulders": [
+    "SM_TJ_Cheek_L",
+    "SM_TJ_Cheek_R"
+   ]
+  },
+  "lip": {
+   "M_TJ_IntakeLip": [
+    "SM_TJ_Lip_L",
+    "SM_TJ_Lip_R"
+   ],
+   "M_TJ_Satin": [
+    "SM_TJ_ShoulderReturn_L",
+    "SM_TJ_ShoulderReturn_R",
+    "SM_TJ_ShoulderWeb_R",
+    "SM_TJ_ShoulderWeb_L",
+    "SM_TJ_ShoulderRamp_L",
+    "SM_TJ_ShoulderRamp_R",
+    "SM_TJ_BackInlet_L",
+    "SM_TJ_BackInlet_R",
+    "SM_TJ_TankBlend_L",
+    "SM_TJ_TankBlend_R"
+   ]
+  },
+  "frame": {
+   "M_TJ_V32_Screen": [
+    "SM_TJ_Bow"
+   ],
+   "M_TJ_V03_FramePaint": [
+    "SM_TJ_Bow",
+    "SM_TJ_AftFrame",
+    "SM_TJ_CanopyFlange_L",
+    "SM_TJ_CanopyFlange_R",
+    "SM_TJ_CapRim_L",
+    "SM_TJ_CapRim_R"
+   ],
+   "M_TJ_V06_SillPaint": [
+    "SM_TJ_Sill_L",
+    "SM_TJ_Sill_R"
+   ],
+   "M_TJ_V32_MovingBow": [
+    "SM_TJ_CanopyArch"
+   ]
+  },
+  "edge": {
+   "M_TJ_EdgePanels": [
+    "SM_TJ_InnerEdge_L",
+    "SM_TJ_OuterEdge_L",
+    "SM_TJ_InnerEdge_R",
+    "SM_TJ_OuterEdge_R"
+   ]
+  },
+  "rudder": {
+   "M_TJ_Rudder": [
+    "SM_TJ_FinRear",
+    "SM_TJ_FinRear"
+   ]
+  },
+  "door": {
+   "M_TJ_DoorPaint": [
+    "SM_TJ_FrontDoor_L",
+    "SM_TJ_FrontStep_L",
+    "SM_TJ_FrontLeaf_L",
+    "SM_TJ_FrontDoor_R",
+    "SM_TJ_FrontStep_R",
+    "SM_TJ_FrontLeaf_R",
+    "SM_TJ_FrontReturn_L",
+    "SM_TJ_FrontShoulder_L",
+    "SM_TJ_FrontReturn_R",
+    "SM_TJ_FrontShoulder_R",
+    "SM_TJ_MainLeaf_L",
+    "SM_TJ_V05_DoorFairing_L",
+    "SM_TJ_MainLeaf_R",
+    "SM_TJ_V05_DoorFairing_R"
+   ],
+   "M_TJ_DoorDigits": [
+    "SM_TJ_MainDoor_L",
+    "SM_TJ_MainDoor_R"
+   ]
+  },
+  "cuff": {
+   "M_TJ_V01_CuffEnamel": [
+    "SM_TJ_Cuff_L",
+    "SM_TJ_MainBand0_L",
+    "SM_TJ_MainBand1_L",
+    "SM_TJ_MainBand2_L",
+    "SM_TJ_Cuff_R",
+    "SM_TJ_MainBand0_R",
+    "SM_TJ_MainBand1_R",
+    "SM_TJ_MainBand2_R"
+   ]
+  },
+  "tank": {
+   "M_TJ_TankGrey": [
+    "SM_TJ_TankShell_L",
+    "SM_TJ_TankShell_R"
+   ]
+  }
+ },
+ "retained_numbered_sheets": {
+  "TJ • Covers • LA-5097": {
+   "users": 1,
+   "fake": true,
+   "texture_nodes": []
+  },
+  "TJ • V20 • Fin": {
+   "users": 1,
+   "fake": true,
+   "texture_nodes": []
+  },
+  "TJ • Fin • LA-5097": {
+   "users": 1,
+   "fake": true,
+   "texture_nodes": []
+  }
+ }
+}

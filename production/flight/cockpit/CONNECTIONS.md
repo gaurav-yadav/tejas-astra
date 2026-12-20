@@ -1,6 +1,6 @@
 # Who supplies each cockpit value?
 
-[r45 handoff and review](../MAC_MOTION.md) · [Mac checklist](../MAC_TODO.md) · [29 checkpoint](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r29/Tejas-Mk1-visual-r29.blend) · [29 seated view](../../evidence/mac-visual-r29/review.html#forward/29) · [26 card player](../../evidence/mac-visual-r26/cards.html#373) · [Installed layout evidence](RESEARCH.md#layout-choice-for-views-09-and-10) · [Windows checks](../FIRST_FLIGHT.md)
+[H01 handoff and review](../MAC_MOTION.md) · [Mac checklist](../MAC_TODO.md) · [29 checkpoint](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r29/Tejas-Mk1-visual-r29.blend) · [29 seated view](../../evidence/mac-visual-r29/review.html#forward/29) · [26 card player](../../evidence/mac-visual-r26/cards.html#373) · [Installed layout evidence](RESEARCH.md#layout-choice-for-views-09-and-10) · [Windows checks](../FIRST_FLIGHT.md)
 
 [Study 02 lab](instruments/index.html#close/climb) · [First demo](displays/index.html) · [r04 seated review](../../evidence/mac-cockpit-r04/review.md)
 
@@ -10,7 +10,7 @@
 
 ## Current local outputs · 20 December 2026 IST
 
-The [r45 master](../../../Tejas-Mk1.blend) carries five animated test displays. The [display check](../../evidence/mac-visual-r45/display-check.json) reports 235 sampled layouts across the 673-frame playback. Review the [seated view](../../evidence/mac-visual-r45/review.html#forward/45) and [landing state](../../evidence/mac-visual-r45/review.html#landing/45). The browser lab and simulated instrument readings remain separate from DCS. The notes below trace how the displays were developed.
+The [H01 master](../../../Tejas-Mk1.blend) carries five animated test displays. The [six lighting channels](../visual/hardware-h01/README.md#study-controls) and [switchable test border](../../evidence/hardware-h01/review.html#pilot/used/wide) are visual controls. No DCS device feeds them. The [r45 display check](../../evidence/mac-visual-r45/display-check.json) reports 235 sampled layouts across the inherited 673-frame playback. See [H01 from the seat](../../evidence/hardware-h01/review.html#pilot/used/original) for the new framing. The notes below trace how the displays were developed.
 
 The [13 display study](../../evidence/mac-visual-r13/review.md) brings the lab's three main faces into Blender through packed image sheets and constant keyed material offsets. The [manifest](../../evidence/mac-visual-r13/manifest.json) and [inputs](../../evidence/mac-visual-r13/inputs.json) record 235 synthetic artwork samples over 673 frames. Visual studies 13–29 inherit the main display playback. The original static cards remain packed as provenance. The [29 reopen record](../../evidence/mac-visual-r29/reopen.json) confirms frame 1, 46 packed images and 32 actions. The [29 cockpit](../../evidence/mac-visual-r29/review.html#forward/29) carries the 26 synthetic cards and [static paint beside the right instrument](../../evidence/mac-visual-r27/paint-check.json). The [left surround](../../evidence/mac-visual-r29/review.html#rim/pair/marks) is static trim. See the [installation evidence](RESEARCH.md#brow-and-upper-right-face--20-december-2026).
 

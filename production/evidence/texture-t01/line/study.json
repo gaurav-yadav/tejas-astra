@@ -1,0 +1,438 @@
+{
+ "study": "texture-t01",
+ "parent": "4ecc6ab7d798943d5d62cf6757e0e5c3bbd5b6f4d576543ca705380c385a9d67",
+ "sha256": "8afabfd21a13e502cddbbfd954155b36805ff66d1a5b22856c0a87157b8c1bb4",
+ "binary": "Tejas-Mk1-texture-t01.blend",
+ "blender": "5.1.1",
+ "amount": 1.0,
+ "scope": "full",
+ "livery": {
+  "skin": "IAF-5097",
+  "registration": "LA-5097",
+  "door_digits": "97",
+  "sources": {
+   "Cockpit/Textures/bezels.png": "f7cd7c734cc074f930b9e1f6edf584b6007da5c615a196d39d067b4dc370ecdd",
+   "Cockpit/Textures/keys.png": "e6d9fcec2b9f830876b66bbc77587ac87a7fbe29e4d7c2792e9ca36840d7e6cd",
+   "Liveries/IAF-5097/Covers.png": "4e6a46ef796368c67b8f1e3c49c36dd7372ff4a7440fccfb92a9f29472adb369",
+   "Liveries/IAF-5097/Tail.png": "8c74069f8b7afc9676c324dc2e9f3784c27ae224949087f8cc85dbbe119a94b5",
+   "Liveries/IAF-5097/livery.json": "755235259e132fda51a34a20f1869216bad2d12ed1d7845613a63dfa2ce1f61e",
+   "Textures/Common/flank-returns.png": "df13537ebe4fc9a0a4dda0b29b5ad5243c759f5aea0a07d6b64946f830f30f8d",
+   "Textures/Common/nozzle.png": "62e7d09732416dd3e6d4995008e4de6d9f8fabced409263e1b9f5a3a5ea04601",
+   "Textures/Common/upper-paint.png": "b92851cc065cb8b1aca80603852ee8bb50d0904d94b66c05f03252592f9c3ff9",
+   "Textures/Common/wing-stencils.png": "8fdcf135f6c6918804bc9992af2163e2f9c967c61fabf2d32b376ea02ff7fa5e",
+   "Textures/IAF/Cheeks.png": "fbc696b05ca21328ed584b9e46f97497e76aeb8cbc71d01f9bd200e7168c67a6",
+   "Textures/IAF/Covers.png": "bfa98ed0ad73a584819e055e00d06d9f9f9b83d0f73f8eb7e698447eeefacded",
+   "Textures/IAF/Fuselage.png": "ef108ee6ec1767ec1d14dad3fa3f892cca554c721043aff360fb0bccbd48334b",
+   "Textures/IAF/Intake.png": "92222efe85cffa90f42bf2062e70d8514c184802028a910679b581af6f642b2e",
+   "Textures/IAF/Tail.png": "bed7bb570e564d0d74c399074516608ef254831eac6eb51e4b8a0112b1f660d8",
+   "Textures/IAF/Wings.png": "6896ba17c1137cc85b5c6a2d4a75bd0495a65ce75af84e900dafff8f91a4faec"
+  }
+ },
+ "recipe": {
+  "cloth.py": "fdd2cb6be4e564a806a323075287e54955728c8a260d27ab058c74a536fa7fb7",
+  "fields.py": "28a8397b05acc68cd6f4ae32345890cd92523a06e99f4a8a4f66b719ebde41a9",
+  "finish.py": "3bede98fbc4ca3853f76258f1b11a5f8a74b7a71426d0c69370028c356ab51a6",
+  "gear.py": "b191c0a2dbdef40affdcffb8a0b291e2b827d69971ec326d831213844a7b725a",
+  "hood.py": "f50b795305e83469b43967b2011d4ea4a690ce8f660ec8dc14b96ae2c321537d",
+  "livery.py": "db3da698eda20de3721b5d2f87b0d0d584dec0e158d50371e3986594f129fa07",
+  "study.py": "4212bb1444f76c3f4823a91df1441b27aa5dbc7c760d9db7b95f7c53cf1c6be4",
+  "tanks.py": "11944033b7136c462bda1a7eb197f2aec0cfbec7943c80054a7e5d2341c2cd1a"
+ },
+ "inherited": {
+  "timeline": {
+   "count": 4,
+   "sha256": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7"
+  },
+  "objects": {
+   "count": 640,
+   "sha256": "d5f3b5ccbf617246813c3fac04e549bd2ff373a40480d3a6cd3fc74e0b7f5210"
+  },
+  "shapes": {
+   "count": 383,
+   "sha256": "a420b2ce1a4a260541f53ed85c40e3d1ecc321dc25b2739b17d2726dcfde9c2e"
+  },
+  "curves": {
+   "count": 208,
+   "sha256": "2d6f0d9dd2691fbaa932861f500a619c1154d2ace5c4e49e03d5bcdcd714c002"
+  },
+  "uvs": {
+   "count": 336,
+   "sha256": "0632c6d8e9f88e381f41415c1656f8f566cc49e1e07024c7c2102ce02f4e69fd"
+  },
+  "slots": {
+   "count": 640,
+   "sha256": "da11f428c9351dfd6930077a2819f367d6efe7d3f93af0fefea0b218104d03b2"
+  },
+  "eyes": {
+   "count": 4,
+   "sha256": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e"
+  },
+  "lighting": {
+   "count": 6,
+   "sha256": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6"
+  },
+  "actions": {
+   "count": 32,
+   "sha256": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6"
+  },
+  "packed": {
+   "count": 48,
+   "sha256": "3a76427db65e1ed6b58778f6ed9b0bb1a563c79755ff3be8017a1a0818de6af0"
+  }
+ },
+ "materials": {
+  "M_TJ_Delta": {
+   "group": "T01 • Wings satin",
+   "amount": 0.54,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_EdgePanels": {
+   "group": "T01 • Wings satin",
+   "amount": 0.54,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_Airframe": {
+   "group": "T01 • Airframe satin",
+   "amount": 1.0,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_FinPaint": {
+   "group": "T01 • Fin satin",
+   "amount": 0.872,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_Rudder": {
+   "group": "T01 • Fin satin",
+   "amount": 0.872,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_Shoulders": {
+   "group": "T01 • Cheeks satin",
+   "amount": 0.93,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_TitaniumA": {
+   "group": "T01 • Petal finish",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_TitaniumB": {
+   "group": "T01 • Petal finish",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_TitaniumC": {
+   "group": "T01 • Petal finish",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_TitaniumD": {
+   "group": "T01 • Petal finish",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V04_GreyKey": {
+   "group": "T01 • Key caps",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V04_BrickKey": {
+   "group": "T01 • Key caps",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V04_CoolKey": {
+   "group": "T01 • Key caps",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V04_SeaKey": {
+   "group": "T01 • Key caps",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V04_KeypadInk": {
+   "group": "T01 • Key recesses",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V04_Leader_left": {
+   "group": "T01 • Display surrounds",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V04_Leader_centre": {
+   "group": "T01 • Display surrounds",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V04_Leader_right": {
+   "group": "T01 • Display surrounds",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V35_SquareBorders": {
+   "group": "T01 • Bezel keys",
+   "amount": 1.0,
+   "specular_level": 0.334,
+   "coat": null
+  },
+  "M_TJ_V01_KeyRings": {
+   "group": "T01 • Bezel keys",
+   "amount": 1.0,
+   "specular_level": 0.334,
+   "coat": null
+  },
+  "M_TJ_V01_DisplayPaint": {
+   "group": "T01 • Panel coating",
+   "amount": 1.0,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_V03_Bezel": {
+   "group": "T01 • Panel coating",
+   "amount": 1.0,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_V03_Oxide": {
+   "group": "T01 • Panel coating",
+   "amount": 1.0,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_V03_Gunmetal": {
+   "group": "T01 • Panel coating",
+   "amount": 1.0,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_V03_Graphite": {
+   "group": "T01 • Panel coating",
+   "amount": 1.0,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_Study_GreyKey": {
+   "group": "T01 • Panel coating",
+   "amount": 1.0,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_V03_Edge": {
+   "group": "T01 • Panel coating",
+   "amount": 1.0,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_Study_EdgeLit": {
+   "group": "T01 • Panel coating",
+   "amount": 1.0,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_V01_KeyBorders": {
+   "group": "T01 • Panel coating",
+   "amount": 0.65,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_V03_Panel": {
+   "group": "T01 • Panel coating",
+   "amount": 0.436,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_Study_Pearl": {
+   "group": "T01 • Panel coating",
+   "amount": 0.53,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_V03_Key": {
+   "group": "T01 • Panel coating",
+   "amount": 1.0,
+   "specular_level": 0.349,
+   "coat": 0.008
+  },
+  "M_TJ_V03_Dash": {
+   "group": "T01 • Dash powdercoat",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V03_Hood": {
+   "group": "T01 • Hood powdercoat",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_Study_RubberLip": {
+   "group": "T01 • Shroud rubber",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_TankGrey": {
+   "group": "T01 • Tank shell satin",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_TankCap": {
+   "group": "T01 • Tank cap satin",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_TankJoin": {
+   "group": "T01 • Tank join satin",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_Tyre": {
+   "group": "T01 • Tyre shoulder sheen",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_ContactBand": {
+   "group": "T01 • Dry running band",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V01_MainDisc": {
+   "group": "T01 • Wheel face deposits",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_WheelFace": {
+   "group": "T01 • Wheel face deposits",
+   "amount": 0.65,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V02_MainOuterRecess": {
+   "group": "T01 • Wheel face deposits",
+   "amount": 0.6,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_Cast": {
+   "group": "T01 • Cast paint patina",
+   "amount": 0.8,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V31_PanCloth": {
+   "group": "T01 • Cushion cloth response",
+   "amount": 1.0,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_V05_HeadCloth": {
+   "group": "T01 • Head pad cloth response",
+   "amount": 0.8,
+   "specular_level": null,
+   "coat": null
+  },
+  "M_TJ_Satin": {
+   "group": "T01 • Accessories satin",
+   "amount": 0.69,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_V03_FramePaint": {
+   "group": "T01 • Accessories satin",
+   "amount": 0.69,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_Study_BrakePaint": {
+   "group": "T01 • Accessories satin",
+   "amount": 0.69,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_Study_BrakeEdge": {
+   "group": "T01 • Accessories satin",
+   "amount": 0.69,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_V20_Cap": {
+   "group": "T01 • Accessories satin",
+   "amount": 0.69,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_PaleNose": {
+   "group": "T01 • Light paint satin",
+   "amount": 0.525,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_DoorPaint": {
+   "group": "T01 • Light paint satin",
+   "amount": 0.525,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_DoorDigits": {
+   "group": "T01 • Light paint satin",
+   "amount": 0.525,
+   "specular_level": 0.29,
+   "coat": 0.009
+  },
+  "M_TJ_IntakeLip": {
+   "group": "T01 • Light paint satin",
+   "amount": 0.525,
+   "specular_level": 0.29,
+   "coat": 0.009
+  }
+ },
+ "packed_additions": {
+  "TJ • T01 • Bezel contact": "f7cd7c734cc074f930b9e1f6edf584b6007da5c615a196d39d067b4dc370ecdd",
+  "TJ • T01 • Flank returns": "df13537ebe4fc9a0a4dda0b29b5ad5243c759f5aea0a07d6b64946f830f30f8d",
+  "TJ • T01 • Key contacts": "e6d9fcec2b9f830876b66bbc77587ac87a7fbe29e4d7c2792e9ca36840d7e6cd",
+  "TJ • T01 • Livery Covers": "4e6a46ef796368c67b8f1e3c49c36dd7372ff4a7440fccfb92a9f29472adb369",
+  "TJ • T01 • Livery Tail": "8c74069f8b7afc9676c324dc2e9f3784c27ae224949087f8cc85dbbe119a94b5",
+  "TJ • T01 • Petal grain": "62e7d09732416dd3e6d4995008e4de6d9f8fabced409263e1b9f5a3a5ea04601",
+  "TJ • T01 • Trim Covers": "bfa98ed0ad73a584819e055e00d06d9f9f9b83d0f73f8eb7e698447eeefacded",
+  "TJ • T01 • Trim Tail": "bed7bb570e564d0d74c399074516608ef254831eac6eb51e4b8a0112b1f660d8",
+  "TJ • T01 • Upper paint": "b92851cc065cb8b1aca80603852ee8bb50d0904d94b66c05f03252592f9c3ff9",
+  "TJ • T01 • Wing type": "8fdcf135f6c6918804bc9992af2163e2f9c967c61fabf2d32b376ea02ff7fa5e"
+ },
+ "treatment": {
+  "name": "Line service",
+  "file": "Line-service.json",
+  "source": "599d4e7e7db53cbf46100bca29c3d282b7024a34a4568209c5f299640de02bb3",
+  "previous": "bf4fc7407c17f53294c3ddc9d5c0f181270532786e7b7d917fc8fb2e88aed814",
+  "script": "e728dab1508c9ae815ec99af33390e77bf9b0289c8d7878d425183d970b89f34",
+  "printing": {
+   "Root boundary": 0.65,
+   "No step": 0.83
+  }
+ }
+}

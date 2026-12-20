@@ -56,4 +56,4 @@ The proposed reproducible baseline is **[DCS 2.9.33.31054.1, 9 December 2026](ht
 2. If it needs a paid module, copied files, a main-install change or a warm-up flight in another plane, drop that dependency. Try the original minimal panel with a separately verified flight provider.
 3. Prove the chosen flight provider, controls and instruments together in [one test aircraft after a restart](FIRST_FLIGHT.md#integration-check-before-the-tejas-export). Only then bring in the clean Tejas exterior on an export copy and run the ground, circuit and reload checks. Preserve the only editable [master](../../Tejas-Mk1.blend).
 
-**Status.** This is a feasibility study. The working file is [r45](../../Tejas-Mk1.blend). P5-r04 is the recorded exterior pass. The first-flight tests are unrun. A flyable demonstration and the [P6 runtime review](../QUALITY_GATES.md) have different acceptance criteria.
+**Status.** This is a feasibility study. The working file is [H01](../../Tejas-Mk1.blend). P5-r04 is the recorded exterior pass. The first-flight tests are unrun. A flyable demonstration and the [P6 runtime review](../QUALITY_GATES.md) have different acceptance criteria.
