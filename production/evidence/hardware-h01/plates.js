@@ -99,7 +99,9 @@ window.H01 = {
    ],
    "looks": [
     "original",
-    "used"
+    "used",
+    "dark",
+    "check"
    ]
   },
   "fixing": {
@@ -108,7 +110,8 @@ window.H01 = {
     1149
    ],
    "looks": [
-    "original"
+    "original",
+    "used"
    ]
   },
   "grip": {
@@ -118,7 +121,9 @@ window.H01 = {
    ],
    "looks": [
     "original",
-    "used"
+    "used",
+    "dark",
+    "check"
    ]
   },
   "action": {
@@ -128,7 +133,8 @@ window.H01 = {
    ],
    "looks": [
     "original",
-    "used"
+    "used",
+    "dark"
    ]
   },
   "pilot": {
@@ -138,11 +144,13 @@ window.H01 = {
    ],
    "looks": [
     "original",
+    "clay",
+    "clean",
     "used",
     "off",
-    "wide",
     "dark",
-    "low"
+    "low",
+    "wide"
    ]
   },
   "sunSeat": {
@@ -162,7 +170,8 @@ window.H01 = {
    ],
    "looks": [
     "original",
-    "used"
+    "used",
+    "dark"
    ]
   },
   "glass": {
@@ -172,7 +181,14 @@ window.H01 = {
    ],
    "looks": [
     "original",
-    "used"
+    "clay",
+    "clean",
+    "used",
+    "off",
+    "dark",
+    "black",
+    "print",
+    "wide"
    ]
   },
   "bezel": {
@@ -182,7 +198,12 @@ window.H01 = {
    ],
    "looks": [
     "original",
-    "used"
+    "clay",
+    "clean",
+    "used",
+    "dark",
+    "black",
+    "print"
    ]
   },
   "mount": {
@@ -192,6 +213,7 @@ window.H01 = {
    ],
    "looks": [
     "original",
+    "clay",
     "used"
    ]
   },
@@ -202,7 +224,9 @@ window.H01 = {
    ],
    "looks": [
     "original",
-    "used"
+    "used",
+    "black",
+    "print"
    ]
   },
   "rake": {

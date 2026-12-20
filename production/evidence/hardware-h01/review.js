@@ -81,10 +81,13 @@
     const candidates=inventory[current].looks
     const matching={
       original:'used',clean:'used',used:'original',clay:'used',off:'used',lit:'off',
-      dark:'low',low:'dark',check:'dark',keys:'black',print:'black',black:'dark',wide:'used',
+      dark:candidates.includes('low')?'low':'black',low:'dark',check:'dark',keys:'black',print:'black',black:'dark',wide:'used',
       Aclean:'Bclean',Bclean:'Aclean',Aclay:'Bclay',Bclay:'Aclay'
     }[mode]
-    return candidates.includes(matching)?matching:candidates.find(m=>m!==mode)
+    if(candidates.includes(matching))return matching
+    const night=['dark','low','check','black','keys','print']
+    // Prefer a second shot from the same ambient rig when available.
+    return candidates.find(m=>m!==mode&&night.includes(m)===night.includes(mode))||candidates.find(m=>m!==mode)
   }
   function hash(){
     const path='#'+current+'/'+mode+(compare?'/'+left:'')+($('sources').open?'/source-'+ref:'')

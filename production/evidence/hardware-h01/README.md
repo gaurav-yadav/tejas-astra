@@ -22,6 +22,7 @@ The study branches from the selected [r45 aircraft](../../../Tejas-Mk1.blend). I
 | What glows? | [Day and night](review.html#panel/light-test/levels) · [Digits and fixed letters](review.html#panel/light-test/zones/text) · [LCD edge](review.html#panel/light-test/zones/rim) · [Amber lens](review.html#panel/light-test/zones/lamp) |
 | How did the display controls change? | [Early A and B](review.html#studybezel/Aclean/Bclean) · [Revised upper left](review.html#bezel/used/original) · [Projecting BRT knob](review.html#bRight/used/source-C) |
 | Does the model still work at seat distance? | [Eye point](review.html#pilot/used/original) · [Dimmed](review.html#pilot/low/dark) · [Original test film framing](review.html#pilot/wide/used) |
+| What stays dark on a display surround? | [CON and leader marks](review.html#bezel/print/black) · [BRT label](review.html#bRight/print/black) · [Glass and screen](review.html#glass/dark/black) · [Daylight reflection](review.html#glass/off) |
 | How did the two exterior samples change? | [Starboard access panel](review.html#plate/used/original) · [Rear sheet metal](review.html#metal/used/original) |
 
 Open `review.html` from a local checkout. **Light test** compares four actual renders at the same crop. Use **Inspect** to switch between the full face, three cap shapes, two-line labels, arrows, screen edge, dials and indicator. Switch between **Finish**, **Day to night** and **Light zones** to keep the selected detail in view. Select any image to open the full shot.
@@ -29,6 +30,10 @@ Open `review.html` from a local checkout. **Light test** compares four actual re
 For two-way inspection, **Compare** places the current render on the right. Choose the left render below it and drag the divider. Use **C** for comparison, **F** for a larger view, **R** for the reference and the arrow keys for adjacent views. The ↗ beside the image opens the full-size frame. The reference card reads the existing local library when available. A clone without the library keeps the comparison renders and links to the original publishers. The viewer makes no automatic internet requests.
 
 ## Why the buttons differ
+
+| [Rolled caps in daylight](review.html#keys/used/original) | [The same caps at night](review.html#keys/dark/used) |
+|---|---|
+| ![Round VAL, square zero, and the arrow key in their individual wells](frames/keys.used.webp) | ![Key lettering and fixed markings under low ambient light](frames/keys.dark.webp) |
 
 **The evidence for the centre panel is particularly good.** [DELOPT's company history](https://www.delopt.co.in/about-us/) ties its multifunction up-front control panel to the LCA Tejas programme. Its [product description](https://www.delopt.co.in/avionics-solutions-lca-tejas-aircraft-solution-cockpit-display-vme-i-o-card/) identifies illuminated programmable keys and a colour LCD intended for day and night use. The [front photograph](https://www.delopt.co.in/wp-content/uploads/2022/10/up-front-control-panel.jpg) supports a visual count of 38 faces, arranged in groups around a dark window. The [flight frame at 03:26](https://www.youtube.com/watch?v=aneh4XkzOgY&t=206s) supports the family resemblance in an installed cockpit. Indexed copies of CEMILAC’s 2019 type approval compendium list two Deepti Electronics panel entries, [1601 on page 20](https://www.drdo.gov.in/drdo/sites/default/files/inline-files/TA_Compendium_New-23.09.2019.pdf#page=20) and [1880 on page 23](https://www.drdo.gov.in/drdo/sites/default/files/inline-files/TA_Compendium_New-23.09.2019.pdf#page=23). Neither entry establishes which face is visible in the photograph or which revision flew in a particular aircraft. The original PDF addresses have returned errors. The page and approval numbers are included for lookup.
 
@@ -40,6 +45,10 @@ For two-way inspection, **Compare** places the current render on the right. Choo
 | Lower row | [The moving view at 03:28](https://www.youtube.com/watch?v=aneh4XkzOgY&t=208s) shows two short dark controls, a red-topped item, two larger dark knobs and a separate end element. | A pair of dark stems, three indexed fluted dials, bushings and an amber lens. The stems, tick positions, grip texture, pointer angles and lens grid are proposals. There is no inferred travel or operating state. |
 | Display perimeters | [Frontlines left](https://www.youtube.com/watch?v=aneh4XkzOgY&t=206s) and [IAF right at LIMA](https://www.youtube.com/watch?v=osG6GuHuBPg&t=187s) show different round and square control families, a stepped frame and a projecting upper knob. | Five square keys across each horizontal edge and four round keys down each side. The upper corners have a narrow + / CON / − insert and a fluted BRT knob. The shallow optical flange clears the label from the review angle. Lower labels stay open. |
 | Surround and auxiliary windows | [Udayblr's cockpit exhibit](https://commons.wikimedia.org/wiki/File:Tejas_Cockpit_image_1.jpg) shows ear fixings and lower corner inserts. The flight view shows the divided windows over the left display. | Separate slotted fittings, split windows and two vertical strips with smaller caps. Their captions, individual illumination and precise hardware remain unverified. The small adjacent windows are deliberately quiet. |
+
+| [Display corner by day](review.html#bezel/used/source-Flx) | [Printed marks at night](review.html#bezel/print/black) |
+|---|---|
+| ![Display corner with slotted fixing and contrast insert](frames/bezel.used.webp) | ![Contrast insert and line marks light on the frame while the screen is off](frames/bezel.print.webp) |
 
 The small plus and minus signs and BRT marking are clearer in [Arunachaleswaran et al., figure 2, page 3](https://conference.ptu.ac.in/CNRE21/59.pdf#page=3). The paper does not establish an exact Mk1 production installation. [The 2016 exhibit of three display units](https://commons.wikimedia.org/wiki/File:Tejas_MFD_1.jpg) includes naval signage and taller outer units. The square centre unit informed the shapes only where other views corroborate them. H01 keeps the project’s three square screen planes. The centre surround is the least certain of the three.
 
@@ -62,6 +71,10 @@ Look closely at the [daylight comparison](review.html#panel/lit/off). The letter
 The [Su-30MKI cockpit comparison](https://www.ajaishukla.com/2012/01/samtel-poised-to-take-off-with-air.html), the [community Su-30MK previews](https://forum.dcs.world/topic/247098-dcs-su-30mk-mod/page/54/) and [Charvi94’s Hornet treatment](https://files.digitalcombatsimulator.com/en/files/3307484/) informed visual familiarity, dark surrounds and the balance between wear and readability. The shapes were built for this scene. No other module's meshes, textures, cockpit code or screenshots are included.
 
 At the [pilot’s seat](review.html#pilot/dark/low), **Night** is the preferred presentation. In the full-resolution dim view, the main legends are still recognisable, while the small alphabet groups and fine display marks are difficult to read. The [matched lower-row test](review.html#panel/light-test/zones/lamp) shows how much attention the orange lamp attracts. It stays off in normal presentations.
+
+| [Indicator off](frames/grip.dark.webp) | [Indicator check](review.html#grip/check/dark) |
+|---|---|
+| ![Two dial pointers and a dark amber window](frames/grip.dark.webp) | ![Light through the amber grid without changing the dial lighting](frames/grip.check.webp) |
 
 ## What remains provisional
 
