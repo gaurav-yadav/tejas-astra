@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From the seat · Tejas Mk1 · Visual 36</title>
+<style>
+:root{color-scheme:dark;--back:#0c141b;--sheet:#121f29;--line:#2c404e;--read:#eff5f6;--weak:#9eb6c5;--tint:#9ef1dc;--warn:#ff9973;--num:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--back);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--read);font-size:15px}
+main{width:min(1800px,100%);padding:26px clamp(12px,2.7vw,48px);margin:auto}
+header,.bar,.tools,.gaze,nav,.line,.caption,.meta,.foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.bar,.line,.caption,.meta,.foot{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:17px}
+h1{margin:3px 0 0;letter-spacing:-.038em;font-size:clamp(25px,2.65vw,41px);line-height:1.06}
+.eyebrow,.label,.tiny{font:600 11px var(--num);letter-spacing:.1em;text-transform:uppercase;color:var(--tint)}
+a{color:var(--tint);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#479d937d}
+a:hover{color:white;text-decoration-color:white}
+nav{column-gap:18px;font-size:14px}p{font-size:14px;line-height:1.5;color:var(--weak);margin:9px 0 0}
+button,select{font-family:inherit;line-height:1.24;font-weight:600;font-size:14px;color:inherit;background:var(--sheet);border:1px solid var(--line);border-radius:7px;padding:9px 13px;cursor:pointer;min-height:36px}
+button[aria-pressed=true]{background:var(--tint);color:#0b2928;border-color:var(--tint)}
+button:hover,select:hover{border-color:var(--tint)}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #ffd189;outline-offset:3px}
+.bar{padding:16px 0}.gaze{gap:5px}.gaze button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:94px;padding:9px 13px}
+.gaze small{font:11.5px var(--num);color:var(--weak)}
+.gaze [aria-pressed=true] small{color:#15534b}.cluster{display:flex}.cluster button{border-radius:0}
+.cluster button:first-child{border-radius:7px 0 0 7px}.cluster button:last-child{border-radius:0 7px 7px 0}
+.tools{gap:8px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(305px,24vw,399px);gap:18px;align-items:start}
+section,aside,figure{min-width:0;margin:0}.photo,.raw{background:#152631;border-radius:8px;overflow:hidden;position:relative}
+.photo{aspect-ratio:16/9}.photo img{width:100%;height:100%;display:block}.photo svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.outline{fill:transparent;stroke:none;stroke-width:1.6;cursor:pointer;vector-effect:non-scaling-stroke}
+.marks .outline{stroke:#93eada;stroke-opacity:.84}
+.marks .on,.outline:hover{stroke:#f6c575;stroke-width:2.2;fill:#f6b85716}
+.dots{opacity:0;pointer-events:none}.marks .dots{opacity:.93}.dots circle{fill:var(--warn);stroke:#290d0b;stroke-width:.5}
+.caption{color:var(--weak);font:12px var(--num);padding:12px 0 9px}
+.note{font-size:17px;line-height:1.45;max-width:83ch;margin:4px 0}
+.legend,.hint{color:var(--weak);font-size:13px;line-height:1.45;margin-top:7px}.coral{color:var(--warn)}
+aside{border-left:1px solid var(--line);padding-left:18px}
+select{height:36px;max-width:100%;font-size:14px;padding:5px 12px}
+.label{color:var(--weak)}.meta{margin:13px 0 6px;font:12px var(--num)}
+.meta strong{color:var(--tint)}.meta span{color:var(--weak)}
+.raw{position:relative;display:block;padding:0;width:100%;height:clamp(171px,13.5vw,239px);border:1px solid var(--line);
+background:repeating-linear-gradient(-45deg,#121f29,#121f29 6px,#172832 6px,#172832 7px)}
+.raw[aria-pressed=true]{border-color:var(--tint);background-color:var(--back)}
+.raw img{position:absolute;max-width:none;max-height:none;width:auto;height:auto;display:block}
+.raw.empty::after{content:"Outside this frame";position:absolute;left:0;right:0;top:46%;color:var(--weak);font:13px var(--num)}
+#counts{font-size:14px;color:var(--read);line-height:1.5;margin:14px 0 6px}
+#counts strong{font-family:var(--num);color:var(--tint)}
+.foot{border-top:1px solid var(--line);margin-top:22px;padding:16px 0;font-size:13px;color:var(--weak)}
+.foot div{display:flex;gap:17px;flex-wrap:wrap}
+kbd{font:12px var(--num);background:var(--sheet);border:1px solid var(--line);padding:2px 5px;border-radius:4px;color:var(--read)}
+[hidden]{display:none!important}#state{color:#ffc584;font-size:13px}
+@media(max-width:1190px){.bar{align-items:start}.tools{gap:6px}.gaze button{min-width:0;padding:8px 10px}.layout{gap:14px}aside{padding-left:14px}}
+@media(max-width:1000px){.layout{grid-template-columns:minmax(0,1fr);gap:20px}aside{padding:14px 0 0;border-left:0;border-top:1px solid var(--line)}.results{display:grid;grid-template-columns:1fr 1fr;gap:12px}.raw{height:196px}.gaze{width:100%;display:grid;grid-template-columns:repeat(5,1fr)}.gaze button{min-width:0;width:100%}.note{font-size:16px}.bar{padding:13px 0}}
+@media(max-width:620px){main{padding-top:17px}nav{font-size:13px;gap:12px}header{gap:13px;padding-bottom:14px}.gaze{grid-template-columns:repeat(6,1fr)}
+.gaze button{grid-column:span 2;font-size:13px;padding:7px 10px}.gaze button:nth-child(n+4){grid-column:span 3}.gaze small{font-size:11px}.tools{justify-content:space-between;width:100%}
+.tools button{font-size:12px;padding:7px 9px;min-height:35px}.results{display:block}.raw{height:177px}.caption{font-size:11px;gap:6px}.note{font-size:15px}.hint{font-size:13px}.label{font-size:10px}.foot{row-gap:17px}.foot div{row-gap:9px}}
+</style></head>
+<body><main>
+<header>
+<div><div class="eyebrow">Tejas Mk1 <span aria-hidden="true"> / </span> Visual 36</div>
+<h1>From the seat</h1></div>
+<nav><a href="review.md">Findings</a><a href="../mac-visual-r36/review.html#hand/change">Grip and seat</a><a href="../mac-visual-r36/Tejas-Mk1-visual-r36.blend">Blender ↗</a></nav>
+</header>
+<div class="bar">
+<div class="gaze" id="angles" aria-label="Gaze and horizontal field of view"></div>
+<div class="tools">
+<div class="cluster" id="lights" aria-label="Light"></div>
+<div class="cluster" id="widths" aria-label="Full view size"></div>
+<button id="mark" aria-pressed="false">Guides</button>
+</div>
+</div>
+<div class="layout">
+<section aria-label="Full view">
+<div class="photo" id="photo"><img id="frame" alt=""><svg viewBox="0 0 1280 720" aria-hidden="true" id="svg"></svg></div>
+<div class="caption"><span id="camera"></span><a id="native" target="_blank" rel="noopener">Original image ↗</a><span>F373 · TEST DATA</span></div>
+<div id="state" role="alert"></div>
+<div class="note" id="note" aria-live="polite"></div>
+<div id="legend" class="legend" hidden>Mint outlines show the display surfaces. Gold marks the selection. <span class="coral">Orange dots</span> show samples hidden by the grip.</div>
+<div class="hint">Choose a face in the image or from the list. All views share one provisional eye position. Only gaze, field of view, light and resolution change.</div>
+</section>
+<aside aria-label="Pixel comparison">
+<div class="line"><span class="label">Native crops</span><select id="subject" aria-label="Display to inspect"></select></div>
+<div id="results" class="results"></div>
+<div id="counts"></div>
+<div class="hint">Each source pixel uses one CSS pixel here. Stripes fall outside the frame. Both resolutions were rendered separately.</div>
+</aside></div>
+<footer class="foot"><div><span><kbd>←</kbd> <kbd>→</kbd> Gaze</span><span><kbd>L</kbd> Light</span><span><kbd>R</kbd> Resolution</span><span><kbd>G</kbd> Guides</span></div>
+<div><span>Visual study · synthetic figures · DCS pending</span><a href="field.json">Ray samples</a><a href="captures.json">Camera records</a></div></footer>
+</main>
+<script>
+const data={"widths":[1280,1920],"lights":["day","dim"],"frame":373,"grid":31,"preview":false,"poses":{"level":{"pitch":0,"hfov":92,"in_frame":{"left":{"off_frame":806,"display":155},"centre":{"off_frame":961},"right":{"off_frame":806,"display":155}},"outlines":{"left":[[363.407,859.795],[515.483,859.795],[521.067,694.793],[375.811,694.793]],"centre":[[563.239,988.204],[716.761,988.204],[713.287,815.895],[566.713,815.895]],"right":[[764.517,859.795],[916.593,859.795],[904.189,694.793],[758.933,694.793]],"standbyL":[[433.464,642.469],[497.775,642.469],[500.355,639.827],[502.917,576.341],[500.596,573.8],[437.561,573.8],[434.983,576.341],[431.15,639.827]],"standbyR":[[782.225,642.469],[846.536,642.469],[848.85,639.827],[845.017,576.341],[842.439,573.8],[779.404,573.8],[777.082,576.341],[779.645,639.827]],"menu":[[614.63,709.422],[704.565,709.422],[707.225,706.63],[706.419,615.647],[703.745,612.924],[614.953,612.924],[612.292,615.647],[611.956,706.63]],"stripL":[[326.067,728.106],[345.831,728.106],[346.884,727.244],[351.058,676.734],[350.16,675.896],[330.687,675.896],[329.645,676.734],[325.162,727.244]],"stripR":[[934.169,728.106],[953.933,728.106],[954.838,727.243],[950.355,676.734],[949.313,675.896],[929.84,675.896],[928.942,676.734],[933.116,727.243]],"stripLb":[[319.874,798.083],[340.028,798.083],[341.103,797.187],[345.442,744.68],[344.529,743.809],[324.677,743.809],[323.614,744.68],[318.953,797.187]],"stripRb":[[939.971,798.083],[960.126,798.083],[961.047,797.187],[956.386,744.68],[955.323,743.809],[935.471,743.809],[934.557,744.68],[938.897,797.187]]},"blocked":{"left":[],"centre":[],"right":[]}},"forward":{"pitch":-17,"hfov":92,"in_frame":{"left":{"display":961},"centre":{"display":928,"SM_TJ_In_GripCap":20,"SM_TJ_In_GripCrown":13},"right":{"display":961}},"outlines":{"left":[[408.102,609.224],[535.604,609.224],[533.304,485.118],[402.992,485.118]],"centre":[[578.762,695.112],[701.238,695.112],[702.534,577.818],[577.467,577.818]],"right":[[744.396,609.224],[871.898,609.224],[877.009,485.118],[746.697,485.118]],"standbyL":[[450.505,442.05],[509.51,442.05],[511.73,439.824],[510.512,384.74],[508.169,382.469],[448.558,382.469],[446.341,384.74],[448.162,439.824]],"standbyR":[[770.49,442.05],[829.495,442.05],[831.838,439.824],[833.66,384.74],[831.442,382.469],[771.831,382.469],[769.488,384.74],[768.27,439.824]],"menu":[[617.381,496.819],[697.565,496.819],[700.007,494.597],[701.657,419.206],[699.245,416.856],[616.721,416.856],[614.279,419.206],[614.967,494.597]],"stripL":[[362.291,511.555],[379.775,511.555],[380.613,510.88],[378.783,470.471],[377.878,469.786],[360.267,469.786],[359.426,470.471],[361.39,510.88]],"stripR":[[900.225,511.555],[917.709,511.555],[918.61,510.88],[920.575,470.471],[919.734,469.786],[902.122,469.786],[901.217,470.471],[899.388,510.88]],"stripLb":[[364.87,564.757],[382.192,564.757],[383.022,564.094],[381.226,524.435],[380.33,523.763],[362.883,523.763],[362.05,524.435],[363.978,564.094]],"stripRb":[[897.808,564.757],[915.13,564.757],[916.022,564.094],[917.951,524.435],[917.117,523.763],[899.67,523.763],[898.774,524.435],[896.978,564.094]]},"blocked":{"left":[],"centre":[[620.239,693.259],[624.191,693.259],[628.144,693.259],[632.096,693.259],[636.048,693.259],[640.0,693.259],[643.952,693.259],[647.904,693.259],[651.857,693.259],[655.809,693.259],[659.761,693.259],[663.713,693.259],[667.665,693.259],[671.617,693.259],[675.57,693.259],[679.522,693.259],[683.474,693.259],[687.426,693.259],[691.378,693.259],[636.045,689.548],[640.0,689.548],[643.955,689.548],[647.91,689.548],[651.865,689.549],[655.819,689.549],[659.774,689.549],[663.729,689.549],[667.684,689.548],[671.639,689.548],[675.593,689.548],[679.548,689.548],[683.503,689.548],[655.83,685.833]],"right":[]}},"look":{"pitch":-30,"hfov":92,"in_frame":{"left":{"display":961},"centre":{"display":928,"SM_TJ_In_GripCap":20,"SM_TJ_In_GripCrown":13},"right":{"display":961}},"outlines":{"left":[[422.272,457.464],[541.983,457.464],[535.386,343.217],[407.618,343.217]],"centre":[[584.143,531.018],[695.857,531.018],[699.349,429.479],[580.651,429.479]],"right":[[738.017,457.464],[857.728,457.464],[872.382,343.217],[744.614,343.217]],"standbyL":[[451.304,301.168],[510.06,301.168],[512.167,298.958],[508.323,243.134],[505.827,240.784],[445.158,240.784],[443.066,243.134],[448.817,298.958]],"standbyR":[[769.94,301.168],[828.696,301.168],[831.183,298.958],[836.934,243.134],[834.842,240.784],[774.173,240.784],[771.677,243.134],[767.832,298.958]],"menu":[[617.915,354.418],[696.206,354.418],[698.637,352.298],[701.909,278.327],[699.539,275.956],[616.605,275.956],[614.174,278.327],[615.539,352.298]],"stripL":[[370.257,368.394],[387.24,368.394],[387.993,367.757],[382.537,329.062],[381.581,328.397],[364.218,328.397],[363.457,329.062],[369.318,367.757]],"stripR":[[892.76,368.394],[909.743,368.394],[910.682,367.757],[916.543,329.062],[915.782,328.397],[898.419,328.397],[897.463,329.062],[892.007,367.757]],"stripLb":[[377.696,417.661],[394.21,417.661],[394.945,417.058],[389.789,380.491],[388.862,379.862],[371.989,379.862],[371.246,380.491],[376.785,417.058]],"stripRb":[[885.79,417.661],[902.304,417.661],[903.215,417.058],[908.754,380.491],[908.011,379.862],[891.138,379.862],[890.211,380.491],[885.055,417.058]]},"blocked":{"left":[],"centre":[[621.965,529.475],[625.572,529.475],[629.179,529.475],[632.786,529.475],[636.393,529.475],[640.0,529.475],[643.607,529.475],[647.214,529.475],[650.821,529.475],[654.428,529.475],[658.035,529.475],[661.643,529.475],[665.25,529.475],[668.857,529.475],[672.464,529.475],[676.071,529.475],[679.678,529.475],[683.285,529.475],[686.892,529.475],[636.386,526.381],[640.0,526.381],[643.614,526.381],[647.228,526.381],[650.842,526.381],[654.456,526.381],[658.07,526.381],[661.684,526.381],[665.298,526.381],[668.912,526.381],[672.526,526.381],[676.14,526.381],[679.753,526.381],[654.483,523.275]],"right":[]}},"zoom":{"pitch":-17,"hfov":61,"in_frame":{"left":{"off_frame":341,"display":620},"centre":{"off_frame":961},"right":{"off_frame":341,"display":620}},"outlines":{"left":[[232.328,798.131],[456.474,798.131],[452.43,579.956],[223.343,579.956]],"centre":[[532.345,949.121],[747.656,949.121],[749.933,742.921],[530.067,742.921]],"right":[[823.526,798.13],[1047.672,798.13],[1056.657,579.956],[827.571,579.956]],"standbyL":[[306.872,504.243],[410.6,504.243],[414.503,500.329],[412.362,403.492],[408.243,399.5],[303.449,399.501],[299.55,403.492],[302.753,500.329]],"standbyR":[[869.4,504.243],[973.128,504.243],[977.247,500.329],[980.45,403.492],[976.551,399.5],[871.757,399.5],[867.638,403.492],[865.497,500.329]],"menu":[[600.236,600.525],[741.198,600.525],[745.491,596.619],[748.391,464.083],[744.151,459.953],[599.076,459.953],[594.783,464.083],[595.993,596.619]],"stripL":[[151.793,626.431],[182.53,626.431],[184.002,625.244],[180.786,554.206],[179.194,553.003],[148.234,553.003],[146.755,554.206],[150.21,625.244]],"stripR":[[1097.471,626.431],[1128.207,626.431],[1129.791,625.244],[1133.245,554.206],[1131.767,553.002],[1100.806,553.002],[1099.214,554.206],[1095.999,625.244]],"stripLb":[[156.327,719.959],[186.778,719.959],[188.237,718.794],[185.081,649.074],[183.504,647.892],[152.834,647.892],[151.368,649.074],[154.759,718.794]],"stripRb":[[1093.222,719.958],[1123.673,719.958],[1125.242,718.794],[1128.632,649.074],[1127.167,647.892],[1096.496,647.892],[1094.92,649.074],[1091.763,718.794]]},"blocked":{"left":[],"centre":[],"right":[]}},"panel":{"pitch":-30,"hfov":61,"in_frame":{"left":{"display":961},"centre":{"display":928,"SM_TJ_In_GripCap":20,"SM_TJ_In_GripCrown":13},"right":{"display":961}},"outlines":{"left":[[257.239,531.34],[467.688,531.34],[456.091,330.496],[231.477,330.496]],"centre":[[541.805,660.646],[738.195,660.646],[744.335,482.143],[535.665,482.143]],"right":[[812.311,531.34],[1022.761,531.34],[1048.523,330.496],[823.909,330.496]],"standbyL":[[308.276,256.574],[411.568,256.574],[415.273,252.69],[408.513,154.552],[404.127,150.421],[297.471,150.421],[293.794,154.552],[303.904,252.69]],"standbyR":[[868.432,256.574],[971.724,256.574],[976.096,252.69],[986.206,154.552],[982.529,150.421],[875.873,150.421],[871.487,154.552],[864.727,252.69]],"menu":[[601.175,350.188],[738.81,350.188],[743.083,346.461],[748.835,216.42],[744.668,212.252],[598.873,212.252],[594.598,216.42],[596.997,346.461]],"stripL":[[165.797,374.756],[195.652,374.756],[196.976,373.636],[187.384,305.612],[185.704,304.442],[155.181,304.442],[153.843,305.612],[164.146,373.636]],"stripR":[[1084.348,374.756],[1114.202,374.756],[1115.854,373.636],[1126.157,305.612],[1124.819,304.442],[1094.296,304.442],[1092.616,305.612],[1083.024,373.636]],"stripLb":[[178.874,461.367],[207.906,461.367],[209.198,460.308],[200.133,396.022],[198.504,394.918],[168.841,394.918],[167.536,396.022],[177.273,460.308]],"stripRb":[[1072.094,461.367],[1101.126,461.367],[1102.727,460.308],[1112.464,396.022],[1111.159,394.918],[1081.496,394.918],[1079.867,396.022],[1070.802,460.308]]},"blocked":{"left":[],"centre":[[608.294,657.935],[614.635,657.935],[620.976,657.935],[627.318,657.934],[633.659,657.934],[640.0,657.934],[646.341,657.934],[652.682,657.934],[659.024,657.935],[665.365,657.935],[671.706,657.935],[678.047,657.935],[684.388,657.934],[690.73,657.934],[697.071,657.934],[703.412,657.934],[709.753,657.934],[716.094,657.934],[722.436,657.934],[633.647,652.494],[640.0,652.494],[646.353,652.494],[652.707,652.494],[659.06,652.494],[665.413,652.494],[671.766,652.494],[678.12,652.494],[684.473,652.494],[690.826,652.494],[697.179,652.494],[703.533,652.494],[709.886,652.494],[665.462,647.034]],"right":[]}}}}
+const $=id=>document.getElementById(id)
+const titles={level:'Level',forward:'Forward',look:'Look down',zoom:'Zoom ahead',panel:'Panel scan'}
+const notes={
+ level:'The horizon and combiner stay in view. Only the upper edges of the outer main displays remain on screen.',
+ forward:'A small downward glance brings in all three main displays. The grip covers a small part of the centre face below the gear indications.',
+ look:'The wider downward view includes the side ledges and grip. The upper markings and menu are still small.',
+ zoom:'Narrowing the field at the same forward angle enlarges the upper menu and cuts off the lower centre display.',
+ panel:'Looking down before narrowing the field keeps all three main displays on screen. The grip still crosses the lower edge.'}
+const faces={left:'Left display',centre:'Centre display',right:'Right display',menu:'Upper menu',standbyL:'Upper left',standbyR:'Upper right',stripL:'Left strip A',stripLb:'Left strip B',stripR:'Right strip A',stripRb:'Right strip B'}
+const keys=Object.keys(titles),lights=data.lights,widths=data.widths.map(String)
+let gaze,light,width,subject,guides=false
+function button(parent,name,caption,fn){
+ const b=document.createElement('button')
+ b.type='button';b.dataset.key=name;b.innerHTML=caption;b.onclick=fn;$(parent).append(b)
+}
+for(const k of keys){
+ const p=data.poses[k]
+ button('angles',k,titles[k]+'<small>'+(-p.pitch)+'° down · '+p.hfov+'°</small>',()=>show(k,light,width,subject,guides))
+}
+for(const l of lights)button('lights',l,l==='day'?'Day':'Dim',()=>show(gaze,l,width,subject,guides))
+for(const w of widths)button('widths',w,w==='1920'?'1080p':'720p',()=>show(gaze,light,w,subject,guides))
+for(const [k,title] of Object.entries(faces))$('subject').add(new Option(title,k))
+$('subject').onchange=()=>show(gaze,light,width,$('subject').value,guides)
+$('mark').onclick=()=>show(gaze,light,width,subject,!guides)
+function tag(group,key){
+ for(const b of $(group).children)b.setAttribute('aria-pressed',String(b.dataset.key===key))
+}
+function fromHash(){
+ const [k,l,w,f,m]=location.hash.slice(1).split('/')
+ show(k,l,w,f,m==='marks',false)
+}
+function show(k,l,w,f,m,write=true){
+ gaze=keys.includes(k)?k:'forward'
+ light=lights.includes(l)?l:'day'
+ width=widths.includes(String(w))?String(w):widths[0]
+ subject=Object.hasOwn(faces,f)?f:'centre'
+ guides=!!m
+ if(write)history.replaceState(null,'','#'+[gaze,light,width,subject].join('/')+(guides?'/marks':''))
+ const p=data.poses[gaze]
+ tag('angles',gaze);tag('lights',light);tag('widths',width)
+ $('subject').value=subject
+ $('mark').setAttribute('aria-pressed',String(guides))
+ $('photo').classList.toggle('marks',guides)
+ $('legend').hidden=!guides
+ $('state').textContent=data.preview?'Layout rehearsal':''
+ const path=x=>'views/'+gaze+'-'+light+'-'+x+'.webp'
+ const fail=()=>{$('state').textContent='Missing image. Keep this page with its views folder.'}
+ const main=$('frame')
+ main.alt=titles[gaze]+', '+light+' view looking '+(-p.pitch)+' degrees down, '+p.hfov+' degree horizontal field of view'
+ main.onerror=fail
+ if(main.getAttribute('src')!==path(width))main.src=path(width)
+ $('native').href=path(width)
+ $('camera').textContent=width+' × '+(+width*9/16)+' · '+(-p.pitch)+'° down · '+p.hfov+'° horizontal'
+ $('note').textContent=notes[gaze]
+ const outline=Object.entries(p.outlines).map(([id,poly])=>'<polygon data-face="'+id+'" class="outline '+(id===subject?'on':'')+'" points="'+poly.map(x=>x.join(',')).join(' ')+'"><title>'+faces[id]+'</title></polygon>').join('')
+ const blocked=Object.values(p.blocked).flat().map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="1.6"/>').join('')
+ $('svg').innerHTML=outline+'<g class="dots">'+blocked+'</g>'
+ for(const ob of $('svg').querySelectorAll('polygon'))ob.onclick=()=>show(gaze,light,width,ob.dataset.face,guides)
+ const points=p.outlines[subject]
+ const xs=points.map(t=>t[0]),ys=points.map(t=>t[1])
+ const a=Math.min(...xs),b=Math.max(...xs),c=Math.min(...ys),d=Math.max(...ys)
+ const absent=c>=720||d<=0
+ $('results').replaceChildren()
+ for(const v of widths){
+   const scale=Number(v)/1280
+   const box=document.createElement('figure')
+   const info=document.createElement('div')
+   info.className='meta'
+   const txt=absent?'Off frame':d>720?'Partly cut off':'≈ '+Math.round((b-a)*scale)+' × '+Math.round((d-c)*scale)+' px'
+   info.innerHTML='<strong>'+v+' × '+(+v*9/16)+'</strong><span>'+txt+'</span>'
+   const btt=document.createElement('button')
+   btt.type='button';btt.className='raw';btt.setAttribute('aria-label','Use '+v+' in full view')
+   btt.setAttribute('aria-pressed',String(v===width))
+   btt.onclick=()=>show(gaze,light,v,subject,guides)
+   if(!absent){
+     btt.style.minHeight=Math.ceil((Math.min(720,d)-Math.max(0,c))*scale+32)+'px'
+     const im=new Image()
+     im.alt=faces[subject]+' at '+v
+     im.dataset.x=(a+b)*.5*scale;im.dataset.y=(Math.max(0,c)+Math.min(720,d))*.5*scale
+     im.onerror=fail;im.src=path(v)
+     btt.append(im)
+   }else btt.classList.add('empty')
+   box.append(info,btt);$('results').append(box)
+ }
+ recenter()
+ const hits=p.in_frame[subject]
+ if(hits){
+    const vis=hits.display||0,lost=hits.off_frame||0,hidden=data.grid**2-vis-lost
+    $('counts').innerHTML='<strong>'+vis+' / '+(data.grid**2)+'</strong> samples reach the face in this frame. '+(lost?lost+' lie outside it. ':'')+(hidden?'The grip hides '+hidden+'.':'')
+ }else $('counts').textContent='The outline follows the flat artwork. Ray samples cover the three main displays only.'
+}
+function recenter(){
+ for(const im of $('results').querySelectorAll('img')){
+    const box=im.parentElement
+    im.style.left=Math.round(box.clientWidth/2-Number(im.dataset.x))+'px'
+    im.style.top=Math.round(box.clientHeight/2-Number(im.dataset.y))+'px'
+ }
+}
+addEventListener('resize',recenter)
+addEventListener('hashchange',fromHash)
+addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return
+ const k=e.key.toLowerCase()
+ if(k==='arrowleft'||k==='arrowright'){
+    e.preventDefault()
+    show(keys[(keys.indexOf(gaze)+(k==='arrowright'?1:-1)+keys.length)%keys.length],light,width,subject,guides)
+ }else if(k==='l')show(gaze,lights[(lights.indexOf(light)+1)%lights.length],width,subject,guides)
+ else if(k==='r')show(gaze,light,widths[(widths.indexOf(width)+1)%widths.length],subject,guides)
+ else if(k==='g')$('mark').click()
+})
+fromHash()
+</script></body></html>

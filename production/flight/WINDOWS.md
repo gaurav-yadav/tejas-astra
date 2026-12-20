@@ -28,6 +28,8 @@ The baseline SHA-256 is `c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7
 
 The [seated cockpit study](ROADMAP.md#first-build--cockpit-review-on-the-mac) is separate from the Windows test. The checkpoint branch carries backed-up Blender studies, tests and rendered views. Source photos and videos stay local to the Mac. The [cockpit connection map](cockpit/CONNECTIONS.md) records the original test instruments and later synthetic display artwork. The root aircraft is still P5-r04.
 
+**Later cockpit framing check.** Once the reviewed Tejas cockpit can be viewed in DCS, capture level, forward, downward and zoomed views with the same seated position and known indication state. Record the actual view angles or zoom, aspect ratio and resolution. Compare full-size 1280 × 720 and 1920 × 1080 captures where available, in daylight and shade. Check the main readouts, upper faces and menu, recording frame clipping, grip overlap and text legibility separately. The [36 Blender forward view](../evidence/mac-eye-36/review.html#forward/day/1280/centre/marks), [panel view](../evidence/mac-eye-36/review.html#panel/day/1920/menu) and [comparison report](../evidence/mac-eye-36/review.md) supply examples at a fixed provisional eye. Actual in-game settings, sightlines and readable limits remain to be established.
+
 ## 3. What travels with the project
 
 - [Tejas-Mk1.blend](../../Tejas-Mk1.blend) has eight packed artwork sheets, an empty seat and the optional tanks hidden. Start at frame 1. Check the canopy at 73 and the gear at 241, 289 and 337. The original handoff was checked in Blender 5.1.1.

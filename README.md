@@ -8,6 +8,8 @@
 
 **Motion players** · [30 · Parked to rollout](production/evidence/mac-cycle-30/review.html#1/cycle/forward) · [21 · Four views](production/evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](production/evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](production/evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](production/evidence/mac-nose-28/review.html#241/nose/forward)
 
+**36 · From the seat** · [Read the displays](production/evidence/mac-eye-36/review.html#forward/day/1280/centre/marks) · [Panel scan](production/evidence/mac-eye-36/review.html#panel/day/1920/menu) · [Evidence and limits](production/evidence/mac-eye-36/review.md) · [Four-view opening stills](production/evidence/mac-flight-36/opening.md)
+
 **[Mac visual 36](production/evidence/mac-visual-r36/Tejas-Mk1-visual-r36.blend)** · [Seat comparison](production/evidence/mac-visual-r36/review.html#vacant/three/marks) · [Grip clearance](production/evidence/mac-visual-r36/review.html#gap/change) · [Review](production/evidence/mac-visual-r36/review.md). The small yellow loop is separate and provisional. This copy includes [35’s panel changes](production/evidence/mac-visual-r35/review.html#port/three/marks).
 
 <details>

@@ -4,6 +4,8 @@
 
 **Motion players** · [30 · Parked to rollout](evidence/mac-cycle-30/review.html#1/cycle/forward) · [21 · Four views](evidence/mac-combined-21/review.html#1/all/forward) · [32 · Canopy inside and out](evidence/mac-visual-r32/travel.html#25/all/forward) · [27 · Cockpit scan](evidence/mac-scan-27/review.html#277/scan/forward) · [28 · Nose gear](evidence/mac-nose-28/review.html#241/nose/forward)
 
+**20 December 2026 · [From the seat on 36](evidence/mac-eye-36/review.html#forward/day/1280/centre/marks).** Five glances at two resolutions and two light levels distinguish [frame clipping, grip overlap and small type](evidence/mac-eye-36/review.md). [Opening stills](evidence/mac-flight-36/opening.md) show the same canopy lift in four views. These are inspections of the 36 copy. The eye position, actual gestures and DCS visibility remain open.
+
 **20 December 2026 · [Mac visual 36](evidence/mac-visual-r36/Tejas-Mk1-visual-r36.blend).** [The loop](evidence/mac-visual-r36/review.html#loop/pair/marks) is a separate mesh. The [two profiles](evidence/mac-visual-r36/review.html#gap/change) show visible space behind the grip. The source does not establish the centre fitting or strap pose. [Review](evidence/mac-visual-r36/review.md).
 
 <details>
