@@ -22,6 +22,12 @@ backlight.build()
 if 'dials' in parts:
     import controls
     controls.build()
+if 'displays' in parts:
+    import displays
+    displays.build()
+if 'aux' in parts:
+    import auxiliary
+    auxiliary.build()
 bpy.context.view_layer.update()
 assert not bpy.data.libraries and len(bpy.data.actions)==32
 assert all(i.packed_file for i in bpy.data.images if i.source=='FILE' and i.users)

@@ -61,7 +61,7 @@ def enamel(name,colour):
     return f.finish(worn,f.add(f.ramp(n,.38,.54),f.mul(wear,-.169)),0,
                     f.relief(n,.176,.000024),.45)
 
-def top_button(part,loc,ring,gasket,metal,ivory,center,alt=False,terminal=False):
+def top_button(part,loc,ring,gasket,metal,ivory,center,alt=False,terminal=False,narrow=False):
     width,height=(5.37,5.67) if terminal else (7.34,6.799)
     radius=1.57 if alt else 1.087
     def path(d):
@@ -81,9 +81,10 @@ def top_button(part,loc,ring,gasket,metal,ivory,center,alt=False,terminal=False)
         (-.145,top-.338,cap),(-.267,top-.191,cap),
         (-.397,top-.099,cap),(-.526,top-.058,cap),
         (-.719,top-.047,cap),(-.823,top-.049,cap)]])
-    w=width-1.587
-    h=height-1.587
-    k=.776 if alt else .517
+    inset=1.012 if narrow else 1.587
+    w=width-inset
+    h=height-inset
+    k=.776 if alt or narrow else .517
     part.loft(loc,[(rect(w-2*d,h-2*d,k-d),z,center) for d,z in [
         (.0,top-.086),(.013,top-.012),(.082,top+.034),(.192,top+.057),(.348,top+.066)]])
 
