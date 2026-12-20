@@ -1,0 +1,39 @@
+# T01 · Material studies on r45
+
+[Art sources and livery layout](../../../art/Tejas-Mk1/README.md) · [Production state](../../../PROGRESS.md) · [Working aircraft](../../../../Tejas-Mk1.blend)
+
+Use background Blender 5.1.1 from the repository root. The scripts take the selected r45 master as input. They check its hash and refuse to overwrite a trial. Examples below use a fresh local tag and write to the ignored project scratch folder. Use another letter and number for subsequent trials.
+
+```sh
+B="/Applications/Blender.app/Contents/MacOS/Blender"
+Q="production/flight/visual/texture-t01"
+T=".research/texture-t01"
+mkdir -p "$T/tmp"
+export TMPDIR="$PWD/$T/tmp" PYTHONDONTWRITEBYTECODE=1
+tejas_review() {
+    local source="$1" script="$2"
+    shift 2
+    "$B" --background --factory-startup --disable-autoexec --offline-mode "$source" --python-exit-code 2 --python "$Q/$script" -- "$@"
+}
+A="$T/x1/Tejas-Mk1-texture-t01.blend"
+tejas_review Tejas-Mk1.blend study.py build x1 1 full IAF-5097
+tejas_review "$A" study.py verify x1
+tejas_review "$A" swap.py Slate-5086 x2
+tejas_review "$T/x2/Tejas-Mk1-texture-t01.blend" study.py verify x2
+```
+
+The `build` arguments are a new tag, finish strength from above zero to one, `sample` or `full`, and the livery folder name. Use `final` only for a fresh evidence folder. The `verify` step checks the reopened file against the original object, topology, UV, slot, action, light, camera and packed data records. The paint swap operates directly on the reopened study and keeps the original save intact. The only variable images in these two schemes are Tail and Covers. Use the node group **TJ • Livery • paint** to inspect the shared colour swatches.
+
+### Compare from saved files
+
+Run one lighting family per process. Here the camera, frame, samples and lighting are repeated at the same width on the two files. The temporary review cameras and lights are discarded on process exit.
+
+```sh
+tejas_review Tejas-Mk1.blend photograph.py original 1920 16 wing wingL rake metal
+tejas_review "$A" photograph.py variant 1920 16 wing wingL rake metal
+tejas_review "$A" photograph.py variant 1920 18 bank runR runL aft
+tejas_review "$A" photograph.py variant 1920 19 parked paired brake closed nose nozzle
+tejas_review "$A" photograph.py variant 1920 20 touch touchSun panel forward rim sun landing
+```
+
+For new art, `draw.py` evaluates the numerical field recipes in `fields.py` on the original master. Run it via `tejas_review Tejas-Mk1.blend draw.py`. For registration plates use `.venv/bin/python -B "$Q/identity.py"` on the original Mac with its existing fonts. Both write proposed sources beneath `.research/texture-t01/drawing/`. Review new sources before publishing them in the art folders. Other platforms can consume the committed PNGs directly. Archived frames and source photos stay outside the aircraft.
