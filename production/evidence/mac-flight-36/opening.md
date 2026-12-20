@@ -1,6 +1,6 @@
 # Visual 36 · opening review
 
-[Closed · 1](stills/0001.webp) · [Turning · 49](stills/0049.webp) · [Raised · 73](stills/0073.webp) · [Eye study](../mac-eye-36/review.html#forward/day/1280/centre/marks) · [Ground roll](close.html#roll/204/marks) · [Forward doors](close.html#door/319/marks) · [Findings](close.md) · [Motion checklist](../../flight/MAC_MOTION.md)
+[Closed · 1](stills/0001.webp) · [Turning · 49](stills/0049.webp) · [Raised · 73](stills/0073.webp) · [Eye study](../mac-eye-36/review.html#forward/day/1280/centre/marks) · [Ground roll](close.html#roll/204/marks) · [Forward doors](close.html#door/319/marks) · [Findings](close.md) · [Main covers, wing and fin](edges.html#covers/306) · [Surface findings](edges.md) · [Motion checklist](../../flight/MAC_MOTION.md)
 
 These stills come from the [reopened 36](../mac-visual-r36/Tejas-Mk1-visual-r36.blend) with [its recorded digest](../mac-visual-r36/reopen.json). They preserve the intake, displays and animation on this copy. None of the review cameras or lights are saved into the aircraft.
 
