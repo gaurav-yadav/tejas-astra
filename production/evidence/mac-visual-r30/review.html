@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30 · Nose bay joins · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+main{max-width:1700px}nav,.tools,header,.row,figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+header,.row,figcaption{justify-content:space-between}header b,small,output{font:13px/1.45 ui-monospace,monospace;color:#a5c1ca}
+header b{color:#a6e7d8;letter-spacing:.08em}h1{margin:14px 0 3px;letter-spacing:-.03em}h2{font-size:1.18rem;margin:11px 0}
+p{max-width:99ch;color:#c0d1da;margin:7px 0 15px}button{cursor:pointer;padding:7px 13px;min-height:37px}
+button[aria-pressed=true]{background:#a1eddd;border-color:transparent;color:#153b32}
+nav{gap:6px}#family{margin:11px 0 7px}#family button{font-weight:650}#angles button{font-size:.9rem}
+.tools{justify-content:space-between;border-top:1px solid #344450;padding-top:11px;margin-top:12px}
+#tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px}#tiles.single{grid-template-columns:1fr;max-width:1100px;margin:auto}
+figure{margin:0;min-width:0}figcaption{margin-bottom:6px;gap:3px 8px}
+.box{position:relative;overflow:hidden;aspect-ratio:16/9;background:#16232c;border:1px solid #334854}
+.box img{height:100%;width:100%;display:block;object-fit:cover}.box a{display:block;position:absolute;inset:0}
+#boundary{width:2px;height:100%;top:0;position:absolute;background:#92f5dc;box-shadow:0 0 6px #0a181e;pointer-events:none}
+#track{display:flex;align-items:center;gap:15px;margin:11px auto;max-width:1100px}
+#track[hidden]{display:none}#divider{width:100%;accent-color:#94e8d5}#divider:hover{cursor:ew-resize}
+footer{margin-top:18px;padding-top:12px;border-top:1px solid #344450}footer nav,header nav{gap:7px 16px;font-size:.92rem}
+#note{border-left:3px solid #92f0d6;padding-left:12px;margin-top:15px}
+@media(max-width:790px){#tiles{grid-template-columns:1fr}#tiles{gap:11px}button,#angles button{font-size:.86rem;padding:6px 10px}header{gap:8px}h1{font-size:1.6rem}.row{gap:6px 10px}header b,small,output{font-size:12px}}
+</style></head><body><main>
+<header><b>TEJAS MK1　/　MAC VISUAL 30</b>
+<nav><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r30/Tejas-Mk1-visual-r30.blend">Blender file</a><a href="review.md">Review notes</a><a href="../mac-visual-r29/review.html#rim/three/marks">29 · Cockpit</a><a href="../mac-visual-r28/review.html#runR/three/marks">28 · Gear profile</a></nav></header>
+<h1>Short door joins</h1>
+<p>Compare the two short dark lines beside the centre seam. The moving edge and the fixed shoulder are closer in 30. Lighting, timing and pivots are shared.</p>
+<nav id="family" aria-label="View groups"></nav><nav id="angles" aria-label="Camera and pose"></nav>
+<div class="tools"><nav id="modes" aria-label="Compare"></nav><nav aria-label="Browse">
+<button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></nav></div>
+<div class="row"><h2 id="heading"></h2><output id="count"></output></div>
+<section id="tiles" aria-label="Side by side or wipe"></section>
+<label id="track" hidden>29<input id="divider" aria-label="Compare 29 and 30" type="range" value="50" min="0" max="100">30</label>
+<p id="note"></p><small>Model comparison only. No measured real gap. Use the arrow keys to step. Select an image to inspect it at source size.</small>
+<footer><nav><a href="captures.json">Camera records</a><a href="join-check.json">Returns and shoulders</a><a href="surface-check.json">Clean</a><a href="tank-check.json">Tank pair</a><a href="../../flight/MAC_MOTION.md">Animation and cockpit</a></nav></footer>
+</main><script>
+'use strict'
+const $=id=>document.getElementById(id),items={
+ 'detail-0337':['Close','Short panels at rest','The narrower lines sit above and below the centre seam in this orientation. The centre split, cross join and the two longer doors at left have not been redrawn.'],
+ 'plan-0337':['Full underside','Whole aircraft','Look just aft of the longer doors below the cockpit. Both versions are similar at this scale. The main wheel covers provide a second reference for line weight.'],
+ 'bays-0337':['Both bays','Nose bay and main covers','Look above the intake lips. The two outer lines now recede relative to the centre split. The short transverse line remains dark.'],
+ 'under-0337':['Oblique','Closed opening from below','Use the wipe to compare the outboard lines with the long door outlines. Small interruptions along the centre line are inherited.'],
+ 'joinedLRake-0337':['Left light','Low light across the left side','The fixed side and moving return now form a finer line. The existing cross join is visible at the forward end.'],
+ 'joinedRRake-0337':['Right light','Low light across the right side','The opposite angle exposes a different highlight. Look for a step, open slot or a bright edge. The line remains visible.'],
+ 'edgeL-0001':['Parked','Gear extended · left','Check the separation behind the short face. The visible diagonal and fork position carry over unchanged.'],
+ 'edgeL-0309':['Fold','Folding · left','A dark recess remains behind the near lip. The narrow return follows the adjacent door through the same arc.'],
+ 'edgeL-0324':['Closing','Short field closing · left','Watch the meeting edge of the shallow plate as it rises to the fixed shoulder. The clearance record is a separate sample check.'],
+ 'edgeR-0289':['Fold','Folding · right','The airborne pair obscures part of the opposite opening. Compare the near edge at right. The opening shape remains provisional.'],
+ 'edgeR-0482':['Opening','Short field opening · right','The dark recess reappears at the first opening. The angle of the adjacent door is unchanged.'],
+ 'edgeR-0497':['Return','Lowering · right','The diagonal and wheel set move clear of the near edge in this image. This pose alone cannot establish clearance throughout the sequence.']
+}
+const order=Object.keys(items),groups={'Stowed':order.slice(0,6),'Moving · left':order.slice(6,9),'Moving · right':order.slice(9)}
+const modes=new Map([['change','29 + 30'],['wipe','Wipe'],['29','29 only'],['30','30 only']])
+let k='detail-0337',m='change'
+function button(host,txt,on,fn){
+ const obj=document.createElement('button')
+ obj.textContent=txt;obj.setAttribute('aria-pressed',String(on));obj.onclick=fn;$(host).append(obj)
+}
+function split(){
+ if(m!=='wipe')return
+ const q=Number($('divider').value)
+ $('old').style.clipPath='inset(0 '+(100-q)+'% 0 0)';$('boundary').style.left=q+'%'
+}
+function show(id,mode,update=true){
+ k=order.includes(id)?id:order[0];m=modes.has(mode)?mode:'change'
+ const [title,hint,text]=items[k],f=Number(k.split('-')[1])
+ for(let host of ['family','angles','modes','tiles'])$(host).replaceChildren()
+ for(let [title,ids]of Object.entries(groups)){
+  button('family',title,ids.includes(k),()=>show(ids[0],m))
+  if(ids.includes(k))for(let a of ids)button('angles',items[a][0]+(f===337?'':' · '+Number(a.slice(-4))),a===k,()=>show(a,m))
+ }
+ for(const [id,label]of modes)button('modes',label,id===m,()=>show(k,id))
+ $('heading').textContent=hint;$('note').textContent=text
+ $('count').textContent=String(order.indexOf(k)+1).padStart(2,'0')+' / '+order.length+'　·　FRAME '+f
+ $('tiles').classList.toggle('single',m!=='change')
+ for(const v of m==='change'?['29','30']:[m]){
+  const fig=document.createElement('figure'),box=document.createElement('div')
+  const title=v==='wipe'?'29 · Previous　 /　 30 · Revised':v+(v==='29'?' · Previous':' · Revised')
+  fig.innerHTML='<figcaption><b>'+title+'</b><small>1056 × 594</small></figcaption>'
+  box.className='box';fig.appendChild(box);$('tiles').appendChild(fig)
+  for(const code of v==='wipe'?['30','29']:[v]){
+   let a=document.createElement('a'),img=new Image();img.alt=hint+' · '+code
+   a.href=img.src='views/'+code+'-'+k+'.webp'
+   a.target='_blank';a.rel='noopener';a.append(img);box.append(a)
+   if(code==='29')a.id='old'
+  }
+  if(v==='wipe'){const cut=document.createElement('div');cut.id='boundary';box.append(cut)}
+ }
+ $('track').hidden=m!=='wipe';split()
+ if(update)history.replaceState(null,'','#'+k+'/'+m)
+}
+function step(i){show(order[(order.indexOf(k)+i+order.length)%order.length],m)}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
+$('divider').oninput=split
+function route(){const [id,mode]=location.hash.slice(1).split('/');show(id,mode,false)}
+addEventListener('hashchange',route)
+addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.tagName==='INPUT')return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
+})
+route()
+</script></body></html>

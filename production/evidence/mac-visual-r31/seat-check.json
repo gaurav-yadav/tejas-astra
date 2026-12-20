@@ -1,0 +1,93 @@
+{
+ "source": "13fbb23cf31cd8b9766c2d1c51c1d065e6d0c043baac157a46a40cc86be32b5b",
+ "parent": "082d19aad674be1caae5887606605acf5652f5b3441b0f7914056bbe2fd02aea",
+ "check": "4c28c5aaf8190e44a7f508bb6997d3351ceda28f5dad50f9a744cb7a7e8ea72b",
+ "texture": "352c30e38bd4aadb96f4a1631e834804be4281a9b8f26000305a4b3c9fc0b05e",
+ "sides": {
+  "SM_TJ_In_HeadCheek_L": {
+   "plate": 16,
+   "uv_bounds": [
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.5,
+     1.0
+    ]
+   ],
+   "right": [
+    -0.05706318830426509,
+    1.3396104331790826e-17,
+    -0.010383761766642581
+   ],
+   "up": [
+    -0.014680415796307885,
+    3.8969349466047344e-17,
+    0.08067513466671407
+   ],
+   "fit_error": 7.503424548360726e-10,
+   "verts": 262,
+   "faces": 157,
+   "manifold_edges": true
+  },
+  "SM_TJ_In_HeadCheek_R": {
+   "plate": 16,
+   "uv_bounds": [
+    [
+     0.5,
+     0.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "right": [
+    0.057063187664351374,
+    -6.722988273824952e-17,
+    0.010383761650197724
+   ],
+   "up": [
+    -0.014680415845171,
+    2.2994957246447902e-17,
+    0.08067513465782129
+   ],
+   "fit_error": 8.007243756935623e-10,
+   "verts": 262,
+   "faces": 157,
+   "manifold_edges": true
+  }
+ },
+ "cloth": {
+  "SM_TJ_Cushion": {
+   "material": "M_TJ_V31_PanCloth",
+   "colour": "393c34",
+   "packed": [
+    "TJ • V05 • Upholstery",
+    "TJ • V05 • Cushion folds"
+   ],
+   "uv": [
+    "UV_V05_Fabric",
+    "UV_V05_Crease"
+   ],
+   "scale_in_build": 0.62
+  },
+  "SM_TJ_Backrest": {
+   "material": "M_TJ_V31_DeepCloth",
+   "colour": "313a38",
+   "packed": [
+    "TJ • V05 • Upholstery",
+    "TJ • V05 • Cushion folds"
+   ],
+   "uv": [
+    "UV_V05_Fabric",
+    "UV_V05_Crease"
+   ],
+   "scale_in_build": 0.74
+  }
+ },
+ "animated_materials": false,
+ "emission": false,
+ "limits": "Static checks on four seat pieces only. Rig, display and contact tests have separate records."
+}

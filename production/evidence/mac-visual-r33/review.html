@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>33 · Raised port edge · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--celadon:#abefde;--amber:#fed58f}
+main{max-width:1690px}
+h1{margin:16px 0 6px;font-size:clamp(1.7rem,3vw,2.7rem)}
+header{padding-bottom:10px}
+#sets{margin:14px 0 9px}
+#sets button{border-radius:40px;padding-inline:1.15em}
+#angles{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#angles button{font-size:.92rem;min-height:35px}
+#caption{margin:13px 0 4px;display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#caption h2{font-size:1.35rem}
+#desc{max-width:112ch}
+#tools{border-top:1px solid var(--rule);margin-top:12px;padding:11px 0 5px}
+#tools button,#tools select{min-height:35px;font-size:.91rem}
+#view{display:grid;gap:13px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#view.single{max-width:min(100%,960px);margin:auto}
+.media{background:#020609;border:1px solid #243543}
+.media>a{display:block;width:100%;height:100%;position:absolute;inset:0}
+.media img{object-fit:fill}
+.media a:focus-visible{outline-offset:-4px}
+.divider{position:absolute;top:0;bottom:0;width:2px;background:var(--mint);box-shadow:0 0 3px #0c131b;pointer-events:none}
+.media .edge{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:21px;height:21px;font-size:12px;font-weight:750;line-height:17px;text-align:center;color:#07171b;background:var(--celadon);border:2px solid #0b2526;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 5px #0007}
+.pin.warm{background:var(--amber)}
+.missing{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:5px;padding:12px;background:#101a23;text-align:center;font-size:.9rem}
+#legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0}
+#legend b{margin-right:.42rem}
+#range{display:flex;align-items:center;gap:12px;width:min(100%,800px);margin:12px auto}
+#range input{flex:1;min-width:45px}
+#leg{max-width:120ch}
+#foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#foot .mini{margin-left:auto}
+@media(max-width:1090px){#view[data-n="3"]{grid-template-columns:1fr 1fr}#view[data-n="3"] figure:first-child{grid-column:1/-1;width:65%;margin:auto}}
+@media(max-width:720px){#view,#view[data-n="3"]{grid-template-columns:1fr;gap:7px}#view[data-n="3"] figure:first-child{width:100%}#sets{gap:6px}#sets button,#angles button,#tools button{font-size:.835rem;padding:.46em .66em;min-height:34px}#tools{gap:8px}#caption{gap:4px}#foot .mini{margin-left:0}.pin{width:17px;height:17px;font-size:10px;line-height:13px}}
+
+#view.square.single{max-width:min(100%,760px)}
+#view.square[data-n="2"]{max-width:1370px;margin:auto}
+#angles{margin:8px 0 12px}#foot{margin-top:18px}
+img{display:block}
+span.key{color:var(--mint);font-weight:bold}
+#view.detail{margin:auto;max-width:min(100%,calc(var(--n)*clamp(285px, 34vh, 465px)))}
+#view.oblique{margin:auto;max-width:min(100%,calc(var(--n)*clamp(365px, 56vh, 610px)))}
+#view.detail.single{max-width:min(100%,480px)}#view.oblique.single{max-width:min(100%,820px)}
+@media(max-width:780px){#view.detail,#view.oblique{max-width:100%}}
+</style></head><body>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL &nbsp; 33</b>
+<nav><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r33/Tejas-Mk1-visual-r33.blend">Blender file</a><a href="review.md">Review notes</a><a href="../mac-visual-r32/review.html#A2-0001/three/marks">32 · Canopy rims</a><a href="#low-0073/change">Lower eye ↗</a></nav></header>
+<h1>The raised port edge</h1>
+<p>Look beneath the first pair of fittings. Trace the short loop into the tapered corner, then check the same trim against the closed sill. The two lower cameras show how the opening changes with viewpoint.</p>
+<nav id="sets" aria-label="Camera family"></nav><nav id="angles" aria-label="Camera match"></nav>
+<div class="bar" id="tools"><nav id="modes" aria-label="Comparison type"></nav>
+<nav aria-label="View controls">
+<button id="crop" hidden>Full frame</button><button id="marks">Landmarks</button><button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
+</nav></div><div id="caption"><h2 id="heading"></h2><output id="count"></output></div>
+<section id="view" aria-live="polite" aria-label="Canopy port rim comparisons"></section>
+<label id="range" hidden>32<input type="range" min="0" max="100" value="50" aria-label="View divider">33</label>
+<div id="legend" hidden></div><p class="hint" id="explain"></p><p class="mini" id="extra"></p>
+<footer class="under" id="foot"><a id="credit" hidden target="_blank" rel="noopener noreferrer">Public source ↗</a><a href="captures.json">Camera records</a><a href="loop-check.json">Loop checks</a><a href="canopy-check.json">Canopy</a><a href="display-check.json">Displays</a><a href="../../flight/cockpit/RESEARCH.md">Cockpit research</a><span class="mini">Select an image to open the full frame. Arrow keys move between views.</span></footer>
+</main><script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const groups={
+ "Open references": [
+  "B-0073",
+  "A-0073",
+  "W-0073",
+  "guide17-0073",
+  "Wflat-0073"
+ ],
+ "Closed references": [
+  "M-0337",
+  "L-0001",
+  "R-0001"
+ ],
+ "Angle check": [
+  "low-0073",
+  "below-0073",
+  "C-0073",
+  "bengaluru-0073"
+ ],
+ "Outer edge": [
+  "profile-0073",
+  "edge-0073",
+  "edgeRake-0073",
+  "back-0073",
+  "leftWide-0073",
+  "rightWide-0073"
+ ],
+ "Sill": [
+  "seam-0001",
+  "seamRake-0001",
+  "seam-0033",
+  "seam-0139",
+  "seamR-0001"
+ ],
+ "From the seat": [
+  "close-0001",
+  "lift-0049",
+  "lift-0073",
+  "across-0073",
+  "hinge-0001"
+ ],
+ "Left glance": [
+  "port-0001",
+  "port-0039",
+  "port-0049",
+  "port-0061",
+  "port-0073",
+  "port-0121",
+  "port-0145"
+ ]
+}
+const order=Object.values(groups).flat()
+const data={
+ "B-0073": [
+  "LA-5015",
+  "Beneath the first fittings",
+  "At 96.4 seconds the dark loop hangs below the first pair, close to the transition from bow to rail. Its mouth is small against the bright background. Compare this silhouette at full size. The raised blade still sits high relative to the windscreen.",
+  "https://www.youtube.com/watch?v=Drj45_2o7Fc&t=96s"
+ ],
+ "A-0073": [
+  "LA-5014",
+  "The tapered front end",
+  "The earlier frame at 340 seconds leaves the loop visible. The long lens estimate is inherited from 343.4 seconds of the same shot, where a gloved hand covers the loop. The angle and crop change between the two.",
+  "https://www.youtube.com/watch?v=DehzNw_W7CA&t=340s"
+ ],
+ "W-0073": [
+  "WAC · Fit",
+  "Under the raised end",
+  "Compare the small opening above the rail. A patch of daylight shows through the glazing, though it is narrower and darker than in the source. The broad inner edge and the loop remain estimates. The original opening angle is unchanged.",
+  "https://x.com/hqwaciaf/status/1684421301157654528"
+ ],
+ "guide17-0073": [
+  "LA-5022",
+  "Photo guide 17 · Front quarter",
+  "The starboard view of LA-5022 supports an opening and a short projection at the far end. This is a very small photo crop. The guard, the projection and the dark mark on its edge are difficult to separate.",
+  "https://commons.wikimedia.org/wiki/File:Air_Marshal_AP_SIngh_posing_with_HAL_Tejas_%28LA5022%29_of_18_squadron_during_Ex_Tarangshakti_2024.jpg"
+ ],
+ "Wflat-0073": [
+  "WAC · Parallel",
+  "The gap depends on the viewpoint",
+  "The same WAC photo with a parallel camera. Here the opening largely disappears. The loop is still visible. Inspect the two lower angles separately before inferring a change to the glazing.",
+  "https://x.com/hqwaciaf/status/1684421301157654528"
+ ],
+ "M-0337": [
+  "LA-5018",
+  "Closed seam under a banked canopy",
+  "The MoD image shows a slim lower boundary and a rounded front corner. The revised leading end blends more gently into the sill. The dark join between the fixed and moving frames still looks heavier in the model.",
+  "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+ ],
+ "L-0001": [
+  "LA-5021 · Left",
+  "Closed port edge",
+  "Compare the painted line from the rear frame to the curved front. The source is small and the registration sits low in this crop. The light and occupant differ.",
+  "https://news.careers360.com/afcat-2025-registration-from-june-2-afcat-cdac-in-for-284-flying-ground-staff-posts"
+ ],
+ "R-0001": [
+  "LA-5021 · Right",
+  "The opposite side remains fixed",
+  "The hinge-side geometry is retained. Reflections obscure the far edge. These two profile photographs show the same serial under different conditions.",
+  "https://www.scmp.com/week-asia/politics/article/3360123/why-india-turning-retired-jets-sustain-its-depleted-air-force"
+ ],
+ "low-0073": [
+  "Lower eye",
+  "Camera sensitivity · Lower eye",
+  "This perspective puts the camera lower and closer than the primary WAC estimate. The wedge grows. The rear rim and the apex of the windscreen move relative to the photograph. This view is a diagnostic."
+ ],
+ "below-0073": [
+  "Below",
+  "Camera sensitivity · Looking up",
+  "Looking up more steeply admits considerably more light, partly hiding the mismatch at the inner lip. Other landmarks move farther away from the WAC positions. Keep the primary fit for judgement."
+ ],
+ "C-0073": [
+  "Near frontal",
+  "Front, almost along the edge",
+  "In this foreshortened angle the gap mostly disappears. Look down the rail for doubled lines, disconnected geometry and an unnaturally thin end. This angle uses the earlier C framing."
+ ],
+ "bengaluru-0073": [
+  "Bengaluru angle",
+  "Raised edge seen across the cockpit",
+  "An earlier estimated Bengaluru camera shows the other broad side. The model rides noticeably high in this angle. The reference configuration and camera height are uncertain."
+ ],
+ "profile-0073": [
+  "Corner",
+  "The new short return and old fittings",
+  "The U-shaped detail meets the underside of the existing rim at both ends. It travels with the lifting side only. The shape is provisional and has no functional assignment."
+ ],
+ "edge-0073": [
+  "Port",
+  "Across the entire lifted edge",
+  "Compare the width of the tapered section with the side photographs and with the thicker rear part that remains in place."
+ ],
+ "edgeRake-0073": [
+  "Grazing",
+  "Low light across the surfaces",
+  "The low light exposes changes to the small end and the line above the fasteners. The faceted upper edge and rear cutback are still simpler than the photographs."
+ ],
+ "back-0073": [
+  "From below",
+  "Through the glass at the inner face",
+  "The rail and the inserts overlap. Look for the hanging projection just below the first group of details."
+ ],
+ "leftWide-0073": [
+  "Whole left",
+  "Open cockpit from the left",
+  "Judge the small loop in context. Its size is secondary to the whole bow, the glazing trace and the empty seat."
+ ],
+ "rightWide-0073": [
+  "Whole right",
+  "Open cockpit from the right",
+  "Look through the glass to the lifted port side. The hinge side stays in place. The opening at the high end is partly obscured."
+ ],
+ "seam-0001": [
+  "Closed",
+  "Just above the port sill",
+  "Follow the painted line into the leading corner. A rejected version left a dip and a strong dark stripe at this angle."
+ ],
+ "seamRake-0001": [
+  "Closed · Grazing",
+  "Across the closed lip",
+  "Follow the front taper in a second light. A narrow dark line and some angular shading remain. This view does not determine physical clearance."
+ ],
+ "seam-0033": [
+  "Lifting",
+  "First part of the lift",
+  "The dark line moves with the canopy. The liner beneath stays on the aircraft. The inner contact is only partially visible."
+ ],
+ "seam-0139": [
+  "Closing",
+  "Approach to the sill",
+  "Follow the inner lining and the thin painted wall as they come back together. This is an illustrative motion."
+ ],
+ "seamR-0001": [
+  "Hinge",
+  "Opposite seam",
+  "The retained right-hand rim helps compare the scale and contrast of the left side change. The left and right returns differ."
+ ],
+ "close-0001": [
+  "Sill",
+  "At the inner edge",
+  "Close view from the unchanged seat position. Check the loop against the lip and nearby side controls. The distant side switch labels remain provisional."
+ ],
+ "lift-0049": [
+  "Up · 49",
+  "Over the left shoulder of the frame",
+  "The lifting side passes above the viewer. The bright reflection and the front rim can obscure the new detail."
+ ],
+ "lift-0073": [
+  "Up · 73",
+  "Looking up at full opening",
+  "Look over the top of the windscreen. The dark inner trim is easier to distinguish against the open sky."
+ ],
+ "across-0073": [
+  "Across",
+  "The earlier film angle",
+  "This is the same gaze used in the two-view film on 32. The camera is still in the original seat and the canopy is fully raised."
+ ],
+ "hinge-0001": [
+  "Right",
+  "Stationary side at rest",
+  "The loop belongs only to the left moving trim. The right side and the cockpit controls are unchanged."
+ ],
+ "port-0001": [
+  "Left · 1",
+  "Seated glance · Shut",
+  "Look at the curve just inside the left window. The left display and side console set the scale."
+ ],
+ "port-0039": [
+  "Left · 39",
+  "Seated glance · Leaving",
+  "The opening frames the edge against the runway. Follow the loop and fittings near the top of the view."
+ ],
+ "port-0049": [
+  "Left · 49",
+  "Seated glance · Lifting",
+  "The upward motion carries the loop out of the lower gaze. The sill and controls stay in place."
+ ],
+ "port-0061": [
+  "Left · 61",
+  "Seated glance · Raised",
+  "The trim leaves the upper edge of this frame. Look up for the raised assembly."
+ ],
+ "port-0073": [
+  "Left · 73",
+  "Seated glance · Open",
+  "The left side is clear. Use the upward and opposite gazes to follow the moving lip."
+ ],
+ "port-0121": [
+  "Left · 121",
+  "Seated glance · Return",
+  "The lower gaze remains fixed during the closing stroke."
+ ],
+ "port-0145": [
+  "Left · 145",
+  "Seated glance · Closed",
+  "Compare with frame 1. The high end returns to the same sill and the controls are unchanged."
+ ]
+}
+const labels={three:'All three',pair:'Photo + 33',ref:'Photo',change:'32 + 33',wipe:'Wipe','32':'32 only','33':'33 only'}
+let key='B-0073',mode='change',pins=false,wide=false
+function elem(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+function button(id,title,active,action){
+ const btn=elem('button','',title);btn.setAttribute('aria-pressed',String(active));btn.onclick=action;$(id).append(btn)
+}
+function show(k,style,marks,write=true,full=false){
+ key=order.includes(k)&&pictures[k]?k:'B-0073'
+ const p=pictures[key],set=Object.keys(groups).find(id=>groups[id].includes(key))
+ const allowed=p.ref?['three','pair','ref','change','wipe','32','33']:['change','wipe','32','33']
+ mode=allowed.includes(style)?style:allowed[0];pins=!!(marks&&p.ref&&mode!=='wipe');wide=!!(full&&p.ref)
+ const listing=mode==='three'?['ref','32','33']:mode==='pair'?['ref','33']:mode==='change'?['32','33']:[mode]
+ for(const id of ['sets','angles','modes','view','legend'])$(id).replaceChildren()
+ for(const group in groups)button('sets',group,set===group,()=>show(groups[group][0]))
+ for(const lens of groups[set])button('angles',data[lens][0],key===lens,()=>show(lens,mode,pins,true,wide))
+ for(const kind of allowed)button('modes',labels[kind],mode===kind,()=>show(key,kind,pins,true,wide))
+ $('crop').hidden=!p.ref;$('crop').setAttribute('aria-pressed',String(wide));$('crop').textContent=wide?'Close crop':'Full frame'
+ $('marks').hidden=!p.ref||mode==='wipe';$('marks').setAttribute('aria-pressed',String(pins))
+ $('heading').textContent=data[key][1]
+ $('count').textContent='VIEW '+String(order.indexOf(key)+1).padStart(2,'0')+' / '+order.length+'   ·   FRAME '+p.frame
+ const credit=$('credit');credit.hidden=!data[key][3];if(data[key][3])credit.href=data[key][3]
+ const view=$('view');view.style.setProperty('--n',listing.length);view.dataset.n=listing.length
+ view.classList.toggle('single',listing.length===1);view.classList.toggle('detail',false);view.classList.toggle('oblique',!wide&&!!p.ref)
+ for(const kind of listing){
+   const ref=kind==='ref',wipe=kind==='wipe',plate=elem('figure'),cap=elem('figcaption'),media=elem('div','media')
+   const title=ref?(wide?'Reference frame':'Reference crop'):wipe?'32 · Previous   /   33 · Revised':kind==='32'?'32 · Previous':'33 · Revised'
+   const dimensions=ref?(wide?p.native:p.crop.slice(2)):(p.ref&&!wide?p.zone.slice(2):p.size)
+   cap.append(elem('b','',title),elem('small','',dimensions.join(' × ')))
+   plate.append(cap,media);view.append(plate);media.style.aspectRatio=dimensions.join(' / ')
+   function picture(code,container){
+     const im=new Image(),link=elem('a');im.alt=title+' · '+data[key][1]
+     link.href=p[code];link.rel='noopener';link.target='_blank'
+     if(p.ref&&!wide){
+       const [W,H]=code==='ref'?p.native:p.size,[x,y,w,h]=code==='ref'?p.crop:p.zone
+       im.style.width=(100*W/w)+'%';im.style.height=(100*H/h)+'%'
+       im.style.left=(-100*x/w)+'%';im.style.top=(-100*y/h)+'%'
+     }
+     im.onerror=()=>{
+       const msg=elem('div','missing',ref?'Original image is local to the research machine.':'Render unavailable.')
+       if(ref){const a=elem('a','','Open the public source');a.href=data[key][3];a.target='_blank';a.rel='noopener';msg.append(a)}
+       media.replaceChildren(msg)
+     }
+     im.src=p[code]
+     if(container===media){link.append(im);container.append(link)}else container.append(im)
+   }
+   picture(wipe?'33':kind,media)
+   if(wipe){const layer=elem('div','edge');picture('32',layer);media.append(layer,elem('div','divider'))}
+   if(pins){
+     const marks=ref?p.reference:p.location,part=ref?p.crop:p.zone
+     for(const [i,pt]of marks.entries()){
+       const pin=elem('span','pin'+(ref?' warm':''),String(i+1))
+       pin.style.left=100*(pt[0]+(wide?part[0]:0))/dimensions[0]+'%';pin.style.top=100*(pt[1]+(wide?part[1]:0))/dimensions[1]+'%'
+       pin.setAttribute('aria-label',p.names[i]);media.append(pin)
+     }
+   }
+ }
+ $('range').hidden=mode!=='wipe';move()
+ $('legend').hidden=!pins
+ if(pins)for(const [i,t]of p.names.entries()){
+   const name=elem('span','mini');name.append(elem('b','tag',String(i+1)),document.createTextNode(t));$('legend').append(name)
+ }
+ $('explain').textContent=data[key][2]
+ $('extra').textContent=p.ref?'Pins mark corresponding regions, including an empty area on 32 where the loop appears on 33. The photo and render picks are independent. Close comparisons are enlarged. Camera, lighting and configuration differ. Full frame restores the original views.':'Both versions use the same pose and light. Port trim and the small hanging detail change. The original glass, eye and travel remain. The source photos are local to the research machine.'
+ if(write)history.replaceState(null,'','#'+key+'/'+mode+(pins?'/marks':'')+(wide?'/full':''))
+}
+function move(){
+ const n=$('range').querySelector('input').value
+ if(mode==='wipe'){
+   document.querySelector('.edge').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+   document.querySelector('.divider').style.left=n+'%'
+ }
+}
+function step(i){
+ const n=order[(order.length+order.indexOf(key)+i)%order.length]
+ show(n,!!pictures[key].ref===!!pictures[n].ref?mode:'',pins,true,wide)
+}
+function read(){
+ const [k,m,...d]=location.hash.slice(1).split('/')
+ show(k,m,d.includes('marks'),false,d.includes('full'))
+}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('marks').onclick=()=>show(key,mode,!pins,true,wide)
+$('crop').onclick=()=>show(key,mode,pins,true,!wide)
+$('range').querySelector('input').oninput=move
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+})
+read()
+</script></body></html>

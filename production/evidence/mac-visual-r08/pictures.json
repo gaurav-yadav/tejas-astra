@@ -1,0 +1,1857 @@
+{
+ "file": "../mac-visual-r06/Tejas-Mk1-visual-r06.blend",
+ "sha256": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+ "parent": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+ "page": "ce350dd9460fb87cc7edf1336e201bef180c7259afcb4f25e1fa3e6c4e7c3843",
+ "pairs": 34,
+ "views": 91,
+ "photos": 14,
+ "overlay_views": 7,
+ "note": "The pairs share the listed camera, lighting and pose controls. Image sampling can differ. Use the 320 px option to assess visual hierarchy at reduced display size. This is not a game LOD or a performance check.",
+ "art": {
+  "../mac-visual-r06/v06/wholeR-day.png": {
+   "sha256": "c93dbaed853f5fa255f67485dc5c8d8ab4d412d958889f83c671fea91a9e43f5",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/wholeR-day.png": {
+   "sha256": "2412ea78c38a94a9e72b47eb9915007b464d718b8b3fd80756df64ef44febea1",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r06/v06/wholeR-shade.png": {
+   "sha256": "3039c8d13dbdbb16477642f18481c29ed406904fac08cf77003af8295009c00a",
+   "recipe": "../mac-visual-r06/v06/shade-pilot.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/wholeR-shade.png": {
+   "sha256": "d6dfa4fa20d95a3bfde263f5e5b467e960b1273f830a15bdef47c17911622c9c",
+   "recipe": "../mac-visual-r01/r04/shade-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r06/v06/wholeL-day.png": {
+   "sha256": "dfef9776499f8dd806d337d1d50207ff6f646879713cb9e6e13a22d5e498e9cc",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/wholeL-day.png": {
+   "sha256": "51530d81090cad9b3ecd1cf3ce5ad6e605d08d6a0c372c29162d8dbed8b2fa7a",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r06/v06/wholeL-shade.png": {
+   "sha256": "92029fa0145766ed3538069f4f5ca6aa16c6be0dfbb149b27064b7cdc637ff0f",
+   "recipe": "../mac-visual-r06/v06/shade-pilot.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/wholeL-shade.png": {
+   "sha256": "8cc23c1d15522f018650de256a8b3f7925d468e5669a470e0a02e8d753cfbd2b",
+   "recipe": "../mac-visual-r01/r04/shade-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r06/v06/pilot-day.png": {
+   "sha256": "b97da54c9222b0626c5e3b26a12a9a250e0fee6ae95b0792472d5f1f2e2d5a99",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/pilot-day.png": {
+   "sha256": "63040ecb6e5e4d2c0a23d70b9e1a327ec25501e66b6b990e0168b31c3f32b6a5",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r06/v06/pilot-shade.png": {
+   "sha256": "1be22e7a8243466878dc268f499b705ecec4f9edc180e22c9ede95ab44b17f70",
+   "recipe": "../mac-visual-r06/v06/shade-pilot.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/pilot-shade.png": {
+   "sha256": "1422da4609b4393e9eaac6990b5bf24815042dd61aa88d09c9c95ac5d5dd064f",
+   "recipe": "../mac-visual-r01/r04/shade-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r07/v06/flight-day.png": {
+   "sha256": "338ee1a0fb6a4c94902c2a78a3b0a6c50becf7ff6ff0e8090f7f49fcfde39385",
+   "recipe": "../mac-visual-r07/v06/day-flight.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/flight-day.png": {
+   "sha256": "fde9977c94300ffa51d0ec86ff47600a6e82d71eb5d29b46cd3eba1221541c3d",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "v06/plan-day.png": {
+   "sha256": "9dd21bcf7d6ac690e5b7204925fa92b5938b8384dc7a9a4a1f65a0f308f2fef9",
+   "recipe": "v06/day-plan.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r02/v02/plan-day.png": {
+   "sha256": "2ad2e0c69cc92fdb3cc141d17b42852737399759645afbcc6ff06b38e54cb45c",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json",
+   "model": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7"
+  },
+  "v06/belly@337-day.png": {
+   "sha256": "78ee62a5145c63d5e9c8e9cdb8cfc7d9a947209f8f00765144b48d206f1d1fd2",
+   "recipe": "v06/day-plan.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r02/v02/belly@337-day.png": {
+   "sha256": "68a66051b9a67e6de6e015d4997c5f33e71f70cc8d490bf8e2a52082797ad546",
+   "recipe": "../mac-visual-r02/v02/day-wellL@289.json",
+   "model": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7"
+  },
+  "../mac-visual-r07/v06/front-day.png": {
+   "sha256": "f5d7631e2e8e269b1591310c9f0b3b0e4c103502abfeeb17ae719285d2b2e935",
+   "recipe": "../mac-visual-r07/v06/day-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r02/v02/front-day.png": {
+   "sha256": "b3ad633827ccd5cb29a4c73abcc8311c8ec391246dde61efddc8504e453c150d",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json",
+   "model": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7"
+  },
+  "../mac-visual-r07/v06/back-day.png": {
+   "sha256": "0eed63e26a363c95f682bd575eff30c86be12538be3ca486d43b6bbb8f37aca3",
+   "recipe": "../mac-visual-r07/v06/day-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/back-shade.png": {
+   "sha256": "ede3e40e030d9e20b608db10f368c52728df826c46cc916e1bca48e3e6f4462a",
+   "recipe": "../mac-visual-r07/v06/shade-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/profileR-day.png": {
+   "sha256": "cf3640894779ee443cae72a9cfd365d50529ea884c27d4259e322306888a6328",
+   "recipe": "v06/day-plan.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r02/v02/profileR-day.png": {
+   "sha256": "4a686c51b1b9130888e1d43d3297d1475edcaeb72f207cce6ced940c900a294d",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json",
+   "model": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7"
+  },
+  "v06/profileL-day.png": {
+   "sha256": "93bd4b87e79881844aa690785be75900b45c58a8a203e4fc968eaafef0bfb368",
+   "recipe": "v06/day-plan.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/p21@337-day.png": {
+   "sha256": "70c196ee28c8a90d9bdefa6cd3609dc5f4a95a891c74bcaa70847a8e53c7b557",
+   "recipe": "v06/day-p21@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r06/v06/bank-day.png": {
+   "sha256": "bb59b7cb173ab0916ca488906b390bfa344b1640d8909bcd7252b8c4a58bc9ee",
+   "recipe": "../mac-visual-r06/v06/day-v09.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/bank-day.png": {
+   "sha256": "8068383629167745c585b0b0ae0818bd72d37d7eab034d26269291d673c8708b",
+   "recipe": "../mac-visual-r01/r04/day-hal.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r07/v06/hal-day.png": {
+   "sha256": "f03ab8f74c81ca3ba61cbbfe773ee8ac8a489e354457c67cdd67136acf1c6889",
+   "recipe": "../mac-visual-r07/v06/day-hal.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/hal-day.png": {
+   "sha256": "8878436a2d7710d05fa17a5f90bbd1f9d13c193c1caf1c85ce9a6ae167996079",
+   "recipe": "../mac-visual-r01/r04/day-hal.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r07/v06/nightPair-night.png": {
+   "sha256": "c380f07ed1bc6e4cb135961e728dcc62ecb595f828d84a565847fff9465792c0",
+   "recipe": "../mac-visual-r07/v06/night-nightPair.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/v08tanks-day.png": {
+   "sha256": "b050f0de93592f2c325d27204c394fdcba1d3bbde4a64240bfd9dc227ef23277",
+   "recipe": "../mac-visual-r07/v06/day-v08tanks.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/v08tanks-day.png": {
+   "sha256": "35e7852c069ab5abb19d0257aa8ea8b9319df31d6fdb1cf1f3ec536fdeefe1ce",
+   "recipe": "../mac-visual-r01/r04/day-tanksR.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r06/v06/v09-day.png": {
+   "sha256": "0070b72b5b4be3600779e70bffa0ff526c9443ba7d1d27d4228ce03d0dd605fe",
+   "recipe": "../mac-visual-r06/v06/day-v09.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/level-eye-day.png": {
+   "sha256": "797c3129ea1b2676553afecef43237d827ad52b99dc87469b5a7eb6811fa8a3d",
+   "recipe": "../mac-visual-r07/v06/day-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/level-eye-shade.png": {
+   "sha256": "691cf59c6de800204a25bbe19fad0274bf315e73098c64ae9d9fa31a6c44ee35",
+   "recipe": "../mac-visual-r07/v06/shade-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/leftEye-day.png": {
+   "sha256": "39b8d5f522073b63d436c882d483ddcaa15c3b6680ce844277f99bd8280a7421",
+   "recipe": "../mac-visual-r07/v06/day-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/leftEye-shade.png": {
+   "sha256": "91dc2c980be0d4c7ba1446bd5d7a2622d3b402d3f31fef9ef337c65a58915811",
+   "recipe": "../mac-visual-r07/v06/shade-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/rightEye-day.png": {
+   "sha256": "38e701db4fc0a09fc32df58e421d69ec86af6d427a2f3920f9e8db99f31538ae",
+   "recipe": "../mac-visual-r07/v06/day-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/rightEye-shade.png": {
+   "sha256": "6c10522ff6f05cbc8a22d4a4035a89970bae5600e0760fab7debb9d5ed3b15da",
+   "recipe": "../mac-visual-r07/v06/shade-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/upperEye-day.png": {
+   "sha256": "74763a46307116ce78649b0b87a639c44f5e4ecd5bdd46de5ad49890f341b44a",
+   "recipe": "../mac-visual-r07/v06/day-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/upperEye-shade.png": {
+   "sha256": "a9be36c5716d3c45e4c8b55f072025cc8e03eba5e8199ce6868c82fb4ab79dc9",
+   "recipe": "../mac-visual-r07/v06/shade-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/lowerEye-day.png": {
+   "sha256": "48945218496bcbf86bd9b7486411898274d6202ad5253ca634fc0f7adf70e083",
+   "recipe": "../mac-visual-r07/v06/day-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/lowerEye-shade.png": {
+   "sha256": "40c0ad030da49b975a16b7cd5d8f629b1be654cfba4d3b24f795c54d6c113b58",
+   "recipe": "../mac-visual-r07/v06/shade-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/turn-R-day.png": {
+   "sha256": "915d35c33f61b87f3676b8072dfd95c96b165a574f04f9e70d24778c25dfd352",
+   "recipe": "../mac-visual-r07/v06/day-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/turn-R-shade.png": {
+   "sha256": "2558c2af7a40ed423e7a196aef471a5e123850930c3d2d49b261ba55994251dc",
+   "recipe": "../mac-visual-r07/v06/shade-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/turn-L-day.png": {
+   "sha256": "3abc9de8e36084cfcb20763c8434b59eb09091906ed92308db4b97dfe1b1b3c9",
+   "recipe": "../mac-visual-r07/v06/day-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/turn-L-shade.png": {
+   "sha256": "29720e77faac17a074f4f7d8a54cc8425c688ac9ff766a0d489c4f08d8e23dca",
+   "recipe": "../mac-visual-r07/v06/shade-level-eye.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/level-day.png": {
+   "sha256": "96c537fab62ce87be7a2da5b9f7cee058a03a18bfa4da9d287585078aebb2c2b",
+   "recipe": "cards/day.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/level-shade.png": {
+   "sha256": "d33b84d8f1640b101ad1b770130332cbbe4b815116ad29ebd89c48d5e6647cb9",
+   "recipe": "cards/shade.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/climb-day.png": {
+   "sha256": "8eb929a86dcfc2bc35a73de7b3b0c430dae9961700e230964bdff1bda8d8ad67",
+   "recipe": "cards/day.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/climb-shade.png": {
+   "sha256": "ceb32ceb5d15a3eab414075833c6401e812e5d3670af352a7b85cfd0d0a1c3d0",
+   "recipe": "cards/shade.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/descent-day.png": {
+   "sha256": "f245f18ea51253b1cf372886d60c85f128479db7a39dd060af48eadfac5244ab",
+   "recipe": "cards/day.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/descent-shade.png": {
+   "sha256": "59bc1bbeb892a4aa42350b584d201fa28c1e762c370b2a0750f99c8e0e90897d",
+   "recipe": "cards/shade.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/zero-day.png": {
+   "sha256": "e00eb9747699101f0afe85e6308dbb22b0a1159d2e896017d617b69cecc15672",
+   "recipe": "cards/day.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/zero-shade.png": {
+   "sha256": "2012dabde33df59c8501443dbc894db8c382b912339815181cd237811dc4ad2b",
+   "recipe": "cards/shade.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/lost-day.png": {
+   "sha256": "37410172b82edd35b297e45dbe2de3bdaf7b9de7cf2729d27e30ca5bfcb3ec2e",
+   "recipe": "cards/day.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/lost-shade.png": {
+   "sha256": "e5c1944dda92a8d843cc3ca6bacff3bcaf998e1b7d410a529c56ea34c8f4d287",
+   "recipe": "cards/shade.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/restored-day.png": {
+   "sha256": "7781181ccefab7da6d7bd63ec82e4cf9c90d466aa233b8522c5c1026ca09d927",
+   "recipe": "cards/day.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "cards/restored-shade.png": {
+   "sha256": "1495ffc8529d36ae6cd4999b2d347a1babb810da9277b20ac45c117aabe0c20d",
+   "recipe": "cards/shade.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/canopyR-day.png": {
+   "sha256": "a58f849fa18d03de57bf5f5a711063ec45104629746252759f584dbff1398897",
+   "recipe": "v06/day-nose.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/canopyR-day.png": {
+   "sha256": "c2b9cd2799b2c780e57d7978892004dad3a22666e51e1d974511c1ee56d9ceab",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r07/v06/archR@73-day.png": {
+   "sha256": "ee181ad9bf47b8b282bf1ac4e0809c345b9fc6e06b3a16857e8bc46d0a06a23c",
+   "recipe": "../mac-visual-r07/v06/day-archR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/archR@73-shade.png": {
+   "sha256": "c2c1f97523751c3453ce276758d5a9f0a410861460b34ea0259b016a5bf64e2e",
+   "recipe": "../mac-visual-r07/v06/shade-archR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/canopyL-day.png": {
+   "sha256": "d815488ee5a15e8e70d17cb3aa84a8f4f647f0febf5177e91441941eba81eceb",
+   "recipe": "v06/day-nose.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/canopyL-day.png": {
+   "sha256": "08d02bfe65dc9da6076bf3c96aae5a6a6c6d25282a4e930ba417086b19587b84",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r07/v06/archL@73-day.png": {
+   "sha256": "c158004a379491952ab285e9a49de4a9dd7ed6d6cfbe1f4b5a0372364610b64c",
+   "recipe": "../mac-visual-r07/v06/day-archR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/archL@73-shade.png": {
+   "sha256": "9c0520bbdbb050c1addfc907f43f28ec16d5fe60041682f2b63faac57e0e50a5",
+   "recipe": "../mac-visual-r07/v06/shade-archR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/openSeat-day.png": {
+   "sha256": "9bf8b02afb070fd6ea9c4a38cff30516a009ed2210768075b8f9923e16b65d87",
+   "recipe": "../mac-visual-r07/v06/day-archR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/openSeat-shade.png": {
+   "sha256": "8338a9db237ed18a8ba1c540a2278ae005c8e2fb1589a1c85a4da5e3d23be0a5",
+   "recipe": "../mac-visual-r07/v06/shade-archR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r06/v06/grip-day.png": {
+   "sha256": "bda3f31536de3d934f9c2b7d2b77c378367adb384322ab10edb617ea2a99d959",
+   "recipe": "../mac-visual-r06/v06/day-panelLight.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/grip-day.png": {
+   "sha256": "e7c5ccd5419ecf43092300f55df388c5df09bea2c402820350420764f66c370f",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r06/v06/grip-shade.png": {
+   "sha256": "e7dd12abac518220c0ef112c7a5ba63816f6a71e0162f5af8abdf2ea31f0e0ce",
+   "recipe": "../mac-visual-r06/v06/shade-panelLight.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/grip-shade.png": {
+   "sha256": "40dc42e1743bd13bfeb32763545cd624222d316838c8d9935a4258886ca1a990",
+   "recipe": "../mac-visual-r01/r04/shade-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r07/v06/stance-day.png": {
+   "sha256": "e69f442051fe16b4424097631d50a2b199c16a6fa59848e7c6a5bf2fc1d13f75",
+   "recipe": "../mac-visual-r07/v06/day-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r02/v02/stance-day.png": {
+   "sha256": "7c9a7deb91dc2d00e81540c4e1bc479346f1a07903c62d00ec90d682d855dcdb",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json",
+   "model": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7"
+  },
+  "v06/stance@601-day.png": {
+   "sha256": "aea754e8f1242cbdb033d52c4b4f8085a372c7fcc6ea40b8ee7cec88881afdc8",
+   "recipe": "v06/day-plan.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/nose-day.png": {
+   "sha256": "deef935f885a2303ceb887e59b9c1d6a3f4c7e5396bdbbfb27597da856e1f7ea",
+   "recipe": "v06/day-nose.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/nose-day.png": {
+   "sha256": "eca91a24ce271b0102cbe4b9e412f39a642adb3a09faf6d3a07d717a8aea5cd3",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r06/v06/mainR-day.png": {
+   "sha256": "f6f709a4d1a789c24d479d50a4e8db0818cdb94c27e68c702def2419cbab62b4",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/mainR-day.png": {
+   "sha256": "f580dba3a96774b8f4847eae8ce5ca49b28a59622696b47f70f23a0c13ecc062",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "v06/trackR-day.png": {
+   "sha256": "8794eca6bcbb32e1d9ba9d22b1942b8cd0d0967795af88129ae0e84f35ca6789",
+   "recipe": "v06/day-trackL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/noseL-day.png": {
+   "sha256": "75b4c3016659c3833ad1820e72bf7ac0d1196cdc538110d4fa28ab9fcc2106d5",
+   "recipe": "v06/day-nose.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/noseL-day.png": {
+   "sha256": "e5bbbc3607ee0a780cd1753669329bf7f11a29befa3283a371fbd77016ef6ea9",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r06/v06/mainL-day.png": {
+   "sha256": "74369d3d8844f2beebf4ca23bfbf8f1b78e0dceaf7c4f97cd1d9ef827ee6f9ed",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/mainL-day.png": {
+   "sha256": "6c05e032a3234e74c6c4d16b93720c35c79c28195b15435c9b66d28963f8e04c",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "v06/trackL-day.png": {
+   "sha256": "090c99aa9314ec5f8a38c799995840345553d2711ac61ed0548c404b37a81784",
+   "recipe": "v06/day-trackL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/frontWell@241-day.png": {
+   "sha256": "dd9d7cd9b60b571169d3ed851776a4027b3b83d4df8bbf00f7aaeb91e7fc315d",
+   "recipe": "v06/day-wellL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r02/v02/frontWell-day.png": {
+   "sha256": "b1d6a8d23485ec4d32d81f20eeba2243b068c985273875186dd48b9fe46fe5ab",
+   "recipe": "../mac-visual-r02/v02/day-wellL@289.json",
+   "model": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7"
+  },
+  "v06/wellR@241-day.png": {
+   "sha256": "b661b6767323c1cdca2446bda4e29e8c0f36e99728035de15a178abe5241a3a7",
+   "recipe": "v06/day-wellL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r02/v02/wellR-day.png": {
+   "sha256": "2c74b16e99f981d42415ac8430b62de3d1d575bd3b6e0aee1c4dc947de78e084",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json",
+   "model": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7"
+  },
+  "v06/wellR@289-day.png": {
+   "sha256": "dc45032c2ae98c9d8a30ed46afd2c8e42f300dcd8713c949927f91ade68acb17",
+   "recipe": "v06/day-wellL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r02/v02/wellR@289-day.png": {
+   "sha256": "14ae8855467a7c93e31b60905aa3a4f1f41f6f5ff42db1a2911de7f60a209dd3",
+   "recipe": "../mac-visual-r02/v02/day-wellL@289.json",
+   "model": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7"
+  },
+  "../mac-visual-r07/v06/downR@274-day.png": {
+   "sha256": "98daf84b8f902cab9a9e248bf96f9921c5a850b037d9888e78ffeac02acdd0f4",
+   "recipe": "../mac-visual-r07/v06/day-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/downR@274-shade.png": {
+   "sha256": "86ae2fbbd0561281bd873a4f68ac0e3b4e62a220d9274b8a05726a2b6b09845d",
+   "recipe": "../mac-visual-r07/v06/shade-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/downR@306-day.png": {
+   "sha256": "65fb1dc94b176ee0c34023e394c8d2d288f04cb444984b0efb017f1aab31f3b9",
+   "recipe": "../mac-visual-r07/v06/day-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/downR@306-shade.png": {
+   "sha256": "75f613c7487e5aa94b53f6f9de312cb587f84bc789196a0054fed2e611080fdc",
+   "recipe": "../mac-visual-r07/v06/shade-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/downR@337-day.png": {
+   "sha256": "a7278338b19d9952db44261084a55cb808831877f9b706135b81296255b4d5f3",
+   "recipe": "../mac-visual-r07/v06/day-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/downR@337-shade.png": {
+   "sha256": "249ab073277810b99ccb6014a18c8ecb3fc6ce8355a56efea5dde642dca48fb5",
+   "recipe": "../mac-visual-r07/v06/shade-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/wellL@241-day.png": {
+   "sha256": "02351f7838b6841b5dcc2a52fcb3bb28f199738b46f10084da7fc21ec8fc9a31",
+   "recipe": "v06/day-wellL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r02/v02/wellL-day.png": {
+   "sha256": "6e0b1dc76327ddcc09fca34d8f8139a26bc237e997ede425a7bd2366ffc7563c",
+   "recipe": "../mac-visual-r02/v02/day-offsetL.json",
+   "model": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7"
+  },
+  "v06/wellL@289-day.png": {
+   "sha256": "ebada3d86af97c22a1a19a43de5568268b1cbcc73830a8f45e4cb02545950b88",
+   "recipe": "v06/day-wellL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r02/v02/wellL@289-day.png": {
+   "sha256": "28abe1bbe00d8f4e7d5e21e258e106758e2194fefa0fddc27cdbb34b3a892d2e",
+   "recipe": "../mac-visual-r02/v02/day-wellL@289.json",
+   "model": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7"
+  },
+  "../mac-visual-r07/v06/downL@274-day.png": {
+   "sha256": "509b865d29d4863baf617aa936b8ecf63a0e1f72bac8f3a7ee8641d3dd610ff6",
+   "recipe": "../mac-visual-r07/v06/day-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/downL@274-shade.png": {
+   "sha256": "59296c1be4b2aaa6b0504548f8e9f254332a34d688ff13fab79c8633e0375e98",
+   "recipe": "../mac-visual-r07/v06/shade-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/downL@306-day.png": {
+   "sha256": "7f960774c0462c5dcb3e57149d67bb8019a3317390384b69c2da21bd0be047c6",
+   "recipe": "../mac-visual-r07/v06/day-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/downL@306-shade.png": {
+   "sha256": "2deda23927d5963e688b2b4688e50d83ec575b18bfcadef8584a3b70fdda2b40",
+   "recipe": "../mac-visual-r07/v06/shade-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/downL@337-day.png": {
+   "sha256": "d672190f041865a227ed88eff71cf3e22a5244e1e475a4e4a61c2356dbd3a245",
+   "recipe": "../mac-visual-r07/v06/day-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/downL@337-shade.png": {
+   "sha256": "1bcebf9c8905bbfe5cec2d687dc8cfb058d94177d5cd218beec14c402cd2b083",
+   "recipe": "../mac-visual-r07/v06/shade-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/fullWingR@337-day.png": {
+   "sha256": "f32368493676dccc13e5025d152896ea0a0de760bf0c710a4ba07e3f01918a5e",
+   "recipe": "v06/day-fullWingL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/tipLightR@337-day.png": {
+   "sha256": "e1f398d49caf39eab3df5e1ec6e9ab6c74c21cfbe1114a882248b450e1e16f59",
+   "recipe": "v06/day-tipLightL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/lipsR-day.png": {
+   "sha256": "3f8e809d2ed4e7c4add0b6e1eb285ed08b1285ff886f513ac93b0059d6e358ab",
+   "recipe": "../mac-visual-r07/v06/day-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/lipsR-shade.png": {
+   "sha256": "6d300a3708e271b5cd5c913c7835bea7da177ac7a5a4c0688746ef94a2e2f560",
+   "recipe": "../mac-visual-r07/v06/shade-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/shoulderR-day.png": {
+   "sha256": "b68dc35468b18b55a4acf7172c9fa7f8616c7009a661c76c51096c590ce57d48",
+   "recipe": "v06/day-nose.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/shoulderR-day.png": {
+   "sha256": "0d88faac0de5b138a1f1955ceb023b7229a5d4a9c43bab44179c37110aaa8efe",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "v06/beakR@337-day.png": {
+   "sha256": "e177e10fe16bf49d53dd7cd728da3f688a984a4a50f4115f22ed44ed089ecb6d",
+   "recipe": "v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/riseR@337-day.png": {
+   "sha256": "bba1986e73f26556c1f0a57ba2e7794ac5dd1d679ed6688003a93ed4244b180e",
+   "recipe": "v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/rearJoinR@337-day.png": {
+   "sha256": "22ef9b24bdec8d2ddb8ba927670c3b13249bbfb29a3349032d2b4fc390bdb5e3",
+   "recipe": "v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r06/v06/engineR-day.png": {
+   "sha256": "e788a08ed0c0e852686d8b2705747253f06d266d5df9503f07ca9f5dfcf2aad2",
+   "recipe": "../mac-visual-r06/v06/day-skinL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/engineR-sunset.png": {
+   "sha256": "3f291c17022a4f684e03e7b25e06f514e866d02b562bcee4c9d1bd59e092459b",
+   "recipe": "../mac-visual-r07/v06/sunset-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/engineR-night.png": {
+   "sha256": "406814963847f82aad4eb424578248f9dd756430fa3a3002f9754b9a78bb9cbb",
+   "recipe": "../mac-visual-r07/v06/night-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/fullWingL@337-day.png": {
+   "sha256": "65ee6fbcb29ec1ceac97933cf7a0f1b1f12de64e2f7e2cdbd76d58eb3eb87045",
+   "recipe": "v06/day-fullWingL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/tipLightL@337-day.png": {
+   "sha256": "f323fdde2adb327fab96537fbf13b97c9ae68e77d67d282a4f00e52afecbd947",
+   "recipe": "v06/day-tipLightL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/lipsL-day.png": {
+   "sha256": "36c3685852775d6b12e62ad845fd123491bf8ef1b97ff2694918e0cdee6d6edd",
+   "recipe": "../mac-visual-r07/v06/day-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/lipsL-shade.png": {
+   "sha256": "7a41c699c16a84b0ad2c2cb83606139d3c65c0b57aa50198b8c394d10eb1aafd",
+   "recipe": "../mac-visual-r07/v06/shade-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/shoulderL-day.png": {
+   "sha256": "5df3c563a4b1ee1c137e3d2eff805f74af23f2a1051b47c2cd192f556e8a122c",
+   "recipe": "v06/day-nose.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/shoulderL-day.png": {
+   "sha256": "6f79745dec0018e72734170b99cf1231f5afb6d0021f98271186eec9736e7fc7",
+   "recipe": "../mac-visual-r01/r04/day-pilot.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "v06/beakL@337-day.png": {
+   "sha256": "c58cc0b75a8a69c93a66ce64926b0c7b085d6cdf681a5bcfb30166dba420b2c5",
+   "recipe": "v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/riseL@337-day.png": {
+   "sha256": "23939d37b56d1916e0161212d58d00847f62053df2d53a46fb80b8b689b4470e",
+   "recipe": "v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/rearJoinL@337-day.png": {
+   "sha256": "4bd550086acc2077475af186f6b8c20210945ee618713d914a8edd3eab0c904f",
+   "recipe": "v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r06/v06/engineL-day.png": {
+   "sha256": "eb7e1b4d791931b1efef5e697c67ecbdf57848c9f72e1a5e090faaede18641e3",
+   "recipe": "../mac-visual-r06/v06/day-skinL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/engineL-sunset.png": {
+   "sha256": "17699ebddb961aa876869c74bba1796555252083bb5d6b41523ecc938a7b0cf0",
+   "recipe": "../mac-visual-r07/v06/sunset-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/engineL-night.png": {
+   "sha256": "9f4968eccc586182f99729c80c2db3c157c82d4fbe348046ab30d00893a26b68",
+   "recipe": "../mac-visual-r07/v06/night-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/back@373-day.png": {
+   "sha256": "1c9443316b60959e1df364335f24ff4d2e4d6dc66a48f2949c29c74487ddc6fb",
+   "recipe": "v06/day-back@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/riseR@373-day.png": {
+   "sha256": "d4f3317c24f46f434cd9b844bd9bf3d36c20ff665923fa72f1c80fcd6c71063a",
+   "recipe": "v06/day-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/edgeR@373-day.png": {
+   "sha256": "521c76b9eb197214723189e6ddc73eeda61b3d2e18ed446e814c2ca9f78c73a8",
+   "recipe": "v06/day-back@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/riseL@373-day.png": {
+   "sha256": "08ad85728e40389ba4b60a63732678c602a27730cca3187ab733d8c705b37266",
+   "recipe": "v06/day-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/edgeL@373-day.png": {
+   "sha256": "c345e49582c59b676774380bf1a5e6b2caabb165cc2fd05e08a6aa14b016ec7d",
+   "recipe": "v06/day-back@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/back@397-day.png": {
+   "sha256": "437beeebbbd56d85d7b4d3d8dba4f1fc26bb32304d07190e6d1f6cae60040b10",
+   "recipe": "v06/day-back@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/back@421-day.png": {
+   "sha256": "e6877a535e9e0465f6b36de58d2e5c9e29b59c9b5b5388cced2789f41960c367",
+   "recipe": "v06/day-back@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/riseR@421-day.png": {
+   "sha256": "774a4eec29902be95c622aedddac3f452fe451616d45436cbedaa8cd16b1e0e1",
+   "recipe": "v06/day-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/edgeR@421-day.png": {
+   "sha256": "db510ac475935c2b55b1b6d01d7ac13a3cd77473da199d97b30513aa5e840e5d",
+   "recipe": "v06/day-back@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/riseL@421-day.png": {
+   "sha256": "301d4693da60e16e8ce7fd6607a95c2375a2e30b2e3b9e87a0e6bc9aa7cf96e5",
+   "recipe": "v06/day-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/edgeL@421-day.png": {
+   "sha256": "139f348653453f9573cf4c8fa26f32d48f5ec195342bc644f814c7335fa8b4f6",
+   "recipe": "v06/day-back@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r06/v06/tanksR-day.png": {
+   "sha256": "3698fcff932cba273308edb5fb3b099898a954462fdb80bc9536e8ce1c5aa72b",
+   "recipe": "../mac-visual-r06/v06/day-tanksL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/tanksR-day.png": {
+   "sha256": "fe33115c1f3474c07fd597a1e05fb9de58e3f70370ab7d71b8ba60c668691f02",
+   "recipe": "../mac-visual-r01/r04/day-tanksR.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r06/v06/tanksR-shade.png": {
+   "sha256": "66ab04e2b7945aeb3c9fa02ab8297cea341201eecf0d73f1e7dbce6dfa397f48",
+   "recipe": "../mac-visual-r06/v06/shade-tanksL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/tanksR-shade.png": {
+   "sha256": "f249f8158dea9bc9b885ed292419917870d0a9d9386759bca10351d518fd8c09",
+   "recipe": "../mac-visual-r01/r04/shade-tanksR.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "v06/underR@337-day.png": {
+   "sha256": "13fbf74e75717060b4e2e66e57b3bc8f2efe1e026376c14213f70d2a84537c2e",
+   "recipe": "v06/day-underL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/tankUnderR@337-day.png": {
+   "sha256": "96b953c6128ef70578fb744fd760cdc6c23a3cd8e1cf529a25fc2d4c880135fa",
+   "recipe": "v06/day-underL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r06/v06/tanksL-day.png": {
+   "sha256": "674daacd16c8cc000c846c4dbccf2ea0c88ba8f960e95a493e742e6d0bd91dff",
+   "recipe": "../mac-visual-r06/v06/day-tanksL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/tanksL-day.png": {
+   "sha256": "3889893443b191dcc8379f01cfafec9936288c0b974b82cb14e2531dc953c643",
+   "recipe": "../mac-visual-r01/r04/day-tanksR.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "../mac-visual-r06/v06/tanksL-shade.png": {
+   "sha256": "fc323bbb3b6a08fdeda757e68b47065309e2186108ad2353579b017f99e15f5f",
+   "recipe": "../mac-visual-r06/v06/shade-tanksL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r01/r04/tanksL-shade.png": {
+   "sha256": "303f0aa820da46178dddec2dd92fbeb0fe31e0909dcf65e4211358eac2b46ba9",
+   "recipe": "../mac-visual-r01/r04/shade-tanksR.json",
+   "model": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17"
+  },
+  "v06/underL@337-day.png": {
+   "sha256": "9514d6ff578d7a0c3609306f44cec82a1464d7fc20466adfa00fa6ea8b28fe80",
+   "recipe": "v06/day-underL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/tankUnderL@337-day.png": {
+   "sha256": "6f47608dae36d9d5f862aa88f5631d8923a5fec378d3c9306539ee04cdb6803a",
+   "recipe": "v06/day-underL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/tankV02@337-day.png": {
+   "sha256": "169c35df4900b51eaf397dc8952250473b84597169adc8562ab98f805a6239af",
+   "recipe": "v06/day-tankV02@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v06/tankPlan@337-day.png": {
+   "sha256": "ed4ad7249b1e8215db4aa6568a0d948422392e8ffce356dc927dd859677f43c2",
+   "recipe": "v06/day-tankV02@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/nose@145-day.png": {
+   "sha256": "1fac687f34cc1f893c4f4b0b7527d168ab09628abd8725e201f220fc00bf19a1",
+   "recipe": "../mac-visual-r07/v06/day-sunPair@145.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/nose@145-night.png": {
+   "sha256": "29dceb3ceb883f246b21a3ec8a8a67aa6aa5378c2a7cc902e957b34bebc0c429",
+   "recipe": "../mac-visual-r07/v06/night-nose@145.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/nose@169-day.png": {
+   "sha256": "8696609583eede224b313fe798b00737e40ca53f75fa104ab1ab0389893d634d",
+   "recipe": "../mac-visual-r07/v06/day-sunPair@145.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "../mac-visual-r07/v06/nose@169-night.png": {
+   "sha256": "4b0914bb21371e5b368953bfb4202eb60e08d9f06fc789369a387e7915173095",
+   "recipe": "../mac-visual-r07/v06/night-nose@145.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  }
+ },
+ "matched": [
+  {
+   "id": "wholeR",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/wholeR-day.png",
+   "current": "../mac-visual-r06/v06/wholeR-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ]
+  },
+  {
+   "id": "wholeR",
+   "light": "shade",
+   "earlier": "../mac-visual-r01/r04/wholeR-shade.png",
+   "current": "../mac-visual-r06/v06/wholeR-shade.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ]
+  },
+  {
+   "id": "wholeL",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/wholeL-day.png",
+   "current": "../mac-visual-r06/v06/wholeL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ]
+  },
+  {
+   "id": "wholeL",
+   "light": "shade",
+   "earlier": "../mac-visual-r01/r04/wholeL-shade.png",
+   "current": "../mac-visual-r06/v06/wholeL-shade.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ]
+  },
+  {
+   "id": "pilot",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/pilot-day.png",
+   "current": "../mac-visual-r06/v06/pilot-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1920,
+    1080
+   ],
+   "current_size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "id": "pilot",
+   "light": "shade",
+   "earlier": "../mac-visual-r01/r04/pilot-shade.png",
+   "current": "../mac-visual-r06/v06/pilot-shade.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1920,
+    1080
+   ],
+   "current_size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "id": "flight",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/flight-day.png",
+   "current": "../mac-visual-r07/v06/flight-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1920,
+    1080
+   ],
+   "current_size": [
+    1536,
+    864
+   ]
+  },
+  {
+   "id": "plan",
+   "light": "day",
+   "earlier": "../mac-visual-r02/v02/plan-day.png",
+   "current": "v06/plan-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1680,
+    1091
+   ],
+   "current_size": [
+    1680,
+    1091
+   ]
+  },
+  {
+   "id": "belly",
+   "light": "day",
+   "earlier": "../mac-visual-r02/v02/belly@337-day.png",
+   "current": "v06/belly@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1680,
+    1091
+   ],
+   "current_size": [
+    1680,
+    1091
+   ]
+  },
+  {
+   "id": "front",
+   "light": "day",
+   "earlier": "../mac-visual-r02/v02/front-day.png",
+   "current": "../mac-visual-r07/v06/front-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1638,
+    896
+   ],
+   "current_size": [
+    1638,
+    896
+   ]
+  },
+  {
+   "id": "profileR",
+   "light": "day",
+   "earlier": "../mac-visual-r02/v02/profileR-day.png",
+   "current": "v06/profileR-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1792,
+    678
+   ],
+   "current_size": [
+    1792,
+    678
+   ]
+  },
+  {
+   "id": "bank",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/bank-day.png",
+   "current": "../mac-visual-r06/v06/bank-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1920,
+    1280
+   ],
+   "current_size": [
+    1536,
+    1024
+   ]
+  },
+  {
+   "id": "hal",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/hal-day.png",
+   "current": "../mac-visual-r07/v06/hal-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2304,
+    840
+   ],
+   "current_size": [
+    2304,
+    840
+   ]
+  },
+  {
+   "id": "v08tanks",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/v08tanks-day.png",
+   "current": "../mac-visual-r07/v06/v08tanks-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1744,
+    828
+   ],
+   "current_size": [
+    1395,
+    662
+   ]
+  },
+  {
+   "id": "canopyR",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/canopyR-day.png",
+   "current": "v06/canopyR-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1568,
+    928
+   ],
+   "current_size": [
+    1568,
+    928
+   ]
+  },
+  {
+   "id": "canopyL",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/canopyL-day.png",
+   "current": "v06/canopyL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1568,
+    928
+   ],
+   "current_size": [
+    1568,
+    928
+   ]
+  },
+  {
+   "id": "grip",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/grip-day.png",
+   "current": "../mac-visual-r06/v06/grip-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1504,
+    1056
+   ],
+   "current_size": [
+    1203,
+    845
+   ]
+  },
+  {
+   "id": "grip",
+   "light": "shade",
+   "earlier": "../mac-visual-r01/r04/grip-shade.png",
+   "current": "../mac-visual-r06/v06/grip-shade.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1504,
+    1056
+   ],
+   "current_size": [
+    1203,
+    845
+   ]
+  },
+  {
+   "id": "stance",
+   "light": "day",
+   "earlier": "../mac-visual-r02/v02/stance-day.png",
+   "current": "../mac-visual-r07/v06/stance-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1421,
+    774
+   ],
+   "current_size": [
+    1421,
+    774
+   ]
+  },
+  {
+   "id": "noseR",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/nose-day.png",
+   "current": "v06/nose-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1440,
+    1280
+   ],
+   "current_size": [
+    1440,
+    1280
+   ]
+  },
+  {
+   "id": "mainR",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/mainR-day.png",
+   "current": "../mac-visual-r06/v06/mainR-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1640,
+    1152
+   ],
+   "current_size": [
+    1640,
+    1152
+   ]
+  },
+  {
+   "id": "noseL",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/noseL-day.png",
+   "current": "v06/noseL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1440,
+    1280
+   ],
+   "current_size": [
+    1440,
+    1280
+   ]
+  },
+  {
+   "id": "mainL",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/mainL-day.png",
+   "current": "../mac-visual-r06/v06/mainL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1640,
+    1152
+   ],
+   "current_size": [
+    1640,
+    1152
+   ]
+  },
+  {
+   "id": "frontWell",
+   "light": "day",
+   "earlier": "../mac-visual-r02/v02/frontWell-day.png",
+   "current": "v06/frontWell@241-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1325,
+    858
+   ],
+   "current_size": [
+    1325,
+    858
+   ]
+  },
+  {
+   "id": "wellR241",
+   "light": "day",
+   "earlier": "../mac-visual-r02/v02/wellR-day.png",
+   "current": "v06/wellR@241-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1325,
+    928
+   ],
+   "current_size": [
+    1325,
+    928
+   ]
+  },
+  {
+   "id": "wellR289",
+   "light": "day",
+   "earlier": "../mac-visual-r02/v02/wellR@289-day.png",
+   "current": "v06/wellR@289-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1325,
+    928
+   ],
+   "current_size": [
+    1325,
+    928
+   ]
+  },
+  {
+   "id": "wellL241",
+   "light": "day",
+   "earlier": "../mac-visual-r02/v02/wellL-day.png",
+   "current": "v06/wellL@241-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1325,
+    928
+   ],
+   "current_size": [
+    1325,
+    928
+   ]
+  },
+  {
+   "id": "wellL289",
+   "light": "day",
+   "earlier": "../mac-visual-r02/v02/wellL@289-day.png",
+   "current": "v06/wellL@289-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1325,
+    928
+   ],
+   "current_size": [
+    1325,
+    928
+   ]
+  },
+  {
+   "id": "shoulderR",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/shoulderR-day.png",
+   "current": "v06/shoulderR-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1920,
+    1016
+   ],
+   "current_size": [
+    1920,
+    1016
+   ]
+  },
+  {
+   "id": "shoulderL",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/shoulderL-day.png",
+   "current": "v06/shoulderL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1920,
+    1016
+   ],
+   "current_size": [
+    1920,
+    1016
+   ]
+  },
+  {
+   "id": "tanksR",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/tanksR-day.png",
+   "current": "../mac-visual-r06/v06/tanksR-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ]
+  },
+  {
+   "id": "tanksR",
+   "light": "shade",
+   "earlier": "../mac-visual-r01/r04/tanksR-shade.png",
+   "current": "../mac-visual-r06/v06/tanksR-shade.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ]
+  },
+  {
+   "id": "tanksL",
+   "light": "day",
+   "earlier": "../mac-visual-r01/r04/tanksL-day.png",
+   "current": "../mac-visual-r06/v06/tanksL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ]
+  },
+  {
+   "id": "tanksL",
+   "light": "shade",
+   "earlier": "../mac-visual-r01/r04/tanksL-shade.png",
+   "current": "../mac-visual-r06/v06/tanksL-shade.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ]
+  }
+ ],
+ "references": {
+  "../../../References/Finish-19e/MoD-LA5020.jpg": "4a8fade36518e633c0fa3e7ea0fe989223f540d764a8941aa593e188bf51cc23",
+  "../../../References/Finish-19/MoD-LA5018.jpg": "57174110cbf854759a6fa453b421a52d724b18b0d0c3d9208b633ed8abfdec0f",
+  "../../../References/Finish-19/HAL-LA5018.jpg": "d99efc4460879b1a18c7673f39187ba1319047be5120d6432d70e140cf3283d8",
+  "../../../References/Finish-19d/IAF-LA5025-night.jpg": "bd7526b472237f4c5540bc53ceeec932cbd5d0318f4e94b1d6d45a01757567d2",
+  "../../../References/AviationWall/AW_00-34.jpg": "009efb30c84ee810d8313578df7d45f05349def5e2d4ac0f9201f97b4c022b64",
+  "../../../References/AviationWall/AW_00-39.jpg": "7eef6afa9fbe2c7862fdb85032f2ea71de36bf3741a693cacc52781297287f26",
+  "../../../References/Cockpit-19/IAF-00m54s8.jpg": "3a1e9952dc52c0deb8a577b17c6a13c40948b131bab837049b17b8b1d806efb3",
+  "../../../References/AviationWall/AW_00-25.jpg": "2c23f6345171e3e830458090788103ff45d136ae963045478694e942af24ee44",
+  "../../../References/Gear-17/AJ_052.jpg": "4c0a749bf8a8360f041bb238b8c6a7ef70f1d099a7d37a80956e59881d54fa26",
+  "../../../References/AviationWall/AW_02-49.jpg": "ae133b8d753f6fc4173e6f4697b6333b43d80dc9b51fcfa930d34daca0b23fe5"
+ }
+}

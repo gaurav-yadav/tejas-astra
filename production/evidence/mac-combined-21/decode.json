@@ -1,0 +1,102 @@
+{
+ "verify": "936c593656bec656a4781687a36ea634937462459cdf0473f7c2d59c42b30471",
+ "source": "b3448e1fab019f2a014a25a5a3d0be101e621e9718b42c5b29e3ab3d06997e94",
+ "encode": "6b482e09752dcd5feffbc724e78450926c44cb32cf016460e1e9e09c1179c546",
+ "results": {
+  "forward": {
+   "sha256": "e5eee82ea640c8b049a6ad62ca9a2cc23e228da175651f655e7f875d4b20bf38",
+   "frame_count": 673,
+   "max_timestamp_error_seconds": 3.333333342681044e-07,
+   "raster_per_tile": [
+    576,
+    324
+   ],
+   "views": {
+    "whole": {
+     "count": 673,
+     "mean_absolute_rgb": 2.3066,
+     "worst_mean": 2.4463,
+     "worst_mean_frame": 119,
+     "largest_single_channel_error": 61,
+     "most_channels_over_20_fraction": 0.0004662,
+     "most_over_20_frame": 579
+    },
+    "station": {
+     "count": 673,
+     "mean_absolute_rgb": 2.3394,
+     "worst_mean": 2.5407,
+     "worst_mean_frame": 216,
+     "largest_single_channel_error": 55,
+     "most_channels_over_20_fraction": 0.0005662,
+     "most_over_20_frame": 382
+    },
+    "paired": {
+     "count": 673,
+     "mean_absolute_rgb": 2.3733,
+     "worst_mean": 2.6119,
+     "worst_mean_frame": 204,
+     "largest_single_channel_error": 62,
+     "most_channels_over_20_fraction": 0.0004858,
+     "most_over_20_frame": 373
+    },
+    "detail": {
+     "count": 673,
+     "mean_absolute_rgb": 2.2943,
+     "worst_mean": 2.422,
+     "worst_mean_frame": 216,
+     "largest_single_channel_error": 58,
+     "most_channels_over_20_fraction": 0.0008663,
+     "most_over_20_frame": 97
+    }
+   }
+  },
+  "reverse": {
+   "sha256": "4b4a85edb313ad485231119c400900703d5ed2fdc37d19c110a505ff86c215c7",
+   "frame_count": 673,
+   "max_timestamp_error_seconds": 3.333333342681044e-07,
+   "raster_per_tile": [
+    576,
+    324
+   ],
+   "views": {
+    "whole": {
+     "count": 673,
+     "mean_absolute_rgb": 2.3076,
+     "worst_mean": 2.4964,
+     "worst_mean_frame": 1,
+     "largest_single_channel_error": 63,
+     "most_channels_over_20_fraction": 0.0004715,
+     "most_over_20_frame": 579
+    },
+    "station": {
+     "count": 673,
+     "mean_absolute_rgb": 2.3391,
+     "worst_mean": 2.5498,
+     "worst_mean_frame": 590,
+     "largest_single_channel_error": 58,
+     "most_channels_over_20_fraction": 0.0005501,
+     "most_over_20_frame": 398
+    },
+    "paired": {
+     "count": 673,
+     "mean_absolute_rgb": 2.3742,
+     "worst_mean": 2.6176,
+     "worst_mean_frame": 145,
+     "largest_single_channel_error": 63,
+     "most_channels_over_20_fraction": 0.000484,
+     "most_over_20_frame": 429
+    },
+    "detail": {
+     "count": 673,
+     "mean_absolute_rgb": 2.2942,
+     "worst_mean": 2.4352,
+     "worst_mean_frame": 1,
+     "largest_single_channel_error": 58,
+     "most_channels_over_20_fraction": 0.0008698,
+     "most_over_20_frame": 71
+    }
+   }
+  }
+ },
+ "note": "RGB at half width and half height. Error samples use 8-bit channel values. The direct encode order and the original hashes establish frame provenance. Tolerance checks are not a motion verdict."
+}

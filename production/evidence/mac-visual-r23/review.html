@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>23 · Below the air brake · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--celadon:#abefde;--amber:#fed58f}
+main{max-width:1690px}
+h1{margin:16px 0 6px;font-size:clamp(1.7rem,3vw,2.7rem)}
+header{padding-bottom:10px}
+#sets{margin:14px 0 9px}
+#sets button{border-radius:40px;padding-inline:1.15em}
+#angles{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#angles button{font-size:.92rem;min-height:35px}
+#caption{margin:13px 0 4px;display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#caption h2{font-size:1.35rem}
+#desc{max-width:112ch}
+#tools{border-top:1px solid var(--rule);margin-top:12px;padding:11px 0 5px}
+#tools button,#tools select{min-height:35px;font-size:.91rem}
+#view{display:grid;gap:13px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#view.single{max-width:min(100%,960px);margin:auto}
+.media{background:#020609;border:1px solid #243543}
+.media>a{display:block;width:100%;height:100%;position:absolute;inset:0}
+.media img{object-fit:fill}
+.media a:focus-visible{outline-offset:-4px}
+.divider{position:absolute;top:0;bottom:0;width:2px;background:var(--mint);box-shadow:0 0 3px #0c131b;pointer-events:none}
+.media .edge{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:21px;height:21px;font-size:12px;font-weight:750;line-height:17px;text-align:center;color:#07171b;background:var(--celadon);border:2px solid #0b2526;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 5px #0007}
+.pin.warm{background:var(--amber)}
+.missing{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:5px;padding:12px;background:#101a23;text-align:center;font-size:.9rem}
+#legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0}
+#legend b{margin-right:.42rem}
+#range{display:flex;align-items:center;gap:12px;width:min(100%,800px);margin:12px auto}
+#range input{flex:1;min-width:45px}
+#leg{max-width:120ch}
+#foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#foot .mini{margin-left:auto}
+@media(max-width:1090px){#view[data-n="3"]{grid-template-columns:1fr 1fr}#view[data-n="3"] figure:first-child{grid-column:1/-1;width:65%;margin:auto}}
+@media(max-width:720px){#view,#view[data-n="3"]{grid-template-columns:1fr;gap:7px}#view[data-n="3"] figure:first-child{width:100%}#sets{gap:6px}#sets button,#angles button,#tools button{font-size:.835rem;padding:.46em .66em;min-height:34px}#tools{gap:8px}#caption{gap:4px}#foot .mini{margin-left:0}.pin{width:17px;height:17px;font-size:10px;line-height:13px}}
+
+#view.square.single{max-width:min(100%,760px)}
+#view.square[data-n="2"]{max-width:1370px;margin:auto}
+#angles{margin:8px 0 12px}#foot{margin-top:18px}
+img{display:block}
+span.key{color:var(--mint);font-weight:bold}
+</style></head><body>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL &nbsp; 23</b>
+<nav><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r23/Tejas-Mk1-visual-r23.blend">Blender file</a><a href="review.md">Review notes</a><a href="../mac-visual-r22/review.html">22 · Grip</a><a href="../mac-combined-21/poses.html">21 · Full aircraft</a></nav></header>
+<h1>Below the air brake</h1>
+<p>Check the fixed dark taper between the brake, pale strip and wing. Follow the panel from closed to raised and back on both sides.</p>
+<nav id="sets" aria-label="Camera family"></nav><nav id="angles" aria-label="Camera match"></nav>
+<div class="bar" id="tools"><nav id="modes" aria-label="Comparison type"></nav>
+<nav aria-label="View controls">
+<button id="marks">Landmarks</button><button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
+</nav></div><div id="caption"><h2 id="heading"></h2><output id="count"></output></div>
+<section id="view" aria-live="polite" aria-label="Air brake comparison"></section>
+<label id="range" hidden>22<input type="range" min="0" max="100" value="50" aria-label="View divider">23</label>
+<div id="legend" hidden></div><p class="hint" id="explain"></p><p class="mini" id="extra"></p>
+<footer class="under" id="foot"><a href="captures.json">Camera fits</a><a href="placement.json">Local estimates</a><a href="diagnosis.html">Paint test</a><a href="motion-check.json">Motion checks</a><a href="wing-check.json">Combined poses</a><span class="mini">Select an image to open the full frame. Arrow keys move between views.</span></footer>
+</main><script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const groups={'Photo match':['M-0337','P-0337','V-0001','L-0001'],'Rollout':['R-0601','A-0601','B-0601'],'Left brake':[],'Right brake':[],'Grazing light':[],'Whole aircraft':['approachLPair-0601','approachR-0601']}
+const data={
+ 'M-0337':['LA-5018 · L','Left · LA-5018','Compare the lower corners, strip and taper. The tip points aft. The model leaves more painted skin ahead of the exhaust. Strong foreshortening changes the shape of the mark.','https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg'],
+ 'P-0337':['LA-5020 · R','Right · LA-5020','The same relationship appears on the right in a tilted view. The model’s taper is slightly closer to the lower seam. The collar and red stencil are farther aft.','https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5020%29_of_SQ18_Flying_Bullets_during_Air_Force_Day_2021.jpg'],
+ 'V-0001':['V09 · R','Right · Aviation Wall at 00:39','The broad end appears darkest. The point fades toward the pale strip. Motion blur, a clipped front corner and the oblique wing complicate the fit. The wider frame supplies the missing corner in the estimate.','https://www.youtube.com/watch?v=og2wUpurALo&t=39s'],
+ 'L-0001':['LA-5021 · L','Left · LA-5021','Use this small crop for context. The lower detail is only a few pixels across. This is the same serial as the first rollout image in a different pose and light.','https://news.careers360.com/afcat-2025-registration-from-june-2-afcat-cdac-in-for-284-flying-ground-staff-posts'],
+ 'R-0601':['LA-5021 · R','Right · LA-5021 on the runway','The eight openings and bright diagonal break the silhouette. Shadow, the wing and the raised panel complicate the lower edge. The photographed chute and load are outside the comparison.','https://www.scmp.com/week-asia/politics/article/3360123/why-india-turning-retired-jets-sustain-its-depleted-air-force'],
+ 'A-0601':['19.4 s','Right side · 19.4 s','The raised panel reads as a narrow broken edge. Compare the negative space beneath it. Pitch and wheel contact differ from the posed model.','https://www.youtube.com/shorts/7BURXIhxDmM'],
+ 'B-0601':['21.4 s','Rear quarter · 21.4 s','Another angle from the same pass. The nearer upper brake is almost edge-on. The foreshortened far side gives little depth information.','https://www.youtube.com/shorts/7BURXIhxDmM'],
+ 'approachLPair-0601':['Left with tanks','Left quarter · paired tanks','At this distance the raised silhouette matters more than the small mark. The temporary tank choice is the same on both copies.'],
+ 'approachR-0601':['Right clean','Right quarter · clean','Check the tail and wing together against the opposite background. Both copies use the same clean configuration.']}
+for(const [side,word]of [['L','Left'],['R','Right']]){
+ for(const [f,label,desc]of [[1,'Parked','The fixed taper sits between the light strip and the two tabs, just above the wing.'],[589,'Opening','The accent stays on the fixed skin as the face rises.'],[601,'Raised','The moving panel is clear. The diagonal and interior highlights are illustrative.'],[641,'Closing','Compare the mid-return with frame 589. The opening angle is the same, but the aircraft has settled.'],[657,'Returned','Look at the returned lower seam, both short tabs and the clearance to the wing fillet.']]){
+    const k='plate'+side+'-'+String(f).padStart(4,'0')
+    groups[word+' brake'].push(k);data[k]=[label,word+' · '+label.toLowerCase(),desc]
+    if(f===1||f===601){
+      const key=k.replace('-','Rake-')
+      groups['Grazing light'].push(key)
+      data[key]=[word+' · '+label,word+' · '+label.toLowerCase()+' in grazing light','Check the faint old painted return below the physical lower seam. The selected mask also softens a little adjoining weathering.']
+    }
+ }
+}
+const order=Object.values(groups).flat()
+const labels={three:'All three',pair:'Photo + 23',ref:'Photo',change:'22 + 23',wipe:'Wipe','22':'22 only','23':'23 only'}
+let key='M-0337',mode='three',pins=false
+function elem(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+function button(id,title,active,action){
+ const btn=elem('button','',title);btn.setAttribute('aria-pressed',String(active));btn.onclick=action;$(id).append(btn)
+}
+function show(k,style,marks,write=true){
+ key=order.includes(k)&&pictures[k]?k:'M-0337'
+ const p=pictures[key],set=Object.keys(groups).find(id=>groups[id].includes(key))
+ const allowed=p.ref?['three','pair','ref','change','wipe','22','23']:['change','wipe','22','23']
+ mode=allowed.includes(style)?style:allowed[0];pins=!!(marks&&p.names)
+ const listing=mode==='three'?['ref','22','23']:mode==='pair'?['ref','23']:mode==='change'?['22','23']:[mode]
+ for(const id of ['sets','angles','modes','view','legend'])$(id).replaceChildren()
+ for(const group in groups)button('sets',group,set===group,()=>show(groups[group][0]))
+ for(const lens of groups[set])button('angles',data[lens][0],key===lens,()=>show(lens,mode,pins))
+ for(const kind of allowed)button('modes',labels[kind],mode===kind,()=>show(key,kind,pins))
+ $('marks').hidden=!p.names;$('marks').setAttribute('aria-pressed',String(pins))
+ $('heading').textContent=data[key][1]
+ $('count').textContent='VIEW '+String(order.indexOf(key)+1).padStart(2,'0')+' / 23   ·   FRAME '+p.frame
+ const view=$('view');view.style.setProperty('--n',listing.length);view.dataset.n=listing.length
+ view.classList.toggle('single',listing.length===1);view.classList.toggle('square',['M-0337','P-0337'].includes(key))
+ for(const kind of listing){
+   const ref=kind==='ref',wipe=kind==='wipe',plate=elem('figure'),cap=elem('figcaption'),media=elem('div','media')
+   const title=ref?'Reference crop':wipe?'22 · Previous   /   23 · Revised':kind==='22'?'22 · Previous':'23 · Revised'
+   cap.append(elem('b','',title),elem('small','',ref?p.grid.join(' × '):p.size.join(' × ')))
+   plate.append(cap,media);view.append(plate);media.style.aspectRatio=p.size.join(' / ')
+   function picture(code,container){
+     const im=new Image(),link=elem('a');im.alt=title+' · '+data[key][1]
+     link.href=p[code];link.rel='noopener';link.target='_blank'
+     if(code==='ref'){
+       const [W,H]=p.native,[x,y,w,h]=p.crop
+       im.style.width=(100*W/w)+'%';im.style.height=(100*H/h)+'%'
+       im.style.left=(-100*x/w)+'%';im.style.top=(-100*y/h)+'%'
+     }
+     im.onerror=()=>{
+       const msg=elem('div','missing',ref?'Original image is local to the research machine.':'Render unavailable.')
+       if(ref){const a=elem('a','','Open the public source');a.href=data[key][3];a.target='_blank';a.rel='noopener';msg.append(a)}
+       media.replaceChildren(msg)
+     }
+     im.src=p[code]
+     if(container===media){link.append(im);container.append(link)}else container.append(im)
+   }
+   picture(wipe?'23':kind,media)
+   if(wipe){const layer=elem('div','edge');picture('22',layer);media.append(layer,elem('div','divider'))}
+   if(pins){
+     const marks=ref?p.reference:kind==='22'?p.marks22:p.marks23
+     for(const [i,pt]of marks.entries()){
+       const pin=elem('span','pin'+(ref?' warm':''),String(i+1))
+       pin.style.left=100*pt[0]/p.grid[0]+'%';pin.style.top=100*pt[1]/p.grid[1]+'%'
+       pin.setAttribute('aria-label',p.names[i]);media.append(pin)
+     }
+   }
+ }
+ $('range').hidden=mode!=='wipe';move()
+ $('legend').hidden=!pins
+ if(pins)for(const [i,t]of p.names.entries()){
+   const name=elem('span','mini');name.append(elem('b','tag',String(i+1)),document.createTextNode(t));$('legend').append(name)
+ }
+ $('explain').textContent=data[key][2]
+ $('extra').textContent=p.names?'Pins use separate photo picks and projected geometry. Only 23 has the taper. A wipe shows 23 pins. The orthographic match is approximate and changes in pose, depth and light remain.':p.ref?'The camera is approximate. Full-open frame 601 is a visual pose. The footage does not establish the hinge, angle or real timing.':'Identical cameras and lighting on both aircraft. Use the arrow keys to move between views.'
+ if(write)history.replaceState(null,'','#'+key+'/'+mode+(pins?'/marks':''))
+}
+function move(){
+ const n=$('range').querySelector('input').value
+ if(mode==='wipe'){
+   document.querySelector('.edge').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+   document.querySelector('.divider').style.left=n+'%'
+ }
+}
+function step(i){
+ const n=order[(order.length+order.indexOf(key)+i)%order.length]
+ show(n,!!pictures[key].ref===!!pictures[n].ref?mode:'',pins)
+}
+function read(){
+ const [k,m,d]=location.hash.slice(1).split('/')
+ show(k,m,d==='marks',false)
+}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('marks').onclick=()=>show(key,mode,!pins)
+$('range').querySelector('input').oninput=move
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+})
+read()
+</script></body></html>

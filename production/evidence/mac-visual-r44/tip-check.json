@@ -1,0 +1,384 @@
+{
+ "sha256": "9e5c3157dd160d885ad82297eb703c7e9d7451957bb4c58b73f21d54635d5fc6",
+ "previous": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+ "script": "c7fae88c5318e3ca6b09d39b690f392e8ea482cf1521c05ec8d44744d72bc286",
+ "sides": {
+  "L": {
+   "wing": {
+    "allowed_indices": [
+     393,
+     488
+    ],
+    "changed_count": 96,
+    "maximum_unedited": 0.0,
+    "old_new_maximum_abs_y": [
+     4.0999999,
+     4.0999999
+    ]
+   },
+   "moving": {
+    "allowed_indices": [
+     24,
+     39
+    ],
+    "changed_count": 16,
+    "maximum_unedited": 3.0000000017516015e-07,
+    "old_new_maximum_abs_y": [
+     4.0430002,
+     4.099
+    ]
+   },
+   "rig": {
+    "old": {
+     "at": [
+      -4.4758301,
+      3.2878079,
+      1.84848
+     ],
+     "axis": [
+      -0.0197996,
+      0.9972647,
+      -0.071211
+     ]
+    },
+    "new": {
+     "at": [
+      -4.3534379,
+      3.3053079,
+      1.8504813
+     ],
+     "axis": [
+      0.1445749,
+      0.9873307,
+      -0.0653915
+     ]
+    }
+   },
+   "max_cap_point_distance": 6.226741295851005e-08,
+   "topology": {
+    "OuterEdge": {
+     "triangles": 444,
+     "unpaired_edges": 0,
+     "volume": 0.027764541666976287,
+     "min_face_area": 9.818847956921672e-09,
+     "separate_indices_overlaps": 0
+    },
+    "Wing": {
+     "triangles": 1108,
+     "unpaired_edges": 0,
+     "volume": 1.8626238420174415,
+     "min_face_area": 1.609307946637273e-05,
+     "separate_indices_overlaps": 0
+    },
+    "TipCap": {
+     "triangles": 272,
+     "unpaired_edges": 0,
+     "volume": 2.044238036339973e-06,
+     "min_face_area": 2.31162084673997e-06,
+     "separate_indices_overlaps": 0
+    },
+    "TipGlass": {
+     "triangles": 1016,
+     "unpaired_edges": 0,
+     "volume": 0.0003627795876037445,
+     "min_face_area": 5.2356581363710575e-06,
+     "separate_indices_overlaps": 0
+    },
+    "OuterEdgeReturn": {
+     "triangles": 156,
+     "unpaired_edges": 32,
+     "volume": 0.00016380607243882115,
+     "min_face_area": 7.45552688385942e-06,
+     "separate_indices_overlaps": 3
+    },
+    "LeadingJoint1": {
+     "triangles": 300,
+     "unpaired_edges": 32,
+     "volume": 0.00037793101290325515,
+     "min_face_area": 1.84548457582423e-06,
+     "separate_indices_overlaps": 4
+    },
+    "LeadingJoint15": {
+     "triangles": 300,
+     "unpaired_edges": 32,
+     "volume": 0.00036505383716628075,
+     "min_face_area": 1.8458903241480584e-06,
+     "separate_indices_overlaps": 4
+    }
+   },
+   "fixed_contacts_with_wing": {
+    "TipCap": 150,
+    "TipGlass": 166,
+    "OuterEdgeReturn": 111,
+    "LeadingJoint1": 139,
+    "LeadingJoint15": 144
+   },
+   "samples": {
+    "349": {
+     "keyed_degrees": 0.0,
+     "aft_corner": [
+      -4.8460002,
+      4.099,
+      1.7867498
+     ]
+    },
+    "361": {
+     "keyed_degrees": -3.0,
+     "aft_corner": [
+      -4.8446064,
+      4.0967135,
+      1.7553154
+     ]
+    },
+    "373": {
+     "keyed_degrees": -6.0,
+     "aft_corner": [
+      -4.8415813,
+      4.0941973,
+      1.7240134
+     ]
+    },
+    "385": {
+     "keyed_degrees": -4.3125,
+     "aft_corner": [
+      -4.8434834,
+      4.0956407,
+      1.7415992
+     ]
+    },
+    "397": {
+     "keyed_degrees": 0.0,
+     "aft_corner": [
+      -4.8460002,
+      4.099,
+      1.7867498
+     ]
+    },
+    "409": {
+     "keyed_degrees": 5.3125,
+     "aft_corner": [
+      -4.8444591,
+      4.1024652,
+      1.8424741
+     ]
+    },
+    "421": {
+     "keyed_degrees": 8.0,
+     "aft_corner": [
+      -4.841733,
+      4.1039262,
+      1.8705668
+     ]
+    },
+    "433": {
+     "keyed_degrees": 4.0,
+     "aft_corner": [
+      -4.8453169,
+      4.1016793,
+      1.8287194
+     ]
+    },
+    "445": {
+     "keyed_degrees": 0.0,
+     "aft_corner": [
+      -4.8460002,
+      4.099,
+      1.7867498
+     ]
+    }
+   }
+  },
+  "R": {
+   "wing": {
+    "allowed_indices": [
+     393,
+     488
+    ],
+    "changed_count": 96,
+    "maximum_unedited": 0.0,
+    "old_new_maximum_abs_y": [
+     4.0999999,
+     4.0999999
+    ]
+   },
+   "moving": {
+    "allowed_indices": [
+     24,
+     39
+    ],
+    "changed_count": 16,
+    "maximum_unedited": 3.6055512744899475e-07,
+    "old_new_maximum_abs_y": [
+     4.0430002,
+     4.0989995
+    ]
+   },
+   "rig": {
+    "old": {
+     "at": [
+      -4.4758301,
+      -3.2878079,
+      1.84848
+     ],
+     "axis": [
+      0.0197998,
+      0.9972647,
+      0.071211
+     ]
+    },
+    "new": {
+     "at": [
+      -4.3534379,
+      -3.3053079,
+      1.8504814
+     ],
+     "axis": [
+      -0.144575,
+      0.9873307,
+      0.0653916
+     ]
+    }
+   },
+   "max_cap_point_distance": 6.226741295851005e-08,
+   "topology": {
+    "OuterEdge": {
+     "triangles": 444,
+     "unpaired_edges": 0,
+     "volume": 0.027764532591077418,
+     "min_face_area": 1.3065933224254422e-08,
+     "separate_indices_overlaps": 0
+    },
+    "Wing": {
+     "triangles": 1110,
+     "unpaired_edges": 0,
+     "volume": 1.8654819288595135,
+     "min_face_area": 1.609307946637273e-05,
+     "separate_indices_overlaps": 0
+    },
+    "TipCap": {
+     "triangles": 272,
+     "unpaired_edges": 0,
+     "volume": 2.0442380363448493e-06,
+     "min_face_area": 2.3114887426345376e-06,
+     "separate_indices_overlaps": 0
+    },
+    "TipGlass": {
+     "triangles": 1016,
+     "unpaired_edges": 0,
+     "volume": 0.000362761180460703,
+     "min_face_area": 5.236616289039375e-06,
+     "separate_indices_overlaps": 0
+    },
+    "OuterEdgeReturn": {
+     "triangles": 156,
+     "unpaired_edges": 32,
+     "volume": 0.00016380895100255144,
+     "min_face_area": 7.455576451320667e-06,
+     "separate_indices_overlaps": 3
+    },
+    "LeadingJoint1": {
+     "triangles": 300,
+     "unpaired_edges": 32,
+     "volume": 0.0003779308537920386,
+     "min_face_area": 1.8456845509717823e-06,
+     "separate_indices_overlaps": 3
+    },
+    "LeadingJoint15": {
+     "triangles": 300,
+     "unpaired_edges": 32,
+     "volume": 0.00036505432416449025,
+     "min_face_area": 1.8458903241480584e-06,
+     "separate_indices_overlaps": 1
+    }
+   },
+   "fixed_contacts_with_wing": {
+    "TipCap": 144,
+    "TipGlass": 166,
+    "OuterEdgeReturn": 111,
+    "LeadingJoint1": 137,
+    "LeadingJoint15": 147
+   },
+   "samples": {
+    "349": {
+     "keyed_degrees": 0.0,
+     "aft_corner": [
+      -4.8460002,
+      -4.0989995,
+      1.7867502
+     ]
+    },
+    "361": {
+     "keyed_degrees": -3.0,
+     "aft_corner": [
+      -4.8446064,
+      -4.096714,
+      1.7553157
+     ]
+    },
+    "373": {
+     "keyed_degrees": -6.0,
+     "aft_corner": [
+      -4.8415823,
+      -4.0941978,
+      1.7240137
+     ]
+    },
+    "385": {
+     "keyed_degrees": -4.3125,
+     "aft_corner": [
+      -4.8434834,
+      -4.0956411,
+      1.7415994
+     ]
+    },
+    "397": {
+     "keyed_degrees": 0.0,
+     "aft_corner": [
+      -4.8460002,
+      -4.0989995,
+      1.7867502
+     ]
+    },
+    "409": {
+     "keyed_degrees": 5.3125,
+     "aft_corner": [
+      -4.8444595,
+      -4.1024652,
+      1.8424743
+     ]
+    },
+    "421": {
+     "keyed_degrees": 8.0,
+     "aft_corner": [
+      -4.841733,
+      -4.1039262,
+      1.8705672
+     ]
+    },
+    "433": {
+     "keyed_degrees": 4.0,
+     "aft_corner": [
+      -4.8453174,
+      -4.1016793,
+      1.8287196
+     ]
+    },
+    "445": {
+     "keyed_degrees": 0.0,
+     "aft_corner": [
+      -4.8460002,
+      -4.0989995,
+      1.7867502
+     ]
+    }
+   }
+  }
+ },
+ "step": 0.25,
+ "first": 349,
+ "last": 445,
+ "samples_per_side": 385,
+ "against_per_side": 6,
+ "moving_hits": 0,
+ "limits": "Artwork units. Neutral source indices and point comparisons use a 0.000003 tolerance. Rigid evaluated meshes follow keyed transforms. Triangle overlaps are sampled, without a positive gap guarantee. Wing trim and lens seat intentionally inside the skin. Three open trim curves each side retain split end caps at evaluated vertices. Counts include touching triangle pairs on these caps. No global topology or mechanism claim."
+}

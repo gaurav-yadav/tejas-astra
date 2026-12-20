@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ground roll and front doors · Tejas Mk1 · 36</title>
+<style>
+:root{color-scheme:dark;--ink:#eff5fb;--dim:#b3c5d1;--rim:#324959;--soft:#16242e;--a:#a3efdc;--b:#ffd096}
+*{box-sizing:border-box}body{margin:auto;background:#0b141c;color:var(--ink);font:16px/1.55 system-ui,sans-serif}main{max-width:1220px;margin:auto;padding:clamp(12px,3vw,42px)}a{color:var(--a);text-underline-offset:4px}a:hover{color:white}
+header,nav,footer,.bar,.row,.key{display:flex;align-items:center;flex-wrap:wrap;gap:10px 17px}header,.bar,.row{justify-content:space-between}header,footer{font-size:14px}header{border-bottom:1px solid var(--rim);padding-bottom:17px}header b{font-size:12px;letter-spacing:.13em}h1{font-size:clamp(28px,4vw,44px);line-height:1.2;margin:23px 0 18px;letter-spacing:-.03em}h2{font-size:19px;margin:14px 0 9px}p{color:var(--dim);margin:10px 0 17px;max-width:86ch}button,select,.toggle{border:1px solid var(--rim);border-radius:7px;background:var(--soft);color:var(--ink);font:600 15px system-ui;padding:9px 14px;cursor:pointer;min-height:42px}
+button:hover,select:hover,.toggle:hover{border-color:var(--a)}button[aria-pressed=true],button.primary{background:var(--a);color:#0b2322;border-color:var(--a)}button:disabled{opacity:.55;cursor:default}:focus-visible{outline:3px solid #ffcb82;outline-offset:3px}
+input{accent-color:var(--a)}input[type=range]{width:100%;height:26px;cursor:pointer;margin:8px 0 1px}.toggle{display:flex;gap:7px;align-items:center}input[type=checkbox]{height:17px;width:17px;margin:0}
+output,.num,.status{font-variant-numeric:tabular-nums}output{color:var(--a);font-size:18px;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}.wheels{max-width:880px;margin:auto}
+figure{margin:0;min-width:0}figcaption{font-size:15px;color:var(--dim);margin:5px 0}figcaption b{color:var(--ink)}.track{display:flex;justify-content:space-between;align-items:baseline;gap:5px;flex-wrap:wrap}
+canvas,img{display:block;width:100%;height:auto;background:#172631;border-radius:5px}#strip{cursor:crosshair;image-rendering:pixelated;touch-action:pan-y}
+.mark{color:var(--a);font-weight:750}.ochre{color:var(--b);font-weight:750}.status{font-size:14px;min-height:2em;line-height:1.55}
+.bar{margin:12px 0}.key{font-size:14px;color:var(--dim);margin:10px 0}.key span{display:flex;align-items:center;gap:6px}.key i{display:block;height:12px;width:12px;border-radius:2px}
+#answer{margin:8px 0 6px;font-size:15px;min-height:1.6em;overflow-wrap:anywhere}#answer b{color:var(--a)}
+#still{font-size:14px;color:var(--dim)}#notes{margin-top:18px;color:var(--dim);font-size:14px}footer{margin-top:24px;border-top:1px solid var(--rim);padding-top:16px}small{color:var(--dim)}[hidden]{display:none!important}
+@media(max-width:680px){.grid{grid-template-columns:1fr;justify-items:center}.wheels figure{width:min(100%,400px)}.bar,nav{gap:8px}button,select,.toggle{padding:8px 11px}.bar{margin:8px 0}main{padding:14px}header{gap:6px}h1{margin:16px 0}.wheels .status{min-height:0}}
+</style>
+<main>
+<header><b>TEJAS Mk1 &nbsp; / &nbsp; MOTION 36</b><nav><a href="opening.md">Aircraft and cameras</a><a href="close.md">Findings</a><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r36/Tejas-Mk1-visual-r36.blend">Blender file</a></nav></header>
+<h1>Ground roll and front doors</h1>
+<div class="row"><nav aria-label="Inspection"><button id="turn">Wheel paint</button><button id="door">Door edge</button></nav><output id="counter" for="rail"></output></div>
+<p id="desc"></p>
+<div class="bar"><nav aria-label="Frame controls"><button id="prev" aria-label="Previous sample">←</button><button id="next" aria-label="Next sample">→</button>
+<button class="primary" id="play">Play</button><select aria-label="Playback speed" id="rate"><option value="1">1×</option><option value=".5">½×</option><option value=".25" selected>¼×</option></select><button id="reverse" aria-pressed="false">Reverse</button><select id="pick" aria-label="Pick sample" hidden></select></nav>
+<label class="toggle"><input type="checkbox" id="overlay"><span id="keyname"></span></label></div>
+<input id="rail" type="range" min="0" step="1" value="0" aria-label="Frame sample">
+<section id="rolling">
+<div class="grid wheels">
+<figure><figcaption class="track"><b>Port main · tanks fitted</b><span class="num" id="pairedN"></span></figcaption><canvas width="400" height="400" id="paired" aria-label="Port main wheel"></canvas><div class="status" id="pairedS"></div></figure>
+<figure><figcaption class="track"><b>Port nose · clean</b><span class="num" id="detailN"></span></figcaption><canvas width="400" height="400" id="detail" aria-label="Port front wheel"></canvas><div class="status" id="detailS"></div></figure>
+</div>
+<p>Both crops use the same instant. The cameras and apparent sizes differ. The small ochre marks belong to the existing texture. <span class="mark">A</span> and <span class="ochre">B</span> track their projected centres, including when the paint is hard to see. A ring disappears if the tyre, hub or another part masks the centre.</p>
+</section>
+<section id="edge" hidden>
+<nav aria-label="Inspect known points" id="targets"><button data-point="646,217">Highlight</button><button data-point="603,224">Long edge</button><button data-point="451,260">Short edge</button></nav>
+<div id="answer"></div>
+<canvas width="558" height="213" id="strip" aria-label="Side view of the forward gear doors, tap or point in the narrow band to identify the surface"></canvas>
+<div class="key" id="legend"></div>
+<p>Tap or hover across the seam. The coloured strip identifies the first surface along the centre of each sampled pixel. The original image blends light over a wider area. Dark regions can still be occupied by a part.</p>
+<div class="row"><h2>Opposite side and underside</h2><span id="still"></span></div>
+<div class="grid" id="cross"><figure><a><img id="caseL" width="864" height="486" alt="Port low quarter"></a><figcaption>Port low quarter</figcaption></figure><figure><a><img id="under" width="864" height="486" alt="Underside"></a><figcaption>Underside</figcaption></figure></div>
+</section>
+<div id="notes">Use ← and → for individual samples. The range shows original frame numbers. The model was reopened for inspection. No paint, movement or surface has been added to the saved copy.</div>
+<footer><a href="close-captures.json">Capture records</a><a href="../mac-visual-r36/surface-check.json">Surface checks</a><a href="../../flight/MAC_MOTION.md">Motion notes</a><span id="status" role="status">Loading local crops…</span></footer>
+</main>
+<script src="close.js"></script>
+<script>
+const $=id=>document.getElementById(id),truth=closeup,media={},list=Object.keys(truth.edge).map(Number),roll=Array.from({length:96},(_,i)=>145+i)
+const targets=[...$('targets').children],angles=['caseL','under'],treads=['paired','detail']
+const colour={Band:'#ffb969',Leg:'#ff7973','Long door':'#64e2cb','Short door':'#7aaaff',Wheel:'#d7a2fa','Other parts':'#788ba0'}
+function type(n){return n.includes('NoseBand')?'Band':n.endsWith('FrontLeg')?'Leg':n.includes('FrontLeaf')?'Long door':n.includes('FrontDoor')?'Short door':/Tyre|Boss|Hub/i.test(n)?'Wheel':'Other parts'}
+$('legend').innerHTML=Object.entries(colour).map(([k,v])=>'<span><i style="background:'+v+'"></i>'+k+'</span>').join('')
+$('pick').innerHTML=list.map(f=>'<option value="'+f+'">Frame '+f+'</option>').join('')
+let mode='roll',idx=0,marks=true,point=[646,217],running=false,direction=1,loaded=false,epoch=0,first=0,token=0
+const seq=()=>mode==='roll'?roll:list
+const frame=()=>seq()[idx]
+function share(){const h=[mode,frame(),marks?'marks':'plain'].join('/');if(location.hash.slice(1)!==h)history.replaceState(null,'','#'+h)}
+function stop(){if(running){running=false;cancelAnimationFrame(token);$('play').textContent='Play';share()}}
+function paint(k){
+ const track=truth.wheels[k],canvas=$(k),ctx=canvas.getContext('2d'),row=track.rows[idx],tile=idx%32
+ ctx.drawImage(media[track.files[Math.floor(idx/32)]],tile%8*400,Math.floor(tile/8)*400,400,400,0,0,400,400)
+ $(k+'N').textContent=row[0].toFixed(2)+' turns'
+ const labels=[]
+ for(const [name,[x,y,clear,obj]] of Object.entries(row[1])){
+  const a=name==='A',ink=a?'#a3efdc':'#ffd096'
+  labels.push('<span class="'+(a?'mark':'ochre')+'">'+name+'</span> '+(clear?'clear':'behind '+obj.slice(6)))
+  if(!clear||!marks)continue
+  ctx.beginPath();ctx.arc(x,y,8,0,Math.PI*2);ctx.strokeStyle='#0b141c';ctx.lineWidth=3;ctx.stroke()
+  ctx.strokeStyle=ink;ctx.lineWidth=1.5;ctx.stroke()
+  ctx.font='bold 14px system-ui';ctx.textAlign=a?'right':'left';ctx.textBaseline='middle'
+  ctx.lineWidth=3;ctx.strokeStyle='#0b141c';ctx.strokeText(name,x+(a?-12:12),y)
+  ctx.fillStyle=ink;ctx.fillText(name,x+(a?-12:12),y)
+ }
+ $(k+'S').innerHTML=marks?labels.join(' &nbsp; · &nbsp; '):''
+}
+function surface(d,x,y){
+ const samples=d.lines[x-d.first];if(!samples)return ''
+ let [v,runs]=samples;if(y<v)return ''
+ for(const [key,n]of runs){v+=n;if(y<v)return d.names[key]}
+ return ''
+}
+function drawEdge(){
+ const d=truth.edge[frame()],ctx=$('strip').getContext('2d')
+ ctx.globalAlpha=1;ctx.drawImage(media[d.file],0,0)
+ const [x,y]=point,hit=surface(d,x,y)
+ if(marks){
+  ctx.globalAlpha=.78
+  d.lines.forEach(([y0,runs],i)=>{let v=y0-151;for(const [key,n]of runs){ctx.fillStyle=colour[type(d.names[key])];ctx.fillRect(i+d.first-356,v,1,n);v+=n}})
+  ctx.globalAlpha=1;ctx.beginPath();ctx.arc(x-355.5,y-150.5,6,0,2*Math.PI);ctx.lineWidth=2.6;ctx.strokeStyle='#08101b';ctx.stroke();ctx.lineWidth=1;ctx.strokeStyle='white';ctx.stroke()
+ }
+ $('answer').innerHTML='Source pixel '+x+', '+y+' &nbsp; · &nbsp; <b>'+(hit||'Outside the sampled strip')+'</b>'
+ targets.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.point===point.join(','))))
+}
+function draw(){
+ const f=frame(),r=mode==='roll'
+ $('rail').value=idx;$('rail').setAttribute('aria-valuetext','Frame '+f)
+ $('counter').textContent='Frame '+f+' / '+seq().at(-1)
+ $('prev').disabled=!idx;$('next').disabled=idx===seq().length-1
+ $('overlay').checked=marks
+ if(!loaded)return
+ if(r)treads.forEach(paint)
+ else{
+  $('pick').value=f;drawEdge()
+  const a=truth.cross[f];$('cross').hidden=!a
+  $('still').textContent=a?'Same frame · '+f:'Available at 310, 319, 324 and 337'
+  if(a)for(const k of angles){$(k).src=a[k];$(k).parentNode.href=a[k]}
+ }
+}
+function choose(next,f,on=true){
+ stop();mode=next;idx=Math.max(0,seq().indexOf(+f));marks=on
+ const rollOn=mode==='roll'
+ $('rolling').hidden=!rollOn;$('edge').hidden=rollOn
+ $('turn').setAttribute('aria-pressed',rollOn);$('door').setAttribute('aria-pressed',!rollOn)
+ $('pick').hidden=rollOn
+ for(const k of ['play','rate','reverse'])$(k).hidden=!rollOn
+ $('rail').max=seq().length-1
+ $('keyname').textContent=rollOn?'Track paint':'Surface map'
+ $('desc').textContent=rollOn?'Follow two small marks through 96 consecutive frames of the accelerating wheels. Switch the rings off to judge the original motion.':'Follow the bright sliver above the long starboard door through eight selected frames. Compare the plain crop with the surface map.'
+ draw();share()
+}
+function seek(i,link=true){stop();idx=Math.max(0,Math.min(seq().length-1,i));draw();if(link)share()}
+function loop(now){
+ if(!running)return
+ idx=(first+direction*Math.floor((now-epoch)*24*Number($('rate').value)/1000)%96+96)%96
+ draw();token=requestAnimationFrame(loop)
+}
+function play(){
+ if(running){stop();return}
+ if(!loaded||mode!=='roll')return
+ running=true;$('play').textContent='Pause';first=idx;epoch=performance.now();token=requestAnimationFrame(loop)
+}
+function resetPlay(){first=idx;epoch=performance.now()}
+$('play').onclick=play;$('rate').onchange=resetPlay
+$('reverse').onclick=()=>{direction*=-1;$('reverse').setAttribute('aria-pressed',direction<0);resetPlay()}
+$('turn').onclick=()=>choose('roll',204);$('door').onclick=()=>choose('door',319)
+$('rail').oninput=e=>seek(+e.target.value,false);$('rail').onchange=share
+$('prev').onclick=()=>seek(idx-1);$('next').onclick=()=>seek(idx+1)
+$('pick').onchange=e=>seek(list.indexOf(+e.target.value))
+$('overlay').onchange=e=>{marks=e.target.checked;draw();share()}
+targets.forEach(b=>b.onclick=()=>{point=b.dataset.point.split(',').map(Number);if(loaded)drawEdge()})
+function pointAt(e){
+ if(!loaded)return
+ const box=$('strip').getBoundingClientRect(),x=Math.floor((e.clientX-box.left)/box.width*558),y=Math.floor((e.clientY-box.top)/box.height*213)
+ if(x<0||y<0||x>=558||y>=213)return
+ point=[x+356,y+151];drawEdge()
+}
+$('strip').onpointermove=pointAt;$('strip').onpointerdown=pointAt
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||/INPUT|SELECT/.test(e.target.tagName))return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();seek(idx+(e.key==='ArrowLeft'?-1:1))}
+})
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()})
+function route(){const [k,f,a]=location.hash.slice(1).split('/');choose(k==='door'?'door':'roll',f||(k==='door'?319:204),a!=='plain')}
+window.addEventListener('hashchange',route)
+$('play').disabled=true;route()
+Promise.all([...treads.flatMap(k=>truth.wheels[k].files),...list.map(f=>truth.edge[f].file)].map(async src=>{
+ const img=new Image();img.src=src;await img.decode();media[src]=img
+})).then(()=>{loaded=true;$('status').textContent='Local crops ready';$('play').disabled=false;draw()}).catch(()=>{$('status').textContent='Missing image. Keep the close folder beside this page.'})
+</script></html>

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>37 · Intake dividers · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--celadon:#abefde;--amber:#fed58f}
+main{max-width:1690px}
+h1{margin:16px 0 6px;font-size:clamp(1.7rem,3vw,2.7rem)}
+header{padding-bottom:10px}
+#sets{margin:14px 0 9px}
+#sets button{border-radius:40px;padding-inline:1.15em}
+#angles{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#angles button{font-size:.92rem;min-height:35px}
+#caption{margin:13px 0 4px;display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#caption h2{font-size:1.35rem}
+#desc{max-width:112ch}
+#tools{border-top:1px solid var(--rule);margin-top:12px;padding:11px 0 5px}
+#tools button,#tools select{min-height:35px;font-size:.91rem}
+#view{display:grid;gap:13px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#view.single{max-width:min(100%,960px);margin:auto}
+.media{background:#020609;border:1px solid #243543}
+.media>a{display:block;width:100%;height:100%;position:absolute;inset:0}
+.media img{object-fit:fill}
+.media a:focus-visible{outline-offset:-4px}
+.divider{position:absolute;top:0;bottom:0;width:2px;background:var(--mint);box-shadow:0 0 3px #0c131b;pointer-events:none}
+.media .edge{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:21px;height:21px;font-size:12px;font-weight:750;line-height:17px;text-align:center;color:#07171b;background:var(--celadon);border:2px solid #0b2526;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 5px #0007}
+.pin.warm{background:var(--amber)}
+.missing{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:5px;padding:12px;background:#101a23;text-align:center;font-size:.9rem}
+#legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0}
+#legend b{margin-right:.42rem}
+#range{display:flex;align-items:center;gap:12px;width:min(100%,800px);margin:12px auto}
+#range input{flex:1;min-width:45px}
+#leg{max-width:120ch}
+#foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#foot .mini{margin-left:auto}
+@media(max-width:1090px){#view[data-n="3"]{grid-template-columns:1fr 1fr}#view[data-n="3"] figure:first-child{grid-column:1/-1;width:65%;margin:auto}}
+@media(max-width:720px){#view,#view[data-n="3"]{grid-template-columns:1fr;gap:7px}#view[data-n="3"] figure:first-child{width:100%}#sets{gap:6px}#sets button,#angles button,#tools button{font-size:.835rem;padding:.46em .66em;min-height:34px}#tools{gap:8px}#caption{gap:4px}#foot .mini{margin-left:0}.pin{width:17px;height:17px;font-size:10px;line-height:13px}}
+
+#view.square.single{max-width:min(100%,760px)}
+#view.square[data-n="2"]{max-width:1370px;margin:auto}
+#angles{margin:8px 0 12px}#foot{margin-top:18px}
+img{display:block}
+span.key{color:var(--mint);font-weight:bold}
+#view.detail{margin:auto;max-width:min(100%,calc(var(--n)*clamp(285px, 34vh, 465px)))}
+#view.oblique{margin:auto;max-width:min(100%,calc(var(--n)*clamp(365px, 56vh, 610px)))}
+#view.detail.single{max-width:min(100%,480px)}#view.oblique.single{max-width:min(100%,820px)}
+@media(max-width:780px){#view.detail,#view.oblique{max-width:100%}}
+</style></head><body>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL &nbsp; 37</b>
+<nav><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r37/Tejas-Mk1-visual-r37.blend">Blender file</a><a href="review.md">Review notes</a><a href="../mac-visual-r36/review.html#vacant/three/marks">36 · Empty seat</a><a href="#nearR/change">Closer ↗</a></nav></header>
+<h1>Intake dividers</h1>
+<p>Compare the lower tip beside the intake. Use Full frame to check the camera match, then try the closer views in raking light. The upper gap is still open for review.</p>
+<nav id="sets" aria-label="Camera family"></nav><nav id="angles" aria-label="Camera match"></nav>
+<div class="bar" id="tools"><nav id="modes" aria-label="Comparison type"></nav>
+<nav aria-label="View controls">
+<button id="crop" hidden>Full frame</button><button id="marks">Landmarks</button><button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
+</nav></div><div id="caption"><h2 id="heading"></h2><output id="count"></output></div>
+<section id="view" aria-live="polite" aria-label="Intake dividers comparisons"></section>
+<label id="range" hidden>36<input type="range" min="0" max="100" value="50" aria-label="View divider">37</label>
+<div id="legend" hidden></div><p class="hint" id="explain"></p><p class="mini" id="extra"></p>
+<footer class="under" id="foot"><a id="credit" hidden target="_blank" rel="noopener noreferrer">Public source ↗</a><a href="captures.json">Camera records</a><a href="divider-check.json">Divider checks</a><a href="canopy-check.json">Canopy</a><a href="display-check.json">Displays</a><a href="../../flight/cockpit/RESEARCH.md">Cockpit research</a><span class="mini">Select an image to open the full frame. Arrow keys move between views.</span></footer>
+</main><script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const groups={
+ "Photo matches": [
+  "taxi",
+  "ahead",
+  "early",
+  "parked"
+ ],
+ "Edge and light": [
+  "nearR",
+  "nearL",
+  "crossR",
+  "crossL",
+  "lowerR",
+  "lowerL"
+ ],
+ "Other angles": [
+  "frontR",
+  "frontL",
+  "behindR",
+  "behindL",
+  "displayR",
+  "displayL"
+ ],
+ "Older alignment": [
+  "v05",
+  "v06"
+ ]
+}
+const order=Object.values(groups).flat()
+const data={
+ "taxi": [
+  "Taxi · 25 s",
+  "Outer cheek in the taxi view",
+  "Follow the inside edge down to its tip. In 36 the end points sideways into a long dark crease. In 37 it drops more steeply. The dark marks in the slot are approximate. The strip above the opening still looks shallow.",
+  "https://www.youtube.com/watch?v=og2wUpurALo&t=25s"
+ ],
+ "ahead": [
+  "Ahead · 14 s",
+  "Looking past the nose",
+  "Inspect the narrowing of the plate near marker 3. Part of the outer rim falls outside the detail render. Use Full frame for the larger spacing discrepancy. This is another moment from the taxi video.",
+  "https://www.youtube.com/watch?v=og2wUpurALo&t=14s"
+ ],
+ "early": [
+  "Earlier aircraft",
+  "Lower corner on a different airframe",
+  "This view gives the clearest tip. A short spur turns out just above it. The probe and other visible details differ from the target. The shape informs the study but the precise fit is uncertain.",
+  "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+ ],
+ "parked": [
+  "LA-5022",
+  "Parked at Tarang Shakti",
+  "Check the broad band below the wing edge and the small bright line in the narrowing gap. The photo is soft at this scale. The person standing in front limits the camera match.",
+  "https://commons.wikimedia.org/wiki/File:Air_Marshal_AP_SIngh_posing_with_HAL_Tejas_%28LA5022%29_of_18_squadron_during_Ex_Tarangshakti_2024.jpg"
+ ],
+ "v05": [
+  "Approach",
+  "Older front alignment",
+  "An orthographic comparison using the earlier frame 14 alignment. This camera predates the stance change and no longer follows the parked height. Compare the two models only."
+ ],
+ "v06": [
+  "Taxi",
+  "Older quarter alignment",
+  "Both models use the earlier frame 25 camera and carry tanks. The lower corner now reads as a shorter return on both cheeks. Use the photo group to inspect the revised camera fit."
+ ],
+ "nearR": [
+  "Close · R",
+  "Right divider · close",
+  "The outer face of the divider now finishes low and close to the opening. Notice the narrow marks inside the gap."
+ ],
+ "nearL": [
+  "Close · L",
+  "Left divider · close",
+  "The outer face of the divider now finishes low and close to the opening. Notice the narrow marks inside the gap."
+ ],
+ "crossR": [
+  "Raking light · R",
+  "Right divider · raking light",
+  "Grazing light exaggerates the inset lines and the shadow at the lower return. Look for a floating end or a detached glint."
+ ],
+ "crossL": [
+  "Raking light · L",
+  "Left divider · raking light",
+  "Grazing light exaggerates the inset lines and the shadow at the lower return. Look for a floating end or a detached glint."
+ ],
+ "lowerR": [
+  "Below · R",
+  "Right divider · below",
+  "From underneath the last line can still read like a shelf. Look at the transition between the vertical panel and the body."
+ ],
+ "lowerL": [
+  "Below · L",
+  "Left divider · below",
+  "From underneath the last line can still read like a shelf. Look at the transition between the vertical panel and the body."
+ ],
+ "frontR": [
+  "Head on · R",
+  "Right divider · head on",
+  "Inspect the thin edge and its relationship to the taller lip. The dark mouth and the larger spacing to the nose carry over."
+ ],
+ "frontL": [
+  "Head on · L",
+  "Left divider · head on",
+  "Inspect the thin edge and its relationship to the taller lip. The dark mouth and the larger spacing to the nose carry over."
+ ],
+ "behindR": [
+  "Side · R",
+  "Right divider · side",
+  "This angle compresses the new end against the fuselage. Watch where the cheek joins the underside."
+ ],
+ "behindL": [
+  "Side · L",
+  "Left divider · side",
+  "This angle compresses the new end against the fuselage. Watch where the cheek joins the underside."
+ ],
+ "displayR": [
+  "Quarter · R",
+  "Right divider · quarter",
+  "The outline and upper edge have been kept. Use the wipe to isolate the local shape change below them."
+ ],
+ "displayL": [
+  "Quarter · L",
+  "Left divider · quarter",
+  "The outline and upper edge have been kept. Use the wipe to isolate the local shape change below them."
+ ]
+}
+const labels={three:'All three',pair:'Photo + 37',ref:'Photo',change:'36 + 37',wipe:'Wipe','36':'36 only','37':'37 only'}
+let key='taxi',mode='change',pins=false,wide=false
+function elem(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+function button(id,title,active,action){
+ const btn=elem('button','',title);btn.setAttribute('aria-pressed',String(active));btn.onclick=action;$(id).append(btn)
+}
+function show(k,style,marks,write=true,full=false){
+ key=order.includes(k)&&pictures[k]?k:'taxi'
+ const p=pictures[key],set=Object.keys(groups).find(id=>groups[id].includes(key))
+ const allowed=p.ref?['three','pair','ref','change','wipe','36','37']:['change','wipe','36','37']
+ mode=allowed.includes(style)?style:allowed[0];pins=!!(marks&&p.ref&&mode!=='wipe');wide=!!(full&&p.ref)
+ const listing=mode==='three'?['ref','36','37']:mode==='pair'?['ref','37']:mode==='change'?['36','37']:[mode]
+ for(const id of ['sets','angles','modes','view','legend'])$(id).replaceChildren()
+ for(const group in groups)button('sets',group,set===group,()=>show(groups[group][0]))
+ for(const lens of groups[set])button('angles',data[lens][0],key===lens,()=>show(lens,mode,pins,true,wide))
+ for(const kind of allowed)button('modes',labels[kind],mode===kind,()=>show(key,kind,pins,true,wide))
+ $('crop').hidden=!p.ref;$('crop').setAttribute('aria-pressed',String(wide));$('crop').textContent=wide?'Close crop':'Full frame'
+ $('marks').hidden=!p.ref||mode==='wipe';$('marks').setAttribute('aria-pressed',String(pins))
+ $('heading').textContent=data[key][1]
+ $('count').textContent='VIEW '+String(order.indexOf(key)+1).padStart(2,'0')+' / '+order.length+'   ·   FRAME '+p.frame
+ const credit=$('credit');credit.hidden=!data[key][3];if(data[key][3])credit.href=data[key][3]
+ const view=$('view');view.style.setProperty('--n',listing.length);view.dataset.n=listing.length
+ view.classList.toggle('single',listing.length===1);view.classList.toggle('detail',false);view.classList.toggle('oblique',!wide&&!!p.ref)
+ for(const kind of listing){
+   const ref=kind==='ref',wipe=kind==='wipe',plate=elem('figure'),cap=elem('figcaption'),media=elem('div','media')
+   const title=ref?(wide?'Reference frame':'Reference crop'):wipe?'36 · Previous   /   37 · Revised':kind==='36'?'36 · Previous':'37 · Revised'
+   const dimensions=ref?(wide?p.native:p.crop.slice(2)):(p.ref&&wide?p.full.size:p.size)
+   cap.append(elem('b','',title),elem('small','',dimensions.join(' × ')))
+   plate.append(cap,media);view.append(plate);media.style.aspectRatio=dimensions.join(' / ')
+   function picture(code,container){
+     const im=new Image(),link=elem('a');im.alt=title+' · '+data[key][1]
+     link.href=wide&&code!=='ref'&&p.full?p.full[code]:p[code];link.rel='noopener';link.target='_blank'
+     if(p.ref&&!wide){
+       const [W,H]=code==='ref'?p.native:p.size,[x,y,w,h]=code==='ref'?p.crop:p.zone
+       im.style.width=(100*W/w)+'%';im.style.height=(100*H/h)+'%'
+       im.style.left=(-100*x/w)+'%';im.style.top=(-100*y/h)+'%'
+     }
+     im.onerror=()=>{
+       const msg=elem('div','missing',ref?'Original image is local to the research machine.':'Render unavailable.')
+       if(ref){const a=elem('a','','Open the public source');a.href=data[key][3];a.target='_blank';a.rel='noopener';msg.append(a)}
+       media.replaceChildren(msg)
+     }
+     im.src=link.href
+     if(container===media){link.append(im);container.append(link)}else container.append(im)
+   }
+   picture(wipe?'37':kind,media)
+   if(wipe){const layer=elem('div','edge');picture('36',layer);media.append(layer,elem('div','divider'))}
+   if(pins){
+     const marks=ref?p.reference:wide?p.full.location[kind]:p.location[kind],part=ref?p.crop:p.zone
+     for(const [i,pt]of marks.entries()){
+       const pin=elem('span','pin'+(ref?' warm':''),String(i+1))
+       pin.style.left=100*(pt[0]+(wide?part[0]:0))/dimensions[0]+'%';pin.style.top=100*(pt[1]+(wide?part[1]:0))/dimensions[1]+'%'
+       pin.setAttribute('aria-label',p.names[i]);media.append(pin)
+     }
+   }
+ }
+ $('range').hidden=mode!=='wipe';move()
+ $('legend').hidden=!pins
+ if(pins)for(const [i,t]of p.names.entries()){
+   const name=elem('span','mini');name.append(elem('b','tag',String(i+1)),document.createTextNode(t));$('legend').append(name)
+ }
+ $('explain').textContent=data[key][2]
+ $('extra').textContent=p.ref?"The photographs remain local. Each plate has its own visual picks. Pin 2 on 36 marks the empty region. Perspective, lighting, load and variant differ. The two taxi views come from one recording.":"These inspection pairs use identical cameras and lighting in both versions. The outer intake, main wing and existing low cockpit vents carry over."
+ if(write)history.replaceState(null,'','#'+key+'/'+mode+(pins?'/marks':'')+(wide?'/full':''))
+}
+function move(){
+ const n=$('range').querySelector('input').value
+ if(mode==='wipe'){
+   document.querySelector('.edge').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+   document.querySelector('.divider').style.left=n+'%'
+ }
+}
+function step(i){
+ const n=order[(order.length+order.indexOf(key)+i)%order.length]
+ show(n,!!pictures[key].ref===!!pictures[n].ref?mode:'',pins,true,wide)
+}
+function read(){
+ const [k,m,...d]=location.hash.slice(1).split('/')
+ show(k,m,d.includes('marks'),false,d.includes('full'))
+}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('marks').onclick=()=>show(key,mode,!pins,true,wide)
+$('crop').onclick=()=>show(key,mode,pins,true,!wide)
+$('range').querySelector('input').oninput=move
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+})
+read()
+</script></body></html>

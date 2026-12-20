@@ -1,0 +1,104 @@
+{
+ "sha256": "00fa1315ec1c34302f80a39174980041b61bc5d24384b662cfd0b229daf58537",
+ "script": "0f0ea9133e496b7f6da687bb194370e81b2566220414fef11f833bce5fdeb9be",
+ "original": "1bf00688dd8ed6641524ff91b76a2f7f5c8462225cfd1ac2730667f0127063ff",
+ "surface": "SM_TJ_CabinGlassEdge",
+ "faces": 1,
+ "vertices": 6,
+ "coverage_samples": {
+  "0.23": {
+   "across": [
+    [
+     10,
+     18
+    ],
+    [
+     493,
+     501
+    ]
+   ],
+   "up": [
+    [
+     8,
+     15
+    ],
+    [
+     496,
+     503
+    ]
+   ]
+  },
+  "0.5": {
+   "across": [
+    [
+     11,
+     19
+    ],
+    [
+     492,
+     500
+    ]
+   ],
+   "up": [
+    [
+     8,
+     15
+    ],
+    [
+     496,
+     503
+    ]
+   ]
+  },
+  "0.77": {
+   "across": [
+    [
+     12,
+     20
+    ],
+    [
+     491,
+     499
+    ]
+   ],
+   "up": [
+    [
+     8,
+     15
+    ],
+    [
+     496,
+     503
+    ]
+   ]
+  }
+ },
+ "transmit": [
+  [
+   0.8,
+   0.947,
+   0.907,
+   1.0
+  ],
+  [
+   0.939,
+   0.778,
+   0.903,
+   1.0
+  ]
+ ],
+ "unchanged": {
+  "lighting": true,
+  "eyes": true,
+  "objects": true,
+  "shapes": true,
+  "curves": true,
+  "actions": true,
+  "timeline": true
+ },
+ "mask": {
+  "TJ_V19_Crown_RG": "bea4eba18bdff1d3e701bb6ce51bd72167c863b827d619eef95a746e8b4ca062",
+  "TJ_V19_OpticEdge": "2f11c6a2e12489783469a41bedaaf48a5f45627794a9ccbc745a35549c09cc5d"
+ },
+ "note": "A single clear sheet, no added projection or drawing surface. Tests on the saved Blender materials only."
+}

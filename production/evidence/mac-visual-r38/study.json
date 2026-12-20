@@ -1,0 +1,150 @@
+{
+  "revision": "mac-visual-r38",
+  "file": "Tejas-Mk1-visual-r38.blend",
+  "sha256": "98a174012205992c87a2cb760b066227eb6abb2d7658a13e701330f98df72a75",
+  "direct_parent": "production/evidence/mac-visual-r37/Tejas-Mk1-visual-r37.blend",
+  "direct_parent_sha256": "057732b1332ee449ed876c43fe467bc78dfdb736cdad28e8b19fb437e49bf278",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Round the inside corners of the outer display surrounds on two removable meshes, preserving the display faces, controls and artwork.",
+  "changes": {
+    "inserts": {
+      "left": {
+        "object": "SM_TJ_In_GlassEdge_L",
+        "vertices": 252,
+        "faces": 252,
+        "centre": [
+          -150.9999930858612,
+          -25.000176392495632,
+          28.499919455498457
+        ],
+        "display": "SM_TJ_In_Display_left"
+      },
+      "right": {
+        "object": "SM_TJ_In_GlassEdge_R",
+        "vertices": 252,
+        "faces": 252,
+        "centre": [
+          150.9999930858612,
+          -25.000176392495632,
+          28.499919455498457
+        ],
+        "display": "SM_TJ_In_Display_right"
+      }
+    },
+    "profile_art": [
+      [
+        58.56,
+        1.5,
+        0.14
+      ],
+      [
+        58.56,
+        1.5,
+        1.6
+      ],
+      [
+        57.4,
+        5.55,
+        1.6
+      ],
+      [
+        57.04,
+        5.23,
+        1.52
+      ],
+      [
+        56.79,
+        5.01,
+        1.31
+      ],
+      [
+        56.73,
+        4.96,
+        1.06
+      ],
+      [
+        56.73,
+        4.96,
+        0.14
+      ]
+    ],
+    "limit": "Rounded cutout, depth and size estimated. Centre display left alone."
+  },
+  "delta": {
+    "objects": {
+      "changed": [],
+      "new": [
+        "SM_TJ_In_GlassEdge_L",
+        "SM_TJ_In_GlassEdge_R"
+      ],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [],
+      "new": [
+        "SM_TJ_In_GlassEdge_L",
+        "SM_TJ_In_GlassEdge_R"
+      ],
+      "removed": []
+    },
+    "curves": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "slots": {
+      "changed": [],
+      "new": [
+        "SM_TJ_In_GlassEdge_L",
+        "SM_TJ_In_GlassEdge_R"
+      ],
+      "removed": []
+    },
+    "actions": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/next.py": "124f903c338a902c511a6dce2dcc524f54c35852423f5a260a1cb36a10d7c4db",
+    "production/flight/visual/r38/pass_art.py": "a69e6345c9a571e3dc8ac591af13ff720f89b2b573ffc822f372ae7e99f31d26"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "462db2856f5b9612d21d0f63ac83165bb36e798fc89d793bfe873e9f110eb250",
+    "shapes": "0af0f07eba8cd49ff82102e09ea2bc01b2c976ad9dee9d5b76a9b7c9e75203dd",
+    "curves": "ba4a01a2c43e16bd981989f053804d22fda1211c5c717d5a4b88b01e8d652d8b",
+    "uvs": "f38abb33c90cc6f118bfaabae3d88923309b19f80df6759f2cf5eee2dc7fda82",
+    "slots": "c981ba301c02aea7e1ee8402d8819932bdd11b2686103ef85623fb77b6875686",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "b76f16450e3a9bbc610bf20fae2ee5ffe476c1e124a828651c72b85315573ec6"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d883c25d72c1ced232aeb5b0459f396a572a490c500c3afdeb1e44ea85a6a3fc",
+    "shapes": "f385ffb9127055355dab678548470f93c9815d22f6d5d054ee94013810e0fec4",
+    "curves": "ba4a01a2c43e16bd981989f053804d22fda1211c5c717d5a4b88b01e8d652d8b",
+    "uvs": "f38abb33c90cc6f118bfaabae3d88923309b19f80df6759f2cf5eee2dc7fda82",
+    "slots": "a02762aca50e04caab1f3c733c534f6617249210dbfe0a9939d22a993d4ca304",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "b76f16450e3a9bbc610bf20fae2ee5ffe476c1e124a828651c72b85315573ec6"
+  },
+  "new_data_maps": {}
+}

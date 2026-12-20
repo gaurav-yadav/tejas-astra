@@ -1,0 +1,111 @@
+{
+  "revision": "mac-visual-r32",
+  "file": "Tejas-Mk1-visual-r32.blend",
+  "sha256": "66ee78309b5fe3eb134c3062705fcae05ad131bc91fe23ffea0428b8ba0efca5",
+  "direct_parent": "production/evidence/mac-visual-r31/Tejas-Mk1-visual-r31.blend",
+  "direct_parent_sha256": "13fbb23cf31cd8b9766c2d1c51c1d065e6d0c043baac157a46a40cc86be32b5b",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Separate the moving shoulder and fixed flange in light. Subdue the bright hardware on the inner rim and refine the existing insert gloss. No new parts or changes to travel.",
+  "changes": {
+    "fixed": {
+      "material": "M_TJ_V32_Screen",
+      "original": "M_TJ_V03_FramePaint",
+      "layer": "Bow details",
+      "marks": 38,
+      "arc": 1.4880671190276447,
+      "back_and_edge_slot": 1,
+      "front_slot": 0
+    },
+    "moving": {
+      "material": "M_TJ_V32_MovingBow",
+      "marks": 46,
+      "v": 0.349,
+      "exterior": 0.941,
+      "inner": "M_TJ_V32_InnerFixing"
+    },
+    "insert": "M_TJ_V32_BowSilver",
+    "texture": "2805dcab77412c1e1da05649a4b5cf546575ddf33de1718bd0f2389ca6dde058",
+    "limits": "Estimates for visible finish only. Closed overlap, spacing, colour, exact handedness and material identity remain uncertain. No fixed symbol on the glossy faces."
+  },
+  "delta": {
+    "objects": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "curves": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [],
+      "new": [
+        "SM_TJ_Bow / Bow details"
+      ],
+      "removed": []
+    },
+    "slots": {
+      "changed": [
+        "SM_TJ_Bow",
+        "SM_TJ_CanopyArch",
+        "SM_TJ_In_ArchFixings",
+        "SM_TJ_In_Visor_C",
+        "SM_TJ_In_Visor_L",
+        "SM_TJ_In_Visor_R"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "actions": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [
+        "TJ • V32 • Bow finish"
+      ],
+      "removed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/next.py": "124f903c338a902c511a6dce2dcc524f54c35852423f5a260a1cb36a10d7c4db",
+    "production/flight/visual/r32/pass_art.py": "af842a5883ea7cafe2f23484948cb250cd32bfa7ddf27649b3bc055e83453a83"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d0c7bafa29bd2b9ab30bea933d492253dd98bfc555a55815b6d0c8fe7430ecb1",
+    "shapes": "cba028c22bd6f2b457b86ace31cedc8e056f2384c2c9e05754d101dd300864b9",
+    "curves": "e1900931c45d541833b81b5d80929dd1e00292a4fe88702da0783738ae5a2a83",
+    "uvs": "b2cf18035c0fa3a5ad395ba9b2808150e69f1c68c5aa1a782d1d47845fef5b36",
+    "slots": "fad62205bdb0494309a1d67daf9185c0cbe66352018d384e177dacd06c08b958",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "94899fba72e09e8b65b61b6f26122fd8d80c9ae60f7acab0c1ad769406db63d3"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d0c7bafa29bd2b9ab30bea933d492253dd98bfc555a55815b6d0c8fe7430ecb1",
+    "shapes": "cba028c22bd6f2b457b86ace31cedc8e056f2384c2c9e05754d101dd300864b9",
+    "curves": "e1900931c45d541833b81b5d80929dd1e00292a4fe88702da0783738ae5a2a83",
+    "uvs": "396cee7eb289e0da168e26f1972b8e7dd3aa30974ae92e9a081cc552221cc1b4",
+    "slots": "e5bf2c84576f95e136c0aef06423fa0ee12969944c96284f2b5f714ccf01790c",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "b76f16450e3a9bbc610bf20fae2ee5ffe476c1e124a828651c72b85315573ec6"
+  },
+  "new_data_maps": {
+    "TJ • V32 • Bow finish": "2805dcab77412c1e1da05649a4b5cf546575ddf33de1718bd0f2389ca6dde058"
+  }
+}

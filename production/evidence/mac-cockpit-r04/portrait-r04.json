@@ -1,0 +1,166 @@
+{
+  "revision": "r04",
+  "sha256": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17",
+  "test_graphics": false,
+  "views": {
+    "intact": {
+      "file": "intact.png",
+      "sha256": "643e905aa2065ca5befc9beac84bbed7b6745db55c651153c7a772a3ad77369a",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.8776,
+          0.3709,
+          2.4254
+        ],
+        "yaw": -35.6616,
+        "pitch": -2.262,
+        "roll": 0.8571,
+        "hfov": 44.808,
+        "hidden_from_camera": []
+      },
+      "full_frame": [
+        1112,
+        1508
+      ],
+      "samples": 16
+    },
+    "oblique": {
+      "file": "oblique.png",
+      "sha256": "a8d7d863caed611dac63d157b03f236c0b7058e3472616cc6ae10d61324c571a",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.8776,
+          0.3709,
+          2.4254
+        ],
+        "yaw": -35.6616,
+        "pitch": -2.262,
+        "roll": 0.8571,
+        "hfov": 44.808,
+        "hidden_from_camera": [
+          "SM_TJ_Backrest",
+          "SM_TJ_Bolster_L",
+          "SM_TJ_Bolster_R",
+          "SM_TJ_Cushion",
+          "SM_TJ_In_Adjuster_L",
+          "SM_TJ_In_Adjuster_R",
+          "SM_TJ_In_CrownBushing_L",
+          "SM_TJ_In_CrownBushing_R",
+          "SM_TJ_In_CrownLink",
+          "SM_TJ_In_CrownUpright_L",
+          "SM_TJ_In_CrownUpright_R",
+          "SM_TJ_In_CushionBacking",
+          "SM_TJ_In_CushionSeam",
+          "SM_TJ_In_HeadBorder",
+          "SM_TJ_In_HeadCheek_L",
+          "SM_TJ_In_HeadCheek_R",
+          "SM_TJ_In_HeadCorners",
+          "SM_TJ_In_LapEdge_L",
+          "SM_TJ_In_LapEdge_R",
+          "SM_TJ_In_LapTab_L",
+          "SM_TJ_In_LapTab_R",
+          "SM_TJ_In_NeckFold_L",
+          "SM_TJ_In_NeckFold_R",
+          "SM_TJ_In_PadBinding",
+          "SM_TJ_In_PowerGrip",
+          "SM_TJ_In_ShoulderRail_L",
+          "SM_TJ_In_ShoulderRail_R",
+          "SM_TJ_In_ShoulderTrim_L",
+          "SM_TJ_In_ShoulderTrim_R",
+          "SM_TJ_In_ShoulderWeb_L",
+          "SM_TJ_In_ShoulderWeb_R",
+          "SM_TJ_In_SideHem_L",
+          "SM_TJ_In_SideHem_R",
+          "SM_TJ_In_TrimPanel_L",
+          "SM_TJ_In_TrimPanel_R",
+          "SM_TJ_In_WebSlider_L",
+          "SM_TJ_In_WebSlider_R",
+          "SM_TJ_Seat",
+          "SM_TJ_SeatRail_L",
+          "SM_TJ_SeatRail_R",
+          "SM_TJ_SeatSide_L",
+          "SM_TJ_SeatSide_R",
+          "SM_TJ_ShoulderPad_L",
+          "SM_TJ_ShoulderPad_R"
+        ]
+      },
+      "full_frame": [
+        1112,
+        1508
+      ],
+      "samples": 16
+    },
+    "plane": {
+      "file": "plane.png",
+      "sha256": "34df2a8bdc361c68dd9a4b59afbe384c07a86fa49bf8a610da6d7fabbd48b744",
+      "f": 1,
+      "camera": {
+        "projection": "perspective",
+        "origin": [
+          2.804,
+          0.3076,
+          2.3533
+        ],
+        "yaw": -28.8087,
+        "pitch": 4.5695,
+        "roll": -4.2516,
+        "hfov": 46.3925,
+        "hidden_from_camera": [
+          "SM_TJ_Backrest",
+          "SM_TJ_Bolster_L",
+          "SM_TJ_Bolster_R",
+          "SM_TJ_Cushion",
+          "SM_TJ_In_Adjuster_L",
+          "SM_TJ_In_Adjuster_R",
+          "SM_TJ_In_CrownBushing_L",
+          "SM_TJ_In_CrownBushing_R",
+          "SM_TJ_In_CrownLink",
+          "SM_TJ_In_CrownUpright_L",
+          "SM_TJ_In_CrownUpright_R",
+          "SM_TJ_In_CushionBacking",
+          "SM_TJ_In_CushionSeam",
+          "SM_TJ_In_HeadBorder",
+          "SM_TJ_In_HeadCheek_L",
+          "SM_TJ_In_HeadCheek_R",
+          "SM_TJ_In_HeadCorners",
+          "SM_TJ_In_LapEdge_L",
+          "SM_TJ_In_LapEdge_R",
+          "SM_TJ_In_LapTab_L",
+          "SM_TJ_In_LapTab_R",
+          "SM_TJ_In_NeckFold_L",
+          "SM_TJ_In_NeckFold_R",
+          "SM_TJ_In_PadBinding",
+          "SM_TJ_In_PowerGrip",
+          "SM_TJ_In_ShoulderRail_L",
+          "SM_TJ_In_ShoulderRail_R",
+          "SM_TJ_In_ShoulderTrim_L",
+          "SM_TJ_In_ShoulderTrim_R",
+          "SM_TJ_In_ShoulderWeb_L",
+          "SM_TJ_In_ShoulderWeb_R",
+          "SM_TJ_In_SideHem_L",
+          "SM_TJ_In_SideHem_R",
+          "SM_TJ_In_TrimPanel_L",
+          "SM_TJ_In_TrimPanel_R",
+          "SM_TJ_In_WebSlider_L",
+          "SM_TJ_In_WebSlider_R",
+          "SM_TJ_Seat",
+          "SM_TJ_SeatRail_L",
+          "SM_TJ_SeatRail_R",
+          "SM_TJ_SeatSide_L",
+          "SM_TJ_SeatSide_R",
+          "SM_TJ_ShoulderPad_L",
+          "SM_TJ_ShoulderPad_R"
+        ]
+      },
+      "full_frame": [
+        1112,
+        1508
+      ],
+      "samples": 16
+    }
+  }
+}

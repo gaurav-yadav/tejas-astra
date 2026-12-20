@@ -1,0 +1,73 @@
+{
+  "revision": "mac-cockpit-r02",
+  "sha256": "19f3f9118aee6e0b113bf48e4b33497c03e342eb81547917ea9a0bf6771afdae",
+  "frame": 1,
+  "grid": {
+    "L": {
+      "first_hit": {
+        "SM_TJ_HeadPad": 154,
+        "SM_TJ_HeadSeam_L": 22,
+        "SM_TJ_HeadPadSide_L": 30,
+        "SM_TJ_Seat": 55,
+        "SM_TJ_SeatWeb_L": 168,
+        "SM_TJ_Backrest": 88,
+        "SM_TJ_CabinShoulder_L": 28,
+        "SM_TJ_SeatFold_L": 170,
+        "SM_TJ_CanopyFlange_L": 168,
+        "Backdrop · Tarmac": 184,
+        "SM_TJ_Sill_L": 264
+      },
+      "outside_count": 184
+    },
+    "R": {
+      "first_hit": {
+        "SM_TJ_HeadPad": 154,
+        "SM_TJ_HeadSeam_R": 22,
+        "SM_TJ_HeadPadSide_R": 30,
+        "SM_TJ_Seat": 55,
+        "SM_TJ_SeatWeb_R": 168,
+        "SM_TJ_Backrest": 88,
+        "SM_TJ_CabinShoulder_R": 28,
+        "SM_TJ_SeatFold_R": 170,
+        "SM_TJ_CanopyFlange_R": 168,
+        "Backdrop · Tarmac": 150,
+        "SM_TJ_Sill_R": 245,
+        "SM_TJ_SillPad1": 53
+      },
+      "outside_count": 150
+    }
+  },
+  "sample_pixels": [
+    [
+      100,
+      929,
+      "Backdrop · Tarmac"
+    ],
+    [
+      200,
+      864,
+      "Backdrop · Tarmac"
+    ],
+    [
+      315,
+      790,
+      "Backdrop · Tarmac"
+    ],
+    [
+      1595,
+      787,
+      "Backdrop · Tarmac"
+    ],
+    [
+      1718,
+      867,
+      "Backdrop · Tarmac"
+    ],
+    [
+      1835,
+      943,
+      "Backdrop · Tarmac"
+    ]
+  ],
+  "method": "1920 x 1080 pixel centres from top left. Additional rays from the closed review eye toward the existing left and right flanges at x 2.26 to 3.46, every 0.01. Sample 0.011 to 0.021 below the path in 0.001 steps. All values are art coordinates. The test excludes the ends and different eye positions. No continuous seal or physical fit claim."
+}

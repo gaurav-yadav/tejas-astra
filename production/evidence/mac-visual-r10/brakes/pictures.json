@@ -1,0 +1,1947 @@
+{
+ "file": "../Tejas-Mk1-visual-r10.blend",
+ "sha256": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852",
+ "parent": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502",
+ "page": "defcee44d6272ca991db80d8cafbc481279f55e14ea4139d7629c69f076ebd5a",
+ "pairs": 42,
+ "views": 36,
+ "photos": 15,
+ "overlay_views": 13,
+ "note": "10 in static hand-chosen settings. The paired render recipes differ only in air_brakes, except for the three closed comparisons across versions. Hard and soft lighting are separate studies. Video fits hold out the brake. The photos remain in local reference folders.",
+ "art": {
+  "../v10/raisedSunCropR-day.png": {
+   "sha256": "bb7e78d339ac6de6ebb0a9f56e8dd921e7927d5f40a2384d42363cd36d70413f",
+   "recipe": "../v10/day-sunCropR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/sunCropR-day.png": {
+   "sha256": "89b9b075abf2ed7fd949f89b1d47d46bbb9277321a440c9f3d33d9bf5be97132",
+   "recipe": "../v10/day-sunCropR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedCropR-day.png": {
+   "sha256": "ae32c8a42551d36deecfd124431242572dd7523de79c4c9336beb79473d4f22c",
+   "recipe": "../v10/day-cropR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/cropR-day.png": {
+   "sha256": "c0a02de260575d64016c274e2ef554d50415157a8090dfc5afa14c2dda11ecb6",
+   "recipe": "../v10/day-cropR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPass18-day.png": {
+   "sha256": "1d56084dec283812b88f680428e30e3e763896f55bd41d5717a5dd45a94ba0e6",
+   "recipe": "../v10/day-pass18.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/pass18-day.png": {
+   "sha256": "b153072b83fdc4d2afd26d36a22704bf4f712c54cdcf6d6f1646ea5a3fe7fdc4",
+   "recipe": "../v10/day-pass18.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPass19-day.png": {
+   "sha256": "d5e0c566dc4bdea26f1afac58c1749557c225b1e459e5e8bc8f5e1478afb0c1e",
+   "recipe": "../v10/day-pass18.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/pass19-day.png": {
+   "sha256": "cf8dc3cdb8c856d8a843cb0a6a5c4959ef78a5727002ab23a046c01ebe60ccba",
+   "recipe": "../v10/day-pass18.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPass20-day.png": {
+   "sha256": "8304481b20aa2fa541a88c1d3bf50b1ddfc027c05dfc31d8469fe0270aa16829",
+   "recipe": "../v10/day-pass18.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/pass20-day.png": {
+   "sha256": "6e040f77a29bec8e11dcc70614f6f95c1a2cee321c5154d375ec415da16e1266",
+   "recipe": "../v10/day-pass18.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPass21-day.png": {
+   "sha256": "acce9d75f0ece07964156af33a85c6b10ed3c9f3362fed0d4b54f072610844b0",
+   "recipe": "../v10/day-pass18.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/pass21-day.png": {
+   "sha256": "15103816b690d00a20242f066ada668fd0535ccca853804ee7afbfddd892e7fc",
+   "recipe": "../v10/day-pass18.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPass22-day.png": {
+   "sha256": "3e8de11166ae343278d1b62d13eb4693c69f261b591fdf5203cd72161e5c6ce9",
+   "recipe": "../v10/day-pass18.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/pass22-day.png": {
+   "sha256": "efbdb4c5fed1582eba1e2e743b33487938dc7c27672b7049d492b4326d3f152e",
+   "recipe": "../v10/day-pass18.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedBroadR-day.png": {
+   "sha256": "2ec1357e1f9db0d6cf913f6f19145db603fd3c4989706719b23e240fb237c073",
+   "recipe": "../v10/day-broadR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/broadR-day.png": {
+   "sha256": "7e9ce39d91de18c87a678d04d7d617c4804d805740023c1f44930c2c65f14f26",
+   "recipe": "../v10/day-broadR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedLateL-day.png": {
+   "sha256": "67247c53df106bbb21d9d2ac4c091ba0b4a0200a82a8690b12af437fe50e5cd3",
+   "recipe": "../v10/day-lateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedLateL-sunset.png": {
+   "sha256": "9f409fbbe2eff5df3bb4eeb02aa4505e2f12681eb63c46b1ebbb476e4b17e11b",
+   "recipe": "../v10/sunset-tailAxis.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/lateL-day.png": {
+   "sha256": "340f85d659ff561b618417743f7c3239290c9ecbed1fc88e4f175cdf313bbdae",
+   "recipe": "../v10/day-lateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/lateL-sunset.png": {
+   "sha256": "a3fc3fe6d0353be7789f80cb9a11df7ba39e7003bdbfc8f726cc479d5e9166cd",
+   "recipe": "../v10/sunset-tailAxis.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/cropL-day.png": {
+   "sha256": "2c42ce6a774c81d80ef4323fb076e16c2f6a5243a47857a274247f0318d3ae24",
+   "recipe": "../v10/day-cropR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedCropL-day.png": {
+   "sha256": "4a741d68212f08e6c7d00b845e90b67fcc226be743ffab09884ab830d5e316aa",
+   "recipe": "../v10/day-cropR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/runR@1-day.png": {
+   "sha256": "b00dbf77f4c26f54de0c897e74d44c5af3e03d3d5f52a87e06a57b4af04ae93a",
+   "recipe": "../v10/day-runR@1.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedRunR@1-day.png": {
+   "sha256": "c00c72f37de597a6f98bfd319f53ef7f5547aa6a1d669d8a2e7dee8a1c897051",
+   "recipe": "../v10/day-runR@1.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedWholeR-day.png": {
+   "sha256": "7dead031b561957fb34d1cce9ff69d5408a2280bdabf18ee1ba048718090aa3f",
+   "recipe": "../v10/day-wholeL.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/wholeR-day.png": {
+   "sha256": "67d6ca6b3d4b858c14d2a35d38ea7908d8c7be007038203ef2fbfc5a40329ecf",
+   "recipe": "../v10/day-wholeL.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedRearHiR@337-day.png": {
+   "sha256": "d6bcc76c652cafc34c7a0cb327666b8391b64d035910725a2331756df73b2db0",
+   "recipe": "../v10/day-rearHiR@337.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/rearHiR@337-day.png": {
+   "sha256": "6ed4c868ec03e1eb24516e6ab2917305b43d987a6f5e192e2ee628277007a034",
+   "recipe": "../v10/day-rearHiR@337.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/runL@1-day.png": {
+   "sha256": "2ae999154262647a8a961b81ab59e7db7f271ed70cb8849dc9c02e1dcb2e2ab3",
+   "recipe": "../v10/day-runR@1.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedRunL@1-day.png": {
+   "sha256": "31f5bacc8cfbd6954df1281bf3dcafd41b61b24ba62ce70492af0dfb41e68f17",
+   "recipe": "../v10/day-runR@1.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedWholeL-day.png": {
+   "sha256": "73261fe4c931b174138bf0f66d7276ba233a51aef6a7009cda85f82f1e464ffc",
+   "recipe": "../v10/day-wholeL.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/wholeL-day.png": {
+   "sha256": "b6992f335b4b282a2e0d4ec0be578c45f004590afd56f991d5ace635fbab2423",
+   "recipe": "../v10/day-wholeL.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedRearHiL@337-day.png": {
+   "sha256": "ae629f1b355ea8aaad15719f37bff890a266592d456f9a2d57e27e0433c08442",
+   "recipe": "../v10/day-rearHiR@337.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/rearHiL@337-day.png": {
+   "sha256": "087a6d16d400bf794c61cd2544ea243beccf519db95d11317cfef10b6c437456",
+   "recipe": "../v10/day-rearHiR@337.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedBack-day.png": {
+   "sha256": "b05644605fc16642752ef535353d78a83d958e5a5b8406fc25c643aa38dae240",
+   "recipe": "../v10/day-back.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/back-day.png": {
+   "sha256": "fd1bd92b33d3d81935bc4f3bba16c8c5e7d9da34f5bdff30f688bca7b987b915",
+   "recipe": "../v10/day-back.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPlateR-day.png": {
+   "sha256": "2207d8b9145321fd1cedc28104d224975309de4ac1a9bd0a7e117edcc7be96b7",
+   "recipe": "../v10/day-plateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPlateR-rake.png": {
+   "sha256": "272984352f557613fe90799f4fd9c2ebe813683ba1bdaa280888cf927d439f8a",
+   "recipe": "../v10/rake-plateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPlateR-reverse.png": {
+   "sha256": "65a3dc43ee7e991236e9a1010b4a038b1be0ea30355c06655521a5ac4fe8d13e",
+   "recipe": "../v10/reverse-plateL.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/plateR-day.png": {
+   "sha256": "2f31de9209c1fa66e801edb50c3d7d80b1afcd5e98685ea1795cceffd9a01528",
+   "recipe": "../v10/day-plateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/plateR-rake.png": {
+   "sha256": "a634cd4bc7d8a6a7d8688e68e082a93dc7b6ea0097132615914eada894e5a275",
+   "recipe": "../v10/rake-plateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/plateR-reverse.png": {
+   "sha256": "a0cad58ea03cd622da82297f268ac994750b42380db83741499ce8fdd45b4fb8",
+   "recipe": "../v10/reverse-plateL.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPortsR-day.png": {
+   "sha256": "9dc62894d61b332307d6f91d9564c7c7d061ef3f9cc70b5cfcf9dd4649b6b5e9",
+   "recipe": "../v10/day-portsR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/portsR-day.png": {
+   "sha256": "c9149bf8393485a72d78242bc8b8a0aaf0493c4a8fec7b5001c60eec61d1ba7a",
+   "recipe": "../v10/day-portsR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedGlanceAftR-day.png": {
+   "sha256": "d434a8cec23e912dec26ee630a194a1559d1eccdef012913b318088455ba8669",
+   "recipe": "../v10/day-glanceAftR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/glanceAftR-day.png": {
+   "sha256": "639083c23267da27974e16b83dab78185f25844f908eb395291a0109267ea2e0",
+   "recipe": "../v10/day-glanceAftR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedLateR-day.png": {
+   "sha256": "cb0569e5576e7513825f1aab8a1a9ba132a41610207a7772aa68395d0dd8a003",
+   "recipe": "../v10/day-lateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/lateR-day.png": {
+   "sha256": "0fabb0e8a7c0d29917082c569849fdbb4d273758563228f071ac3fec835e7c5a",
+   "recipe": "../v10/day-lateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/partPlateR-day.png": {
+   "sha256": "b3f544bd0d6345b45355181c5768e3b04eaf4f82f4dbacd5c9a5b299e9a3690a",
+   "recipe": "../v10/day-partPlateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPlateL-day.png": {
+   "sha256": "27b05ca8a890c1fd39d9eb7384ba83cb3c60113ed2a218d52851e77ea49eb792",
+   "recipe": "../v10/day-plateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPlateL-rake.png": {
+   "sha256": "827cbd4b02957e4472f1de186f8628819c04c6a3fe6a11763cadf2883693a662",
+   "recipe": "../v10/rake-plateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPlateL-reverse.png": {
+   "sha256": "c855fc135b70758aae55a7a22f17600e5a25d951c82a4a6a0b53ff0a7368ecdb",
+   "recipe": "../v10/reverse-plateL.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/plateL-day.png": {
+   "sha256": "ba0e6db0996fe9487ed82750aeea43f4fdc591d9337b5f324191d9a3a18be365",
+   "recipe": "../v10/day-plateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/plateL-rake.png": {
+   "sha256": "378ce11e0ac522189a810d10fcb145e0564c88bac19d068a53237ecab7f39dec",
+   "recipe": "../v10/rake-plateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/plateL-reverse.png": {
+   "sha256": "cff8e463e6b491d346c354992475713f29e071bab3b8191a4d5ab7ed7f1b6b0d",
+   "recipe": "../v10/reverse-plateL.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedBroadL-day.png": {
+   "sha256": "90bcc624d3607fc32315def8fa58d9ebf2ef60e9eff65ad42513d77cd672d1b3",
+   "recipe": "../v10/day-broadR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/broadL-day.png": {
+   "sha256": "c480d65657f7cf90aaf6942de72c986022aa59fc9101e9f5e33e5cb1a25bec74",
+   "recipe": "../v10/day-broadR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedPortsL-day.png": {
+   "sha256": "eecf6f7b188f6efc8d9ec7b419ae712779391a4e97b09fd5ee024817ce27cbcc",
+   "recipe": "../v10/day-portsR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/portsL-day.png": {
+   "sha256": "37efea1102024f73f9b04b6482a2d045eb06cf49b6c956c7dd2fe6a783c3d06c",
+   "recipe": "../v10/day-portsR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedGlanceAftL-day.png": {
+   "sha256": "dafe8a96012da89ef885dc3359879ede6b8df683429c84426df8765cca84e0d0",
+   "recipe": "../v10/day-glanceAftR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/glanceAftL-day.png": {
+   "sha256": "9d0ba96d47d854f1d7ce24c4e8dee62512fbd93fbc3262b5b4bc41062175ded4",
+   "recipe": "../v10/day-glanceAftR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/partPlateL-day.png": {
+   "sha256": "77b2ae7f192bf6ed8326b6c9e689e52fd21fc6492cc9bfe9095426d57f7e18b3",
+   "recipe": "../v10/day-partPlateR.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedTailAxis-day.png": {
+   "sha256": "e64ac141162e5229914b0308205be3a2b9aec92188d6f5c59dfe0db61ceb888c",
+   "recipe": "../v10/day-tailAxis.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedTailAxis-sunset.png": {
+   "sha256": "78f66ea7cdb151a82866c1cf6d8febad05f847754fc31ee44ba70ffda8d1353e",
+   "recipe": "../v10/sunset-tailAxis.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/tailAxis-day.png": {
+   "sha256": "6c4ab00fdbc3fc6eca9fb1a3d61701bd13bf134323220f14a43731c31400b847",
+   "recipe": "../v10/day-tailAxis.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/tailAxis-sunset.png": {
+   "sha256": "b75928767882cd4b70a5f53c58968701d0b6d578dd3c01a02ad75e0ad1b5c6f2",
+   "recipe": "../v10/sunset-tailAxis.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/raisedTailRoof-day.png": {
+   "sha256": "95dd4143643581c19bba9ab9b2c77d0fff6f6ed1470a25e4b13ed9820be3ad4b",
+   "recipe": "../v10/day-tailAxis.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/tailRoof-day.png": {
+   "sha256": "b795d710b319e9c170cec250f512ac16e4916dcce4684349397ce99b213a1a15",
+   "recipe": "../v10/day-tailAxis.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/detailM@337-day.png": {
+   "sha256": "42170a41f8b012843ffaacafa3ec517a9ac469e26debd8b1e2fa6ebdce656a69",
+   "recipe": "../v10/day-detailM@337.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v09/detailM@337-day.png": {
+   "sha256": "e7b894c518e9d3001ba5d198e5182067b538a55e6e5a00ae979d4fd0143083fa",
+   "recipe": "../v09/day-detailM@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../v10/bank-day.png": {
+   "sha256": "19b9e26e50c016f61fb5f5517fd1c129864d18d5217dbc0466fe38dfaf30c5f3",
+   "recipe": "../v10/day-bank.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/detailP@337-day.png": {
+   "sha256": "adb1c940752ec36a9965efaefb1016db799dad6cda6b2cd9a07ac16ccc3061e9",
+   "recipe": "../v10/day-detailM@337.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v09/detailP@337-day.png": {
+   "sha256": "6d97f9b4699ec2b40f578df414381d9512f941ff945f55c2dedb7c4d70fa1096",
+   "recipe": "../v09/day-detailM@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../v10/p21@337-day.png": {
+   "sha256": "18a1da862f25bc52e6a01b13b80154a38e856d62c64212a1b0f5a7fc06d8bfa2",
+   "recipe": "../v10/day-bank.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v10/detailV-day.png": {
+   "sha256": "7515e0dfd00939bf08da303b30059651587f43aaf796571c839367a039f926e9",
+   "recipe": "../v10/day-detailM@337.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  },
+  "../v09/detailV-day.png": {
+   "sha256": "33198c5d29bebe93dce15365390222a9247189c454f24708b9de33e3e0319d93",
+   "recipe": "../v09/day-detailM@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../v10/v09-day.png": {
+   "sha256": "852c6fff892cf33e42529d0348f1d60c636a71c95cfddc77ac52cd24536d1fff",
+   "recipe": "../v10/day-bank.json",
+   "model": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852"
+  }
+ },
+ "matched": [
+  {
+   "id": "r21",
+   "light": "day",
+   "earlier": "../v10/sunCropR-day.png",
+   "current": "../v10/raisedSunCropR-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "studio",
+   "light": "day",
+   "earlier": "../v10/cropR-day.png",
+   "current": "../v10/raisedCropR-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "pass18",
+   "light": "day",
+   "earlier": "../v10/pass18-day.png",
+   "current": "../v10/raisedPass18-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "pass19",
+   "light": "day",
+   "earlier": "../v10/pass19-day.png",
+   "current": "../v10/raisedPass19-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "pass20",
+   "light": "day",
+   "earlier": "../v10/pass20-day.png",
+   "current": "../v10/raisedPass20-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "pass21",
+   "light": "day",
+   "earlier": "../v10/pass21-day.png",
+   "current": "../v10/raisedPass21-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "pass22",
+   "light": "day",
+   "earlier": "../v10/pass22-day.png",
+   "current": "../v10/raisedPass22-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "ani",
+   "light": "day",
+   "earlier": "../v10/broadR-day.png",
+   "current": "../v10/raisedBroadR-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "dubai",
+   "light": "day",
+   "earlier": "../v10/lateL-day.png",
+   "current": "../v10/raisedLateL-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "dubai",
+   "light": "sunset",
+   "earlier": "../v10/lateL-sunset.png",
+   "current": "../v10/raisedLateL-sunset.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "l21",
+   "light": "day",
+   "earlier": "../v10/raisedCropL-day.png",
+   "current": "../v10/cropL-day.png",
+   "angles": [
+    50,
+    0
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "runR",
+   "light": "day",
+   "earlier": "../v10/runR@1-day.png",
+   "current": "../v10/raisedRunR@1-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "fullR",
+   "light": "day",
+   "earlier": "../v10/wholeR-day.png",
+   "current": "../v10/raisedWholeR-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "quarterR",
+   "light": "day",
+   "earlier": "../v10/rearHiR@337-day.png",
+   "current": "../v10/raisedRearHiR@337-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "runL",
+   "light": "day",
+   "earlier": "../v10/raisedRunL@1-day.png",
+   "current": "../v10/runL@1-day.png",
+   "angles": [
+    50,
+    0
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "fullL",
+   "light": "day",
+   "earlier": "../v10/wholeL-day.png",
+   "current": "../v10/raisedWholeL-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "quarterL",
+   "light": "day",
+   "earlier": "../v10/rearHiL@337-day.png",
+   "current": "../v10/raisedRearHiL@337-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "aft",
+   "light": "day",
+   "earlier": "../v10/back-day.png",
+   "current": "../v10/raisedBack-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "plateR",
+   "light": "day",
+   "earlier": "../v10/plateR-day.png",
+   "current": "../v10/raisedPlateR-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "plateR",
+   "light": "rake",
+   "earlier": "../v10/plateR-rake.png",
+   "current": "../v10/raisedPlateR-rake.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "plateR",
+   "light": "reverse",
+   "earlier": "../v10/plateR-reverse.png",
+   "current": "../v10/raisedPlateR-reverse.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "broadR",
+   "light": "day",
+   "earlier": "../v10/broadR-day.png",
+   "current": "../v10/raisedBroadR-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "portsR",
+   "light": "day",
+   "earlier": "../v10/portsR-day.png",
+   "current": "../v10/raisedPortsR-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "glanceR",
+   "light": "day",
+   "earlier": "../v10/glanceAftR-day.png",
+   "current": "../v10/raisedGlanceAftR-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "lateR",
+   "light": "day",
+   "earlier": "../v10/lateR-day.png",
+   "current": "../v10/raisedLateR-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "startR",
+   "light": "day",
+   "earlier": "../v10/plateR-day.png",
+   "current": "../v10/partPlateR-day.png",
+   "angles": [
+    0,
+    24
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "endR",
+   "light": "day",
+   "earlier": "../v10/partPlateR-day.png",
+   "current": "../v10/raisedPlateR-day.png",
+   "angles": [
+    24,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "plateL",
+   "light": "day",
+   "earlier": "../v10/plateL-day.png",
+   "current": "../v10/raisedPlateL-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "plateL",
+   "light": "rake",
+   "earlier": "../v10/plateL-rake.png",
+   "current": "../v10/raisedPlateL-rake.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "plateL",
+   "light": "reverse",
+   "earlier": "../v10/plateL-reverse.png",
+   "current": "../v10/raisedPlateL-reverse.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "broadL",
+   "light": "day",
+   "earlier": "../v10/broadL-day.png",
+   "current": "../v10/raisedBroadL-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "portsL",
+   "light": "day",
+   "earlier": "../v10/portsL-day.png",
+   "current": "../v10/raisedPortsL-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "glanceL",
+   "light": "day",
+   "earlier": "../v10/glanceAftL-day.png",
+   "current": "../v10/raisedGlanceAftL-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "lateL",
+   "light": "day",
+   "earlier": "../v10/lateL-day.png",
+   "current": "../v10/raisedLateL-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "startL",
+   "light": "day",
+   "earlier": "../v10/plateL-day.png",
+   "current": "../v10/partPlateL-day.png",
+   "angles": [
+    0,
+    24
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "endL",
+   "light": "day",
+   "earlier": "../v10/partPlateL-day.png",
+   "current": "../v10/raisedPlateL-day.png",
+   "angles": [
+    24,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "axis",
+   "light": "day",
+   "earlier": "../v10/tailAxis-day.png",
+   "current": "../v10/raisedTailAxis-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "axis",
+   "light": "sunset",
+   "earlier": "../v10/tailAxis-sunset.png",
+   "current": "../v10/raisedTailAxis-sunset.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "roof",
+   "light": "day",
+   "earlier": "../v10/tailRoof-day.png",
+   "current": "../v10/raisedTailRoof-day.png",
+   "angles": [
+    0,
+    50
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "matchM",
+   "light": "day",
+   "earlier": "../v09/detailM@337-day.png",
+   "current": "../v10/detailM@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1217,
+    946
+   ],
+   "current_size": [
+    1217,
+    946
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "source_inset",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "matchP",
+   "light": "day",
+   "earlier": "../v09/detailP@337-day.png",
+   "current": "../v10/detailP@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1092,
+    984
+   ],
+   "current_size": [
+    1092,
+    984
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "source_inset",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "matchV",
+   "light": "day",
+   "earlier": "../v09/detailV-day.png",
+   "current": "../v10/detailV-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1440,
+    896
+   ],
+   "current_size": [
+    1440,
+    896
+   ],
+   "compared": [
+    "air_brakes",
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "source_inset",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  }
+ ],
+ "references": {
+  "../../../../References/Finish-19f/AFP-LA5021.jpg": "69e698a1ddd5da6ab81f1ef27b946d1f853ea80ea5912fb557fc92ae82ea83ec",
+  "../../../../References/Airbrakes-19/Ankit-18.800.png": "a85c0062d35793e88dd168e38af9dccf75424aadd0a46b79e6602985bf3636ce",
+  "../../../../References/Airbrakes-19/Ankit-19.400.png": "1942970ead4f5a2ea5e1b1b7791515588ef996779f4f1de15da3fc58fb6d16e3",
+  "../../../../References/Airbrakes-19/Ankit-20.000.png": "f263b7943fab04f53fb00e0a671d326f73a52f3357aef5f64aa90690a72128d3",
+  "../../../../References/Airbrakes-19/Ankit-21.400.png": "c0f82fbadf85bb5ed7bd70d7454bcadd0511e92d8035d276fce36dd20af60fb5",
+  "../../../../References/Airbrakes-19/Ankit-22.400.png": "f193cdd6c6cffbd5baee850faab6d78e77bc7f2e9eb4a94f053a50905753d3b4",
+  "../../../../References/Airbrakes-19/ANI-420.680.png": "a33dea7a5993d569b9c2f6a85e9f16806c49fe9d1870b28e944c68802bc95583",
+  "../../../../References/Airbrakes-19/Dubai-11843.png": "075e4835ed21e3b0b6bf5868c8419efb7652482d0086ca6c77b49764f0c1dbdb",
+  "../../../../References/Finish-19f/LA5021-port.jpg": "77a820ab1a162220d9e6167ff3a0eaa76b4a2780a3c8080c49f8a332704d6f16",
+  "../../../../References/Finish-19/MoD-LA5018-first.jpg": "536cc17126155f8e7443c4a973934bf1e1901530a7079792cf5304edb46f1b69",
+  "../../../../References/Finish-19e/MoD-LA5020.jpg": "4a8fade36518e633c0fa3e7ea0fe989223f540d764a8941aa593e188bf51cc23",
+  "../../../../References/AviationWall/AW_00-39.jpg": "7eef6afa9fbe2c7862fdb85032f2ea71de36bf3741a693cacc52781297287f26"
+ }
+}

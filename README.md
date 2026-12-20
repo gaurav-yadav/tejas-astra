@@ -1,67 +1,54 @@
-# Tejas Mk1 · Exterior and first-flight plan
+# Tejas Mk1 · Visual r45
 
-**Moving to Windows?** [Start with the DCS handoff](production/flight/WINDOWS.md) for the checkout checks, simulator control case and files kept on the original workstation.
+**[Open Tejas-Mk1.blend](Tejas-Mk1.blend)** · [Compare r44 and r45](production/evidence/mac-visual-r45/review.html#brow/pair) · [Motion guide](production/flight/MAC_MOTION.md) · [Windows handoff](production/flight/WINDOWS.md)
 
-**[Open the working aircraft](Tejas-Mk1.blend)** · [Inspect the current build](production/evidence/P5-r04/review.html) · [Read the review](production/evidence/P5-r04/review.md)
+**20 December 2026** · The root file on `main` is the selected r45 aircraft. It combines the exterior, empty cockpit, paint, optional tanks, moving surfaces and five displays with synthetic readings in one Blender scene. The fictional IAF identity is **LA-5097**. DCS export and flight tests remain open.
 
-**P5-r04 is the accepted exterior.** On 17 December 2026 the user selected this single-seat aircraft as the one working build. It wears the fictional Indian Air Force identity **LA-5097**. It opens parked with the canopy closed, the seat empty and the optional tanks hidden. The exterior includes a cockpit visible through the glass. A first-person cockpit is still to come.
+[![r45 from the seat, showing the runway, HUD glass, instrument panel and synthetic flight indications](production/evidence/mac-visual-r45/views/45-forward.webp)](production/evidence/mac-visual-r45/review.html#forward/45)
 
-**Proposed next step.** Review the view from the seat, a complete panel blockout and two instruments driven by labelled test data. On an authorised Windows host, separately check player control and live indications on a test aircraft before converting the Tejas. [v0.1 is the proposed first flight](production/flight/ROADMAP.md). [P6](production/QUALITY_GATES.md) is the separate runtime review. Neither has started.
+## Open the aircraft
 
-## Where to look
+1. Open the root file in Blender. It was checked in **5.1.1** with 48 packed images and no linked libraries or external file dependencies. Frame 1 is parked, canopy closed and tanks hidden.
+2. Press **Numpad 0** for the seated camera, `Review • Eye`. Use Material Preview or Rendered view to see the displays. Orbit out of the camera for the exterior. The text blocks **MAC • Seated review**, **MAC • Motion review** and **MAC • Flight displays** describe the later work. **START HERE • Tejas Mk1** describes the earlier P5 exterior.
+3. For the optional pair, expand **01 • Tejas Mk1** and tick **10 | Tank pair** in the Outliner. Both appearances use the same aircraft.
+4. Scrub frames **1–673 at 24 fps**. These are presentation poses. The display values and motion timings are illustrative.
 
-| If you want to… | Read |
+| Frames | What to look for |
 | --- | --- |
-| See what was accepted and what is still uncertain | [Progress and revision history](production/PROGRESS.md) · [Process and lessons](PROCESS.md) |
-| Compare the Mk1 to photographs | [Numbered photo guide](Tejas-Mk1-photo-guide.html) · [Additional exterior views](References/Exterior-17/README.md) · [Gear references](References/Gear-17/README.md) |
-| Understand the visual choices | [Production specification](Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md) · [Accessories and motion](Tejas-Mk1-accessories-and-animation.md) · [P5 correction brief](production/exterior/BUILD_SPEC.md) |
-| Plan or review a revision | [Production plan](production/MASTER_PLAN.md) · [Quality gates](production/QUALITY_GATES.md) · [Decision log](production/DECISIONS.md) · [QA record](production/QA_REPORT.md) |
-| Evaluate the first flyable version | [Build order](production/flight/ROADMAP.md) · [Reuse options](production/flight/README.md) · [Source walkthrough](production/flight/SOURCES.md) · [Acceptance tests](production/flight/FIRST_FLIGHT.md) |
+| 1, 25, 73, 97, 145 | Parked, canopy lift, full opening and return |
+| 145–240 | Wheel roll, steering, lamp change and stance |
+| 241, 289, 337 | Nose gear folds forward, mains fold aft, doors close |
+| 349–445 | Wing edges and rudder move through opposing poses |
+| 469, 517, 565 | Gear returns to the extended position |
+| 577, 601, 625, 657, 673 | Rollout, upper air brakes raised, hold, close and final park |
 
-[![P5-r04 parked in the studio, starboard quarter, with the tank option off](production/evidence/P5-r04/new_qR_001.png)](production/evidence/P5-r04/review.html)
+## Review without Blender
 
-## First look
+Open the HTML files locally with their neighbouring files. The rendered views travel with the repository. Source photographs and footage stay on the research Mac. Each comparison represents the revision named in its link.
 
-1. Open the root file in Blender. This handoff was reopened in **Blender 5.1.1**. All eight graphic sheets are packed. It needs no linked libraries, reference photos, add-ons or build scripts to display the aircraft.
-2. Press **Numpad 0** for the shot camera if you are outside camera view. Scrub the main timeline at 24 fps. **F12** renders the current shot. The text block `START HERE • Tejas Mk1` holds a short guide inside the file.
-3. For the paired tanks, expand **01 • Tejas Mk1** in the Outliner and tick the collection checkbox beside **10 | Tank pair**. Untick it to return to the clean aircraft. Both looks share one scene and one rig.
-4. For a quick review without Blender, open the [local viewer](production/evidence/P5-r04/review.html) in a browser. Keep it in its evidence folder. The viewer starts with tanks visible. Choose **Clean** to match the opening configuration in Blender. The [pose sequence](production/evidence/P5-r04/review.html#poses) shows this build. The [older studio film](production/evidence/P5-r02/Tejas-Mk1.mp4) shows P5-r02.
+| Area | Evidence | Remaining question |
+| --- | --- | --- |
+| r45 cockpit | [Forward](production/evidence/mac-visual-r45/review.html#forward/45) · [Landing](production/evidence/mac-visual-r45/review.html#landing/45) · [Shroud](production/evidence/mac-visual-r45/review.md) · [Low eye](production/evidence/mac-visual-r45/sight.html#low) | The wider crest hides a little more lower glass. The eye position, depth beyond the glass and in-game view remain provisional. |
+| Exterior | [r44 wing tips](production/evidence/mac-visual-r44/review.html#highR/pair) · [r41 intake](production/evidence/mac-visual-r41/review.html#Rlow/pair) · [r20 stance](production/evidence/mac-visual-r20/review.html#runR/1/overlay) | Verify the moving tip in continuous footage. Camera angle and gear loading affect the stance comparison. |
+| Movement | [r43 head turn](production/evidence/mac-visual-r43/turn.html#1/all/forward) · [r36 wheels and doors](production/evidence/mac-flight-36/close.html#door/319/marks) · [r32 canopy](production/evidence/mac-visual-r32/travel.html#25/all/forward) · [r30 full sequence](production/evidence/mac-cycle-30/review.html#1/cycle/forward) | Earlier films illustrate the motion. No complete r45 film or simulator playback has been accepted. |
 
-| Frame | What to inspect |
-| --- | --- |
-| 1 / 601 | Parked stance and tyre contact at the beginning and end |
-| 73 | Open canopy, rim, vacant seat and rear deck |
-| 145 / 169 / 217 | Roll and lamp change, then unloaded stance |
-| 241 / 289 / 337 | Gear extended, mid-travel and stowed |
-| 349–445 | Moving wing edges and fin |
-| 469 / 517 / 565 | Gear returning through the same three poses |
+## Continue from r45
 
-## Where to edit
+Create an isolated copy of the **root file** for the next change. Keep the selected file intact. Preserve the hidden cockpit cutter, the rig under `TJ • Root`, the paired tank instances and the matching fin and cover numbers. The studio, horizon and review cameras are for presentation. Earlier build scripts expect particular parents and can discard later work if used to regenerate the aircraft.
 
-| In the Outliner | Contents and dependencies |
-| --- | --- |
-| **01 • Tejas Mk1** | `TJ • Root` carries the aircraft. Group 00 holds the motion controls. Groups 01–05 contain the major shapes and cockpit, 06–08 the gear and lamps, 09 the surface accents and 10 the optional pair. |
-| **02 • Studio and viewing camera** | One animated camera, lighting and a render-only floor. Keep them separate from the aircraft. |
-| **03 • Construction** | The hidden `SM_TJ_CockpitCut` mesh forms the cockpit opening. Keep it when cleaning the scene. |
+- **Visual work** · [Current state](production/PROGRESS.md) · [Production plan](production/MASTER_PLAN.md) · [Mac checklist](production/flight/MAC_TODO.md) · [Cockpit research](production/flight/cockpit/RESEARCH.md) · [Instrument lab](production/flight/cockpit/instruments/index.html)
+- **References** · [Visual specification](Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md) · [Accessories and movement](Tejas-Mk1-accessories-and-animation.md) · [Numbered photos](Tejas-Mk1-photo-guide.html) · [Gear](References/Gear-17/README.md) · [Intakes](References/Intakes-20/README.md)
+- **DCS** · [First-flight plan](production/flight/ROADMAP.md) · [Display connections](production/flight/cockpit/CONNECTIONS.md) · [Reuse and sources](production/flight/README.md) · [Windows tests](production/flight/FIRST_FLIGHT.md)
+- **Review history** · [P5 exterior](production/evidence/P5-r04/review.html) · [Production lessons](PROCESS.md) · [Decisions](production/DECISIONS.md) · [QA](production/QA_REPORT.md) · [Gates](production/QUALITY_GATES.md)
 
-The editable meshes use `UV_Base` and a **Base sheet** property. Markings have local paint UVs. Changing the serial requires the **Fin** and **Covers** sheets together so the two door numbers still agree. Paired tank shells, transitions and graphics share mesh data across sides. Check both instances after editing either one.
+The [registry](production/COMPONENT_REGISTRY.json) records P5-r04 as the last exterior pass. P6 still needs viewer, simulator, reload and LOD evidence. Run `.venv/bin/python -B production/check.py --gate 5` on the research Mac or `py -3 -B production/check.py --gate 5` on Windows to check those records. Verify the working file separately.
 
-## Starting the next change
+## File identity and recovery
 
-- Read [progress](production/PROGRESS.md) and the [production plan](production/MASTER_PLAN.md). From the project root run `.venv/bin/python -B production/check.py --gate 5` on the original Mac or `py -3 -B production/check.py --gate 5` on Windows. This checks review records and files. It cannot judge the shape or grant approval for the next stage.
-- Begin from **the current root file**, keep its digest with the new work and make edits in an isolated copy inside this project. Preserve the master until the integrated result has been reviewed. Older scripts in `production/`, `production/assembly/` and `production/exterior/` describe specific revisions. Running them from scratch can lose later corrections.
-- Keep comparisons under a new revision in `production/evidence/`. Review the actual saved result on both sides, with the optional pair off and on. Promote only the approved file to the root. [The process notes](PROCESS.md) explain the checks and how to choose the next problem.
-
-**Open visual question.** The [runway](production/evidence/P5-r04/review.html#nw) and [climb](production/evidence/P5-r04/review.html#pf) fits disagree on main-wheel height. Preserve the approved nose gear. Recheck the main stance with better matched evidence before resizing anything. Lower intake creases, cover seams, the subtle shoulder slot and the upper tank transition are smaller items.
-
-## Handoff and recovery
-
-The [archive index](production/history/index.html#P5-r04) identifies the frozen P5-r04 checkpoint and 35 earlier production files. The same local ZIP holds 31 trials. It stays on the original workstation along with the photographic sources. See the [Windows checkout contents](production/flight/WINDOWS.md#3-what-travels-with-the-project). Leave it closed for normal work. If you need a comparison, [recover one checkpoint](production/history/index.html#recovery) in a separate folder. Source photos, existing renders, review records and authoring code remain in the project.
-
-The [early text draft](Tejas%20Mk1%20DCS%20Visual%20Specification.txt) and [illustrative sketch](Tejas-Mk1-visual-guide.svg) are preserved for context only. Use the production specification and numbered photographs above for visual decisions. Never take dimensions or outlines from the sketch.
-
-The master matched the [recorded study](production/evidence/P5-r04/study.json) and [reopen checks](production/evidence/P5-r04/reopen.json) at handoff. Compare `shasum -a 256 Tejas-Mk1.blend` with the value below to identify that exact file. A later Blender save can change the digest.
+The root file matches the [r45 study](production/evidence/mac-visual-r45/study.json) and [reopen record](production/evidence/mac-visual-r45/reopen.json) byte for byte. Compare the file SHA-256 with `shasum -a 256 Tejas-Mk1.blend` on macOS or `(Get-FileHash -Algorithm SHA256 .\Tejas-Mk1.blend).Hash` in PowerShell.
 
 ```text
-c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3
+4ecc6ab7d798943d5d62cf6757e0e5c3bbd5b6f4d576543ca705380c385a9d67
 ```
+
+The [frozen checkpoint tree](https://github.com/gaurav-yadav/tejas-astra/tree/54b56d28126e970ca5aa0c3308176cb81ed074c1) preserves the previous P5-r04 root, four cockpit files and 43 visual files, including the [original r45](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r45/Tejas-Mk1-visual-r45.blend). Earlier Blender links lead to that snapshot. The historical study records describe the filenames and parents used at the time. See [recovery and provenance](production/history/index.html#mac) for earlier builds.

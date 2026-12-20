@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canopy tests · Tejas Mk1 43</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+body{font:16px/1.5 system-ui,sans-serif;margin:0;color:#eaf3f8;background:#0c151e}
+main{margin:auto;width:min(100%,1800px);max-width:1800px;padding:clamp(14px,2.9vw,42px)}
+header,nav,footer{display:flex;align-items:center;gap:9px 14px;flex-wrap:wrap}
+header,footer{font-size:14px;color:#9ef0dc}
+header{justify-content:space-between;border-bottom:1px solid #334757;padding-bottom:12px}
+header b{letter-spacing:.12em;font-size:13px}
+h1{font-size:clamp(29px,3vw,44px);line-height:1.17;margin:16px 0 7px;letter-spacing:-.03em}
+h2{font-size:19px;margin:19px 0 10px}
+p{max-width:108ch;color:#b7c9d5;margin:8px 0 15px}
+section{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;border-bottom:1px solid #304653}
+figure{margin:0;padding:0 0 12px}figcaption{font-size:15px;font-weight:650;margin-bottom:7px}
+img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:8px;border:1px solid #324351}
+footer{padding-top:16px}
+a{color:#9ef0dc}figure:last-child{color:#9ef0dc}
+@media(max-width:1350px){section{grid-template-columns:1fr 1fr}}@media(max-width:770px){section{grid-template-columns:1fr;gap:3px}main{max-width:680px}figure{padding-bottom:10px}}
+details{margin:18px 0;border:1px solid #314450;border-radius:10px;padding:14px}summary{cursor:pointer;color:#a3efdc;font-weight:650}.ref{position:relative}.ref svg{position:absolute;inset:0;pointer-events:none;width:100%;height:100%;filter:drop-shadow(0 1px 4px #0009)}.ref circle{fill:none;stroke:#ffd073;stroke-width:6;stroke-dasharray:21 11}.ref a{display:block}.ref figure:last-child{color:inherit}details p{font-size:15px}details figure:last-child{color:inherit}details section{grid-template-columns:1fr 1fr;max-width:1450px;border:0}details small{font-size:14px;color:#b7c9d5;display:block}details label{display:flex;gap:6px;align-items:center;margin:12px auto;cursor:pointer}details input{width:18px;height:18px;accent-color:#9ef0dc}.plain svg{display:none}@media(max-width:770px){details section{grid-template-columns:1fr}}
+</style>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; VISUAL 43</b><nav><a href="review.html#glanceR/pair">Compare saved versions</a><a href="../../flight/cockpit/RESEARCH.md#canopy-side-reflections--20-december-2026">Reference notes</a></nav></header>
+<h1>Canopy reflections from the seat</h1>
+<p>All four trials start with 42. Follow the faint shapes against the grass and runway. Raising the strength makes some golden reflections too prominent. The last trial sharpens the image while keeping the original strength.</p>
+<details id="photos"><summary>Open four local reference frames</summary>
+<p>These views look forward from behind an occupied seat. Our camera sits farther forward in an empty cockpit. Compare visibility against bright sky, darker grass and ground. The circles mark areas to inspect. These are different angles and exposures.</p>
+<label><input id="point" type="checkbox" checked> Show landmarks</label>
+<section id="album"></section>
+</details>
+<div id="rows"></div>
+<footer><a href="review.md">Review notes</a><a href="captures.json">Capture records</a><span>640 × 360 trials · Ten samples · Select an image for its original size.</span></footer>
+</main>
+<script src="options.js"></script><script>
+const captions={glanceR:'Right forward · hard side light',portScene:'Left · horizon visible to reflected rays',star:'Right · ordinary daylight',aftL:'Aft left · ordinary daylight'}
+const variants={saved:'Original',weight:'Stronger',both:'Stronger and sharper',gloss:'Sharper · Selected'}
+const el=(name,val)=>{const n=document.createElement(name);if(val)n.textContent=val;return n}
+const photos=[
+ ['Finish-19/Formation-00m22s.jpg','Formation · 00:22','Pale shapes on both sides against the blue sky. Earlier footage, fit uncertain.',[[479,182,127],[1634,289,110]]],
+ ['Finish-19/Formation-00m38s.jpg','Formation · 00:38','The same recording nearer the ground. Compare the curved outline and the brighter reflection to the right.',[[805,291,110],[1651,313,115]]],
+ ['Cockpit-19/LIMA-03m07s5.jpg','LIMA · 03:07.5','Town and terrain remain clear beyond the dark bow. Helmet, camera exposure and the inset affect this view.',[[1454,657,168]]],
+ ['Cockpit-19/LIMA-03m36s.jpg','LIMA · 03:36','The bright ground outside is easy to see through the side of the canopy. The colourful centre pane is a separate surface.',[[1500,831,156]]]
+]
+const doc=k=>document.getElementById(k)
+doc('point').onchange=e=>doc('album').classList.toggle('plain',!e.target.checked)
+doc('photos').ontoggle=()=>{
+ if(!doc('photos').open||doc('album').childElementCount)return
+ for(const [path,title,desc,marks]of photos){
+  const cell=el('figure'),box=el('div'),a=el('a'),img=new Image()
+  box.className='ref';img.alt=title;a.target='_blank';a.rel='noopener'
+  img.onerror=()=>box.replaceChildren(el('small','Local frame unavailable. The rendered studies below are independent.'))
+  a.href=img.src='../../../References/'+path;a.append(img);box.append(a)
+  box.insertAdjacentHTML('beforeend','<svg viewBox="0 0 1920 1080" aria-hidden="true">'+marks.map(([x,y,r])=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'"/>').join('')+'</svg>')
+  cell.append(el('figcaption',title),box,el('small',desc));doc('album').append(cell)
+ }
+}
+if(location.hash==='#photos')doc('photos').open=true
+for(const [name,title] of Object.entries(captions)){
+ const h=el('h2',title),row=el('section')
+ for(const [variant,choice]of Object.entries(variants)){
+  const cell=el('figure'),link=el('a'),im=new Image()
+  im.alt=title+' · '+choice;im.src=link.href=choices[name][variant];link.target='_blank';link.rel='noopener'
+  link.append(im);cell.append(el('figcaption',choice),link);row.append(cell)
+ }
+ document.getElementById('rows').append(h,row)
+}
+</script>
+</html>

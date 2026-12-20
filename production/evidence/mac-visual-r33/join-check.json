@@ -1,0 +1,29 @@
+{
+ "sha256": "70f01e46cbb0ba7c9113071f101cf74c5668a5a14576fd71d8cb3403b0dcad90",
+ "check": "614759f296de6370990e2322af0cb73e4050d115dcedc3d9c46364073775d4e5",
+ "frames": 772,
+ "ranges": [
+  [
+   241,
+   337
+  ],
+  [
+   469,
+   565
+  ]
+ ],
+ "increment": 0.25,
+ "tests": 6948,
+ "contacts": [],
+ "edge_samples": {
+  "FrontReturn_L / FrontShoulder_L": [
+   0.0040000006556510925,
+   334.0
+  ],
+  "FrontReturn_R / FrontShoulder_R": [
+   0.0040000006556510925,
+   334.0
+  ]
+ },
+ "scope": "Visual triangle check of two moving returns against one another, corresponding fixed shoulder, both forward plates and front diagonal. Includes 1 and 673. Local edge distances in scene units, sampled only."
+}

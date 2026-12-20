@@ -1,0 +1,368 @@
+{
+  "revision": "mac-visual-r44",
+  "file": "Tejas-Mk1-visual-r44.blend",
+  "sha256": "9e5c3157dd160d885ad82297eb703c7e9d7451957bb4c58b73f21d54635d5fc6",
+  "direct_parent": "production/evidence/mac-visual-r43/Tejas-Mk1-visual-r43.blend",
+  "direct_parent_sha256": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Carry the moving edge out to the wingtip, round the fixed forecorner, seat a tapered lens on each side. Static port and starboard colour estimates, original keyed deflections and whole span retained.",
+  "changes": {
+    "option": "i",
+    "parameters": [
+      4.225,
+      0.161,
+      0.0022,
+      4.046,
+      0.0023,
+      0.00165,
+      true
+    ],
+    "port": {
+      "wing": {
+        "points": 531,
+        "faces": 491,
+        "nonmanifold": 0,
+        "min_area": 0.0001480333012295887,
+        "signed_volume": 1.8626413713519756
+      },
+      "front": [
+        [
+          -3.2902603,
+          3.724,
+          1.8222221
+        ],
+        [
+          -3.73,
+          3.98,
+          1.7977083
+        ],
+        [
+          -3.7812209,
+          4.0040002,
+          1.797675
+        ],
+        [
+          -3.8353238,
+          4.0279999,
+          1.7978508
+        ],
+        [
+          -3.8922157,
+          4.052,
+          1.7978929
+        ],
+        [
+          -3.9608054,
+          4.0760002,
+          1.7975066
+        ],
+        [
+          -4.0949998,
+          4.0999999,
+          1.7964413
+        ]
+      ],
+      "edge": {
+        "points": 40,
+        "faces": 38,
+        "nonmanifold": 0,
+        "min_area": 6.130441033747047e-05,
+        "signed_volume": 0.02776922299636493
+      },
+      "return_points": [
+        [
+          -4.2521062,
+          3.98,
+          1.8016362
+        ],
+        [
+          -4.2416639,
+          4.0279999,
+          1.8005831
+        ],
+        [
+          -4.2312212,
+          4.0760002,
+          1.7991924
+        ],
+        [
+          -4.2262177,
+          4.099,
+          1.7979146
+        ]
+      ],
+      "axis": [
+        [
+          -4.4696584,
+          2.5116158,
+          1.903048
+        ],
+        [
+          -4.2372174,
+          4.099,
+          1.7979146
+        ]
+      ],
+      "neutral_matrix_drift": 2.682209014892578e-07,
+      "tip": {
+        "name": "SM_TJ_TipGlass_L",
+        "upper": "M_TJ_V44_RedTip",
+        "trim": "M_TJ_V44_WindowRim",
+        "shape": {
+          "points": 255,
+          "faces": 224,
+          "nonmanifold": 60,
+          "min_area": 5.25551740793162e-06,
+          "signed_volume": 0.05556912227769753
+        },
+        "picks": [
+          [
+            -3.5852282,
+            3.8969998,
+            1.8056244
+          ],
+          [
+            -4.0030527,
+            3.8969998,
+            1.8473428
+          ],
+          [
+            -4.0899415,
+            4.0854998,
+            1.81142
+          ],
+          [
+            -4.0118589,
+            4.0854998,
+            1.796325
+          ]
+        ],
+        "dimensions": [
+          17,
+          15
+        ]
+      }
+    },
+    "starboard": {
+      "wing": {
+        "points": 532,
+        "faces": 491,
+        "nonmanifold": 0,
+        "min_area": 0.0001480333012295887,
+        "signed_volume": 1.8654987519163737
+      },
+      "front": [
+        [
+          -3.2902603,
+          -3.724,
+          1.8222221
+        ],
+        [
+          -3.73,
+          -3.98,
+          1.7977083
+        ],
+        [
+          -3.7812209,
+          -4.0040002,
+          1.797675
+        ],
+        [
+          -3.8353238,
+          -4.0279999,
+          1.7978508
+        ],
+        [
+          -3.8922157,
+          -4.052,
+          1.7978929
+        ],
+        [
+          -3.9608054,
+          -4.0760002,
+          1.7975066
+        ],
+        [
+          -4.0949998,
+          -4.0999999,
+          1.7964413
+        ]
+      ],
+      "edge": {
+        "points": 40,
+        "faces": 38,
+        "nonmanifold": 0,
+        "min_area": 6.130425026640296e-05,
+        "signed_volume": 0.027769214320551697
+      },
+      "return_points": [
+        [
+          -4.2521062,
+          -3.98,
+          1.8016362
+        ],
+        [
+          -4.2416639,
+          -4.0279999,
+          1.8005831
+        ],
+        [
+          -4.2312212,
+          -4.0760002,
+          1.7991924
+        ],
+        [
+          -4.2262177,
+          -4.099,
+          1.7979146
+        ]
+      ],
+      "axis": [
+        [
+          -4.4696584,
+          -2.5116158,
+          1.9030482
+        ],
+        [
+          -4.2372174,
+          -4.099,
+          1.7979146
+        ]
+      ],
+      "neutral_matrix_drift": 2.384185791015625e-07,
+      "tip": {
+        "name": "SM_TJ_TipGlass_R",
+        "upper": "M_TJ_V44_GreenTip",
+        "trim": "M_TJ_V44_WindowRim",
+        "shape": {
+          "points": 255,
+          "faces": 224,
+          "nonmanifold": 60,
+          "min_area": 5.25545056007104e-06,
+          "signed_volume": 0.05556944930872347
+        },
+        "picks": [
+          [
+            -3.5852282,
+            -3.8969998,
+            1.8056244
+          ],
+          [
+            -4.0030527,
+            -3.8969998,
+            1.8473428
+          ],
+          [
+            -4.0899415,
+            -4.0854998,
+            1.81142
+          ],
+          [
+            -4.0118589,
+            -4.0854998,
+            1.796325
+          ]
+        ],
+        "dimensions": [
+          17,
+          15
+        ]
+      }
+    }
+  },
+  "delta": {
+    "objects": {
+      "new": [],
+      "removed": [],
+      "changed": [
+        "CTRL_TJ_OuterEdge_L",
+        "CTRL_TJ_OuterEdge_R",
+        "FRAME_TJ_OuterEdge_L",
+        "FRAME_TJ_OuterEdge_R"
+      ]
+    },
+    "shapes": {
+      "new": [],
+      "removed": [],
+      "changed": [
+        "SM_TJ_OuterEdge_L",
+        "SM_TJ_OuterEdge_R",
+        "SM_TJ_TipGlass_L",
+        "SM_TJ_TipGlass_R",
+        "SM_TJ_Wing_L",
+        "SM_TJ_Wing_R"
+      ]
+    },
+    "curves": {
+      "new": [],
+      "removed": [],
+      "changed": [
+        "SM_TJ_LeadingJoint15_L",
+        "SM_TJ_LeadingJoint15_R",
+        "SM_TJ_LeadingJoint1_L",
+        "SM_TJ_LeadingJoint1_R",
+        "SM_TJ_OuterEdgeReturn_L",
+        "SM_TJ_OuterEdgeReturn_R",
+        "SM_TJ_TipCap_L",
+        "SM_TJ_TipCap_R"
+      ]
+    },
+    "uvs": {
+      "new": [],
+      "removed": [],
+      "changed": [
+        "SM_TJ_TipGlass_L / UV_Base",
+        "SM_TJ_TipGlass_R / UV_Base"
+      ]
+    },
+    "slots": {
+      "new": [],
+      "removed": [],
+      "changed": [
+        "SM_TJ_TipGlass_L",
+        "SM_TJ_TipGlass_R"
+      ]
+    },
+    "actions": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "packed": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/follow.py": "484abca21d7822f794b08b6df4f6a17aab15ce666756b9a248153fbddc09c604",
+    "production/flight/visual/r44/pass_art.py": "50dc095acd7e2b3ba9616d6388941c84918bd44c515555cb9da7bf535fcde002"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "02a4ba223156cdc1a29057a0832503ddf42081f7cb8fb1caf34516e8b9bd5da5",
+    "shapes": "db298bf2347ba05782dd7457bad2a35acc23812b432744401b490f4124a67d31",
+    "curves": "c521f4cd2aeb1436b88f22eea861cd33896cb5b946d1d29c04aaf8251f4fce2c",
+    "uvs": "eabaa1d1220a420dff2982790206a27e2e4bcdd271bd1d60a702c0efc335c8b6",
+    "slots": "4e86bdd27bab748eebd119b63acc4f660a9a2da015e5cd0d1589dd91b16fa070",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "3a76427db65e1ed6b58778f6ed9b0bb1a563c79755ff3be8017a1a0818de6af0"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d5f3b5ccbf617246813c3fac04e549bd2ff373a40480d3a6cd3fc74e0b7f5210",
+    "shapes": "476d73d71d4002918aa249de1ae64571691d041624556cb76e5a6cfc21fc945f",
+    "curves": "2d6f0d9dd2691fbaa932861f500a619c1154d2ace5c4e49e03d5bcdcd714c002",
+    "uvs": "0632c6d8e9f88e381f41415c1656f8f566cc49e1e07024c7c2102ce02f4e69fd",
+    "slots": "da11f428c9351dfd6930077a2819f367d6efe7d3f93af0fefea0b218104d03b2",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "3a76427db65e1ed6b58778f6ed9b0bb1a563c79755ff3be8017a1a0818de6af0"
+  },
+  "new_data_maps": {}
+}

@@ -1,0 +1,135 @@
+{
+  "revision": "mac-visual-r27",
+  "file": "Tejas-Mk1-visual-r27.blend",
+  "sha256": "fe8325460a39cd2f06ddb0d5df525cb5200765e01a73d335e5fb5c7cebf9b1bc",
+  "direct_parent": "production/evidence/mac-visual-r26/Tejas-Mk1-visual-r26.blend",
+  "direct_parent_sha256": "7a46f66c25fcb90085afaef807c5e5b8cf6074ceaa3b0d4e5eb8477befa6a5b4",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Paint the narrow diagonal surround, subdued divided centre and two small pairs of indistinct paint marks on the existing right-hand surfaces.",
+  "changes": {
+    "paint": {
+      "1": {
+        "prior": "M_TJ_V03_Gunmetal",
+        "rectangle": [
+          24,
+          20,
+          204,
+          240
+        ],
+        "slot": 6
+      },
+      "11": {
+        "prior": "M_TJ_Study_BrickKey",
+        "rectangle": [
+          272,
+          50,
+          156,
+          180
+        ],
+        "slot": 6
+      },
+      "31": {
+        "prior": "M_TJ_Study_Black",
+        "rectangle": [
+          470,
+          50,
+          156,
+          180
+        ],
+        "slot": 6
+      },
+      "41": {
+        "prior": "M_TJ_Study_Black",
+        "rectangle": [
+          57,
+          272,
+          650,
+          100
+        ],
+        "slot": 6
+      }
+    },
+    "bitmap": "499aacc198fc2cd25bb2cb66c0335b5800fb91e93f22ae46b59710d078f305d6",
+    "draw": "ce52c74115e0b28b89a435fba204172535823ce7d72bf1c31242a8d400c6f325",
+    "coordinates_faces_and_normals": "8258544c9c3e4b808eea8c6b95e02db3d592b5c385ff590a64d4fe46dc67e535",
+    "limit": "Pale shapes and centre colour are provisional. They encode no identity or control assignment."
+  },
+  "delta": {
+    "objects": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [
+        "SM_TJ_In_ShoulderKeys_R"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "curves": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [],
+      "new": [
+        "SM_TJ_In_ShoulderKeys_R / Right detail"
+      ],
+      "removed": []
+    },
+    "slots": {
+      "changed": [
+        "SM_TJ_In_ShoulderKeys_R"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "actions": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [
+        "TJ • V27 • Right surround"
+      ],
+      "removed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/later.py": "dd829fd4cda22907cb1c6229c2c58846aacc13eec95fc5fb7dc3b5cb5df0099f",
+    "production/flight/visual/r27/pass_art.py": "ec1ea1d1c5ab23de742d64da20389f84aa53916f8f8e25b18019b3204995ad84"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "88602ccb5779efd88199c01119eb8f734df34e0da34fa269638a309d4b872cdc",
+    "shapes": "d4676980e59e1c1fa53356e59a9d456233d12497423f563d6c15d53d432b9212",
+    "curves": "d170e6dc50f19efe5ed81d2727a3bb5a305ff96a9bc4f9b28d0027a9f73157bd",
+    "uvs": "ce7ec9380eafdd44eb9a331fb6869c49a6e24f4278a3faf5721d18009ead7ed5",
+    "slots": "84e443bb6252686e678934400686e699457f15fd23f678e5b53e8bf6fa731b05",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "ea94ff64eeafa88f529ebd33f5a908e70b9c859cb8e0a6d994021a2acd556131",
+    "packed": "632b8c7878990a2f610aec991e9baf8cd383f370ff456afbdaab3803d1d3e7e4"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "88602ccb5779efd88199c01119eb8f734df34e0da34fa269638a309d4b872cdc",
+    "shapes": "c03a9cd761be757441651f5c8fb3f9188d8f68e93c77f1dacc9309e9a9d5d198",
+    "curves": "d170e6dc50f19efe5ed81d2727a3bb5a305ff96a9bc4f9b28d0027a9f73157bd",
+    "uvs": "577912f449c8703572c0cbe7f8138c5f492a0b9f58f3d63bc525bff62b917d50",
+    "slots": "95b06b2ec05eb70cc2a0800d321de2c8a79e10b58b9649d1204ddd1830566d00",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "ea94ff64eeafa88f529ebd33f5a908e70b9c859cb8e0a6d994021a2acd556131",
+    "packed": "f50737ed112f2f2ea54a9a5df5c77b461d68ee8168682c013d3191b759f7e701"
+  },
+  "new_data_maps": {
+    "TJ • V27 • Right surround": "499aacc198fc2cd25bb2cb66c0335b5800fb91e93f22ae46b59710d078f305d6"
+  }
+}

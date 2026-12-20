@@ -1,0 +1,29 @@
+# 19 · Looking through the glass
+
+[HUD pane](review.html#pane/373/wipe) · [LIMA A3](review.html#A3Day/1/three) · [Paired motion](review.html#motion/49/split) · [Blender](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r19/Tejas-Mk1-visual-r19.blend) · [Previous glazing](../mac-visual-r18/review.html#M/337/three) · [Current plan](../../flight/MAC_MOTION.md)
+
+**20 December 2026 IST.** This study is a direct copy of [18](../mac-visual-r18/study.json) with three related finish changes. It inherits the active cockpit, synthetic displays and visual animation. The [accepted exterior](../../../Tejas-Mk1.blend) and earlier builds are unchanged.
+
+## What to inspect
+
+1. **Look through the upper pane.** Use the [wipe](review.html#pane/373/wipe) over the runway and sky. Inspect the [left](review.html#edgeL/373/change), [right](review.html#edgeR/373/change), [higher](review.html#above/373/change), [lower](review.html#below/373/change) and [dim](review.html#paneLow/373/change) eyes. The same six-corner sheet has a subtler green-grey cast at a slant and a pale violet cast nearer face-on. One fine edge mask follows the actual outline. The geometry, shroud, supports, seated eye and instruments are unchanged. No new symbols or projected data.
+2. **Check the dark faces on the moving arch.** [Forward](review.html#bow/373/change) and [subdued](review.html#bowLow/373/change) show a darker, slightly softer finish. The change is most obvious [partway through opening](review.html#track/49/change). The three existing inserts still reflect the scene. Some deep shadows leave them almost black. Matching finish at left remains inferred.
+3. **Follow the pale pair over the crown.** [Inside](review.html#crown/373/change), [above](review.html#over/1/wipe), [raised](review.html#Wflat/73/three) and [banked](review.html#M/337/three) show how an identical path survives at two weights. The new drawing is about a fifth narrower and a little more transparent. Reflections and profile can obscure it. The return, separation and estimated rear termination stay in place.
+
+## What the photographs support
+
+The [A2 detail](review.html#A2Day/1/pair) shows a green-grey window between the supports. The [A3 detail](review.html#A3Day/1/pair) shows a violet area with a pale top edge. The [IAF LIMA sequence](https://www.youtube.com/watch?v=osG6GuHuBPg&t=187s) gives one installed observation group. The [Air Force product image](../../../References/Cockpit-19/CSIO-AF.jpg) helps identify the open frame and pale pane. The [source notes](../../flight/cockpit/RESEARCH.md#hud-combiner--20-december-2026) distinguish the installed views from the product and naval examples. The actual stack, finish and equipment revision are unresolved. The angle-dependent colour is an artistic approximation. Light, exposure and scenery may account for much of the apparent difference. No optical or equipment performance is specified.
+
+A1 uses the lower test camera from 18. A2 and A3 keep the earlier estimated LIMA mounts. Each detail uses a common rectangle in the full frames. The helmet, scenery and luminance differ. **Full frame** restores context. The **Bright** variants raise only the synthetic sky and visible backdrop by 2.25 stops. The aircraft lights, camera, exposure and material assignments stay fixed. The interior can look dark and the pane is easy to miss in the wide shots. These tests do not reproduce the flight scene. The [18 registration notes](../mac-visual-r18/review.md#camera-and-playback-checks) also apply to the three translated close-ups. Camera information, original image hashes and reference links are in the [capture manifest](captures.json). No source images were republished.
+
+## How this was made and checked
+
+I chose the colours and line weights visually. [Background Blender Python](../../flight/visual/r19/pass_art.py) made all edits on the 18 file. No mesh was hand-edited. A [new packed edge mask](optic-check.json) follows the original outline and the [replacement crown mask](glass-check.json) uses the existing UVs. The [saved study](study.json) and [reopen](reopen.json) record 624 objects, 45 packed images and 32 actions. Source shape, transforms, actions, timeline, camera and lighting records match 18.
+
+The [canopy retest](canopy-check.json) reports no fixed-surface crossings in 248 sampled poses. The [display retest](display-check.json) covers all 673 frames plus eight shuffled reads. These are regression checks on the saved art. The [standalone film](views/canopy.mp4) and the [paired version](views/together.mp4) use actual 25–145 frames. Before is on the left, selected on the right. See [source shots](film.json), [decoded alignment](comparison.json) and [browser checks](viewer-check.json). Runtime display paths, glass order, lighting, mirrors, LOD behaviour and exporter compatibility are untested.
+
+## Independent review
+
+Euclid passed the scoped stills on the selected 19 copy. The trusses and the runway remain clear with eye offsets. The darker inserts reduce the strong reflections at 37 and 49. The thinner pair remains visible in the exterior matches. The pane and the line are easy to lose in bright views. The screen is an appearance study. Its visual treatment gives no evidence of a working simulator display.
+
+Euclid also checked both sides, high and rear views, the return to closed and decoded frames from both films. The sampled motion follows the same arc with no obvious jump. The bright rear reflection still covers part of the panel at 121 and 145. The reviewer verified 96 stills and the 121 selected source frame hashes. Brief flicker between the samples and changes below the raised eye remain open. The [offline viewer](viewer-check.json) played and sought the two films at desktop and phone widths. That test checks the controls and timing. It cannot establish visual smoothness in the simulator.

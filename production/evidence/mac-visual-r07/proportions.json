@@ -1,0 +1,505 @@
+{
+  "revision": "mac-visual-r06",
+  "description": "Hand picks on matched crops. Heights perpendicular to the opaque nose to rim line. Only the sense and relative size of the offset matter. Allowance per point is a visual reading estimate. Unknown perspective, stance, partial occlusion, endpoint ambiguity and differing aircraft can dominate it. A missing point is intentionally excluded. H, NW and PF were first picked from the earlier cameras, then checked on the current renders.",
+  "cases": {
+    "hal": {
+      "grid": [
+        1152,
+        420
+      ],
+      "photo": "H \u00b7 LA-5018",
+      "reading_allowance_px": 4,
+      "ref": {
+        "positions": {
+          "nose": [
+            88,
+            255
+          ],
+          "rim": [
+            1044,
+            244
+          ],
+          "crown": [
+            982,
+            57
+          ],
+          "foot": [
+            1013,
+            192
+          ],
+          "roundel": [
+            369,
+            235
+          ],
+          "forward": [
+            312,
+            269
+          ],
+          "body_edge": [
+            312,
+            283
+          ],
+          "aft": [
+            975,
+            245
+          ],
+          "aft_edge": null
+        },
+        "apparent_px": {
+          "crown_above_rim": 187.7,
+          "crown_above_foot": 135.3,
+          "roundel_above_forward": 33.3,
+          "forward_clearance": 14.0,
+          "aft_clearance": null,
+          "nose_to_rim": 956.1
+        }
+      },
+      "art": {
+        "positions": {
+          "nose": [
+            95,
+            256
+          ],
+          "rim": [
+            1054,
+            233
+          ],
+          "crown": [
+            991,
+            67
+          ],
+          "foot": [
+            1015,
+            177
+          ],
+          "roundel": [
+            367,
+            231
+          ],
+          "forward": [
+            324,
+            254
+          ],
+          "body_edge": [
+            324,
+            278
+          ],
+          "aft": [
+            975,
+            229
+          ],
+          "aft_edge": [
+            975,
+            238
+          ]
+        },
+        "apparent_px": {
+          "crown_above_rim": 167.5,
+          "crown_above_foot": 110.5,
+          "roundel_above_forward": 22.0,
+          "forward_clearance": 24.0,
+          "aft_clearance": 9.0,
+          "nose_to_rim": 959.3
+        }
+      }
+    },
+    "nightPair": {
+      "grid": [
+        1078,
+        421
+      ],
+      "photo": "U \u00b7 LA-5025",
+      "reading_allowance_px": 4,
+      "ref": {
+        "positions": {
+          "nose": [
+            1000,
+            255
+          ],
+          "rim": [
+            57,
+            247
+          ],
+          "crown": [
+            109,
+            48
+          ],
+          "foot": [
+            83,
+            191
+          ],
+          "roundel": [
+            750,
+            239
+          ],
+          "forward": [
+            801,
+            271
+          ],
+          "body_edge": [
+            801,
+            282
+          ],
+          "aft": [
+            153,
+            252
+          ],
+          "aft_edge": [
+            153,
+            262
+          ]
+        },
+        "apparent_px": {
+          "crown_above_rim": 199.4,
+          "crown_above_foot": 143.2,
+          "roundel_above_forward": 31.6,
+          "forward_clearance": 11.0,
+          "aft_clearance": 10.0,
+          "nose_to_rim": 943.0
+        }
+      },
+      "art": {
+        "positions": {
+          "nose": [
+            997,
+            252
+          ],
+          "rim": [
+            54,
+            241
+          ],
+          "crown": [
+            113,
+            69
+          ],
+          "foot": [
+            89,
+            182
+          ],
+          "roundel": [
+            753,
+            234
+          ],
+          "forward": [
+            793,
+            255
+          ],
+          "body_edge": [
+            793,
+            275
+          ],
+          "aft": [
+            154,
+            237
+          ],
+          "aft_edge": [
+            154,
+            243
+          ]
+        },
+        "apparent_px": {
+          "crown_above_rim": 172.7,
+          "crown_above_foot": 113.3,
+          "roundel_above_forward": 20.5,
+          "forward_clearance": 20.0,
+          "aft_clearance": 6.0,
+          "nose_to_rim": 943.1
+        }
+      }
+    },
+    "nw": {
+      "grid": [
+        930,
+        364
+      ],
+      "photo": "NW \u00b7 LA-5009",
+      "reading_allowance_px": 3,
+      "ref": {
+        "positions": {
+          "nose": [
+            164,
+            175
+          ],
+          "rim": [
+            874,
+            182
+          ],
+          "crown": [
+            837,
+            30
+          ],
+          "foot": [
+            855,
+            135
+          ],
+          "roundel": [
+            362,
+            162
+          ],
+          "forward": [
+            323,
+            186
+          ],
+          "body_edge": [
+            323,
+            197
+          ],
+          "aft": [
+            804,
+            179
+          ],
+          "aft_edge": null
+        },
+        "apparent_px": {
+          "crown_above_rim": 151.6,
+          "crown_above_foot": 104.8,
+          "roundel_above_forward": 24.4,
+          "forward_clearance": 11.0,
+          "aft_clearance": null,
+          "nose_to_rim": 710.0
+        }
+      },
+      "art": {
+        "positions": {
+          "nose": [
+            164,
+            175
+          ],
+          "rim": [
+            874,
+            182
+          ],
+          "crown": [
+            834,
+            53
+          ],
+          "foot": [
+            850,
+            136
+          ],
+          "roundel": [
+            352,
+            163
+          ],
+          "forward": [
+            322,
+            178
+          ],
+          "body_edge": [
+            322,
+            196
+          ],
+          "aft": [
+            804,
+            175
+          ],
+          "aft_edge": null
+        },
+        "apparent_px": {
+          "crown_above_rim": 128.6,
+          "crown_above_foot": 82.8,
+          "roundel_above_forward": 15.3,
+          "forward_clearance": 18.0,
+          "aft_clearance": null,
+          "nose_to_rim": 710.0
+        }
+      }
+    },
+    "pf": {
+      "grid": [
+        940,
+        398
+      ],
+      "photo": "PF \u00b7 LA-5019",
+      "reading_allowance_px": 4,
+      "ref": {
+        "positions": {
+          "nose": [
+            875,
+            103
+          ],
+          "rim": [
+            94,
+            286
+          ],
+          "crown": [
+            99,
+            113
+          ],
+          "foot": [
+            104,
+            235
+          ],
+          "roundel": [
+            653,
+            141
+          ],
+          "forward": null,
+          "body_edge": null,
+          "aft": [
+            168,
+            270
+          ],
+          "aft_edge": [
+            168,
+            279
+          ]
+        },
+        "apparent_px": {
+          "crown_above_rim": 167.3,
+          "crown_above_foot": 119.9,
+          "roundel_above_forward": null,
+          "forward_clearance": null,
+          "aft_clearance": 8.8,
+          "nose_to_rim": 802.2
+        }
+      },
+      "art": {
+        "positions": {
+          "nose": [
+            875,
+            103
+          ],
+          "rim": [
+            94,
+            286
+          ],
+          "crown": [
+            107,
+            133
+          ],
+          "foot": [
+            110,
+            229
+          ],
+          "roundel": [
+            665,
+            137
+          ],
+          "forward": [
+            702,
+            146
+          ],
+          "body_edge": [
+            702,
+            157
+          ],
+          "aft": [
+            169,
+            261
+          ],
+          "aft_edge": [
+            169,
+            265
+          ]
+        },
+        "apparent_px": {
+          "crown_above_rim": 146.0,
+          "crown_above_foot": 94.2,
+          "roundel_above_forward": 17.2,
+          "forward_clearance": 10.7,
+          "aft_clearance": 3.9,
+          "nose_to_rim": 802.2
+        }
+      }
+    },
+    "v02": {
+      "grid": [
+        632,
+        250
+      ],
+      "photo": "V02 \u00b7 LA-5021",
+      "reading_allowance_px": 3,
+      "ref": {
+        "positions": {
+          "nose": [
+            34,
+            151
+          ],
+          "rim": [
+            600,
+            166
+          ],
+          "crown": [
+            575,
+            45
+          ],
+          "foot": [
+            586,
+            133
+          ],
+          "roundel": [
+            201,
+            145
+          ],
+          "forward": [
+            168,
+            163
+          ],
+          "body_edge": [
+            168,
+            171
+          ],
+          "aft": [
+            552,
+            165
+          ],
+          "aft_edge": null
+        },
+        "apparent_px": {
+          "crown_above_rim": 120.3,
+          "crown_above_foot": 87.7,
+          "roundel_above_forward": 18.9,
+          "forward_clearance": 8.0,
+          "aft_clearance": null,
+          "nose_to_rim": 566.2
+        }
+      },
+      "art": {
+        "positions": {
+          "nose": [
+            42,
+            152
+          ],
+          "rim": [
+            613,
+            162
+          ],
+          "crown": [
+            582,
+            54
+          ],
+          "foot": [
+            590,
+            122
+          ],
+          "roundel": [
+            197,
+            143
+          ],
+          "forward": [
+            173,
+            155
+          ],
+          "body_edge": [
+            173,
+            171
+          ],
+          "aft": [
+            558,
+            154
+          ],
+          "aft_edge": null
+        },
+        "apparent_px": {
+          "crown_above_rim": 107.4,
+          "crown_above_foot": 67.8,
+          "roundel_above_forward": 12.4,
+          "forward_clearance": 16.0,
+          "aft_clearance": null,
+          "nose_to_rim": 571.1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+ "source": "7aa0104164e7b027529986fa230148b737456cbc06e46c4464383dca00810735",
+ "test": "c322ea4ed1f1d74691795e7ad33df39ef7f1c9f6d7db6e2ae5f3c8ed539e812e",
+ "sample_source": "1e58651622db695f7c2e86db3b78d41b26eb7dfa7cd8d56a561778618ccd4160",
+ "checked": 673,
+ "shuffled_repeats": [
+  517,
+  289,
+  373,
+  337,
+  25,
+  657,
+  1
+ ],
+ "images": {
+  "left": {
+   "sha256": "f1ab4ef6cf5f072be4e90f15b7119b5f57095bba79999281b23300bce5ba4027",
+   "size": [
+    4032,
+    3744
+   ],
+   "art": 175,
+   "keyframes": 181
+  },
+  "centre": {
+   "sha256": "0137054d359152113c47b507199914bbaa40b58e145b7c53837c09d70bd05704",
+   "size": [
+    2800,
+    2400
+   ],
+   "art": 41,
+   "keyframes": 41
+  },
+  "right": {
+   "sha256": "c9b1691915c0d89b0fab455e6d0e431c8dfcb52e0752f4d7703603f346623640",
+   "size": [
+    4056,
+    4056
+   ],
+   "art": 165,
+   "keyframes": 165
+  }
+ },
+ "largest_mapping_error_pixels": 0.0001068115234375,
+ "observed_pose_changes": [
+  [
+   1,
+   {
+    "nose": "down",
+    "left": "down",
+    "right": "down"
+   }
+  ],
+  [
+   251,
+   {
+    "nose": "down",
+    "left": "transit",
+    "right": "transit"
+   }
+  ],
+  [
+   265,
+   {
+    "nose": "transit",
+    "left": "transit",
+    "right": "transit"
+   }
+  ],
+  [
+   314,
+   {
+    "nose": "transit",
+    "left": "up",
+    "right": "up"
+   }
+  ],
+  [
+   316,
+   {
+    "nose": "up",
+    "left": "up",
+    "right": "up"
+   }
+  ],
+  [
+   491,
+   {
+    "nose": "transit",
+    "left": "up",
+    "right": "up"
+   }
+  ],
+  [
+   493,
+   {
+    "nose": "transit",
+    "left": "transit",
+    "right": "transit"
+   }
+  ],
+  [
+   542,
+   {
+    "nose": "down",
+    "left": "transit",
+    "right": "transit"
+   }
+  ],
+  [
+   556,
+   {
+    "nose": "down",
+    "left": "down",
+    "right": "down"
+   }
+  ]
+ ],
+ "mismatches": [],
+ "bookmarks": {
+  "1": {
+   "left": 0,
+   "centre": 0,
+   "right": 0
+  },
+  "73": {
+   "left": 0,
+   "centre": 0,
+   "right": 1
+  },
+  "217": {
+   "left": 24,
+   "centre": 0,
+   "right": 26
+  },
+  "251": {
+   "left": 36,
+   "centre": 1,
+   "right": 38
+  },
+  "265": {
+   "left": 42,
+   "centre": 2,
+   "right": 44
+  },
+  "289": {
+   "left": 50,
+   "centre": 2,
+   "right": 52
+  },
+  "316": {
+   "left": 61,
+   "centre": 4,
+   "right": 63
+  },
+  "373": {
+   "left": 80,
+   "centre": 12,
+   "right": 82
+  },
+  "397": {
+   "left": 88,
+   "centre": 20,
+   "right": 90
+  },
+  "403": {
+   "left": 90,
+   "centre": 22,
+   "right": 92
+  },
+  "421": {
+   "left": 96,
+   "centre": 28,
+   "right": 98
+  },
+  "491": {
+   "left": 120,
+   "centre": 37,
+   "right": 122
+  },
+  "493": {
+   "left": 122,
+   "centre": 38,
+   "right": 124
+  },
+  "517": {
+   "left": 130,
+   "centre": 38,
+   "right": 132
+  },
+  "542": {
+   "left": 139,
+   "centre": 39,
+   "right": 141
+  },
+  "556": {
+   "left": 145,
+   "centre": 40,
+   "right": 147
+  },
+  "589": {
+   "left": 156,
+   "centre": 40,
+   "right": 158
+  },
+  "673": {
+   "left": 0,
+   "centre": 40,
+   "right": 164
+  }
+ },
+ "limit": "Full local transform endpoint comparisons apply to the support artwork between frames 241 and 565. No lock state, viewport update rate, flight data or simulator behaviour is implied."
+}

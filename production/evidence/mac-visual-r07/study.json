@@ -1,0 +1,16 @@
+{
+  "revision": "mac-visual-r07",
+  "scope": "Lighting, existing poses and silhouettes only. All frames use the unaltered visual 06 file. No new Blender version at this checkpoint.",
+  "file": "../mac-visual-r06/Tejas-Mk1-visual-r06.blend",
+  "sha256": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+  "direct_parent": "production/evidence/mac-visual-r06/Tejas-Mk1-visual-r06.blend",
+  "direct_parent_sha256": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "recipes": {
+    "production/flight/visual/lighting.py": "4be394fae6eedcb9d249da7ab2171f539cadbd8a8ef688e6676de64ed58fd1d9",
+    "production/flight/visual/r07/register.py": "dfcf31d6ffe7d84e95b0541279db3d200dbe578f408e7cdff3fa65665d60b153",
+    "production/flight/visual/r07/landmarks.py": "cd2ff4a11cffe4e2015c71b4d4a96850006ed637559fcbd63a21993df74a8dd1",
+    "production/evidence/mac-visual-r07/registration.json": "6a383ebb194cdaaab3b3afc887808db878b51412ff7dc8d9442b3d8903498385",
+    "production/evidence/mac-visual-r07/measurements.json": "2fe8d3195eb59d3254772ae68ca163d6ff1f2a43733eaffd6805e6a4a466f75b"
+  }
+}

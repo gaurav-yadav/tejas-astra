@@ -1,0 +1,638 @@
+{
+ "source": "057732b1332ee449ed876c43fe467bc78dfdb736cdad28e8b19fb437e49bf278",
+ "script": "614759f296de6370990e2322af0cb73e4050d115dcedc3d9c46364073775d4e5",
+ "baseline": "53283f9719a670b2ba03b9c8f64fce4e5d6fafc8dc657f95306e4d78ee9c0418",
+ "shared_actions": {
+  "AN_TJ_Doors_FrontDoor_L": [
+   "CTRL_TJ_FrontDoor_L",
+   "CTRL_TJ_FrontReturn_L"
+  ],
+  "AN_TJ_Doors_FrontDoor_R": [
+   "CTRL_TJ_FrontDoor_R",
+   "CTRL_TJ_FrontReturn_R"
+  ]
+ },
+ "poses": "1c03cb9cf800ae0fafcf67ee957e4c6461ed43b382a136c565054f243a8b11d2",
+ "samples": {
+  "portSaved": {
+   "base": 73,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "portMix": {
+   "base": 73,
+   "angles": [
+    -10.0,
+    -6.0,
+    -10.0,
+    -6.0,
+    10.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 5.960464477539063e-08
+  },
+  "rightSaved": {
+   "base": 73,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "rightMix": {
+   "base": 73,
+   "angles": [
+    6.0,
+    8.0,
+    6.0,
+    8.0,
+    -10.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 5.960464477539063e-08
+  },
+  "wheelSaved": {
+   "base": 157,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "wheelMix": {
+   "base": 157,
+   "angles": [
+    6.0,
+    8.0,
+    6.0,
+    8.0,
+    -10.0,
+    24.0,
+    24.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 5.960464477539063e-08
+  },
+  "turnSaved": {
+   "base": 181,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "turnMix": {
+   "base": 181,
+   "angles": [
+    -10.0,
+    -6.0,
+    -10.0,
+    -6.0,
+    10.0,
+    24.0,
+    24.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 5.960464477539063e-08
+  },
+  "riseSaved": {
+   "base": 205,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "riseMix": {
+   "base": 205,
+   "angles": [
+    -10.0,
+    -6.0,
+    -10.0,
+    -6.0,
+    10.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 2.9802322387695312e-08
+  },
+  "tuckSaved": {
+   "base": 289,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "tuckMix": {
+   "base": 289,
+   "angles": [
+    6.0,
+    8.0,
+    6.0,
+    8.0,
+    -10.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "keelSaved": {
+   "base": 306,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "keelMix": {
+   "base": 306,
+   "angles": [
+    -10.0,
+    -6.0,
+    -10.0,
+    -6.0,
+    10.0,
+    24.0,
+    24.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "unfoldSaved": {
+   "base": 517,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "unfoldMix": {
+   "base": 517,
+   "angles": [
+    -10.0,
+    -6.0,
+    -10.0,
+    -6.0,
+    10.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "lampSaved": {
+   "base": 565,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "lampMix": {
+   "base": 565,
+   "angles": [
+    6.0,
+    8.0,
+    6.0,
+    8.0,
+    -10.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "crossSaved": {
+   "base": 589,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    24.0,
+    24.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "crossMix": {
+   "base": 589,
+   "angles": [
+    -10.0,
+    -6.0,
+    -10.0,
+    -6.0,
+    10.0,
+    24.0,
+    24.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 2.9802322387695312e-08
+  },
+  "landingSaved": {
+   "base": 601,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "landingMix": {
+   "base": 601,
+   "angles": [
+    6.0,
+    8.0,
+    6.0,
+    8.0,
+    -10.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 5.960464477539063e-08
+  },
+  "planSaved": {
+   "base": 601,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "planMix": {
+   "base": 601,
+   "angles": [
+    -10.0,
+    -6.0,
+    -10.0,
+    -6.0,
+    10.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 5.960464477539063e-08
+  },
+  "rearSaved": {
+   "base": 625,
+   "angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 0.0
+  },
+  "rearMix": {
+   "base": 625,
+   "angles": [
+    6.0,
+    8.0,
+    6.0,
+    8.0,
+    -10.0,
+    50.0,
+    50.0
+   ],
+   "broad": 8324,
+   "overlap_tests": 0,
+   "difference": 5.960464477539063e-08
+  }
+ },
+ "groups": {
+  "brakes": [
+   "SM_TJ_AirBrakeDiagonal_L",
+   "SM_TJ_AirBrakeDiagonal_R",
+   "SM_TJ_AirBrakeReturn_L",
+   "SM_TJ_AirBrakeReturn_R",
+   "SM_TJ_AirBrake_L",
+   "SM_TJ_AirBrake_R"
+  ],
+  "edges": [
+   "SM_TJ_FinBoundary_L",
+   "SM_TJ_FinBoundary_R",
+   "SM_TJ_FinFootBreak_L",
+   "SM_TJ_FinFootBreak_R",
+   "SM_TJ_FinRear",
+   "SM_TJ_FinTopBreak_L",
+   "SM_TJ_FinTopBreak_R",
+   "SM_TJ_InnerEdge_L",
+   "SM_TJ_InnerEdge_R",
+   "SM_TJ_OuterEdge_L",
+   "SM_TJ_OuterEdge_R"
+  ],
+  "moving glass": [
+   "SM_TJ_AftFrame",
+   "SM_TJ_AftFrameSeal",
+   "SM_TJ_Canopy",
+   "SM_TJ_CanopyArch",
+   "SM_TJ_CanopyArchLiner",
+   "SM_TJ_CanopyFlange_L",
+   "SM_TJ_CanopyFlange_R",
+   "SM_TJ_CanopyInnerBead",
+   "SM_TJ_CanopyLiner_L",
+   "SM_TJ_CanopyLiner_R",
+   "SM_TJ_CanopyRail_L",
+   "SM_TJ_CanopyRail_R",
+   "SM_TJ_CapEdgeDetails_L",
+   "SM_TJ_CapRim_L",
+   "SM_TJ_CapRim_R",
+   "SM_TJ_In_ArchFixings",
+   "SM_TJ_In_VisorMount_C",
+   "SM_TJ_In_VisorMount_L",
+   "SM_TJ_In_VisorMount_R",
+   "SM_TJ_In_Visor_C",
+   "SM_TJ_In_Visor_L",
+   "SM_TJ_In_Visor_R"
+  ],
+  "gear": [
+   "SM_TJ_Axle_L",
+   "SM_TJ_Axle_R",
+   "SM_TJ_BrightCore_L",
+   "SM_TJ_BrightCore_R",
+   "SM_TJ_Cuff_L",
+   "SM_TJ_Cuff_R",
+   "SM_TJ_ForkEdge_L",
+   "SM_TJ_ForkEdge_R",
+   "SM_TJ_ForkStay_L",
+   "SM_TJ_ForkStay_R",
+   "SM_TJ_Fork_L",
+   "SM_TJ_Fork_R",
+   "SM_TJ_Frame_L",
+   "SM_TJ_Frame_R",
+   "SM_TJ_FrontAxle",
+   "SM_TJ_FrontBoss_L",
+   "SM_TJ_FrontBoss_R",
+   "SM_TJ_FrontBrace",
+   "SM_TJ_FrontCentreCap_L",
+   "SM_TJ_FrontCentreCap_R",
+   "SM_TJ_FrontCowl",
+   "SM_TJ_FrontDoorEdge_L",
+   "SM_TJ_FrontDoorEdge_R",
+   "SM_TJ_FrontDoorInset_L",
+   "SM_TJ_FrontDoorInset_R",
+   "SM_TJ_FrontDoor_L",
+   "SM_TJ_FrontDoor_R",
+   "SM_TJ_FrontInset_L",
+   "SM_TJ_FrontInset_R",
+   "SM_TJ_FrontLeafEdge_L",
+   "SM_TJ_FrontLeafEdge_R",
+   "SM_TJ_FrontLeafInset_L",
+   "SM_TJ_FrontLeafInset_R",
+   "SM_TJ_FrontLeaf_L",
+   "SM_TJ_FrontLeaf_R",
+   "SM_TJ_FrontLeg",
+   "SM_TJ_FrontPost",
+   "SM_TJ_FrontReturn_L",
+   "SM_TJ_FrontReturn_R",
+   "SM_TJ_FrontRim_L",
+   "SM_TJ_FrontRim_R",
+   "SM_TJ_FrontStep_L",
+   "SM_TJ_FrontStep_R",
+   "SM_TJ_Front_LCentre",
+   "SM_TJ_Front_LHub",
+   "SM_TJ_Front_LTyre",
+   "SM_TJ_Front_RCentre",
+   "SM_TJ_Front_RHub",
+   "SM_TJ_Front_RTyre",
+   "SM_TJ_HubInset0_0_L",
+   "SM_TJ_HubInset0_0_R",
+   "SM_TJ_HubInset0_1_L",
+   "SM_TJ_HubInset0_1_R",
+   "SM_TJ_HubInset0_2_L",
+   "SM_TJ_HubInset0_2_R",
+   "SM_TJ_HubInset0_3_L",
+   "SM_TJ_HubInset0_3_R",
+   "SM_TJ_HubInset0_4_L",
+   "SM_TJ_HubInset0_4_R",
+   "SM_TJ_HubInset0_5_L",
+   "SM_TJ_HubInset0_5_R",
+   "SM_TJ_HubInset0_6_L",
+   "SM_TJ_HubInset0_6_R",
+   "SM_TJ_HubInset0_7_L",
+   "SM_TJ_HubInset0_7_R",
+   "SM_TJ_HubInset1_0_L",
+   "SM_TJ_HubInset1_0_R",
+   "SM_TJ_HubInset1_1_L",
+   "SM_TJ_HubInset1_1_R",
+   "SM_TJ_HubInset1_2_L",
+   "SM_TJ_HubInset1_2_R",
+   "SM_TJ_HubInset1_3_L",
+   "SM_TJ_HubInset1_3_R",
+   "SM_TJ_HubInset1_4_L",
+   "SM_TJ_HubInset1_4_R",
+   "SM_TJ_HubInset1_5_L",
+   "SM_TJ_HubInset1_5_R",
+   "SM_TJ_HubInset1_6_L",
+   "SM_TJ_HubInset1_6_R",
+   "SM_TJ_HubInset1_7_L",
+   "SM_TJ_HubInset1_7_R",
+   "SM_TJ_Leg_L",
+   "SM_TJ_Leg_R",
+   "SM_TJ_LightFace_L",
+   "SM_TJ_LightFace_R",
+   "SM_TJ_LightFrame_L",
+   "SM_TJ_LightFrame_R",
+   "SM_TJ_LightGlass_L",
+   "SM_TJ_LightGlass_R",
+   "SM_TJ_LightMask_L",
+   "SM_TJ_LightMask_R",
+   "SM_TJ_MainBand0_L",
+   "SM_TJ_MainBand0_R",
+   "SM_TJ_MainBand1_L",
+   "SM_TJ_MainBand1_R",
+   "SM_TJ_MainBand2_L",
+   "SM_TJ_MainBand2_R",
+   "SM_TJ_MainBoss_L",
+   "SM_TJ_MainBoss_R",
+   "SM_TJ_MainCentreCap_L",
+   "SM_TJ_MainCentreCap_R",
+   "SM_TJ_MainCoverReturn0_L",
+   "SM_TJ_MainCoverReturn0_R",
+   "SM_TJ_MainCoverReturn2_L",
+   "SM_TJ_MainCoverReturn2_R",
+   "SM_TJ_MainCowl_L",
+   "SM_TJ_MainCowl_R",
+   "SM_TJ_MainCuffCatch0_L",
+   "SM_TJ_MainCuffCatch0_R",
+   "SM_TJ_MainCuffCatch1_L",
+   "SM_TJ_MainCuffCatch1_R",
+   "SM_TJ_MainCuffCatch2_L",
+   "SM_TJ_MainCuffCatch2_R",
+   "SM_TJ_MainDoorEdge_L",
+   "SM_TJ_MainDoorEdge_R",
+   "SM_TJ_MainDoorInset_L",
+   "SM_TJ_MainDoorInset_R",
+   "SM_TJ_MainDoor_L",
+   "SM_TJ_MainDoor_R",
+   "SM_TJ_MainHubButton_L",
+   "SM_TJ_MainHubButton_R",
+   "SM_TJ_MainHubInner_L",
+   "SM_TJ_MainHubInner_R",
+   "SM_TJ_MainHubLip_L",
+   "SM_TJ_MainHubLip_R",
+   "SM_TJ_MainHubShoulder_L",
+   "SM_TJ_MainHubShoulder_R",
+   "SM_TJ_MainInnerCap_L",
+   "SM_TJ_MainInnerCap_R",
+   "SM_TJ_MainInset_L",
+   "SM_TJ_MainInset_R",
+   "SM_TJ_MainLeafEdge_L",
+   "SM_TJ_MainLeafEdge_R",
+   "SM_TJ_MainLeafInset_L",
+   "SM_TJ_MainLeafInset_R",
+   "SM_TJ_MainLeaf_L",
+   "SM_TJ_MainLeaf_R",
+   "SM_TJ_MainLinkUpper_L",
+   "SM_TJ_MainLinkUpper_R",
+   "SM_TJ_MainLink_L",
+   "SM_TJ_MainLink_R",
+   "SM_TJ_MainOuterBoss_L",
+   "SM_TJ_MainOuterBoss_R",
+   "SM_TJ_MainOuterRecess_L",
+   "SM_TJ_MainOuterRecess_R",
+   "SM_TJ_MainPad_L",
+   "SM_TJ_MainPad_R",
+   "SM_TJ_MainReturn_L",
+   "SM_TJ_MainReturn_R",
+   "SM_TJ_MainRim_L",
+   "SM_TJ_MainRim_R",
+   "SM_TJ_Main_LCentre",
+   "SM_TJ_Main_LHub",
+   "SM_TJ_Main_LTyre",
+   "SM_TJ_Main_RCentre",
+   "SM_TJ_Main_RHub",
+   "SM_TJ_Main_RTyre",
+   "SM_TJ_NoseBand0",
+   "SM_TJ_NoseBand1",
+   "SM_TJ_NoseBand2",
+   "SM_TJ_NoseBand3",
+   "SM_TJ_NoseBand4",
+   "SM_TJ_Strut_L",
+   "SM_TJ_Strut_R",
+   "SM_TJ_UpperFork_L",
+   "SM_TJ_UpperFork_R",
+   "SM_TJ_V02_MainOuterLip_L",
+   "SM_TJ_V02_MainOuterLip_R",
+   "SM_TJ_V05_DoorFairing_L",
+   "SM_TJ_V05_DoorFairing_R"
+  ],
+  "tanks": [
+   "SM_TJ_TankBlend_L",
+   "SM_TJ_TankBlend_R",
+   "SM_TJ_TankGraphic_L",
+   "SM_TJ_TankGraphic_R",
+   "SM_TJ_TankShell_L",
+   "SM_TJ_TankShell_R"
+  ]
+ },
+ "intersections": {},
+ "max_difference": 5.960464477539063e-08,
+ "scope": "Sampled world mesh intersections between moving gear, aft edges, canopy, brakes and the optional pair. Each combined group is matched to the corresponding keyed body-relative transform. The paired test contains the entire clean set. No test within each family here, no claim of continuous clearance or valid real control combinations."
+}

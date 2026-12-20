@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>31 · Vacant seat · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--celadon:#abefde;--amber:#fed58f}
+main{max-width:1690px}
+h1{margin:16px 0 6px;font-size:clamp(1.7rem,3vw,2.7rem)}
+header{padding-bottom:10px}
+#sets{margin:14px 0 9px}
+#sets button{border-radius:40px;padding-inline:1.15em}
+#angles{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#angles button{font-size:.92rem;min-height:35px}
+#caption{margin:13px 0 4px;display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#caption h2{font-size:1.35rem}
+#desc{max-width:112ch}
+#tools{border-top:1px solid var(--rule);margin-top:12px;padding:11px 0 5px}
+#tools button,#tools select{min-height:35px;font-size:.91rem}
+#view{display:grid;gap:13px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#view.single{max-width:min(100%,960px);margin:auto}
+.media{background:#020609;border:1px solid #243543}
+.media>a{display:block;width:100%;height:100%;position:absolute;inset:0}
+.media img{object-fit:fill}
+.media a:focus-visible{outline-offset:-4px}
+.divider{position:absolute;top:0;bottom:0;width:2px;background:var(--mint);box-shadow:0 0 3px #0c131b;pointer-events:none}
+.media .edge{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:21px;height:21px;font-size:12px;font-weight:750;line-height:17px;text-align:center;color:#07171b;background:var(--celadon);border:2px solid #0b2526;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 5px #0007}
+.pin.warm{background:var(--amber)}
+.missing{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:5px;padding:12px;background:#101a23;text-align:center;font-size:.9rem}
+#legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0}
+#legend b{margin-right:.42rem}
+#range{display:flex;align-items:center;gap:12px;width:min(100%,800px);margin:12px auto}
+#range input{flex:1;min-width:45px}
+#leg{max-width:120ch}
+#foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#foot .mini{margin-left:auto}
+@media(max-width:1090px){#view[data-n="3"]{grid-template-columns:1fr 1fr}#view[data-n="3"] figure:first-child{grid-column:1/-1;width:65%;margin:auto}}
+@media(max-width:720px){#view,#view[data-n="3"]{grid-template-columns:1fr;gap:7px}#view[data-n="3"] figure:first-child{width:100%}#sets{gap:6px}#sets button,#angles button,#tools button{font-size:.835rem;padding:.46em .66em;min-height:34px}#tools{gap:8px}#caption{gap:4px}#foot .mini{margin-left:0}.pin{width:17px;height:17px;font-size:10px;line-height:13px}}
+
+#view.square.single{max-width:min(100%,760px)}
+#view.square[data-n="2"]{max-width:1370px;margin:auto}
+#angles{margin:8px 0 12px}#foot{margin-top:18px}
+img{display:block}
+span.key{color:var(--mint);font-weight:bold}
+#view.detail{margin:auto;max-width:min(100%,calc(var(--n)*clamp(285px, 34vh, 465px)))}
+#view.oblique{margin:auto;max-width:min(100%,calc(var(--n)*clamp(365px, 56vh, 610px)))}
+#view.detail.single{max-width:min(100%,480px)}#view.oblique.single{max-width:min(100%,820px)}
+@media(max-width:780px){#view.detail,#view.oblique{max-width:100%}}
+</style></head><body>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL &nbsp; 31</b>
+<nav><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r31/Tejas-Mk1-visual-r31.blend">Blender file</a><a href="review.md">Review notes</a><a href="../mac-visual-r29/review.html#forward/29">29 · Forward view</a><a href="../mac-visual-r30/review.html#detail-0337/wipe">30 · Nose doors</a></nav></header>
+<h1>Seat markings and cloth</h1>
+<p>Start with the small red panel beside the head cushion. Compare the seat through closed glass, then look down between the straps. The two aircraft are rendered in matching poses.</p>
+<nav id="sets" aria-label="Camera family"></nav><nav id="angles" aria-label="Camera match"></nav>
+<div class="bar" id="tools"><nav id="modes" aria-label="Comparison type"></nav>
+<nav aria-label="View controls">
+<button id="crop" hidden>Full frame</button><button id="marks">Landmarks</button><button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
+</nav></div><div id="caption"><h2 id="heading"></h2><output id="count"></output></div>
+<section id="view" aria-live="polite" aria-label="Vacant seat comparison"></section>
+<label id="range" hidden>30<input type="range" min="0" max="100" value="50" aria-label="View divider">31</label>
+<div id="legend" hidden></div><p class="hint" id="explain"></p><p class="mini" id="extra"></p>
+<footer class="under" id="foot"><a id="credit" hidden target="_blank" rel="noopener noreferrer">Public source ↗</a><a href="captures.json">Camera records</a><a href="seat-check.json">Seat checks</a><a href="canopy-check.json">Canopy</a><a href="display-check.json">Displays</a><a href="../../flight/cockpit/RESEARCH.md">Cockpit research</a><span class="mini">Select an image to open the full frame. Arrow keys move between views.</span></footer>
+</main><script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const groups={
+ "From the photographs": [
+  "cheekL",
+  "cheekR",
+  "sideL",
+  "down"
+ ],
+ "Open and closed": [
+  "sideR",
+  "windowL",
+  "windowR",
+  "rakeL",
+  "rakeR",
+  "rearEyeL",
+  "rearEyeR"
+ ],
+ "Seat and harness": [
+  "over",
+  "seatpan",
+  "seatSun",
+  "buckle",
+  "pad",
+  "bankL",
+  "bankR"
+ ],
+ "In the aircraft": [
+  "openLeft",
+  "openRight",
+  "glance",
+  "shadeSeat"
+ ]
+}
+const order=Object.values(groups).flat()
+const data={
+ "cheekL": [
+  "Left plate",
+  "Port side · LA-5014 at 05:43.40",
+  "The red patch and dark diagonals sit beside a narrow inset. The model has one legible motif. The photo also shows part of a second patch farther aft. The model bracket covers more of the lower letters and the stack leans less.",
+  "https://www.youtube.com/watch?v=DehzNw_W7CA&t=343s"
+ ],
+ "cheekR": [
+  "Right plate",
+  "Starboard detail · IAF at 00:32.8",
+  "The soft image supports a light inset and a striped patch on this side. The order of the letters, band direction and exact shade here remain provisional. Compare the two rendered sides for readable, upright lettering.",
+  "https://www.youtube.com/watch?v=J8nTa081Ot8&t=32s"
+ ],
+ "sideL": [
+  "Installation",
+  "Open cockpit · LA-5014 at 05:40",
+  "This wider look from the same sequence shows where the red accent lands between the head pad and pale rear housing. The yellow stand and occupant partly block the photograph. The 3D housing and tall rear plates still differ.",
+  "https://www.youtube.com/watch?v=DehzNw_W7CA&t=340s"
+ ],
+ "down": [
+  "Seat cloth",
+  "Looking down · DDR photograph shared in 2019",
+  "Compare the dark, finely textured cloth. The light, viewing angle and belt arrangements differ. Both models omit the centre loop and central buckle seen in this example. The exact service fit is unclear.",
+  "https://x.com/delhidefence/status/1088737396886302725"
+ ],
+ "sideR": [
+  "Right side",
+  "Open canopy · opposite side",
+  "Through the raised glazing the print sits under a softer reflection. The bar across the plate is existing geometry. Its position limits the visible area."
+ ],
+ "windowL": [
+  "Glass left",
+  "Closed canopy · port",
+  "The reflection almost washes out the markings in this light. Follow the faint red accent behind the glare. Bright exterior reflections are still a limitation."
+ ],
+ "windowR": [
+  "Glass right",
+  "Closed canopy · starboard",
+  "Compare this with the unobstructed right crop. Check the patch at its ordinary size, without raising the brightness to defeat reflections."
+ ],
+ "rakeL": [
+  "Left grazing",
+  "Port cheek · grazing light",
+  "The old raised diagonals threw small shadows. The replacement is printed onto the existing face. The surrounding bolts and edges remain."
+ ],
+ "rakeR": [
+  "Right grazing",
+  "Starboard cheek · grazing light",
+  "The opposing light helps check for floating edges. Follow the lower corner where the support overlaps the label."
+ ],
+ "rearEyeL": [
+  "Rear left",
+  "Left shoulder · provisional seated eye",
+  "The near cushion and seat frame block much of this rearward view. This is a visibility check from one position. The camera can rotate farther than an occupied view might allow."
+ ],
+ "rearEyeR": [
+  "Rear right",
+  "Right shoulder · provisional seated eye",
+  "The opposite shoulder retains the existing obstructions. Compare near padding and far glass. The study leaves head motion and field of view unresolved."
+ ],
+ "over": [
+  "Overhead",
+  "Seat pan and shoulder straps",
+  "Restraint shapes are unchanged. The warmer, darker field below the loose straps and the cooler cloth behind the upper straps carry the finish change."
+ ],
+ "seatpan": [
+  "Pan",
+  "Centre cushion · diffuse light",
+  "Use the wipe across the open area between the webbing ends. The revised olive-grey colour and fabric frequency are visual estimates."
+ ],
+ "seatSun": [
+  "Sunlight",
+  "Centre cushion · low light angle",
+  "The same camera in side light tests surface relief. The edges and strap hardware carry over from 30."
+ ],
+ "buckle": [
+  "Webbing",
+  "Backrest and shoulder webbing",
+  "Inspect the contrast between the cloth and the straps. The straps, hardware and creases keep their earlier geometry."
+ ],
+ "pad": [
+  "Head pad",
+  "Headrest · view from above",
+  "The existing head cushion is a useful control. The finish edits are restricted to the two cheek panels, backrest and pan."
+ ],
+ "bankL": [
+  "Left strap",
+  "Left webbing and backrest",
+  "A close view along the webbing. Follow the cloth around its inside edge, where stronger grain can become distracting."
+ ],
+ "bankR": [
+  "Right strap",
+  "Right webbing and backrest",
+  "Compare the shadow on the opposite side. The two strap paths remain intentionally asymmetric."
+ ],
+ "openLeft": [
+  "From left",
+  "Over the open left rim",
+  "The cockpit stays empty. Judge the change in the context of the raised glass, pale rear housing and instrument surrounds."
+ ],
+ "openRight": [
+  "From right",
+  "Over the open right rim",
+  "This steeper light also passes through the raised canopy. The hue here depends on tint and reflection."
+ ],
+ "glance": [
+  "Lower panel",
+  "From the seat · lower panel",
+  "The original eye point and display artwork are retained. The pan is visible along the lower edge because there is no pilot. Values on the screens are synthetic."
+ ],
+ "shadeSeat": [
+  "Dim view",
+  "Downward glance · shaded",
+  "Check the distinction between the seat covering, webbing and fittings when the direct light falls away. The exact cloth colour remains provisional."
+ ]
+}
+const labels={three:'All three',pair:'Photo + 31',ref:'Photo',change:'30 + 31',wipe:'Wipe','30':'30 only','31':'31 only'}
+let key='cheekL',mode='change',pins=false,wide=false
+function elem(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+function button(id,title,active,action){
+ const btn=elem('button','',title);btn.setAttribute('aria-pressed',String(active));btn.onclick=action;$(id).append(btn)
+}
+function show(k,style,marks,write=true,full=false){
+ key=order.includes(k)&&pictures[k]?k:'cheekL'
+ const p=pictures[key],set=Object.keys(groups).find(id=>groups[id].includes(key))
+ const allowed=p.ref?['three','pair','ref','change','wipe','30','31']:['change','wipe','30','31']
+ mode=allowed.includes(style)?style:allowed[0];pins=!!(marks&&p.ref&&mode!=='wipe');wide=!!(full&&p.ref)
+ const listing=mode==='three'?['ref','30','31']:mode==='pair'?['ref','31']:mode==='change'?['30','31']:[mode]
+ for(const id of ['sets','angles','modes','view','legend'])$(id).replaceChildren()
+ for(const group in groups)button('sets',group,set===group,()=>show(groups[group][0]))
+ for(const lens of groups[set])button('angles',data[lens][0],key===lens,()=>show(lens,mode,pins,true,wide))
+ for(const kind of allowed)button('modes',labels[kind],mode===kind,()=>show(key,kind,pins,true,wide))
+ $('crop').hidden=!p.ref;$('crop').setAttribute('aria-pressed',String(wide));$('crop').textContent=wide?'Close crop':'Full frame'
+ $('marks').hidden=!p.ref||mode==='wipe';$('marks').setAttribute('aria-pressed',String(pins))
+ $('heading').textContent=data[key][1]
+ $('count').textContent='VIEW '+String(order.indexOf(key)+1).padStart(2,'0')+' / '+order.length+'   ·   FRAME '+p.frame
+ const credit=$('credit');credit.hidden=!data[key][3];if(data[key][3])credit.href=data[key][3]
+ const view=$('view');view.style.setProperty('--n',listing.length);view.dataset.n=listing.length
+ view.classList.toggle('single',listing.length===1);view.classList.toggle('detail',false);view.classList.toggle('oblique',!wide&&['cheekL','cheekR','sideL','down'].includes(key))
+ for(const kind of listing){
+   const ref=kind==='ref',wipe=kind==='wipe',plate=elem('figure'),cap=elem('figcaption'),media=elem('div','media')
+   const title=ref?(wide?'Reference frame':'Reference crop'):wipe?'30 · Previous   /   31 · Revised':kind==='30'?'30 · Previous':'31 · Revised'
+   const dimensions=ref?(wide?p.native:p.crop.slice(2)):(p.ref&&!wide?p.zone.slice(2):p.size)
+   cap.append(elem('b','',title),elem('small','',dimensions.join(' × ')))
+   plate.append(cap,media);view.append(plate);media.style.aspectRatio=dimensions.join(' / ')
+   function picture(code,container){
+     const im=new Image(),link=elem('a');im.alt=title+' · '+data[key][1]
+     link.href=p[code];link.rel='noopener';link.target='_blank'
+     if(p.ref&&!wide){
+       const [W,H]=code==='ref'?p.native:p.size,[x,y,w,h]=code==='ref'?p.crop:p.zone
+       im.style.width=(100*W/w)+'%';im.style.height=(100*H/h)+'%'
+       im.style.left=(-100*x/w)+'%';im.style.top=(-100*y/h)+'%'
+     }
+     im.onerror=()=>{
+       const msg=elem('div','missing',ref?'Original image is local to the research machine.':'Render unavailable.')
+       if(ref){const a=elem('a','','Open the public source');a.href=data[key][3];a.target='_blank';a.rel='noopener';msg.append(a)}
+       media.replaceChildren(msg)
+     }
+     im.src=p[code]
+     if(container===media){link.append(im);container.append(link)}else container.append(im)
+   }
+   picture(wipe?'31':kind,media)
+   if(wipe){const layer=elem('div','edge');picture('30',layer);media.append(layer,elem('div','divider'))}
+   if(pins){
+     const marks=ref?p.reference:p.location,part=ref?p.crop:p.zone
+     for(const [i,pt]of marks.entries()){
+       const pin=elem('span','pin'+(ref?' warm':''),String(i+1))
+       pin.style.left=100*(pt[0]+(wide?part[0]:0))/dimensions[0]+'%';pin.style.top=100*(pt[1]+(wide?part[1]:0))/dimensions[1]+'%'
+       pin.setAttribute('aria-label',p.names[i]);media.append(pin)
+     }
+   }
+ }
+ $('range').hidden=mode!=='wipe';move()
+ $('legend').hidden=!pins
+ if(pins)for(const [i,t]of p.names.entries()){
+   const name=elem('span','mini');name.append(elem('b','tag',String(i+1)),document.createTextNode(t));$('legend').append(name)
+ }
+ $('explain').textContent=data[key][2]
+ $('extra').textContent=p.ref?'Pins mark corresponding regions, including missing parts in 30. The photo and render picks are independent. Close comparisons are enlarged. Camera, lighting and configuration differ. Full frame restores the original views.':'Both versions use the same pose and light. Only the seat markings and two cloth finishes change. The source photos are local to the research machine.'
+ if(write)history.replaceState(null,'','#'+key+'/'+mode+(pins?'/marks':'')+(wide?'/full':''))
+}
+function move(){
+ const n=$('range').querySelector('input').value
+ if(mode==='wipe'){
+   document.querySelector('.edge').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+   document.querySelector('.divider').style.left=n+'%'
+ }
+}
+function step(i){
+ const n=order[(order.length+order.indexOf(key)+i)%order.length]
+ show(n,!!pictures[key].ref===!!pictures[n].ref?mode:'',pins,true,wide)
+}
+function read(){
+ const [k,m,...d]=location.hash.slice(1).split('/')
+ show(k,m,d.includes('marks'),false,d.includes('full'))
+}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('marks').onclick=()=>show(key,mode,!pins,true,wide)
+$('crop').onclick=()=>show(key,mode,pins,true,!wide)
+$('range').querySelector('input').oninput=move
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+})
+read()
+</script></body></html>

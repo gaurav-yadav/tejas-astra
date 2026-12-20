@@ -1,0 +1,789 @@
+{
+  "revision": "mac-visual-r01",
+  "file": "Tejas-Mk1-visual-r01.blend",
+  "sha256": "e78f8b85e4040ab3f4dd2ea30df7de7048e7d4840fa082ac9c156d48e22a197a",
+  "direct_parent": "production/evidence/mac-cockpit-r04/Tejas-Mk1-cockpit-r04.blend",
+  "direct_parent_sha256": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Finish samples only. Provisional artist values. Static test images. No operational claims.",
+  "changes": {
+    "cockpit": {
+      "M_TJ_V01_KeyBorders": {
+        "data": "TJ • Bezel borders",
+        "channel": "R",
+        "dark": [
+          0.11500000208616257,
+          0.13199999928474426,
+          0.14300000667572021,
+          1.0
+        ],
+        "pale": [
+          0.63,
+          0.668,
+          0.672
+        ],
+        "space": "Generated YZ",
+        "size": 1024
+      },
+      "M_TJ_V01_KeyRings": {
+        "data": "TJ • Bezel borders",
+        "channel": "G",
+        "dark": [
+          0.22696587443351746,
+          0.26635560393333435,
+          0.28744083642959595,
+          1.0
+        ],
+        "pale": [
+          0.72,
+          0.735,
+          0.702
+        ],
+        "space": "Generated YZ",
+        "size": 1024
+      },
+      "M_TJ_V01_DisplayPaint": {
+        "label": "Painted graphite",
+        "swatch_srgb": "33383A",
+        "roughness": [
+          0.299,
+          0.516
+        ],
+        "specular": 0.456,
+        "metallic": 0.0,
+        "noise_scale": 692,
+        "bump_strength": 0.247,
+        "pigment_range": 0.119,
+        "coat": 0.072
+      },
+      "M_TJ_Study_Bakelite": {
+        "label": "Rubber handhold",
+        "swatch_srgb": "333536",
+        "roughness": [
+          0.502,
+          0.827
+        ],
+        "specular": 0.345,
+        "metallic": 0.0,
+        "noise_scale": 560,
+        "bump_strength": 0.435,
+        "pigment_range": 0.13,
+        "coat": 0.0
+      },
+      "M_TJ_Study_DarkRubber": {
+        "label": "Rubber thumb pad and collar",
+        "swatch_srgb": "252729",
+        "roughness": [
+          0.479,
+          0.76
+        ],
+        "specular": 0.373,
+        "metallic": 0.0,
+        "noise_scale": 644,
+        "bump_strength": 0.273,
+        "pigment_range": 0.102,
+        "coat": 0.0
+      },
+      "M_TJ_Study_GraphiteCap": {
+        "label": "Hard satin cap",
+        "swatch_srgb": "373C3E",
+        "roughness": [
+          0.218,
+          0.314
+        ],
+        "specular": 0.54,
+        "metallic": 0.08,
+        "noise_scale": 667,
+        "bump_strength": 0.067,
+        "pigment_range": 0.032,
+        "coat": 0.158
+      },
+      "M_TJ_Seal": {
+        "label": "Rubber seal",
+        "swatch_srgb": "222426",
+        "roughness": [
+          0.522,
+          0.766
+        ],
+        "specular": 0.321,
+        "metallic": 0.0,
+        "noise_scale": 435,
+        "bump_strength": 0.185,
+        "pigment_range": 0.068,
+        "coat": 0.0
+      },
+      "M_TJ_V01_SillRubber": {
+        "label": "Rubber sill return",
+        "swatch_srgb": "191D20",
+        "roughness": [
+          0.602,
+          0.838
+        ],
+        "specular": 0.32,
+        "metallic": 0.0,
+        "noise_scale": 396,
+        "bump_strength": 0.153,
+        "pigment_range": 0.053,
+        "coat": 0.0
+      }
+    },
+    "gear": {
+      "M_TJ_Tyre": {
+        "Color/Color": [
+          0.024,
+          0.025,
+          0.025,
+          1.0
+        ],
+        "Principled BSDF/Specular IOR Level": 0.36,
+        "Mix (Legacy)/Factor": 0.16,
+        "Noise Texture/Detail": 1.5,
+        "Map Range/To Min": 0.56,
+        "Map Range/To Max": 0.7,
+        "Bump/Strength": 0.1,
+        "Bump/Distance": 0.00025
+      },
+      "M_TJ_ContactBand": {
+        "Color/Color": [
+          0.03,
+          0.031,
+          0.03,
+          1.0
+        ],
+        "Principled BSDF/Specular IOR Level": 0.34,
+        "Mix (Legacy)/Factor": 0.15,
+        "Noise Texture/Detail": 1.5,
+        "Map Range/To Min": 0.66,
+        "Map Range/To Max": 0.79,
+        "Bump/Strength": 0.12,
+        "Bump/Distance": 0.00025
+      },
+      "M_TJ_WheelFace": {
+        "Color/Color": [
+          0.275,
+          0.285,
+          0.29,
+          1.0
+        ],
+        "Principled BSDF/Metallic": 0.0,
+        "Principled BSDF/Specular IOR Level": 0.46,
+        "Mix (Legacy)/Factor": 0.08,
+        "Noise Texture/Detail": 1.5,
+        "Map Range/To Min": 0.33,
+        "Map Range/To Max": 0.45,
+        "Bump/Strength": 0.06,
+        "Bump/Distance": 0.00025
+      },
+      "M_TJ_Hub": {
+        "Color/Color": [
+          0.34,
+          0.35,
+          0.35,
+          1.0
+        ],
+        "Principled BSDF/Metallic": 0.0,
+        "Principled BSDF/Specular IOR Level": 0.46,
+        "Mix (Legacy)/Factor": 0.07,
+        "Noise Texture/Detail": 1.5,
+        "Map Range/To Min": 0.31,
+        "Map Range/To Max": 0.43,
+        "Bump/Strength": 0.06,
+        "Bump/Distance": 0.00025
+      },
+      "M_TJ_HubReturn": {
+        "Principled BSDF/Base Color": [
+          0.15,
+          0.16,
+          0.165,
+          1.0
+        ],
+        "Principled BSDF/Metallic": 0.0,
+        "Principled BSDF/Roughness": 0.4
+      },
+      "M_TJ_HubShade": {
+        "Principled BSDF/Base Color": [
+          0.072,
+          0.079,
+          0.082,
+          1.0
+        ],
+        "Principled BSDF/Metallic": 0.0,
+        "Principled BSDF/Roughness": 0.51
+      },
+      "M_TJ_V01_PolishedBands": {
+        "Color/Color": [
+          0.418,
+          0.447,
+          0.462,
+          1.0
+        ],
+        "Principled BSDF/Metallic": 0.94,
+        "Principled BSDF/Specular IOR Level": 0.46,
+        "Mix (Legacy)/Factor": 0.064,
+        "Noise Texture/Detail": 1.5,
+        "Map Range/To Min": 0.2,
+        "Map Range/To Max": 0.274,
+        "Bump/Strength": 0.027,
+        "Bump/Distance": 0.00025
+      },
+      "M_TJ_V01_CuffEnamel": {
+        "Color/Color": [
+          0.198,
+          0.23,
+          0.236,
+          1.0
+        ],
+        "Principled BSDF/Metallic": 0.0,
+        "Principled BSDF/Specular IOR Level": 0.44,
+        "Mix (Legacy)/Factor": 0.115,
+        "Noise Texture/Detail": 1.5,
+        "Map Range/To Min": 0.325,
+        "Map Range/To Max": 0.491,
+        "Bump/Strength": 0.081,
+        "Bump/Distance": 0.00025,
+        "low_sleeve": {
+          "artist_fraction": 0.292,
+          "roughness": 0.16,
+          "metallic": 0.91,
+          "colour": [
+            0.7059999704360962,
+            0.7279999852180481,
+            0.7319999933242798,
+            1.0
+          ]
+        }
+      },
+      "M_TJ_V01_PaintedCaps": {
+        "colour": [
+          0.2840000092983246,
+          0.29899999499320984,
+          0.29600000381469727,
+          1.0
+        ],
+        "roughness": 0.42500001192092896
+      },
+      "M_TJ_V01_MainDisc": {
+        "data": "TJ • Main face relief",
+        "count_in_painted_ring": 7,
+        "sides": "L observed, R provisional",
+        "map_size": 1024,
+        "affected": "Outer main faces only"
+      }
+    },
+    "skin": {
+      "M_TJ_Airframe": {
+        "pigment_factor": 0.115,
+        "tonal_detail": 2.2,
+        "roughness_min": 0.36,
+        "roughness_max": 0.51,
+        "bump_strength": 0.065,
+        "specular_level": 0.34,
+        "base_coat_linear": [
+          0.152926,
+          0.194618,
+          0.23074,
+          1.0
+        ],
+        "viewport_color_linear": [
+          0.152926,
+          0.194618,
+          0.23074,
+          1.0
+        ],
+        "viewport_roughness": 0.435,
+        "finish_mask": {
+          "data": "TJ • Fuselage sheen",
+          "space": "Non-Color",
+          "resolution": [
+            3072,
+            1024
+          ],
+          "offsets": [
+            -0.045,
+            0.067
+          ]
+        }
+      },
+      "M_TJ_Shoulders": {
+        "pigment_factor": 0.13,
+        "tonal_detail": 2.2,
+        "roughness_min": 0.39,
+        "roughness_max": 0.54,
+        "bump_strength": 0.07,
+        "specular_level": 0.34,
+        "base_coat_linear": [
+          0.138432,
+          0.181164,
+          0.219526,
+          1.0
+        ],
+        "viewport_color_linear": [
+          0.138432,
+          0.181164,
+          0.219526,
+          1.0
+        ],
+        "viewport_roughness": 0.465,
+        "finish_mask": {
+          "data": "TJ • Cheeks sheen",
+          "space": "Non-Color",
+          "resolution": [
+            1024,
+            512
+          ],
+          "offsets": [
+            -0.085,
+            0.074
+          ]
+        }
+      },
+      "M_TJ_IntakeLip": {
+        "pigment_factor": 0.1,
+        "tonal_detail": 2.2,
+        "roughness_min": 0.37,
+        "roughness_max": 0.51,
+        "bump_strength": 0.06,
+        "specular_level": 0.34,
+        "base_coat_linear": [
+          0.147027,
+          0.191202,
+          0.226966,
+          1.0
+        ],
+        "viewport_color_linear": [
+          0.147027,
+          0.191202,
+          0.226966,
+          1.0
+        ],
+        "viewport_roughness": 0.44
+      },
+      "M_TJ_PaleNose": {
+        "pigment_factor": 0.07,
+        "tonal_detail": 2.2,
+        "roughness_min": 0.48,
+        "roughness_max": 0.64,
+        "bump_strength": 0.04,
+        "coat_weight": 0.035,
+        "coat_roughness": 0.37,
+        "base_coat_linear": [
+          0.371238,
+          0.391572,
+          0.396755,
+          1.0
+        ],
+        "viewport_color_linear": [
+          0.371238,
+          0.391572,
+          0.396755,
+          1.0
+        ],
+        "viewport_roughness": 0.56
+      }
+    }
+  },
+  "assignment_changes": {
+    "SM_TJ_NoseBand1:0": [
+      "M_TJ_Piston",
+      "M_TJ_V01_PolishedBands"
+    ],
+    "SM_TJ_Main_LHub:0": [
+      "M_TJ_WheelFace",
+      "M_TJ_V01_MainDisc"
+    ],
+    "SM_TJ_Main_LCentre:0": [
+      "M_TJ_WheelFace",
+      "M_TJ_V01_MainDisc"
+    ],
+    "SM_TJ_Cuff_L:0": [
+      "M_TJ_Piston",
+      "M_TJ_V01_CuffEnamel"
+    ],
+    "SM_TJ_MainInset_L:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_MainBoss_L:0": [
+      "M_TJ_Piston",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_MainBand0_L:0": [
+      "M_TJ_Piston",
+      "M_TJ_V01_CuffEnamel"
+    ],
+    "SM_TJ_MainBand1_L:0": [
+      "M_TJ_Piston",
+      "M_TJ_V01_CuffEnamel"
+    ],
+    "SM_TJ_MainBand2_L:0": [
+      "M_TJ_Piston",
+      "M_TJ_V01_CuffEnamel"
+    ],
+    "SM_TJ_HubInset0_0_L:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_1_L:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_2_L:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_3_L:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_4_L:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_5_L:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_6_L:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_7_L:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_MainOuterRecess_L:0": [
+      "M_TJ_HubShade",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_MainOuterBoss_L:0": [
+      "M_TJ_InsertMetal",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_Main_RHub:0": [
+      "M_TJ_WheelFace",
+      "M_TJ_V01_MainDisc"
+    ],
+    "SM_TJ_Main_RCentre:0": [
+      "M_TJ_WheelFace",
+      "M_TJ_V01_MainDisc"
+    ],
+    "SM_TJ_Cuff_R:0": [
+      "M_TJ_Piston",
+      "M_TJ_V01_CuffEnamel"
+    ],
+    "SM_TJ_MainInset_R:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_MainBoss_R:0": [
+      "M_TJ_Piston",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_MainBand0_R:0": [
+      "M_TJ_Piston",
+      "M_TJ_V01_CuffEnamel"
+    ],
+    "SM_TJ_MainBand1_R:0": [
+      "M_TJ_Piston",
+      "M_TJ_V01_CuffEnamel"
+    ],
+    "SM_TJ_MainBand2_R:0": [
+      "M_TJ_Piston",
+      "M_TJ_V01_CuffEnamel"
+    ],
+    "SM_TJ_HubInset0_0_R:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_1_R:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_2_R:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_3_R:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_4_R:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_5_R:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_6_R:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_HubInset0_7_R:0": [
+      "M_TJ_Break",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_MainOuterRecess_R:0": [
+      "M_TJ_HubShade",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_MainOuterBoss_R:0": [
+      "M_TJ_InsertMetal",
+      "M_TJ_V01_PaintedCaps"
+    ],
+    "SM_TJ_In_Frame_left:0": [
+      "M_TJ_Study_Bezel",
+      "M_TJ_V01_DisplayPaint"
+    ],
+    "SM_TJ_In_Frame_right:0": [
+      "M_TJ_Study_Bezel",
+      "M_TJ_V01_DisplayPaint"
+    ],
+    "SM_TJ_In_Frame_centre:0": [
+      "M_TJ_Study_Bezel",
+      "M_TJ_V01_DisplayPaint"
+    ],
+    "SM_TJ_In_Keys_left:1": [
+      "M_TJ_Study_Pearl",
+      "M_TJ_V01_KeyBorders"
+    ],
+    "SM_TJ_In_Keys_left:3": [
+      "M_TJ_Study_Spun",
+      "M_TJ_V01_KeyRings"
+    ],
+    "SM_TJ_In_EndCaps_left:0": [
+      "M_TJ_Study_Bezel",
+      "M_TJ_V01_DisplayPaint"
+    ],
+    "SM_TJ_In_Keys_right:1": [
+      "M_TJ_Study_Pearl",
+      "M_TJ_V01_KeyBorders"
+    ],
+    "SM_TJ_In_Keys_right:3": [
+      "M_TJ_Study_Spun",
+      "M_TJ_V01_KeyRings"
+    ],
+    "SM_TJ_In_EndCaps_right:0": [
+      "M_TJ_Study_Bezel",
+      "M_TJ_V01_DisplayPaint"
+    ],
+    "SM_TJ_In_Keys_centre:1": [
+      "M_TJ_Study_Pearl",
+      "M_TJ_V01_KeyBorders"
+    ],
+    "SM_TJ_In_Keys_centre:3": [
+      "M_TJ_Study_Spun",
+      "M_TJ_V01_KeyRings"
+    ],
+    "SM_TJ_In_EndCaps_centre:0": [
+      "M_TJ_Study_Bezel",
+      "M_TJ_V01_DisplayPaint"
+    ],
+    "SM_TJ_In_SillLiner_L:0": [
+      "M_TJ_Study_Seal",
+      "M_TJ_V01_SillRubber"
+    ],
+    "SM_TJ_In_SillLiner_R:0": [
+      "M_TJ_Study_Seal",
+      "M_TJ_V01_SillRubber"
+    ]
+  },
+  "users": {
+    "M_TJ_Airframe": [
+      "SM_TJ_Body",
+      "SM_TJ_FinBase",
+      "SM_TJ_Spine"
+    ],
+    "M_TJ_ContactBand": [
+      "SM_TJ_Front_LTyre",
+      "SM_TJ_Front_RTyre",
+      "SM_TJ_Main_LTyre",
+      "SM_TJ_Main_RTyre"
+    ],
+    "M_TJ_Hub": [
+      "SM_TJ_FrontRim_L",
+      "SM_TJ_FrontRim_R",
+      "SM_TJ_MainRim_L",
+      "SM_TJ_MainRim_R"
+    ],
+    "M_TJ_HubReturn": [
+      "SM_TJ_MainCuffCatch1_L",
+      "SM_TJ_MainCuffCatch1_R",
+      "SM_TJ_MainHubInner_L",
+      "SM_TJ_MainHubInner_R",
+      "SM_TJ_MainHubShoulder_L",
+      "SM_TJ_MainHubShoulder_R"
+    ],
+    "M_TJ_HubShade": [
+      "SM_TJ_MainInnerCap_L",
+      "SM_TJ_MainInnerCap_R"
+    ],
+    "M_TJ_IntakeLip": [
+      "SM_TJ_Lip_L",
+      "SM_TJ_Lip_R"
+    ],
+    "M_TJ_PaleNose": [
+      "SM_TJ_Nose"
+    ],
+    "M_TJ_Seal": [
+      "SM_TJ_AftFrameSeal",
+      "SM_TJ_BowSeal",
+      "SM_TJ_CanopyArchLiner",
+      "SM_TJ_CanopyInnerBead",
+      "SM_TJ_CanopyLiner_L",
+      "SM_TJ_CanopyLiner_R",
+      "SM_TJ_CanopyRail_L",
+      "SM_TJ_CanopyRail_R",
+      "SM_TJ_ScreenToe",
+      "SM_TJ_Seal_L",
+      "SM_TJ_Seal_R",
+      "SM_TJ_TubEdge_L",
+      "SM_TJ_TubEdge_R"
+    ],
+    "M_TJ_Shoulders": [
+      "SM_TJ_Cheek_L",
+      "SM_TJ_Cheek_R"
+    ],
+    "M_TJ_Study_Bakelite": [
+      "SM_TJ_In_CentreGrip",
+      "SM_TJ_In_ThumbRest"
+    ],
+    "M_TJ_Study_DarkRubber": [
+      "SM_TJ_In_BootBand",
+      "SM_TJ_In_ThumbRest"
+    ],
+    "M_TJ_Study_GraphiteCap": [
+      "SM_TJ_In_GripCap",
+      "SM_TJ_In_ThumbRest"
+    ],
+    "M_TJ_Tyre": [
+      "SM_TJ_Front_LTyre",
+      "SM_TJ_Front_RTyre",
+      "SM_TJ_Main_LTyre",
+      "SM_TJ_Main_RTyre"
+    ],
+    "M_TJ_V01_CuffEnamel": [
+      "SM_TJ_Cuff_L",
+      "SM_TJ_Cuff_R",
+      "SM_TJ_MainBand0_L",
+      "SM_TJ_MainBand0_R",
+      "SM_TJ_MainBand1_L",
+      "SM_TJ_MainBand1_R",
+      "SM_TJ_MainBand2_L",
+      "SM_TJ_MainBand2_R"
+    ],
+    "M_TJ_V01_DisplayPaint": [
+      "SM_TJ_In_EndCaps_centre",
+      "SM_TJ_In_EndCaps_left",
+      "SM_TJ_In_EndCaps_right",
+      "SM_TJ_In_Frame_centre",
+      "SM_TJ_In_Frame_left",
+      "SM_TJ_In_Frame_right"
+    ],
+    "M_TJ_V01_KeyBorders": [
+      "SM_TJ_In_Keys_centre",
+      "SM_TJ_In_Keys_left",
+      "SM_TJ_In_Keys_right"
+    ],
+    "M_TJ_V01_KeyRings": [
+      "SM_TJ_In_Keys_centre",
+      "SM_TJ_In_Keys_left",
+      "SM_TJ_In_Keys_right"
+    ],
+    "M_TJ_V01_MainDisc": [
+      "SM_TJ_Main_LCentre",
+      "SM_TJ_Main_LHub",
+      "SM_TJ_Main_RCentre",
+      "SM_TJ_Main_RHub"
+    ],
+    "M_TJ_V01_PaintedCaps": [
+      "SM_TJ_HubInset0_0_L",
+      "SM_TJ_HubInset0_0_R",
+      "SM_TJ_HubInset0_1_L",
+      "SM_TJ_HubInset0_1_R",
+      "SM_TJ_HubInset0_2_L",
+      "SM_TJ_HubInset0_2_R",
+      "SM_TJ_HubInset0_3_L",
+      "SM_TJ_HubInset0_3_R",
+      "SM_TJ_HubInset0_4_L",
+      "SM_TJ_HubInset0_4_R",
+      "SM_TJ_HubInset0_5_L",
+      "SM_TJ_HubInset0_5_R",
+      "SM_TJ_HubInset0_6_L",
+      "SM_TJ_HubInset0_6_R",
+      "SM_TJ_HubInset0_7_L",
+      "SM_TJ_HubInset0_7_R",
+      "SM_TJ_MainBoss_L",
+      "SM_TJ_MainBoss_R",
+      "SM_TJ_MainInset_L",
+      "SM_TJ_MainInset_R",
+      "SM_TJ_MainOuterBoss_L",
+      "SM_TJ_MainOuterBoss_R",
+      "SM_TJ_MainOuterRecess_L",
+      "SM_TJ_MainOuterRecess_R"
+    ],
+    "M_TJ_V01_PolishedBands": [
+      "SM_TJ_NoseBand1"
+    ],
+    "M_TJ_V01_SillRubber": [
+      "SM_TJ_In_SillLiner_L",
+      "SM_TJ_In_SillLiner_R"
+    ],
+    "M_TJ_WheelFace": [
+      "SM_TJ_Front_LCentre",
+      "SM_TJ_Front_LHub",
+      "SM_TJ_Front_RCentre",
+      "SM_TJ_Front_RHub"
+    ]
+  },
+  "scripts": {
+    "branch.py": "3a40a94c7b89e7e523b295503d337d01ab98ac3e6a76ba22734114414d78b5ed",
+    "cabin.py": "e35db97ab29ac2be5ea093c595ebfe1b7650dea5166e761d64372d89742ac373",
+    "gear.py": "0c678800565efe6398a4681af35289ddcbe34ed7b4ca9b7d3f6c6971e1e418e6",
+    "skin.py": "5daee4f69389c9482d774b90b730d496013b071b810614186ba3a84212628e76"
+  },
+  "material_slots": "3464cf73985d15b112c0e1c211b925bb7dc4d08ce467c2c0ee87deade6a49ba1",
+  "inherited": {
+    "objects": 617,
+    "objects_frame_1": "b6ccc2477bf13271174c372c14f4e2fbad30b56fd593e8230b60cc6fd8770f3d",
+    "mesh_and_normals": "d5131bd4fe276a84daed9a46a7cf855b45cce801df851acfdd5549a410bdb307",
+    "curves": "6a1c6fe9e51d6bfa7f6bb3074530c3420863793c364a795155a8a576eefc0d1f",
+    "uv": "00cbd3a17ee59c19e3dbbc13b6f3fbe7e4c8cbc8b7adf86ada20d54ecc31fc4b",
+    "actions": 25,
+    "keyframes": "bf0fd949f12e97f307c3c18c4770acd59c316bd5b52bedfa6c695eb0200663b5",
+    "eye": [
+      2.9130001068115234,
+      0.0,
+      2.680999994277954
+    ],
+    "horizontal_angle": 1.6057028770446777,
+    "frame_range": [
+      1,
+      601
+    ],
+    "world": "Review • Sea haze",
+    "exposure": -0.27000001072883606,
+    "render_engine": "CYCLES",
+    "packed": {
+      "TEST DATA · centre": "f72c90367f5093c9440bd009f63fb7b3274eea65eb8f9ea3df578593bb9b7c07",
+      "TEST DATA · left": "7e4c6ea4f2b6f940075b01995d039ec65bc4957b3306966fdb46c0bda7aaba6b",
+      "TEST DATA · right": "b567f5f583cd4710342fa5392b9a88fd59e42c06de47cb4c686cff09c1ff27c2",
+      "TJ • Cheeks • LA-5097": "2546919e41fee2bfe73cb19e921b3441a52def343579c0643a9fca8422e86afe",
+      "TJ • Covers • LA-5097": "46f689d1804588dcfa7006ea717a070c2b700577de88c4d345525bc61ee0968f",
+      "TJ • Deck • LA-5097": "4bc77f57a5d696a412816ffbed53b7a0cf7700f5fc2cd230feb347a912123940",
+      "TJ • Fin • LA-5097": "2899ee26310857dae6b222e67e863b749d67bedafc4b60edf65e2c2bce22c0a0",
+      "TJ • Fuselage • LA-5097": "57f77bdda8dcca368ed3c17f116d38d3fdeed202676cd887ff1e54c6a159fe22",
+      "TJ • Metal • LA-5097": "ce4593a922d5b835692541aa3977d8903e3e0e66c4dbd3ec19c4b1592c9e5123",
+      "TJ • Wheels • LA-5097": "94232937400ec1fbb9aab49868eed8f11016656b2632f7da166c0e33a8cfd322",
+      "TJ • Wings • LA-5097": "2481e5c7aba9ce4cf0601d1ab2dfabe5f828e4c601d13582cbcd5db0074b7700"
+    }
+  },
+  "new_data_maps": {
+    "TJ • Bezel borders": "2f1854c914c818c1d1f4dabe9668dce51df7b223ade08a3e419f321f4a885289",
+    "TJ • Cheeks sheen": "3297bb5f3dab2f04b5a5b1878d64febac424c9d713398cba626dfeadd8104f8c",
+    "TJ • Fuselage sheen": "7472512ca4a23e008be6480d61d06958a0100d68f2557e4dc10a1070cec2588d",
+    "TJ • Main face relief": "16d4fc1d95c5097fe7dff610a6fcc188df14b47e1ccd86dc7fce7b608ec124dc"
+  }
+}

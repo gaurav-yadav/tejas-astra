@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Packed instrument cards · Tejas Mk1 · 26</title>
+<style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{color-scheme:dark;--paper:#0b131a;--rule:#2a4251;--type:#e3edf1;--soft:#a6b9c5;--mint:#97e9d4;--amber:#f2d090}
+body{margin:0;background:var(--paper);color:var(--type);font:15px/1.45 system-ui,sans-serif}main{max-width:1420px;margin:auto;padding:19px 3vw 32px}
+header,nav,.row,.ctrl,footer,figcaption,.title{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,footer,.row,figcaption,.title{justify-content:space-between}
+header,footer{gap:15px;padding:10px 0 15px;border-bottom:1px solid var(--rule)}footer{border-top:1px solid var(--rule);border-bottom:none;margin-top:14px}
+header b,.label,output{font:600 13px/1.25 ui-monospace,monospace;letter-spacing:.055em;color:var(--mint)}
+a{color:var(--mint);text-underline-offset:4px}header a,footer a{margin-left:11px}
+h1{margin:13px 0 0;font-size:clamp(24px,3vw,34px);letter-spacing:-.03em}p{margin:7px 0 13px;color:var(--soft)}
+button,select{border:1px solid #344d5c;background:#101d27;color:var(--type);padding:7px 12px;border-radius:7px;font:600 14px/1.25 system-ui,sans-serif;cursor:pointer;min-height:36px}
+button:hover,select:hover{border-color:var(--mint)}button[aria-pressed=true],#run{background:var(--mint);border-color:var(--mint);color:#103b36}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+output{color:var(--amber);min-width:100px;text-align:right}#run{min-width:90px}
+.ctrl{padding:12px 0 8px}input{accent-color:var(--mint);flex:1;min-width:90px;cursor:ew-resize}
+#wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}#wall.single{grid-template-columns:minmax(0,1fr);max-width:1120px;margin:auto}
+figure{margin:0;min-width:0}figcaption{padding:7px 2px 5px;font-size:14px}.label{font-size:12px;color:var(--amber)}
+canvas{display:block;width:100%;height:auto;border-radius:5px;background:#16252e}
+#wall.four{max-width:min(100%,max(880px,calc((100vh - 310px)*1.778)));margin:0 auto}
+#state{color:var(--soft);font:13px/1.3 ui-monospace,monospace}#detail{font-size:16px;margin:14px 0 6px}
+@media(max-width:780px){#wall{grid-template-columns:minmax(0,1fr)}.row{gap:10px}main{padding:8px 4vw 23px}header nav{gap:10px}header a,footer a{margin:0}button,select{padding:7px 9px}.ctrl input{order:7;flex-basis:100%}#wall.four{max-width:100%}output{font-size:11px;min-width:72px}}
+#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:8px auto 15px}
+.card{background:#101f29;padding:12px;border-radius:12px;border:1px solid var(--rule)}
+.card.pick{border-color:#6fc2b0;background:#102b2b}
+.card canvas{outline:1px solid #496371;border-radius:4px}
+.card b{font-size:16px}
+#test{margin:8px 0 12px;font-size:18px;display:flex;flex-wrap:wrap;gap:12px 30px;font-weight:600}
+#test small{color:var(--amber);font-size:12px;letter-spacing:.04em}
+#test span{font-variant-numeric:tabular-nums}
+#test em{color:var(--soft);font-size:14px;font-style:normal;font-weight:400;align-self:center}
+#art{color:var(--mint);border-color:var(--rule)}
+#detail{max-width:105ch;color:var(--soft)}
+#marks{gap:6px}
+@media(max-width:860px){#cards{grid-template-columns:1fr 1fr;gap:9px}.card:last-child{grid-column:1/-1;margin:auto;width:min(100%,365px)}.card{padding:7px}.card b{font-size:14px}.label{font-size:10px}#test{gap:6px 16px}}
+</style></head><body><main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; VISUAL &nbsp; 26</b><nav><a href="review.html#face/change">In the cockpit</a><a href="review.html#forward/26">Forward view</a><a href="review.md">Notes</a><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r26/Tejas-Mk1-visual-r26.blend">Saved aircraft</a></nav></header>
+<div class="title"><h1>Follow the right-hand displays</h1><span id="state" role="status">Reading the packed artwork…</span></div>
+<p>Compare the old and new upper cards with the unchanged lower screen. The values come from a synthetic 28-second sequence. These enlarged drawings show the source artwork before lighting or reflections.</p>
+<div class="row"><nav id="marks" aria-label="Saved moments"></nav><button id="art" aria-pressed="false">Native size</button></div>
+<div class="ctrl">
+<button id="run" disabled>Play</button><button id="prev" aria-label="One frame earlier">←</button><button id="next" aria-label="One frame later">→</button>
+<input type="range" id="time" min="1" max="673" step="1" value="373" aria-label="Saved frame">
+<select id="speed" aria-label="Playback rate"><option value="6">¼ speed</option><option value="12">½ speed</option><option value="24" selected>24 fps</option><option value="-24">Reverse</option></select>
+<output id="index"></output></div>
+<div id="test"><span><small>RPM %</small> &nbsp;<span id="rpm"></span></span><span><small>FUEL KG</small> &nbsp;<span id="fuel"></span></span><em id="sample"></em></div>
+<section id="cards" aria-label="Original artwork">
+<figure class="card"><figcaption><b>Upper · 25</b><span class="label">152 px</span></figcaption><canvas width="152" height="152" aria-label="Old test face with repeated values"></canvas></figure>
+<figure class="card pick"><figcaption><b>Upper · 26</b><span class="label">152 px</span></figcaption><canvas width="152" height="152" aria-label="New right test face with thin pointers"></canvas></figure>
+<figure class="card"><figcaption><b>Lower · both</b><span class="label">296 px</span></figcaption><canvas width="296" height="296" aria-label="Unchanged main right flight card"></canvas></figure>
+</section>
+<p id="detail">Each sample holds until the next saved key. The two upper cards use 84 distinct images each. The main card uses 165, since its vertical speed also changes. Native size displays one source pixel per CSS pixel where space allows.</p>
+<footer><span>Space plays or pauses. Use ← and → to inspect individual frames.</span><nav><a href="atlas-check.json">Image checks</a><a href="display-check.json">Blender checks</a><a href="../../flight/cockpit/CONNECTIONS.md">Connection notes</a></nav></footer>
+</main>
+<script src="cards/sequence.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id),data=seq.rows
+let ready=false,playing=false,f=373,snap=0,baseFrame=1,origin=0,loop,native=false
+const images=[],canvases=Array.from(document.querySelectorAll('canvas'))
+const stops={1:'Parked',169:'Roll',289:'Retract',373:'Bank',517:'Extend',601:'Landing',673:'Rest'}
+for(let k in stops){
+ const b=document.createElement('button');b.dataset.n=k;b.textContent=stops[k]
+ b.onclick=()=>{pause();show(Number(k))}
+ $('marks').append(b)
+}
+function show(n,push=true){
+ f=Number.isInteger(n)&&n>=1&&n<=673?n:373
+ while(snap+1<data.length&&data[snap+1][0]<=f)snap++
+ while(snap&&data[snap][0]>f)snap--
+ const row=data[snap]
+ if(ready)canvases.forEach((c,i)=>{
+   const [cols,stride,gap,side]=seq.layout[i],ix=row[1+i]
+   if(c.dataset.slot===String(ix))return
+   const x=(ix%cols)*stride+gap,y=Math.floor(ix/cols)*stride+gap
+   c.getContext('2d',{alpha:false}).drawImage(images[i],x,y,side,side,0,0,side,side)
+   c.dataset.slot=ix
+ })
+ $('time').value=f;$('rpm').textContent=row[4];$('fuel').textContent=row[5]
+ $('index').textContent='F '+String(f).padStart(3,'0')+' / 673'
+ $('sample').textContent='Sample '+(snap+1)+' of '+data.length+' · drawn at frame '+row[0]
+ for(const b of $('marks').children)b.setAttribute('aria-pressed',String(Number(b.dataset.n)===f))
+ if(push)history.replaceState(null,'','#'+f)
+}
+function pause(){
+ playing=false;cancelAnimationFrame(loop);$('run').textContent='Play'
+}
+function sync(){baseFrame=f;origin=performance.now()}
+function tick(now){
+ if(!playing)return
+ const rate=Number($('speed').value),dir=Math.sign(rate)
+ const n=baseFrame+dir*Math.floor(Math.max(0,now-origin)*Math.abs(rate)/1000)
+ if(n<1||n>673){pause();show(dir>0?673:1);return}
+ if(f!==n)show(n,false)
+ loop=requestAnimationFrame(tick)
+}
+function run(){
+ if(!ready)return
+ if(playing){pause();show(f);return}
+ if(f===673&&Number($('speed').value)>0)show(1)
+ if(f===1&&Number($('speed').value)<0)show(673)
+ sync();playing=true;$('run').textContent='Pause';loop=requestAnimationFrame(tick)
+}
+function step(d){pause();show((f+672+d)%673+1)}
+$('art').onclick=()=>{
+ native=!native;$('art').setAttribute('aria-pressed',String(native))
+ for(const c of canvases){
+  c.style.maxWidth=native?c.width+'px':'100%';c.style.margin='auto'
+ }
+}
+$('run').onclick=run;$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
+$('time').oninput=()=>{pause();show(Number($('time').value),false)}
+$('time').onchange=()=>show(Number($('time').value))
+$('speed').onchange=sync
+function read(){pause();show(Number(location.hash.slice(1)),false)}
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||['SELECT','INPUT'].includes(e.target.tagName))return
+ if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+ if(e.code==='Space'&&!['BUTTON','A'].includes(e.target.tagName)){e.preventDefault();run()}
+})
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing){pause();show(f)}})
+read()
+Promise.all(['cards/prior.png','../../flight/visual/r26/right.png','cards/main.png'].map(async(path,i)=>{
+ const im=new Image();im.src=path;await im.decode()
+ if(im.naturalWidth!==seq.layout[i][0]*seq.layout[i][1])throw Error('wrong size')
+ images[i]=im
+})).then(()=>{
+ ready=true;show(f,false);$('run').disabled=false;$('state').textContent='235 samples · 673 frames'
+}).catch(()=>$('state').textContent='Reopen from the full project folder to load all three images.')
+</script></body></html>

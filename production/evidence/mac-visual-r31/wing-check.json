@@ -1,0 +1,746 @@
+{
+ "original_challenge": "57cf0e016f5e17054da98e180af10d5a4784bf24a03842c6b5f569ea2d24ce2f",
+ "sha256": "13fbb23cf31cd8b9766c2d1c51c1d065e6d0c043baac157a46a40cc86be32b5b",
+ "source": "e2faf22c6a8b6d7d89ee3bfcdf689a1f1040b127e7d149a3c68de4d13be4ecdd",
+ "parts": [
+  "InnerEdge_L",
+  "InnerEdge_R",
+  "OuterEdge_L",
+  "OuterEdge_R",
+  "FinRear"
+ ],
+ "groups": {
+  "InnerEdge_L": [
+   "InnerEdge_L"
+  ],
+  "InnerEdge_R": [
+   "InnerEdge_R"
+  ],
+  "OuterEdge_L": [
+   "OuterEdge_L"
+  ],
+  "OuterEdge_R": [
+   "OuterEdge_R"
+  ],
+  "FinRear": [
+   "FinBoundary_L",
+   "FinBoundary_R",
+   "FinFootBreak_L",
+   "FinFootBreak_R",
+   "FinRear",
+   "FinTopBreak_L",
+   "FinTopBreak_R"
+  ]
+ },
+ "brakes": {
+  "Brake_L": [
+   "AirBrake_L",
+   "AirBrakeReturn_L",
+   "AirBrakeDiagonal_L"
+  ],
+  "Brake_R": [
+   "AirBrake_R",
+   "AirBrakeReturn_R",
+   "AirBrakeDiagonal_R"
+  ]
+ },
+ "fixed": [
+  "AftTaper_L",
+  "AftTaper_R",
+  "FinCap",
+  "CapStrip_L",
+  "CapStrip_R",
+  "FinGlint_L",
+  "FinGlint_R",
+  "Body",
+  "Fin",
+  "FinBase",
+  "FinInnerEdge",
+  "FinFrontReturn",
+  "FinSillReturn",
+  "Wing_L",
+  "AftStrip_L",
+  "AftStripEdge_L",
+  "AirBrakeLining_L",
+  "TankShell_L",
+  "TankBlend_L",
+  "TankGraphic_L",
+  "Wing_R",
+  "AftStrip_R",
+  "AftStripEdge_R",
+  "AirBrakeLining_R",
+  "TankShell_R",
+  "TankBlend_R",
+  "TankGraphic_R"
+ ],
+ "tanks": true,
+ "scope": "Root-relative evaluated mesh intersections of the five trailing groups with one another, both air-brake groups and the listed fixed meshes. Excludes intra-group joins and unrelated pairs. Integer and quarter-frame sweep, half-frame with temporary open brakes, ten isolated tests with split brakes, and 32 combinations of deflection endpoints. No continuous or physical clearance claim. Angles describe the local X visual controls only.",
+ "counts": {
+  "ordered_pairs": 246140,
+  "tri_tests": 13576,
+  "largest_return_error": 0.0,
+  "fixed_matrix_drift": 0.0
+ },
+ "poses": 620,
+ "crossings": {},
+ "selected": {
+  "349.0": {
+   "when": 349.0,
+   "visual_angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "temporary_brakes": [
+    0.0,
+    0.0
+   ]
+  },
+  "373.0": {
+   "when": 373.0,
+   "visual_angles": [
+    -10.0,
+    -10.0,
+    -6.0,
+    -6.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    0.0,
+    0.0
+   ]
+  },
+  "397.0": {
+   "when": 397.0,
+   "visual_angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "temporary_brakes": [
+    0.0,
+    0.0
+   ]
+  },
+  "421.0": {
+   "when": 421.0,
+   "visual_angles": [
+    6.0,
+    6.0,
+    8.0,
+    8.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    0.0,
+    0.0
+   ]
+  },
+  "445.0": {
+   "when": 445.0,
+   "visual_angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "temporary_brakes": [
+    0.0,
+    0.0
+   ]
+  },
+  "InnerEdge_L-a": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    0.0
+   ]
+  },
+  "InnerEdge_L-b": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "temporary_brakes": [
+    0.0,
+    50.0
+   ]
+  },
+  "InnerEdge_R-a": {
+   "when": 397,
+   "visual_angles": [
+    0.0,
+    -10.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    0.0
+   ]
+  },
+  "InnerEdge_R-b": {
+   "when": 397,
+   "visual_angles": [
+    0.0,
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "temporary_brakes": [
+    0.0,
+    50.0
+   ]
+  },
+  "OuterEdge_L-a": {
+   "when": 397,
+   "visual_angles": [
+    0.0,
+    0.0,
+    -6.0,
+    0.0,
+    0.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    0.0
+   ]
+  },
+  "OuterEdge_L-b": {
+   "when": 397,
+   "visual_angles": [
+    0.0,
+    0.0,
+    8.0,
+    0.0,
+    0.0
+   ],
+   "temporary_brakes": [
+    0.0,
+    50.0
+   ]
+  },
+  "OuterEdge_R-a": {
+   "when": 397,
+   "visual_angles": [
+    0.0,
+    0.0,
+    0.0,
+    -6.0,
+    0.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    0.0
+   ]
+  },
+  "OuterEdge_R-b": {
+   "when": 397,
+   "visual_angles": [
+    0.0,
+    0.0,
+    0.0,
+    8.0,
+    0.0
+   ],
+   "temporary_brakes": [
+    0.0,
+    50.0
+   ]
+  },
+  "FinRear-a": {
+   "when": 397,
+   "visual_angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    0.0
+   ]
+  },
+  "FinRear-b": {
+   "when": 397,
+   "visual_angles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    0.0,
+    50.0
+   ]
+  },
+  "ends-0": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    -10.0,
+    8.0,
+    8.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-1": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    -10.0,
+    8.0,
+    8.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-2": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    -10.0,
+    8.0,
+    -6.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-3": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    -10.0,
+    8.0,
+    -6.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-4": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    -10.0,
+    -6.0,
+    8.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-5": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    -10.0,
+    -6.0,
+    8.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-6": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    -10.0,
+    -6.0,
+    -6.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-7": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    -10.0,
+    -6.0,
+    -6.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-8": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    6.0,
+    8.0,
+    8.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-9": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    6.0,
+    8.0,
+    8.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-10": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    6.0,
+    8.0,
+    -6.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-11": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    6.0,
+    8.0,
+    -6.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-12": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    6.0,
+    -6.0,
+    8.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-13": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    6.0,
+    -6.0,
+    8.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-14": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    6.0,
+    -6.0,
+    -6.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-15": {
+   "when": 397,
+   "visual_angles": [
+    -10.0,
+    6.0,
+    -6.0,
+    -6.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-16": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    -10.0,
+    8.0,
+    8.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-17": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    -10.0,
+    8.0,
+    8.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-18": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    -10.0,
+    8.0,
+    -6.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-19": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    -10.0,
+    8.0,
+    -6.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-20": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    -10.0,
+    -6.0,
+    8.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-21": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    -10.0,
+    -6.0,
+    8.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-22": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    -10.0,
+    -6.0,
+    -6.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-23": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    -10.0,
+    -6.0,
+    -6.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-24": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    6.0,
+    8.0,
+    8.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-25": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    6.0,
+    8.0,
+    8.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-26": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    6.0,
+    8.0,
+    -6.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-27": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    6.0,
+    8.0,
+    -6.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-28": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    6.0,
+    -6.0,
+    8.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-29": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    6.0,
+    -6.0,
+    8.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-30": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    6.0,
+    -6.0,
+    -6.0,
+    10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  },
+  "ends-31": {
+   "when": 397,
+   "visual_angles": [
+    6.0,
+    6.0,
+    -6.0,
+    -6.0,
+    -10.0
+   ],
+   "temporary_brakes": [
+    50.0,
+    50.0
+   ]
+  }
+ }
+}

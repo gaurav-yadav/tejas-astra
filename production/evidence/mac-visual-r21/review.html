@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>21 · Display glass and test menu · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--celadon:#abefde;--amber:#fed58f}
+main{max-width:1690px}
+h1{margin:16px 0 6px;font-size:clamp(1.7rem,3vw,2.7rem)}
+header{padding-bottom:10px}
+#sets{margin:14px 0 9px}
+#sets button{border-radius:40px;padding-inline:1.15em}
+#angles{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#angles button{font-size:.92rem;min-height:35px}
+#caption{margin:13px 0 4px;display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#caption h2{font-size:1.35rem}
+#desc{max-width:112ch}
+#tools{border-top:1px solid var(--rule);margin-top:12px;padding:11px 0 5px}
+#tools button,#tools select{min-height:35px;font-size:.91rem}
+#view{display:grid;gap:13px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#view.single{max-width:min(100%,1260px);margin:auto}
+.media{background:#020609;border:1px solid #243543}
+.media>a{display:block;width:100%;height:100%;position:absolute;inset:0}
+.media img{object-fit:fill}
+.media a:focus-visible{outline-offset:-4px}
+.divider{position:absolute;top:0;bottom:0;width:2px;background:var(--mint);box-shadow:0 0 3px #0c131b;pointer-events:none}
+.media .edge{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:21px;height:21px;font-size:12px;font-weight:750;line-height:17px;text-align:center;color:#07171b;background:var(--celadon);border:2px solid #0b2526;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 5px #0007}
+.pin.warm{background:var(--amber)}
+.missing{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:5px;padding:12px;background:#101a23;text-align:center;font-size:.9rem}
+#legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0}
+#legend b{margin-right:.42rem}
+#range{display:flex;align-items:center;gap:12px;width:min(100%,800px);margin:12px auto}
+#range input{flex:1;min-width:45px}
+#leg{max-width:120ch}
+#foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#foot .mini{margin-left:auto}
+@media(max-width:1090px){#view[data-n="3"]{grid-template-columns:1fr 1fr}#view[data-n="3"] figure:first-child{grid-column:1/-1;width:65%;margin:auto}}
+@media(max-width:720px){#view,#view[data-n="3"]{grid-template-columns:1fr;gap:7px}#view[data-n="3"] figure:first-child{width:100%}#sets{gap:6px}#sets button,#angles button,#tools button{font-size:.835rem;padding:.46em .66em;min-height:34px}#tools{gap:8px}#caption{gap:4px}#foot .mini{margin-left:0}.pin{width:17px;height:17px;font-size:10px;line-height:13px}}
+</style></head>
+<body><main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL &nbsp; 21</b>
+<nav><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r21/Tejas-Mk1-visual-r21.blend">Blender file</a><a href="review.md">Review notes</a><a href="../../flight/cockpit/RESEARCH.md#display-finish--20-december-2026">Sources</a><a href="../mac-visual-r20/review.html">20 · Stance</a></nav></header>
+<h1>Glass and legibility</h1>
+<p>One cockpit, two finishes. Look at the small test menu, then move the reflection across the three main screens. All indications are synthetic.</p>
+<nav id="sets" aria-label="View family"></nav>
+<nav id="angles" aria-label="View or test frame"></nav>
+<div id="tools" class="bar"><nav id="modes" aria-label="Comparison"></nav><nav aria-label="Image controls">
+<button id="detail" aria-pressed="false">Enlarge</button><button id="marks" aria-pressed="false">Landmarks</button>
+<button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
+</nav></div>
+<div id="caption"><h2 id="heading"></h2><span class="tag" id="count"></span></div>
+<section id="view" aria-live="polite" aria-label="Comparison images"></section>
+<label id="range" hidden><span>20</span><input type="range" min="0" max="100" value="50" aria-label="Before and after divider"><span>21</span></label>
+<div id="legend" hidden></div>
+<p class="hint" id="desc"></p><p id="leg" class="mini"></p>
+<footer class="under" id="foot"><a href="captures.json">Camera records</a><a href="display-check.json">Display test</a><a href="link-check.json">Gear and indications</a><a href="../mac-visual-r19/review.html#A3Day/1/three">19 · HUD glass</a><span class="mini">Select an image for full resolution. Arrow keys browse views.</span></footer>
+</main>
+<script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const groups={
+  'From the seat':['panel/373','panel/1','panelLow/373','panelLow/1','wide/373','wide/1','forward/373','forward/1'],
+  'Reflected light':['leftCard/373','centreCard/373','rightCard/373','veil/373'],
+  'In the footage':['front/1','A2/1','A3/1'],
+  'Head position':['leftEye/373','rightEye/373','high/373','console/373','leftEye/1','rightEye/1'],
+  'Through the sequence':[49,73,121,145,205,241,289,337,421,517,601,673].map(n=>'panel/'+n)
+}
+const names={leftCard:'Left screen',centreCard:'Centre screen',rightCard:'Right screen',veil:'Bright return',panel:'Panel',panelLow:'Dim panel',wide:'Wide',forward:'Forward',leftEye:'Lean left',rightEye:'Lean right',high:'Higher eye',console:'Looking down',front:'Frontlines · 03:26',A2:'IAF · 03:07.5',A3:'IAF · 03:36'}
+const stages={1:'At rest',49:'Canopy rising',73:'Open',121:'Closing',145:'Back on the sill',205:'Unloading',241:'Gear down',289:'In transit',337:'Gear up',373:'Bank sample',421:'Opposite bank',517:'Extending',601:'Brakes raised',673:'Return'}
+const note={
+ front:'The camera was fitted to eight estimated corners on the outer displays. Check the keypad and grip separately. They sit lower in this projection, and the model shows more of the central face. The earlier clip does not establish the same installation, lens or stick position.',
+ A2:'Check the upper window outside the right screen and the lower corner of the keypad. The helmet hides the left side. The smaller image at top left is part of the source video.',
+ A3:'The vertical pair and short step above the keypad are visible on the right. The model shows more of the upper panel. The bright exterior, helmet, viewing angle and exposure limit any comparison of screen brightness.',
+ panelLow:'The surrounding light is reduced to about one fifth. The test cards keep their daytime output. Watch the small lettering at the bottom of the keypad.',
+ console:'This look down exposes the low centre display, grip and simplified consoles. Several controls are only shapes. The 2019 frames do not establish complete side panels.',
+ forward:'This is the stored eye with a wide, downward view. Apparent size at normal game distance matters more here than fine lettering. The horizon is a synthetic background.',
+ wide:'The angle is wider than the panel test. Compare how much of the menu remains readable beside the main data.',
+ high:'The camera is raised by 0.048 scene units. This is a clearance and readability test at an illustrative offset.',
+ leftEye:'The camera shifts to the pilot’s left and turns slightly toward the panel. Look for the moving return on the glass and legibility of the upper menu.',
+ rightEye:'The camera shifts to the pilot’s right and turns slightly toward the panel. Look for the moving return on the glass and legibility of the upper menu.',
+ panel:'Compare the weight of the display-test lettering and the contrast on the three main faces. The artwork changes at saved samples. The menu stays still.'
+}
+const all=Object.values(groups).flat(),first=all[0]
+const element=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+function button(parent,title,selected,go){
+ const n=element('button','',title);n.setAttribute('aria-pressed',String(selected));n.onclick=go;parent.append(n)
+}
+let current=first,mode='change',crop=false,marks=false,row=pairs[first]
+const controls={three:'All three',pair:'Photo + 21',ref:'Photo',change:'20 + 21',wipe:'Wipe','20':'20 only','21':'21 only'}
+function openView(id=first,m='',zoom=false,pins=false,write=true){
+ current=all.includes(id)&&pairs[id]?id:first
+ row=pairs[current]
+ const enabled=row.ref?['pair','three','ref','change','wipe','20','21']:['change','wipe','20','21']
+ mode=enabled.includes(m)?m:enabled[0]
+ crop=!!zoom;marks=!!(pins&&row.ref)
+ const [title,take]=Object.entries(groups).find(([g,list])=>list.includes(current))
+ for(const a of ['sets','angles','modes'])$(a).replaceChildren()
+ for(const [g,list]of Object.entries(groups))button($('sets'),g,g===title,()=>openView(list[0]))
+ for(const id of take){
+   const r=pairs[id],label=title==='Through the sequence'?String(r.frame):names[r.key]+(take.some(z=>z!==id&&pairs[z].key===r.key)?' · '+r.frame:'')
+   button($('angles'),label,id===current,()=>openView(id,mode,crop,marks))
+ }
+ for(const v of enabled)button($('modes'),controls[v],v===mode,()=>openView(current,v,crop,marks))
+ $('marks').hidden=!row.ref
+ for(const [key,p]of [['marks',marks],['detail',crop]])$(key).setAttribute('aria-pressed',String(p))
+ $('detail').textContent=crop?'Full frame':row.target?'Inspect glare':row.ref?'Enlarge panel':row.key.startsWith('panel')?'Enlarge menu':'Enlarge'
+ $('heading').textContent=names[row.key]+(row.ref?'':' · '+stages[row.frame])
+ $('count').textContent='VIEW '+String(all.indexOf(current)+1).padStart(2,'0')+' / '+all.length+'   ·   FRAME '+row.frame
+ $('desc').textContent=row.target?(row.key==='veil'?'A stronger reflection obscures part of the attitude graphic. The small upper face also catches the light.':'A temporary white card aims a reflection at the '+row.target+' main screen. Compare the marked values against the darker glass. Other surfaces can catch the same reflection.'):note[row.key]
+ $('leg').textContent=row.ref?(row.key==='front'?'2017 · Hand-picked corners and a pinhole estimate. Numbers 1 and 2 are fit points. Numbers 3 to 6 are independent checks.':'2019 · Earlier LIMA camera estimate. Four landmarks marked separately on the source and the unchanged panel geometry.')+' Local footage stays on the source machine.':row.target?'The card is invisible to the camera and illuminates reflective surfaces only. Its strength is an artistic stress test.':'Both renders use the same camera, sample count and lighting. The four ON labels are static artwork. No avionics or switch logic.'
+ renderView()
+ if(write){
+    const key='#'+current+'/'+mode+(crop?'/crop':'')+(marks?'/marks':'')
+    if(location.hash!==key)history.replaceState(null,'',key)
+ }
+}
+function rectangle(){
+ if(!crop)return [0,0,1,1]
+ if(row.key==='front')return [.16,.14,.74,.86]
+ if(row.ref)return [.299,.557,.366,.443]
+ if(row.key.startsWith('panel'))return [.331,.133,.338,.497]
+ if(row.target==='left')return [.119,.181,.31,.627]
+ if(row.target==='right')return [.581,.181,.31,.627]
+ if(row.target==='centre')return [.353,.33,.294,.67]
+ if(row.key==='forward')return [.254,.448,.492,.552]
+ if(row.key==='console')return [.266,.025,.468,.647]
+ if(row.key==='wide')return [.25,.323,.5,.657]
+ return [.245,.12,.51,.785]
+}
+function renderView(){
+ const items=mode==='three'?['ref','20','21']:mode==='pair'?['ref','21']:mode==='change'?['20','21']:[mode]
+ const view=$('view');view.replaceChildren();view.style.setProperty('--n',items.length);view.dataset.n=items.length;view.classList.toggle('single',items.length===1)
+ const [x,y,w,h]=rectangle()
+ for(const kind of items){
+   const ref=kind==='ref',wipe=kind==='wipe',plate=element('figure'),cap=element('figcaption'),label=element('span'),hint=element('small'),media=element('div','media')
+   label.textContent=ref?'Video still':wipe?'20 · Before   /   21 · After':kind==='20'?'20 · Previous finish':'21 · Revised finish'
+   hint.textContent=ref?row.native.join(' × '):wipe?'Drag the slider below':row.size.join(' × ')
+   cap.append(label,hint);plate.append(cap,media);view.append(plate)
+   media.style.aspectRatio=(row.size[0]*w)+' / '+(row.size[1]*h)
+   const pct=f=>(f*100)+'%'
+   function putImage(k,container){
+     const image=new Image(),link=element('a')
+     link.href=row[k];link.target='_blank';link.rel='noopener'
+     image.alt=label.textContent+' · '+names[row.key]+' · '+row.frame
+     const [W,H]=ref?row.native:row.size,[a,b,u,v]=ref?row.crop:[0,0,W,H]
+     image.style.width=pct(W/u/w); image.style.height=pct(H/v/h)
+     image.style.left=pct(-(x+a/u)/w);image.style.top=pct(-(y+b/v)/h)
+     image.onerror=()=>{
+        const msg=element('div','missing',ref?'Source frame is local to the research machine.':'Render unavailable.')
+        if(ref){
+          const go=element('a','',row.key==='front'?'Open Frontlines at 3 min 26 s':'Open the IAF footage')
+          go.href='https://www.youtube.com/watch?v='+(row.key==='front'?'aneh4XkzOgY&t=206s':'osG6GuHuBPg&t='+(row.key==='A2'?'187':'216')+'s')
+          go.rel='noopener';go.target='_blank';msg.append(go)
+        }
+        media.replaceChildren(msg)
+     }
+     image.src=row[k]
+     if(container===media){link.append(image);container.append(link)}else container.append(image)
+   }
+   putImage(wipe?'21':kind,media)
+   if(wipe){const over=element('div','edge');putImage('20',over);media.append(over,element('div','divider'))}
+   if(marks){
+     const [u,v]=row.grid
+     for(const [i,p] of (ref?row.photo:row.model).entries()){
+       const a=(p[0]/u-x)/w,b=(p[1]/v-y)/h
+       if(a<0||a>1||b<0||b>1)continue
+       const pt=element('span','pin'+(ref?' warm':''),String(i+1))
+       pt.style.left=pct(a);pt.style.top=pct(b);pt.setAttribute('aria-label',row.marks[i])
+       media.append(pt)
+     }
+   }
+ }
+ $('range').hidden=mode!=='wipe'
+ split()
+ const list=$('legend');list.hidden=!marks;list.replaceChildren()
+ if(marks)row.marks.forEach((label,i)=>{const el=element('span','mini');el.append(element('b','tag',String(i+1)),document.createTextNode(label));list.append(el)})
+}
+function split(){
+ const range=$('range').querySelector('input'),top=document.querySelector('.edge'),rule=document.querySelector('.divider')
+ if(top){top.style.clipPath='inset(0 '+(100-range.value)+'% 0 0)';rule.style.left=range.value+'%'}
+}
+function walk(d){
+ const id=all[(all.indexOf(current)+d+all.length)%all.length]
+ openView(id,!!pairs[id].ref===!!row.ref?mode:'',crop,marks)
+}
+function readHash(){
+ const [k,n,m,...flags]=location.hash.slice(1).split('/')
+ openView(k+'/'+n,m,flags.includes('crop'),flags.includes('marks'),false)
+}
+$('range').querySelector('input').oninput=split
+$('marks').onclick=()=>openView(current,mode,crop,!marks)
+$('detail').onclick=()=>openView(current,mode,!crop,marks)
+$('prev').onclick=()=>walk(-1);$('next').onclick=()=>walk(1)
+window.addEventListener('hashchange',readHash)
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();walk(e.key==='ArrowLeft'?-1:1)}
+})
+readHash()
+</script></body></html>

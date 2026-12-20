@@ -1,0 +1,32 @@
+{
+  "scripts": {
+    "cards.html": "32421c14314648f0de2c23f8ba890728fa4ac7451371a4e4167830989a263b8f",
+    "cards/sequence.js": "4388d8abc046cf0ba2b15ca965c25d2b032ecdf7cac1460782222ab20e3f26f4",
+    "atlas-check.json": "641721488fe8d631b58b2162d26ee1e5e693949b1c351a000e72dff9687ba394"
+  },
+  "runs": [
+    {
+      "width": 1512,
+      "height": 944,
+      "forward": true,
+      "reverse": true,
+      "deepLinks": true,
+      "native": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "forward": true,
+      "reverse": true,
+      "deepLinks": true,
+      "native": true
+    }
+  ],
+  "slotChecks": [
+    1346,
+    84,
+    84,
+    165
+  ],
+  "note": "Full forward and reverse index sweep. Checked the source and destination rectangles on each distinct draw. Visual review uses browser screenshots."
+}

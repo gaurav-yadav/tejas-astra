@@ -1,0 +1,136 @@
+{
+  "revision": "mac-visual-r24",
+  "file": "Tejas-Mk1-visual-r24.blend",
+  "sha256": "f299a0b62205e8c4b9cbaf6433e78c13a3f7e243ac0d458eceb56e66bab6ac6a",
+  "direct_parent": "production/evidence/mac-visual-r23/Tejas-Mk1-visual-r23.blend",
+  "direct_parent_sha256": "02a9001c1c1f2449d5043f4be6fda3cc4684b17de45719a0c54ec09faddf5ac6",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Softer light across the two glare-shield shoulders, on the original hood. The screens, brow opening, canopy travel, eye and all actions stay in place.",
+  "changes": {
+    "SM_TJ_In_Shade": {
+      "base": "43f98b6d4047a413482e06e0299bc889e70f75df0a2260e612f30e2f8bb60810",
+      "before": {
+        "vertices": 560,
+        "points": "4f6037a00b787a680556fcc2bd57a71d7cc92cddad58bb1760a55436c055be8d",
+        "polygons": 496,
+        "smooth": 0
+      },
+      "after": {
+        "vertices": 560,
+        "points": "4f6037a00b787a680556fcc2bd57a71d7cc92cddad58bb1760a55436c055be8d",
+        "polygons": 496,
+        "smooth": 496
+      },
+      "original_bevel": [
+        0.001305584330111742,
+        2,
+        0.49000000953674316
+      ],
+      "bevel": [
+        0.001305584330111742,
+        2,
+        0.49000000953674316
+      ],
+      "sharp": 160,
+      "angle": 43
+    },
+    "SM_TJ_Brow": {
+      "base": "f90bec56b9d2cea03eda6c3bc42d1c439feade242dc53c1a0d7910e745d2bfd4",
+      "before": {
+        "vertices": 130,
+        "points": "bd6837377a042d4f8cdba3c8a28d9345b1c05699706dfa4120cba70084434824",
+        "polygons": 122,
+        "smooth": 0
+      },
+      "after": {
+        "vertices": 412,
+        "points": "55d02333c6b184207b3d43a29ecdff0195b759b5fe6eb0a5862249abedae20d4",
+        "polygons": 410,
+        "smooth": 410
+      },
+      "original_bevel": [
+        0.008999999612569809,
+        2,
+        0.5099999904632568
+      ],
+      "bevel": [
+        0.01600000075995922,
+        5,
+        0.33000001311302185
+      ],
+      "sharp": 28,
+      "angle": 43
+    }
+  },
+  "delta": {
+    "objects": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [
+        "SM_TJ_Brow",
+        "SM_TJ_In_Shade"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "curves": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "slots": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "actions": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/later.py": "dd829fd4cda22907cb1c6229c2c58846aacc13eec95fc5fb7dc3b5cb5df0099f",
+    "production/flight/visual/r24/pass_art.py": "5fc03a674e4849a1fea47682031e4624732b181c9464c327f7a9a308814aef94"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "88602ccb5779efd88199c01119eb8f734df34e0da34fa269638a309d4b872cdc",
+    "shapes": "3efb26f0a56dc1e0bd5bd38f9160fdc51fc8c306a40a2b630697a3f0be7f489d",
+    "curves": "d170e6dc50f19efe5ed81d2727a3bb5a305ff96a9bc4f9b28d0027a9f73157bd",
+    "uvs": "ce7ec9380eafdd44eb9a331fb6869c49a6e24f4278a3faf5721d18009ead7ed5",
+    "slots": "890489a1bf02a5dd81d8270f7f72c7f1f277d391be707087a936bde180bb4cc5",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "ea94ff64eeafa88f529ebd33f5a908e70b9c859cb8e0a6d994021a2acd556131",
+    "packed": "a92587a73cc387c1f6187acdcca232fc75d8200c9f63931959d4866c46a68004"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "88602ccb5779efd88199c01119eb8f734df34e0da34fa269638a309d4b872cdc",
+    "shapes": "d4676980e59e1c1fa53356e59a9d456233d12497423f563d6c15d53d432b9212",
+    "curves": "d170e6dc50f19efe5ed81d2727a3bb5a305ff96a9bc4f9b28d0027a9f73157bd",
+    "uvs": "ce7ec9380eafdd44eb9a331fb6869c49a6e24f4278a3faf5721d18009ead7ed5",
+    "slots": "890489a1bf02a5dd81d8270f7f72c7f1f277d391be707087a936bde180bb4cc5",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "ea94ff64eeafa88f529ebd33f5a908e70b9c859cb8e0a6d994021a2acd556131",
+    "packed": "a92587a73cc387c1f6187acdcca232fc75d8200c9f63931959d4866c46a68004"
+  },
+  "new_data_maps": {}
+}

@@ -1,0 +1,308 @@
+{
+ "sha256": "7501672bf5380e328b9841b29c70cf436235a134391de716b67eba603ddc1852",
+ "parent": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502",
+ "script": "b77705f6ad5b7cf19c96ab3b237f42198f43b16c97699b5641b16b40ca3439e5",
+ "panels": {
+  "L": {
+   "vertices": 432,
+   "edges": 892,
+   "quads": 446,
+   "triangles": 892,
+   "euler": -14,
+   "boundary": 0,
+   "orientation_errors": 0,
+   "area_min": 2.0695239072665572e-05,
+   "UVs": [
+    "UV_Base",
+    "UV_Fuselage",
+    "UV_Deck"
+   ],
+   "signed_volume": 0.005828851868259228,
+   "pad_contact": {
+    "inside_pairs": 207,
+    "outside_pairs": 0
+   }
+  },
+  "R": {
+   "vertices": 432,
+   "edges": 892,
+   "quads": 446,
+   "triangles": 892,
+   "euler": -14,
+   "boundary": 0,
+   "orientation_errors": 0,
+   "area_min": 2.069514630420599e-05,
+   "UVs": [
+    "UV_Base",
+    "UV_Fuselage",
+    "UV_Deck"
+   ],
+   "signed_volume": 0.005828852121218316,
+   "pad_contact": {
+    "inside_pairs": 207,
+    "outside_pairs": 0
+   }
+  }
+ },
+ "skin": {
+  "edges": 328,
+  "open_or_reversed": 0,
+  "inherited_boundary": 126,
+  "boundary_signature": "732129b87daf98c9456823928a68c82464f6b8741c58b4096412128d86ba1c49"
+ },
+ "poses": 101,
+ "first": 0,
+ "last": 50.0,
+ "tests": 6262,
+ "checked": [
+  "Body",
+  "Spine",
+  "FinBase",
+  "Fin",
+  "Rim",
+  "Collar",
+  "AftStrip_L",
+  "AftStripEdge_L",
+  "Wing_L",
+  "AirBrakeLining_L",
+  "AftStrip_R",
+  "AftStripEdge_R",
+  "Wing_R",
+  "AirBrakeLining_R"
+ ],
+ "snapshots": {
+  "0.0": {
+   "L": {
+    "bounds": [
+     [
+      -5.008,
+      -4.14347
+     ],
+     [
+      0.30896,
+      0.72993
+     ],
+     [
+      2.18627,
+      2.52211
+     ]
+    ],
+    "closest_slot_to_body": [
+     0.003412,
+     60
+    ]
+   },
+   "R": {
+    "bounds": [
+     [
+      -5.008,
+      -4.14347
+     ],
+     [
+      -0.72993,
+      -0.30896
+     ],
+     [
+      2.18627,
+      2.52211
+     ]
+    ],
+    "closest_slot_to_body": [
+     0.003417,
+     60
+    ]
+   },
+   "mirror_max": 4.805480091749757e-07
+  },
+  "25.0": {
+   "L": {
+    "bounds": [
+     [
+      -4.98109,
+      -4.14381
+     ],
+     [
+      0.39089,
+      0.87986
+     ],
+     [
+      2.22811,
+      2.77903
+     ]
+    ],
+    "closest_slot_to_body": [
+     0.0039,
+     411
+    ]
+   },
+   "R": {
+    "bounds": [
+     [
+      -4.98109,
+      -4.14381
+     ],
+     [
+      -0.87986,
+      -0.39089
+     ],
+     [
+      2.22811,
+      2.77903
+     ]
+    ],
+    "closest_slot_to_body": [
+     0.003921,
+     411
+    ]
+   },
+   "mirror_max": 5.462855929083633e-07
+  },
+  "50.0": {
+   "L": {
+    "bounds": [
+     [
+      -4.80256,
+      -4.14567
+     ],
+     [
+      0.42684,
+      1.09278
+     ],
+     [
+      2.26128,
+      3.01556
+     ]
+    ],
+    "closest_slot_to_body": [
+     0.003145,
+     409
+    ]
+   },
+   "R": {
+    "bounds": [
+     [
+      -4.80256,
+      -4.14567
+     ],
+     [
+      -1.09278,
+      -0.42684
+     ],
+     [
+      2.26128,
+      3.01556
+     ]
+    ],
+    "closest_slot_to_body": [
+     0.003165,
+     409
+    ]
+   },
+   "mirror_max": 6.107658604359387e-07
+  }
+ },
+ "nearest_vertex": {
+  "AirBrake_L / Body": [
+   0.003145,
+   50.0
+  ],
+  "AirBrake_L / Spine": [
+   0.1444087,
+   0.0
+  ],
+  "AirBrake_L / FinBase": [
+   0.0949573,
+   0.0
+  ],
+  "AirBrake_L / AirBrakeLining_L": [
+   0.0288489,
+   0.0
+  ],
+  "AirBrake_R / Body": [
+   0.003165,
+   50.0
+  ],
+  "AirBrake_R / Spine": [
+   0.1444087,
+   0.0
+  ],
+  "AirBrake_R / FinBase": [
+   0.094955,
+   0.0
+  ],
+  "AirBrake_R / AirBrakeLining_R": [
+   0.0288489,
+   0.0
+  ]
+ },
+ "intersections": {
+  "art contacts / AirBrakeDiagonal_L / AirBrakeLining_L": {
+   "first": 0.0,
+   "poses": 101,
+   "most": 118,
+   "last": 50.0,
+   "at": 0.5,
+   "material_pairs": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "near": [
+    [
+     -4.88908,
+     0.47508,
+     2.32433
+    ],
+    [
+     -4.88908,
+     0.47508,
+     2.32433
+    ]
+   ]
+  },
+  "art contacts / AirBrakeDiagonal_R / AirBrakeLining_R": {
+   "first": 0.0,
+   "poses": 101,
+   "most": 118,
+   "last": 50.0,
+   "at": 2.0,
+   "material_pairs": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "near": [
+    [
+     -4.88944,
+     -0.48324,
+     2.31534
+    ],
+    [
+     -4.88944,
+     -0.48324,
+     2.31534
+    ]
+   ]
+  }
+ },
+ "stretched_detail_misses": [],
+ "note": "Static poses in a disposable Blender process. The diagonal is a graphic accent. Contacts within the accent assembly are reported separately from the moving face, skin, wing and fixed livery checks. Distances are sampled model coordinates. No animation, hidden mechanism, physical clearance or continuous sweep is established."
+}

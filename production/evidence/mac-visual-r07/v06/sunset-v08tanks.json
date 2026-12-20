@@ -1,0 +1,494 @@
+{
+  "source": "Tejas-Mk1-visual-r06.blend",
+  "sha256": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+  "blender": "5.1.1",
+  "script": "4be394fae6eedcb9d249da7ab2171f539cadbd8a8ef688e6676de64ed58fd1d9",
+  "base_recipe": "613195ae3d0d0d80bf71b19929610e2192a15e95b0d2f98fd53aced4da9a53b8",
+  "depth_recipe": "d0733012f2eeb97135c98a2b70de86b5e3e2c695e3c7f540f4a1387b9f64212e",
+  "plate_registration": "6a383ebb194cdaaab3b3afc887808db878b51412ff7dc8d9442b3d8903498385",
+  "more_lenses": "6b8a38616f57dc2021f7ce86dff370565a403b7077ecb5be5ed697289fd7f306",
+  "quality": "medium",
+  "photos": {
+    "v08tanks-sunset.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "sunset",
+        "lamp_colour": [
+          1.0,
+          0.4819999933242798,
+          0.16599999368190765
+        ],
+        "light_position": null,
+        "window_size": null,
+        "resolution": [
+          1395,
+          662
+        ],
+        "samples": 14,
+        "sweep": false,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 5.300000190734863,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          1.4506100416183472,
+          -7.66335759294634e-08,
+          -1.945788025856018
+        ],
+        "sun_angle": 0.027925267815589905,
+        "transform": [
+          [
+            0.9831193685531616,
+            -0.030762208625674248,
+            -0.1803607940673828,
+            -4.167930603027344
+          ],
+          [
+            -0.17877762019634247,
+            0.04818868264555931,
+            -0.9827086925506592,
+            -34.69127655029297
+          ],
+          [
+            0.03892163932323456,
+            0.9983644485473633,
+            0.04187563434243202,
+            3.6596169471740723
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 4.007507801055908,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.19200000166893005,
+        "lamps": {
+          "Key": 98.784,
+          "Edge": 114.534,
+          "Fill": 53.802,
+          "Review \u2022 long white card": 41.958,
+          "Review \u2022 low fill": 20.034,
+          "Review \u2022 rim": 18.774,
+          "Review \u2022 well bounce": 18.27,
+          "Studio \u2022 low card R": 6.804,
+          "Studio \u2022 low card L": 7.938,
+          "Review \u00b7 canopy bounce": 0.5544,
+          "Review \u00b7 side bounce": 1.197
+        },
+        "optional_pair": true
+      },
+      "sha256": "1895f2fae90561a159da55fa30ae550f46acda7ed894e2f80de49721f7997876",
+      "seconds": 12.43
+    },
+    "pf-sunset.png": {
+      "recipe": {
+        "frame": 241,
+        "light": "sunset",
+        "lamp_colour": [
+          1.0,
+          0.4819999933242798,
+          0.16599999368190765
+        ],
+        "light_position": null,
+        "window_size": null,
+        "resolution": [
+          1504,
+          637
+        ],
+        "samples": 14,
+        "sweep": false,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 5.300000190734863,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          1.4506100416183472,
+          -7.66335759294634e-08,
+          -1.945788025856018
+        ],
+        "sun_angle": 0.027925267815589905,
+        "transform": [
+          [
+            0.9683752059936523,
+            0.24949835240840912,
+            -1.0905919722858926e-08,
+            -0.2392195165157318
+          ],
+          [
+            0.0,
+            -4.371138828673793e-08,
+            -1.0,
+            -34.999996185302734
+          ],
+          [
+            -0.24949835240840912,
+            0.9683752059936523,
+            -4.2329027394316654e-08,
+            1.8328388929367065
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 15.448665618896484,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.19200000166893005,
+        "lamps": {
+          "Key": 98.784,
+          "Edge": 114.534,
+          "Fill": 53.802,
+          "Review \u2022 long white card": 41.958,
+          "Review \u2022 low fill": 20.034,
+          "Review \u2022 rim": 18.774,
+          "Review \u2022 well bounce": 18.27,
+          "Studio \u2022 low card R": 6.804,
+          "Studio \u2022 low card L": 7.938,
+          "Review \u00b7 canopy bounce": 0.5544,
+          "Review \u00b7 side bounce": 1.197
+        }
+      },
+      "sha256": "396351a177c6e33b503ade408656ce9bddcb1ee143a9f582e500f78a0972d015",
+      "seconds": 5.34
+    },
+    "nw-sunset.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "sunset",
+        "lamp_colour": [
+          1.0,
+          0.4819999933242798,
+          0.16599999368190765
+        ],
+        "light_position": null,
+        "window_size": null,
+        "resolution": [
+          1488,
+          582
+        ],
+        "samples": 14,
+        "sweep": false,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 5.300000190734863,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          1.4506100416183472,
+          -7.66335759294634e-08,
+          -1.945788025856018
+        ],
+        "sun_angle": 0.027925267815589905,
+        "transform": [
+          [
+            -0.9994925856590271,
+            0.03185296803712845,
+            1.392337467542859e-09,
+            1.0100377798080444
+          ],
+          [
+            0.0,
+            -4.371138828673793e-08,
+            1.0,
+            35.0
+          ],
+          [
+            0.03185296803712845,
+            0.9994925856590271,
+            4.368920869524118e-08,
+            1.6921123266220093
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 17.267282485961914,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.19200000166893005,
+        "lamps": {
+          "Key": 98.784,
+          "Edge": 114.534,
+          "Fill": 53.802,
+          "Review \u2022 long white card": 41.958,
+          "Review \u2022 low fill": 20.034,
+          "Review \u2022 rim": 18.774,
+          "Review \u2022 well bounce": 18.27,
+          "Studio \u2022 low card R": 6.804,
+          "Studio \u2022 low card L": 7.938,
+          "Review \u00b7 canopy bounce": 0.5544,
+          "Review \u00b7 side bounce": 1.197
+        }
+      },
+      "sha256": "9f01814f3796d72c45533755596855051eb15b98873ca7376a9e4c15d5dc7a9c",
+      "seconds": 4.25
+    },
+    "v02@337-sunset.png": {
+      "recipe": {
+        "frame": 337,
+        "light": "sunset",
+        "lamp_colour": [
+          1.0,
+          0.4819999933242798,
+          0.16599999368190765
+        ],
+        "light_position": null,
+        "window_size": null,
+        "resolution": [
+          1011,
+          400
+        ],
+        "samples": 14,
+        "sweep": false,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 5.300000190734863,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          1.4506100416183472,
+          -7.66335759294634e-08,
+          -1.945788025856018
+        ],
+        "sun_angle": 0.027925267815589905,
+        "transform": [
+          [
+            -0.9741293787956238,
+            0.0356411337852478,
+            0.22316297888755798,
+            8.062294006347656
+          ],
+          [
+            0.22396956384181976,
+            0.02046859636902809,
+            0.974381148815155,
+            34.11942672729492
+          ],
+          [
+            0.030160216614603996,
+            0.9991550445556641,
+            -0.027921590954065323,
+            1.5649727582931519
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 14.302571296691895,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.19200000166893005,
+        "lamps": {
+          "Key": 98.784,
+          "Edge": 114.534,
+          "Fill": 53.802,
+          "Review \u2022 long white card": 41.958,
+          "Review \u2022 low fill": 20.034,
+          "Review \u2022 rim": 18.774,
+          "Review \u2022 well bounce": 18.27,
+          "Studio \u2022 low card R": 6.804,
+          "Studio \u2022 low card L": 7.938,
+          "Review \u00b7 canopy bounce": 0.5544,
+          "Review \u00b7 side bounce": 1.197
+        }
+      },
+      "sha256": "db4317cc8feb516a2774b8488de953924483ee7c9a9c0994f30fac743c172364",
+      "seconds": 2.38
+    },
+    "event-sunset.png": {
+      "recipe": {
+        "frame": 337,
+        "light": "sunset",
+        "lamp_colour": [
+          1.0,
+          0.4819999933242798,
+          0.16599999368190765
+        ],
+        "light_position": null,
+        "window_size": null,
+        "resolution": [
+          1746,
+          669
+        ],
+        "samples": 14,
+        "sweep": false,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 5.300000190734863,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          1.4506100416183472,
+          -7.66335759294634e-08,
+          -1.945788025856018
+        ],
+        "sun_angle": 0.027925267815589905,
+        "transform": [
+          [
+            0.8265114426612854,
+            0.093309685587883,
+            -0.5551325678825378,
+            -19.10920524597168
+          ],
+          [
+            -0.5615810751914978,
+            0.20465242862701416,
+            -0.801713228225708,
+            -27.69939613342285
+          ],
+          [
+            0.03880162537097931,
+            0.9743770956993103,
+            0.22154852747917175,
+            9.831887245178223
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 12.300715446472168,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.19200000166893005,
+        "lamps": {
+          "Key": 98.784,
+          "Edge": 114.534,
+          "Fill": 53.802,
+          "Review \u2022 long white card": 41.958,
+          "Review \u2022 low fill": 20.034,
+          "Review \u2022 rim": 18.774,
+          "Review \u2022 well bounce": 18.27,
+          "Studio \u2022 low card R": 6.804,
+          "Studio \u2022 low card L": 7.938,
+          "Review \u00b7 canopy bounce": 0.5544,
+          "Review \u00b7 side bounce": 1.197
+        }
+      },
+      "sha256": "07b1905b1db0c3c8f32023ce332cffcdaa92b3a0129195bb2a848d69b05faae6",
+      "seconds": 7.7
+    },
+    "v09-sunset.png": {
+      "recipe": {
+        "frame": 1,
+        "light": "sunset",
+        "lamp_colour": [
+          1.0,
+          0.4819999933242798,
+          0.16599999368190765
+        ],
+        "light_position": null,
+        "window_size": null,
+        "resolution": [
+          1480,
+          776
+        ],
+        "samples": 14,
+        "sweep": false,
+        "clip_start": 0.012000000104308128,
+        "world": "Studio \u2022 cool horizon",
+        "sun": 5.300000190734863,
+        "window": 0.0,
+        "type": "ORTHO",
+        "sun_direction": [
+          1.4506100416183472,
+          -7.66335759294634e-08,
+          -1.945788025856018
+        ],
+        "sun_angle": 0.027925267815589905,
+        "transform": [
+          [
+            0.9384446144104004,
+            0.06766559183597565,
+            -0.3387373983860016,
+            -16.025264739990234
+          ],
+          [
+            -0.3379931151866913,
+            -0.02251078560948372,
+            -0.9408793449401855,
+            -31.425535202026367
+          ],
+          [
+            -0.07129039615392685,
+            0.997454047203064,
+            0.0017453762702643871,
+            2.2106802463531494
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "shift": [
+          0.0,
+          0.0
+        ],
+        "span": 4.793316841125488,
+        "lens_mm": null,
+        "exposure": -0.27000001072883606,
+        "look": "AgX - Medium High Contrast",
+        "background": 0.19200000166893005,
+        "lamps": {
+          "Key": 98.784,
+          "Edge": 114.534,
+          "Fill": 53.802,
+          "Review \u2022 long white card": 41.958,
+          "Review \u2022 low fill": 20.034,
+          "Review \u2022 rim": 18.774,
+          "Review \u2022 well bounce": 18.27,
+          "Studio \u2022 low card R": 6.804,
+          "Studio \u2022 low card L": 7.938,
+          "Review \u00b7 canopy bounce": 0.5544,
+          "Review \u00b7 side bounce": 1.197
+        }
+      },
+      "sha256": "af8e61f09631a3592ccae97600dcb6e2818143e3213d8c1424aeba1327a246f6",
+      "seconds": 11.18
+    }
+  }
+}

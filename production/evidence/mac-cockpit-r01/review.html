@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src 'self' file:;connect-src 'none';base-uri 'none'">
+<title>Tejas Mk1 · View from the seat</title>
+<style>
+:root{color-scheme:dark;--ink:#edf3f3;--aqua:#a1e5d5;--light:#b3c5cf;--line:#32434f;--bg:#10181f;--muted:#8198a6;--amber:#f2bf81}
+*{box-sizing:border-box}body{margin:0;font:15px/1.48 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:1720px;margin:auto;padding:22px clamp(14px,3vw,50px) 34px}a{color:var(--aqua);text-underline-offset:4px}h1,h2,p,figure{margin:0}h1{letter-spacing:-.045em;font-size:clamp(28px,3vw,44px);line-height:1.15;margin:7px 0}h2{letter-spacing:-.02em;font-size:22px;line-height:1.25}
+header,.flex,.nav,.toolbar,.filebar,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.flex,.nav{justify-content:start}.kicker,.micro,.count,.tag{font:600 12px/1.5 ui-monospace,Menlo,monospace;letter-spacing:.075em;text-transform:uppercase;color:var(--aqua)}.kicker{display:flex;gap:12px;align-items:center}.kicker:before{display:inline-block;content:"";width:26px;height:2px;background:var(--aqua)}.tag{color:var(--amber)}.micro{color:var(--muted);letter-spacing:.045em}.desc,footer,.filebar{color:var(--light);font-size:14px}
+button,a.primary,a.open{appearance:none;cursor:pointer;background:#1c2a34;display:inline-flex;align-items:center;justify-content:center;border-radius:5px;padding:.54em .86em;color:#e7eff2;border:1px solid #334652;font:inherit;white-space:nowrap;text-decoration:none;line-height:1.4}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #f6bf7c;outline-offset:3px}a.primary,button[aria-pressed=true]{background:var(--aqua);color:#0c2124;border-color:var(--aqua)}button:hover,a.open:hover,a.primary:hover{border-color:white}
+.nav{gap:22px;border-bottom:1px solid var(--line);margin:10px 0 18px}
+.nav button{font-weight:550;color:#aebfca;border:none;border-radius:0;background:none;padding:11px 0;border-bottom:3px solid transparent}
+.nav button[aria-pressed=true]{color:var(--aqua);border-bottom-color:var(--aqua)}.nav button:hover{color:#fff}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(263px,21%);gap:clamp(18px,2.1vw,38px)}
+figure{min-width:0}.viewer{overflow:hidden;position:relative;border-radius:6px;background:#0a1116;isolation:isolate}.viewer img{width:100%;display:block}.layer{position:absolute;inset:0;overflow:hidden;pointer-events:none}.rule{position:absolute;cursor:ew-resize;height:100%;top:0;left:50%;width:2px;background:#f5ffff;box-shadow:0 0 3px #14252e;transform:translateX(-50%);pointer-events:none}.rule:after{content:"↔";display:grid;place-items:center;width:38px;height:38px;border:2px solid white;border-radius:50%;background:#11232dd9;color:white;position:absolute;top:48%;left:50%;font-size:22px;transform:translate(-50%,-50%)}input#reveal{margin:0;appearance:none;background:transparent;position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}input#reveal::-webkit-slider-thumb{appearance:none;width:2px;height:54px}.viewer:has(input:focus-visible){outline:3px solid var(--amber)}.marker{position:absolute;top:12px;background:#0d1720dd;padding:4px 10px;border-radius:3px;color:white;font:600 12px/1.5 ui-monospace,monospace;pointer-events:none}
+[hidden]{display:none!important}.toolbar{padding:12px 0;gap:12px;font-size:14px}.toolbar .flex{gap:6px}.toolbar button{font-size:13px}.toolbar #full{margin-left:auto}
+#deck{display:flex;flex-wrap:wrap;gap:6px;margin:15px 0 19px}#deck button{font-size:14px;flex:1;padding:.59em .64em}aside .head{display:flex;justify-content:space-between;align-items:center;padding:0 0 10px;border-bottom:1px solid var(--line)}aside .head button{font-size:16px;min-height:32px;min-width:34px;padding:2px 7px}.count{letter-spacing:.02em}#summary{margin:10px 0 12px;font-size:15px;color:#c9d6de}#meta{padding-top:14px;margin-top:14px;border-top:1px solid var(--line)}#lens{margin:7px 0;color:var(--light);font-variant-numeric:tabular-nums}#reading{margin:14px 0 0;color:var(--aqua);font:600 15px/1.4 ui-monospace,monospace}#reading.amber{color:var(--amber)}.filebar{border-top:1px solid var(--line);padding-top:16px;margin-top:14px}.filebar .flex{gap:18px}footer{align-items:start;gap:18px;margin:20px 0 0}footer p{max-width:84ch}kbd{font:13px/1 ui-monospace,monospace;border:1px solid #50626c;padding:1px 5px;border-radius:4px}#error{color:var(--amber);padding:18px}#hint{max-width:92ch}
+@media(max-width:1000px){article{grid-template-columns:1fr;gap:5px}.nav{gap:18px}#deck{margin:10px 0}aside .head{padding:8px 0}#meta{padding-top:10px;margin-top:10px}.filebar .flex{gap:12px}.tag{font-size:11px}}
+@media(max-width:610px){main{padding:16px 13px}header .flex{font-size:14px}.nav{gap:14px;margin:10px 0 12px}.nav button{font-size:14px;padding:7px 0}.toolbar{font-size:13px}.toolbar button{padding:.45em .65em}.marker{font-size:10px;top:6px}.kicker{font-size:11px}.filebar .flex{gap:12px}#deck button{padding:.5em .68em}h2{font-size:19px}}
+</style></head>
+<body><main>
+<header><div><div class="kicker">Tejas Mk1 &nbsp; / &nbsp; Mac cockpit &nbsp; r01</div><h1>View from the seat</h1></div>
+<div class="flex"><a class="open" href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-cockpit-r01/Tejas-Mk1-cockpit-r01.blend" download>Blender study ↓</a><a class="primary" href="../../flight/cockpit/displays/index.html">Try the instruments ↗</a></div></header>
+<nav class="nav" id="nav" aria-label="Review sections"></nav>
+<article><figure>
+<div class="viewer">
+<img id="image" alt="">
+<div id="layer" class="layer" hidden><img id="prior" alt="Same camera before the cockpit was added"></div>
+<div id="split" hidden>
+<div class="rule" id="rule"></div><span class="marker" style="left:12px">P5-r04</span><span class="marker" style="right:12px">Mac r01</span>
+<input id="reveal" aria-label="Drag to compare the parent on the left and the study on the right" type="range" min="0" max="100" value="50">
+</div><p id="error" hidden>Capture unavailable locally. Keep the review files together.</p>
+</div>
+<div class="toolbar"><div class="flex" id="compare">
+<button data-view="after">Study</button><button data-view="mix">Split view</button><button data-view="before">Original</button></div>
+<a href="#" id="full" target="_blank" rel="noopener">Open full size ↗</a></div>
+<figcaption class="desc" id="hint"></figcaption></figure>
+<aside>
+<div class="head"><span class="count" id="count"></span><div class="flex"><button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></div></div>
+<div id="deck" aria-label="Choose a view"></div>
+<div aria-live="polite"><h2 id="title"></h2><div id="reading"></div><p id="summary"></p></div>
+<div id="meta"><div id="stamp" class="tag">Test data · Still render</div><p id="lens"></p></div>
+</aside></article>
+<div class="filebar"><div class="flex"><a href="../../flight/cockpit/references.html">Annotated photos</a><a href="../../flight/cockpit/LAYOUT.md">Layout brief</a><a href="../../flight/cockpit/CONNECTIONS.md">DCS connections</a><a href="review.md">Review notes</a></div><div class="flex"><a href="study.json">Build record</a><a href="reopen.json">Reopen check</a><a href="browser.json">Display checks</a></div></div>
+<footer><p>One provisional eye position. The runway and landscape are alignment aids. The two active screens use synthetic presets on a parked model. The lower display has no assigned page. Camera angles and controls are visual estimates. DCS integration is untested.</p><span><kbd>←</kbd> <kbd>→</kbd> &nbsp; Step through views</span></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id),img=$('image'),old=$('prior')
+const camera='92° horizontal · 17° down · 1920 × 1080'
+const presets={"level":{"label":"Level","iasKt":245,"verticalSpeedFpm":0},"climb":{"label":"Climb","iasKt":286,"verticalSpeedFpm":1500},"descent":{"label":"Descent","iasKt":312,"verticalSpeedFpm":-1000},"zero":{"label":"Zero","iasKt":0,"verticalSpeedFpm":0},"lost":{"label":"Lost","iasKt":null,"verticalSpeedFpm":null},"restored":{"label":"Restored","iasKt":268,"verticalSpeedFpm":500}}
+const sections=[
+['Seated view','Keep the same eye position. Use Split view on Level to compare the old shroud and inward reflections. The needle should return to the centre when Level is selected again.',[
+['Level','forward','Both readings in view','Check the runway centreline through the unmarked glass, then read the two outer screens. The stick reaches the lower edge of the centre screen.','level',true],
+['Climb','forward-climb','Needle above centre','The needle angles up and the readout carries a plus sign. The exterior stays parked throughout this screen test.','climb'],
+['Descent','forward-descent','Needle below centre','The needle angles down and the signed readout changes with it. Choose Level to check the return to zero.','descent'],
+['Zero','forward-zero','A valid zero','The left display shows a numeric zero with units. The right needle still points to the centre.','zero'],
+['Lost','forward-lost','No stale readings','The number and the needle both clear on loss. The two outside screens say DATA LOST. The centre says PAGE.','lost'],
+['Restored','forward-restored','A new valid sample','A fresh value and one needle return. The restored readings differ from the initial preset.','restored'],
+['Shade','forward-shade','Level in shade','The studio illumination is reduced. The test screen graphics and brightness stay the same.','level'],
+['Lost in shade','forward-lost-shade','Data loss in shade','Distinguish unavailable values from a valid zero even with the cockpit in shadow.','lost']
+]],
+['Around the seat','All views here pivot about the same provisional eye. Panel detail alone uses a narrower lens. The upper standbys, keypad, stick and side controls are static forms.',[
+['Panel','panel','Panel detail','Two small standby faces sit above the active pair. A central keypad projects over the lower display.','level',false,'63° horizontal · 30° down · detail only'],
+['Level gaze','level-eye','Looking straight ahead','The centreline runs between the HUD supports. The main screens fall below the lower edge when looking exactly level. The review view is tilted down to include them.',null,false,'92° horizontal · 0° pitch'],
+['Left','left','Left shoulder','Look past the harness to the sill. The existing vacant seat is close to the camera.',null,false,'99° left · 8° down'],
+['Right','right','Right shoulder','Check the opposite edge of the seat and the raised sidewall. The camera remains on the centreline.',null,false,'99° right · 8° down'],
+['Rear L','turn-L','Far left glance','The existing head pad blocks part of the rear field. No head translation or leaning is modelled.',null,false,'144° left · 11° down'],
+['Rear R','turn-R','Far right glance','Compare against the opposite shoulder. Actual eye travel and rear visibility remain unknown.',null,false,'144° right · 11° down'],
+['Console L','console-L','Throttle side','The throttle sits just ahead of the bolster, beside a shallow bank. Its size and position are estimates.',null,false,'44° left · 54° down'],
+['Console R','console-R','Right switch bank','The right bank has distinct blank keys. The reference photographs show only the forward ends of the side banks.',null,false,'44° right · 54° down'],
+['Leg space','lap','Two foot recesses','The seat is empty. Two visual leg spaces flank the grip. Physical fit remains unverified.',null,false,'92° horizontal · 55° down'],
+['Open','forward-open','Open from the seat','The canopy and attached trim move with the original pose. The forward screen and HUD remain in place.','level',false,camera+' · frame 73']
+]],
+['Exterior','Use Split view or switch between Original and Study. The cameras, energy settings and poses are matched for each pair. These are studio comparisons with the runway backdrop hidden.',[
+['Left shut','ext-L','Port · closed','Check for anything protruding through the glass or sill. The exterior paint and silhouette come from the master.',null,true,'Studio · frame 1'],
+['Left open','ext-L-open','Port · open','Look across the empty seat toward the far rim. The moving shell opens to aircraft right.',null,true,'Studio · frame 73'],
+['Right shut','ext-R','Starboard · closed','Check the existing forward bow and seal, head pad, windscreen and offset projection.',null,true,'Studio · frame 1'],
+['Right open','ext-R-open','Starboard · open','The raised shell is in front of the seat in this projection. Use the high view to look past it.',null,true,'Studio · frame 73'],
+['High','high-open','Through the opening','The nose points left. Inspect the toe spaces, side rails, centre grip and empty cushion together.',null,true,'High oblique · frame 73'],
+['Behind','deck-open','Panel from above','An oblique view over the shoulder gives context for the depth of the panel and both side banks.',null,false,'Rear oblique · frame 73'],
+['Quarter','quarter','Whole-aircraft check','The P5-r04 right-quarter camera is reused. The root exterior remains the accepted master. The optional tanks are hidden.',null,true,'Parked · frame 1 · clean']
+]],
+['Browser','These are captures of the separate offline page. The same canvas images are used as packed textures for the level preset in Blender. Other presets are loaded in the render process only.',[
+['Climb','browser-climb','Browser · climb','Use keys 1–6 for presets, P or either PAGE bezel to switch pages, and − or + for brightness.','climb',false,'Offline HTML · no simulator connection'],
+['Data loss','browser-lost','Browser · unavailable','Loss removes the readings and needle. An unsupported page is distinct from missing data. Open the interactive demo to try recovery.','lost',false,'Offline HTML · no simulator connection']
+]]]
+let group=0,index=0,mode='after'
+function button(text,fn){const b=document.createElement('button');b.textContent=text;b.onclick=fn;return b}
+function activate(id,n){[...$(id).children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)))}
+function wipe(){const x=$('reveal').value+'%';$('layer').style.clipPath='inset(0 calc(100% - '+x+') 0 0)';$('rule').style.left=x}
+function present(which){
+ const [key,file,title,desc,preset,compare,lens]=sections[group][2][index]
+ mode=compare?which:'after';const split=mode==='mix'
+ $('compare').hidden=!compare;$('split').hidden=$('layer').hidden=!split
+ $('compare').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===mode)))
+ const parent='before-'+file+'.png',after=file+'.png',show=mode==='before'?parent:after
+ if(img.getAttribute('src')!==show){$('error').hidden=true;img.src=show}
+ if(split){old.src=parent;wipe()}
+ img.alt=mode==='before'?'P5-r04 · '+title:'Mac r01 · '+title;$('full').href=show
+ $('title').textContent=mode==='before'?'Original · P5-r04':title
+ $('summary').textContent=mode==='before'&&group===0?'The exterior view used a blank forward housing. The original glass looks dark from this eye position.':desc
+ $('lens').textContent=lens||(group===0?camera:'92° horizontal')
+ $('stamp').textContent=group===3?'TEST DATA · browser capture':mode==='before'?'P5-r04 · original':group===2?'Mac r01 · Blender still':'TEST DATA · Blender still'
+ const p=presets[preset]
+ $('reading').hidden=!p||mode==='before'
+ if(p){$('reading').className=p.iasKt===null?'amber':'';$('reading').textContent=p.iasKt===null?'DATA LOST':p.iasKt+' KT   /   '+(p.verticalSpeedFpm>0?'+':'')+String(p.verticalSpeedFpm).replace('-','−')+' FT/MIN'}
+}
+function select(i){
+ const list=sections[group][2];index=(i+list.length)%list.length
+ $('count').textContent=String(index+1).padStart(2,'0')+' / '+String(list.length).padStart(2,'0')
+ activate('deck',index);present(group===2?mode:'after')
+}
+function section(i){
+ group=i;mode='after';activate('nav',i);$('deck').replaceChildren()
+ sections[i][2].forEach(([title],k)=>$('deck').append(button(title,()=>select(k))))
+ $('hint').textContent=sections[i][1];select(0)
+}
+for (const el of [old,img])el.onerror=()=>{$('error').hidden=false}
+sections.forEach(([title],i)=>$('nav').append(button(title,()=>section(i))))
+$('back').onclick=()=>select(index-1);$('next').onclick=()=>select(index+1)
+$('reveal').oninput=wipe
+for(const b of $('compare').querySelectorAll('button'))b.onclick=()=>present(b.dataset.view)
+document.onkeydown=e=>{if(e.target.tagName==='INPUT'||e.metaKey||e.ctrlKey||e.altKey)return;if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();select(index+(e.key==='ArrowRight'?1:-1))}}
+section(0)
+</script></body></html>

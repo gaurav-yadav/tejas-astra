@@ -1,0 +1,91 @@
+{
+  "file": "checks.html",
+  "sha256": "d589fcc964af7663f1f968e729908417045c5e245a2bf63ff26695c432162abc",
+  "browser": "Chrome/159.0.8154.112",
+  "offline": true,
+  "tests": [
+    {
+      "width": 1440,
+      "height": 980,
+      "paths": 49
+    },
+    {
+      "width": 390,
+      "height": 990,
+      "paths": 49
+    },
+    {
+      "width": 320,
+      "height": 880,
+      "paths": 21
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "paths": 21
+    },
+    {
+      "width": 1024,
+      "height": 890,
+      "paths": 21
+    },
+    {
+      "width": 1728,
+      "height": 1070,
+      "paths": 21
+    }
+  ],
+  "routes": [
+    "maps/cheekR",
+    "maps/cheekL",
+    "maps/v08",
+    "maps/wholeR",
+    "maps/wholeL",
+    "maps/shoulderR",
+    "maps/shoulderL",
+    "maps/top",
+    "layers/wholeR",
+    "layers/wholeL",
+    "layers/top",
+    "sills/insideR/day",
+    "sills/insideR/shade",
+    "sills/insideL/day",
+    "sills/insideL/shade",
+    "sills/aftR/day",
+    "sills/aftR/shade",
+    "sills/aftL/day",
+    "sills/aftL/shade",
+    "sills/railR/day",
+    "sills/railR/shade",
+    "sills/railL/day",
+    "sills/railL/shade",
+    "recess/mainR/day",
+    "recess/mainR/shade",
+    "recess/mainL/day",
+    "recess/mainL/shade",
+    "grip/grip/day",
+    "grip/grip/shade",
+    "strip/stripR",
+    "strip/stripL",
+    "rear/offsetR",
+    "rear/offsetL",
+    "rear/parentR",
+    "rear/parentL",
+    "rear/macroR",
+    "rear/macroL",
+    "rear/singh",
+    "rear/hal",
+    "rear/aw",
+    "rear/v08",
+    "arch/film",
+    "arch/confirm",
+    "arch/poses",
+    "arch/parent",
+    "arch/glare",
+    "arch/other",
+    "arch/excluded",
+    "arch/motion"
+  ],
+  "controls": "Pressed states, matched render sizes, rear image crop coverage, mark and full-frame switches, colour/grey, wheel crop, enlarged mobile rail, record and return links.",
+  "unexpectedRequestsOrScriptErrors": []
+}

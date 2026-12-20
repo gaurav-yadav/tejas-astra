@@ -1,0 +1,265 @@
+{
+  "revision": "mac-visual-r16",
+  "file": "Tejas-Mk1-visual-r16.blend",
+  "sha256": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+  "direct_parent": "production/evidence/mac-visual-r15/Tejas-Mk1-visual-r15.blend",
+  "direct_parent_sha256": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Refit the fixed aft light strips towards the closed lower corners of both air brakes. Broaden the top of the rudder within the same fin outline and reduce the bright gap at its foot. Preserve timing.",
+  "changes": {
+    "shift_in_model_space": 0.205,
+    "fit": {
+      "SM_TJ_AftStrip_L": {
+        "points": 26,
+        "original_offset": [
+          0.0034000277519226074,
+          0.0034000277519226074
+        ],
+        "final_offset": 0.0034,
+        "centre": [
+          -5.070000061622033,
+          0.6553707993947543,
+          2.099000096321106
+        ]
+      },
+      "SM_TJ_AftStripEdge_L": {
+        "points": 42,
+        "original_offset": [
+          0.0026000142097473145,
+          0.0026000142097473145
+        ],
+        "final_offset": 0.0026,
+        "centre": [
+          -5.0700001035417825,
+          0.6543876046226138,
+          2.0989999771118164
+        ]
+      },
+      "SM_TJ_AftStrip_R": {
+        "points": 26,
+        "original_offset": [
+          0.0034000277519226074,
+          0.0034000277519226074
+        ],
+        "final_offset": 0.0034,
+        "centre": [
+          -5.070000061622033,
+          -0.6552957754868728,
+          2.099000096321106
+        ]
+      },
+      "SM_TJ_AftStripEdge_R": {
+        "points": 42,
+        "original_offset": [
+          0.0026000142097473145,
+          0.0026000142097473145
+        ],
+        "final_offset": 0.0026,
+        "centre": [
+          -5.0700001035417825,
+          -0.6543183355104356,
+          2.0989999771118164
+        ]
+      }
+    },
+    "fin": {
+      "lower": -0.166,
+      "upper": 0.255,
+      "geometry": {
+        "Fin": {
+          "modified": 16,
+          "topology": {
+            "vertices": 70,
+            "edges": 121,
+            "faces": 53,
+            "boundary": 0,
+            "smallest_face": 0.00026545673608779907,
+            "volume": 0.43539506153642726
+          }
+        },
+        "FinRear": {
+          "modified": 14,
+          "topology": {
+            "vertices": 16,
+            "edges": 22,
+            "faces": 8,
+            "boundary": 0,
+            "smallest_face": 0.0035310343373566866,
+            "volume": 0.04553376486080206
+          }
+        },
+        "FinInnerEdge": {
+          "modified": 22,
+          "topology": {
+            "vertices": 24,
+            "edges": 44,
+            "faces": 22,
+            "boundary": 0,
+            "smallest_face": 0.0001844615617301315,
+            "volume": 0.002586266928691431
+          }
+        },
+        "FinBoundary_L": {
+          "modified": 32,
+          "topology": {
+            "vertices": 32,
+            "edges": 48,
+            "faces": 18,
+            "boundary": 0,
+            "smallest_face": 7.421960617648438e-05,
+            "volume": 9.136586447414628e-05
+          }
+        },
+        "FinBoundary_R": {
+          "modified": 32,
+          "topology": {
+            "vertices": 32,
+            "edges": 48,
+            "faces": 18,
+            "boundary": 0,
+            "smallest_face": 7.421906775562093e-05,
+            "volume": 9.136440451093953e-05
+          }
+        },
+        "FinFootBreak_L": {
+          "modified": 32,
+          "topology": {
+            "vertices": 32,
+            "edges": 48,
+            "faces": 18,
+            "boundary": 0,
+            "smallest_face": 5.7945038861362264e-05,
+            "volume": 3.6023562477488865e-05
+          }
+        },
+        "FinFootBreak_R": {
+          "modified": 32,
+          "topology": {
+            "vertices": 32,
+            "edges": 48,
+            "faces": 18,
+            "boundary": 0,
+            "smallest_face": 5.794776734546758e-05,
+            "volume": 3.600643272004135e-05
+          }
+        },
+        "FinTopBreak_L": {
+          "modified": 32,
+          "topology": {
+            "vertices": 32,
+            "edges": 48,
+            "faces": 18,
+            "boundary": 0,
+            "smallest_face": 5.794873140985146e-05,
+            "volume": 3.169508207779573e-05
+          }
+        },
+        "FinTopBreak_R": {
+          "modified": 32,
+          "topology": {
+            "vertices": 32,
+            "edges": 48,
+            "faces": 18,
+            "boundary": 0,
+            "smallest_face": 5.794514436274767e-05,
+            "volume": 3.168467112020111e-05
+          }
+        }
+      },
+      "rest_pose_error": 4.76837158203125e-07,
+      "note": "Inclination and edge backing are visual estimates. The original animation keys remain untouched."
+    }
+  },
+  "delta": {
+    "objects": {
+      "new": [],
+      "changed": [
+        "CTRL_TJ_FinRear",
+        "FRAME_TJ_FinRear",
+        "SM_TJ_FinBoundary_L",
+        "SM_TJ_FinBoundary_R",
+        "SM_TJ_FinFootBreak_L",
+        "SM_TJ_FinFootBreak_R",
+        "SM_TJ_FinRear",
+        "SM_TJ_FinTopBreak_L",
+        "SM_TJ_FinTopBreak_R"
+      ]
+    },
+    "shapes": {
+      "new": [],
+      "changed": [
+        "SM_TJ_AftStrip_L",
+        "SM_TJ_AftStrip_R",
+        "SM_TJ_Fin",
+        "SM_TJ_FinBoundary_L",
+        "SM_TJ_FinBoundary_R",
+        "SM_TJ_FinFootBreak_L",
+        "SM_TJ_FinFootBreak_R",
+        "SM_TJ_FinInnerEdge",
+        "SM_TJ_FinRear",
+        "SM_TJ_FinTopBreak_L",
+        "SM_TJ_FinTopBreak_R"
+      ]
+    },
+    "curves": {
+      "new": [],
+      "changed": [
+        "SM_TJ_AftStripEdge_L",
+        "SM_TJ_AftStripEdge_R",
+        "SM_TJ_FinFrontReturn",
+        "SM_TJ_FinSillReturn"
+      ]
+    },
+    "uvs": {
+      "new": [],
+      "changed": [
+        "SM_TJ_Fin / UV_Fin",
+        "SM_TJ_FinRear / UV_Fin"
+      ]
+    },
+    "slots": {
+      "new": [],
+      "changed": []
+    },
+    "actions": {
+      "new": [],
+      "changed": []
+    },
+    "packed": {
+      "new": [],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/study.py": "b0192adb84cf88bd9e92ccaac0c11fa5c5e1acf6b2ceb7dbebcacc53cd846f9a",
+    "production/flight/visual/r16/fin_face.py": "9ef3671e1b740c32a233ac77fa930f432914ab5311202cf1585b761f001cf803",
+    "production/flight/visual/r16/pass_art.py": "0ce71063e6303fb899fcfebcb9352122c1b2bf28299463f6ad30bf5db8132c65"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "dbdc517bddd971b3f955ed274b0af00a9a30f22df0144b29db254a12ba5e394a",
+    "shapes": "ce1f6f1e27f85806c9016a9d29b037b653f3b27629c710f51457c6f8314d94fd",
+    "curves": "b2e017bf829e2b5ca30bf9c3cbfd1daa6adc483b6051a421873f41cfe4736285",
+    "uvs": "fbd6a266ee32dbc783780a7e353ca76f7a84a3f2c8ebc32f96e72aeee4edfd52",
+    "slots": "cb1b9556ab469f5b7a202af88bbf2355e026db63453a70aca55539b0127cf5ad",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "d55a8d6c7ecef1de9259a079de88934d3af203418acfe744f94972cd8b294e1b",
+    "packed": "5292d33deac5b09f86d9547af28289447a3e92677281e760e8c5ef85e57c3d96"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "4a304a3da1836d6cff5a58fdf39096a900f89f874b2cd6ed504c9fc75018f23f",
+    "shapes": "16018ac356a632906ab338197e8a586d535466378a641c6175d60a1217e2c9b3",
+    "curves": "a12675d14d7807fb69adc44e7a151d2493b8d3e01bc9c2dae0a92d014f162db1",
+    "uvs": "f970a383e39ec7e0302786ace48a85da3cba047917733cfcfd460a59cbb76983",
+    "slots": "cb1b9556ab469f5b7a202af88bbf2355e026db63453a70aca55539b0127cf5ad",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "d55a8d6c7ecef1de9259a079de88934d3af203418acfe744f94972cd8b294e1b",
+    "packed": "5292d33deac5b09f86d9547af28289447a3e92677281e760e8c5ef85e57c3d96"
+  },
+  "new_data_maps": {}
+}

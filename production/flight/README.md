@@ -48,7 +48,7 @@ This is a map of responsibilities. A particular aircraft may distribute them dif
 
 ## First decision on a test machine
 
-The [local cockpit review](ROADMAP.md#first-build--cockpit-review-on-the-mac) can proceed independently once requested. Its two instruments use labelled **TEST DATA**. The tests below require a Windows host and live values.
+The [Mac finish study](MAC_TODO.md#review-log) builds on the [r04 cockpit](../evidence/mac-cockpit-r04/review.md). Its [panel layout](cockpit/footage.html#variants) and [projecting keypad](cockpit/footage.html#depth) follow the same IAF reference. The two instruments use labelled **TEST DATA**. The tests below require a Windows host and live values.
 
 The proposed reproducible baseline is **[DCS 2.9.33.31054.1, 9 December 2026](https://www.digitalcombatsimulator.com/en/news/changelog/release/2.9.33.31054.1/)**. Record the actual version before testing. The current project is on macOS. The [inspected exporter](https://github.com/EagleDynamics/Blender-EDM-Exporter/blob/8562a71d07707a3194ddee4ad1fcf8e4a44ab50b/io_scene_edm/pyedm_platform_selector.py#L7-L20) selects native bindings on Windows and [rejects export without them](https://github.com/EagleDynamics/Blender-EDM-Exporter/blob/8562a71d07707a3194ddee4ad1fcf8e4a44ab50b/io_scene_edm/__init__.py#L540-L546). A Windows export and DCS test host is still needed. No installation or transfer was performed.
 
@@ -56,4 +56,4 @@ The proposed reproducible baseline is **[DCS 2.9.33.31054.1, 9 December 2026](ht
 2. If it needs a paid module, copied files, a main-install change or a warm-up flight in another plane, drop that dependency. Try the original minimal panel with a separately verified flight provider.
 3. Prove the chosen flight provider, controls and instruments together in [one test aircraft after a restart](FIRST_FLIGHT.md#integration-check-before-the-tejas-export). Only then bring in the clean Tejas exterior on an export copy and run the ground, circuit and reload checks. Preserve the only editable [master](../../Tejas-Mk1.blend).
 
-**Status.** This is a feasibility study. P5-r04 remains the accepted exterior. The first-flight tests are unrun. A flyable demonstration and the [P6 runtime review](../QUALITY_GATES.md) have different acceptance criteria.
+**Status.** This is a feasibility study. The working file is [r45](../../Tejas-Mk1.blend). P5-r04 is the recorded exterior pass. The first-flight tests are unrun. A flyable demonstration and the [P6 runtime review](../QUALITY_GATES.md) have different acceptance criteria.

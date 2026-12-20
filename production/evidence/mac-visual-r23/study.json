@@ -1,0 +1,258 @@
+{
+  "revision": "mac-visual-r23",
+  "file": "Tejas-Mk1-visual-r23.blend",
+  "sha256": "02a9001c1c1f2449d5043f4be6fda3cc4684b17de45719a0c54ec09faddf5ac6",
+  "direct_parent": "production/evidence/mac-visual-r22/Tejas-Mk1-visual-r22.blend",
+  "direct_parent_sha256": "8c85dfed0ba8b6507c5e6c488bc09a60ed6f63d65874b5c587cc81d424952957",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Add the dark taper below each upper air brake and suppress the last old printed return. Keep all moving parts and cockpit artwork.",
+  "changes": {
+    "mask": {
+      "attribute": "TJ_BrakeOverlap",
+      "vertices": [
+        1350,
+        1351,
+        1367,
+        1368,
+        1390,
+        1408,
+        1430,
+        1448,
+        1470,
+        1488
+      ],
+      "before": "402912ec56189564546ab57cbf43be8503fa83d2bf75fd668c9c3cc6da8e45c7",
+      "after": "9e5ae745f1f9c233ca89cb178bb9c804ee7cbbe4c1dbdc005a7ac01736a5de2f",
+      "scope": "Only the existing lower return mask on the fixed fuselage. No packed sheet changed."
+    },
+    "details": [
+      {
+        "name": "SM_TJ_AftTaper_L",
+        "vertices": 58,
+        "polygons": 70,
+        "centre": [
+          -4.554999828338623,
+          0.7181325554847717,
+          2.131999969482422
+        ],
+        "min_offset": 0.00095,
+        "outline": [
+          [
+            -4.617,
+            2.130394
+          ],
+          [
+            -4.609999999999999,
+            2.1275835
+          ],
+          [
+            -4.577,
+            2.119152
+          ],
+          [
+            -4.5329999999999995,
+            2.1055010000000003
+          ],
+          [
+            -4.524,
+            2.103895
+          ],
+          [
+            -4.518,
+            2.106304
+          ],
+          [
+            -4.516,
+            2.1119250000000003
+          ],
+          [
+            -4.515,
+            2.1464540000000003
+          ],
+          [
+            -4.5169999999999995,
+            2.154484
+          ],
+          [
+            -4.521999999999999,
+            2.157696
+          ],
+          [
+            -4.529999999999999,
+            2.158499
+          ],
+          [
+            -4.5649999999999995,
+            2.1496660000000003
+          ],
+          [
+            -4.601999999999999,
+            2.138424
+          ],
+          [
+            -4.614999999999999,
+            2.1344090000000002
+          ]
+        ]
+      },
+      {
+        "name": "SM_TJ_AftTaper_R",
+        "vertices": 58,
+        "polygons": 70,
+        "centre": [
+          -4.554999828338623,
+          -0.7181325554847717,
+          2.131999969482422
+        ],
+        "min_offset": 0.00095,
+        "outline": [
+          [
+            -4.617,
+            2.130394
+          ],
+          [
+            -4.609999999999999,
+            2.1275835
+          ],
+          [
+            -4.577,
+            2.119152
+          ],
+          [
+            -4.5329999999999995,
+            2.1055010000000003
+          ],
+          [
+            -4.524,
+            2.103895
+          ],
+          [
+            -4.518,
+            2.106304
+          ],
+          [
+            -4.516,
+            2.1119250000000003
+          ],
+          [
+            -4.515,
+            2.1464540000000003
+          ],
+          [
+            -4.5169999999999995,
+            2.154484
+          ],
+          [
+            -4.521999999999999,
+            2.157696
+          ],
+          [
+            -4.529999999999999,
+            2.158499
+          ],
+          [
+            -4.5649999999999995,
+            2.1496660000000003
+          ],
+          [
+            -4.601999999999999,
+            2.138424
+          ],
+          [
+            -4.614999999999999,
+            2.1344090000000002
+          ]
+        ]
+      }
+    ],
+    "palette": [
+      "BrakePaint",
+      "BrakeRail",
+      "BrakeInner",
+      "BrakeDark",
+      "BrakeDeep",
+      "BrakeWell"
+    ],
+    "limits": "Approximate sizes in local mesh coordinates. No physical function inferred."
+  },
+  "delta": {
+    "objects": {
+      "changed": [],
+      "new": [
+        "SM_TJ_AftTaper_L",
+        "SM_TJ_AftTaper_R"
+      ],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [],
+      "new": [
+        "SM_TJ_AftTaper_L",
+        "SM_TJ_AftTaper_R"
+      ],
+      "removed": []
+    },
+    "curves": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [],
+      "new": [
+        "SM_TJ_AftTaper_L / UV_Base",
+        "SM_TJ_AftTaper_R / UV_Base"
+      ],
+      "removed": []
+    },
+    "slots": {
+      "changed": [],
+      "new": [
+        "SM_TJ_AftTaper_L",
+        "SM_TJ_AftTaper_R"
+      ],
+      "removed": []
+    },
+    "actions": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/later.py": "dd829fd4cda22907cb1c6229c2c58846aacc13eec95fc5fb7dc3b5cb5df0099f",
+    "production/flight/visual/r23/pass_art.py": "4eb0ccacba0745471a3abb7a5c265ffb1907b76761758f4895177e6575496dea"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "24e05b3bd3d4326d2709a70d84975da0480d21468d72c6c06a3cfc72b984852e",
+    "shapes": "641ae5e0b3ecc0376aea5c737f3ce05379714319c3d595b65f67641e647af198",
+    "curves": "d170e6dc50f19efe5ed81d2727a3bb5a305ff96a9bc4f9b28d0027a9f73157bd",
+    "uvs": "90e21c84cd310666399cd93d7390764b4dc0cd5d0c54fe1dbb078bfe95961aa2",
+    "slots": "28668faf31da6faea5b6c78bfe8c5c6d8ebec1eb6e69d43b99bdaf2bb5667176",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "ea94ff64eeafa88f529ebd33f5a908e70b9c859cb8e0a6d994021a2acd556131",
+    "packed": "a92587a73cc387c1f6187acdcca232fc75d8200c9f63931959d4866c46a68004"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "88602ccb5779efd88199c01119eb8f734df34e0da34fa269638a309d4b872cdc",
+    "shapes": "3efb26f0a56dc1e0bd5bd38f9160fdc51fc8c306a40a2b630697a3f0be7f489d",
+    "curves": "d170e6dc50f19efe5ed81d2727a3bb5a305ff96a9bc4f9b28d0027a9f73157bd",
+    "uvs": "ce7ec9380eafdd44eb9a331fb6869c49a6e24f4278a3faf5721d18009ead7ed5",
+    "slots": "890489a1bf02a5dd81d8270f7f72c7f1f277d391be707087a936bde180bb4cc5",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "ea94ff64eeafa88f529ebd33f5a908e70b9c859cb8e0a6d994021a2acd556131",
+    "packed": "a92587a73cc387c1f6187acdcca232fc75d8200c9f63931959d4866c46a68004"
+  },
+  "new_data_maps": {}
+}

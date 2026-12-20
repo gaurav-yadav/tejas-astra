@@ -1,0 +1,941 @@
+{
+ "file": "../mac-visual-r06/Tejas-Mk1-visual-r06.blend",
+ "sha256": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+ "parent": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+ "page": "9ebf540597d6dd9077e51605aced82b923146ecc6122fd1cd9f2ff595e1644ef",
+ "pairs": 149,
+ "views": 80,
+ "photos": 10,
+ "overlay_views": 10,
+ "note": "Single saved visual 06 model. Daylight against the selected light, with the same pose, camera, crop and exposure. Existing lamp poses retained. No new light animation. Photo alignment is estimated. Each reference is local and unchanged.",
+ "art": {
+  "../mac-visual-r06/v06/wholeR-day.png": {
+   "sha256": "c93dbaed853f5fa255f67485dc5c8d8ab4d412d958889f83c671fea91a9e43f5",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json"
+  },
+  "v06/wholeR-sunset.png": {
+   "sha256": "291440e912feb8362f3617dafa2c5e53be4a889cf93a947cc3aeb682dae0d806",
+   "recipe": "v06/sunset-wholeR.json"
+  },
+  "v06/wholeR-dusk.png": {
+   "sha256": "2b66de70bbee71e623a41348a2401b8369a1d522800cab9c2babc30d6db16950",
+   "recipe": "v06/dusk-wholeL.json"
+  },
+  "v06/wholeR-night.png": {
+   "sha256": "c3bf0edaa07ae00293a0bebc64a236fa6ab2ddb6ffb3ea475f9630493454dcc6",
+   "recipe": "v06/night-wholeR.json"
+  },
+  "../mac-visual-r06/v06/wholeR-shade.png": {
+   "sha256": "3039c8d13dbdbb16477642f18481c29ed406904fac08cf77003af8295009c00a",
+   "recipe": "../mac-visual-r06/v06/shade-pilot.json"
+  },
+  "../mac-visual-r06/v06/tanksR-day.png": {
+   "sha256": "3698fcff932cba273308edb5fb3b099898a954462fdb80bc9536e8ce1c5aa72b",
+   "recipe": "../mac-visual-r06/v06/day-tanksL.json"
+  },
+  "v06/tanksR-sunset.png": {
+   "sha256": "d15f3f2566e41362bf20fd304988cab3d6449e2e9e784a67abba4cec62f248f8",
+   "recipe": "v06/sunset-tanksR.json"
+  },
+  "v06/tanksR-dusk.png": {
+   "sha256": "701a7b1b726e0b2430b891e835262c36290644f335b22e624dd13e8c4caaa463",
+   "recipe": "v06/dusk-tanksL.json"
+  },
+  "v06/tanksR-night.png": {
+   "sha256": "17a919b2557cd64a3f315bc39b896590246a75857e8644a28972b4edb62a576a",
+   "recipe": "v06/night-wholeR.json"
+  },
+  "../mac-visual-r06/v06/tanksR-shade.png": {
+   "sha256": "66ab04e2b7945aeb3c9fa02ab8297cea341201eecf0d73f1e7dbce6dfa397f48",
+   "recipe": "../mac-visual-r06/v06/shade-tanksL.json"
+  },
+  "../mac-visual-r06/v06/wholeL-day.png": {
+   "sha256": "dfef9776499f8dd806d337d1d50207ff6f646879713cb9e6e13a22d5e498e9cc",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json"
+  },
+  "v06/wholeL-sunset.png": {
+   "sha256": "6093b19fb4caede82b3650b38346ae25ef75ae8b8073d35eb9b5900d45675f89",
+   "recipe": "v06/sunset-wholeR.json"
+  },
+  "v06/wholeL-dusk.png": {
+   "sha256": "d3822ce6e355288a8addbb2636581a59cc15e8c8a9fb3c980351741640906f6d",
+   "recipe": "v06/dusk-wholeL.json"
+  },
+  "v06/wholeL-night.png": {
+   "sha256": "77ca6f23ac3701d77d01ca7c55092073cc423b79ec8f2d25752f8850b5609a1e",
+   "recipe": "v06/night-wholeR.json"
+  },
+  "../mac-visual-r06/v06/wholeL-shade.png": {
+   "sha256": "92029fa0145766ed3538069f4f5ca6aa16c6be0dfbb149b27064b7cdc637ff0f",
+   "recipe": "../mac-visual-r06/v06/shade-pilot.json"
+  },
+  "../mac-visual-r06/v06/tanksL-day.png": {
+   "sha256": "674daacd16c8cc000c846c4dbccf2ea0c88ba8f960e95a493e742e6d0bd91dff",
+   "recipe": "../mac-visual-r06/v06/day-tanksL.json"
+  },
+  "v06/tanksL-sunset.png": {
+   "sha256": "0e7275bfb08868e6f9fb9f07ea2b37403d62b80cfc4db414280cbb82c362e10b",
+   "recipe": "v06/sunset-wholeR.json"
+  },
+  "v06/tanksL-dusk.png": {
+   "sha256": "b6ff5686b5f0fb15e98c8204bd6fc055d6d8c5201f4d2c3d3913566e28d6bbdb",
+   "recipe": "v06/dusk-tanksL.json"
+  },
+  "v06/tanksL-night.png": {
+   "sha256": "690ff7a70d47fa0b436f92df409cfb476c25172d261994c6fad155a8db6b8d14",
+   "recipe": "v06/night-tanksL.json"
+  },
+  "../mac-visual-r06/v06/tanksL-shade.png": {
+   "sha256": "fc323bbb3b6a08fdeda757e68b47065309e2186108ad2353579b017f99e15f5f",
+   "recipe": "../mac-visual-r06/v06/shade-tanksL.json"
+  },
+  "v06/sunPair@145-day.png": {
+   "sha256": "87cfaa1d40671ed9c46292480d1f7976d62c6f609b7f75fe4ea00dd685ab4f53",
+   "recipe": "v06/day-sunPair@145.json"
+  },
+  "v06/sunPair@145-sunset.png": {
+   "sha256": "16e07c533d47a8abc3246192bcca50ee75c7707f63f348c6c7f1407e8f50fe6f",
+   "recipe": "v06/sunset-sunPair@145.json"
+  },
+  "v06/bluePair-day.png": {
+   "sha256": "b85fbfb1797ac399b4ee8066f5eba998ab72acdcf47c67a4e3ebfafa85800992",
+   "recipe": "v06/day-nightPair.json"
+  },
+  "v06/bluePair-dusk.png": {
+   "sha256": "989cbaa09044c77ed65bbb7b6ad4357b48845cde8328f20d5fe67b01bb10c612",
+   "recipe": "v06/dusk-bluePair.json"
+  },
+  "v06/nightPair-day.png": {
+   "sha256": "5ad7000afc5802762eedf545a20a24e64f84637d77dd8d282b9018ea5241e66b",
+   "recipe": "v06/day-nightPair.json"
+  },
+  "v06/nightPair-night.png": {
+   "sha256": "c380f07ed1bc6e4cb135961e728dcc62ecb595f828d84a565847fff9465792c0",
+   "recipe": "v06/night-nightPair.json"
+  },
+  "v06/ramp25-day.png": {
+   "sha256": "4aabca139225f07d71957587d267517e33e13c79e065a9daa3a89926b8751222",
+   "recipe": "v06/day-nightPair.json"
+  },
+  "v06/ramp25-night.png": {
+   "sha256": "286d71c2347871acf200f0f355bb7548b7ba0d623a4caf0f1e8f72036db586ba",
+   "recipe": "v06/night-nightPair.json"
+  },
+  "v06/blue-day.png": {
+   "sha256": "d2a2478bd25f41efe06404b120207b5eef294d03aa3e36eecf64d827560d313c",
+   "recipe": "v06/day-nightPair.json"
+  },
+  "v06/blue-dusk.png": {
+   "sha256": "9e1e2e032a1197802ca1b46018d12062bbcca52b012eca7d59807bbc0c5f7dc8",
+   "recipe": "v06/dusk-bluePair.json"
+  },
+  "v06/gold-day.png": {
+   "sha256": "013152e75ef256a80eec657e36bd0f423616e319187ae07a6e74d630b31d7feb",
+   "recipe": "v06/day-nightPair.json"
+  },
+  "v06/gold-sunset.png": {
+   "sha256": "92859f11cef7ee899743b6d1a6ba857275949aae17f060ba81b1733e3ed59cde",
+   "recipe": "v06/sunset-sunPair.json"
+  },
+  "v06/sunPair-day.png": {
+   "sha256": "b2ef1ba49135e8d3ec8c247332f6cdad4c750552d872fd0f11590cb045289e10",
+   "recipe": "v06/day-nightPair.json"
+  },
+  "v06/sunPair-sunset.png": {
+   "sha256": "2c768a994c8cc6a9730222d4f49d5aef6a378fc8a1b075f758c0e716c3c9b432",
+   "recipe": "v06/sunset-sunPair.json"
+  },
+  "v06/hal-day.png": {
+   "sha256": "f03ab8f74c81ca3ba61cbbfe773ee8ac8a489e354457c67cdd67136acf1c6889",
+   "recipe": "v06/day-hal.json"
+  },
+  "v06/nw-day.png": {
+   "sha256": "d819c1d3b59fb8c99c234de7ceed5d9433942f13d47ba1f7c64893e6c44aae91",
+   "recipe": "v06/day-v08tanks.json"
+  },
+  "v06/nw-sunset.png": {
+   "sha256": "9f01814f3796d72c45533755596855051eb15b98873ca7376a9e4c15d5dc7a9c",
+   "recipe": "v06/sunset-v08tanks.json"
+  },
+  "v06/pf-day.png": {
+   "sha256": "665c9e74e02204c706eead86580a3a75bbff2602d1d19f859492e3cbd4124cab",
+   "recipe": "v06/day-v08tanks.json"
+  },
+  "v06/pf-sunset.png": {
+   "sha256": "396351a177c6e33b503ade408656ce9bddcb1ee143a9f582e500f78a0972d015",
+   "recipe": "v06/sunset-v08tanks.json"
+  },
+  "v06/v02@337-day.png": {
+   "sha256": "9da15950130602db5d565b79bf81c03283c77e3052c29dad36490af6489af065",
+   "recipe": "v06/day-v08tanks.json"
+  },
+  "v06/v02@337-sunset.png": {
+   "sha256": "db4317cc8feb516a2774b8488de953924483ee7c9a9c0994f30fac743c172364",
+   "recipe": "v06/sunset-v08tanks.json"
+  },
+  "v06/event-day.png": {
+   "sha256": "701e895ee77ab8c3e9503eaeff2574451d6eee96b240f0d157647270349ac9d4",
+   "recipe": "v06/day-v08tanks.json"
+  },
+  "v06/event-sunset.png": {
+   "sha256": "07b1905b1db0c3c8f32023ce332cffcdaa92b3a0129195bb2a848d69b05faae6",
+   "recipe": "v06/sunset-v08tanks.json"
+  },
+  "v06/v08tanks-day.png": {
+   "sha256": "b050f0de93592f2c325d27204c394fdcba1d3bbde4a64240bfd9dc227ef23277",
+   "recipe": "v06/day-v08tanks.json"
+  },
+  "v06/v08tanks-sunset.png": {
+   "sha256": "1895f2fae90561a159da55fa30ae550f46acda7ed894e2f80de49721f7997876",
+   "recipe": "v06/sunset-v08tanks.json"
+  },
+  "../mac-visual-r06/v06/v09-day.png": {
+   "sha256": "0070b72b5b4be3600779e70bffa0ff526c9443ba7d1d27d4228ce03d0dd605fe",
+   "recipe": "../mac-visual-r06/v06/day-v09.json"
+  },
+  "v06/v09-sunset.png": {
+   "sha256": "af8e61f09631a3592ccae97600dcb6e2818143e3213d8c1424aeba1327a246f6",
+   "recipe": "v06/sunset-v08tanks.json"
+  },
+  "v06/flight-day.png": {
+   "sha256": "338ee1a0fb6a4c94902c2a78a3b0a6c50becf7ff6ff0e8090f7f49fcfde39385",
+   "recipe": "v06/day-flight.json"
+  },
+  "v06/flight-sunset.png": {
+   "sha256": "3ce0bbb08bf672b04fe7877f313644344beae4699624987a7d2fad2284451922",
+   "recipe": "v06/sunset-flight.json"
+  },
+  "v06/flight-dusk.png": {
+   "sha256": "3ecf415912b5763c9e746fb0479a7ab7d2310fd45fcd05047833bc6b20a698cd",
+   "recipe": "v06/dusk-flight.json"
+  },
+  "v06/flight-night.png": {
+   "sha256": "a4fd2326b9f8b3cf9c4a5364a82689689a196cda9ee42c6df33b5e75d131ea72",
+   "recipe": "v06/night-flight.json"
+  },
+  "v06/flight-shade.png": {
+   "sha256": "e3b8e5db17962392208c4ac8d3a50f633b07e883fe6429b09222cfc56001eb72",
+   "recipe": "v06/shade-flight.json"
+  },
+  "v06/tankFlight-day.png": {
+   "sha256": "bb52b1b67c61aca901ed1588a5a43adc412870d4e2563815f92fe54e15674cb6",
+   "recipe": "v06/day-flight.json"
+  },
+  "v06/tankFlight-sunset.png": {
+   "sha256": "5b8aeee57f4673319e32012906c320978ef75bd5df8960878ebb7ce2a4c85314",
+   "recipe": "v06/sunset-flight.json"
+  },
+  "v06/tankFlight-dusk.png": {
+   "sha256": "bf8104bc85c411f90f844dc5d6c98b9afe8da506347a230d8af62089f673b11d",
+   "recipe": "v06/dusk-flight.json"
+  },
+  "v06/tankFlight-night.png": {
+   "sha256": "4959a79ae788cd3ecf5897ab1fc923373cfc3cd34f09dd806056788216000b7a",
+   "recipe": "v06/night-flight.json"
+  },
+  "v06/tankFlight-shade.png": {
+   "sha256": "ac12bd6bb0a05a641602c6e08cfd8690afc519fa080fe7734310114293ec72fd",
+   "recipe": "v06/shade-flight.json"
+  },
+  "v06/throughR@337-day.png": {
+   "sha256": "eda62154b64de7b496c4c61dcf7e87212e3f68dc8e6f245c29dab64baeeebbb0",
+   "recipe": "v06/day-flight.json"
+  },
+  "v06/throughR@337-sunset.png": {
+   "sha256": "c2b546661b289b1def91e9ae5ae59c3bc63a20ac8ce06eb95c381d5c779ec68b",
+   "recipe": "v06/sunset-flight.json"
+  },
+  "v06/throughR@337-night.png": {
+   "sha256": "6aca19eb1ff0db3711be83d005aa81986e3532ec56c1b27943d80d9710c69809",
+   "recipe": "v06/night-flight.json"
+  },
+  "v06/throughR@337-shade.png": {
+   "sha256": "8781a264152d50fbe3c34c8908e36fdf0eff80bb2638b978a457d39ce07b4411",
+   "recipe": "v06/shade-flight.json"
+  },
+  "v06/throughL@337-day.png": {
+   "sha256": "77139e655e2354985798ad3cf348a76cb1a819680952928e472bffb3cb2d11e6",
+   "recipe": "v06/day-flight.json"
+  },
+  "v06/throughL@337-sunset.png": {
+   "sha256": "bbe4053ba5e1cc73deebc7daef36b02a0cba0ab37dc1035b99d5280d2aee60e0",
+   "recipe": "v06/sunset-flight.json"
+  },
+  "v06/throughL@337-night.png": {
+   "sha256": "51dcef157033489c2efaaa15621225547effd77ec0c1ac0b6cc47146159d2809",
+   "recipe": "v06/night-flight.json"
+  },
+  "v06/throughL@337-shade.png": {
+   "sha256": "2fb52575466ed84f355fd2d1a9f6af6ba14b34cf9a0ed0ed793ad87ef18d06a6",
+   "recipe": "v06/shade-flight.json"
+  },
+  "v06/front@337-day.png": {
+   "sha256": "1cf5bb7409cd575b82651b757d27b1dd4ba331ef3b707b6c3d82426a9178c17a",
+   "recipe": "v06/day-flight.json"
+  },
+  "v06/front@337-sunset.png": {
+   "sha256": "1ff7d7fd060837ec4fa6ad0339d5dfc021345e2349f7ab04120c35515b7258b4",
+   "recipe": "v06/sunset-flight.json"
+  },
+  "v06/back@337-day.png": {
+   "sha256": "3a0aa9eb0d10bceadde63e348815a5a9f61f322b8d8af9698b3b669eafbfe3d9",
+   "recipe": "v06/day-flight.json"
+  },
+  "v06/back@337-sunset.png": {
+   "sha256": "432484b472f240783d0b65fcaf4633d60a6feaefdac143254e4011c6c82a060e",
+   "recipe": "v06/sunset-flight.json"
+  },
+  "../mac-visual-r06/v06/pilot-day.png": {
+   "sha256": "b97da54c9222b0626c5e3b26a12a9a250e0fee6ae95b0792472d5f1f2e2d5a99",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json"
+  },
+  "v06/pilot-sunset.png": {
+   "sha256": "744686f476c9c2e2df96432bee94063dd61509f6bce6204a719492b906ebb7e0",
+   "recipe": "v06/sunset-wholeR.json"
+  },
+  "v06/pilot-dusk.png": {
+   "sha256": "ec3a3f4c80de21a7ed9280c6500eee38026fa6c37beee362fa176293cc2b2475",
+   "recipe": "v06/dusk-wholeL.json"
+  },
+  "v06/pilot-night.png": {
+   "sha256": "6672974b34d272033bbddae1347100a0ef1f79e82cd62d792fef2d10fb7466de",
+   "recipe": "v06/night-wholeR.json"
+  },
+  "../mac-visual-r06/v06/pilot-shade.png": {
+   "sha256": "1be22e7a8243466878dc268f499b705ecec4f9edc180e22c9ede95ab44b17f70",
+   "recipe": "../mac-visual-r06/v06/shade-pilot.json"
+  },
+  "v06/level-eye-day.png": {
+   "sha256": "797c3129ea1b2676553afecef43237d827ad52b99dc87469b5a7eb6811fa8a3d",
+   "recipe": "v06/day-level-eye.json"
+  },
+  "v06/level-eye-sunset.png": {
+   "sha256": "071ade66c268aa28091e5f6e9c4b480ee8eea44877f6086f8a95b0485572e4a2",
+   "recipe": "v06/sunset-level-eye.json"
+  },
+  "v06/level-eye-dusk.png": {
+   "sha256": "d53ee502ef1ce5547051ac0cb3664b7758ede069b7c53ca759a83818c5344d24",
+   "recipe": "v06/dusk-level-eye.json"
+  },
+  "v06/level-eye-night.png": {
+   "sha256": "75ecf8b2339b0e038ce7ceef54316fae00d29e249943c9c09b70269802082130",
+   "recipe": "v06/night-level-eye.json"
+  },
+  "v06/level-eye-shade.png": {
+   "sha256": "691cf59c6de800204a25bbe19fad0274bf315e73098c64ae9d9fa31a6c44ee35",
+   "recipe": "v06/shade-level-eye.json"
+  },
+  "v06/leftEye-day.png": {
+   "sha256": "39b8d5f522073b63d436c882d483ddcaa15c3b6680ce844277f99bd8280a7421",
+   "recipe": "v06/day-level-eye.json"
+  },
+  "v06/leftEye-sunset.png": {
+   "sha256": "5a95d9f25e70f1dbdff8771561606901381dc7b2e2377c01ad5ae9009c24a264",
+   "recipe": "v06/sunset-level-eye.json"
+  },
+  "v06/leftEye-night.png": {
+   "sha256": "4aff032a518c5402b36dd0e361e19406f42c9c5bfe20df92e181adce35aea7d1",
+   "recipe": "v06/night-level-eye.json"
+  },
+  "v06/leftEye-shade.png": {
+   "sha256": "91dc2c980be0d4c7ba1446bd5d7a2622d3b402d3f31fef9ef337c65a58915811",
+   "recipe": "v06/shade-level-eye.json"
+  },
+  "v06/rightEye-day.png": {
+   "sha256": "38e701db4fc0a09fc32df58e421d69ec86af6d427a2f3920f9e8db99f31538ae",
+   "recipe": "v06/day-level-eye.json"
+  },
+  "v06/rightEye-sunset.png": {
+   "sha256": "829beba45d8ce74719d8ad18bda7ed006d7a2bcf8251478bd30a2d083dbdc20a",
+   "recipe": "v06/sunset-level-eye.json"
+  },
+  "v06/rightEye-night.png": {
+   "sha256": "93409b8a73ebfe26c96e91305ddc4ea74909e0fe8a0c96bcbe8c3dfcb54fcb46",
+   "recipe": "v06/night-level-eye.json"
+  },
+  "v06/rightEye-shade.png": {
+   "sha256": "6c10522ff6f05cbc8a22d4a4035a89970bae5600e0760fab7debb9d5ed3b15da",
+   "recipe": "v06/shade-level-eye.json"
+  },
+  "v06/upperEye-day.png": {
+   "sha256": "74763a46307116ce78649b0b87a639c44f5e4ecd5bdd46de5ad49890f341b44a",
+   "recipe": "v06/day-level-eye.json"
+  },
+  "v06/upperEye-sunset.png": {
+   "sha256": "38ab89ce2968bdf5b930a18346a13789c14214c7a8611674731f8ce19fd4ae7c",
+   "recipe": "v06/sunset-level-eye.json"
+  },
+  "v06/upperEye-night.png": {
+   "sha256": "35827795924677a5a27b59f4af50fcfd49e6a9aa74f98f932732f56873631db7",
+   "recipe": "v06/night-level-eye.json"
+  },
+  "v06/upperEye-shade.png": {
+   "sha256": "a9be36c5716d3c45e4c8b55f072025cc8e03eba5e8199ce6868c82fb4ab79dc9",
+   "recipe": "v06/shade-level-eye.json"
+  },
+  "v06/lowerEye-day.png": {
+   "sha256": "48945218496bcbf86bd9b7486411898274d6202ad5253ca634fc0f7adf70e083",
+   "recipe": "v06/day-level-eye.json"
+  },
+  "v06/lowerEye-sunset.png": {
+   "sha256": "0846e1eb1169d180f4371b53f21a168e2990d69359e417ab4f5959134e892737",
+   "recipe": "v06/sunset-level-eye.json"
+  },
+  "v06/lowerEye-night.png": {
+   "sha256": "ae5098a71e509d9ab88192b53dc3cf7e9a665e3a8602c36364c065c80cc4e077",
+   "recipe": "v06/night-level-eye.json"
+  },
+  "v06/lowerEye-shade.png": {
+   "sha256": "40c0ad030da49b975a16b7cd5d8f629b1be654cfba4d3b24f795c54d6c113b58",
+   "recipe": "v06/shade-level-eye.json"
+  },
+  "v06/turn-R-day.png": {
+   "sha256": "915d35c33f61b87f3676b8072dfd95c96b165a574f04f9e70d24778c25dfd352",
+   "recipe": "v06/day-level-eye.json"
+  },
+  "v06/turn-R-sunset.png": {
+   "sha256": "a957a7e7cf0a7c28863abef5d4cb5308131f262c547113034fa9eb8fd4f18655",
+   "recipe": "v06/sunset-level-eye.json"
+  },
+  "v06/turn-R-dusk.png": {
+   "sha256": "ff7837f6c8895fe73e8a99f360c72cd7e2a2438d693e5bdad1e0f32193be7903",
+   "recipe": "v06/dusk-level-eye.json"
+  },
+  "v06/turn-R-night.png": {
+   "sha256": "01bdfddb269e42e0d76dd2fb318447c9656c33f5869520f0d6e56777024bbf10",
+   "recipe": "v06/night-level-eye.json"
+  },
+  "v06/turn-R-shade.png": {
+   "sha256": "2558c2af7a40ed423e7a196aef471a5e123850930c3d2d49b261ba55994251dc",
+   "recipe": "v06/shade-level-eye.json"
+  },
+  "v06/offsetR-day.png": {
+   "sha256": "d305c84e7875c9a8a8fdc4aa3aca4633ec2435f2a326d637b18a15f4d91e5406",
+   "recipe": "v06/day-level-eye.json"
+  },
+  "v06/offsetR-night.png": {
+   "sha256": "e6f9b23fe13e23cd9cb3fdcd930af0546f7b7d2fe5b980dfb7c3e5da82f81ead",
+   "recipe": "v06/night-level-eye.json"
+  },
+  "v06/archR-day.png": {
+   "sha256": "69081a8d6d71a85e947a824f07eb62d0d77657034ff3c42f96a81f610a86f6ed",
+   "recipe": "v06/day-archR.json"
+  },
+  "v06/archR-sunset.png": {
+   "sha256": "948f3fa4e3ec730b54ce13a7b8535610b54c7cceac63b936f7f38a1fa5065f54",
+   "recipe": "v06/sunset-archR.json"
+  },
+  "v06/archR-night.png": {
+   "sha256": "c4012c247563d875c13e9d570cbeb3b4307763ab9578582224e8b2f304520abe",
+   "recipe": "v06/night-archR.json"
+  },
+  "v06/archR-shade.png": {
+   "sha256": "44f3806eec0e8bba32002752e0e44f863ef04cd3925be5906e370d49370ed017",
+   "recipe": "v06/shade-archR.json"
+  },
+  "v06/archR@73-day.png": {
+   "sha256": "ee181ad9bf47b8b282bf1ac4e0809c345b9fc6e06b3a16857e8bc46d0a06a23c",
+   "recipe": "v06/day-archR.json"
+  },
+  "v06/archR@73-sunset.png": {
+   "sha256": "3552dff438e050c59a04341753b66078cfdd8cd9e81d2444e382e3ee70a2dc6f",
+   "recipe": "v06/sunset-archR.json"
+  },
+  "v06/archR@73-night.png": {
+   "sha256": "138582bc81865db3b67d9a2eccf6a360c2167eb317513573ed8a7be42abb9c9f",
+   "recipe": "v06/night-archR.json"
+  },
+  "v06/archR@73-shade.png": {
+   "sha256": "c2c1f97523751c3453ce276758d5a9f0a410861460b34ea0259b016a5bf64e2e",
+   "recipe": "v06/shade-archR.json"
+  },
+  "v06/turn-L-day.png": {
+   "sha256": "3abc9de8e36084cfcb20763c8434b59eb09091906ed92308db4b97dfe1b1b3c9",
+   "recipe": "v06/day-level-eye.json"
+  },
+  "v06/turn-L-sunset.png": {
+   "sha256": "480b32fe62c0353839e29ca6595bdf88ff1f2f799546a0f4af1610be3ae7cd0c",
+   "recipe": "v06/sunset-level-eye.json"
+  },
+  "v06/turn-L-dusk.png": {
+   "sha256": "4b7be5ad8614724133da8a63c6adf17898e579880720105df2d813d77334d660",
+   "recipe": "v06/dusk-level-eye.json"
+  },
+  "v06/turn-L-night.png": {
+   "sha256": "5f232fd68a0e623026e0e48053f5b352dce15a148ba6958a9dec629050b9246f",
+   "recipe": "v06/night-level-eye.json"
+  },
+  "v06/turn-L-shade.png": {
+   "sha256": "29720e77faac17a074f4f7d8a54cc8425c688ac9ff766a0d489c4f08d8e23dca",
+   "recipe": "v06/shade-level-eye.json"
+  },
+  "v06/offsetL-day.png": {
+   "sha256": "e47f57f582b289311f8485f54831391e27165637b852597a984c7a5a8fe55bc0",
+   "recipe": "v06/day-level-eye.json"
+  },
+  "v06/offsetL-night.png": {
+   "sha256": "6c1981f4326f8dbb5a8dce4c1d3ba6595759f57575aca6259161a3f47a0efa9a",
+   "recipe": "v06/night-level-eye.json"
+  },
+  "v06/archL-day.png": {
+   "sha256": "94df112682c2d4b13e11ced581a84cfdb9a2ad584034abc6ba3f7b1f29aca833",
+   "recipe": "v06/day-archR.json"
+  },
+  "v06/archL-sunset.png": {
+   "sha256": "a5b919a1ea2461e03bc70508e6acc18f9948185a668f34c9bc12793cb249b181",
+   "recipe": "v06/sunset-archR.json"
+  },
+  "v06/archL-night.png": {
+   "sha256": "9f4ce0ae3d91ada86370165d007648fc5204d452fea7af805d6a7c70de2a7d65",
+   "recipe": "v06/night-archR.json"
+  },
+  "v06/archL-shade.png": {
+   "sha256": "3ca1a8a3f82d569d9b3fcdacd8c4895138ea83611bae9cade0f97e0f289d5f23",
+   "recipe": "v06/shade-archR.json"
+  },
+  "v06/archL@73-day.png": {
+   "sha256": "c158004a379491952ab285e9a49de4a9dd7ed6d6cfbe1f4b5a0372364610b64c",
+   "recipe": "v06/day-archR.json"
+  },
+  "v06/archL@73-sunset.png": {
+   "sha256": "918331ee0d2d9f08f61652ebc47d4c2dd208b5fc8efa85e907df176a06e6e170",
+   "recipe": "v06/sunset-archR.json"
+  },
+  "v06/archL@73-night.png": {
+   "sha256": "a2bf4db34cc23371062aacef66c31ec731e85147b246bee9b3c88303d246c156",
+   "recipe": "v06/night-archR.json"
+  },
+  "v06/archL@73-shade.png": {
+   "sha256": "9c0520bbdbb050c1addfc907f43f28ec16d5fe60041682f2b63faac57e0e50a5",
+   "recipe": "v06/shade-archR.json"
+  },
+  "v06/openSeat-day.png": {
+   "sha256": "9bf8b02afb070fd6ea9c4a38cff30516a009ed2210768075b8f9923e16b65d87",
+   "recipe": "v06/day-archR.json"
+  },
+  "v06/openSeat-sunset.png": {
+   "sha256": "833597892265994fe66a7bf4e9c8263c5a4a48f40102af6900411b70736e668e",
+   "recipe": "v06/sunset-archR.json"
+  },
+  "v06/openSeat-night.png": {
+   "sha256": "0667d78e85e411edf82140338ca8ac971a9f519d779c987f3343629c4431aecf",
+   "recipe": "v06/night-archR.json"
+  },
+  "v06/openSeat-shade.png": {
+   "sha256": "8338a9db237ed18a8ba1c540a2278ae005c8e2fb1589a1c85a4da5e3d23be0a5",
+   "recipe": "v06/shade-archR.json"
+  },
+  "v06/keysHigh-day.png": {
+   "sha256": "96b284106bd155b321ee25f5146258e902dc6297cbb678e9bfd1e0aa4e86a0fd",
+   "recipe": "v06/day-archR.json"
+  },
+  "v06/keysHigh-sunset.png": {
+   "sha256": "8fed1578e763a10ce8cdcdb80787d7c5d4f4a8e12a18cb81317439332a99bd69",
+   "recipe": "v06/sunset-archR.json"
+  },
+  "v06/keysHigh-night.png": {
+   "sha256": "d8342b3ffb07c965b09da1837606809e89f9d56e5eb553b6ebdc0d1de74579bd",
+   "recipe": "v06/night-archR.json"
+  },
+  "v06/keysHigh-shade.png": {
+   "sha256": "5b43d4ff34c5c3ce7e262d4872e2897fa4a2ae5ded95fbc16a82857ce867fdd7",
+   "recipe": "v06/shade-archR.json"
+  },
+  "v06/instrument-day.png": {
+   "sha256": "a151f511f683ef8daa7ea9e77a176f008660cecf734f161cfb43ccef67ca0104",
+   "recipe": "v06/day-archR.json"
+  },
+  "v06/instrument-sunset.png": {
+   "sha256": "8d78db0afc0f75f37248e0e1bd8a86b1965c8fc82d09a34698ed6277a380aea9",
+   "recipe": "v06/sunset-archR.json"
+  },
+  "v06/instrument-night.png": {
+   "sha256": "ab16fa1bca8ea3c4708a9aab8b7019070838f59ae291d0ce6b77f7811bf08360",
+   "recipe": "v06/night-archR.json"
+  },
+  "v06/instrument-shade.png": {
+   "sha256": "301ae8a087681ddfdc7b2880dcf09e4ebd290c5d09d84195919a3e275678baab",
+   "recipe": "v06/shade-archR.json"
+  },
+  "v06/silR@241-day.png": {
+   "sha256": "436b349c2f031f0968b253788b58f8ecb23a21f2bcffb59eb65e5a4975f797d5",
+   "recipe": "v06/day-silL@241.json"
+  },
+  "v06/silR@241-sunset.png": {
+   "sha256": "77e4ef6ead46638225d0bfc242dc4689c4e0b31dacb9e84229a6a0406e02f8c6",
+   "recipe": "v06/sunset-silL@241.json"
+  },
+  "v06/downR@241-day.png": {
+   "sha256": "e9cb5dee2bd539750bb464bce7789559ccc2677a2012cc65bf78fd9e76ca294f",
+   "recipe": "v06/day-downL@241.json"
+  },
+  "v06/downR@241-shade.png": {
+   "sha256": "65bd8a908ef3152b389e4bfc4b5d5a622e9d85b5e28831802b47607d1f4765c8",
+   "recipe": "v06/shade-downL@241.json"
+  },
+  "v06/silR@274-day.png": {
+   "sha256": "c1041846c6e55b0063ddcb567a7b2fd19da16cfe8fdb3e6b7071c4e4ea371367",
+   "recipe": "v06/day-silL@241.json"
+  },
+  "v06/silR@274-sunset.png": {
+   "sha256": "1f480d39443d5338a64b54a6c6a8d6c4624dc956220bc1b235f1e2ad8dd44348",
+   "recipe": "v06/sunset-silL@241.json"
+  },
+  "v06/downR@274-day.png": {
+   "sha256": "98daf84b8f902cab9a9e248bf96f9921c5a850b037d9888e78ffeac02acdd0f4",
+   "recipe": "v06/day-downL@241.json"
+  },
+  "v06/downR@274-shade.png": {
+   "sha256": "86ae2fbbd0561281bd873a4f68ac0e3b4e62a220d9274b8a05726a2b6b09845d",
+   "recipe": "v06/shade-downL@241.json"
+  },
+  "v06/silR@306-day.png": {
+   "sha256": "871102d5763200f9994c87caa6b988f1d07d7d80a24b2edb6010d875d29d5551",
+   "recipe": "v06/day-silL@241.json"
+  },
+  "v06/silR@306-sunset.png": {
+   "sha256": "2a442068dc125e48e829b9a3cf3a286e01c6dc379630c6afb159effc19b22d94",
+   "recipe": "v06/sunset-silL@241.json"
+  },
+  "v06/downR@306-day.png": {
+   "sha256": "65fb1dc94b176ee0c34023e394c8d2d288f04cb444984b0efb017f1aab31f3b9",
+   "recipe": "v06/day-downL@241.json"
+  },
+  "v06/downR@306-shade.png": {
+   "sha256": "75f613c7487e5aa94b53f6f9de312cb587f84bc789196a0054fed2e611080fdc",
+   "recipe": "v06/shade-downL@241.json"
+  },
+  "v06/silR@337-day.png": {
+   "sha256": "c8138dcd652273b878592ffbbd970b08adc4b05b50791b855c7fac089a11b6df",
+   "recipe": "v06/day-silL@241.json"
+  },
+  "v06/silR@337-sunset.png": {
+   "sha256": "bb2a2245e91e71e7fd13e5fc11c3cb4909576ca20306b8ff9a70817f3666f243",
+   "recipe": "v06/sunset-silL@241.json"
+  },
+  "v06/downR@337-day.png": {
+   "sha256": "a7278338b19d9952db44261084a55cb808831877f9b706135b81296255b4d5f3",
+   "recipe": "v06/day-downL@241.json"
+  },
+  "v06/downR@337-shade.png": {
+   "sha256": "249ab073277810b99ccb6014a18c8ecb3fc6ce8355a56efea5dde642dca48fb5",
+   "recipe": "v06/shade-downL@241.json"
+  },
+  "v06/wellR@274-day.png": {
+   "sha256": "2b1956b0b5c8eacf65c5afa2366e0066af445f0e12b32a979677a08aad8985fa",
+   "recipe": "v06/day-wellL@274.json"
+  },
+  "v06/wellR@274-sunset.png": {
+   "sha256": "28d0df97d7990d905ec62089b67711627df51bfe356116d6d5622164a0033da7",
+   "recipe": "v06/sunset-wellL@274.json"
+  },
+  "v06/edgeWellR@274-day.png": {
+   "sha256": "153de1e8565567fab7f9a0dbdd7c55f31ca8e4f71a21e92f45320bf97cd7fc7c",
+   "recipe": "v06/day-edgeWellL@274.json"
+  },
+  "v06/edgeWellR@274-shade.png": {
+   "sha256": "bf61707562a78785b411bb6316ccaf174d79dd3757a9ffca1d2d5599c665631a",
+   "recipe": "v06/shade-edgeWellL@274.json"
+  },
+  "v06/wellR@306-day.png": {
+   "sha256": "c2788f87bbefecaa33e20592e25951b1e2d4121bc3c34931577cb5ed13f6c8e4",
+   "recipe": "v06/day-wellL@274.json"
+  },
+  "v06/wellR@306-sunset.png": {
+   "sha256": "579a8914e84bb19651b02818573df009d79aa8a7825920c9245e03cbd8439199",
+   "recipe": "v06/sunset-wellL@274.json"
+  },
+  "v06/edgeWellR@306-day.png": {
+   "sha256": "a0ca2a94b788a43d68835e96aee84dbf489270fdfce064845527a70563783040",
+   "recipe": "v06/day-edgeWellL@274.json"
+  },
+  "v06/edgeWellR@306-shade.png": {
+   "sha256": "98b25217e0eb0f06e1516d44b1af219c72b36fc5c5bb1c7316179792f72f8fbf",
+   "recipe": "v06/shade-edgeWellL@274.json"
+  },
+  "v06/wellR@337-day.png": {
+   "sha256": "4eb31c6643d9c28acb759629c61d9cc2cf46511bd963516c799398be2a51cdf1",
+   "recipe": "v06/day-wellL@274.json"
+  },
+  "v06/wellR@337-sunset.png": {
+   "sha256": "020ef37a04683c9dc2e33b7e6899c598c430d45e48829e9e4a600664c59ab73a",
+   "recipe": "v06/sunset-wellL@274.json"
+  },
+  "v06/silL@241-day.png": {
+   "sha256": "39e32d0c6caedbe71ca8937fa20a95df7537e16400ca73891d6a9d4354e19cdb",
+   "recipe": "v06/day-silL@241.json"
+  },
+  "v06/silL@241-sunset.png": {
+   "sha256": "37852e77abefd1d14d496bb09c6b6dfd30acbb1404e23814ebec49d3b9dac7dd",
+   "recipe": "v06/sunset-silL@241.json"
+  },
+  "v06/downL@241-day.png": {
+   "sha256": "8bf345b28ad80dd787f85ca7fa8d851f546113e85b06a38cf5f90493e7115cf0",
+   "recipe": "v06/day-downL@241.json"
+  },
+  "v06/downL@241-shade.png": {
+   "sha256": "5a1de547fe416b5a339a59544b74601a19ad9c79ca8662c4b4f6fef03a6c1e18",
+   "recipe": "v06/shade-downL@241.json"
+  },
+  "v06/silL@274-day.png": {
+   "sha256": "64b583b61dae93ce32d8cdecee32dba4cc8290bd6ba368342458f28c0efb57e7",
+   "recipe": "v06/day-silL@241.json"
+  },
+  "v06/silL@274-sunset.png": {
+   "sha256": "f83c39a395184dbc25bc28a56f04dce0494e9bf002ccf02c540456843f0a5242",
+   "recipe": "v06/sunset-silL@241.json"
+  },
+  "v06/downL@274-day.png": {
+   "sha256": "509b865d29d4863baf617aa936b8ecf63a0e1f72bac8f3a7ee8641d3dd610ff6",
+   "recipe": "v06/day-downL@241.json"
+  },
+  "v06/downL@274-shade.png": {
+   "sha256": "59296c1be4b2aaa6b0504548f8e9f254332a34d688ff13fab79c8633e0375e98",
+   "recipe": "v06/shade-downL@241.json"
+  },
+  "v06/silL@306-day.png": {
+   "sha256": "c5fe7cee8e93eac316f65ff3b38e420863bf25468da95bf27f91428e15b59c90",
+   "recipe": "v06/day-silL@241.json"
+  },
+  "v06/silL@306-sunset.png": {
+   "sha256": "a3dcb167f2833cd01d78c806c3ae596d5840fc7c493ca0835ba23ec8de346eb3",
+   "recipe": "v06/sunset-silL@241.json"
+  },
+  "v06/downL@306-day.png": {
+   "sha256": "7f960774c0462c5dcb3e57149d67bb8019a3317390384b69c2da21bd0be047c6",
+   "recipe": "v06/day-downL@241.json"
+  },
+  "v06/downL@306-shade.png": {
+   "sha256": "2deda23927d5963e688b2b4688e50d83ec575b18bfcadef8584a3b70fdda2b40",
+   "recipe": "v06/shade-downL@241.json"
+  },
+  "v06/silL@337-day.png": {
+   "sha256": "1ebbe27cae11c9b47bee6a5d07678b8b0b4ed9e47381e88f116c8058b9111d9b",
+   "recipe": "v06/day-silL@241.json"
+  },
+  "v06/silL@337-sunset.png": {
+   "sha256": "ea1e051c632a1f117d073a6a0b73d354454dfbb339028ac81e9909f33590cede",
+   "recipe": "v06/sunset-silL@241.json"
+  },
+  "v06/downL@337-day.png": {
+   "sha256": "d672190f041865a227ed88eff71cf3e22a5244e1e475a4e4a61c2356dbd3a245",
+   "recipe": "v06/day-downL@241.json"
+  },
+  "v06/downL@337-shade.png": {
+   "sha256": "1bcebf9c8905bbfe5cec2d687dc8cfb058d94177d5cd218beec14c402cd2b083",
+   "recipe": "v06/shade-downL@241.json"
+  },
+  "v06/wellL@274-day.png": {
+   "sha256": "122ac208a4df24a2cce4a644447f1e6bd911e50256a382742396e25fff977ce5",
+   "recipe": "v06/day-wellL@274.json"
+  },
+  "v06/wellL@274-sunset.png": {
+   "sha256": "b01c753127530c6208456b7da63f35abafc6fd7d29d7d3f0b2c710054887ab54",
+   "recipe": "v06/sunset-wellL@274.json"
+  },
+  "v06/edgeWellL@274-day.png": {
+   "sha256": "a98fdcca2f36f7d44243c0e062a4029c1286d5c942577b0d8636317f2dc1b3ec",
+   "recipe": "v06/day-edgeWellL@274.json"
+  },
+  "v06/edgeWellL@274-shade.png": {
+   "sha256": "6ccebe5396b87ec5f15ae7dd3da035685f7f53c2a08df9d9c5b3e798a88b2c5b",
+   "recipe": "v06/shade-edgeWellL@274.json"
+  },
+  "v06/wellL@306-day.png": {
+   "sha256": "9bf8777365ac79ab4600eaf141f85001b840899325415aa4ee8c99fb2e3ef1e5",
+   "recipe": "v06/day-wellL@274.json"
+  },
+  "v06/wellL@306-sunset.png": {
+   "sha256": "3f754f38beb43738bbe7b09d406d7997b0fc8ebffa31a07667a36d7f8924e92a",
+   "recipe": "v06/sunset-wellL@274.json"
+  },
+  "v06/edgeWellL@306-day.png": {
+   "sha256": "68995dc6da5886d0fc33f5f8f1046be5645ba70c65b42c8af2bbabab9cc40371",
+   "recipe": "v06/day-edgeWellL@274.json"
+  },
+  "v06/edgeWellL@306-shade.png": {
+   "sha256": "7dee32c4b79da423227e0248baa48c03a9ed02170a59d4847c3d63a0b8571701",
+   "recipe": "v06/shade-edgeWellL@274.json"
+  },
+  "v06/wellL@337-day.png": {
+   "sha256": "5270652ef23d58610326da871b6e7c4b8a3e5a51f9d42e7bfc20f1de45feb70d",
+   "recipe": "v06/day-wellL@274.json"
+  },
+  "v06/wellL@337-sunset.png": {
+   "sha256": "92b53183b1fc9ea59af9d0b599692ecc89b3ad46bc3b6e9c0db0efe8a64e2b3a",
+   "recipe": "v06/sunset-wellL@274.json"
+  },
+  "v06/frontWell@274-day.png": {
+   "sha256": "a35f14e221b084e7745fb0b9c2d6d147baa4d035d80a9c27286061b2e86a9942",
+   "recipe": "v06/day-wellL@274.json"
+  },
+  "v06/frontWell@274-sunset.png": {
+   "sha256": "eab40cdac3601c018f3175c663070762ff96e9ee83f9e2cd15f661634aa64c1a",
+   "recipe": "v06/sunset-wellL@274.json"
+  },
+  "v06/frontWell@306-day.png": {
+   "sha256": "c663b54c362619d3a4435c1deec3ea519713491beef94f9dfdf8567446e2442d",
+   "recipe": "v06/day-wellL@274.json"
+  },
+  "v06/frontWell@306-sunset.png": {
+   "sha256": "7756eaaeb3861af276e0ec03b93af3a541e2d36c114007dea79d19adf18cb040",
+   "recipe": "v06/sunset-wellL@274.json"
+  },
+  "v06/lipsR-day.png": {
+   "sha256": "3f8e809d2ed4e7c4add0b6e1eb285ed08b1285ff886f513ac93b0059d6e358ab",
+   "recipe": "v06/day-lipsL.json"
+  },
+  "v06/lipsR-sunset.png": {
+   "sha256": "da0aa3a5a5f12c28f52c8ee5214261729b77369b311401e8cc4d3cb1e413e6fd",
+   "recipe": "v06/sunset-lipsL.json"
+  },
+  "v06/lipsR-night.png": {
+   "sha256": "599bbdc7d82e08dde2e1621e04c4055f61119dc47f1df406097079ac1a9e6497",
+   "recipe": "v06/night-lipsL.json"
+  },
+  "v06/lipsR-shade.png": {
+   "sha256": "6d300a3708e271b5cd5c913c7835bea7da177ac7a5a4c0688746ef94a2e2f560",
+   "recipe": "v06/shade-lipsL.json"
+  },
+  "../mac-visual-r06/v06/engineR-day.png": {
+   "sha256": "e788a08ed0c0e852686d8b2705747253f06d266d5df9503f07ca9f5dfcf2aad2",
+   "recipe": "../mac-visual-r06/v06/day-skinL.json"
+  },
+  "v06/engineR-sunset.png": {
+   "sha256": "3f291c17022a4f684e03e7b25e06f514e866d02b562bcee4c9d1bd59e092459b",
+   "recipe": "v06/sunset-lipsL.json"
+  },
+  "v06/engineR-night.png": {
+   "sha256": "406814963847f82aad4eb424578248f9dd756430fa3a3002f9754b9a78bb9cbb",
+   "recipe": "v06/night-lipsL.json"
+  },
+  "v06/lipsL-day.png": {
+   "sha256": "36c3685852775d6b12e62ad845fd123491bf8ef1b97ff2694918e0cdee6d6edd",
+   "recipe": "v06/day-lipsL.json"
+  },
+  "v06/lipsL-sunset.png": {
+   "sha256": "c6a638ca7d149a725d07cdfe95a228181ead040f76a93c815107df9a2f65f587",
+   "recipe": "v06/sunset-lipsL.json"
+  },
+  "v06/lipsL-night.png": {
+   "sha256": "b3285cc34c0d3a9677f528785e346557c040255cefd202294927da30dc7cd1d2",
+   "recipe": "v06/night-lipsL.json"
+  },
+  "v06/lipsL-shade.png": {
+   "sha256": "7a41c699c16a84b0ad2c2cb83606139d3c65c0b57aa50198b8c394d10eb1aafd",
+   "recipe": "v06/shade-lipsL.json"
+  },
+  "../mac-visual-r06/v06/engineL-day.png": {
+   "sha256": "eb7e1b4d791931b1efef5e697c67ecbdf57848c9f72e1a5e090faaede18641e3",
+   "recipe": "../mac-visual-r06/v06/day-skinL.json"
+  },
+  "v06/engineL-sunset.png": {
+   "sha256": "17699ebddb961aa876869c74bba1796555252083bb5d6b41523ecc938a7b0cf0",
+   "recipe": "v06/sunset-lipsL.json"
+  },
+  "v06/engineL-night.png": {
+   "sha256": "9f4968eccc586182f99729c80c2db3c157c82d4fbe348046ab30d00893a26b68",
+   "recipe": "v06/night-lipsL.json"
+  },
+  "v06/back-day.png": {
+   "sha256": "0eed63e26a363c95f682bd575eff30c86be12538be3ca486d43b6bbb8f37aca3",
+   "recipe": "v06/day-lipsL.json"
+  },
+  "v06/back-sunset.png": {
+   "sha256": "8872e064788b132e51ba3b6995791471f2831305f0e143aafc69edc444c83d4a",
+   "recipe": "v06/sunset-lipsL.json"
+  },
+  "v06/back-night.png": {
+   "sha256": "bd463baa9ead9720ca73d1322f6bc327b2b9c02410a44d741d3f7b62e8694f42",
+   "recipe": "v06/night-lipsL.json"
+  },
+  "v06/back-shade.png": {
+   "sha256": "ede3e40e030d9e20b608db10f368c52728df826c46cc916e1bca48e3e6f4462a",
+   "recipe": "v06/shade-lipsL.json"
+  },
+  "v06/front-day.png": {
+   "sha256": "f5d7631e2e8e269b1591310c9f0b3b0e4c103502abfeeb17ae719285d2b2e935",
+   "recipe": "v06/day-lipsL.json"
+  },
+  "v06/front-sunset.png": {
+   "sha256": "510c70a4b0f5c3e50509f4f5422e9fd5a2e8ca6e0a9c0f73f959d2c0477f6c8e",
+   "recipe": "v06/sunset-lipsL.json"
+  },
+  "v06/front-night.png": {
+   "sha256": "677a24bf63820890bcaba31894fe76a0463c2702345627f44195f6255a763f79",
+   "recipe": "v06/night-lipsL.json"
+  },
+  "v06/front-shade.png": {
+   "sha256": "5e77623d4cd27b16d50056d6be3bf326d1f3e81c1ceb1a8a6eb799a5894dec03",
+   "recipe": "v06/shade-lipsL.json"
+  },
+  "v06/stance-day.png": {
+   "sha256": "e69f442051fe16b4424097631d50a2b199c16a6fa59848e7c6a5bf2fc1d13f75",
+   "recipe": "v06/day-lipsL.json"
+  },
+  "v06/stance-sunset.png": {
+   "sha256": "2ee96cca1ba284bfec706895f342f3662191aac4b522a1c0f3d83c00494dbef8",
+   "recipe": "v06/sunset-lipsL.json"
+  },
+  "v06/stance-night.png": {
+   "sha256": "5ef392294ead612893d205ffb1d8fe38afb228b7c2d8a937eea36d51bda8bd4f",
+   "recipe": "v06/night-lipsL.json"
+  },
+  "v06/stance-shade.png": {
+   "sha256": "f64377c3527e33cc2a2abb1cbdc80a863d0b7188749c456b47bfdcfff682214d",
+   "recipe": "v06/shade-lipsL.json"
+  },
+  "v06/nose@145-day.png": {
+   "sha256": "1fac687f34cc1f893c4f4b0b7527d168ab09628abd8725e201f220fc00bf19a1",
+   "recipe": "v06/day-sunPair@145.json"
+  },
+  "v06/nose@145-sunset.png": {
+   "sha256": "14b3b58a765d51930efc43acde33d123a27b75f47eb70015d10d013591fbe63a",
+   "recipe": "v06/sunset-sunPair@145.json"
+  },
+  "v06/nose@145-night.png": {
+   "sha256": "29dceb3ceb883f246b21a3ec8a8a67aa6aa5378c2a7cc902e957b34bebc0c429",
+   "recipe": "v06/night-nose@145.json"
+  },
+  "v06/nose@169-day.png": {
+   "sha256": "8696609583eede224b313fe798b00737e40ca53f75fa104ab1ab0389893d634d",
+   "recipe": "v06/day-sunPair@145.json"
+  },
+  "v06/nose@169-sunset.png": {
+   "sha256": "85a19da3651da9a9a47067231777fc335671b1ceaafbc0dbe44eeea5710d2d11",
+   "recipe": "v06/sunset-sunPair@145.json"
+  },
+  "v06/nose@169-night.png": {
+   "sha256": "4b0914bb21371e5b368953bfb4202eb60e08d9f06fc789369a387e7915173095",
+   "recipe": "v06/night-nose@145.json"
+  },
+  "v06/noseL@145-day.png": {
+   "sha256": "5600f5cd203edbef32f184d1a4e5258b150495edbec1862f39810a30b025844b",
+   "recipe": "v06/day-sunPair@145.json"
+  },
+  "v06/noseL@145-sunset.png": {
+   "sha256": "b620ac6b1fc199446c7ab94859a522c8dad24f383ccc29b04862ef9e4c16b2fc",
+   "recipe": "v06/sunset-sunPair@145.json"
+  },
+  "v06/noseL@169-day.png": {
+   "sha256": "b814155c2e27b8ab6fb0cb10c088e579cebbef2d26e1f9c08425ad4baa5c73ee",
+   "recipe": "v06/day-sunPair@145.json"
+  },
+  "v06/noseL@169-sunset.png": {
+   "sha256": "8d8f5b94733d6184d903d4d452057e333149dab93413b8d5f70bd1d845460326",
+   "recipe": "v06/sunset-sunPair@145.json"
+  }
+ },
+ "refs": {
+  "../../../References/Finish-19d/IAF-sunset.jpg": "ee1993f608adae5c464f15efcf4d9164707cb7a16b0175443263de9337da32ce",
+  "../../../References/Finish-19d/IndiaSentinels-LA5025.jpg": "c7bd3e9de82ae4a8badb7b2b917542a570ccd4146a8aca13466eb14ef8adebee",
+  "../../../References/Finish-19d/IAF-LA5025-night.jpg": "bd7526b472237f4c5540bc53ceeec932cbd5d0318f4e94b1d6d45a01757567d2",
+  "../../../References/Finish-19/HAL-LA5018.jpg": "d99efc4460879b1a18c7673f39187ba1319047be5120d6432d70e140cf3283d8",
+  "../../../References/Gear-17/NW_0384.jpg": "af6d5f0c2788ccfa7bf40893e0796fece6621e2d38d465f3c3ff9a386a4692ee",
+  "../../../References/Gear-17/PF_0417.jpg": "de19d1230920a3cfa7af29f13240c5bd9714a6b7afefb78514cb8ad8346cefd3",
+  "../../../References/AviationWall/AW_02-49.jpg": "ae133b8d753f6fc4173e6f4697b6333b43d80dc9b51fcfa930d34daca0b23fe5",
+  "../../../References/Exterior-17/D.jpg": "edbe7fa12c2620b8ff13cba1dbfdfa00850f54fdec171f734f3fd4d271430517",
+  "../../../References/AviationWall/AW_00-34.jpg": "009efb30c84ee810d8313578df7d45f05349def5e2d4ac0f9201f97b4c022b64",
+  "../../../References/AviationWall/AW_00-39.jpg": "7eef6afa9fbe2c7862fdb85032f2ea71de36bf3741a693cacc52781297287f26"
+ }
+}

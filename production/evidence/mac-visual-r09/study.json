@@ -1,0 +1,177 @@
+{
+  "revision": "mac-visual-r09",
+  "file": "Tejas-Mk1-visual-r09.blend",
+  "sha256": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502",
+  "direct_parent": "production/evidence/mac-visual-r06/Tejas-Mk1-visual-r06.blend",
+  "direct_parent_sha256": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Higher crown on the existing fin, quieter rear edge, lower forward strip pair. Provisional artwork at the same eye and poses.",
+  "changes": {
+    "trial": "e",
+    "return_edge": {
+      "name": "SM_TJ_FinInnerEdge",
+      "triangles": 44,
+      "frame": 1
+    },
+    "fin": {
+      "rise": 0.086,
+      "start_z": 2.832,
+      "crown": [
+        -5.8314338,
+        0.0,
+        4.4856529
+      ],
+      "contact_to_crown": 4.4000001
+    },
+    "trim": {
+      "radius_scale": 0.48,
+      "colour": [
+        0.092,
+        0.121,
+        0.145,
+        1
+      ]
+    },
+    "front_drop": 0.131,
+    "strip": {
+      "FinStrip_L": {
+        "centre": [
+          -4.3964806,
+          0.063424,
+          3.508157
+        ],
+        "standoff": 0.00168
+      },
+      "StripSeat_L": {
+        "centre": [
+          3.6750002,
+          0.4385931,
+          1.627
+        ],
+        "standoff": 0.0062
+      },
+      "ForwardStrip_L": {
+        "centre": [
+          3.6750002,
+          0.4436067,
+          1.6270001
+        ],
+        "standoff": 0.0092
+      },
+      "FinStrip_R": {
+        "centre": [
+          -4.3964806,
+          -0.0611193,
+          3.508157
+        ],
+        "standoff": 0.00168
+      },
+      "StripSeat_R": {
+        "centre": [
+          3.6750002,
+          -0.4386356,
+          1.627
+        ],
+        "standoff": 0.0062
+      },
+      "ForwardStrip_R": {
+        "centre": [
+          3.6750002,
+          -0.443662,
+          1.6270001
+        ],
+        "standoff": 0.0092
+      }
+    },
+    "preserved": "Original actions, rig, wheel geometry, body, material maps, front layout, eye and UVs. Dimensions here are model-space choices."
+  },
+  "delta": {
+    "objects": {
+      "new": [
+        "SM_TJ_FinInnerEdge"
+      ],
+      "changed": []
+    },
+    "shapes": {
+      "new": [
+        "SM_TJ_FinInnerEdge"
+      ],
+      "changed": [
+        "SM_TJ_CapStrip_L",
+        "SM_TJ_CapStrip_R",
+        "SM_TJ_Fin",
+        "SM_TJ_FinBoundary_L",
+        "SM_TJ_FinBoundary_R",
+        "SM_TJ_FinFootBreak_L",
+        "SM_TJ_FinFootBreak_R",
+        "SM_TJ_FinGlint_L",
+        "SM_TJ_FinGlint_R",
+        "SM_TJ_FinRear",
+        "SM_TJ_FinStrip_L",
+        "SM_TJ_FinStrip_R",
+        "SM_TJ_FinTopBreak_L",
+        "SM_TJ_FinTopBreak_R",
+        "SM_TJ_ForwardStrip_L",
+        "SM_TJ_ForwardStrip_R",
+        "SM_TJ_StripSeat_L",
+        "SM_TJ_StripSeat_R"
+      ]
+    },
+    "uvs": {
+      "new": [
+        "SM_TJ_FinInnerEdge / UV_Base"
+      ],
+      "changed": []
+    },
+    "slots": {
+      "new": [
+        "SM_TJ_FinInnerEdge"
+      ],
+      "changed": [
+        "SM_TJ_FinBoundary_L",
+        "SM_TJ_FinBoundary_R",
+        "SM_TJ_FinFootBreak_L",
+        "SM_TJ_FinFootBreak_R",
+        "SM_TJ_FinTopBreak_L",
+        "SM_TJ_FinTopBreak_R"
+      ]
+    },
+    "packed": {
+      "new": [],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/visual/finish_branch.py": "ea0ce19cf69031d1a2b33e9eff7c7e08b3580b9bc06a1fd2319a3a5e23a187ae",
+    "production/flight/visual/parts.py": "f7cd98159dcaffc588d74d542c1dc7e005abc570d0a9471d06240f100ead732e",
+    "production/flight/visual/r09/branch.py": "0979867995e8ba8e24563e0c29fc7ecf257ea42cbb3f0d9de98376c50e9fc950",
+    "production/flight/visual/r09/edge.py": "c0e02e1e60eec98569f3e77ae490057e38cc6029be6590da8296c26fa215b4ef",
+    "production/flight/visual/r09/pass_art.py": "2fda4497f641613aa70ee7bc27383cd8ef34d743d3deaab8786238e329740699",
+    "production/flight/visual/r09/verify.py": "2e957c27e77cc863cf1255de5529dfea817ff15db8391fc2b5084a9fd625c78e"
+  },
+  "before": {
+    "objects": "6e8fd10427a3834bc72499e6b8dd2fbfb9affc2f16658328187d5ab90d44c361",
+    "shapes": "acf8f17b527926b2f19794b83282f807271788fc6096e4053470da4f93d9dbc7",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "1de68c729c2cc7c94a19568db5f96783c8bd8f42ec704b4629f3376751a194ba",
+    "slots": "45bcf9d7289cf4e90e8191b4c9755f806cb40fc5460765dc03d637227adb3935",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "8dc59c59e2e45a264ffcaa4051ca1f670d498d656e603eb17df133d821803a53"
+  },
+  "after": {
+    "objects": "68dabe387bed4f0b281b07ef4970a5738b69db0bb4cc3ec69549714220a257a1",
+    "shapes": "3930accd96e9d6452e7d9f54438cd57f1ebeb4d635d609f788c0380cfe8577ec",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "24fd843a03e0fb4d4b6c09dd800e8b77ba0aa685ffa64a01b13a7a56484530c5",
+    "slots": "2c91a46cdf74b44b2999ec6ea46adde819d4be0c1d27eafd264a41ff83a75221",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "8dc59c59e2e45a264ffcaa4051ca1f670d498d656e603eb17df133d821803a53"
+  },
+  "new_data_maps": {}
+}

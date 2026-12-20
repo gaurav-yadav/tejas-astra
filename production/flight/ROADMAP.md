@@ -1,11 +1,12 @@
 # Tejas Mk1 · From exterior to first flight
 
-**Proposed build order · 17 December 2026**  
-[Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Current aircraft](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
+**Build order · handoff updated 20 December 2026**
 
-**Build the view from the seat next.** Give the player a clear view through the canopy, a readable instrument panel and two working indications. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior. This puts the largest visual uncertainty and the largest software uncertainty under review early.
+[Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [r45 master](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
 
-P5-r04 is the accepted exterior. The flight versions below are proposed milestones. The existing model includes the seat and surrounding shapes visible from outside. The first-person cockpit, simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
+**Review the [r45 motion and cockpit record](MAC_MOTION.md) and the [r04 cockpit layout study](../evidence/mac-cockpit-r04/review.html).** Check the chosen panel, forward sightline and test indications together. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior.
+
+The selected r45 file contains the P5-derived exterior and first-person cockpit with synthetic graphics. The flight versions below are proposed milestones. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
 
 ## Release plan
 
@@ -19,14 +20,13 @@ Keep the pilot, optional tanks, multiplayer, full systems simulation and further
 
 ## First build · Cockpit review on the Mac
 
-The existing [open cockpit](../evidence/P5-r04/new_highSeat_073.png) and [closed canopy](../evidence/P5-r04/new_skyGlass_001.png) were judged from outside. They constrain the frame and sightlines. They leave the seated eye point and panel depth uncertain.
+Use the [Mac checklist](MAC_TODO.md) to track tasks and evidence. The browser controls are a local design exercise. Their DCS integration remains a later milestone.
 
-- [ ] **Establish the view.** Work from an isolated copy of the current root file. Compare the forward view and both shoulders at one recorded field of view. Check the canopy bow, sill, wing roots and seat for obstruction or double surfaces. Mark the eye point as provisional.
-- [ ] **Block out the entire panel.** Place the glare shield, main display areas and side consoles together. Reserve space for the essential instruments. Keep switch banks simple until the forward view and reach of the panel read correctly.
-- [ ] **Try two indications.** Drive a [vertical-speed needle](SOURCES.md#experiment-1--one-moving-needle) and [digital airspeed readout](SOURCES.md#experiment-2--one-digital-airspeed-readout) from labelled local test values. Show level, climb and descent, then remove the data. The needle must change direction and the readout must distinguish zero from unavailable.
-- [ ] **Review the fit.** Supply forward, left, right and panel close-up views, a short sequence of the test states and the same exterior quarter [as P5-r04](../evidence/P5-r04/new_qR_001.png). Check open and closed glass from both sides. Retain the master until review.
+The earlier P5 [open cockpit](../evidence/P5-r04/new_highSeat_073.png) and [closed canopy](../evidence/P5-r04/new_skyGlass_001.png) were judged from outside. They constrain the frame and sightlines. They leave the seated eye point and panel depth uncertain.
 
-**First review decision** — can the player see ahead and read both indications without zooming or clipping? Fix the eye point and panel silhouette first if either fails. The demonstration must say **TEST DATA**. It makes no claim about DCS connectivity.
+The [first photo sheet](cockpit/references.html) and [layout brief](cockpit/LAYOUT.md) guided r01–r03. The [r04 branch](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-cockpit-r04/Tejas-Mk1-cockpit-r04.blend) applies the [assembly research](cockpit/RESEARCH.md). [09 · Chosen panel](cockpit/footage.html#variants) and [10 · Panel depth](cockpit/footage.html#depth) show the same design. The 2019 IAF view resolves the right edge. The left side and housing depth remain provisional. Check the [before and after](../evidence/mac-cockpit-r04/review.html#mount/mix) and [independent findings](../evidence/mac-cockpit-r04/review.md#review-result).
+
+**Review the r04 default eye.** The [seated view](../evidence/mac-cockpit-r04/review.html#forward) includes the centreline and both indications at 17° down. Looking [straight ahead](../evidence/mac-cockpit-r04/review.html#level-eye) crops the readings. Check how the [lower viewpoint](../evidence/mac-cockpit-r04/review.html#forward/lower) affects the grip overlap. The [offline instrument demo](cockpit/displays/index.html) supplied the **TEST DATA**. The [connection map](cockpit/CONNECTIONS.md) records subsequent display milestones and the separate Windows work.
 
 ## Parallel work · Establish a playable test aircraft
 
@@ -40,7 +40,7 @@ The local cockpit review can proceed without Windows. The following tests need a
 ## Finish v0.1
 
 - [ ] **Viewer.** After the combined test succeeds, validate the exporter with a sample. On an export copy, isolate the clean aircraft from the studio and construction helpers. Check scale, orientation, glass, markings and independent motion in the viewer.
-- [ ] **Simulator.** Compare the [reviewed gear and canopy poses](../evidence/P5-r04/review.html#poses) with both in-game views. The nose gear travels forward and up, the mains aft, inward and up. The nose pair passes through two stepped openings. Each marked main cover follows its leg beside a separate body slot. Check glass and frame movement together while parked. Check tyre contact before revisiting rear stance.
+- [ ] **Simulator.** Compare the [r45 gear and canopy poses](../../README.md#open-the-aircraft) with both in-game views. The nose gear travels forward and up, the mains aft, inward and up. The nose pair passes through two stepped openings. Each marked main cover follows its leg beside a separate body slot. Check glass and frame movement together while parked. Check tyre contact before revisiting rear stance.
 - [ ] **Independent review.** Run the [flight and restart checklist](FIRST_FLIGHT.md#5-accept-or-hold). Record the exact package, dependencies, cockpit and exterior captures, observed failures and the second reviewer's result. Leave handling labelled provisional.
 
 **Keep the two milestones separate.** A successful circuit demonstrates playability. [P6 exterior acceptance](../QUALITY_GATES.md) also needs full component coverage, LOD and optional-state comparisons, measured performance, viewer evidence and simulator reload evidence.

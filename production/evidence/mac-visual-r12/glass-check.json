@@ -1,0 +1,43 @@
+{
+ "source": "ea18cd5216c0223290aadcfdec86e518d6ca5792ff090bfdc14dcaae5aac88fb",
+ "script": "c5485ca7123726b8ca2caee8fbcdcaf09731d280aba5b8700aa199e55711353e",
+ "criterion": "Pixels with all sRGB channels less than 5 in uncompressed input.",
+ "rejected": {
+  "frames": 121,
+  "range": [
+   4,
+   53119
+  ],
+  "frame_50": 1194,
+  "frame_51": 52576,
+  "jump": 51382
+ },
+ "right": {
+  "frames": 121,
+  "range": [
+   4,
+   1731
+  ],
+  "frame_50": 1194,
+  "frame_51": 1254,
+  "jump": 134
+ },
+ "left": {
+  "frames": 121,
+  "range": [
+   1881,
+   2275
+  ],
+  "frame_50": 2093,
+  "frame_51": 1972,
+  "jump": 259
+ },
+ "retest": {
+  "1": 4,
+  "50": 1194,
+  "51": 1254,
+  "73": 1731,
+  "121": 639,
+  "145": 4
+ }
+}

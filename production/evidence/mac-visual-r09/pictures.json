@@ -1,0 +1,5354 @@
+{
+ "file": "Tejas-Mk1-visual-r09.blend",
+ "sha256": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502",
+ "parent": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+ "page": "ef85e418d6007e2257c5bab0f4d5a153ad7652e622c7a8127ca6d479080f4830",
+ "pairs": 83,
+ "views": 57,
+ "photos": 12,
+ "overlay_views": 12,
+ "note": "06 against 09. Shared camera and light fields are verified per pair. Some older 06 captures did not record lamp colour. Sampling and resolution can differ at the same aspect. R21 and L21 have separate landmarks for each file. Read the camera limitations before interpreting offsets.",
+ "art": {
+  "v09/runR@1-day.png": {
+   "sha256": "09a388095b194bfdc534bfdb723a00a0b3ee31bc8a7c5e89847e5f66710330f0",
+   "recipe": "v09/day-runR@1.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/runR@1-day.png": {
+   "sha256": "391805933b8381ffed5f158ff76ecfcce773e4c7324b4fa6ac765f428a9afd38",
+   "recipe": "../mac-visual-r08/v06/day-runR@1.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/runL@1-day.png": {
+   "sha256": "528ae5fa70b861a1257a6ad0aaa16e1a4d115d411dbb450ff0afe8c3efddf834",
+   "recipe": "v09/day-runR@1.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/runL@1-day.png": {
+   "sha256": "9852e8fb1e27f8dffaed03177ed6df91e6494a2d131c4f9628c982a96b49e5e5",
+   "recipe": "../mac-visual-r08/v06/day-runR@1.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseR@337-day.png": {
+   "sha256": "80cfe9f016e6e9fb8500c776242f0edf9ac1afc568185dc1b4ad2964bc729285",
+   "recipe": "v09/day-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseR@337-day.png": {
+   "sha256": "bba1986e73f26556c1f0a57ba2e7794ac5dd1d679ed6688003a93ed4244b180e",
+   "recipe": "../mac-visual-r08/v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseR@337-rake.png": {
+   "sha256": "1abc0d1860dd143a236fa10d578e675bf989f7c4110d737d9b054c52008a3568",
+   "recipe": "v09/rake-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseR@337-rake.png": {
+   "sha256": "8e13e9778901e73ee143cf55f8e6c9beaf7b38db80f9fc6c98133cc9c342ba2a",
+   "recipe": "../mac-visual-r08/v06/rake-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseR@337-reverse.png": {
+   "sha256": "46ec502aa32da18b801bd86fe15849ae16a94357e33a22533e7a87938c7b2062",
+   "recipe": "v09/reverse-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseR@337-reverse.png": {
+   "sha256": "6dfc82b1da1d581557c8c1a2e4e12d52183d70ad0e2eee209206b84d87378b4c",
+   "recipe": "../mac-visual-r08/v06/reverse-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseR@337-sunset.png": {
+   "sha256": "762f744fc32ecb278916f61fd46572e94603d9c9d6bc2ba9966e31f2d192b878",
+   "recipe": "v09/sunset-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseR@337-sunset.png": {
+   "sha256": "aa6af3504f07f404fcbba598c36bd0de0371c16551a01cb4bf9e7b9a8a05b83c",
+   "recipe": "../mac-visual-r08/v06/sunset-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseR@337-night.png": {
+   "sha256": "1c709789ecb2f20ae670dc9bb47279c88ac7b18d4b593d0514a1fb7bb6e89cc6",
+   "recipe": "v09/night-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseR@337-night.png": {
+   "sha256": "f3e2648335ea95393efa0ba2127e8844f30b548cffdde1d9527b7e42144941fe",
+   "recipe": "../mac-visual-r08/v06/night-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseL@337-day.png": {
+   "sha256": "fe5ce084d83411cadc7d7e0601373938474ebfdd7b380bf0441212995ed47486",
+   "recipe": "v09/day-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseL@337-day.png": {
+   "sha256": "23939d37b56d1916e0161212d58d00847f62053df2d53a46fb80b8b689b4470e",
+   "recipe": "../mac-visual-r08/v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseL@337-rake.png": {
+   "sha256": "218ded593278e734d7a0f9bd7c0dfea9b802f1a2f6d02a2b5da6c5fadd435880",
+   "recipe": "v09/rake-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseL@337-rake.png": {
+   "sha256": "96ba116305ea471a278bb8454314c4969ea006eab2ac800a64fe62817cf04151",
+   "recipe": "../mac-visual-r08/v06/rake-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseL@337-reverse.png": {
+   "sha256": "45735af619860363d3955dfdcb25ab495738181b5815e00219358f59fc916442",
+   "recipe": "v09/reverse-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseL@337-reverse.png": {
+   "sha256": "8463474680da7c6fede8532a2519f0c425ffc95a3bff2f3314a6f48a9a7e9672",
+   "recipe": "../mac-visual-r08/v06/reverse-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseL@337-sunset.png": {
+   "sha256": "9697f1c90bf3f2739406705568a4929b77b9a7c7f059a8f1cf8bc0253f508b7f",
+   "recipe": "v09/sunset-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseL@337-sunset.png": {
+   "sha256": "ffa96234adc40829381c34a947c725918ce3484f92257343006f62bb31bcb55a",
+   "recipe": "../mac-visual-r08/v06/sunset-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseL@337-night.png": {
+   "sha256": "414964f28f98501b3328378fe91e6bcd96684e7ae36571d3ce1ded121432fa23",
+   "recipe": "v09/night-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseL@337-night.png": {
+   "sha256": "ab989730921f3c66545b6fb4a0c79d68f5a5876f44b4000eb6da372e78e58a89",
+   "recipe": "../mac-visual-r08/v06/night-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseR@373-day.png": {
+   "sha256": "9b100a4deddde493a2e9789e56277baedecd05bdd4d3172fec8739c634ce461b",
+   "recipe": "v09/day-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseR@373-day.png": {
+   "sha256": "d4f3317c24f46f434cd9b844bd9bf3d36c20ff665923fa72f1c80fcd6c71063a",
+   "recipe": "../mac-visual-r08/v06/day-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseR@373-sunset.png": {
+   "sha256": "f82ee08a10e07812ea56de21b82abf094e89de3f0ec843fff3e365b8cb9f66c6",
+   "recipe": "v09/sunset-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "v06/riseR@373-sunset.png": {
+   "sha256": "f2f86911af80431f5401df9b44c98afd298b3d414ba3eec7c0c3cf40ba12c4c3",
+   "recipe": "v06/sunset-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseL@373-day.png": {
+   "sha256": "76aa3d1256ad2f379d01b52cf8819567ee83c4bd7f697547ce7dff970c744b7e",
+   "recipe": "v09/day-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseL@373-day.png": {
+   "sha256": "08ad85728e40389ba4b60a63732678c602a27730cca3187ab733d8c705b37266",
+   "recipe": "../mac-visual-r08/v06/day-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseL@373-sunset.png": {
+   "sha256": "ac19791be2110c4c963723ddfb88da2b17183c2a7435f1f7df4e506208211778",
+   "recipe": "v09/sunset-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "v06/riseL@373-sunset.png": {
+   "sha256": "00499dd4262aa3065e5c9e28726a442ce426eaaa0eac289a5550fbd3105359aa",
+   "recipe": "v06/sunset-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseL@373-rake.png": {
+   "sha256": "ab37b03d4cdf8a43502373fb9d8a6360baa4b0a7c9db9191684a412a7fd10d06",
+   "recipe": "v09/rake-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "v06/riseL@373-rake.png": {
+   "sha256": "9780d7ca7d6a0b8a6ae6749ad158d9659bcba7e67908065712a3903bb83dd8df",
+   "recipe": "v06/rake-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/back@373-day.png": {
+   "sha256": "3e55cc41bd37d7cf6eac4e5695dc4860fa4862cc47643831fc087c0a7ae3b58f",
+   "recipe": "v09/day-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/back@373-day.png": {
+   "sha256": "1c9443316b60959e1df364335f24ff4d2e4d6dc66a48f2949c29c74487ddc6fb",
+   "recipe": "../mac-visual-r08/v06/day-back@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseR@397-day.png": {
+   "sha256": "6551605269ca7632dcb97ad3b24c0a49ac7f608312b558a0e437d2a8f463666c",
+   "recipe": "v09/day-riseL@397.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "v06/riseR@397-day.png": {
+   "sha256": "f831d57903dc8c9d3b0cf8571c79bc7e6433b128bdefbb9c4ccfb3bcde6db37f",
+   "recipe": "v06/day-riseL@397.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseL@397-day.png": {
+   "sha256": "1f946d84630fc756ca1b91ac0accecb55930d87c62710bca3ebfb85ba5dd00d1",
+   "recipe": "v09/day-riseL@397.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "v06/riseL@397-day.png": {
+   "sha256": "ba6eb23153e3c366a08e070af41cde494ba5286205909f88b24e6f8742734c15",
+   "recipe": "v06/day-riseL@397.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/back@397-day.png": {
+   "sha256": "8233c3dfe5dfedf1f069b20bef119554d4725991f30143452f459d164f5d2e19",
+   "recipe": "v09/day-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/back@397-day.png": {
+   "sha256": "437beeebbbd56d85d7b4d3d8dba4f1fc26bb32304d07190e6d1f6cae60040b10",
+   "recipe": "../mac-visual-r08/v06/day-back@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseR@421-day.png": {
+   "sha256": "fdefc73245bfb5da1ff3298509f8dbbabc5ef4add0e23a1a8161af33b0108aec",
+   "recipe": "v09/day-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseR@421-day.png": {
+   "sha256": "774a4eec29902be95c622aedddac3f452fe451616d45436cbedaa8cd16b1e0e1",
+   "recipe": "../mac-visual-r08/v06/day-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseR@421-sunset.png": {
+   "sha256": "4bd80e9f553f346d1c451d6859f05ef1cbb76830676707478af0c5a29158a7b3",
+   "recipe": "v09/sunset-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "v06/riseR@421-sunset.png": {
+   "sha256": "909d93fe9af5f8f55f6026a75b784430d1c6ab078304b053c6fb4369c10c4ef0",
+   "recipe": "v06/sunset-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseR@421-rake.png": {
+   "sha256": "f236cee1e8d834adb7269db0b55f254d4de2ba1d54c752183ce87288280e6558",
+   "recipe": "v09/rake-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "v06/riseR@421-rake.png": {
+   "sha256": "5adfbebe022f035b7c59552da3562d2e50293bef8189bfb3fb2b7483a7670099",
+   "recipe": "v06/rake-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseL@421-day.png": {
+   "sha256": "ce6debdded615b631e905d65a88090fee00882efa1c46d5ff1e761735b24f16c",
+   "recipe": "v09/day-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/riseL@421-day.png": {
+   "sha256": "301d4693da60e16e8ce7fd6607a95c2375a2e30b2e3b9e87a0e6bc9aa7cf96e5",
+   "recipe": "../mac-visual-r08/v06/day-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/riseL@421-sunset.png": {
+   "sha256": "604fcecc3468c6ed6da1891a320eee79fef51aa8ace368a1e60afcb49ac8f71c",
+   "recipe": "v09/sunset-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "v06/riseL@421-sunset.png": {
+   "sha256": "62255dfc008bed5759bf8676d4315f6285e8442c672a78826629422f14b5b0a8",
+   "recipe": "v06/sunset-riseL@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/back@421-day.png": {
+   "sha256": "7fe8dbe68df9f5428d47234f163a18ed75c36753c1adf0568d4a884fcade4b55",
+   "recipe": "v09/day-riseL@373.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/back@421-day.png": {
+   "sha256": "e6877a535e9e0465f6b36de58d2e5c9e29b59c9b5b5388cced2789f41960c367",
+   "recipe": "../mac-visual-r08/v06/day-back@373.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/beakR@337-day.png": {
+   "sha256": "d0b7035c63ae46107778fbacf5a2668eaea9bfd1d92bd5d31dbee0635eaa665b",
+   "recipe": "v09/day-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/beakR@337-day.png": {
+   "sha256": "e177e10fe16bf49d53dd7cd728da3f688a984a4a50f4115f22ed44ed089ecb6d",
+   "recipe": "../mac-visual-r08/v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/beakR@337-rake.png": {
+   "sha256": "67fc56fd690707ed7ee3bece5b5a87ddbfc9dc6c8612a0b719a41e3a1af90ce5",
+   "recipe": "v09/rake-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/beakR@337-rake.png": {
+   "sha256": "daca7a0e413c4bc25252b7bd41ddeef9feb92034f27018d5cfb5f6cd00850979",
+   "recipe": "../mac-visual-r08/v06/rake-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/beakR@337-reverse.png": {
+   "sha256": "17ccdf77dd5d499fb08a9d648d0c8f89fbf783e8f70b62cef2d86c278915c190",
+   "recipe": "v09/reverse-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/beakR@337-reverse.png": {
+   "sha256": "526d723faea878dd206fa3cdb34f699cf03d67368b6ffca06da1280b5ee94e0d",
+   "recipe": "../mac-visual-r08/v06/reverse-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/beakL@337-day.png": {
+   "sha256": "7453b4d836bade179bfd88e6e33e415168da37311977c16e046495f3f9985f61",
+   "recipe": "v09/day-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/beakL@337-day.png": {
+   "sha256": "c58cc0b75a8a69c93a66ce64926b0c7b085d6cdf681a5bcfb30166dba420b2c5",
+   "recipe": "../mac-visual-r08/v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/beakL@337-rake.png": {
+   "sha256": "57952d5253f188ab600e5b562f4c7005df031fc602dd9fbabdc4bb7bdc3e29cb",
+   "recipe": "v09/rake-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/beakL@337-rake.png": {
+   "sha256": "c77409f6a3283d74a9d72d947c118cf24bf4fb13953a1ff87b40c0ce9849f06c",
+   "recipe": "../mac-visual-r08/v06/rake-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/beakL@337-reverse.png": {
+   "sha256": "e7b1251a5d8b6a4a2eb05915c93ebd3c7ff32dc77ecdf16fe9fee46fb4c1e43c",
+   "recipe": "v09/reverse-riseL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/beakL@337-reverse.png": {
+   "sha256": "706c8526a0bf8c936a66c0eb11c0e936791af71910af06eb5fcba7d6728e048a",
+   "recipe": "../mac-visual-r08/v06/reverse-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/hal-day.png": {
+   "sha256": "9f2569724a6f14c6d0ba6057694d120ce5248b44b2e102509cb0706770f629fd",
+   "recipe": "v09/day-p21@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/hal-day.png": {
+   "sha256": "f03ab8f74c81ca3ba61cbbfe773ee8ac8a489e354457c67cdd67136acf1c6889",
+   "recipe": "../mac-visual-r07/v06/day-hal.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/nw-day.png": {
+   "sha256": "9feac9cd72706aff705dc0f2131a26f78ef91cd7b2f8215406f99f9423655050",
+   "recipe": "v09/day-nw.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/nw-day.png": {
+   "sha256": "d819c1d3b59fb8c99c234de7ceed5d9433942f13d47ba1f7c64893e6c44aae91",
+   "recipe": "../mac-visual-r07/v06/day-v08tanks.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/pf-day.png": {
+   "sha256": "1f46280b581ab9b6b84948a62c46a2dd304490ee614166a36a72897b35bc751f",
+   "recipe": "v09/day-nw.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/pf-day.png": {
+   "sha256": "665c9e74e02204c706eead86580a3a75bbff2602d1d19f859492e3cbd4124cab",
+   "recipe": "../mac-visual-r07/v06/day-v08tanks.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/v02@337-day.png": {
+   "sha256": "1731553d05de78018a863c6bc15a240c229f0e08e1d584b68ce3649e1ca90b93",
+   "recipe": "v09/day-nw.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/v02@337-day.png": {
+   "sha256": "9da15950130602db5d565b79bf81c03283c77e3052c29dad36490af6489af065",
+   "recipe": "../mac-visual-r07/v06/day-v08tanks.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/tankV02@337-day.png": {
+   "sha256": "8716171053f7d5963fdc3560a16d02be267b1c5a55513b5245cea707889be64b",
+   "recipe": "v09/day-nw.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/tankV02@337-day.png": {
+   "sha256": "169c35df4900b51eaf397dc8952250473b84597169adc8562ab98f805a6239af",
+   "recipe": "../mac-visual-r08/v06/day-tankV02@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/event-day.png": {
+   "sha256": "115c17cda5e6f9a0b77406025c2e9bc72456a65ad742cafb495a1c0a6805eada",
+   "recipe": "v09/day-nw.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/event-day.png": {
+   "sha256": "701e895ee77ab8c3e9503eaeff2574451d6eee96b240f0d157647270349ac9d4",
+   "recipe": "../mac-visual-r07/v06/day-v08tanks.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/v08tanks-day.png": {
+   "sha256": "3260f5dcfa385ff22863a7cb0872adba10aeb9a5cde87dcf8ff49f90aea2b328",
+   "recipe": "v09/day-nw.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/v08tanks-day.png": {
+   "sha256": "b050f0de93592f2c325d27204c394fdcba1d3bbde4a64240bfd9dc227ef23277",
+   "recipe": "../mac-visual-r07/v06/day-v08tanks.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/p21@337-day.png": {
+   "sha256": "e5602d0d35529e99c534a3c9440e0f1f2b6838ac9f40e0a1fbe8509f3c4f339b",
+   "recipe": "v09/day-p21@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/p21@337-day.png": {
+   "sha256": "70c196ee28c8a90d9bdefa6cd3609dc5f4a95a891c74bcaa70847a8e53c7b557",
+   "recipe": "../mac-visual-r08/v06/day-p21@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/bank-day.png": {
+   "sha256": "1e91ad6fc28d31b907a9f7a48109fbd1b365a3e6b986767c403c7b11ceb0ae35",
+   "recipe": "v09/day-front.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r06/v06/bank-day.png": {
+   "sha256": "bb59b7cb173ab0916ca488906b390bfa344b1640d8909bcd7252b8c4a58bc9ee",
+   "recipe": "../mac-visual-r06/v06/day-v09.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/nightPair-night.png": {
+   "sha256": "fc5d1507b76dedeb6e67ce729c0b0323268e39f61f4770e98f7a6ba2c7e70884",
+   "recipe": "v09/night-nightPair.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/nightPair-night.png": {
+   "sha256": "c380f07ed1bc6e4cb135961e728dcc62ecb595f828d84a565847fff9465792c0",
+   "recipe": "../mac-visual-r07/v06/night-nightPair.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/wholeR-day.png": {
+   "sha256": "9a9513af063507b992b9c39da8e441bafbf9ad60c34853f846da2a4336b72414",
+   "recipe": "v09/day-wholeR.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r06/v06/wholeR-day.png": {
+   "sha256": "c93dbaed853f5fa255f67485dc5c8d8ab4d412d958889f83c671fea91a9e43f5",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/wholeR-sunset.png": {
+   "sha256": "57e31cf2bc323176f011e9fe4828881b91478cdc347061cd248bfdc7e559f13b",
+   "recipe": "v09/sunset-wholeL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/wholeR-sunset.png": {
+   "sha256": "291440e912feb8362f3617dafa2c5e53be4a889cf93a947cc3aeb682dae0d806",
+   "recipe": "../mac-visual-r07/v06/sunset-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/wholeR-night.png": {
+   "sha256": "c18c94367ee38e6bcb0f32346e951b5677f48a08538c2f32fd532c042dbafdb1",
+   "recipe": "v09/night-wholeR.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/wholeR-night.png": {
+   "sha256": "c3bf0edaa07ae00293a0bebc64a236fa6ab2ddb6ffb3ea475f9630493454dcc6",
+   "recipe": "../mac-visual-r07/v06/night-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/tanksR-day.png": {
+   "sha256": "454d39633b893fa3374451e509cf4940de1fc16f8b481151fbdda84da9fea14d",
+   "recipe": "v09/day-wholeR.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r06/v06/tanksR-day.png": {
+   "sha256": "3698fcff932cba273308edb5fb3b099898a954462fdb80bc9536e8ce1c5aa72b",
+   "recipe": "../mac-visual-r06/v06/day-tanksL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/profileR-day.png": {
+   "sha256": "068fe18a9e2817f6b9dadfbd643626651622d4ecd4399dc103cc2b04e4f38db2",
+   "recipe": "v09/day-plan.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/profileR-day.png": {
+   "sha256": "cf3640894779ee443cae72a9cfd365d50529ea884c27d4259e322306888a6328",
+   "recipe": "../mac-visual-r08/v06/day-plan.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/rearHiR@337-day.png": {
+   "sha256": "ab3887822e078d26111a38a6631c4d056d0143a176bfe9ec53aff1d01fd6f39e",
+   "recipe": "v09/day-rearHiL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/rearHiR@337-day.png": {
+   "sha256": "7c5b170dda65bb315f8c1332f147ec30567f33a5bd998439dd7e1c3613f24570",
+   "recipe": "../mac-visual-r08/v06/day-rearHiL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/fullWingR@337-day.png": {
+   "sha256": "ed85edd9655a3b59efbab5c43e8dfb1d6c44d273cdae3f2050b68d214589ff20",
+   "recipe": "v09/day-plan.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/fullWingR@337-day.png": {
+   "sha256": "f32368493676dccc13e5025d152896ea0a0de760bf0c710a4ba07e3f01918a5e",
+   "recipe": "../mac-visual-r08/v06/day-fullWingL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/wholeL-day.png": {
+   "sha256": "79a835312a394c25b1511cbf14c7d02b6883c98b22707ebe7c4dded8a6fcf53b",
+   "recipe": "v09/day-wholeR.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r06/v06/wholeL-day.png": {
+   "sha256": "dfef9776499f8dd806d337d1d50207ff6f646879713cb9e6e13a22d5e498e9cc",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/wholeL-sunset.png": {
+   "sha256": "98ccb8b3e1367d62f36fd53378940fe2abf8f4511586ca64af46a45ba9e7fb1a",
+   "recipe": "v09/sunset-wholeL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/wholeL-sunset.png": {
+   "sha256": "6093b19fb4caede82b3650b38346ae25ef75ae8b8073d35eb9b5900d45675f89",
+   "recipe": "../mac-visual-r07/v06/sunset-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/wholeL-night.png": {
+   "sha256": "72dfbeb2a8fb28797cf64fe61fde2dcf030e95d11f81e850159597d2e298d392",
+   "recipe": "v09/night-wholeR.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/wholeL-night.png": {
+   "sha256": "77ca6f23ac3701d77d01ca7c55092073cc423b79ec8f2d25752f8850b5609a1e",
+   "recipe": "../mac-visual-r07/v06/night-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/tanksL-day.png": {
+   "sha256": "4910dee716f6c34501e77d265bfd05166548c19a2bfdd2a13697eca532e655b8",
+   "recipe": "v09/day-wholeR.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r06/v06/tanksL-day.png": {
+   "sha256": "674daacd16c8cc000c846c4dbccf2ea0c88ba8f960e95a493e742e6d0bd91dff",
+   "recipe": "../mac-visual-r06/v06/day-tanksL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/profileL-day.png": {
+   "sha256": "ecdd7004b87afc475f3a23b7413f2e59329568a858aeabf75d76e34b7d829614",
+   "recipe": "v09/day-plan.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/profileL-day.png": {
+   "sha256": "93bd4b87e79881844aa690785be75900b45c58a8a203e4fc968eaafef0bfb368",
+   "recipe": "../mac-visual-r08/v06/day-plan.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/rearHiL@337-day.png": {
+   "sha256": "e49e8f12beda9b8c96373cf57b20abf95091a04c9899f17f782c72ee176421ca",
+   "recipe": "v09/day-rearHiL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/rearHiL@337-day.png": {
+   "sha256": "e8c99f2a228170cdc4f15b5b539c8737eb9483f2a2ea46673b7077c97621b971",
+   "recipe": "../mac-visual-r08/v06/day-rearHiL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/fullWingL@337-day.png": {
+   "sha256": "97c29fdf3d9b88d6a59e82fd308123a21b803d7ba7b980978960c62b9e35387b",
+   "recipe": "v09/day-plan.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/fullWingL@337-day.png": {
+   "sha256": "65ee6fbcb29ec1ceac97933cf7a0f1b1f12de64e2f7e2cdbd76d58eb3eb87045",
+   "recipe": "../mac-visual-r08/v06/day-fullWingL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/flight-day.png": {
+   "sha256": "b17b8afde6601f214812be6a9fa0c5a7a903cd7fcbb57926220ce12b65c4a9d3",
+   "recipe": "v09/day-front.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/flight-day.png": {
+   "sha256": "338ee1a0fb6a4c94902c2a78a3b0a6c50becf7ff6ff0e8090f7f49fcfde39385",
+   "recipe": "../mac-visual-r07/v06/day-flight.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/flight-sunset.png": {
+   "sha256": "1e84e95540e85759178173286ffdf5d3f6d1e886576282429a7be8874428add5",
+   "recipe": "v09/sunset-wholeL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/flight-sunset.png": {
+   "sha256": "3ce0bbb08bf672b04fe7877f313644344beae4699624987a7d2fad2284451922",
+   "recipe": "../mac-visual-r07/v06/sunset-flight.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/flight-night.png": {
+   "sha256": "1a28ab6e47fcef6cd0c9e7ae470116e08992f53e1d26738af3d74bb7ca834065",
+   "recipe": "v09/night-wholeR.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/flight-night.png": {
+   "sha256": "a4fd2326b9f8b3cf9c4a5364a82689689a196cda9ee42c6df33b5e75d131ea72",
+   "recipe": "../mac-visual-r07/v06/night-flight.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/tankFlight-day.png": {
+   "sha256": "ff3e642cbb3f6dc77e86fb141d449c51a79a82b4aa45dbdd235cd0401080711f",
+   "recipe": "v09/day-front.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/tankFlight-day.png": {
+   "sha256": "bb52b1b67c61aca901ed1588a5a43adc412870d4e2563815f92fe54e15674cb6",
+   "recipe": "../mac-visual-r07/v06/day-flight.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/front-day.png": {
+   "sha256": "9ec8aaa383acdee0607fd8139456bec19179a27f7962f8b16c30f99afa7376a8",
+   "recipe": "v09/day-front.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/front-day.png": {
+   "sha256": "f5d7631e2e8e269b1591310c9f0b3b0e4c103502abfeeb17ae719285d2b2e935",
+   "recipe": "../mac-visual-r07/v06/day-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/back-day.png": {
+   "sha256": "5e9e94c6b72dc77252e3f8b751e5ced09e468f6bc164b29c391520573fd5da2a",
+   "recipe": "v09/day-front.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/back-day.png": {
+   "sha256": "0eed63e26a363c95f682bd575eff30c86be12538be3ca486d43b6bbb8f37aca3",
+   "recipe": "../mac-visual-r07/v06/day-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/back-sunset.png": {
+   "sha256": "c74e5c4dd3e535a160d097beac30b367e3ac04ccf2fc201819b392e2f3427fa3",
+   "recipe": "v09/sunset-wholeL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/back-sunset.png": {
+   "sha256": "8872e064788b132e51ba3b6995791471f2831305f0e143aafc69edc444c83d4a",
+   "recipe": "../mac-visual-r07/v06/sunset-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/back-night.png": {
+   "sha256": "9a543720d8fcb173dd64be02d491b61839fd1f568dee63a884bea4c808cf1f6c",
+   "recipe": "v09/night-wholeR.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/back-night.png": {
+   "sha256": "bd463baa9ead9720ca73d1322f6bc327b2b9c02410a44d741d3f7b62e8694f42",
+   "recipe": "../mac-visual-r07/v06/night-lipsL.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/plan-day.png": {
+   "sha256": "745386c599905dcc586653c394dc5fdfe6866533903993d08786dd0785354112",
+   "recipe": "v09/day-plan.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/plan-day.png": {
+   "sha256": "9dd21bcf7d6ac690e5b7204925fa92b5938b8384dc7a9a4a1f65a0f308f2fef9",
+   "recipe": "../mac-visual-r08/v06/day-plan.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/belly@337-day.png": {
+   "sha256": "19ea1972bd4f844c9294c80088033f5878de7da345ef500fe12084c1d0f01460",
+   "recipe": "v09/day-plan.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/belly@337-day.png": {
+   "sha256": "78ee62a5145c63d5e9c8e9cdb8cfc7d9a947209f8f00765144b48d206f1d1fd2",
+   "recipe": "../mac-visual-r08/v06/day-plan.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/shoulderR-day.png": {
+   "sha256": "5b2e5b68540ae3c3909f758ac128739407d3b4ab5c065bb19cc1d6469d701e62",
+   "recipe": "v09/day-shoulderL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/shoulderR-day.png": {
+   "sha256": "b68dc35468b18b55a4acf7172c9fa7f8616c7009a661c76c51096c590ce57d48",
+   "recipe": "../mac-visual-r08/v06/day-nose.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/rearJoinR@337-day.png": {
+   "sha256": "d831115f1ea0af24203ee374a97689ba6e8273f97040a0989eb0419146ae47f4",
+   "recipe": "v09/day-rearJoinL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/rearJoinR@337-day.png": {
+   "sha256": "22ef9b24bdec8d2ddb8ba927670c3b13249bbfb29a3349032d2b4fc390bdb5e3",
+   "recipe": "../mac-visual-r08/v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/mainR-day.png": {
+   "sha256": "81f6f5f3550422dbb3491f4f7e9edeb59697af62945c9e7ff11616a47077c609",
+   "recipe": "v09/day-shoulderL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r06/v06/mainR-day.png": {
+   "sha256": "f6f709a4d1a789c24d479d50a4e8db0818cdb94c27e68c702def2419cbab62b4",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/wellR@289-day.png": {
+   "sha256": "d80e0a765b2f72b6af38e081388777fcaffb2563b79e7c34f3680568b51e9298",
+   "recipe": "v09/day-downL@306.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/wellR@289-day.png": {
+   "sha256": "dc45032c2ae98c9d8a30ed46afd2c8e42f300dcd8713c949927f91ade68acb17",
+   "recipe": "../mac-visual-r08/v06/day-wellL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/downR@306-day.png": {
+   "sha256": "f453c8edfdf22bff405f77619f5cca02341a62e2abf859c483a55f5f5e43cafa",
+   "recipe": "v09/day-downL@306.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/downR@306-day.png": {
+   "sha256": "65fb1dc94b176ee0c34023e394c8d2d288f04cb444984b0efb017f1aab31f3b9",
+   "recipe": "../mac-visual-r07/v06/day-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/shoulderL-day.png": {
+   "sha256": "2f5b1b51493b1fcb729bcb718e0846bda1dd938a418e76159c84fa4b1af0c6a9",
+   "recipe": "v09/day-shoulderL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/shoulderL-day.png": {
+   "sha256": "5df3c563a4b1ee1c137e3d2eff805f74af23f2a1051b47c2cd192f556e8a122c",
+   "recipe": "../mac-visual-r08/v06/day-nose.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/rearJoinL@337-day.png": {
+   "sha256": "f3b8597f8a51c9a2295a54083f72571eb0b66db9612c87dd052edc37ee33ad1a",
+   "recipe": "v09/day-rearJoinL@337.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/rearJoinL@337-day.png": {
+   "sha256": "4bd550086acc2077475af186f6b8c20210945ee618713d914a8edd3eab0c904f",
+   "recipe": "../mac-visual-r08/v06/day-riseL@337.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/mainL-day.png": {
+   "sha256": "f0ec8e86dee4c8d96e25c6953b3d239ad432a07277649c9a39eeee3728f3b7f2",
+   "recipe": "v09/day-shoulderL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r06/v06/mainL-day.png": {
+   "sha256": "74369d3d8844f2beebf4ca23bfbf8f1b78e0dceaf7c4f97cd1d9ef827ee6f9ed",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/wellL@289-day.png": {
+   "sha256": "540b198ab7e83d267368cdb4bfdcf9f362fac42b146d52a82440e6327317e9af",
+   "recipe": "v09/day-downL@306.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/wellL@289-day.png": {
+   "sha256": "ebada3d86af97c22a1a19a43de5568268b1cbcc73830a8f45e4cb02545950b88",
+   "recipe": "../mac-visual-r08/v06/day-wellL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/downL@306-day.png": {
+   "sha256": "0aca91eecaaed6173dca1837ed355e216386637d72b2e13bd015e00845c0431b",
+   "recipe": "v09/day-downL@306.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/downL@306-day.png": {
+   "sha256": "7f960774c0462c5dcb3e57149d67bb8019a3317390384b69c2da21bd0be047c6",
+   "recipe": "../mac-visual-r07/v06/day-downL@241.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/pilot-day.png": {
+   "sha256": "3bdf0c714875863fcdaf3da59bba02cc1791866b9799a18f5b532ac755657629",
+   "recipe": "v09/day-shoulderL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r06/v06/pilot-day.png": {
+   "sha256": "b97da54c9222b0626c5e3b26a12a9a250e0fee6ae95b0792472d5f1f2e2d5a99",
+   "recipe": "../mac-visual-r06/v06/day-wholeR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/openSeat-day.png": {
+   "sha256": "175ccbc81442add638a34de3969243a4676a212ea6d9723f09b855fd83d21c47",
+   "recipe": "v09/day-shoulderL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r07/v06/openSeat-day.png": {
+   "sha256": "9bf8b02afb070fd6ea9c4a38cff30516a009ed2210768075b8f9923e16b65d87",
+   "recipe": "../mac-visual-r07/v06/day-archR.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/nose-day.png": {
+   "sha256": "a354606dc49b35e8a48ecd5076d2429fe4ad7a5ddb9b72a1cff65aa94d58d8cb",
+   "recipe": "v09/day-shoulderL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/nose-day.png": {
+   "sha256": "deef935f885a2303ceb887e59b9c1d6a3f4c7e5396bdbbfb27597da856e1f7ea",
+   "recipe": "../mac-visual-r08/v06/day-nose.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/noseL-day.png": {
+   "sha256": "0ae9b733a20648744868e270fd86b7f01715ae81af13ab8b5cfc6f1a2813c81c",
+   "recipe": "v09/day-shoulderL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/noseL-day.png": {
+   "sha256": "75b4c3016659c3833ad1820e72bf7ac0d1196cdc538110d4fa28ab9fcc2106d5",
+   "recipe": "../mac-visual-r08/v06/day-nose.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/frontWell@289-day.png": {
+   "sha256": "4e488b69628fc02fd0e408e448762b588278f9493fcfaba9b3b3b7040ee2b099",
+   "recipe": "v09/day-downL@306.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/frontWell@289-day.png": {
+   "sha256": "5e75e617d57792139c5e292d2b9ec4c6fb84d8dc2e7d5907fd359ca567a45bd4",
+   "recipe": "../mac-visual-r08/v06/day-downL@289.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  },
+  "v09/stance@601-day.png": {
+   "sha256": "aded4ba8cc7717797880da39280d323e4bd3007eeeb12999825310a38db9f7f1",
+   "recipe": "v09/day-shoulderL.json",
+   "model": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502"
+  },
+  "../mac-visual-r08/v06/stance@601-day.png": {
+   "sha256": "aea754e8f1242cbdb033d52c4b4f8085a372c7fcc6ea40b8ee7cec88881afdc8",
+   "recipe": "../mac-visual-r08/v06/day-plan.json",
+   "model": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960"
+  }
+ },
+ "matched": [
+  {
+   "id": "runR",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/runR@1-day.png",
+   "current": "v09/runR@1-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2730,
+    1080
+   ],
+   "current_size": [
+    2730,
+    1080
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "runL",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/runL@1-day.png",
+   "current": "v09/runL@1-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2400,
+    828
+   ],
+   "current_size": [
+    2400,
+    828
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseR",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/riseR@337-day.png",
+   "current": "v09/riseR@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseR",
+   "light": "rake",
+   "earlier": "../mac-visual-r08/v06/riseR@337-rake.png",
+   "current": "v09/riseR@337-rake.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseR",
+   "light": "reverse",
+   "earlier": "../mac-visual-r08/v06/riseR@337-reverse.png",
+   "current": "v09/riseR@337-reverse.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseR",
+   "light": "sunset",
+   "earlier": "../mac-visual-r08/v06/riseR@337-sunset.png",
+   "current": "v09/riseR@337-sunset.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseR",
+   "light": "night",
+   "earlier": "../mac-visual-r08/v06/riseR@337-night.png",
+   "current": "v09/riseR@337-night.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseL",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/riseL@337-day.png",
+   "current": "v09/riseL@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseL",
+   "light": "rake",
+   "earlier": "../mac-visual-r08/v06/riseL@337-rake.png",
+   "current": "v09/riseL@337-rake.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseL",
+   "light": "reverse",
+   "earlier": "../mac-visual-r08/v06/riseL@337-reverse.png",
+   "current": "v09/riseL@337-reverse.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseL",
+   "light": "sunset",
+   "earlier": "../mac-visual-r08/v06/riseL@337-sunset.png",
+   "current": "v09/riseL@337-sunset.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseL",
+   "light": "night",
+   "earlier": "../mac-visual-r08/v06/riseL@337-night.png",
+   "current": "v09/riseL@337-night.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseR373",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/riseR@373-day.png",
+   "current": "v09/riseR@373-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseR373",
+   "light": "sunset",
+   "earlier": "v06/riseR@373-sunset.png",
+   "current": "v09/riseR@373-sunset.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseL373",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/riseL@373-day.png",
+   "current": "v09/riseL@373-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseL373",
+   "light": "sunset",
+   "earlier": "v06/riseL@373-sunset.png",
+   "current": "v09/riseL@373-sunset.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseL373",
+   "light": "rake",
+   "earlier": "v06/riseL@373-rake.png",
+   "current": "v09/riseL@373-rake.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "back373",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/back@373-day.png",
+   "current": "v09/back@373-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1741,
+    979
+   ],
+   "current_size": [
+    1741,
+    979
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseR397",
+   "light": "day",
+   "earlier": "v06/riseR@397-day.png",
+   "current": "v09/riseR@397-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseL397",
+   "light": "day",
+   "earlier": "v06/riseL@397-day.png",
+   "current": "v09/riseL@397-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "back397",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/back@397-day.png",
+   "current": "v09/back@397-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1741,
+    979
+   ],
+   "current_size": [
+    1741,
+    979
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseR421",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/riseR@421-day.png",
+   "current": "v09/riseR@421-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseR421",
+   "light": "sunset",
+   "earlier": "v06/riseR@421-sunset.png",
+   "current": "v09/riseR@421-sunset.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseR421",
+   "light": "rake",
+   "earlier": "v06/riseR@421-rake.png",
+   "current": "v09/riseR@421-rake.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseL421",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/riseL@421-day.png",
+   "current": "v09/riseL@421-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "riseL421",
+   "light": "sunset",
+   "earlier": "v06/riseL@421-sunset.png",
+   "current": "v09/riseL@421-sunset.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1405,
+    819
+   ],
+   "current_size": [
+    1405,
+    819
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "back421",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/back@421-day.png",
+   "current": "v09/back@421-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1741,
+    979
+   ],
+   "current_size": [
+    1741,
+    979
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "beakR",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/beakR@337-day.png",
+   "current": "v09/beakR@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1274,
+    765
+   ],
+   "current_size": [
+    1274,
+    765
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "beakR",
+   "light": "rake",
+   "earlier": "../mac-visual-r08/v06/beakR@337-rake.png",
+   "current": "v09/beakR@337-rake.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1274,
+    765
+   ],
+   "current_size": [
+    1274,
+    765
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "beakR",
+   "light": "reverse",
+   "earlier": "../mac-visual-r08/v06/beakR@337-reverse.png",
+   "current": "v09/beakR@337-reverse.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1274,
+    765
+   ],
+   "current_size": [
+    1274,
+    765
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "beakL",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/beakL@337-day.png",
+   "current": "v09/beakL@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1274,
+    765
+   ],
+   "current_size": [
+    1274,
+    765
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "beakL",
+   "light": "rake",
+   "earlier": "../mac-visual-r08/v06/beakL@337-rake.png",
+   "current": "v09/beakL@337-rake.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1274,
+    765
+   ],
+   "current_size": [
+    1274,
+    765
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "beakL",
+   "light": "reverse",
+   "earlier": "../mac-visual-r08/v06/beakL@337-reverse.png",
+   "current": "v09/beakL@337-reverse.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1274,
+    765
+   ],
+   "current_size": [
+    1274,
+    765
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "hal",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/hal-day.png",
+   "current": "v09/hal-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2304,
+    840
+   ],
+   "current_size": [
+    2304,
+    840
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "nw",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/nw-day.png",
+   "current": "v09/nw-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1488,
+    582
+   ],
+   "current_size": [
+    1488,
+    582
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "pf",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/pf-day.png",
+   "current": "v09/pf-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1504,
+    637
+   ],
+   "current_size": [
+    1504,
+    637
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "v02",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/v02@337-day.png",
+   "current": "v09/v02@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1011,
+    400
+   ],
+   "current_size": [
+    1011,
+    400
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "tankV02",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/tankV02@337-day.png",
+   "current": "v09/tankV02@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1011,
+    400
+   ],
+   "current_size": [
+    1011,
+    400
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "optional_pair",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "event",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/event-day.png",
+   "current": "v09/event-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1746,
+    669
+   ],
+   "current_size": [
+    1746,
+    669
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "v08tanks",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/v08tanks-day.png",
+   "current": "v09/v08tanks-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1395,
+    662
+   ],
+   "current_size": [
+    1395,
+    662
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "optional_pair",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "p21",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/p21@337-day.png",
+   "current": "v09/p21@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2200,
+    2100
+   ],
+   "current_size": [
+    2200,
+    2100
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "bank",
+   "light": "day",
+   "earlier": "../mac-visual-r06/v06/bank-day.png",
+   "current": "v09/bank-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1536,
+    1024
+   ],
+   "current_size": [
+    1536,
+    1024
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": [
+    "lamp_colour"
+   ]
+  },
+  {
+   "id": "nightPair",
+   "light": "night",
+   "earlier": "../mac-visual-r07/v06/nightPair-night.png",
+   "current": "v09/nightPair-night.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1725,
+    674
+   ],
+   "current_size": [
+    1725,
+    674
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "optional_pair",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "wholeR",
+   "light": "day",
+   "earlier": "../mac-visual-r06/v06/wholeR-day.png",
+   "current": "v09/wholeR-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": [
+    "lamp_colour"
+   ]
+  },
+  {
+   "id": "wholeR",
+   "light": "sunset",
+   "earlier": "../mac-visual-r07/v06/wholeR-sunset.png",
+   "current": "v09/wholeR-sunset.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    1741,
+    915
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "wholeR",
+   "light": "night",
+   "earlier": "../mac-visual-r07/v06/wholeR-night.png",
+   "current": "v09/wholeR-night.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    1741,
+    915
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "tanksR",
+   "light": "day",
+   "earlier": "../mac-visual-r06/v06/tanksR-day.png",
+   "current": "v09/tanksR-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "optional_pair",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": [
+    "lamp_colour"
+   ]
+  },
+  {
+   "id": "profileR",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/profileR-day.png",
+   "current": "v09/profileR-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1792,
+    678
+   ],
+   "current_size": [
+    1792,
+    678
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "rearHiR",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/rearHiR@337-day.png",
+   "current": "v09/rearHiR@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1536,
+    877
+   ],
+   "current_size": [
+    1536,
+    877
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "fullWingR",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/fullWingR@337-day.png",
+   "current": "v09/fullWingR@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1638,
+    1024
+   ],
+   "current_size": [
+    1638,
+    1024
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "wholeL",
+   "light": "day",
+   "earlier": "../mac-visual-r06/v06/wholeL-day.png",
+   "current": "v09/wholeL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": [
+    "lamp_colour"
+   ]
+  },
+  {
+   "id": "wholeL",
+   "light": "sunset",
+   "earlier": "../mac-visual-r07/v06/wholeL-sunset.png",
+   "current": "v09/wholeL-sunset.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    1741,
+    915
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "wholeL",
+   "light": "night",
+   "earlier": "../mac-visual-r07/v06/wholeL-night.png",
+   "current": "v09/wholeL-night.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    1741,
+    915
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "tanksL",
+   "light": "day",
+   "earlier": "../mac-visual-r06/v06/tanksL-day.png",
+   "current": "v09/tanksL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    2176,
+    1144
+   ],
+   "current_size": [
+    2176,
+    1144
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "optional_pair",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": [
+    "lamp_colour"
+   ]
+  },
+  {
+   "id": "profileL",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/profileL-day.png",
+   "current": "v09/profileL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1792,
+    678
+   ],
+   "current_size": [
+    1792,
+    678
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "rearHiL",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/rearHiL@337-day.png",
+   "current": "v09/rearHiL@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1536,
+    877
+   ],
+   "current_size": [
+    1536,
+    877
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "fullWingL",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/fullWingL@337-day.png",
+   "current": "v09/fullWingL@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1638,
+    1024
+   ],
+   "current_size": [
+    1638,
+    1024
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "flight",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/flight-day.png",
+   "current": "v09/flight-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1536,
+    864
+   ],
+   "current_size": [
+    1536,
+    864
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "flight",
+   "light": "sunset",
+   "earlier": "../mac-visual-r07/v06/flight-sunset.png",
+   "current": "v09/flight-sunset.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1536,
+    864
+   ],
+   "current_size": [
+    1536,
+    864
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "flight",
+   "light": "night",
+   "earlier": "../mac-visual-r07/v06/flight-night.png",
+   "current": "v09/flight-night.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1536,
+    864
+   ],
+   "current_size": [
+    1536,
+    864
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "tankFlight",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/tankFlight-day.png",
+   "current": "v09/tankFlight-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1536,
+    864
+   ],
+   "current_size": [
+    1536,
+    864
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "optional_pair",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "front",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/front-day.png",
+   "current": "v09/front-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1638,
+    896
+   ],
+   "current_size": [
+    1638,
+    896
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "back",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/back-day.png",
+   "current": "v09/back-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1741,
+    979
+   ],
+   "current_size": [
+    1741,
+    979
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "back",
+   "light": "sunset",
+   "earlier": "../mac-visual-r07/v06/back-sunset.png",
+   "current": "v09/back-sunset.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1741,
+    979
+   ],
+   "current_size": [
+    1741,
+    979
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "back",
+   "light": "night",
+   "earlier": "../mac-visual-r07/v06/back-night.png",
+   "current": "v09/back-night.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1741,
+    979
+   ],
+   "current_size": [
+    1741,
+    979
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "plan",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/plan-day.png",
+   "current": "v09/plan-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1680,
+    1091
+   ],
+   "current_size": [
+    1680,
+    1091
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "belly",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/belly@337-day.png",
+   "current": "v09/belly@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1680,
+    1091
+   ],
+   "current_size": [
+    1680,
+    1091
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "shoulderR",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/shoulderR-day.png",
+   "current": "v09/shoulderR-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1920,
+    1016
+   ],
+   "current_size": [
+    1536,
+    813
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "rearJoinR",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/rearJoinR@337-day.png",
+   "current": "v09/rearJoinR@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1350,
+    731
+   ],
+   "current_size": [
+    1350,
+    731
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "mainR",
+   "light": "day",
+   "earlier": "../mac-visual-r06/v06/mainR-day.png",
+   "current": "v09/mainR-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1640,
+    1152
+   ],
+   "current_size": [
+    1312,
+    922
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": [
+    "lamp_colour"
+   ]
+  },
+  {
+   "id": "wellR",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/wellR@289-day.png",
+   "current": "v09/wellR@289-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1325,
+    928
+   ],
+   "current_size": [
+    1325,
+    928
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "downR",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/downR@306-day.png",
+   "current": "v09/downR@306-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1434,
+    691
+   ],
+   "current_size": [
+    1434,
+    691
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "shoulderL",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/shoulderL-day.png",
+   "current": "v09/shoulderL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1920,
+    1016
+   ],
+   "current_size": [
+    1536,
+    813
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "rearJoinL",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/rearJoinL@337-day.png",
+   "current": "v09/rearJoinL@337-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1350,
+    731
+   ],
+   "current_size": [
+    1350,
+    731
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "mainL",
+   "light": "day",
+   "earlier": "../mac-visual-r06/v06/mainL-day.png",
+   "current": "v09/mainL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1640,
+    1152
+   ],
+   "current_size": [
+    1312,
+    922
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": [
+    "lamp_colour"
+   ]
+  },
+  {
+   "id": "wellL",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/wellL@289-day.png",
+   "current": "v09/wellL@289-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1325,
+    928
+   ],
+   "current_size": [
+    1325,
+    928
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "downL",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/downL@306-day.png",
+   "current": "v09/downL@306-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1434,
+    691
+   ],
+   "current_size": [
+    1434,
+    691
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "pilot",
+   "light": "day",
+   "earlier": "../mac-visual-r06/v06/pilot-day.png",
+   "current": "v09/pilot-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1920,
+    1080
+   ],
+   "current_size": [
+    1536,
+    864
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": [
+    "lamp_colour"
+   ]
+  },
+  {
+   "id": "openSeat",
+   "light": "day",
+   "earlier": "../mac-visual-r07/v06/openSeat-day.png",
+   "current": "v09/openSeat-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1306,
+    922
+   ],
+   "current_size": [
+    1306,
+    922
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "nose",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/nose-day.png",
+   "current": "v09/nose-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1440,
+    1280
+   ],
+   "current_size": [
+    1152,
+    1024
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "noseL",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/noseL-day.png",
+   "current": "v09/noseL-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1440,
+    1280
+   ],
+   "current_size": [
+    1152,
+    1024
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "frontWell",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/frontWell@289-day.png",
+   "current": "v09/frontWell@289-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1325,
+    858
+   ],
+   "current_size": [
+    1325,
+    858
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  },
+  {
+   "id": "stance",
+   "light": "day",
+   "earlier": "../mac-visual-r08/v06/stance@601-day.png",
+   "current": "v09/stance@601-day.png",
+   "same_fields": [
+    "frame",
+    "light",
+    "transform",
+    "type",
+    "span",
+    "lens_mm",
+    "exposure",
+    "look",
+    "lamps",
+    "world",
+    "background",
+    "optional_pair",
+    "sun",
+    "window"
+   ],
+   "source_size": [
+    1421,
+    774
+   ],
+   "current_size": [
+    1421,
+    774
+   ],
+   "compared": [
+    "background",
+    "clip_start",
+    "exposure",
+    "frame",
+    "lamp_colour",
+    "lamps",
+    "lens_mm",
+    "light",
+    "light_position",
+    "look",
+    "shift",
+    "span",
+    "sun",
+    "sun_angle",
+    "sun_direction",
+    "sweep",
+    "transform",
+    "type",
+    "window",
+    "window_size",
+    "world"
+   ],
+   "missing_in_one_record": []
+  }
+ ],
+ "references": {
+  "../../../References/Finish-19f/AFP-LA5021.jpg": "69e698a1ddd5da6ab81f1ef27b946d1f853ea80ea5912fb557fc92ae82ea83ec",
+  "../../../References/Finish-19f/LA5021-port.jpg": "77a820ab1a162220d9e6167ff3a0eaa76b4a2780a3c8080c49f8a332704d6f16",
+  "../../../References/Finish-19/HAL-LA5018.jpg": "d99efc4460879b1a18c7673f39187ba1319047be5120d6432d70e140cf3283d8",
+  "../../../References/Gear-17/NW_0384.jpg": "af6d5f0c2788ccfa7bf40893e0796fece6621e2d38d465f3c3ff9a386a4692ee",
+  "../../../References/Gear-17/PF_0417.jpg": "de19d1230920a3cfa7af29f13240c5bd9714a6b7afefb78514cb8ad8346cefd3",
+  "../../../References/AviationWall/AW_02-49.jpg": "ae133b8d753f6fc4173e6f4697b6333b43d80dc9b51fcfa930d34daca0b23fe5",
+  "../../../References/Exterior-17/D.jpg": "edbe7fa12c2620b8ff13cba1dbfdfa00850f54fdec171f734f3fd4d271430517",
+  "../../../References/AviationWall/AW_00-34.jpg": "009efb30c84ee810d8313578df7d45f05349def5e2d4ac0f9201f97b4c022b64",
+  "../../../References/Finish-19e/MoD-LA5020.jpg": "4a8fade36518e633c0fa3e7ea0fe989223f540d764a8941aa593e188bf51cc23",
+  "../../../References/Finish-19/MoD-LA5018.jpg": "57174110cbf854759a6fa453b421a52d724b18b0d0c3d9208b633ed8abfdec0f",
+  "../../../References/Finish-19d/IAF-LA5025-night.jpg": "bd7526b472237f4c5540bc53ceeec932cbd5d0318f4e94b1d6d45a01757567d2"
+ }
+}

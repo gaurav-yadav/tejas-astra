@@ -1,0 +1,176 @@
+{
+  "file": "Tejas-Mk1-cockpit-r01.blend",
+  "sha256": "3d84e7415f723ed51dcf47c36b3393abcf43bdb6160a81250b3bc57762cfbe7e",
+  "parent_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "frame": 1,
+  "frames": 601,
+  "clean": true,
+  "original_images": 8,
+  "packed_display_images": 3,
+  "external_dependencies": [],
+  "original_items": 510,
+  "sampled_pose_frames": [
+    1,
+    25,
+    37,
+    49,
+    61,
+    73,
+    121,
+    145,
+    169,
+    217,
+    241,
+    289,
+    337,
+    373,
+    421,
+    517,
+    565,
+    601
+  ],
+  "sampled_pose_digest": "559f04b05085e68368c97bbd0407257fc82052a2ee343521c666797672621189",
+  "provisional_eye_root": [
+    2.913,
+    0,
+    2.681
+  ],
+  "interior_count": 42,
+  "evaluated_interior_triangles": 141646,
+  "intentional_single_faces": [
+    "SM_TJ_In_Display_centre",
+    "SM_TJ_In_Display_left",
+    "SM_TJ_In_Display_right"
+  ],
+  "other_open_meshes": [],
+  "forward_projected_corners_px": {
+    "SM_TJ_In_Display_centre": [
+      [
+        868,
+        1043
+      ],
+      [
+        1052,
+        1043
+      ],
+      [
+        1054,
+        867
+      ],
+      [
+        866,
+        867
+      ]
+    ],
+    "SM_TJ_In_Display_left": [
+      [
+        612,
+        914
+      ],
+      [
+        803,
+        914
+      ],
+      [
+        800,
+        728
+      ],
+      [
+        604,
+        728
+      ]
+    ],
+    "SM_TJ_In_Display_right": [
+      [
+        1117,
+        914
+      ],
+      [
+        1308,
+        914
+      ],
+      [
+        1316,
+        728
+      ],
+      [
+        1120,
+        728
+      ]
+    ]
+  },
+  "contacts_with_skin_sills_seat_or_glass": {},
+  "canopy_sweep": {
+    "frames": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "fixed_surface_crossings": [],
+    "fastener_attachment": "parented to existing canopy control",
+    "moving_names": [
+      "SM_TJ_AftFrame",
+      "SM_TJ_AftFrameSeal",
+      "SM_TJ_Canopy",
+      "SM_TJ_CanopyArch",
+      "SM_TJ_CanopyArchLiner",
+      "SM_TJ_CanopyFlange_L",
+      "SM_TJ_CanopyFlange_R",
+      "SM_TJ_CanopyInnerBead",
+      "SM_TJ_CanopyLiner_L",
+      "SM_TJ_CanopyLiner_R",
+      "SM_TJ_CanopyRail_L",
+      "SM_TJ_CanopyRail_R",
+      "SM_TJ_In_ArchFixings"
+    ]
+  },
+  "limitations": "Tests triangle surface crossings at integer poses only. Does not assess appearance, continuous clearance, interpenetration inside built-up stationary parts, or real dimensions.",
+  "original_shape_or_parent_changes": [],
+  "sampled_existing_motion_matches": true
+}

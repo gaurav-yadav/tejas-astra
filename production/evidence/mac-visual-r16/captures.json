@@ -1,0 +1,7163 @@
+{
+ "sources": {
+  "15": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+  "16": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9"
+ },
+ "script": "0c26c0c80ced9063c7ce4d5f64115abf34af80c4fff7294d4f92c8880be10e4a",
+ "stills": {
+  "views/15-finL-0001.webp": {
+   "lens": "finL",
+   "frame": 1,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "b20aab9a269bfaa7411390bae3394e32e799f7c00fc5c0a28bd58bb76c4f4858",
+   "samples": 9,
+   "transform": [
+    [
+     -0.9630677700042725,
+     -0.0012738046934828162,
+     0.2692561149597168,
+     9.42396354675293
+    ],
+    [
+     0.26925915479660034,
+     -0.0047238850966095924,
+     0.9630560874938965,
+     33.706966400146484
+    ],
+    [
+     4.5189652155386284e-05,
+     0.9999880194664001,
+     0.004892404656857252,
+     2.1052329540252686
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 4.882999897003174,
+   "shift": [
+    1.0961931943893433,
+    0.26349660754203796
+   ],
+   "size": [
+    1216,
+    942
+   ],
+   "capture": "68a17ad5883359f7a56621ae90daca8dea8051e697b4ecc7fca853990c86b302",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "origin": "production/evidence/mac-visual-r10/v10/day-runR@1.json",
+   "registration": "006264f9d6271e7cc14a7ea6fe43d7901fbadc3c818a9e48a3767e8333870ce3",
+   "fit": "ff3733148595f9f22998dac7edcfe5460b5b7b0b56c04cc5977d1f3bef6de909",
+   "prior_view": "runL@1-day.png",
+   "photo": "Finish-19f/LA5021-port.jpg",
+   "photo_digest": "77a820ab1a162220d9e6167ff3a0eaa76b4a2780a3c8080c49f8a332704d6f16",
+   "crop": [
+    812,
+    106,
+    382,
+    296
+   ],
+   "webp": "b8c6be52f21904ac20e2a5a9a945d9c5016a4e3ff91ff85292c4af3e3970b250"
+  },
+  "views/15-finR-0001.webp": {
+   "lens": "finR",
+   "frame": 1,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "15fb5b562a858d6d013833f87c004508408b683ca9d60f72bfae2e7baa83d4a6",
+   "samples": 9,
+   "transform": [
+    [
+     0.9588996767997742,
+     0.002032690681517124,
+     0.28373801708221436,
+     9.930831909179688
+    ],
+    [
+     0.2836073935031891,
+     0.02430913597345352,
+     -0.9586322903633118,
+     -33.55213165283203
+    ],
+    [
+     -0.00884602963924408,
+     0.9997023344039917,
+     0.0227335374802351,
+     2.7296762466430664
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 3.8006632328033447,
+   "shift": [
+    -1.2226194143295288,
+    0.4041731655597687
+   ],
+   "size": [
+    1216,
+    942
+   ],
+   "capture": "68a17ad5883359f7a56621ae90daca8dea8051e697b4ecc7fca853990c86b302",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "origin": "production/evidence/mac-visual-r10/v10/day-runR@1.json",
+   "registration": "006264f9d6271e7cc14a7ea6fe43d7901fbadc3c818a9e48a3767e8333870ce3",
+   "fit": "ff3733148595f9f22998dac7edcfe5460b5b7b0b56c04cc5977d1f3bef6de909",
+   "prior_view": "runR@1-day.png",
+   "photo": "Finish-19f/AFP-LA5021.jpg",
+   "photo_digest": "69e698a1ddd5da6ab81f1ef27b946d1f853ea80ea5912fb557fc92ae82ea83ec",
+   "crop": [
+    280,
+    1090,
+    1040,
+    806
+   ],
+   "webp": "f739100b077a04b4bbdc203c4f81586acbd888846c27819712a52ed3b2860b76"
+  },
+  "views/15-A-0601.webp": {
+   "lens": "A",
+   "frame": 601,
+   "size": [
+    1550,
+    605
+   ],
+   "light": "day",
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "samples": 7,
+   "transform": [
+    [
+     0.9756821990013123,
+     0.1681337207555771,
+     -0.14062480628490448,
+     -4.921868324279785
+    ],
+    [
+     -0.1426556259393692,
+     7.556428016641803e-08,
+     -0.989772379398346,
+     -34.642032623291016
+    ],
+    [
+     -0.16641409695148468,
+     0.98576420545578,
+     0.023985296487808228,
+     2.7734827995300293
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 15.585803985595703,
+   "shift": [
+    -0.0016955361934378743,
+    -0.012158958241343498
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "cbca2a9ca9a151cbeb653b4901f2a139778c8649c133b4f21e73432c1d04d7e6",
+   "origin": "production/evidence/mac-visual-r10/v10/day-pass18.json",
+   "registration": "76c87ffdd3303ac53b3adef1536fb0170830a2074eacc5a9e9ecee07f181e97e",
+   "prior_view": "pass19",
+   "photo": "Airbrakes-19/Ankit-19.400.png",
+   "photo_digest": "1942970ead4f5a2ea5e1b1b7791515588ef996779f4f1de15da3fc58fb6d16e3",
+   "crop": [
+    149,
+    1017,
+    646,
+    252
+   ],
+   "webp": "15bf6b8c77b7d222438b427d4e74500642b11db97e3bf47fbbf653ec4e22e66a"
+  },
+  "views/15-B-0601.webp": {
+   "lens": "B",
+   "frame": 601,
+   "size": [
+    1421,
+    665
+   ],
+   "light": "day",
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "samples": 7,
+   "transform": [
+    [
+     0.7527732253074646,
+     0.20731034874916077,
+     -0.6247838735580444,
+     -21.867435455322266
+    ],
+    [
+     -0.6371244192123413,
+     -0.00923368614166975,
+     -0.7707056403160095,
+     -26.97469711303711
+    ],
+    [
+     -0.1655443161725998,
+     0.97823166847229,
+     0.12513162195682526,
+     6.313607215881348
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 14.791923522949219,
+   "shift": [
+    -0.05952354520559311,
+    -0.00015851827629376203
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "c6211d4b2801d8f7795479fd9226c7bbac71ba6fa94f514f84aab69b0243205f",
+   "origin": "production/evidence/mac-visual-r10/v10/day-pass18.json",
+   "registration": "76c87ffdd3303ac53b3adef1536fb0170830a2074eacc5a9e9ecee07f181e97e",
+   "prior_view": "pass21",
+   "photo": "Airbrakes-19/Ankit-21.400.png",
+   "photo_digest": "c0f82fbadf85bb5ed7bd70d7454bcadd0511e92d8035d276fce36dd20af60fb5",
+   "crop": [
+    78,
+    972,
+    592,
+    277
+   ],
+   "webp": "3feb09dda6de5cf5cf1020127c00997b51f9ec20ec51cd4a0726eca6e359aa36"
+  },
+  "views/15-L-0001.webp": {
+   "lens": "L",
+   "frame": 1,
+   "size": [
+    1382,
+    931
+   ],
+   "light": "day",
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "samples": 7,
+   "transform": [
+    [
+     -0.9630677700042725,
+     -0.0012738046934828162,
+     0.2692561149597168,
+     9.42396354675293
+    ],
+    [
+     0.26925915479660034,
+     -0.0047238850966095924,
+     0.9630560874938965,
+     33.706966400146484
+    ],
+    [
+     4.5189652155386284e-05,
+     0.9999880194664001,
+     0.004892404656857252,
+     2.1052329540252686
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 3.681424140930176,
+   "shift": [
+    1.3324507474899292,
+    0.16199897229671478
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "497e7d3bbbe94367d56f3704f049c23bece4137dbcb7087a2e504940298a3940",
+   "origin": "production/evidence/mac-visual-r10/v10/day-cropR.json",
+   "registration": "8d7f064a54e49c688d9f4149d2a28ff8be39402a444d484e8f87e6b27be8ee61",
+   "prior_view": "cropL",
+   "photo": "Finish-19f/LA5021-port.jpg",
+   "photo_digest": "77a820ab1a162220d9e6167ff3a0eaa76b4a2780a3c8080c49f8a332704d6f16",
+   "crop": [
+    824,
+    211,
+    288,
+    194
+   ],
+   "webp": "9557437e3b1e6c7abb379036cad17006c9f3dadf3140ab7f3bcc40ea99bcbc44"
+  },
+  "views/15-M-0337.webp": {
+   "lens": "M",
+   "frame": 337,
+   "size": [
+    1217,
+    946
+   ],
+   "light": "day",
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "samples": 7,
+   "transform": [
+    [
+     -0.634910523891449,
+     -0.011307870969176292,
+     0.7725028991699219,
+     26.80940818786621
+    ],
+    [
+     0.48711714148521423,
+     -0.7819632887840271,
+     0.38890916109085083,
+     13.826192855834961
+    ],
+    [
+     0.5996711850166321,
+     0.6232219338417053,
+     0.5019849538803101,
+     19.744556427001953
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 1.4833662509918213,
+   "shift": [
+    2.1272189617156982,
+    -0.025641025975346565
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "27dc365919b700e396fbdf8fbef8815ef491ec95aac321cfea83cc301b6b4cac",
+   "origin": "production/evidence/mac-visual-r10/v10/day-detailM@337.json",
+   "registration": "087648b7d4251085f7b700c72d65a984f5eb6f7e394711533813a08901feed56",
+   "prior_view": "detailM@337",
+   "photo": "Finish-19/MoD-LA5018-first.jpg",
+   "photo_digest": "536cc17126155f8e7443c4a973934bf1e1901530a7079792cf5304edb46f1b69",
+   "crop": [
+    2825,
+    1150,
+    507,
+    394
+   ],
+   "webp": "b0e9b3a96217c35a32dde4695ba50ba4b11fdb52cce42abe771827989b8ea36c"
+  },
+  "views/15-P-0337.webp": {
+   "lens": "P",
+   "frame": 337,
+   "size": [
+    1092,
+    984
+   ],
+   "light": "day",
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "samples": 7,
+   "transform": [
+    [
+     0.532910168170929,
+     0.6232225298881531,
+     -0.5723638534545898,
+     -20.03274154663086
+    ],
+    [
+     -0.6757040619850159,
+     -0.09373334050178528,
+     -0.7311894297599792,
+     -25.59162712097168
+    ],
+    [
+     -0.5093432068824768,
+     0.7764069437980652,
+     0.3711625635623932,
+     14.980685234069824
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 2.11588978767395,
+   "shift": [
+    -1.1469240188598633,
+    -1.3253796100616455
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "c33fab9150693c35a20f3c1b7f481f2dc5c568f1b0b5fce69787fd5dcb3bb84b",
+   "origin": "production/evidence/mac-visual-r10/v10/day-detailM@337.json",
+   "registration": "087648b7d4251085f7b700c72d65a984f5eb6f7e394711533813a08901feed56",
+   "prior_view": "detailP@337",
+   "photo": "Finish-19e/MoD-LA5020.jpg",
+   "photo_digest": "4a8fade36518e633c0fa3e7ea0fe989223f540d764a8941aa593e188bf51cc23",
+   "crop": [
+    1574,
+    1526,
+    455,
+    410
+   ],
+   "webp": "b36a27737a6623bfc59da88911b928408ff59880cd2732f14fa4d6a466ef7895"
+  },
+  "views/15-R-0001.webp": {
+   "lens": "R",
+   "frame": 1,
+   "size": [
+    1920,
+    1296
+   ],
+   "light": "day",
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "samples": 7,
+   "transform": [
+    [
+     0.9588996767997742,
+     0.002032690681517124,
+     0.28373801708221436,
+     9.930831909179688
+    ],
+    [
+     0.2836073935031891,
+     0.02430913597345352,
+     -0.9586322903633118,
+     -33.55213165283203
+    ],
+    [
+     -0.00884602963924408,
+     0.9997023344039917,
+     0.0227335374802351,
+     2.7296762466430664
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 3.5083045959472656,
+   "shift": [
+    -1.4286710023880005,
+    0.1555625945329666
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "06145e9079a07daac8d38a0a87198131797f82f1434c39536bc33b345058a524",
+   "origin": "production/evidence/mac-visual-r10/v10/day-sunCropR.json",
+   "registration": "3548e7735a109418b1fe1fc7912d13761c9e2adc708a3466ec1ea7977a13f36e",
+   "prior_view": "sunCropR",
+   "photo": "Finish-19f/AFP-LA5021.jpg",
+   "photo_digest": "69e698a1ddd5da6ab81f1ef27b946d1f853ea80ea5912fb557fc92ae82ea83ec",
+   "crop": [
+    220,
+    1440,
+    960,
+    648
+   ],
+   "webp": "11a13a622c3bdb5637757d8ee27fd96ba5ebd1fdd0eac867500e6010c7b2c8be"
+  },
+  "views/15-V-0001.webp": {
+   "lens": "V",
+   "frame": 1,
+   "size": [
+    1440,
+    896
+   ],
+   "light": "day",
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "samples": 7,
+   "transform": [
+    [
+     0.9384445548057556,
+     0.06766559183597565,
+     -0.338737428188324,
+     -16.025264739990234
+    ],
+    [
+     -0.3379931151866913,
+     -0.022510915994644165,
+     -0.9408793449401855,
+     -31.425535202026367
+    ],
+    [
+     -0.07129044085741043,
+     0.9974539875984192,
+     0.0017452574102208018,
+     2.2106802463531494
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 1.226668119430542,
+   "shift": [
+    -0.027282727882266045,
+    0.04220021888613701
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "70d68eb9eef033aadd866805a0f5574f3e9170a66ec3e3efae98779d8444b606",
+   "origin": "production/evidence/mac-visual-r10/v10/day-detailM@337.json",
+   "registration": "087648b7d4251085f7b700c72d65a984f5eb6f7e394711533813a08901feed56",
+   "prior_view": "detailV",
+   "photo": "AviationWall/AW_00-39.jpg",
+   "photo_digest": "7eef6afa9fbe2c7862fdb85032f2ea71de36bf3741a693cacc52781297287f26",
+   "crop": [
+    1550,
+    604,
+    900,
+    560
+   ],
+   "webp": "c93cd6b0773766bccbd29e2d46e3a46b994efbfb1ea38fd3db50ade1e6d305d6"
+  },
+  "views/15-back-0349.webp": {
+   "lens": "back",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "d34497c29c0337dd98ec8cca0f211d92e2f467c1f114e92a346f83affc858bf2",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138473402425e-08,
+     0.12110208719968796,
+     -0.9926400184631348,
+     -39.16240692138672
+    ],
+    [
+     -0.9999999403953552,
+     -9.208442719454979e-08,
+     3.280118221482553e-08,
+     0.0
+    ],
+    [
+     -8.743440105263289e-08,
+     0.9926400184631348,
+     0.12110208719968796,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "3cab5cb05127bb6ccfd548672983853b1ec0eb971f920cc70a23e16486a0ce8c"
+  },
+  "views/15-back-0373.webp": {
+   "lens": "back",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "d5cda92f765f7c7037fa91d2a36611f55af635bc455e789341338e640fb5435e",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138473402425e-08,
+     0.12110208719968796,
+     -0.9926400184631348,
+     -39.16240692138672
+    ],
+    [
+     -0.9999999403953552,
+     -9.208442719454979e-08,
+     3.280118221482553e-08,
+     0.0
+    ],
+    [
+     -8.743440105263289e-08,
+     0.9926400184631348,
+     0.12110208719968796,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "eaae09aaf2b4efb75189102ae329bde81807ee3371d5b3886a876b97103fd72b"
+  },
+  "views/15-back-0397.webp": {
+   "lens": "back",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "b931f1e7bc1ffc10f0890a59c20492f8ebf34d553783e2f7bbce8718fe532827",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138473402425e-08,
+     0.12110208719968796,
+     -0.9926400184631348,
+     -39.16240692138672
+    ],
+    [
+     -0.9999999403953552,
+     -9.208442719454979e-08,
+     3.280118221482553e-08,
+     0.0
+    ],
+    [
+     -8.743440105263289e-08,
+     0.9926400184631348,
+     0.12110208719968796,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "6c59587c6072dcd8b38a1a64caa823f17bb2f905da438269c6005003e2f41a75"
+  },
+  "views/15-back-0421.webp": {
+   "lens": "back",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "8d1851eb148cbac513688c657897634b86e20f71e536d77736d0b6dca580ef4a",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138473402425e-08,
+     0.12110208719968796,
+     -0.9926400184631348,
+     -39.16240692138672
+    ],
+    [
+     -0.9999999403953552,
+     -9.208442719454979e-08,
+     3.280118221482553e-08,
+     0.0
+    ],
+    [
+     -8.743440105263289e-08,
+     0.9926400184631348,
+     0.12110208719968796,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "e3b83984f9d5e980404f9cf09f5bc126d562ffa0caff0ae8c84fb78f15bd3688"
+  },
+  "views/15-back-0445.webp": {
+   "lens": "back",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "ff30a23a8ab12bddcaed4d186f5edacf60541e74e03236744cf3007818b5ccd6",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138473402425e-08,
+     0.12110208719968796,
+     -0.9926400184631348,
+     -39.16240692138672
+    ],
+    [
+     -0.9999999403953552,
+     -9.208442719454979e-08,
+     3.280118221482553e-08,
+     0.0
+    ],
+    [
+     -8.743440105263289e-08,
+     0.9926400184631348,
+     0.12110208719968796,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "87ea461852494c389fe74b1878a0e7d22b97a49addb3eb4d57e8e0992a647330"
+  },
+  "views/15-panel-0373.webp": {
+   "lens": "panel",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "2b3583525d27a5dab0110c52e9d84b91a26e9ebbf93a0a88318f301b566036ba",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.13700008392334,
+   "transform": [
+    [
+     -1.6292067073209182e-07,
+     0.022993875667452812,
+     -0.9997355341911316,
+     -40.771751403808594
+    ],
+    [
+     -0.9999999403953552,
+     -3.2510943270835924e-08,
+     1.622159970793291e-07,
+     0.0
+    ],
+    [
+     -2.8772374704999493e-08,
+     0.9997355341911316,
+     0.022993875667452812,
+     4.295787334442139
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "44d8524206127a1730b8531fea7b4d4a2deff54b7bd70395b3d008be3f90883f"
+  },
+  "views/15-panel-0397.webp": {
+   "lens": "panel",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "6424babcc93f038b61eefc70767da6fc27226e5a3661019dc2e02287abddc963",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.13700008392334,
+   "transform": [
+    [
+     -1.6292067073209182e-07,
+     0.022993875667452812,
+     -0.9997355341911316,
+     -40.771751403808594
+    ],
+    [
+     -0.9999999403953552,
+     -3.2510943270835924e-08,
+     1.622159970793291e-07,
+     0.0
+    ],
+    [
+     -2.8772374704999493e-08,
+     0.9997355341911316,
+     0.022993875667452812,
+     4.295787334442139
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "6400bb27a34c111933c3a87870e740b3463c557ad35c4c79c9f7dda5feb10880"
+  },
+  "views/15-panel-0421.webp": {
+   "lens": "panel",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "de36142afbf47bde5e02b18acaa97038171ca335f01bd8169f5e2bcb3fdb1ff4",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.13700008392334,
+   "transform": [
+    [
+     -1.6292067073209182e-07,
+     0.022993875667452812,
+     -0.9997355341911316,
+     -40.771751403808594
+    ],
+    [
+     -0.9999999403953552,
+     -3.2510943270835924e-08,
+     1.622159970793291e-07,
+     0.0
+    ],
+    [
+     -2.8772374704999493e-08,
+     0.9997355341911316,
+     0.022993875667452812,
+     4.295787334442139
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "0b7658a8d75f7073d3fd6aa9463849cae984af286e3be4992ebd30541adc6ace"
+  },
+  "views/15-riseL-0349.webp": {
+   "lens": "riseL",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "fd78b66e87124e37b9ff0588c5fdba194b81178943d1c4b789d4915bf27aa373",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseL@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     -0.9997580051422119,
+     0.0014262537006288767,
+     -0.02194834314286709,
+     -5.53419303894043
+    ],
+    [
+     -0.021994635462760925,
+     -0.06483161449432373,
+     0.9976537227630615,
+     34.91788101196289
+    ],
+    [
+     -3.927269531800448e-08,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2aeb54f956d5a1ae794ff32a17f5451e4ceb6bb43a85d13da82a42e9f08b6879"
+  },
+  "views/15-riseL-0373.webp": {
+   "lens": "riseL",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "9f5742850ef614dcc0c3dbb714fc45dcdd786f0a5b6ccb11efa3dff73defa14b",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseL@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     -0.9997580051422119,
+     0.0014262537006288767,
+     -0.02194834314286709,
+     -5.53419303894043
+    ],
+    [
+     -0.021994635462760925,
+     -0.06483161449432373,
+     0.9976537227630615,
+     34.91788101196289
+    ],
+    [
+     -3.927269531800448e-08,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "3b09344615c9cef4653b91b1cb4cb9cbc8fedacb0aad563c66df3b3e274c9cf0"
+  },
+  "views/15-riseL-0397.webp": {
+   "lens": "riseL",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "19ef30dbee7c23b62d8aa1bf6f05daa6a17ccdc54c0d787c5b4731b7a2a42e9f",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseL@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     -0.9997580051422119,
+     0.0014262537006288767,
+     -0.02194834314286709,
+     -5.53419303894043
+    ],
+    [
+     -0.021994635462760925,
+     -0.06483161449432373,
+     0.9976537227630615,
+     34.91788101196289
+    ],
+    [
+     -3.927269531800448e-08,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2aeb54f956d5a1ae794ff32a17f5451e4ceb6bb43a85d13da82a42e9f08b6879"
+  },
+  "views/15-riseL-0421.webp": {
+   "lens": "riseL",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "9e86298aff4978f92de9d62e13aee683ad42f2ddee5f81f21002a8fc6185aee9",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseL@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     -0.9997580051422119,
+     0.0014262537006288767,
+     -0.02194834314286709,
+     -5.53419303894043
+    ],
+    [
+     -0.021994635462760925,
+     -0.06483161449432373,
+     0.9976537227630615,
+     34.91788101196289
+    ],
+    [
+     -3.927269531800448e-08,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "799828fb80c7baaa691c789bcfc831a051bf20fde01cbca30199b075fe63a70b"
+  },
+  "views/15-riseL-0445.webp": {
+   "lens": "riseL",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "75a6164bea8f89724fb10d6b590597a155ca28fb0b97548d909e90bfd90bab25",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseL@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     -0.9997580051422119,
+     0.0014262537006288767,
+     -0.02194834314286709,
+     -5.53419303894043
+    ],
+    [
+     -0.021994635462760925,
+     -0.06483161449432373,
+     0.9976537227630615,
+     34.91788101196289
+    ],
+    [
+     -3.927269531800448e-08,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2aeb54f956d5a1ae794ff32a17f5451e4ceb6bb43a85d13da82a42e9f08b6879"
+  },
+  "views/15-riseR-0349.webp": {
+   "lens": "riseR",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "545c2ba6fb997645c73c248ef2d94663edee148993eb7521569f40a553cf48d1",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseR@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     0.9997580051422119,
+     0.0014262994518503547,
+     -0.02194838970899582,
+     -5.53419303894043
+    ],
+    [
+     -0.021994685754179955,
+     0.06483161449432373,
+     -0.9976537227630615,
+     -34.91788101196289
+    ],
+    [
+     -3.3498865903425212e-09,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "ee91a402a8e0cc1a73f23f19179cd9ec6cf1f45ffbc5ccf7179a0f24e5763119"
+  },
+  "views/15-riseR-0373.webp": {
+   "lens": "riseR",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "cb089dd681b89ae3b8ea473b08a35bcdb758f32375df5f00c9f061a39303dc48",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseR@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     0.9997580051422119,
+     0.0014262994518503547,
+     -0.02194838970899582,
+     -5.53419303894043
+    ],
+    [
+     -0.021994685754179955,
+     0.06483161449432373,
+     -0.9976537227630615,
+     -34.91788101196289
+    ],
+    [
+     -3.3498865903425212e-09,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "715b962b8b894aac9ffae516bd008427a4a3a17961599c7f992e15ee85accdb8"
+  },
+  "views/15-riseR-0397.webp": {
+   "lens": "riseR",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "b3f828401b43204c55d1cc31903c5eaf2e388212a86d6b7c2c3198225d44e671",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseR@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     0.9997580051422119,
+     0.0014262994518503547,
+     -0.02194838970899582,
+     -5.53419303894043
+    ],
+    [
+     -0.021994685754179955,
+     0.06483161449432373,
+     -0.9976537227630615,
+     -34.91788101196289
+    ],
+    [
+     -3.3498865903425212e-09,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "ee91a402a8e0cc1a73f23f19179cd9ec6cf1f45ffbc5ccf7179a0f24e5763119"
+  },
+  "views/15-riseR-0421.webp": {
+   "lens": "riseR",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "1321258b88cdf3222f879188d7d09005289e84bcd52199397f8c3d6a4ec5b26b",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseR@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     0.9997580051422119,
+     0.0014262994518503547,
+     -0.02194838970899582,
+     -5.53419303894043
+    ],
+    [
+     -0.021994685754179955,
+     0.06483161449432373,
+     -0.9976537227630615,
+     -34.91788101196289
+    ],
+    [
+     -3.3498865903425212e-09,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "d658ce605be0564d20317615fb8ae59b5e7cb5277f905037dc7ff622c71cb3f4"
+  },
+  "views/15-riseR-0445.webp": {
+   "lens": "riseR",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "b3f828401b43204c55d1cc31903c5eaf2e388212a86d6b7c2c3198225d44e671",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseR@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     0.9997580051422119,
+     0.0014262994518503547,
+     -0.02194838970899582,
+     -5.53419303894043
+    ],
+    [
+     -0.021994685754179955,
+     0.06483161449432373,
+     -0.9976537227630615,
+     -34.91788101196289
+    ],
+    [
+     -3.3498865903425212e-09,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "ee91a402a8e0cc1a73f23f19179cd9ec6cf1f45ffbc5ccf7179a0f24e5763119"
+  },
+  "views/15-broadL-0001.webp": {
+   "lens": "broadL",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.971721887588501,
+     -0.016024503856897354,
+     0.23558402061462402,
+     3.434441566467285
+    ],
+    [
+     0.23612838983535767,
+     -0.0659446269273758,
+     0.9694816470146179,
+     34.49585723876953
+    ],
+    [
+     3.7890099946480404e-08,
+     0.9976946115493774,
+     0.06786367297172546,
+     4.793230056762695
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 3.691999912261963,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "03a7146d2318d9d50488e46160d1f214aeecd8da8b86703e0e563eb949ebe3b6",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "f41868a963a8d942f23c5c258081b14687a54eee7adeebbfa30a9e8494eb1e52"
+  },
+  "views/15-broadL-0601.webp": {
+   "lens": "broadL",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.971721887588501,
+     -0.016024503856897354,
+     0.23558402061462402,
+     3.434441566467285
+    ],
+    [
+     0.23612838983535767,
+     -0.0659446269273758,
+     0.9694816470146179,
+     34.49585723876953
+    ],
+    [
+     3.7890099946480404e-08,
+     0.9976946115493774,
+     0.06786367297172546,
+     4.793230056762695
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 3.691999912261963,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "14e462069d6a5c1cefd43e2a27963ec6c6a560ef321f86fc774f268d07861b76",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "dc757488ead6ffdeeef21485f33ee3172e6e9a42c99d35a6cf3c4390506f3ead"
+  },
+  "views/15-broadR-0001.webp": {
+   "lens": "broadR",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9717218279838562,
+     -0.016024507582187653,
+     0.2355840653181076,
+     3.434441566467285
+    ],
+    [
+     0.23612843453884125,
+     0.06594450026750565,
+     -0.9694816470146179,
+     -34.49585723876953
+    ],
+    [
+     -7.04418212649216e-09,
+     0.9976946115493774,
+     0.06786355376243591,
+     4.793230056762695
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 3.691999912261963,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "43e22f25347c94162a244b7024b893b504fcbe2596841de8b9a26667e8c197cd",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "872365afdd76fd7413dc73d60ebab44473615287ac6b3cac4b31fdb73c6a1bce"
+  },
+  "views/15-broadR-0601.webp": {
+   "lens": "broadR",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9717218279838562,
+     -0.016024507582187653,
+     0.2355840653181076,
+     3.434441566467285
+    ],
+    [
+     0.23612843453884125,
+     0.06594450026750565,
+     -0.9694816470146179,
+     -34.49585723876953
+    ],
+    [
+     -7.04418212649216e-09,
+     0.9976946115493774,
+     0.06786355376243591,
+     4.793230056762695
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 3.691999912261963,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "3e80d065ef81250db3055c830d63c885f7ed7bccb2d0385e143146c18fd736f2",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "a8c5541e39fef4fd649ed74cddec694b479b4f831b28be4c4addd03763a8546e"
+  },
+  "views/15-lateL-0001.webp": {
+   "lens": "lateL",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.6085982322692871,
+     0.20611068606376648,
+     -0.7662418484687805,
+     -31.528465270996094
+    ],
+    [
+     -0.7934785485267639,
+     -0.15808704495429993,
+     0.5877076387405396,
+     21.18976593017578
+    ],
+    [
+     -8.828767761315248e-08,
+     0.9656742811203003,
+     0.2597559094429016,
+     11.53145980834961
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 2.1600000858306885,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "9fbe70021890fc7c1f75c62dd8889c774cc345392dce5a6e6a7d6b50c47e7054",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "3ba00bda8ff12a8e1243b325ed9fcc48a69aafa5c1c7ef35e777b825a5e58788"
+  },
+  "views/15-lateR-0001.webp": {
+   "lens": "lateR",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.6085981130599976,
+     0.20611080527305603,
+     -0.7662419080734253,
+     -31.528465270996094
+    ],
+    [
+     -0.7934786677360535,
+     0.1580868810415268,
+     -0.5877075791358948,
+     -21.18976593017578
+    ],
+    [
+     -8.083969760264154e-08,
+     0.9656742811203003,
+     0.2597559094429016,
+     11.53145980834961
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 2.1600000858306885,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "4ad4acd45cb7edf94626c8e1aa532c21575e3da10e1c3ebf5be6e98199fe3f63",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "e1ef9f50164e0fd883af8feedec990c5881b499632b7e1e24e74c337418da237"
+  },
+  "views/15-plateL-0001.webp": {
+   "lens": "plateL",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.9976279735565186,
+     -0.02855568751692772,
+     0.06263386458158493,
+     -2.477813243865967
+    ],
+    [
+     0.06883624196052551,
+     -0.41385212540626526,
+     0.9077378511428833,
+     32.3568229675293
+    ],
+    [
+     8.102791326791703e-08,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "c29767145c5f4583f7784e9a875e956b89e38d67088954ba039599f4547fc18c",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "f829365b1627ee9279b87b9d2e082b41a61b4981679c591ffe96a76f20528789"
+  },
+  "views/15-plateL-0589.webp": {
+   "lens": "plateL",
+   "frame": 589,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.9976279735565186,
+     -0.02855568751692772,
+     0.06263386458158493,
+     -2.477813243865967
+    ],
+    [
+     0.06883624196052551,
+     -0.41385212540626526,
+     0.9077378511428833,
+     32.3568229675293
+    ],
+    [
+     8.102791326791703e-08,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "6882132959921e5f104828d934c7ba979d31e6a13d605557906dfb4a74500624",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "4a150f1c98b5c935f75d7bbb62f678e338de3372ab69ab3407032aaad0796087"
+  },
+  "views/15-plateL-0601.webp": {
+   "lens": "plateL",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.9976279735565186,
+     -0.02855568751692772,
+     0.06263386458158493,
+     -2.477813243865967
+    ],
+    [
+     0.06883624196052551,
+     -0.41385212540626526,
+     0.9077378511428833,
+     32.3568229675293
+    ],
+    [
+     8.102791326791703e-08,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "df46c4f731e61d0db13baac9fd47a423d7f27f8bbe87514cd74cfa3aae29baa8",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "bfd40ac011f2a2f95ee8e19f09791083d00a7803a9b7a2590e7d21a5b748ddee"
+  },
+  "views/15-plateLRake-0001.webp": {
+   "lens": "plateL",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "rake",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.9976279735565186,
+     -0.02855568751692772,
+     0.06263386458158493,
+     -2.477813243865967
+    ],
+    [
+     0.06883624196052551,
+     -0.41385212540626526,
+     0.9077378511428833,
+     32.3568229675293
+    ],
+    [
+     8.102791326791703e-08,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "4148705c4d976a43adf4ae9f82dd73524c5fda54cf4c5095e42d732d54ca443b",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "5df921e5796b30c332c31d1a47a9e64c4e2a0bb6d738000a8690e82b0a46c16f"
+  },
+  "views/15-plateLRake-0601.webp": {
+   "lens": "plateL",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "rake",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.9976279735565186,
+     -0.02855568751692772,
+     0.06263386458158493,
+     -2.477813243865967
+    ],
+    [
+     0.06883624196052551,
+     -0.41385212540626526,
+     0.9077378511428833,
+     32.3568229675293
+    ],
+    [
+     8.102791326791703e-08,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "740d7ab72ec61d00053bdfd69a25e047159b02b8f9a26e0075a0e4acbbcfa1b5",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "a88909de5faebae804f1942df84d4bbc755a649d30a4b05f5dcd3d037f997fd2"
+  },
+  "views/15-plateR-0001.webp": {
+   "lens": "plateR",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9976279735565186,
+     -0.028555801138281822,
+     0.06263390183448792,
+     -2.477813243865967
+    ],
+    [
+     0.06883632391691208,
+     0.41385212540626526,
+     -0.9077378511428833,
+     -32.3568229675293
+    ],
+    [
+     6.940865215909753e-09,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "1bdf854ae3ebb82dad4e992ff98be61ad7480256d61f1483fd90316c67bcdd69",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "4a6a9bb9512ca21ec08bd08d67d1df059a61020f51e9ff0be09bfa6f7dafce51"
+  },
+  "views/15-plateR-0589.webp": {
+   "lens": "plateR",
+   "frame": 589,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9976279735565186,
+     -0.028555801138281822,
+     0.06263390183448792,
+     -2.477813243865967
+    ],
+    [
+     0.06883632391691208,
+     0.41385212540626526,
+     -0.9077378511428833,
+     -32.3568229675293
+    ],
+    [
+     6.940865215909753e-09,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "daba9e7f70aa3aeae41713222cf0d46868628beb74118d84724fca15e7dcfd91",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "202c44d80df6ee1ac96d307d23a9b77e8d6a0e28d89efe76550905d8eec53a32"
+  },
+  "views/15-plateR-0601.webp": {
+   "lens": "plateR",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9976279735565186,
+     -0.028555801138281822,
+     0.06263390183448792,
+     -2.477813243865967
+    ],
+    [
+     0.06883632391691208,
+     0.41385212540626526,
+     -0.9077378511428833,
+     -32.3568229675293
+    ],
+    [
+     6.940865215909753e-09,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "19b18bcc507a0a84c4fa15494830deaeb542ce3c0196bef833c25cbd8d41cb2b",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "8f701b66c5b79440d103bf36a7146b74b8602f4a3c5f7577cc12628df8f15572"
+  },
+  "views/15-plateRRake-0001.webp": {
+   "lens": "plateR",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "rake",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9976279735565186,
+     -0.028555801138281822,
+     0.06263390183448792,
+     -2.477813243865967
+    ],
+    [
+     0.06883632391691208,
+     0.41385212540626526,
+     -0.9077378511428833,
+     -32.3568229675293
+    ],
+    [
+     6.940865215909753e-09,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "d85f748efb677eb65ce2a9d43a6a61a0f109e522ab0b9d1fc44057cdef965a50",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "c028a7512bb3254c5920b2c46fa9deeb0b59cde2d5d81261b707540cd0e4e1e8"
+  },
+  "views/15-plateRRake-0601.webp": {
+   "lens": "plateR",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "rake",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9976279735565186,
+     -0.028555801138281822,
+     0.06263390183448792,
+     -2.477813243865967
+    ],
+    [
+     0.06883632391691208,
+     0.41385212540626526,
+     -0.9077378511428833,
+     -32.3568229675293
+    ],
+    [
+     6.940865215909753e-09,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+   "image": "ffe838cc5ae1dc987bfaf4e370d7d351ff942257f0ab1540cb0a1478b46dfec0",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "493f7050b2db23c8897ce8efe874d2997e2f50253ba83bf9364d1efc78b6185a"
+  },
+  "views/16-finL-0001.webp": {
+   "lens": "finL",
+   "frame": 1,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "a0d86e54b89731f750f17e7bbda201f3dc3e11883d9e1edeea2651abdbb660e6",
+   "samples": 9,
+   "transform": [
+    [
+     -0.9630677700042725,
+     -0.0012738046934828162,
+     0.2692561149597168,
+     9.42396354675293
+    ],
+    [
+     0.26925915479660034,
+     -0.0047238850966095924,
+     0.9630560874938965,
+     33.706966400146484
+    ],
+    [
+     4.5189652155386284e-05,
+     0.9999880194664001,
+     0.004892404656857252,
+     2.1052329540252686
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 4.882999897003174,
+   "shift": [
+    1.0961931943893433,
+    0.26349660754203796
+   ],
+   "size": [
+    1216,
+    942
+   ],
+   "capture": "68a17ad5883359f7a56621ae90daca8dea8051e697b4ecc7fca853990c86b302",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "origin": "production/evidence/mac-visual-r10/v10/day-runR@1.json",
+   "registration": "006264f9d6271e7cc14a7ea6fe43d7901fbadc3c818a9e48a3767e8333870ce3",
+   "fit": "ff3733148595f9f22998dac7edcfe5460b5b7b0b56c04cc5977d1f3bef6de909",
+   "prior_view": "runL@1-day.png",
+   "photo": "Finish-19f/LA5021-port.jpg",
+   "photo_digest": "77a820ab1a162220d9e6167ff3a0eaa76b4a2780a3c8080c49f8a332704d6f16",
+   "crop": [
+    812,
+    106,
+    382,
+    296
+   ],
+   "webp": "14e6d5dba570c2bb34e2382823dc6ebc701c2f7d236e15220d90748ea460bcd4"
+  },
+  "views/16-finR-0001.webp": {
+   "lens": "finR",
+   "frame": 1,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "41504fbf510f869effe55d4c2766cd74187a25bab768e019c405e7b62c4f6e6c",
+   "samples": 9,
+   "transform": [
+    [
+     0.9588996767997742,
+     0.002032690681517124,
+     0.28373801708221436,
+     9.930831909179688
+    ],
+    [
+     0.2836073935031891,
+     0.02430913597345352,
+     -0.9586322903633118,
+     -33.55213165283203
+    ],
+    [
+     -0.00884602963924408,
+     0.9997023344039917,
+     0.0227335374802351,
+     2.7296762466430664
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 3.8006632328033447,
+   "shift": [
+    -1.2226194143295288,
+    0.4041731655597687
+   ],
+   "size": [
+    1216,
+    942
+   ],
+   "capture": "68a17ad5883359f7a56621ae90daca8dea8051e697b4ecc7fca853990c86b302",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "origin": "production/evidence/mac-visual-r10/v10/day-runR@1.json",
+   "registration": "006264f9d6271e7cc14a7ea6fe43d7901fbadc3c818a9e48a3767e8333870ce3",
+   "fit": "ff3733148595f9f22998dac7edcfe5460b5b7b0b56c04cc5977d1f3bef6de909",
+   "prior_view": "runR@1-day.png",
+   "photo": "Finish-19f/AFP-LA5021.jpg",
+   "photo_digest": "69e698a1ddd5da6ab81f1ef27b946d1f853ea80ea5912fb557fc92ae82ea83ec",
+   "crop": [
+    280,
+    1090,
+    1040,
+    806
+   ],
+   "webp": "5484346218fdca68170960ad5141c816802a202479e254a9e62604754fb7cde9"
+  },
+  "views/16-A-0601.webp": {
+   "lens": "A",
+   "frame": 601,
+   "size": [
+    1550,
+    605
+   ],
+   "light": "day",
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "samples": 7,
+   "transform": [
+    [
+     0.9756821990013123,
+     0.1681337207555771,
+     -0.14062480628490448,
+     -4.921868324279785
+    ],
+    [
+     -0.1426556259393692,
+     7.556428016641803e-08,
+     -0.989772379398346,
+     -34.642032623291016
+    ],
+    [
+     -0.16641409695148468,
+     0.98576420545578,
+     0.023985296487808228,
+     2.7734827995300293
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 15.585803985595703,
+   "shift": [
+    -0.0016955361934378743,
+    -0.012158958241343498
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "93ad3730035c40802a0cacb7bf88efa8f1a2dcb6bfab1c351672051bc99ffdf7",
+   "origin": "production/evidence/mac-visual-r10/v10/day-pass18.json",
+   "registration": "76c87ffdd3303ac53b3adef1536fb0170830a2074eacc5a9e9ecee07f181e97e",
+   "prior_view": "pass19",
+   "photo": "Airbrakes-19/Ankit-19.400.png",
+   "photo_digest": "1942970ead4f5a2ea5e1b1b7791515588ef996779f4f1de15da3fc58fb6d16e3",
+   "crop": [
+    149,
+    1017,
+    646,
+    252
+   ],
+   "webp": "bf9a0bb20e1f3d0c98c5d1cfe4ed65b8e33ca0d9d20ac80dc1069b054e0e8a43"
+  },
+  "views/16-B-0601.webp": {
+   "lens": "B",
+   "frame": 601,
+   "size": [
+    1421,
+    665
+   ],
+   "light": "day",
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "samples": 7,
+   "transform": [
+    [
+     0.7527732253074646,
+     0.20731034874916077,
+     -0.6247838735580444,
+     -21.867435455322266
+    ],
+    [
+     -0.6371244192123413,
+     -0.00923368614166975,
+     -0.7707056403160095,
+     -26.97469711303711
+    ],
+    [
+     -0.1655443161725998,
+     0.97823166847229,
+     0.12513162195682526,
+     6.313607215881348
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 14.791923522949219,
+   "shift": [
+    -0.05952354520559311,
+    -0.00015851827629376203
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "d1b2995325575926fbc9b6b745f4b8988004d1bb93cd6a5b1dd4e6bf5d79c2b4",
+   "origin": "production/evidence/mac-visual-r10/v10/day-pass18.json",
+   "registration": "76c87ffdd3303ac53b3adef1536fb0170830a2074eacc5a9e9ecee07f181e97e",
+   "prior_view": "pass21",
+   "photo": "Airbrakes-19/Ankit-21.400.png",
+   "photo_digest": "c0f82fbadf85bb5ed7bd70d7454bcadd0511e92d8035d276fce36dd20af60fb5",
+   "crop": [
+    78,
+    972,
+    592,
+    277
+   ],
+   "webp": "81b74eae1d71c685b470a168e10d5aad88eeac8d3688e3b0fcf9166badbb32a4"
+  },
+  "views/16-L-0001.webp": {
+   "lens": "L",
+   "frame": 1,
+   "size": [
+    1382,
+    931
+   ],
+   "light": "day",
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "samples": 7,
+   "transform": [
+    [
+     -0.9630677700042725,
+     -0.0012738046934828162,
+     0.2692561149597168,
+     9.42396354675293
+    ],
+    [
+     0.26925915479660034,
+     -0.0047238850966095924,
+     0.9630560874938965,
+     33.706966400146484
+    ],
+    [
+     4.5189652155386284e-05,
+     0.9999880194664001,
+     0.004892404656857252,
+     2.1052329540252686
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 3.681424140930176,
+   "shift": [
+    1.3324507474899292,
+    0.16199897229671478
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "c5f93b8e13ffc905d11c755e621b1cba661e816a46c84608f3f8bfb4d8625eb9",
+   "origin": "production/evidence/mac-visual-r10/v10/day-cropR.json",
+   "registration": "8d7f064a54e49c688d9f4149d2a28ff8be39402a444d484e8f87e6b27be8ee61",
+   "prior_view": "cropL",
+   "photo": "Finish-19f/LA5021-port.jpg",
+   "photo_digest": "77a820ab1a162220d9e6167ff3a0eaa76b4a2780a3c8080c49f8a332704d6f16",
+   "crop": [
+    824,
+    211,
+    288,
+    194
+   ],
+   "webp": "53be9b54aecd8379845e8473c9aaaf002c9e35b59f27bcb5c9dd8dbf023ae0b3"
+  },
+  "views/16-M-0337.webp": {
+   "lens": "M",
+   "frame": 337,
+   "size": [
+    1217,
+    946
+   ],
+   "light": "day",
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "samples": 7,
+   "transform": [
+    [
+     -0.634910523891449,
+     -0.011307870969176292,
+     0.7725028991699219,
+     26.80940818786621
+    ],
+    [
+     0.48711714148521423,
+     -0.7819632887840271,
+     0.38890916109085083,
+     13.826192855834961
+    ],
+    [
+     0.5996711850166321,
+     0.6232219338417053,
+     0.5019849538803101,
+     19.744556427001953
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 1.4833662509918213,
+   "shift": [
+    2.1272189617156982,
+    -0.025641025975346565
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "eea8aa98131fd0218c99c3daf237c1df5cc42f4d07b6071d4330568fd9863b88",
+   "origin": "production/evidence/mac-visual-r10/v10/day-detailM@337.json",
+   "registration": "087648b7d4251085f7b700c72d65a984f5eb6f7e394711533813a08901feed56",
+   "prior_view": "detailM@337",
+   "photo": "Finish-19/MoD-LA5018-first.jpg",
+   "photo_digest": "536cc17126155f8e7443c4a973934bf1e1901530a7079792cf5304edb46f1b69",
+   "crop": [
+    2825,
+    1150,
+    507,
+    394
+   ],
+   "webp": "a809882044e91784e1b64e754815c52090a46cb417a22230c45569dc18329e48"
+  },
+  "views/16-P-0337.webp": {
+   "lens": "P",
+   "frame": 337,
+   "size": [
+    1092,
+    984
+   ],
+   "light": "day",
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "samples": 7,
+   "transform": [
+    [
+     0.532910168170929,
+     0.6232225298881531,
+     -0.5723638534545898,
+     -20.03274154663086
+    ],
+    [
+     -0.6757040619850159,
+     -0.09373334050178528,
+     -0.7311894297599792,
+     -25.59162712097168
+    ],
+    [
+     -0.5093432068824768,
+     0.7764069437980652,
+     0.3711625635623932,
+     14.980685234069824
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 2.11588978767395,
+   "shift": [
+    -1.1469240188598633,
+    -1.3253796100616455
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "c72ac8f21b40783703ae390699a898377f877b521d5a3f4195faf2837c79867a",
+   "origin": "production/evidence/mac-visual-r10/v10/day-detailM@337.json",
+   "registration": "087648b7d4251085f7b700c72d65a984f5eb6f7e394711533813a08901feed56",
+   "prior_view": "detailP@337",
+   "photo": "Finish-19e/MoD-LA5020.jpg",
+   "photo_digest": "4a8fade36518e633c0fa3e7ea0fe989223f540d764a8941aa593e188bf51cc23",
+   "crop": [
+    1574,
+    1526,
+    455,
+    410
+   ],
+   "webp": "a435fa03e732df3f1e514eefbcb36584e3bc6a23fbab13a5689157c093400016"
+  },
+  "views/16-R-0001.webp": {
+   "lens": "R",
+   "frame": 1,
+   "size": [
+    1920,
+    1296
+   ],
+   "light": "day",
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "samples": 7,
+   "transform": [
+    [
+     0.9588996767997742,
+     0.002032690681517124,
+     0.28373801708221436,
+     9.930831909179688
+    ],
+    [
+     0.2836073935031891,
+     0.02430913597345352,
+     -0.9586322903633118,
+     -33.55213165283203
+    ],
+    [
+     -0.00884602963924408,
+     0.9997023344039917,
+     0.0227335374802351,
+     2.7296762466430664
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 3.5083045959472656,
+   "shift": [
+    -1.4286710023880005,
+    0.1555625945329666
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "92406ef1962fd17bf3cdc0479df8bfeca52b02caeee6b23eeccff15c958c96df",
+   "origin": "production/evidence/mac-visual-r10/v10/day-sunCropR.json",
+   "registration": "3548e7735a109418b1fe1fc7912d13761c9e2adc708a3466ec1ea7977a13f36e",
+   "prior_view": "sunCropR",
+   "photo": "Finish-19f/AFP-LA5021.jpg",
+   "photo_digest": "69e698a1ddd5da6ab81f1ef27b946d1f853ea80ea5912fb557fc92ae82ea83ec",
+   "crop": [
+    220,
+    1440,
+    960,
+    648
+   ],
+   "webp": "2a74eaa37558ba0efc635c68a31917ee224791fccc9c2ac0d778fb231b80b738"
+  },
+  "views/16-V-0001.webp": {
+   "lens": "V",
+   "frame": 1,
+   "size": [
+    1440,
+    896
+   ],
+   "light": "day",
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "samples": 7,
+   "transform": [
+    [
+     0.9384445548057556,
+     0.06766559183597565,
+     -0.338737428188324,
+     -16.025264739990234
+    ],
+    [
+     -0.3379931151866913,
+     -0.022510915994644165,
+     -0.9408793449401855,
+     -31.425535202026367
+    ],
+    [
+     -0.07129044085741043,
+     0.9974539875984192,
+     0.0017452574102208018,
+     2.2106802463531494
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "span": 1.226668119430542,
+   "shift": [
+    -0.027282727882266045,
+    0.04220021888613701
+   ],
+   "capture": "2503c986f51b8a861fef0ccd473a8f319c24ebe6469dc6e87cc6095173c5e5c9",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "image": "55d53bcbc40f3a3b7fc3afca7f6aa15e499ac63d851033e903eb412e17f8b046",
+   "origin": "production/evidence/mac-visual-r10/v10/day-detailM@337.json",
+   "registration": "087648b7d4251085f7b700c72d65a984f5eb6f7e394711533813a08901feed56",
+   "prior_view": "detailV",
+   "photo": "AviationWall/AW_00-39.jpg",
+   "photo_digest": "7eef6afa9fbe2c7862fdb85032f2ea71de36bf3741a693cacc52781297287f26",
+   "crop": [
+    1550,
+    604,
+    900,
+    560
+   ],
+   "webp": "f2069b7c4e7a8b7d8aeec36cf7cc14257b4901feeaa3fab7c6cbed61b452e851"
+  },
+  "views/16-back-0349.webp": {
+   "lens": "back",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "6f87798e254698be213eb1cee2d49f38444023b0ebc4a651966f94b563c8cdde",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138473402425e-08,
+     0.12110208719968796,
+     -0.9926400184631348,
+     -39.16240692138672
+    ],
+    [
+     -0.9999999403953552,
+     -9.208442719454979e-08,
+     3.280118221482553e-08,
+     0.0
+    ],
+    [
+     -8.743440105263289e-08,
+     0.9926400184631348,
+     0.12110208719968796,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "11c750711cfa32132ceeba1073f51b1d9d240df0e664cdf4989f19d3b38a468c"
+  },
+  "views/16-back-0373.webp": {
+   "lens": "back",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "8d2ceecb3eca8ebe12b3451c96f0fd238a9da5915b051e91b74c3a85a84bb00e",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138473402425e-08,
+     0.12110208719968796,
+     -0.9926400184631348,
+     -39.16240692138672
+    ],
+    [
+     -0.9999999403953552,
+     -9.208442719454979e-08,
+     3.280118221482553e-08,
+     0.0
+    ],
+    [
+     -8.743440105263289e-08,
+     0.9926400184631348,
+     0.12110208719968796,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "7217555ba7d1aaacc81bb26dba1cba67a0cf6c2c38056d3350b62593dc4c4ca2"
+  },
+  "views/16-back-0397.webp": {
+   "lens": "back",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "884e37252746840d7b3caf33a634a5e3b7b0c30f032e63c9314bae0c66a6adda",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138473402425e-08,
+     0.12110208719968796,
+     -0.9926400184631348,
+     -39.16240692138672
+    ],
+    [
+     -0.9999999403953552,
+     -9.208442719454979e-08,
+     3.280118221482553e-08,
+     0.0
+    ],
+    [
+     -8.743440105263289e-08,
+     0.9926400184631348,
+     0.12110208719968796,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "33ccc29e68f15b038e6e4ecb913ba197dc883a6fe9746dab673cb8ea4a7f90a9"
+  },
+  "views/16-back-0421.webp": {
+   "lens": "back",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "925fd8a1f6b4619a2b63b3bbffce1b81caf540089626f7da1a950202006e2329",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138473402425e-08,
+     0.12110208719968796,
+     -0.9926400184631348,
+     -39.16240692138672
+    ],
+    [
+     -0.9999999403953552,
+     -9.208442719454979e-08,
+     3.280118221482553e-08,
+     0.0
+    ],
+    [
+     -8.743440105263289e-08,
+     0.9926400184631348,
+     0.12110208719968796,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "0d26b3e278ae77e810f594061014a4f4ed21c8388fe75e93cc40e0b83e7b8237"
+  },
+  "views/16-back-0445.webp": {
+   "lens": "back",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "e584676e4a6c3fdf9469bf819e5d704a53ddce242280a3e6ecfbe2f2a1dfc4f4",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138473402425e-08,
+     0.12110208719968796,
+     -0.9926400184631348,
+     -39.16240692138672
+    ],
+    [
+     -0.9999999403953552,
+     -9.208442719454979e-08,
+     3.280118221482553e-08,
+     0.0
+    ],
+    [
+     -8.743440105263289e-08,
+     0.9926400184631348,
+     0.12110208719968796,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "03231a1bc41f3c7ac1e2743813c61a17ade3c74a4928257e1a9d45f1c60a7cb7"
+  },
+  "views/16-panel-0373.webp": {
+   "lens": "panel",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "c59a6fa37495066e1a2f33a067f175c4dbd56b5c4d36bba3571ddcf063527071",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.13700008392334,
+   "transform": [
+    [
+     -1.6292067073209182e-07,
+     0.022993875667452812,
+     -0.9997355341911316,
+     -40.771751403808594
+    ],
+    [
+     -0.9999999403953552,
+     -3.2510943270835924e-08,
+     1.622159970793291e-07,
+     0.0
+    ],
+    [
+     -2.8772374704999493e-08,
+     0.9997355341911316,
+     0.022993875667452812,
+     4.295787334442139
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2ebf2b26e057d81b1fd1822f928bbf51cb4306333a7744f9c6decd3afef41991"
+  },
+  "views/16-panel-0397.webp": {
+   "lens": "panel",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "09a845e6dabc48d5d154fc7ac7c3c2e7946c79b885a6ebecc11993ac2b7400b0",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.13700008392334,
+   "transform": [
+    [
+     -1.6292067073209182e-07,
+     0.022993875667452812,
+     -0.9997355341911316,
+     -40.771751403808594
+    ],
+    [
+     -0.9999999403953552,
+     -3.2510943270835924e-08,
+     1.622159970793291e-07,
+     0.0
+    ],
+    [
+     -2.8772374704999493e-08,
+     0.9997355341911316,
+     0.022993875667452812,
+     4.295787334442139
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "303c5d32c1ee25770c89eb354df7b405d30e203cce384ca7a70b96b216d18fb4"
+  },
+  "views/16-panel-0421.webp": {
+   "lens": "panel",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "d06c99664d79b46a3fdce2249ee6d0b349cb8ec68d43a1925c013015c0b0d538",
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.13700008392334,
+   "transform": [
+    [
+     -1.6292067073209182e-07,
+     0.022993875667452812,
+     -0.9997355341911316,
+     -40.771751403808594
+    ],
+    [
+     -0.9999999403953552,
+     -3.2510943270835924e-08,
+     1.622159970793291e-07,
+     0.0
+    ],
+    [
+     -2.8772374704999493e-08,
+     0.9997355341911316,
+     0.022993875667452812,
+     4.295787334442139
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "236bef10d98b81119c834a90e4c26b495edf64a96bc1c6bab00d28352be23f28"
+  },
+  "views/16-riseL-0349.webp": {
+   "lens": "riseL",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "a1c182ba4d16ea9082ddb170c4a971d80cf5095020d7f478e1bbaf69ca4c8dde",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseL@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     -0.9997580051422119,
+     0.0014262537006288767,
+     -0.02194834314286709,
+     -5.53419303894043
+    ],
+    [
+     -0.021994635462760925,
+     -0.06483161449432373,
+     0.9976537227630615,
+     34.91788101196289
+    ],
+    [
+     -3.927269531800448e-08,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2087e3cca4cfe3cb1a16723ef378463360e79140df0cdbc4f5398cc1e1a216fa"
+  },
+  "views/16-riseL-0373.webp": {
+   "lens": "riseL",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "1cbbea3fa60c32ba81f4ff3a6f7211cd1557c1bb657ad2e672e45aac8b9848dc",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseL@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     -0.9997580051422119,
+     0.0014262537006288767,
+     -0.02194834314286709,
+     -5.53419303894043
+    ],
+    [
+     -0.021994635462760925,
+     -0.06483161449432373,
+     0.9976537227630615,
+     34.91788101196289
+    ],
+    [
+     -3.927269531800448e-08,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "3981e26dc53aa08b74a2574cb0bcde6287060ea7e61a86a5e43d41f62b72602a"
+  },
+  "views/16-riseL-0397.webp": {
+   "lens": "riseL",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "37fd95fb63c79e0931d7f60432a1badc32572d8d5f9ef03d3c9bd69efba4ed0a",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseL@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     -0.9997580051422119,
+     0.0014262537006288767,
+     -0.02194834314286709,
+     -5.53419303894043
+    ],
+    [
+     -0.021994635462760925,
+     -0.06483161449432373,
+     0.9976537227630615,
+     34.91788101196289
+    ],
+    [
+     -3.927269531800448e-08,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2087e3cca4cfe3cb1a16723ef378463360e79140df0cdbc4f5398cc1e1a216fa"
+  },
+  "views/16-riseL-0421.webp": {
+   "lens": "riseL",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "18a9396570ffc4157d3244556b21068c9ed16de8d9a5ebb511dccd338a06ac2f",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseL@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     -0.9997580051422119,
+     0.0014262537006288767,
+     -0.02194834314286709,
+     -5.53419303894043
+    ],
+    [
+     -0.021994635462760925,
+     -0.06483161449432373,
+     0.9976537227630615,
+     34.91788101196289
+    ],
+    [
+     -3.927269531800448e-08,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "f57bfc02eb9bd7feed94879b1b923f9fc04e0d39b2e954ca97ab40b82a612c16"
+  },
+  "views/16-riseL-0445.webp": {
+   "lens": "riseL",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "4bb2a723027ddc8595326ae295951987fb37ca56fa8a14436a5cece91b008b79",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseL@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     -0.9997580051422119,
+     0.0014262537006288767,
+     -0.02194834314286709,
+     -5.53419303894043
+    ],
+    [
+     -0.021994635462760925,
+     -0.06483161449432373,
+     0.9976537227630615,
+     34.91788101196289
+    ],
+    [
+     -3.927269531800448e-08,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2087e3cca4cfe3cb1a16723ef378463360e79140df0cdbc4f5398cc1e1a216fa"
+  },
+  "views/16-riseR-0349.webp": {
+   "lens": "riseR",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "c43627b1b70537f68b2261f157694c30a625bd0aceac32d14305b84ce1b879be",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseR@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     0.9997580051422119,
+     0.0014262994518503547,
+     -0.02194838970899582,
+     -5.53419303894043
+    ],
+    [
+     -0.021994685754179955,
+     0.06483161449432373,
+     -0.9976537227630615,
+     -34.91788101196289
+    ],
+    [
+     -3.3498865903425212e-09,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "0c80ab92f34b6d41142c05b8d222f330f8c00bb6e47924f92fe08e0b67c5241c"
+  },
+  "views/16-riseR-0373.webp": {
+   "lens": "riseR",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "f9e2080d32b47efb8a5c98b53e0c2e20ded7567ab8995d4a6d6c03beb9db28b5",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseR@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     0.9997580051422119,
+     0.0014262994518503547,
+     -0.02194838970899582,
+     -5.53419303894043
+    ],
+    [
+     -0.021994685754179955,
+     0.06483161449432373,
+     -0.9976537227630615,
+     -34.91788101196289
+    ],
+    [
+     -3.3498865903425212e-09,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "7c7c553426df8494a9c847786da530bac1a4c47e51968989310309b152fe261d"
+  },
+  "views/16-riseR-0397.webp": {
+   "lens": "riseR",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "7323bfaa7e66fd3713af1d3a03c649429f5b0477cf083740e124ee255ce41d34",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseR@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     0.9997580051422119,
+     0.0014262994518503547,
+     -0.02194838970899582,
+     -5.53419303894043
+    ],
+    [
+     -0.021994685754179955,
+     0.06483161449432373,
+     -0.9976537227630615,
+     -34.91788101196289
+    ],
+    [
+     -3.3498865903425212e-09,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "009c90a7b848dfd6caa9755a0967f6804ba8b6838f4376158073c18415bdc969"
+  },
+  "views/16-riseR-0421.webp": {
+   "lens": "riseR",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "0cf653c631518f9f8e6e7e227ba2a4c8e014f40faf593e9f0d63e1ddb36af5cc",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseR@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     0.9997580051422119,
+     0.0014262994518503547,
+     -0.02194838970899582,
+     -5.53419303894043
+    ],
+    [
+     -0.021994685754179955,
+     0.06483161449432373,
+     -0.9976537227630615,
+     -34.91788101196289
+    ],
+    [
+     -3.3498865903425212e-09,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "c71429206171e35b4c1379d7180239e47c36c5ac13d65e4c23ec564f728c0fe8"
+  },
+  "views/16-riseR-0445.webp": {
+   "lens": "riseR",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "f2c5c159b0ec4844ea7ed1ad7fe2189d0e4fa7bbd755c0b71503451095466353",
+   "samples": 7,
+   "size": [
+    1280,
+    746
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "riseR@397-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 4.296000003814697,
+   "transform": [
+    [
+     0.9997580051422119,
+     0.0014262994518503547,
+     -0.02194838970899582,
+     -5.53419303894043
+    ],
+    [
+     -0.021994685754179955,
+     0.06483161449432373,
+     -0.9976537227630615,
+     -34.91788101196289
+    ],
+    [
+     -3.3498865903425212e-09,
+     0.9978951215744019,
+     0.06484729796648026,
+     5.746662139892578
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "009c90a7b848dfd6caa9755a0967f6804ba8b6838f4376158073c18415bdc969"
+  },
+  "views/16-broadL-0001.webp": {
+   "lens": "broadL",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.971721887588501,
+     -0.016024503856897354,
+     0.23558402061462402,
+     3.434441566467285
+    ],
+    [
+     0.23612838983535767,
+     -0.0659446269273758,
+     0.9694816470146179,
+     34.49585723876953
+    ],
+    [
+     3.7890099946480404e-08,
+     0.9976946115493774,
+     0.06786367297172546,
+     4.793230056762695
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 3.691999912261963,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "bc49fde9d788f93ccdd384c2d3bed0ca9a06874e390bf4e6aa90b74cc9a16f90",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "86246f4b9dedbd1f5aa85519bc114ea86f2e664792bda2a458827eaf2925bdbf"
+  },
+  "views/16-broadL-0601.webp": {
+   "lens": "broadL",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.971721887588501,
+     -0.016024503856897354,
+     0.23558402061462402,
+     3.434441566467285
+    ],
+    [
+     0.23612838983535767,
+     -0.0659446269273758,
+     0.9694816470146179,
+     34.49585723876953
+    ],
+    [
+     3.7890099946480404e-08,
+     0.9976946115493774,
+     0.06786367297172546,
+     4.793230056762695
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 3.691999912261963,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "b22b46cb15d2ec37229aa337c579c89b66b359f53ee9203491dd7a60c72ba226",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "cc9793543a0b8c405ad1ae45f4d8dc03421154090551cf44467f85f8e7ac8f23"
+  },
+  "views/16-broadR-0001.webp": {
+   "lens": "broadR",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9717218279838562,
+     -0.016024507582187653,
+     0.2355840653181076,
+     3.434441566467285
+    ],
+    [
+     0.23612843453884125,
+     0.06594450026750565,
+     -0.9694816470146179,
+     -34.49585723876953
+    ],
+    [
+     -7.04418212649216e-09,
+     0.9976946115493774,
+     0.06786355376243591,
+     4.793230056762695
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 3.691999912261963,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "fe4b47797e2b03855fd8ab305c06f7542a1b48d0dcc1f5f7e2f79d8b482cca08",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "4b13d883014e8ab622d9eb5ff0546800ffa45b9bc7f147b8e66cf707f924a5f7"
+  },
+  "views/16-broadR-0601.webp": {
+   "lens": "broadR",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9717218279838562,
+     -0.016024507582187653,
+     0.2355840653181076,
+     3.434441566467285
+    ],
+    [
+     0.23612843453884125,
+     0.06594450026750565,
+     -0.9694816470146179,
+     -34.49585723876953
+    ],
+    [
+     -7.04418212649216e-09,
+     0.9976946115493774,
+     0.06786355376243591,
+     4.793230056762695
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 3.691999912261963,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "5c9e17e75d5240362687e43de61262a9d7449ea3979028e4888121bd1406dff8",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "6539b78e426def8a3670cab58cf02f6c13702b0447500becfcae1e81e4e5ec3e"
+  },
+  "views/16-lateL-0001.webp": {
+   "lens": "lateL",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.6085982322692871,
+     0.20611068606376648,
+     -0.7662418484687805,
+     -31.528465270996094
+    ],
+    [
+     -0.7934785485267639,
+     -0.15808704495429993,
+     0.5877076387405396,
+     21.18976593017578
+    ],
+    [
+     -8.828767761315248e-08,
+     0.9656742811203003,
+     0.2597559094429016,
+     11.53145980834961
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 2.1600000858306885,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "052c3818a07d8a42a54306cdcd58b54f1ea0e2683be9ed34916bebaa59ef3531",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "4d84b069a79ba034fc2d1dcb388c48b9169bb17392998d6376a0d6abcd42bcab"
+  },
+  "views/16-lateR-0001.webp": {
+   "lens": "lateR",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.6085981130599976,
+     0.20611080527305603,
+     -0.7662419080734253,
+     -31.528465270996094
+    ],
+    [
+     -0.7934786677360535,
+     0.1580868810415268,
+     -0.5877075791358948,
+     -21.18976593017578
+    ],
+    [
+     -8.083969760264154e-08,
+     0.9656742811203003,
+     0.2597559094429016,
+     11.53145980834961
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 2.1600000858306885,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "75ba88fdd3109555f629e8bf26b0bb67ed44e1bd02a80381bb7d2707fcd50597",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "b696648f327f97650fd7434815a1d0c376d9a59d8b70ff79dfb1a618ae1f4849"
+  },
+  "views/16-plateL-0001.webp": {
+   "lens": "plateL",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.9976279735565186,
+     -0.02855568751692772,
+     0.06263386458158493,
+     -2.477813243865967
+    ],
+    [
+     0.06883624196052551,
+     -0.41385212540626526,
+     0.9077378511428833,
+     32.3568229675293
+    ],
+    [
+     8.102791326791703e-08,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "5b908ec9cf6759da5649d832b3c3b3f9dad0048be9d522b8645ec2027f36cc90",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "7a1e50b3850124cd4ab517d13a34617fa295725787b9d5722a82f890ecceb559"
+  },
+  "views/16-plateL-0589.webp": {
+   "lens": "plateL",
+   "frame": 589,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.9976279735565186,
+     -0.02855568751692772,
+     0.06263386458158493,
+     -2.477813243865967
+    ],
+    [
+     0.06883624196052551,
+     -0.41385212540626526,
+     0.9077378511428833,
+     32.3568229675293
+    ],
+    [
+     8.102791326791703e-08,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "88c1b9bfe86bc88d73e8139301f906ea2d5a00909b6215c2dc3d6b26b1f83099",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "4991f5ebc2fe80af55ac3b5992815e0647a3365ba94979fbc5fd6232d0550b91"
+  },
+  "views/16-plateL-0601.webp": {
+   "lens": "plateL",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.9976279735565186,
+     -0.02855568751692772,
+     0.06263386458158493,
+     -2.477813243865967
+    ],
+    [
+     0.06883624196052551,
+     -0.41385212540626526,
+     0.9077378511428833,
+     32.3568229675293
+    ],
+    [
+     8.102791326791703e-08,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "b1b23fcaa722caeba9db840ae7fa8eda2490f55a84d0cfbacdaaa873d9c05bb3",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "f3191f41901a41fdc9e1e6385ffe80b7b7fbcfcb0f20ad96b09eab932372a59a"
+  },
+  "views/16-plateLRake-0001.webp": {
+   "lens": "plateL",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "rake",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.9976279735565186,
+     -0.02855568751692772,
+     0.06263386458158493,
+     -2.477813243865967
+    ],
+    [
+     0.06883624196052551,
+     -0.41385212540626526,
+     0.9077378511428833,
+     32.3568229675293
+    ],
+    [
+     8.102791326791703e-08,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "d5d88ac630ce19e024260c2872b88e3e41b885ae8db68260335c45c07b8ff352",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "0fb15c0045fc76cacda885648aad5b4e77e5ad2836a91143bb5499a99b9f1a55"
+  },
+  "views/16-plateLRake-0601.webp": {
+   "lens": "plateL",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "rake",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     -0.9976279735565186,
+     -0.02855568751692772,
+     0.06263386458158493,
+     -2.477813243865967
+    ],
+    [
+     0.06883624196052551,
+     -0.41385212540626526,
+     0.9077378511428833,
+     32.3568229675293
+    ],
+    [
+     8.102791326791703e-08,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "47a47af4cd970558d442490ba62e4fce25d58b67e8902fca26c35e7d379485ad",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "24b0c605939546230fde3421c0647965123506795c5c9bd59b72650eddb0c27d"
+  },
+  "views/16-plateR-0001.webp": {
+   "lens": "plateR",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9976279735565186,
+     -0.028555801138281822,
+     0.06263390183448792,
+     -2.477813243865967
+    ],
+    [
+     0.06883632391691208,
+     0.41385212540626526,
+     -0.9077378511428833,
+     -32.3568229675293
+    ],
+    [
+     6.940865215909753e-09,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "a294dd15c320ab6bc99ccc669ac661ba2cc08047bd25dc5edecbdd04d0c44f40",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "cf74fe5c187c3f1b564560d74bb1080d1930a56d7645714589489aa423f49d4e"
+  },
+  "views/16-plateR-0589.webp": {
+   "lens": "plateR",
+   "frame": 589,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9976279735565186,
+     -0.028555801138281822,
+     0.06263390183448792,
+     -2.477813243865967
+    ],
+    [
+     0.06883632391691208,
+     0.41385212540626526,
+     -0.9077378511428833,
+     -32.3568229675293
+    ],
+    [
+     6.940865215909753e-09,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "cbe0ab6fd7ae131c8ce56c34b6b21b3e3f2674725445bbee22b3132f814d5116",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "20d76656745c723f924c17ed65affabe9a549bfd81f8001820acdf44257df503"
+  },
+  "views/16-plateR-0601.webp": {
+   "lens": "plateR",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "day",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9976279735565186,
+     -0.028555801138281822,
+     0.06263390183448792,
+     -2.477813243865967
+    ],
+    [
+     0.06883632391691208,
+     0.41385212540626526,
+     -0.9077378511428833,
+     -32.3568229675293
+    ],
+    [
+     6.940865215909753e-09,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "a6964b278e305dafecddaa491f046ea2e3e6670e8e03519c9fc021fef6e42abd",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "513a259d26c3e0bb8c8b0ac8db880ca98dab7cfcbf30029ffb268b632f357268"
+  },
+  "views/16-plateRRake-0001.webp": {
+   "lens": "plateR",
+   "frame": 1,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "rake",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9976279735565186,
+     -0.028555801138281822,
+     0.06263390183448792,
+     -2.477813243865967
+    ],
+    [
+     0.06883632391691208,
+     0.41385212540626526,
+     -0.9077378511428833,
+     -32.3568229675293
+    ],
+    [
+     6.940865215909753e-09,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "f52a07d095ddb4c2bf640806ecc7df3bb92deb50328609e686dd6071236b3902",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "0c17d9ac88f789d091c7958883c28d5bd2816e5f872d5f791f56caaf3e4aa927"
+  },
+  "views/16-plateRRake-0601.webp": {
+   "lens": "plateR",
+   "frame": 601,
+   "world": "Studio • cool horizon",
+   "size": [
+    1216,
+    684
+   ],
+   "light": "rake",
+   "tanks": false,
+   "samples": 7,
+   "transform": [
+    [
+     0.9976279735565186,
+     -0.028555801138281822,
+     0.06263390183448792,
+     -2.477813243865967
+    ],
+    [
+     0.06883632391691208,
+     0.41385212540626526,
+     -0.9077378511428833,
+     -32.3568229675293
+    ],
+    [
+     6.940865215909753e-09,
+     0.9098961353302002,
+     0.4148361384868622,
+     16.959266662597656
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "projection": "ORTHO",
+   "span": 1.7699999809265137,
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "a7fe63451fcb72b424ffda6cd49d6a31b7f84d0c12ce1a3d58cac08ec83e68b0",
+   "capture": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "persistence": false,
+   "wrapper": "2cdc3163892425e889a9efa18de051b8ecb5646ab71ef3f1ac304dc828c5ab28",
+   "webp": "2ac71edfdf36967303bb59696199755400d252aafad93f6c4f8a8cfe32ef573b"
+  },
+  "views/16-aftR-0349.webp": {
+   "lens": "aftR",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "37a0f2b1b9e2bd41d0f2939c4ee71a1660fce36c2cef7dc6dd88734d2ad3e409",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.373000144958496,
+   "transform": [
+    [
+     0.5589032173156738,
+     0.2139214277267456,
+     -0.8011646270751953,
+     -32.43076705932617
+    ],
+    [
+     -0.8292328715324402,
+     0.14418305456638336,
+     -0.5399852395057678,
+     -19.490478515625
+    ],
+    [
+     -5.7956974330863886e-08,
+     0.9661515951156616,
+     0.2579750418663025,
+     11.808127403259277
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "72ddad839a6181d5382cbaf41ff85748b7c33a46a09dfe29a276e2ccfe1ba194"
+  },
+  "views/16-aftR-0373.webp": {
+   "lens": "aftR",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "42a9f6683fdc607807281586347144b578fa9dd2c6142b2d2f7d45c3f89f3136",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.373000144958496,
+   "transform": [
+    [
+     0.5589032173156738,
+     0.2139214277267456,
+     -0.8011646270751953,
+     -32.43076705932617
+    ],
+    [
+     -0.8292328715324402,
+     0.14418305456638336,
+     -0.5399852395057678,
+     -19.490478515625
+    ],
+    [
+     -5.7956974330863886e-08,
+     0.9661515951156616,
+     0.2579750418663025,
+     11.808127403259277
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "70f274556a103fa59485c91f83fb7e31147aa0bcae05b5142e8ef7dc4718925b"
+  },
+  "views/16-aftR-0397.webp": {
+   "lens": "aftR",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "1caa113b9e44ef1ae0e31665f14d51fcc0c13c5833f2959a204b232ba7ad5325",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.373000144958496,
+   "transform": [
+    [
+     0.5589032173156738,
+     0.2139214277267456,
+     -0.8011646270751953,
+     -32.43076705932617
+    ],
+    [
+     -0.8292328715324402,
+     0.14418305456638336,
+     -0.5399852395057678,
+     -19.490478515625
+    ],
+    [
+     -5.7956974330863886e-08,
+     0.9661515951156616,
+     0.2579750418663025,
+     11.808127403259277
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "75b840178c85b4e8e597a4747cce4f4722e686d663f53d5d94a7b75c9549e235"
+  },
+  "views/16-aftR-0421.webp": {
+   "lens": "aftR",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "7ec381987fe6200a1896196a832476d2d6add4bb6bbda7e15ab4a95c6df67c27",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.373000144958496,
+   "transform": [
+    [
+     0.5589032173156738,
+     0.2139214277267456,
+     -0.8011646270751953,
+     -32.43076705932617
+    ],
+    [
+     -0.8292328715324402,
+     0.14418305456638336,
+     -0.5399852395057678,
+     -19.490478515625
+    ],
+    [
+     -5.7956974330863886e-08,
+     0.9661515951156616,
+     0.2579750418663025,
+     11.808127403259277
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "10397ecd18e97dc4d81d7a06f19b220951d079308cbf3f0c1c4a9c3306833e98"
+  },
+  "views/16-aftR-0445.webp": {
+   "lens": "aftR",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "1c90eac5b534ddb7a71c5ee26dbda5116b929be36cc4d615f4e952c67e0cb0b2",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.373000144958496,
+   "transform": [
+    [
+     0.5589032173156738,
+     0.2139214277267456,
+     -0.8011646270751953,
+     -32.43076705932617
+    ],
+    [
+     -0.8292328715324402,
+     0.14418305456638336,
+     -0.5399852395057678,
+     -19.490478515625
+    ],
+    [
+     -5.7956974330863886e-08,
+     0.9661515951156616,
+     0.2579750418663025,
+     11.808127403259277
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "eaf41a45e57a7938e971527f8eec26edbb0a2e00550c0bf45738f6a90ef6c822"
+  },
+  "views/16-belowL-0373.webp": {
+   "lens": "belowL",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "c367c0ad71264a9b35faf03390ba5b3880fddafc7fe5d7baf4a2909c2db442d1",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.9100000858306885,
+   "transform": [
+    [
+     -0.19611606001853943,
+     -0.9013786911964417,
+     -0.38607630133628845,
+     -18.407672882080078
+    ],
+    [
+     -0.9805806875228882,
+     0.18027561902999878,
+     0.07721536606550217,
+     5.205534934997559
+    ],
+    [
+     -1.407352954174712e-07,
+     0.39372214674949646,
+     -0.9192295074462891,
+     -30.270034790039062
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "8e2e42e3e25dbff9b6a142e360f0a43daf723a87e6757f373d5da9562f9612c8"
+  },
+  "views/16-belowL-0397.webp": {
+   "lens": "belowL",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "0f26dd7199d1e9d5b748f2ce637500074ad73a125eaf3352d6dfdbaca9cf30bb",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.9100000858306885,
+   "transform": [
+    [
+     -0.19611606001853943,
+     -0.9013786911964417,
+     -0.38607630133628845,
+     -18.407672882080078
+    ],
+    [
+     -0.9805806875228882,
+     0.18027561902999878,
+     0.07721536606550217,
+     5.205534934997559
+    ],
+    [
+     -1.407352954174712e-07,
+     0.39372214674949646,
+     -0.9192295074462891,
+     -30.270034790039062
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "22e40eb474efe23b13b2bed5525558167a03b5863606d42d8ddeba636e921da8"
+  },
+  "views/16-belowL-0421.webp": {
+   "lens": "belowL",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "1b868a7064a267d424511763fc38689aa14ffa04b5d258d82bf9b353fdf6a094",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.9100000858306885,
+   "transform": [
+    [
+     -0.19611606001853943,
+     -0.9013786911964417,
+     -0.38607630133628845,
+     -18.407672882080078
+    ],
+    [
+     -0.9805806875228882,
+     0.18027561902999878,
+     0.07721536606550217,
+     5.205534934997559
+    ],
+    [
+     -1.407352954174712e-07,
+     0.39372214674949646,
+     -0.9192295074462891,
+     -30.270034790039062
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "8ccb6d2631ab693705fa72822bc9b230f12c0bac7341d137703b93f9a9770f93"
+  },
+  "views/16-belowR-0373.webp": {
+   "lens": "belowR",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "5f6b25f5cda9e8f73b5798d97909c552390fcdc09886a87ce8981cba95eeb572",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.9100000858306885,
+   "transform": [
+    [
+     0.19611598551273346,
+     -0.9013786911964417,
+     -0.3860763609409332,
+     -18.407672882080078
+    ],
+    [
+     -0.9805806875228882,
+     -0.18027564883232117,
+     -0.07721507549285889,
+     -5.205534934997559
+    ],
+    [
+     -1.4022575101080292e-07,
+     0.39372214674949646,
+     -0.9192295074462891,
+     -30.270034790039062
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "1bef280b41b826aadb80db0c6c309c358ce9040126cb8935964240f123f64a8a"
+  },
+  "views/16-belowR-0397.webp": {
+   "lens": "belowR",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "794f0f1ff6964247e469064347e0fc31c371483994d8e83cbc74bc5b642a4c41",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.9100000858306885,
+   "transform": [
+    [
+     0.19611598551273346,
+     -0.9013786911964417,
+     -0.3860763609409332,
+     -18.407672882080078
+    ],
+    [
+     -0.9805806875228882,
+     -0.18027564883232117,
+     -0.07721507549285889,
+     -5.205534934997559
+    ],
+    [
+     -1.4022575101080292e-07,
+     0.39372214674949646,
+     -0.9192295074462891,
+     -30.270034790039062
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "97f52534cfad61e5591a1dcb3ba6c01b6e846f05461b003d98330e353d349062"
+  },
+  "views/16-belowR-0421.webp": {
+   "lens": "belowR",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "1ad4375de1fedd739e769e6f2ba60492922927337ced293cafad7d2277a5ccaf",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 3.9100000858306885,
+   "transform": [
+    [
+     0.19611598551273346,
+     -0.9013786911964417,
+     -0.3860763609409332,
+     -18.407672882080078
+    ],
+    [
+     -0.9805806875228882,
+     -0.18027564883232117,
+     -0.07721507549285889,
+     -5.205534934997559
+    ],
+    [
+     -1.4022575101080292e-07,
+     0.39372214674949646,
+     -0.9192295074462891,
+     -30.270034790039062
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "5b0a70e1d1658d08119d56532d47f4d046913cdf393c38fb66a006192e635fb3"
+  },
+  "views/16-edgeL-0349.webp": {
+   "lens": "edgeL",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "a780cace2b1e56c6df22e463f44bdae33567ed5c9c218fe59e13a901c9c19b4d",
+   "samples": 5,
+   "size": [
+    1120,
+    572
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "edgeL@373-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 3.869999885559082,
+   "transform": [
+    [
+     -0.3127506971359253,
+     0.8720601201057434,
+     -0.37642812728881836,
+     -17.848983764648438
+    ],
+    [
+     -0.9498352408409119,
+     -0.2871418297290802,
+     0.12394578009843826,
+     6.878104209899902
+    ],
+    [
+     -8.950566865451037e-08,
+     0.3963088095188141,
+     0.9181172847747803,
+     34.12210464477539
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "aa8f41d826367b249b5871f646de2f19782643c6ad1cb2037680762effe8834d"
+  },
+  "views/16-edgeL-0373.webp": {
+   "lens": "edgeL",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "74700caef7fc9d60d99f2b4c00e0a0cfaa84b54bdb3044be29fc7fc727d8c6c3",
+   "samples": 5,
+   "size": [
+    1120,
+    572
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "edgeL@373-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 3.869999885559082,
+   "transform": [
+    [
+     -0.3127506971359253,
+     0.8720601201057434,
+     -0.37642812728881836,
+     -17.848983764648438
+    ],
+    [
+     -0.9498352408409119,
+     -0.2871418297290802,
+     0.12394578009843826,
+     6.878104209899902
+    ],
+    [
+     -8.950566865451037e-08,
+     0.3963088095188141,
+     0.9181172847747803,
+     34.12210464477539
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "b1a30a33b8a76488766812e8f7a34882747698761397fbf3df4b7211ab65ad5e"
+  },
+  "views/16-edgeL-0397.webp": {
+   "lens": "edgeL",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "a3f8b7070705c6d68d259d5187f3ffa8d85cc4b9e52654e043c9a0bcbfbbc442",
+   "samples": 5,
+   "size": [
+    1120,
+    572
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "edgeL@373-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 3.869999885559082,
+   "transform": [
+    [
+     -0.3127506971359253,
+     0.8720601201057434,
+     -0.37642812728881836,
+     -17.848983764648438
+    ],
+    [
+     -0.9498352408409119,
+     -0.2871418297290802,
+     0.12394578009843826,
+     6.878104209899902
+    ],
+    [
+     -8.950566865451037e-08,
+     0.3963088095188141,
+     0.9181172847747803,
+     34.12210464477539
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "aa8f41d826367b249b5871f646de2f19782643c6ad1cb2037680762effe8834d"
+  },
+  "views/16-edgeL-0421.webp": {
+   "lens": "edgeL",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "ddee13a8a5753acc59b10de54681700a79f9cf156cbe0e443abf8ec812d71a96",
+   "samples": 5,
+   "size": [
+    1120,
+    572
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "edgeL@373-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 3.869999885559082,
+   "transform": [
+    [
+     -0.3127506971359253,
+     0.8720601201057434,
+     -0.37642812728881836,
+     -17.848983764648438
+    ],
+    [
+     -0.9498352408409119,
+     -0.2871418297290802,
+     0.12394578009843826,
+     6.878104209899902
+    ],
+    [
+     -8.950566865451037e-08,
+     0.3963088095188141,
+     0.9181172847747803,
+     34.12210464477539
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "bc666ac0fec863e437c9ccc3e446a8b848216b5705359eeee7484808cb5ed0f4"
+  },
+  "views/16-edgeL-0445.webp": {
+   "lens": "edgeL",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "6789a4554f628a75a49940aafa17f321c0ef9422c3725486e2c2358d5b80f0ad",
+   "samples": 5,
+   "size": [
+    1120,
+    572
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "edgeL@373-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 3.869999885559082,
+   "transform": [
+    [
+     -0.3127506971359253,
+     0.8720601201057434,
+     -0.37642812728881836,
+     -17.848983764648438
+    ],
+    [
+     -0.9498352408409119,
+     -0.2871418297290802,
+     0.12394578009843826,
+     6.878104209899902
+    ],
+    [
+     -8.950566865451037e-08,
+     0.3963088095188141,
+     0.9181172847747803,
+     34.12210464477539
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "aa8f41d826367b249b5871f646de2f19782643c6ad1cb2037680762effe8834d"
+  },
+  "views/16-edgeR-0349.webp": {
+   "lens": "edgeR",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "d21d2932afce480cd28bed2540a1d230f2db8ac9bb77c76f7fc7e3801f4ff634",
+   "samples": 5,
+   "size": [
+    1120,
+    572
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "edgeR@373-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 3.869999885559082,
+   "transform": [
+    [
+     0.3127504885196686,
+     0.872060239315033,
+     -0.3764280378818512,
+     -17.848983764648438
+    ],
+    [
+     -0.9498353004455566,
+     0.2871416211128235,
+     -0.12394580245018005,
+     -6.878104209899902
+    ],
+    [
+     -4.6476980486431785e-08,
+     0.3963087797164917,
+     0.9181172847747803,
+     34.12210464477539
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2b2b157aaaeddfdbda9acc078e67f1aad2ece086beb6e54917400b904bdcb75d"
+  },
+  "views/16-edgeR-0373.webp": {
+   "lens": "edgeR",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "91a51d9faf7e46b69764a415b24021a68dd922fbba88de3a038b504fae3c685c",
+   "samples": 5,
+   "size": [
+    1120,
+    572
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "edgeR@373-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 3.869999885559082,
+   "transform": [
+    [
+     0.3127504885196686,
+     0.872060239315033,
+     -0.3764280378818512,
+     -17.848983764648438
+    ],
+    [
+     -0.9498353004455566,
+     0.2871416211128235,
+     -0.12394580245018005,
+     -6.878104209899902
+    ],
+    [
+     -4.6476980486431785e-08,
+     0.3963087797164917,
+     0.9181172847747803,
+     34.12210464477539
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "f50467a6a917b267cedb36b777f0817309dec6cc29497c315e2585db1845c3b1"
+  },
+  "views/16-edgeR-0397.webp": {
+   "lens": "edgeR",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "e6d5b94537bbea0be6c5ef7c204d0a95e23158d740bd941ad6ec237f028d7aad",
+   "samples": 5,
+   "size": [
+    1120,
+    572
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "edgeR@373-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 3.869999885559082,
+   "transform": [
+    [
+     0.3127504885196686,
+     0.872060239315033,
+     -0.3764280378818512,
+     -17.848983764648438
+    ],
+    [
+     -0.9498353004455566,
+     0.2871416211128235,
+     -0.12394580245018005,
+     -6.878104209899902
+    ],
+    [
+     -4.6476980486431785e-08,
+     0.3963087797164917,
+     0.9181172847747803,
+     34.12210464477539
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "d6c8ad4328d2d5f6c5f12e957616382299eb80368164f6ce79b19c623082b618"
+  },
+  "views/16-edgeR-0421.webp": {
+   "lens": "edgeR",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "f41f55f13bef41b8ab3f514cf7e3efe1aaf72ee5b7f4cc1df5f2f83e59429e5e",
+   "samples": 5,
+   "size": [
+    1120,
+    572
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "edgeR@373-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 3.869999885559082,
+   "transform": [
+    [
+     0.3127504885196686,
+     0.872060239315033,
+     -0.3764280378818512,
+     -17.848983764648438
+    ],
+    [
+     -0.9498353004455566,
+     0.2871416211128235,
+     -0.12394580245018005,
+     -6.878104209899902
+    ],
+    [
+     -4.6476980486431785e-08,
+     0.3963087797164917,
+     0.9181172847747803,
+     34.12210464477539
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "e119edb362d0b5395a46351aecca41839217fc06e15102eb448022bfe4d14fb7"
+  },
+  "views/16-edgeR-0445.webp": {
+   "lens": "edgeR",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "6c2d246e7c9ec442fc0f8117a1df7e4c0e21f46b21925f773819931535b14318",
+   "samples": 5,
+   "size": [
+    1120,
+    572
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": "edgeR@373-day.png",
+   "record": "d7e6fe33b969114e0f5f8b6b937db6ad15ba29689ec7a9d760b7445df3bf5c2c",
+   "span": 3.869999885559082,
+   "transform": [
+    [
+     0.3127504885196686,
+     0.872060239315033,
+     -0.3764280378818512,
+     -17.848983764648438
+    ],
+    [
+     -0.9498353004455566,
+     0.2871416211128235,
+     -0.12394580245018005,
+     -6.878104209899902
+    ],
+    [
+     -4.6476980486431785e-08,
+     0.3963087797164917,
+     0.9181172847747803,
+     34.12210464477539
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2f5326d60a71ee3f689dbc0e1a3448294541c26764abb74e0dc8354ff7f08572"
+  },
+  "views/16-lowL-0349.webp": {
+   "lens": "lowL",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "fccfc8076715250d934e88f9fc5382b7e9e5aed343633dba4ff2e1f29019bdfb",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     -0.5589032173156738,
+     -0.17090748250484467,
+     -0.811429500579834,
+     -32.557037353515625
+    ],
+    [
+     -0.8292328715324402,
+     0.11519184708595276,
+     0.546903669834137,
+     19.731626510620117
+    ],
+    [
+     1.247691585604116e-07,
+     0.9785302877426147,
+     -0.20610320568084717,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "ecbe4b7723ab1c04bccddf1bda64581a9dc86a8c89f52f03ebeae588214eb882"
+  },
+  "views/16-lowL-0373.webp": {
+   "lens": "lowL",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "a887b99af3ef1a36a753128d087d46948bd24d96f0dbd150e5276bdcf3d14d8b",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     -0.5589032173156738,
+     -0.17090748250484467,
+     -0.811429500579834,
+     -32.557037353515625
+    ],
+    [
+     -0.8292328715324402,
+     0.11519184708595276,
+     0.546903669834137,
+     19.731626510620117
+    ],
+    [
+     1.247691585604116e-07,
+     0.9785302877426147,
+     -0.20610320568084717,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "e0ad74313d0cb778662ffff3c38717bc9760f0205a1a4a7f8b812bb1a6bf58a7"
+  },
+  "views/16-lowL-0397.webp": {
+   "lens": "lowL",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "2d62491437fd58a076b07e393c6906e4589e8f4daf37185775fad5b45da661f0",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     -0.5589032173156738,
+     -0.17090748250484467,
+     -0.811429500579834,
+     -32.557037353515625
+    ],
+    [
+     -0.8292328715324402,
+     0.11519184708595276,
+     0.546903669834137,
+     19.731626510620117
+    ],
+    [
+     1.247691585604116e-07,
+     0.9785302877426147,
+     -0.20610320568084717,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "e54a68c938e97706738058d70887a4122c34f5ea58738f0b8f82439e5d7e5999"
+  },
+  "views/16-lowL-0421.webp": {
+   "lens": "lowL",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "d58a349275d761bca5cb94b23ce67d48d7e731f3e870220a7c3cc203cd67d0e2",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     -0.5589032173156738,
+     -0.17090748250484467,
+     -0.811429500579834,
+     -32.557037353515625
+    ],
+    [
+     -0.8292328715324402,
+     0.11519184708595276,
+     0.546903669834137,
+     19.731626510620117
+    ],
+    [
+     1.247691585604116e-07,
+     0.9785302877426147,
+     -0.20610320568084717,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "fae4515f4729a0214a2a0e1df019edfd1acfc9a6719261c9e51ad56a0aaff32f"
+  },
+  "views/16-lowL-0445.webp": {
+   "lens": "lowL",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "611b3740c4ad2986ea1276045af74131cc15595839e833b9b679c22bf91002d5",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     -0.5589032173156738,
+     -0.17090748250484467,
+     -0.811429500579834,
+     -32.557037353515625
+    ],
+    [
+     -0.8292328715324402,
+     0.11519184708595276,
+     0.546903669834137,
+     19.731626510620117
+    ],
+    [
+     1.247691585604116e-07,
+     0.9785302877426147,
+     -0.20610320568084717,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "3eb6ac0d2f4c5e5239c8184f85c370b58f9ca4f58ac48ecefbf7af0e5fb343db"
+  },
+  "views/16-lowR-0349.webp": {
+   "lens": "lowR",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "bd5e81f4fd96d310457243fda25e3b2373618c19dc1f1bcd7a5b0ed1c4d15186",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     0.55890291929245,
+     -0.17090767621994019,
+     -0.8114296793937683,
+     -32.557037353515625
+    ],
+    [
+     -0.8292331099510193,
+     -0.11519177258014679,
+     -0.5469033718109131,
+     -19.731626510620117
+    ],
+    [
+     -3.3016437583910374e-08,
+     0.97853022813797,
+     -0.20610332489013672,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "f6855bd9e066eb1c36834ade8bb3f530904c69805f703389f1c9eb1949d02f4f"
+  },
+  "views/16-lowR-0373.webp": {
+   "lens": "lowR",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "ed80d4a666fa236b8a406fbd660fec1c9fe6c5cc18b48d920336c1ede282626c",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     0.55890291929245,
+     -0.17090767621994019,
+     -0.8114296793937683,
+     -32.557037353515625
+    ],
+    [
+     -0.8292331099510193,
+     -0.11519177258014679,
+     -0.5469033718109131,
+     -19.731626510620117
+    ],
+    [
+     -3.3016437583910374e-08,
+     0.97853022813797,
+     -0.20610332489013672,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "dfaccd99ca80fe04298ee96db863ff01515fac736e3ffb7af7f951a78d40e002"
+  },
+  "views/16-lowR-0397.webp": {
+   "lens": "lowR",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "ab77b97a9d776cf116617372d6baf3de923ec560d93a440d491bb53b18f7605a",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     0.55890291929245,
+     -0.17090767621994019,
+     -0.8114296793937683,
+     -32.557037353515625
+    ],
+    [
+     -0.8292331099510193,
+     -0.11519177258014679,
+     -0.5469033718109131,
+     -19.731626510620117
+    ],
+    [
+     -3.3016437583910374e-08,
+     0.97853022813797,
+     -0.20610332489013672,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "be06044844f9ad06578f9bec37ab38b6750ba7ed5a6ced0db9dc51d6a3c76737"
+  },
+  "views/16-lowR-0421.webp": {
+   "lens": "lowR",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "56edc737bf1763fe019dd3f54f5c6c84c49a3dafc7603e447854eeabf19e2141",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     0.55890291929245,
+     -0.17090767621994019,
+     -0.8114296793937683,
+     -32.557037353515625
+    ],
+    [
+     -0.8292331099510193,
+     -0.11519177258014679,
+     -0.5469033718109131,
+     -19.731626510620117
+    ],
+    [
+     -3.3016437583910374e-08,
+     0.97853022813797,
+     -0.20610332489013672,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "d09bb4fbe881c93982d83d8323f58a877ec8354909fa0691e560e4e2ac02a7b0"
+  },
+  "views/16-lowR-0445.webp": {
+   "lens": "lowR",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "a8f069f75517239edead1d564c7ee46775bcbf39b2f17433486aee0a6260085e",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     0.55890291929245,
+     -0.17090767621994019,
+     -0.8114296793937683,
+     -32.557037353515625
+    ],
+    [
+     -0.8292331099510193,
+     -0.11519177258014679,
+     -0.5469033718109131,
+     -19.731626510620117
+    ],
+    [
+     -3.3016437583910374e-08,
+     0.97853022813797,
+     -0.20610332489013672,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "afb7cb339b0f8a20786cb6209b5d5b5416770bb5eeed0f670189113186e207ea"
+  },
+  "views/16-rootL-0373.webp": {
+   "lens": "rootL",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "86d64e3630fd6421fe8e31641a3bf4c59d636ade33fc91c5dba60c1fd6cac63f",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 2.640000104904175,
+   "transform": [
+    [
+     -0.6730408668518066,
+     0.03333394229412079,
+     -0.7388536930084229,
+     -30.764881134033203
+    ],
+    [
+     -0.7396052479743958,
+     -0.030334020033478737,
+     0.6723569631576538,
+     24.592493057250977
+    ],
+    [
+     -9.523063937422194e-08,
+     0.9989838600158691,
+     0.045069996267557144,
+     3.8264527320861816
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "0e9375749ff9e7b0914b13f5e0ccdad6972958b7bb2a460d5790ce09825bb09e"
+  },
+  "views/16-rootL-0397.webp": {
+   "lens": "rootL",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "89a04ddb933c3572aaecf2c13a5f2b49b5c681661811733733732957aa525e5f",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 2.640000104904175,
+   "transform": [
+    [
+     -0.6730408668518066,
+     0.03333394229412079,
+     -0.7388536930084229,
+     -30.764881134033203
+    ],
+    [
+     -0.7396052479743958,
+     -0.030334020033478737,
+     0.6723569631576538,
+     24.592493057250977
+    ],
+    [
+     -9.523063937422194e-08,
+     0.9989838600158691,
+     0.045069996267557144,
+     3.8264527320861816
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "6b102fac22b1bfc9a81c953912a73373c42b79a1dcef7ca64a9140c02f67377d"
+  },
+  "views/16-rootL-0421.webp": {
+   "lens": "rootL",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "1f654d31082cd9f24963ddfdd2e950818d141eb902cdaa87b9d84b125addd0f5",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 2.640000104904175,
+   "transform": [
+    [
+     -0.6730408668518066,
+     0.03333394229412079,
+     -0.7388536930084229,
+     -30.764881134033203
+    ],
+    [
+     -0.7396052479743958,
+     -0.030334020033478737,
+     0.6723569631576538,
+     24.592493057250977
+    ],
+    [
+     -9.523063937422194e-08,
+     0.9989838600158691,
+     0.045069996267557144,
+     3.8264527320861816
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "dd4334f4c18b6f61db94e9cce7371408afcabaddb5848d54ee3ddf944003895b"
+  },
+  "views/16-rootR-0373.webp": {
+   "lens": "rootR",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "802e156eb018201cf0b50c90e45f6caff26a9e93bf51e4a9fefc2466555a26c1",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 2.640000104904175,
+   "transform": [
+    [
+     0.6730408668518066,
+     0.03333410620689392,
+     -0.7388536930084229,
+     -30.764881134033203
+    ],
+    [
+     -0.7396053075790405,
+     0.03033401444554329,
+     -0.6723569631576538,
+     -24.592493057250977
+    ],
+    [
+     -1.9515482563292608e-08,
+     0.9989838004112244,
+     0.045070115476846695,
+     3.8264527320861816
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "3637dd670e33a8def8f2bf85c70e3245891d5d23288eece6c5ee44af00ac89aa"
+  },
+  "views/16-rootR-0397.webp": {
+   "lens": "rootR",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "116ec91e396b2d81811cc652630560c9f2a0b0a172cf1156fcc775bc35d0e65a",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 2.640000104904175,
+   "transform": [
+    [
+     0.6730408668518066,
+     0.03333410620689392,
+     -0.7388536930084229,
+     -30.764881134033203
+    ],
+    [
+     -0.7396053075790405,
+     0.03033401444554329,
+     -0.6723569631576538,
+     -24.592493057250977
+    ],
+    [
+     -1.9515482563292608e-08,
+     0.9989838004112244,
+     0.045070115476846695,
+     3.8264527320861816
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "eb5db30b53cee23ce37c751004fda3c269af89948aa2b2a54e5e64d15849ea07"
+  },
+  "views/16-rootR-0421.webp": {
+   "lens": "rootR",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "a72207e0c259ef0a184207ea31d1250e38f2cb0bbe065c11836906a7114780b5",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 2.640000104904175,
+   "transform": [
+    [
+     0.6730408668518066,
+     0.03333410620689392,
+     -0.7388536930084229,
+     -30.764881134033203
+    ],
+    [
+     -0.7396053075790405,
+     0.03033401444554329,
+     -0.6723569631576538,
+     -24.592493057250977
+    ],
+    [
+     -1.9515482563292608e-08,
+     0.9989838004112244,
+     0.045070115476846695,
+     3.8264527320861816
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "cee07a5f4e1cf8cd46454e5ffec80dc1623e92426b109371d237c8cace175212"
+  },
+  "views/16-upper-0349.webp": {
+   "lens": "upper",
+   "frame": 349,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "b6f8b522c598febd9fe720918f651c4e12ccd5f297eb29dfd40c4afac7027427",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.460000038146973,
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4606539309024811,
+     -0.8875797986984253,
+     -35.775291442871094
+    ],
+    [
+     -1.0,
+     -2.0135823675104803e-08,
+     3.879734933320833e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.8875797986984253,
+     0.4606539309024811,
+     18.6348876953125
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "575b4aaf51fde50c87a7ee6b9c187499ed56ba60f11690fb97de6f1160a71ab8"
+  },
+  "views/16-upper-0373.webp": {
+   "lens": "upper",
+   "frame": 373,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "0de35a74bc5f6722a09da6e655e3b921b830cb7e57cfebaafe2b1b136e03c19c",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.460000038146973,
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4606539309024811,
+     -0.8875797986984253,
+     -35.775291442871094
+    ],
+    [
+     -1.0,
+     -2.0135823675104803e-08,
+     3.879734933320833e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.8875797986984253,
+     0.4606539309024811,
+     18.6348876953125
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "0ec475191f26f1c22c8706c9263c16a99d528ef5eeb740a8b7b6e8d598d2df15"
+  },
+  "views/16-upper-0397.webp": {
+   "lens": "upper",
+   "frame": 397,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "7e0304821d804ac2a4a88ce435068192ccd5c6e68526ed14053e181fefb8a24c",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.460000038146973,
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4606539309024811,
+     -0.8875797986984253,
+     -35.775291442871094
+    ],
+    [
+     -1.0,
+     -2.0135823675104803e-08,
+     3.879734933320833e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.8875797986984253,
+     0.4606539309024811,
+     18.6348876953125
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2cba8b8dbc4e02546d2459acaa90fdfd4e1e4ba6e0b21213d409d7abf71e1eb6"
+  },
+  "views/16-upper-0421.webp": {
+   "lens": "upper",
+   "frame": 421,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "786b92bd3ab15f6c4903f19cb95e935daad2aa3eac5236c0e48e9b9ffc756958",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.460000038146973,
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4606539309024811,
+     -0.8875797986984253,
+     -35.775291442871094
+    ],
+    [
+     -1.0,
+     -2.0135823675104803e-08,
+     3.879734933320833e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.8875797986984253,
+     0.4606539309024811,
+     18.6348876953125
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "e433589a098005cea3b90d8abf3a3967295aacbe81ce72003c12547d2805d4e9"
+  },
+  "views/16-upper-0445.webp": {
+   "lens": "upper",
+   "frame": 445,
+   "temporary_brakes": false,
+   "angles": {
+    "L": 0.0,
+    "R": 0.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "9ff1c5d608b9bd196ba44a29c9ea3ee6db552c4b413af330878c9a9273c36843",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "763146d7f87cf0c8bf8160b90739bbbd137c2a2c2cc3f639021a0b683d04c357",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.460000038146973,
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4606539309024811,
+     -0.8875797986984253,
+     -35.775291442871094
+    ],
+    [
+     -1.0,
+     -2.0135823675104803e-08,
+     3.879734933320833e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.8875797986984253,
+     0.4606539309024811,
+     18.6348876953125
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2cba8b8dbc4e02546d2459acaa90fdfd4e1e4ba6e0b21213d409d7abf71e1eb6"
+  },
+  "views/16-aftLPlus-0349.webp": {
+   "lens": "aftL",
+   "frame": 349,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "4da08a60d2c74618de9a1225ee243fb70cf26597352fd90132b9bdfad9b15d48",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.373000144958496,
+   "transform": [
+    [
+     -0.5589030385017395,
+     0.21392123401165009,
+     -0.8011648654937744,
+     -32.43076705932617
+    ],
+    [
+     -0.8292330503463745,
+     -0.14418292045593262,
+     0.5399850606918335,
+     19.490478515625
+    ],
+    [
+     -2.045653779703116e-08,
+     0.9661516547203064,
+     0.2579748332500458,
+     11.808127403259277
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "cdd529e9b06a84f687dd7032e2d5625cc8f6ab60fa038bd9acc0cef113dfe86a"
+  },
+  "views/16-aftLPlus-0373.webp": {
+   "lens": "aftL",
+   "frame": 373,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "4fd79ccad16abd316de46aa52df8aacf553aeef19961594a8ee6192b1a110873",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.373000144958496,
+   "transform": [
+    [
+     -0.5589030385017395,
+     0.21392123401165009,
+     -0.8011648654937744,
+     -32.43076705932617
+    ],
+    [
+     -0.8292330503463745,
+     -0.14418292045593262,
+     0.5399850606918335,
+     19.490478515625
+    ],
+    [
+     -2.045653779703116e-08,
+     0.9661516547203064,
+     0.2579748332500458,
+     11.808127403259277
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2ba6bbfffc28f167db2cfe7bf5dc60c23888595a10d176ee3fd3ad98c71a4913"
+  },
+  "views/16-aftLPlus-0397.webp": {
+   "lens": "aftL",
+   "frame": 397,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "133ea75a8aacb0964c4a9afc5df595ed92ce0662399e39be6c8c9d4cb3aad14b",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.373000144958496,
+   "transform": [
+    [
+     -0.5589030385017395,
+     0.21392123401165009,
+     -0.8011648654937744,
+     -32.43076705932617
+    ],
+    [
+     -0.8292330503463745,
+     -0.14418292045593262,
+     0.5399850606918335,
+     19.490478515625
+    ],
+    [
+     -2.045653779703116e-08,
+     0.9661516547203064,
+     0.2579748332500458,
+     11.808127403259277
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "676eeef424fdfd40547527edee6796ba26ae23dd38b7cefd4c87e7dbd2d2fcef"
+  },
+  "views/16-aftLPlus-0421.webp": {
+   "lens": "aftL",
+   "frame": 421,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "741e72cfcb8501575151359d1be494fa37a04f95fc5e27996aecdfb9898f182a",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.373000144958496,
+   "transform": [
+    [
+     -0.5589030385017395,
+     0.21392123401165009,
+     -0.8011648654937744,
+     -32.43076705932617
+    ],
+    [
+     -0.8292330503463745,
+     -0.14418292045593262,
+     0.5399850606918335,
+     19.490478515625
+    ],
+    [
+     -2.045653779703116e-08,
+     0.9661516547203064,
+     0.2579748332500458,
+     11.808127403259277
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "1ec19a89d7f2b4c37f53c45feb09e52c53013c0062d11cbccedf62a93e2c25af"
+  },
+  "views/16-aftLPlus-0445.webp": {
+   "lens": "aftL",
+   "frame": 445,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "e55e4c56224e4b7256985ccf6f9c35a3fbc0f7074042b5c5788939218c9a760b",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.373000144958496,
+   "transform": [
+    [
+     -0.5589030385017395,
+     0.21392123401165009,
+     -0.8011648654937744,
+     -32.43076705932617
+    ],
+    [
+     -0.8292330503463745,
+     -0.14418292045593262,
+     0.5399850606918335,
+     19.490478515625
+    ],
+    [
+     -2.045653779703116e-08,
+     0.9661516547203064,
+     0.2579748332500458,
+     11.808127403259277
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "1a4c628c8b3a351a4986641eb59e44c46e974ce7dbae4690b7377d70cfd15fca"
+  },
+  "views/16-backPlus-0373.webp": {
+   "lens": "back",
+   "frame": 373,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "7b11c0d296c8c81722b7906bb006fcf482f6cda232b3abe37a0ac97dd90f0af0",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.12110209465026855,
+     -0.9926400780677795,
+     -39.16240692138672
+    ],
+    [
+     -1.0,
+     -9.208443429997715e-08,
+     3.280118576753921e-08,
+     0.0
+    ],
+    [
+     -8.743440815806025e-08,
+     0.9926400780677795,
+     0.12110209465026855,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "491d9e692a8174e78fe2a2652c21f9d303ff6c5f35c47490e688b11916fbf130"
+  },
+  "views/16-backPlus-0397.webp": {
+   "lens": "back",
+   "frame": 397,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "948a86b92d1491542472511a1e2bc736d4d5b8648b79f27f239e0f91dc600859",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.12110209465026855,
+     -0.9926400780677795,
+     -39.16240692138672
+    ],
+    [
+     -1.0,
+     -9.208443429997715e-08,
+     3.280118576753921e-08,
+     0.0
+    ],
+    [
+     -8.743440815806025e-08,
+     0.9926400780677795,
+     0.12110209465026855,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "c840e536ee32b33fe68495f37581d948395126ecb50f7046f35f24373b0b404d"
+  },
+  "views/16-backPlus-0421.webp": {
+   "lens": "back",
+   "frame": 421,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "d15371ac0c0c03a6bcb69a087ce0e3e6c322886220eb0dddb559c16ea3e3d7f7",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.479999542236328,
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.12110209465026855,
+     -0.9926400780677795,
+     -39.16240692138672
+    ],
+    [
+     -1.0,
+     -9.208443429997715e-08,
+     3.280118576753921e-08,
+     0.0
+    ],
+    [
+     -8.743440815806025e-08,
+     0.9926400780677795,
+     0.12110209465026855,
+     6.709572792053223
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "9f5df26c5355949a08708882e250ff83146b2556754886286b8af71274f2e4c3"
+  },
+  "views/16-lowLPlus-0373.webp": {
+   "lens": "lowL",
+   "frame": 373,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "2bf899693920d0870fd56820814e95bfae6637d7e062b2195cd8984f86280eba",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     -0.5589032173156738,
+     -0.17090748250484467,
+     -0.811429500579834,
+     -32.557037353515625
+    ],
+    [
+     -0.8292328715324402,
+     0.11519184708595276,
+     0.546903669834137,
+     19.731626510620117
+    ],
+    [
+     1.247691585604116e-07,
+     0.9785302877426147,
+     -0.20610320568084717,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "8398c4b8eefa7bec759ff4c0b47554fecc431956b17541b1f10066f9d1bbe0ae"
+  },
+  "views/16-lowLPlus-0421.webp": {
+   "lens": "lowL",
+   "frame": 421,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "194136c5752b7b6cf76f05be87dc18a29d18e54c0cb507994e52a683e6e3e54c",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     -0.5589032173156738,
+     -0.17090748250484467,
+     -0.811429500579834,
+     -32.557037353515625
+    ],
+    [
+     -0.8292328715324402,
+     0.11519184708595276,
+     0.546903669834137,
+     19.731626510620117
+    ],
+    [
+     1.247691585604116e-07,
+     0.9785302877426147,
+     -0.20610320568084717,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "098740582ad09385021db63eb972b8131c159204c548328cc269487f78e171ed"
+  },
+  "views/16-lowRPlus-0373.webp": {
+   "lens": "lowR",
+   "frame": 373,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "dbb58673cba52e42e124982c54f52816ea4ff3db892313df66ae39efd2ef1a8b",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     0.55890291929245,
+     -0.17090767621994019,
+     -0.8114296793937683,
+     -32.557037353515625
+    ],
+    [
+     -0.8292331099510193,
+     -0.11519177258014679,
+     -0.5469033718109131,
+     -19.731626510620117
+    ],
+    [
+     -3.3016437583910374e-08,
+     0.97853022813797,
+     -0.20610332489013672,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "b72901acd8d511beb07186c702859940b1343c5f1d21027901d68c8dcc624e29"
+  },
+  "views/16-lowRPlus-0421.webp": {
+   "lens": "lowR",
+   "frame": 421,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "ff1099428cc3b522d350e3d90ec1a4a51280c414e9e2a74ce985e64647388f12",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 8.40999984741211,
+   "transform": [
+    [
+     0.55890291929245,
+     -0.17090767621994019,
+     -0.8114296793937683,
+     -32.557037353515625
+    ],
+    [
+     -0.8292331099510193,
+     -0.11519177258014679,
+     -0.5469033718109131,
+     -19.731626510620117
+    ],
+    [
+     -3.3016437583910374e-08,
+     0.97853022813797,
+     -0.20610332489013672,
+     -4.662609577178955
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "af0d9443539448b1c1a6b2a7e7837aebb18f64701e462f65fa16b20fe26a623e"
+  },
+  "views/16-rootLPlus-0373.webp": {
+   "lens": "rootL",
+   "frame": 373,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "5d5b5df85f37a99c1648222ca6b7d57e58c76b778569b8aceb186612f9152493",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 2.640000104904175,
+   "transform": [
+    [
+     -0.6730408668518066,
+     0.03333394229412079,
+     -0.7388536930084229,
+     -30.764881134033203
+    ],
+    [
+     -0.7396052479743958,
+     -0.030334020033478737,
+     0.6723569631576538,
+     24.592493057250977
+    ],
+    [
+     -9.523063937422194e-08,
+     0.9989838600158691,
+     0.045069996267557144,
+     3.8264527320861816
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "fb30a168031467b15b3fd890c78b70a01b30f01f03afc004f528ee3b27cd231e"
+  },
+  "views/16-rootLPlus-0421.webp": {
+   "lens": "rootL",
+   "frame": 421,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "6b18fc7ca19a4be380a5988fb1c1b3dd437ea5d4f00be76c9d4dce48a7761875",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 2.640000104904175,
+   "transform": [
+    [
+     -0.6730408668518066,
+     0.03333394229412079,
+     -0.7388536930084229,
+     -30.764881134033203
+    ],
+    [
+     -0.7396052479743958,
+     -0.030334020033478737,
+     0.6723569631576538,
+     24.592493057250977
+    ],
+    [
+     -9.523063937422194e-08,
+     0.9989838600158691,
+     0.045069996267557144,
+     3.8264527320861816
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "2084581c39159a8cea2a8da319322cf5cbd15ffc02ce34f33c4a078f1c64c30e"
+  },
+  "views/16-rootRPlus-0373.webp": {
+   "lens": "rootR",
+   "frame": 373,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "c29656897d60f69cf2c8876c7efc7acdb5168da68a3aaf3e0cb88709622e1a4d",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 2.640000104904175,
+   "transform": [
+    [
+     0.6730408668518066,
+     0.03333410620689392,
+     -0.7388536930084229,
+     -30.764881134033203
+    ],
+    [
+     -0.7396053075790405,
+     0.03033401444554329,
+     -0.6723569631576538,
+     -24.592493057250977
+    ],
+    [
+     -1.9515482563292608e-08,
+     0.9989838004112244,
+     0.045070115476846695,
+     3.8264527320861816
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "29f24668d9a110d8ef0e80c9a9cc3ecf7266ce09128020fc443d49d60ae90573"
+  },
+  "views/16-rootRPlus-0421.webp": {
+   "lens": "rootR",
+   "frame": 421,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "3a3892c789455c61209012ed3f4060bee7254c917bb67fadcde8c2765c20928e",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 2.640000104904175,
+   "transform": [
+    [
+     0.6730408668518066,
+     0.03333410620689392,
+     -0.7388536930084229,
+     -30.764881134033203
+    ],
+    [
+     -0.7396053075790405,
+     0.03033401444554329,
+     -0.6723569631576538,
+     -24.592493057250977
+    ],
+    [
+     -1.9515482563292608e-08,
+     0.9989838004112244,
+     0.045070115476846695,
+     3.8264527320861816
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "56dbee6753411999d07dd64817b0530ed614c6ab2e80996e3cff57cd00a69e7d"
+  },
+  "views/16-upperPlus-0373.webp": {
+   "lens": "upper",
+   "frame": 373,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "cf9ce5d6a816a2fe5ece46f4dd6adb26eb9c7e724bf441ee17f42ebd2faaaa8f",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.460000038146973,
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4606539309024811,
+     -0.8875797986984253,
+     -35.775291442871094
+    ],
+    [
+     -1.0,
+     -2.0135823675104803e-08,
+     3.879734933320833e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.8875797986984253,
+     0.4606539309024811,
+     18.6348876953125
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "8e2bdded13008006a8aa0298e5b6f29ae096224d49fb0d45f85250c8e5b0fba4"
+  },
+  "views/16-upperPlus-0397.webp": {
+   "lens": "upper",
+   "frame": 397,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "20cb61f7415aa0ec92d742b4088c2f42c12aa170fdaf517cf172788f28cb8905",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.460000038146973,
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4606539309024811,
+     -0.8875797986984253,
+     -35.775291442871094
+    ],
+    [
+     -1.0,
+     -2.0135823675104803e-08,
+     3.879734933320833e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.8875797986984253,
+     0.4606539309024811,
+     18.6348876953125
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "6e59fe4132c677c7560c0e1d24c1b636c4c2a99fcfb83c9f0a7460750cb0a742"
+  },
+  "views/16-upperPlus-0421.webp": {
+   "lens": "upper",
+   "frame": 421,
+   "temporary_brakes": true,
+   "angles": {
+    "L": 50.0,
+    "R": 50.0
+   },
+   "source": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+   "image": "9c44d6263844a0a78dd691834de9fed0ea2bc52d1736771ccceea9fef2911648",
+   "samples": 5,
+   "size": [
+    1120,
+    630
+   ],
+   "capture": "368f74296bacce50cde917db4262a99b727bcfa389924edfc9f76964a38f3968",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "inherited": null,
+   "record": null,
+   "span": 9.460000038146973,
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4606539309024811,
+     -0.8875797986984253,
+     -35.775291442871094
+    ],
+    [
+     -1.0,
+     -2.0135823675104803e-08,
+     3.879734933320833e-08,
+     0.0
+    ],
+    [
+     0.0,
+     0.8875797986984253,
+     0.4606539309024811,
+     18.6348876953125
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "webp": "b654478f4cb89b6ed145473a92074ac10895019f909622ef4e48ac0fcd015ad6"
+  }
+ }
+}

@@ -1,0 +1,14 @@
+# Tejas Mk1 · First seat study · r01
+
+18 December 2026 · **Independent visual pass for seated visibility** · Superseded for review by [r02](../mac-cockpit-r02/review.md). The [P5-r04 exterior master](../../../Tejas-Mk1.blend) remains the working aircraft.
+
+[Compare the views](review.html) · [Local study](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-cockpit-r01/Tejas-Mk1-cockpit-r01.blend) · [Layout](../../flight/cockpit/LAYOUT.md) · [Browser demo](../../flight/cockpit/displays/index.html) · [Build record](study.json) · [Reopen check](reopen.json) · [Browser checks](browser.json) · [Viewer checks](viewer.json) · [Image record](captures.json)
+
+The coordinator opened the verified P5-r04 master directly in background Blender and added the interior with [Python](../../flight/cockpit/study.py). No live scene or hand mesh edits. Zeno independently checked the saved r01 hash, matched renders and local references for the interior, glass, test states and continuity with the exterior. No blockers for the seated question.
+
+- From the [forward eye](forward.png) at 92° horizontal field of view, 17° down, 1920 × 1080, the runway centreline and horizon remain visible. The reviewer read 245 / 0, 286 / +1500, 312 / −1000, 0 / 0 and 268 / +500 in KT and FT/MIN. [Loss](forward-lost.png) clears the readings. [Level](forward-shade.png) and [loss](forward-lost-shade.png) remain legible in shade. Other shaded presets were absent in this study.
+- At [level gaze](level-eye.png) the displays drop below the image. The [closer panel](panel.png) cannot establish normal readability. The [left](left.png) and [right](right.png) shoulder views retain an outside view. The head pad occupies more of both rearward views, [left](turn-L.png) and [right](turn-R.png). The [two recesses](lap.png) and simplified side banks do not establish occupant fit.
+- On the [left](ext-L.png) and [right](ext-R.png), silhouettes and sills match the broad shapes of the [original left](before-ext-L.png) and [original right](before-ext-R.png). The [open left](ext-L-open.png) and [open right](ext-R-open.png) retain the fixed front pane. The [quarter view](quarter.png) was checked against [P5-r04](../P5-r04/new_qR_001.png). No blocking overlap was seen. The material on the far surface made the outer crown and screen visibly lighter. The coordinator chose a [separate glass retest](../mac-cockpit-r02/review.html#ext-L) to retain the original exterior appearance.
+- Panel position, eye, controls and depth are visual estimates. The [annotated sources](../../flight/cockpit/references.html) support the general arrangement. The model is simpler than the photographs and the exact Mk1 configuration is unknown.
+
+No exterior promotion, simulator test or runtime acceptance. Renders are static. The browser provides the interactive test. This folder retains the first study and its evidence.

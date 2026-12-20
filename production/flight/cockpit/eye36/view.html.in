@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From the seat · Tejas Mk1 · Visual 36</title>
+<style>
+:root{color-scheme:dark;--back:#0c141b;--sheet:#121f29;--line:#2c404e;--read:#eff5f6;--weak:#9eb6c5;--tint:#9ef1dc;--warn:#ff9973;--num:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--back);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--read);font-size:15px}
+main{width:min(1800px,100%);padding:26px clamp(12px,2.7vw,48px);margin:auto}
+header,.bar,.tools,.gaze,nav,.line,.caption,.meta,.foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.bar,.line,.caption,.meta,.foot{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:17px}
+h1{margin:3px 0 0;letter-spacing:-.038em;font-size:clamp(25px,2.65vw,41px);line-height:1.06}
+.eyebrow,.label,.tiny{font:600 11px var(--num);letter-spacing:.1em;text-transform:uppercase;color:var(--tint)}
+a{color:var(--tint);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#479d937d}
+a:hover{color:white;text-decoration-color:white}
+nav{column-gap:18px;font-size:14px}p{font-size:14px;line-height:1.5;color:var(--weak);margin:9px 0 0}
+button,select{font-family:inherit;line-height:1.24;font-weight:600;font-size:14px;color:inherit;background:var(--sheet);border:1px solid var(--line);border-radius:7px;padding:9px 13px;cursor:pointer;min-height:36px}
+button[aria-pressed=true]{background:var(--tint);color:#0b2928;border-color:var(--tint)}
+button:hover,select:hover{border-color:var(--tint)}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #ffd189;outline-offset:3px}
+.bar{padding:16px 0}.gaze{gap:5px}.gaze button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:94px;padding:9px 13px}
+.gaze small{font:11.5px var(--num);color:var(--weak)}
+.gaze [aria-pressed=true] small{color:#15534b}.cluster{display:flex}.cluster button{border-radius:0}
+.cluster button:first-child{border-radius:7px 0 0 7px}.cluster button:last-child{border-radius:0 7px 7px 0}
+.tools{gap:8px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(305px,24vw,399px);gap:18px;align-items:start}
+section,aside,figure{min-width:0;margin:0}.photo,.raw{background:#152631;border-radius:8px;overflow:hidden;position:relative}
+.photo{aspect-ratio:16/9}.photo img{width:100%;height:100%;display:block}.photo svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.outline{fill:transparent;stroke:none;stroke-width:1.6;cursor:pointer;vector-effect:non-scaling-stroke}
+.marks .outline{stroke:#93eada;stroke-opacity:.84}
+.marks .on,.outline:hover{stroke:#f6c575;stroke-width:2.2;fill:#f6b85716}
+.dots{opacity:0;pointer-events:none}.marks .dots{opacity:.93}.dots circle{fill:var(--warn);stroke:#290d0b;stroke-width:.5}
+.caption{color:var(--weak);font:12px var(--num);padding:12px 0 9px}
+.note{font-size:17px;line-height:1.45;max-width:83ch;margin:4px 0}
+.legend,.hint{color:var(--weak);font-size:13px;line-height:1.45;margin-top:7px}.coral{color:var(--warn)}
+aside{border-left:1px solid var(--line);padding-left:18px}
+select{height:36px;max-width:100%;font-size:14px;padding:5px 12px}
+.label{color:var(--weak)}.meta{margin:13px 0 6px;font:12px var(--num)}
+.meta strong{color:var(--tint)}.meta span{color:var(--weak)}
+.raw{position:relative;display:block;padding:0;width:100%;height:clamp(171px,13.5vw,239px);border:1px solid var(--line);
+background:repeating-linear-gradient(-45deg,#121f29,#121f29 6px,#172832 6px,#172832 7px)}
+.raw[aria-pressed=true]{border-color:var(--tint);background-color:var(--back)}
+.raw img{position:absolute;max-width:none;max-height:none;width:auto;height:auto;display:block}
+.raw.empty::after{content:"Outside this frame";position:absolute;left:0;right:0;top:46%;color:var(--weak);font:13px var(--num)}
+#counts{font-size:14px;color:var(--read);line-height:1.5;margin:14px 0 6px}
+#counts strong{font-family:var(--num);color:var(--tint)}
+.foot{border-top:1px solid var(--line);margin-top:22px;padding:16px 0;font-size:13px;color:var(--weak)}
+.foot div{display:flex;gap:17px;flex-wrap:wrap}
+kbd{font:12px var(--num);background:var(--sheet);border:1px solid var(--line);padding:2px 5px;border-radius:4px;color:var(--read)}
+[hidden]{display:none!important}#state{color:#ffc584;font-size:13px}
+@media(max-width:1190px){.bar{align-items:start}.tools{gap:6px}.gaze button{min-width:0;padding:8px 10px}.layout{gap:14px}aside{padding-left:14px}}
+@media(max-width:1000px){.layout{grid-template-columns:minmax(0,1fr);gap:20px}aside{padding:14px 0 0;border-left:0;border-top:1px solid var(--line)}.results{display:grid;grid-template-columns:1fr 1fr;gap:12px}.raw{height:196px}.gaze{width:100%;display:grid;grid-template-columns:repeat(5,1fr)}.gaze button{min-width:0;width:100%}.note{font-size:16px}.bar{padding:13px 0}}
+@media(max-width:620px){main{padding-top:17px}nav{font-size:13px;gap:12px}header{gap:13px;padding-bottom:14px}.gaze{grid-template-columns:repeat(6,1fr)}
+.gaze button{grid-column:span 2;font-size:13px;padding:7px 10px}.gaze button:nth-child(n+4){grid-column:span 3}.gaze small{font-size:11px}.tools{justify-content:space-between;width:100%}
+.tools button{font-size:12px;padding:7px 9px;min-height:35px}.results{display:block}.raw{height:177px}.caption{font-size:11px;gap:6px}.note{font-size:15px}.hint{font-size:13px}.label{font-size:10px}.foot{row-gap:17px}.foot div{row-gap:9px}}
+</style></head>
+<body><main>
+<header>
+<div><div class="eyebrow">Tejas Mk1 <span aria-hidden="true"> / </span> Visual 36</div>
+<h1>From the seat</h1></div>
+<nav><a href="review.md">Findings</a><a href="../mac-visual-r36/review.html#hand/change">Grip and seat</a><a href="../mac-visual-r36/Tejas-Mk1-visual-r36.blend">Blender ↗</a></nav>
+</header>
+<div class="bar">
+<div class="gaze" id="angles" aria-label="Gaze and horizontal field of view"></div>
+<div class="tools">
+<div class="cluster" id="lights" aria-label="Light"></div>
+<div class="cluster" id="widths" aria-label="Full view size"></div>
+<button id="mark" aria-pressed="false">Guides</button>
+</div>
+</div>
+<div class="layout">
+<section aria-label="Full view">
+<div class="photo" id="photo"><img id="frame" alt=""><svg viewBox="0 0 1280 720" aria-hidden="true" id="svg"></svg></div>
+<div class="caption"><span id="camera"></span><a id="native" target="_blank" rel="noopener">Original image ↗</a><span>F373 · TEST DATA</span></div>
+<div id="state" role="alert"></div>
+<div class="note" id="note" aria-live="polite"></div>
+<div id="legend" class="legend" hidden>Mint outlines show the display surfaces. Gold marks the selection. <span class="coral">Orange dots</span> show samples hidden by the grip.</div>
+<div class="hint">Choose a face in the image or from the list. All views share one provisional eye position. Only gaze, field of view, light and resolution change.</div>
+</section>
+<aside aria-label="Pixel comparison">
+<div class="line"><span class="label">Native crops</span><select id="subject" aria-label="Display to inspect"></select></div>
+<div id="results" class="results"></div>
+<div id="counts"></div>
+<div class="hint">Each source pixel uses one CSS pixel here. Stripes fall outside the frame. Both resolutions were rendered separately.</div>
+</aside></div>
+<footer class="foot"><div><span><kbd>←</kbd> <kbd>→</kbd> Gaze</span><span><kbd>L</kbd> Light</span><span><kbd>R</kbd> Resolution</span><span><kbd>G</kbd> Guides</span></div>
+<div><span>Visual study · synthetic figures · DCS pending</span><a href="field.json">Ray samples</a><a href="captures.json">Camera records</a></div></footer>
+</main>
+<script>
+const data=@@DATA@@
+const $=id=>document.getElementById(id)
+const titles={level:'Level',forward:'Forward',look:'Look down',zoom:'Zoom ahead',panel:'Panel scan'}
+const notes={
+ level:'The horizon and combiner stay in view. Only the upper edges of the outer main displays remain on screen.',
+ forward:'A small downward glance brings in all three main displays. The grip covers a small part of the centre face below the gear indications.',
+ look:'The wider downward view includes the side ledges and grip. The upper markings and menu are still small.',
+ zoom:'Narrowing the field at the same forward angle enlarges the upper menu and cuts off the lower centre display.',
+ panel:'Looking down before narrowing the field keeps all three main displays on screen. The grip still crosses the lower edge.'}
+const faces={left:'Left display',centre:'Centre display',right:'Right display',menu:'Upper menu',standbyL:'Upper left',standbyR:'Upper right',stripL:'Left strip A',stripLb:'Left strip B',stripR:'Right strip A',stripRb:'Right strip B'}
+const keys=Object.keys(titles),lights=data.lights,widths=data.widths.map(String)
+let gaze,light,width,subject,guides=false
+function button(parent,name,caption,fn){
+ const b=document.createElement('button')
+ b.type='button';b.dataset.key=name;b.innerHTML=caption;b.onclick=fn;$(parent).append(b)
+}
+for(const k of keys){
+ const p=data.poses[k]
+ button('angles',k,titles[k]+'<small>'+(-p.pitch)+'° down · '+p.hfov+'°</small>',()=>show(k,light,width,subject,guides))
+}
+for(const l of lights)button('lights',l,l==='day'?'Day':'Dim',()=>show(gaze,l,width,subject,guides))
+for(const w of widths)button('widths',w,w==='1920'?'1080p':'720p',()=>show(gaze,light,w,subject,guides))
+for(const [k,title] of Object.entries(faces))$('subject').add(new Option(title,k))
+$('subject').onchange=()=>show(gaze,light,width,$('subject').value,guides)
+$('mark').onclick=()=>show(gaze,light,width,subject,!guides)
+function tag(group,key){
+ for(const b of $(group).children)b.setAttribute('aria-pressed',String(b.dataset.key===key))
+}
+function fromHash(){
+ const [k,l,w,f,m]=location.hash.slice(1).split('/')
+ show(k,l,w,f,m==='marks',false)
+}
+function show(k,l,w,f,m,write=true){
+ gaze=keys.includes(k)?k:'forward'
+ light=lights.includes(l)?l:'day'
+ width=widths.includes(String(w))?String(w):widths[0]
+ subject=Object.hasOwn(faces,f)?f:'centre'
+ guides=!!m
+ if(write)history.replaceState(null,'','#'+[gaze,light,width,subject].join('/')+(guides?'/marks':''))
+ const p=data.poses[gaze]
+ tag('angles',gaze);tag('lights',light);tag('widths',width)
+ $('subject').value=subject
+ $('mark').setAttribute('aria-pressed',String(guides))
+ $('photo').classList.toggle('marks',guides)
+ $('legend').hidden=!guides
+ $('state').textContent=data.preview?'Layout rehearsal':''
+ const path=x=>'views/'+gaze+'-'+light+'-'+x+'.webp'
+ const fail=()=>{$('state').textContent='Missing image. Keep this page with its views folder.'}
+ const main=$('frame')
+ main.alt=titles[gaze]+', '+light+' view looking '+(-p.pitch)+' degrees down, '+p.hfov+' degree horizontal field of view'
+ main.onerror=fail
+ if(main.getAttribute('src')!==path(width))main.src=path(width)
+ $('native').href=path(width)
+ $('camera').textContent=width+' × '+(+width*9/16)+' · '+(-p.pitch)+'° down · '+p.hfov+'° horizontal'
+ $('note').textContent=notes[gaze]
+ const outline=Object.entries(p.outlines).map(([id,poly])=>'<polygon data-face="'+id+'" class="outline '+(id===subject?'on':'')+'" points="'+poly.map(x=>x.join(',')).join(' ')+'"><title>'+faces[id]+'</title></polygon>').join('')
+ const blocked=Object.values(p.blocked).flat().map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="1.6"/>').join('')
+ $('svg').innerHTML=outline+'<g class="dots">'+blocked+'</g>'
+ for(const ob of $('svg').querySelectorAll('polygon'))ob.onclick=()=>show(gaze,light,width,ob.dataset.face,guides)
+ const points=p.outlines[subject]
+ const xs=points.map(t=>t[0]),ys=points.map(t=>t[1])
+ const a=Math.min(...xs),b=Math.max(...xs),c=Math.min(...ys),d=Math.max(...ys)
+ const absent=c>=720||d<=0
+ $('results').replaceChildren()
+ for(const v of widths){
+   const scale=Number(v)/1280
+   const box=document.createElement('figure')
+   const info=document.createElement('div')
+   info.className='meta'
+   const txt=absent?'Off frame':d>720?'Partly cut off':'≈ '+Math.round((b-a)*scale)+' × '+Math.round((d-c)*scale)+' px'
+   info.innerHTML='<strong>'+v+' × '+(+v*9/16)+'</strong><span>'+txt+'</span>'
+   const btt=document.createElement('button')
+   btt.type='button';btt.className='raw';btt.setAttribute('aria-label','Use '+v+' in full view')
+   btt.setAttribute('aria-pressed',String(v===width))
+   btt.onclick=()=>show(gaze,light,v,subject,guides)
+   if(!absent){
+     btt.style.minHeight=Math.ceil((Math.min(720,d)-Math.max(0,c))*scale+32)+'px'
+     const im=new Image()
+     im.alt=faces[subject]+' at '+v
+     im.dataset.x=(a+b)*.5*scale;im.dataset.y=(Math.max(0,c)+Math.min(720,d))*.5*scale
+     im.onerror=fail;im.src=path(v)
+     btt.append(im)
+   }else btt.classList.add('empty')
+   box.append(info,btt);$('results').append(box)
+ }
+ recenter()
+ const hits=p.in_frame[subject]
+ if(hits){
+    const vis=hits.display||0,lost=hits.off_frame||0,hidden=data.grid**2-vis-lost
+    $('counts').innerHTML='<strong>'+vis+' / '+(data.grid**2)+'</strong> samples reach the face in this frame. '+(lost?lost+' lie outside it. ':'')+(hidden?'The grip hides '+hidden+'.':'')
+ }else $('counts').textContent='The outline follows the flat artwork. Ray samples cover the three main displays only.'
+}
+function recenter(){
+ for(const im of $('results').querySelectorAll('img')){
+    const box=im.parentElement
+    im.style.left=Math.round(box.clientWidth/2-Number(im.dataset.x))+'px'
+    im.style.top=Math.round(box.clientHeight/2-Number(im.dataset.y))+'px'
+ }
+}
+addEventListener('resize',recenter)
+addEventListener('hashchange',fromHash)
+addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return
+ const k=e.key.toLowerCase()
+ if(k==='arrowleft'||k==='arrowright'){
+    e.preventDefault()
+    show(keys[(keys.indexOf(gaze)+(k==='arrowright'?1:-1)+keys.length)%keys.length],light,width,subject,guides)
+ }else if(k==='l')show(gaze,lights[(lights.indexOf(light)+1)%lights.length],width,subject,guides)
+ else if(k==='r')show(gaze,light,widths[(widths.indexOf(width)+1)%widths.length],subject,guides)
+ else if(k==='g')$('mark').click()
+})
+fromHash()
+</script></body></html>

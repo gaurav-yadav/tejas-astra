@@ -1,0 +1,253 @@
+{
+  "revision": "mac-visual-r17",
+  "file": "Tejas-Mk1-visual-r17.blend",
+  "sha256": "4af76e164c37b40f9abccf197584809e1726299d95b7985a40899e5740dcc90d",
+  "direct_parent": "production/evidence/mac-visual-r16/Tejas-Mk1-visual-r16.blend",
+  "direct_parent_sha256": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Separate the pale, sloping rear cover from the broad ribbed face below, bring out the dark seat rails and strengthen the existing shoulder weave. Use the unchanged front panel, empty seat, eye and animation.",
+  "changes": {
+    "casing": [
+      "In_RearCover",
+      "In_RearTop",
+      "In_RearFront",
+      "In_RearInset_L",
+      "In_RearInset_R",
+      "In_RearRuns_L",
+      "In_RearRuns_R",
+      "AftDeck",
+      "DeckTrim_L",
+      "DeckTrim_R"
+    ],
+    "shelf_curves": [
+      "ShelfBreak0",
+      "ShelfBreak1",
+      "ShelfBreak2"
+    ],
+    "finish": {
+      "In_HeadCheek_L": [
+        [
+          "M_TJ_V03_BlueIron",
+          "M_TJ_V17_BlueIron"
+        ],
+        [
+          "M_TJ_V03_Gunmetal",
+          "M_TJ_V17_Gunmetal"
+        ],
+        [
+          "M_TJ_V03_Spun",
+          "M_TJ_V17_Spun"
+        ]
+      ],
+      "In_ShoulderRail_L": [
+        [
+          "M_TJ_V03_Gunmetal",
+          "M_TJ_V17_Gunmetal"
+        ],
+        [
+          "M_TJ_V03_BlueIron",
+          "M_TJ_V17_BlueIron"
+        ],
+        [
+          "M_TJ_V03_Spun",
+          "M_TJ_V17_Spun"
+        ]
+      ],
+      "In_ShoulderWeb_L": [
+        [
+          "M_TJ_V05_Web",
+          "M_TJ_V17_Web"
+        ]
+      ],
+      "In_Adjuster_L": [
+        [
+          "M_TJ_V05_BuckleLock",
+          "M_TJ_V17_BuckleLock"
+        ],
+        [
+          "M_TJ_V05_BuckleSpun",
+          "M_TJ_V17_BuckleSpun"
+        ]
+      ],
+      "In_HeadCheek_R": [
+        [
+          "M_TJ_V03_BlueIron",
+          "M_TJ_V17_BlueIron"
+        ],
+        [
+          "M_TJ_V03_Gunmetal",
+          "M_TJ_V17_Gunmetal"
+        ],
+        [
+          "M_TJ_V03_Spun",
+          "M_TJ_V17_Spun"
+        ]
+      ],
+      "In_ShoulderRail_R": [
+        [
+          "M_TJ_V03_Gunmetal",
+          "M_TJ_V17_Gunmetal"
+        ],
+        [
+          "M_TJ_V03_BlueIron",
+          "M_TJ_V17_BlueIron"
+        ],
+        [
+          "M_TJ_V03_Spun",
+          "M_TJ_V17_Spun"
+        ]
+      ],
+      "In_ShoulderWeb_R": [
+        [
+          "M_TJ_V05_Web",
+          "M_TJ_V17_Web"
+        ]
+      ],
+      "In_Adjuster_R": [
+        [
+          "M_TJ_V05_BuckleLock",
+          "M_TJ_V17_BuckleLock"
+        ],
+        [
+          "M_TJ_V05_BuckleSpun",
+          "M_TJ_V17_BuckleSpun"
+        ]
+      ]
+    },
+    "swatches": [
+      [
+        "DeckGrey",
+        "a2abaf",
+        0.49,
+        0.19
+      ],
+      [
+        "DeckCrown",
+        "bac4c7",
+        0.431,
+        0.26
+      ],
+      [
+        "DeckRecess",
+        "6c767b",
+        0.55,
+        0.18
+      ],
+      [
+        "DeckShadow",
+        "313a40",
+        0.51,
+        0.22
+      ],
+      [
+        "DeckPin",
+        "aeb5b3",
+        0.33,
+        0.63
+      ],
+      [
+        "DeckWarm",
+        "82715a",
+        0.39,
+        0.48
+      ]
+    ],
+    "visual_basis": [
+      "LA-5014 343.40 s",
+      "LA-5015 113 s",
+      "IAF 32.8 s",
+      "WAC open"
+    ],
+    "choices": "The stationary lower face, exposed rib bands, end highlights and short curved lines are appearance estimates. Hidden geometry, exact count and side symmetry are uncertain."
+  },
+  "delta": {
+    "objects": {
+      "new": [],
+      "changed": []
+    },
+    "shapes": {
+      "new": [],
+      "changed": [
+        "SM_TJ_AftDeck",
+        "SM_TJ_DeckTrim_L",
+        "SM_TJ_DeckTrim_R",
+        "SM_TJ_In_RearCover",
+        "SM_TJ_In_RearFront",
+        "SM_TJ_In_RearInset_L",
+        "SM_TJ_In_RearInset_R",
+        "SM_TJ_In_RearRuns_L",
+        "SM_TJ_In_RearRuns_R",
+        "SM_TJ_In_RearTop"
+      ]
+    },
+    "curves": {
+      "new": [],
+      "changed": [
+        "SM_TJ_ShelfBreak0",
+        "SM_TJ_ShelfBreak1",
+        "SM_TJ_ShelfBreak2"
+      ]
+    },
+    "uvs": {
+      "new": [],
+      "changed": []
+    },
+    "slots": {
+      "new": [],
+      "changed": [
+        "SM_TJ_In_Adjuster_L",
+        "SM_TJ_In_Adjuster_R",
+        "SM_TJ_In_HeadCheek_L",
+        "SM_TJ_In_HeadCheek_R",
+        "SM_TJ_In_RearFront",
+        "SM_TJ_In_RearInset_L",
+        "SM_TJ_In_RearInset_R",
+        "SM_TJ_In_RearRuns_L",
+        "SM_TJ_In_RearRuns_R",
+        "SM_TJ_In_ShoulderRail_L",
+        "SM_TJ_In_ShoulderRail_R",
+        "SM_TJ_In_ShoulderWeb_L",
+        "SM_TJ_In_ShoulderWeb_R"
+      ]
+    },
+    "actions": {
+      "new": [],
+      "changed": []
+    },
+    "packed": {
+      "new": [],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/study.py": "b0192adb84cf88bd9e92ccaac0c11fa5c5e1acf6b2ceb7dbebcacc53cd846f9a",
+    "production/flight/visual/r17/pass_art.py": "b5657b9cd71fedaa123fa5aa1fd882e31c1bec3acb2b6af252e4856b5c89ebbc"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "4a304a3da1836d6cff5a58fdf39096a900f89f874b2cd6ed504c9fc75018f23f",
+    "shapes": "16018ac356a632906ab338197e8a586d535466378a641c6175d60a1217e2c9b3",
+    "curves": "a12675d14d7807fb69adc44e7a151d2493b8d3e01bc9c2dae0a92d014f162db1",
+    "uvs": "f970a383e39ec7e0302786ace48a85da3cba047917733cfcfd460a59cbb76983",
+    "slots": "cb1b9556ab469f5b7a202af88bbf2355e026db63453a70aca55539b0127cf5ad",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "d55a8d6c7ecef1de9259a079de88934d3af203418acfe744f94972cd8b294e1b",
+    "packed": "5292d33deac5b09f86d9547af28289447a3e92677281e760e8c5ef85e57c3d96"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "4a304a3da1836d6cff5a58fdf39096a900f89f874b2cd6ed504c9fc75018f23f",
+    "shapes": "c3d9e5d8af397ab84a465edbc886ee26233ebb353b1376efa9552166d678fff8",
+    "curves": "e7695e3de8055ea78086bdbd2709d9f124b4902c2234735a81a145f166bb4f28",
+    "uvs": "f970a383e39ec7e0302786ace48a85da3cba047917733cfcfd460a59cbb76983",
+    "slots": "ae5dde0b0fe3130b3595bec93a3339e2280df3d21759f7e19036b9d47a52ae7e",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "d55a8d6c7ecef1de9259a079de88934d3af203418acfe744f94972cd8b294e1b",
+    "packed": "5292d33deac5b09f86d9547af28289447a3e92677281e760e8c5ef85e57c3d96"
+  },
+  "new_data_maps": {}
+}

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>15 · Above the main displays · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+#groups{padding-top:8px;padding-bottom:15px}
+#views{border-top:1px solid var(--rule);padding:14px 0 8px}
+#choices{padding-top:6px}#options{padding-bottom:8px}#curtain{position:absolute;inset:0}
+#divider{position:absolute;inset:0 auto 0 50%;width:2px;background:var(--mint);box-shadow:0 0 4px #111}
+#divider:after{content:'↔';position:absolute;top:48%;left:-16px;background:var(--mint);color:#071e21;font-size:20px;font-weight:700;width:34px;height:34px;display:grid;place-items:center;border-radius:50%}
+#mainpic{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:7px;background:#0a1015}
+#mainpic img{width:100%;height:100%;display:block}
+.picture{max-width:1320px;margin:auto}
+#mainpic.split{touch-action:pan-y;cursor:ew-resize}
+#splitline,#scrub{flex:1}
+#onwhite{min-width:6em;text-align:center}
+#values{display:grid;margin:16px 0 9px;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+#values div{display:grid;padding:9px 0 12px;gap:3px}
+#values div small{color:var(--sub);font-size:.86rem}
+#values div b{font-size:1.12rem;font-variant-numeric:tabular-nums}
+#movie{aspect-ratio:4;display:block;margin-top:7px}
+#plates{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+#plates .media{position:relative}#plates img{position:absolute;max-width:none}
+.dot{position:absolute;outline:2px solid var(--mint);border-radius:5px;box-shadow:0 0 0 3px #1119,inset 0 0 0 1px #1119;pointer-events:none}
+.dot em{position:absolute;left:0;top:0;font:700 13px/1 sans-serif;border-radius:18px;background:var(--mint);color:#0d1b23;display:grid;place-items:center;transform:translate(-50%,-50%);width:22px;height:22px}
+.dot:nth-of-type(2){outline-color:var(--gold)}.dot:nth-of-type(2) em{background:var(--gold)}
+.fallback{display:grid;place-items:center;position:absolute;inset:0;background:var(--paper);color:var(--sub);padding:14px}
+#explain{max-width:100ch}.bar h2{font-size:1.2rem}.data{font-variant-numeric:tabular-nums}
+@media(max-width:870px){#values{grid-template-columns:repeat(3,1fr)}#plates{grid-template-columns:1fr;gap:6px}}
+@media(max-width:690px){#views{padding:10px 0}#splitline,#scrub{flex-basis:100%;order:-1}#values div b{font-size:1rem}.dot em{font-size:12px;width:18px;height:18px}#onwhite{min-width:5em}#values div small{font-size:.77rem}#groups{padding-top:4px}.row+.row{margin-top:7px}}
+#views button,#choices button{padding:.47em .69em;font-size:.92rem;min-height:37px}
+#camselect,#frameselect{max-width:100%;padding:.49em .76em;font-size:.94rem}
+#frameselect{display:none}
+#still{max-width:clamp(780px,calc(177.7778vh - 690px),1320px)}
+#still.large{max-width:1600px}
+@media(min-width:1050px){
+#plates{max-width:1350px;margin:auto}#plates.lima{max-width:clamp(880px,calc(200vh - 856px),1270px)}
+#choices{gap:7px}#groups{padding-top:4px;padding-bottom:12px}#views{padding:11px 0 5px}
+h1{font-size:clamp(2rem,3.2vw,2.75rem);margin-top:16px}
+main{padding-top:15px}
+}
+@media(max-width:1050px){
+#views.eyes button,#choices button,#enlarge{display:none}#camselect,#frameselect{display:block;width:100%}
+#views.eyes,#choices:not([hidden]){display:inline-flex;width:49%;vertical-align:top;border:0;margin:0;padding:4px 0}
+#groups{border-bottom:1px solid var(--rule);margin-bottom:7px;padding-bottom:8px}#groups .mini{display:none}
+#options{padding:7px 0}#options h2{font-size:1.04rem}
+#camselect,#frameselect{min-height:40px}#tools{gap:7px}#tabs{display:grid;grid-template-columns:repeat(2,1fr);width:100%;gap:6px}#tabs button{font-size:.9rem;padding:.36em .29em}
+}
+</style></head>
+<body><main>
+<header><b>TEJAS MK1 &nbsp; / &nbsp; VISUAL STUDY &nbsp; 15</b><nav><a href="../mac-visual-r13/review.html#film/373">Main displays</a><a href="../mac-visual-r14/review.html#downL/517">Gear</a><a href="review.md">Notes</a><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r15/Tejas-Mk1-visual-r15.blend">Blender file</a></nav></header>
+<h1>Above the main displays</h1>
+<div class="bar" id="groups"><nav id="tabs" aria-label="Study"></nav><span class="mini">Blender study &nbsp; · &nbsp; Synthetic data &nbsp; · &nbsp; 24 fps</span></div>
+<div class="row" id="views"></div><div class="row" id="choices"></div>
+<div class="bar" id="options"><h2 id="title"></h2><div class="row" id="tools"></div></div>
+<section class="picture" id="still">
+<div id="mainpic"><img id="base" alt=""><div id="curtain" hidden><img id="reveal" alt="Earlier instrument panel"></div><div id="divider" hidden></div></div>
+<div class="bar" id="wipebar" hidden><b>14</b><input id="splitline" type="range" aria-label="Reveal the earlier state" min="0" max="100" value="47"><b>15</b><output id="percent"></output></div>
+</section>
+<section class="picture" id="play" hidden>
+<video id="movie" src="views/upper.mp4" preload="metadata" playsinline muted loop controls></video>
+<div class="bar"><button id="back" aria-label="Previous drawing">−3</button><input id="scrub" type="range" aria-label="Blender frame" min="349" max="445" step="1"><button id="next" aria-label="Next drawing">+3</button><output id="onwhite"></output></div>
+</section>
+<section id="plates" hidden></section>
+<div class="mini" id="status"></div><div class="data" id="values"></div>
+<p class="hint" id="explain"></p>
+<footer class="under">The displays use original test drawings and the same synthetic inputs as the <a href="../../flight/cockpit/instruments/index.html#close/climb">offline instrument study</a>. Local photos are independent references. <a href="../../../References/Cockpit-19/README.md#upper-face-evidence">Sources</a> · <a href="display-check.json">Frame checks</a> · <a href="captures.json">Render record</a></footer>
+</main>
+<script src="../../flight/cockpit/instruments/samples.js"></script><script src="views.js"></script>
+<script>
+'use strict'
+const by=id=>document.getElementById(id),{shots,old,samples}=BOOK,film=by('movie')
+const groups={panel:'Seated views',compare:'Before & after',film:'Display motion',evidence:'Photo evidence'}
+const labels={panel:'Panel',forward:'Forward',close:'Close',high:'Raised eye',leftEye:'Offset left',rightEye:'Offset right',wide:'Wide panel','level-eye':'Level gaze','console-L':'Left console','console-R':'Right console','turn-L':'Look back left','turn-R':'Look back right',left:'Left',right:'Right',panelLow:'Panel · dim',forwardLow:'Forward · dim'}
+const stops={1:'Parked',73:'Canopy up',289:'Gear rising',349:'Climb',373:'Bank',397:'North',421:'Roll through',445:'Level out',517:'Gear lowering',589:'Rollout'}
+const routes={panel:'panel/373',compare:'compare/panel',film:'film/349',evidence:'evidence/front'}
+const notes={
+ panel:'Compare the small horizon and engine values with the larger left and right displays. The upper menu is a fixed test card. The small pale outer windows carry a passive pattern.',
+ forward:'The normal 92° forward view looks 17° down. The upper faces read as distinct shapes. Small legends soften and the grip partly overlaps the lower screen. The background stays fixed through this animated instrument exercise.',
+ close:'Check the five pale caps under the small left display and the edge of its housing. The right upper face uses a subdued green palette. Graphics and words are proposals.',
+ high:'The raised eye is 0.048 model units above the saved eye. Sightlines are provisional. The position of a real pilot under the canopy remains unverified.',
+ wide:'A broader view for checking the main panel against both side banks. The side controls are visual placeholders where the installed layout is unclear.',
+ 'level-eye':'Here the gaze is level. The runway is easier to see. More of the lower panel drops below the frame.',
+ turn:'Use these views to inspect the canopy rim, rails and shoulder clearances. Occupant and headset geometry are excluded.',
+ side:'Console forms and seat edges are provisional. No control functions are assigned.'}
+const evidence={
+ front:{title:'Colour, caps and upper faces',name:'Frontlines · 2017 · 03:26',file:'Frontlines-03m26s.png',url:'https://www.youtube.com/watch?v=aneh4XkzOgY&t=206s',
+  photo:[1280,720,200,104,958,485],model:[1600,900,158,115,1284,650],
+  refMarks:[[408,264,99,91],[391,366,144,27],[906,235,47,69]],
+  artMarks:[[381,195,147,133],[362,346,186,24],[1075,195,146,133]],
+  summary:'1 · Two-colour face   /   2 · Five pale caps   /   3 · Green detail at right',
+  text:'The 2017 clip provides the clearest colour and key-row cues. Its keypad overlaps the right face. The model shows more of that face from this angle. The cap divisions, printed pages and precise instrument version are unresolved.'},
+ lima:{title:'Installed right-hand arrangement',name:'IAF · LIMA 2019 · 03:07.5',file:'LIMA-03m07s5.jpg',url:'https://www.youtube.com/watch?v=osG6GuHuBPg&t=187s',
+  photo:[1920,1080,774,688,393,390],model:[1600,900,962,123,512,509],
+  refMarks:[[919,800,83,80],[1048,892,47,145],[876,909,153,143]],
+  artMarks:[[1073,195,147,133],[1327,387,55,219],[1004,384,299,234]],
+  summary:'1 · Upper face   /   2 · Two narrow windows   /   3 · Main bezel',
+  text:'The preferred flying single-seat reference places the narrow pair outside the right main display. The upper face sits in deep shade. It supports placement only. The helmet obscures the left bank. Compare the borders and adjacency without treating this crop as a calibrated view.'}}
+let mode='',key='',frame=373,marks=true,rate=.5,last=-1,timer=0
+const button=(label,to,on)=>'<button type="button" data-to="'+to+'" aria-pressed="'+on+'">'+label+'</button>'
+const save=addr=>{clearTimeout(timer);if(location.hash.slice(1)!==addr)history.replaceState(null,'','#'+addr)}
+function values(f){
+ const d=TejasSamples.frame(f)
+ const pairs=[['Airspeed',d.iasKt+' kt'],['Altitude',d.altFt+' ft'],['Heading',String(d.headingDeg).padStart(3,'0')+'°'],['Bank',(d.bankDeg>0?'+':'')+d.bankDeg+'°'],['RPM',d.rpmPct+'%'],['Fuel',d.fuelKg+' kg']]
+ by('values').innerHTML=pairs.map(([k,n])=>'<div><small>'+k+'</small><b>'+n+'</b></div>').join('')
+}
+function action(n){
+ const value=Math.max(0,Math.min(100,Math.round(n)))
+ by('splitline').value=value
+ by('curtain').style.clipPath='inset(0 '+(100-value)+'% 0 0)'
+ by('divider').style.left=value+'%';by('percent').value=value+' / '+(100-value)
+}
+const actual=()=>Math.min(445,349+Math.floor(film.currentTime*24+.001))
+const step=f=>349+Math.floor((Math.max(349,Math.min(445,f))-349)/3)*3
+function update(t){
+ if(mode!=='film')return
+ frame=t;by('scrub').value=t
+ const shown=step(t)
+ by('onwhite').value='F '+t+' / 445'
+ if(last===shown)return
+ last=shown;values(shown)
+ by('status').textContent='Artwork at frame '+shown+' · 33 rendered display samples · Held at the authored cadence'
+ for(const b of by('views').querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.to==='film/'+shown)
+}
+function seek(n,drag=false){
+ const t=Math.max(349,Math.min(445,n));film.pause();film.currentTime=(t-349+.06)/24
+ update(t)
+ if(drag){clearTimeout(timer);timer=setTimeout(()=>save('film/'+t),130)}else save('film/'+t)
+}
+function run(t){
+ by('title').textContent='Bank and recovery · seated crop'
+ by('views').innerHTML=[349,373,397,421,445].map(f=>button(stops[f]+' · '+f,'film/'+f,false)).join('')
+ by('tools').innerHTML='<label class="mini" for="rate">Playback</label><select id="rate"><option value="0.25">¼ speed</option><option value="0.5">½ speed</option><option value="1">1× speed</option></select><a href="views/upper.mp4">MP4</a>'
+ by('rate').value=String(rate);film.defaultPlaybackRate=rate;film.playbackRate=rate
+ by('rate').onchange=e=>{rate=+e.target.value;film.playbackRate=rate}
+ by('explain').textContent='The small displays share the larger faces’ inputs. Follow the horizon through the bank and watch the right pair change. The menu stays fixed. Use −3 and +3 to move by one drawing.'
+ last=-1;seek(t)
+}
+film.ontimeupdate=film.onseeked=()=>update(actual())
+film.onpause=()=>{if(mode==='film'){update(actual());save('film/'+frame)}}
+if('requestVideoFrameCallback' in film){
+ const progress=(_,info)=>{if(mode==='film'&&!film.paused)update(Math.min(445,349+Math.round(info.mediaTime*24)));film.requestVideoFrameCallback(progress)}
+ film.requestVideoFrameCallback(progress)
+}
+by('back').onclick=()=>seek(step(frame)-3);by('next').onclick=()=>seek(step(frame)+3)
+by('scrub').oninput=e=>seek(+e.target.value,true);by('scrub').onchange=e=>seek(+e.target.value)
+function plate(rect,path,boxes,caption,sub,src){
+ const [iw,ih,x,y,w,h]=rect
+ const style='width:'+iw/w*100+'%;height:'+ih/h*100+'%;left:'+-x/w*100+'%;top:'+-y/h*100+'%'
+ const boxesHTML=!marks?'':boxes.map(([u,v,a,b],i)=>'<span class="dot" style="left:'+(u-x)/w*100+'%;top:'+(v-y)/h*100+'%;width:'+a/w*100+'%;height:'+b/h*100+'%"><em>'+(i+1)+'</em></span>').join('')
+ const label=src?'<a href="'+src+'" target="_blank" rel="noopener noreferrer">'+caption+'</a>':caption
+ return '<figure><div class="media" style="aspect-ratio:'+w+'/'+h+'"><img alt="'+caption+'" style="'+style+'" src="'+path+'">'+boxesHTML+'</div><figcaption>'+label+'<small>'+sub+'</small></figcaption></figure>'
+}
+function comparePhoto(n){
+ const e=evidence[n]
+ by('views').innerHTML=Object.keys(evidence).map(k=>button(k==='front'?'2017 · Colour and row':'2019 · Right bank','evidence/'+k,k===n)).join('')
+ by('title').textContent=e.title
+ by('tools').innerHTML='<button id="mark" aria-pressed="'+marks+'">Landmarks</button><a href="../../flight/cockpit/footage.html#variants">Original guide</a>'
+ by('mark').onclick=()=>{marks=!marks;comparePhoto(n)}
+ by('plates').innerHTML=plate(e.photo,'../../../References/Cockpit-19/'+e.file,e.refMarks,e.name,'Local frame crop',e.url)+plate(e.model,shots.panel[373],e.artMarks,'Visual 15 · Panel','Frame 373')
+ const img=by('plates').querySelector('img')
+ img.onerror=()=>{img.parentElement.innerHTML='<div class="fallback">Photo unavailable locally. Follow the source link below.</div>'}
+ by('status').textContent=marks?e.summary:'Independent crops with different camera positions'
+ by('explain').textContent=e.text
+ save('evidence/'+n)
+}
+function review(p,code){
+ const before=mode==='compare'
+ key=p;frame=before?373:+code
+ const raw=key.replace('Low','')
+ const list=before?Object.keys(old):['panel','forward','close','high','leftEye','rightEye']
+ const aim=k=>before?'compare/'+k:k+'/'+(Object.hasOwn(shots[k],frame)?frame:373)
+ const all=before?list:Object.keys(labels).filter(k=>!k.endsWith('Low'))
+ const chosen=before?key:raw
+ const option=(text,dest,on)=>'<option value="'+dest+'"'+(on?' selected':'')+'>'+text+'</option>'
+ by('views').classList.add('eyes')
+ by('views').innerHTML=list.map(k=>button(labels[k],aim(k),chosen===k)).join('')+'<select aria-label="Camera" id="camselect">'+all.map(k=>option((innerWidth>1050&&list.includes(chosen)?'All views · ':'')+labels[k],aim(k),k===chosen)).join('')+'</select>'
+ by('camselect').onchange=e=>go(e.target.value)
+ if(!before&&Object.keys(shots[raw]).length>1){
+   const choices=Object.keys(shots[raw])
+   by('choices').innerHTML=choices.map(f=>button(stops[f]+' · '+f,raw+'/'+f,+f===frame)).join('')+'<select id="frameselect" aria-label="Panel moment">'+choices.map(f=>option(stops[f]+' · '+f,raw+'/'+f,+f===frame)).join('')+'</select>'
+   by('frameselect').onchange=e=>go(e.target.value)
+ }
+ by('title').textContent=labels[key]+' · '+(before?'14 and 15':'Visual 15')+' · frame '+frame
+ by('tools').innerHTML=(!before&&frame===373&&Object.hasOwn(shots,raw+'Low')?button('Dim light',(raw===key?key+'Low':raw)+'/373',key!==raw):'')+
+   (before?button('Open 15',key+'/373',false):Object.hasOwn(old,key)&&frame===373?button('Compare 14','compare/'+key,false):'')+
+   '<button id="enlarge" aria-pressed="'+by('still').classList.contains('large')+'">Enlarge</button><a href="'+shots[key][frame]+'">Full size</a>'
+ by('enlarge').onclick=e=>e.target.setAttribute('aria-pressed',by('still').classList.toggle('large'))
+ by('base').src=shots[key][frame];by('base').alt='Visual 15 · '+labels[key]
+ for(const x of ['curtain','divider','wipebar'])by(x).hidden=!before
+ by('mainpic').classList.toggle('split',before)
+ if(before){by('reveal').src=old[key];action(47)}
+ by('status').textContent=before?'Same perspective and lighting · Drag the divider or use the slider':'Test values at the rendered frame · Upper and main displays share the same sample'
+ by('explain').textContent=before?'The dark upper faces in 14 give way to two moving displays in 15. Look for five separate light caps below the left face, the static centre menu and the two pairs of narrow outer windows. The primary display arrangement is unchanged.':notes[raw]||(raw.includes('Eye')?'The eye moves 0.058 model units sideways and 0.017 upward. Use the bezel edges to look for clipping and to compare the small faces with the larger screens.':raw.startsWith('turn')?notes.turn:notes.side)
+ values(frame)
+ save(before?'compare/'+key:key+'/'+frame)
+}
+function go(addr){
+ const [a,b]=addr.split('/')
+ const type=Object.hasOwn(shots,a)?'panel':a==='compare'&&Object.hasOwn(old,b)?'compare':a==='film'?'film':a==='evidence'&&Object.hasOwn(evidence,b)?'evidence':''
+ if(!type)return go(routes.panel)
+ mode=type
+ if(type!=='film')film.pause()
+ by('tabs').innerHTML=Object.keys(groups).map(t=>button(groups[t],routes[t],type===t)).join('')
+ by('views').classList.remove('eyes');by('plates').classList.toggle('lima',a==='evidence'&&b==='lima')
+ by('views').replaceChildren();by('choices').replaceChildren();by('tools').replaceChildren()
+ by('still').hidden=type!=='panel'&&type!=='compare'
+ by('values').hidden=type==='evidence'
+ by('play').hidden=type!=='film'
+ by('plates').hidden=type!=='evidence'
+ if(type==='film')run(Number.isInteger(+b)?+b:349)
+ else if(type==='evidence')comparePhoto(b)
+ else if(type==='compare')review(b,373)
+ else review(a,Object.hasOwn(shots[a],b)?b:373)
+ by('choices').hidden=!by('choices').children.length
+}
+by('splitline').oninput=e=>action(+e.target.value)
+function point(e){const r=by('mainpic').getBoundingClientRect();action((e.clientX-r.left)/r.width*100)}
+by('mainpic').onpointerdown=e=>{if(mode!=='compare')return;e.preventDefault();by('mainpic').setPointerCapture(e.pointerId);point(e)}
+by('mainpic').onpointermove=e=>{if(mode==='compare'&&by('mainpic').hasPointerCapture(e.pointerId))point(e)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-to]');if(b)go(b.dataset.to)})
+addEventListener('hashchange',()=>go(location.hash.slice(1)))
+go(location.hash.slice(1))
+</script></body></html>

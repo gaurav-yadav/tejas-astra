@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tejas Mk1 · Checking the height</title><style>
+*{box-sizing:border-box}body{margin:0 auto;padding:22px clamp(12px,4vw,65px) 32px;background:#0c141b;color:#ebf2f6;max-width:1900px;font:16px/1.5 -apple-system,system-ui,sans-serif}
+nav,header,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:14px}header{justify-content:space-between;border-bottom:1px solid #40515f;padding-bottom:15px}header b{font:15px ui-monospace,monospace;letter-spacing:.1em;color:#98e6d7}h1{font-size:clamp(24px,3.25vw,43px);letter-spacing:-.04em;margin:25px 0 3px;line-height:1.1}
+p{color:#b8cbd4;max-width:92ch;margin:9px 0 20px}a{color:#a5eede;text-underline-offset:4px}
+button{font:inherit;color:inherit;background:#152532;border:1px solid #405c6f;border-radius:6px;padding:6px 11px;cursor:pointer}
+button[aria-pressed=true]{background:#99f0db;color:#092929;border-color:#99f0db}
+.tools{margin:15px 0 7px;gap:8px}.tools label{margin-left:auto}
+main{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 14px}figure{margin:0}figcaption{margin:7px 0 5px;color:#b8cad6;font-size:.95rem}
+.crop{position:relative;background:#172530;overflow:hidden}.crop img{position:absolute;height:auto}.crop svg{width:100%;height:100%;position:absolute;left:0;top:0}
+.hide svg{display:none}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.96rem}
+td,th{padding:8px 15px;text-align:right;border-bottom:1px solid #2e424f;white-space:nowrap}th:first-child,td:first-child{text-align:left;padding-left:0}
+th{font-size:.9rem;color:#aec3cf}tr:last-child td{font-weight:650;color:#98e6d7}footer{border-top:1px solid #40515f;padding-top:10px}small{color:#adbdcb}
+@media(max-width:850px){main{grid-template-columns:1fr}.tools label{margin-left:0}td,th{padding:6px}body{font-size:15px}}
+</style>
+<header><b>TEJAS MK1　 /　 09</b><nav><a href="review.html">Comparison viewer</a><a href="review.md">Findings</a><a href="height.json">Readings</a></nav></header>
+<h1>Where is the height?</h1><p>Compare the crown with the white tyre marker, then with the gold foot of the fin. The total height looks similar. The model has less fin above the fairing and more space below the metal rim.</p>
+<div class="tools" id="buttons"></div><main></main>
+<div class="scroll"><table><thead><tr><th>Apparent span</th><th>Photo · px</th><th>09 · px</th><th>Difference</th></tr></thead><tbody></tbody></table></div>
+<p id="text"></p><footer><small>01 Crown　 02 Foot　 03 Rim　 04 Near hub　 05 Contact. All points describe these images. A shadow can obscure exact contact. The camera fit, wheel loading and body pitch are uncertain. The angled check uses the normal to the solid nose–rim line. The registered R21 and L21 positions use a proxy beneath the nearer hub. H is read by eye.</small></footer>
+<script>
+const D={"sha256": "cf01caba75c25fc3f2892f718cc1b1cd06fae0e769b702997231796bf0fff502", "script": "51a19cf2b47c6b3f4a70f924e0d54586d2634770dbd5f2ffb274faf52e15a6f5", "labels": ["Crown", "Rear foot", "Rim", "Main hub", "Tyre contact", "Solid nose"], "cases": {"runR": {"title": "R21 · Starboard", "serial": "LA-5021", "photo": "../../../References/Finish-19f/AFP-LA5021.jpg", "study": "v09/runR@1-day.png", "crop": [0, 1020, 4095, 1620], "grid": [1365, 540], "ref": [[184.0, 48.0], [156.0, 222.0], [115.0, 299.0], [509.0, 425.0], [509, 452], [1268.0, 323.0]], "art": [[178.482, 74.031], [154.578, 224.872], [115.0, 299.0], [522.095, 445.722], [522.375, 477.449], [1268.0, 323.0]], "allowance": 3, "readings": {"ref": {"vertical": [174.0, 77.0, 126.0, 27.0, 404.0], "perpendicular": [174.55, 77.84, 117.77, 26.99, 397.15], "solid_chord": 1153.25}, "art": {"vertical": [150.84, 74.13, 146.72, 31.73, 403.42], "perpendicular": [151.31, 74.94, 138.22, 31.71, 396.17], "solid_chord": 1153.25}}, "sha256": {"photo": "69e698a1ddd5da6ab81f1ef27b946d1f853ea80ea5912fb557fc92ae82ea83ec", "study": "09a388095b194bfdc534bfdb723a00a0b3ee31bc8a7c5e89847e5f66710330f0"}}, "runL": {"title": "L21 · Port", "serial": "LA-5021", "photo": "../../../References/Finish-19f/LA5021-port.jpg", "study": "v09/runL@1-day.png", "crop": [0, 120, 1200, 414], "grid": [1200, 414], "ref": [[1015.0, 22.0], [1044.0, 172.0], [1080.0, 234.0], [747.0, 337.0], [747, 362], [87.0, 258.0]], "art": [[1023.611, 41.187], [1045.346, 170.523], [1080.0, 234.0], [728.774, 359.106], [728.773, 386.326], [87.0, 258.0]], "allowance": 3, "readings": {"ref": {"vertical": [150.0, 62.0, 103.0, 25.0, 340.0], "perpendicular": [150.66, 62.85, 94.92, 24.99, 333.43], "solid_chord": 993.29}, "art": {"vertical": [129.34, 63.48, 125.11, 27.22, 345.14], "perpendicular": [129.82, 64.3, 116.58, 27.21, 337.91], "solid_chord": 993.29}}, "sha256": {"photo": "77a820ab1a162220d9e6167ff3a0eaa76b4a2780a3c8080c49f8a332704d6f16", "study": "528ae5fa70b861a1257a6ad0aaa16e1a4d115d411dbb450ff0afe8c3efddf834"}}, "hal": {"title": "H · Factory apron", "serial": "LA-5018", "photo": "../../../References/Finish-19/HAL-LA5018.jpg", "study": "v09/hal-day.png", "crop": [0, 400, 2304, 840], "grid": [1152, 420], "ref": [[982, 57], [1013, 192], [1044, 244], [735, 353], [735, 378], [88, 255]], "art": [[996, 61], [1015, 177], [1054, 233], [730, 355], [730, 381], [95, 256]], "allowance": 4, "readings": {"ref": {"vertical": [135, 52, 109, 25, 321], "perpendicular": [135.35, 52.35, 105.44, 25.0, 318.14], "solid_chord": 956.06}, "art": {"vertical": [116, 56, 122, 26, 320], "perpendicular": [116.42, 56.92, 114.2, 25.99, 313.53], "solid_chord": 959.28}}, "sha256": {"photo": "d99efc4460879b1a18c7673f39187ba1319047be5120d6432d70e140cf3283d8", "study": "9f2569724a6f14c6d0ba6057694d120ce5248b44b2e102509cb0706770f629fd"}}}, "note": "Hand-read positions on the original crops. R21 and L21 use the original 08 camera and projected 09 landmarks. Their tyre contact proxy is the hub projected at contact Z. H is picked directly by eye. All values are pixels. Perpendicular to solid nose to rim is a sensitivity view only. Neither represents a true vertical or a physical height."}, $=s=>document.querySelector(s),keys=Object.keys(D.cases);
+const toggle=document.createElement('label'); toggle.innerHTML='<input id="pins" type="checkbox" checked> Markers　 <input id="norm" type="checkbox"> Angle check';
+for(let k of keys){let b=document.createElement('button');b.textContent=D.cases[k].title;b.dataset.k=k;b.onclick=()=>{location.hash=k;show()};$('#buttons').append(b)}
+$('#buttons').append(toggle);toggle.onchange=show;
+function show(){
+ const k=keys.includes(location.hash.slice(1))?location.hash.slice(1):'runR',v=D.cases[k], [w,h]=v.grid, [x,y,a,b]=v.crop;
+ document.querySelectorAll('button').forEach(t=>t.setAttribute('aria-pressed',t.dataset.k===k));
+ $('main').classList.toggle('hide',!$('#pins').checked); $('main').innerHTML='';
+ for(const m of ['ref','art']){
+   let isPhoto=m==='ref',box=document.createElement('figure'),title=isPhoto?v.serial+' · photograph':'Visual 09 · LA-5097';
+   box.innerHTML='<figcaption>'+title+'</figcaption><div class="crop" style="aspect-ratio:'+w+'/'+h+'"></div>';
+   const c=box.lastChild,p=document.createElement('img');p.alt=title;
+   p.onload=()=>Object.assign(p.style,{width:(isPhoto?100*p.naturalWidth/a:100)+'%',left:(isPhoto?-100*x/a:0)+'%',top:(isPhoto?-100*y/b:0)+'%'});
+   p.onerror=()=>{c.textContent='Open this photo on the research Mac.'};p.src=isPhoto?v.photo:v.study;c.append(p);
+   let html='<svg aria-hidden="true" viewBox="0 0 '+w+' '+h+'">';
+   v[m].slice(0,5).forEach(([px,py],i)=>{
+     let col=['#95ffe0','#ffd06b','#85d3ff','#f6cb9a','#fff'][i],dir=px<w/2?1:-1;
+     let xx=px+dir*(i===1?114:i===3?85:58),yy=py+(i===3?-16:i===4?16:i===1?-16:0);
+     html+='<path d="M'+px+' '+py+'L'+xx+' '+yy+'" stroke="#11212a" stroke-width="5"/><path d="M'+px+' '+py+'L'+xx+' '+yy+'" stroke="'+col+'" stroke-width="2"/><circle r="5" cx="'+px+'" cy="'+py+'" stroke="#152634" stroke-width="2" fill="'+col+'"/><circle r="16" cx="'+xx+'" cy="'+yy+'" stroke="#10212b" stroke-width="2" fill="'+col+'"/><text x="'+xx+'" y="'+(yy+6)+'" fill="#10212b" font-size="17" font-weight="700" text-anchor="middle">0'+(i+1)+'</text>';
+   });
+   c.insertAdjacentHTML('beforeend',html+'</svg>');$('main').append(box)
+ }
+ let axis=$('#norm').checked?'perpendicular':'vertical',P=v.readings.ref[axis],A=v.readings.art[axis];
+ $('tbody').innerHTML=['Crown to rear foot','Foot to rim','Rim to hub','Hub to contact','Crown to contact'].map((s,i)=>{
+   let d=Math.round(A[i]-P[i]);return '<tr><td>'+s+'</td><td>'+Math.round(P[i])+'</td><td>'+Math.round(A[i])+'</td><td>'+(d>0?'+':'')+d+'</td></tr>'}).join('');
+ $('#text').textContent='Reading grid '+w+' × '+h+' px. Allow about '+v.allowance+' px per point, plus perspective and pose uncertainty. The difference is the study minus the photo. Rows round independently. The cameras stay fixed.';
+}
+window.onhashchange=show; show();
+</script></html>

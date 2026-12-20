@@ -1,0 +1,236 @@
+{
+ "order": [
+  "forward lower corner",
+  "aft lower corner",
+  "aft upper corner",
+  "taper centre"
+ ],
+ "meaning": [
+  "fraction of the lower edge forward from its aft corner",
+  "fraction of the rear edge below the lower corner"
+ ],
+ "inherited": [
+  "2d5498ce4d7b551b2201cc4e83de6da3f83a7539038aafb978a9df04c129bc5a",
+  "31bfac3f01ff5bd85bb49d66ea63231a021d91cfca22cacf320be02b9c5252ef"
+ ],
+ "comparisons": {
+  "M": {
+   "crop": [
+    2825,
+    1150,
+    507,
+    394
+   ],
+   "photo": {
+    "points": [
+     [
+      191.0,
+      324.0
+     ],
+     [
+      334.0,
+      314.0
+     ],
+     [
+      361.0,
+      136.0
+     ],
+     [
+      239.0,
+      353.0
+     ]
+    ],
+    "placement": [
+     0.6296,
+     0.1837
+    ],
+    "low": [
+     0.5696,
+     0.1421
+    ],
+    "high": [
+     0.6854,
+     0.2285
+    ]
+   },
+   "model": {
+    "points": [
+     [
+      136.056,
+      308.025
+     ],
+     [
+      279.719,
+      280.699
+     ],
+     [
+      290.352,
+      128.907
+     ],
+     [
+      182.836,
+      317.382
+     ]
+    ],
+    "placement": [
+     0.6654,
+     0.1219
+    ],
+    "low": [
+     0.612,
+     0.0708
+    ],
+    "high": [
+     0.7139,
+     0.1781
+    ]
+   }
+  },
+  "P": {
+   "crop": [
+    1574,
+    1526,
+    455,
+    410
+   ],
+   "photo": {
+    "points": [
+     [
+      330.0,
+      186.0
+     ],
+     [
+      238.0,
+      302.0
+     ],
+     [
+      143.0,
+      244.0
+     ],
+     [
+      313.0,
+      241.0
+     ]
+    ],
+    "placement": [
+     0.6203,
+     0.1888
+    ],
+    "low": [
+     0.5541,
+     0.1045
+    ],
+    "high": [
+     0.6876,
+     0.287
+    ]
+   },
+   "model": {
+    "points": [
+     [
+      346.814,
+      130.115
+     ],
+     [
+      248.901,
+      231.539
+     ],
+     [
+      168.264,
+      185.932
+     ],
+     [
+      319.442,
+      179.224
+     ]
+    ],
+    "placement": [
+     0.5881,
+     0.1607
+    ],
+    "low": [
+     0.5187,
+     0.0604
+    ],
+    "high": [
+     0.6577,
+     0.282
+    ]
+   }
+  },
+  "V": {
+   "crop": [
+    1550,
+    604,
+    900,
+    560
+   ],
+   "photo": {
+    "points": [
+     [
+      767.292,
+      395.642
+     ],
+     [
+      237.577,
+      435.468
+     ],
+     [
+      130.04,
+      164.649
+     ],
+     [
+      570.0,
+      475.0
+     ]
+    ],
+    "placement": [
+     0.5806,
+     0.2314
+    ],
+    "low": [
+     0.5613,
+     0.2035
+    ],
+    "high": [
+     0.5991,
+     0.2605
+    ]
+   },
+   "model": {
+    "points": [
+     [
+      961.686,
+      315.123
+     ],
+     [
+      430.292,
+      356.029
+     ],
+     [
+      334.644,
+      132.903
+     ],
+     [
+      765.874,
+      376.321
+     ]
+    ],
+    "placement": [
+     0.5955,
+     0.2001
+    ],
+    "low": [
+     0.5763,
+     0.1674
+    ],
+    "high": [
+     0.6138,
+     0.2347
+    ]
+   }
+  }
+ },
+ "sensitivity": "Vary the four contributing picks by plus or minus three crop pixels in all 256 corner combinations. V projects the earlier wide-image picks into its crop. These ranges omit parallax, crop choice, curved surfaces and identification error.",
+ "limits": "Approximate points on photos, mesh points for both lower corners and the taper centre on 23. No measured dimensions. The 22 overlays omit the absent feature. L is too small to score."
+}

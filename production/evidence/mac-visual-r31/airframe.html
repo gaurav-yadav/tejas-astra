@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>31 · Fin and stance · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--celadon:#abefde;--amber:#fed58f}
+main{max-width:1690px}
+h1{margin:16px 0 6px;font-size:clamp(1.7rem,3vw,2.7rem)}
+header{padding-bottom:10px}
+#sets{margin:14px 0 9px}
+#sets button{border-radius:40px;padding-inline:1.15em}
+#angles{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#angles button{font-size:.92rem;min-height:35px}
+#caption{margin:13px 0 4px;display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#caption h2{font-size:1.35rem}
+#desc{max-width:112ch}
+#tools{border-top:1px solid var(--rule);margin-top:12px;padding:11px 0 5px}
+#tools button,#tools select{min-height:35px;font-size:.91rem}
+#view{display:grid;gap:13px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#view.single{max-width:min(100%,960px);margin:auto}
+.media{background:#020609;border:1px solid #243543}
+.media>a{display:block;width:100%;height:100%;position:absolute;inset:0}
+.media img{object-fit:fill}
+.media a:focus-visible{outline-offset:-4px}
+.divider{position:absolute;top:0;bottom:0;width:2px;background:var(--mint);box-shadow:0 0 3px #0c131b;pointer-events:none}
+.media .edge{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:21px;height:21px;font-size:12px;font-weight:750;line-height:17px;text-align:center;color:#07171b;background:var(--celadon);border:2px solid #0b2526;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 5px #0007}
+.pin.warm{background:var(--amber)}
+.missing{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:5px;padding:12px;background:#101a23;text-align:center;font-size:.9rem}
+#legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0}
+#legend b{margin-right:.42rem}
+#range{display:flex;align-items:center;gap:12px;width:min(100%,800px);margin:12px auto}
+#range input{flex:1;min-width:45px}
+#leg{max-width:120ch}
+#foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#foot .mini{margin-left:auto}
+@media(max-width:1090px){#view[data-n="3"]{grid-template-columns:1fr 1fr}#view[data-n="3"] figure:first-child{grid-column:1/-1;width:65%;margin:auto}}
+@media(max-width:720px){#view,#view[data-n="3"]{grid-template-columns:1fr;gap:7px}#view[data-n="3"] figure:first-child{width:100%}#sets{gap:6px}#sets button,#angles button,#tools button{font-size:.835rem;padding:.46em .66em;min-height:34px}#tools{gap:8px}#caption{gap:4px}#foot .mini{margin-left:0}.pin{width:17px;height:17px;font-size:10px;line-height:13px}}
+
+#view.square.single{max-width:min(100%,760px)}
+#view.square[data-n="2"]{max-width:1370px;margin:auto}
+#angles{margin:8px 0 12px}#foot{margin-top:18px}
+img{display:block}
+span.key{color:var(--mint);font-weight:bold}
+#view.detail{margin:auto;max-width:min(100%,calc(var(--n)*clamp(285px, 34vh, 465px)))}
+#view.oblique{margin:auto;max-width:min(100%,calc(var(--n)*clamp(365px, 56vh, 610px)))}
+#view.detail.single{max-width:min(100%,480px)}#view.oblique.single{max-width:min(100%,820px)}
+@media(max-width:780px){#view.detail,#view.oblique{max-width:100%}}
+</style></head><body>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; VISUAL 31</b>
+<nav><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r31/Tejas-Mk1-visual-r31.blend">Blender file</a><a href="airframe.md">Review notes</a><a href="review.html#cheekL/three/marks">Seat</a><a href="../mac-visual-r28/review.html#runR/three/marks">Profiles and gear</a></nav></header>
+<h1>Fin, trailing edges and stance</h1>
+<p>Compare the saved aircraft with the same view from 20, or from 21 in the full-span group. Select the other deflection to check how the seam reads as the rudder changes sides.</p>
+<nav id="sets" aria-label="Camera family"></nav><nav id="angles" aria-label="Camera match"></nav>
+<div class="bar" id="tools"><nav id="modes" aria-label="Comparison type"></nav>
+<nav aria-label="View controls">
+<button id="crop" hidden>Full frame</button><button id="marks">Landmarks</button><button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
+</nav></div><div id="caption"><h2 id="heading"></h2><output id="count"></output></div>
+<section id="view" aria-live="polite" aria-label="Exterior comparison"></section>
+<label id="range" hidden><span id="prior">Earlier</span><input type="range" min="0" max="100" value="50" aria-label="View divider">31</label>
+<div id="legend" hidden></div><p class="hint" id="explain"></p><p class="mini" id="extra"></p>
+<footer class="under" id="foot"><a id="credit" hidden target="_blank" rel="noopener noreferrer">Public source ↗</a><a href="airframe.json">Camera records</a><a href="wing-check.json">Wing checks</a><a href="motion-check.json">Air brakes</a><a href="surface-check.json">Gear</a><a href="../../flight/MAC_MOTION.md">Motion overview</a><span class="mini">Select an image to open the full frame. Arrow keys move between views.</span></footer>
+</main><script src="outer.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const groups={
+ "Cap and light": [
+  "AFP",
+  "V01",
+  "capL-0001",
+  "capR-0001",
+  "finLRake-0001",
+  "finRRake-0001"
+ ],
+ "Rudder": [
+  "edgeL-0373",
+  "edgeR-0373",
+  "tailFace-0373",
+  "edgeL-0421",
+  "edgeR-0421",
+  "tailFace-0421"
+ ],
+ "Full span": [
+  "rearWing-0349",
+  "rearWing-0373",
+  "rearWing-0397",
+  "rearWing-0421",
+  "rearWing-0445"
+ ],
+ "Stance and profile": [
+  "normalR-0001",
+  "normalL-0601",
+  "nose-0001",
+  "six-0001",
+  "threeL-0001",
+  "threeRPair-0001",
+  "aftR-0601",
+  "aftLPair-0601",
+  "top-0001"
+ ]
+}
+const order=Object.values(groups).flat()
+const data={
+ "AFP": [
+  "AFP",
+  "LA-5021 · right side",
+  "Look for the small dark triangle at the front of the projection and its stepped lower edge. The model cap is simpler. Light under the side lip varies strongly. The frame and studio light do not match.",
+  "https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2026/07/10/c02790f9-29a6-4a27-b66f-4fe89f1d40ea_e06fa845.jpg"
+ ],
+ "V01": [
+  "V01",
+  "Aviation Wall · 03:34",
+  "This sighting of the same aircraft also shows a small step and darker end on the projection. The broader dark field below the lip is treated as a shadow. Neither photograph establishes the opposite side or depth.",
+  "https://www.youtube.com/watch?v=og2wUpurALo&t=214s"
+ ],
+ "aftLPair-0601": [
+  "Aft with tanks",
+  "Aft with tanks · frame 601",
+  "Use the wipe to follow the stance and the outline across both versions. The front wheels and short door changed in 28 and the short joins in 30. Front support length and tyre size remain visual estimates. Check loading separately from the body line."
+ ],
+ "aftR-0601": [
+  "Aft right",
+  "Aft right · frame 601",
+  "Use the wipe to follow the stance and the outline across both versions. The front wheels and short door changed in 28 and the short joins in 30. Front support length and tyre size remain visual estimates. Check loading separately from the body line."
+ ],
+ "capL-0001": [
+  "Left end",
+  "Left front quarter · cap end",
+  "The smooth face of this small projection remains a simplification. The close cameras and both earlier renders share their lighting. Check the separate lip and lens behind it."
+ ],
+ "capR-0001": [
+  "Right end",
+  "Right front quarter · cap end",
+  "The smooth face of this small projection remains a simplification. The close cameras and both earlier renders share their lighting. Check the separate lip and lens behind it."
+ ],
+ "edgeL-0373": [
+  "Left 373",
+  "Left · rudder at 373",
+  "Compare 373 and 421 at the same angle. The seam and small dark foot line remain. The extreme poses are illustrative. No photograph in this review resolves the real gap at the same deflection."
+ ],
+ "edgeL-0421": [
+  "Left 421",
+  "Left · rudder at 421",
+  "Compare 373 and 421 at the same angle. The seam and small dark foot line remain. The extreme poses are illustrative. No photograph in this review resolves the real gap at the same deflection."
+ ],
+ "edgeR-0373": [
+  "Right 373",
+  "Right · rudder at 373",
+  "Compare 373 and 421 at the same angle. The seam and small dark foot line remain. The extreme poses are illustrative. No photograph in this review resolves the real gap at the same deflection."
+ ],
+ "edgeR-0421": [
+  "Right 421",
+  "Right · rudder at 421",
+  "Compare 373 and 421 at the same angle. The seam and small dark foot line remain. The extreme poses are illustrative. No photograph in this review resolves the real gap at the same deflection."
+ ],
+ "finLRake-0001": [
+  "Left light",
+  "Left side · grazing light",
+  "Changing the direction of the key changes the cast shadow below the lip. The bright flecks remain small. The fin shape and markings carry through."
+ ],
+ "finRRake-0001": [
+  "Right light",
+  "Right side · grazing light",
+  "Changing the direction of the key changes the cast shadow below the lip. The bright flecks remain small. The fin shape and markings carry through."
+ ],
+ "normalL-0601": [
+  "Left profile",
+  "Left profile · frame 601",
+  "Use the wipe to follow the stance and the outline across both versions. The front wheels and short door changed in 28 and the short joins in 30. Front support length and tyre size remain visual estimates. Check loading separately from the body line."
+ ],
+ "normalR-0001": [
+  "Right profile",
+  "Right profile · frame 1",
+  "Use the wipe to follow the stance and the outline across both versions. The front wheels and short door changed in 28 and the short joins in 30. Front support length and tyre size remain visual estimates. Check loading separately from the body line."
+ ],
+ "nose-0001": [
+  "Front",
+  "Front · frame 1",
+  "Use the wipe to follow the stance and the outline across both versions. The front wheels and short door changed in 28 and the short joins in 30. Front support length and tyre size remain visual estimates. Check loading separately from the body line."
+ ],
+ "six-0001": [
+  "Rear",
+  "Rear · frame 1",
+  "Use the wipe to follow the stance and the outline across both versions. The front wheels and short door changed in 28 and the short joins in 30. Front support length and tyre size remain visual estimates. Check loading separately from the body line."
+ ],
+ "tailFace-0373": [
+  "Rear 373",
+  "Rear · rudder at 373",
+  "Compare 373 and 421 at the same angle. The seam and small dark foot line remain. The extreme poses are illustrative. No photograph in this review resolves the real gap at the same deflection."
+ ],
+ "tailFace-0421": [
+  "Rear 421",
+  "Rear · rudder at 421",
+  "Compare 373 and 421 at the same angle. The seam and small dark foot line remain. The extreme poses are illustrative. No photograph in this review resolves the real gap at the same deflection."
+ ],
+ "threeL-0001": [
+  "Left quarter",
+  "Left quarter · frame 1",
+  "Use the wipe to follow the stance and the outline across both versions. The front wheels and short door changed in 28 and the short joins in 30. Front support length and tyre size remain visual estimates. Check loading separately from the body line."
+ ],
+ "threeRPair-0001": [
+  "Right with tanks",
+  "Right with tanks · frame 1",
+  "Use the wipe to follow the stance and the outline across both versions. The front wheels and short door changed in 28 and the short joins in 30. Front support length and tyre size remain visual estimates. Check loading separately from the body line."
+ ],
+ "top-0001": [
+  "Plan",
+  "Plan · frame 1",
+  "Use the wipe to follow the stance and the outline across both versions. The front wheels and short door changed in 28 and the short joins in 30. Front support length and tyre size remain visual estimates. Check loading separately from the body line."
+ ],
+ "rearWing-0349": [
+  "349",
+  "High rear · frame 349",
+  "Follow the wing edges, rudder and outer silhouette. The high view tends to hide the small deflections. The separate rudder group gives a closer angle. The earlier image comes from the 21 detail track."
+ ],
+ "rearWing-0373": [
+  "373",
+  "High rear · frame 373",
+  "Follow the wing edges, rudder and outer silhouette. The high view tends to hide the small deflections. The separate rudder group gives a closer angle. The earlier image comes from the 21 detail track."
+ ],
+ "rearWing-0397": [
+  "397",
+  "High rear · frame 397",
+  "Follow the wing edges, rudder and outer silhouette. The high view tends to hide the small deflections. The separate rudder group gives a closer angle. The earlier image comes from the 21 detail track."
+ ],
+ "rearWing-0421": [
+  "421",
+  "High rear · frame 421",
+  "Follow the wing edges, rudder and outer silhouette. The high view tends to hide the small deflections. The separate rudder group gives a closer angle. The earlier image comes from the 21 detail track."
+ ],
+ "rearWing-0445": [
+  "445",
+  "High rear · frame 445",
+  "Follow the wing edges, rudder and outer silhouette. The high view tends to hide the small deflections. The separate rudder group gives a closer angle. The earlier image comes from the 21 detail track."
+ ]
+}
+const labels={three:'All three',pair:'Photo + 31',ref:'Photo',change:'30 + 31',wipe:'Wipe','old':'30 only','current':'31 only'}
+let key='AFP',mode='change',pins=false,wide=false
+function elem(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+function button(id,title,active,action){
+ const btn=elem('button','',title);btn.setAttribute('aria-pressed',String(active));btn.onclick=action;$(id).append(btn)
+}
+function show(k,style,marks,write=true,full=false){
+ key=order.includes(k)&&pictures[k]?k:'AFP'
+ const p=pictures[key],set=Object.keys(groups).find(id=>groups[id].includes(key))
+ labels.change=p.earlier+' + 31';labels.old=p.earlier+' only';$('prior').textContent=p.earlier
+ const allowed=p.ref?['three','pair','ref','change','wipe','old','current']:['change','wipe','old','current']
+ mode=allowed.includes(style)?style:allowed[0];pins=!!(marks&&p.ref&&mode!=='wipe');wide=!!(full&&p.ref)
+ const listing=mode==='three'?['ref','old','current']:mode==='pair'?['ref','current']:mode==='change'?['old','current']:[mode]
+ for(const id of ['sets','angles','modes','view','legend'])$(id).replaceChildren()
+ for(const group in groups)button('sets',group,set===group,()=>show(groups[group][0]))
+ for(const lens of groups[set])button('angles',data[lens][0],key===lens,()=>show(lens,mode,pins,true,wide))
+ for(const kind of allowed)button('modes',labels[kind],mode===kind,()=>show(key,kind,pins,true,wide))
+ $('crop').hidden=!p.ref;$('crop').setAttribute('aria-pressed',String(wide));$('crop').textContent=wide?'Close crop':'Full frame'
+ $('marks').hidden=!p.ref||mode==='wipe';$('marks').setAttribute('aria-pressed',String(pins))
+ $('heading').textContent=data[key][1]
+ $('count').textContent='VIEW '+String(order.indexOf(key)+1).padStart(2,'0')+' / '+order.length+'   ·   FRAME '+p.frame
+ const credit=$('credit');credit.hidden=!data[key][3];if(data[key][3])credit.href=data[key][3]
+ const view=$('view');view.style.setProperty('--n',listing.length);view.dataset.n=listing.length
+ view.classList.toggle('single',listing.length===1);view.classList.toggle('detail',false);view.classList.toggle('oblique',!wide&&!!p.ref)
+ for(const kind of listing){
+   const ref=kind==='ref',wipe=kind==='wipe',plate=elem('figure'),cap=elem('figcaption'),media=elem('div','media')
+   const title=ref?(wide?'Reference frame':'Reference crop'):wipe?p.earlier+' · Earlier   /   31 · Current':kind==='old'?p.earlier+' · Earlier':'31 · Current'
+   const dimensions=ref?(wide?p.native:p.crop.slice(2)):(p.ref&&!wide?p.zone.slice(2):p.size)
+   cap.append(elem('b','',title),elem('small','',dimensions.join(' × ')))
+   plate.append(cap,media);view.append(plate);media.style.aspectRatio=dimensions.join(' / ')
+   function picture(code,container){
+     const im=new Image(),link=elem('a');im.alt=title+' · '+data[key][1]
+     link.href=p[code];link.rel='noopener';link.target='_blank'
+     if(p.ref&&!wide){
+       const [W,H]=code==='ref'?p.native:p.size,[x,y,w,h]=code==='ref'?p.crop:p.zone
+       im.style.width=(100*W/w)+'%';im.style.height=(100*H/h)+'%'
+       im.style.left=(-100*x/w)+'%';im.style.top=(-100*y/h)+'%'
+     }
+     im.onerror=()=>{
+       const msg=elem('div','missing',ref?'Original image is local to the research machine.':'Render unavailable.')
+       if(ref){const a=elem('a','','Open the public source');a.href=data[key][3];a.target='_blank';a.rel='noopener';msg.append(a)}
+       media.replaceChildren(msg)
+     }
+     im.src=p[code]
+     if(container===media){link.append(im);container.append(link)}else container.append(im)
+   }
+   picture(wipe?'current':kind,media)
+   if(wipe){const layer=elem('div','edge');picture('old',layer);media.append(layer,elem('div','divider'))}
+   if(pins){
+     const marks=ref?p.reference:p.location,part=ref?p.crop:p.zone
+     for(const [i,pt]of marks.entries()){
+       const pin=elem('span','pin'+(ref?' warm':''),String(i+1))
+       pin.style.left=100*(pt[0]+(wide?part[0]:0))/dimensions[0]+'%';pin.style.top=100*(pt[1]+(wide?part[1]:0))/dimensions[1]+'%'
+       pin.setAttribute('aria-label',p.names[i]);media.append(pin)
+     }
+   }
+ }
+ $('range').hidden=mode!=='wipe';move()
+ $('legend').hidden=!pins
+ if(pins)for(const [i,t]of p.names.entries()){
+   const name=elem('span','mini');name.append(elem('b','tag',String(i+1)),document.createTextNode(t));$('legend').append(name)
+ }
+ $('explain').textContent=data[key][2]
+ $('extra').textContent=p.ref?'Pins mark the same regions in each version. The photo and render picks are independent. Close comparisons are enlarged. Camera, lighting and configuration differ. Full frame restores the original views.':'Both versions use the same pose and light. These orthographic views compare the model at matching frames. The photo group addresses the cap only.'
+ if(write)history.replaceState(null,'','#'+key+'/'+mode+(pins?'/marks':'')+(wide?'/full':''))
+}
+function move(){
+ const n=$('range').querySelector('input').value
+ if(mode==='wipe'){
+   document.querySelector('.edge').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+   document.querySelector('.divider').style.left=n+'%'
+ }
+}
+function step(i){
+ const n=order[(order.length+order.indexOf(key)+i)%order.length]
+ show(n,!!pictures[key].ref===!!pictures[n].ref?mode:'',pins,true,wide)
+}
+function read(){
+ const [k,m,...d]=location.hash.slice(1).split('/')
+ show(k,m,d.includes('marks'),false,d.includes('full'))
+}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('marks').onclick=()=>show(key,mode,!pins,true,wide)
+$('crop').onclick=()=>show(key,mode,pins,true,!wide)
+$('range').querySelector('input').oninput=move
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+})
+read()
+</script></body></html>

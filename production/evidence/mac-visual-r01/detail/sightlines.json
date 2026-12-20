@@ -1,0 +1,652 @@
+{
+  "sha256": "e78f8b85e4040ab3f4dd2ea30df7de7048e7d4840fa082ac9c156d48e22a197a",
+  "method": "For each diagnostic PNG, select up to 384 exact-colour pixels per indicated class at uniform intervals in row-major order, including first and last. Trace their pixel centres using the paired camera into the unmodified study. Coordinates are zero based from top left. Counts identify visible examples, not a complete inventory. Antialiasing, hidden or transparent geometry and first-hit rays limit inference. A shared UV location may be visible on only one surface. The sill samples compare the orthographic inspection plane with the usual near clip along the very same rays.",
+  "diagnostics": {
+    "cheekR-rake-sheen.png": {
+      "ref": "cheekR-rake.png",
+      "sha256": "20b4a43b7fda90d7a144663a7db0a8ebf8d07e627437d4397c1e3650cf2cc08c",
+      "masks": {
+        "neutral shared": {
+          "pixels": 160788,
+          "ray_count": 384,
+          "first_surface": {
+            "Body": 338,
+            "Spine": 45,
+            "Cheek_R": 1
+          },
+          "sample_xy": {
+            "Body": [
+              213,
+              123
+            ],
+            "Spine": [
+              242,
+              224
+            ],
+            "Cheek_R": [
+              913,
+              768
+            ]
+          }
+        },
+        "active": {
+          "pixels": 72880,
+          "ray_count": 384,
+          "first_surface": {
+            "Cheek_R": 282,
+            "Body": 102
+          },
+          "sample_xy": {
+            "Body": [
+              1176,
+              453
+            ],
+            "Cheek_R": [
+              658,
+              644
+            ]
+          }
+        },
+        "active shared": {
+          "pixels": 0,
+          "ray_count": 0,
+          "first_surface": {},
+          "sample_xy": {}
+        }
+      }
+    },
+    "cheekL-rake-sheen.png": {
+      "ref": "cheekL-rake.png",
+      "sha256": "4f3f6a88fa5a75420d29e4d47d0bf69ed1166afcd15e6b5018dca4c9b863a079",
+      "masks": {
+        "neutral shared": {
+          "pixels": 160531,
+          "ray_count": 384,
+          "first_surface": {
+            "Body": 341,
+            "Spine": 42,
+            "Cheek_L": 1
+          },
+          "sample_xy": {
+            "Body": [
+              1352,
+              123
+            ],
+            "Spine": [
+              1463,
+              224
+            ],
+            "Cheek_L": [
+              722,
+              768
+            ]
+          }
+        },
+        "active": {
+          "pixels": 72915,
+          "ray_count": 384,
+          "first_surface": {
+            "Cheek_L": 282,
+            "Body": 102
+          },
+          "sample_xy": {
+            "Body": [
+              455,
+              454
+            ],
+            "Cheek_L": [
+              974,
+              645
+            ]
+          }
+        },
+        "active shared": {
+          "pixels": 0,
+          "ray_count": 0,
+          "first_surface": {},
+          "sample_xy": {}
+        }
+      }
+    },
+    "wholeR-day-sheen.png": {
+      "ref": "wholeR-day.png",
+      "sha256": "7864643579c54d651c91cb02ca94800fbb423126128236bb90c9eb829367a847",
+      "masks": {
+        "neutral shared": {
+          "pixels": 60494,
+          "ray_count": 384,
+          "first_surface": {
+            "Body": 334,
+            "FinBase": 38,
+            "Spine": 11,
+            "Cheek_R": 1
+          },
+          "sample_xy": {
+            "FinBase": [
+              381,
+              394
+            ],
+            "Body": [
+              423,
+              403
+            ],
+            "Spine": [
+              755,
+              421
+            ],
+            "Cheek_R": [
+              1295,
+              619
+            ]
+          }
+        },
+        "active": {
+          "pixels": 11533,
+          "ray_count": 384,
+          "first_surface": {
+            "Cheek_R": 271,
+            "Body": 113
+          },
+          "sample_xy": {
+            "Cheek_R": [
+              924,
+              615
+            ],
+            "Body": [
+              1388,
+              619
+            ]
+          }
+        },
+        "active shared": {
+          "pixels": 0,
+          "ray_count": 0,
+          "first_surface": {},
+          "sample_xy": {}
+        }
+      }
+    },
+    "wholeL-day-sheen.png": {
+      "ref": "wholeL-day.png",
+      "sha256": "96958c136dd5ce4ae78d98e65b33c77baf604803cef20d137a158aae3160444a",
+      "masks": {
+        "neutral shared": {
+          "pixels": 59501,
+          "ray_count": 384,
+          "first_surface": {
+            "Body": 337,
+            "FinBase": 28,
+            "Spine": 18,
+            "Cheek_L": 1
+          },
+          "sample_xy": {
+            "FinBase": [
+              1787,
+              390
+            ],
+            "Body": [
+              1760,
+              395
+            ],
+            "Spine": [
+              1416,
+              414
+            ],
+            "Cheek_L": [
+              898,
+              616
+            ]
+          }
+        },
+        "active": {
+          "pixels": 11351,
+          "ray_count": 384,
+          "first_surface": {
+            "Cheek_L": 279,
+            "Body": 105
+          },
+          "sample_xy": {
+            "Cheek_L": [
+              1234,
+              611
+            ],
+            "Body": [
+              785,
+              617
+            ]
+          }
+        },
+        "active shared": {
+          "pixels": 0,
+          "ray_count": 0,
+          "first_surface": {},
+          "sample_xy": {}
+        }
+      }
+    },
+    "v08-rake-sheen.png": {
+      "ref": "v08-rake.png",
+      "sha256": "1b48661f96499dd00471fdcdfeb067a2ef4775244ef52fea00f358bce6db780f",
+      "masks": {
+        "neutral shared": {
+          "pixels": 88425,
+          "ray_count": 384,
+          "first_surface": {
+            "Body": 314,
+            "Spine": 69,
+            "Cheek_R": 1
+          },
+          "sample_xy": {
+            "Spine": [
+              0,
+              234
+            ],
+            "Body": [
+              96,
+              257
+            ],
+            "Cheek_R": [
+              806,
+              792
+            ]
+          }
+        },
+        "active": {
+          "pixels": 104815,
+          "ray_count": 384,
+          "first_surface": {
+            "Cheek_R": 268,
+            "Body": 116
+          },
+          "sample_xy": {
+            "Body": [
+              947,
+              543
+            ],
+            "Cheek_R": [
+              496,
+              590
+            ]
+          }
+        },
+        "active shared": {
+          "pixels": 0,
+          "ray_count": 0,
+          "first_surface": {},
+          "sample_xy": {}
+        }
+      }
+    },
+    "top-day-sheen.png": {
+      "ref": "top-day.png",
+      "sha256": "c424d6357ff778afd60be624c940162ebe2e1d77de30d9d09fdb804853762644",
+      "masks": {
+        "neutral shared": {
+          "pixels": 100400,
+          "ray_count": 384,
+          "first_surface": {
+            "Body": 362,
+            "Spine": 11,
+            "FinBase": 11
+          },
+          "sample_xy": {
+            "Body": [
+              1109,
+              316
+            ],
+            "Spine": [
+              959,
+              383
+            ],
+            "FinBase": [
+              524,
+              539
+            ]
+          }
+        },
+        "active": {
+          "pixels": 48,
+          "ray_count": 48,
+          "first_surface": {
+            "Body": 48
+          },
+          "sample_xy": {
+            "Body": [
+              1359,
+              377
+            ]
+          }
+        },
+        "active shared": {
+          "pixels": 0,
+          "ray_count": 0,
+          "first_surface": {},
+          "sample_xy": {}
+        }
+      }
+    },
+    "shoulderR-day-sheen.png": {
+      "ref": "shoulderR-day.png",
+      "sha256": "9780534e09110986b9979586993dc4f4fddefe99fe1ea41dd9514fe399128d5e",
+      "masks": {
+        "neutral shared": {
+          "pixels": 71027,
+          "ray_count": 384,
+          "first_surface": {
+            "Body": 344,
+            "Spine": 39,
+            "Cheek_R": 1
+          },
+          "sample_xy": {
+            "Body": [
+              46,
+              224
+            ],
+            "Spine": [
+              99,
+              263
+            ],
+            "Cheek_R": [
+              605,
+              663
+            ]
+          }
+        },
+        "active": {
+          "pixels": 31078,
+          "ray_count": 384,
+          "first_surface": {
+            "Cheek_R": 263,
+            "Body": 121
+          },
+          "sample_xy": {
+            "Body": [
+              734,
+              511
+            ],
+            "Cheek_R": [
+              222,
+              547
+            ]
+          }
+        },
+        "active shared": {
+          "pixels": 0,
+          "ray_count": 0,
+          "first_surface": {},
+          "sample_xy": {}
+        }
+      }
+    },
+    "shoulderL-day-sheen.png": {
+      "ref": "shoulderL-day.png",
+      "sha256": "dbaf02420621fffd5c52f463b3823164140407cb1f129eb81cbecfd9fdbd54ef",
+      "masks": {
+        "neutral shared": {
+          "pixels": 70855,
+          "ray_count": 384,
+          "first_surface": {
+            "Body": 355,
+            "Spine": 28,
+            "Cheek_L": 1
+          },
+          "sample_xy": {
+            "Body": [
+              1871,
+              224
+            ],
+            "Spine": [
+              1832,
+              262
+            ],
+            "Cheek_L": [
+              1325,
+              662
+            ]
+          }
+        },
+        "active": {
+          "pixels": 31100,
+          "ray_count": 384,
+          "first_surface": {
+            "Cheek_L": 272,
+            "Body": 112
+          },
+          "sample_xy": {
+            "Body": [
+              1176,
+              511
+            ],
+            "Cheek_L": [
+              1697,
+              547
+            ]
+          }
+        },
+        "active shared": {
+          "pixels": 0,
+          "ray_count": 0,
+          "first_surface": {},
+          "sample_xy": {}
+        }
+      }
+    },
+    "wholeR-day-ink.png": {
+      "ref": "wholeR-day.png",
+      "sha256": "f79b9ca3410d8277565c29a97503730b21e7f605900378a503acbf000b71d3c2",
+      "masks": {
+        "active shared": {
+          "pixels": 3796,
+          "ray_count": 384,
+          "first_surface": {
+            "Body": 384
+          },
+          "sample_xy": {
+            "Body": [
+              437,
+              410
+            ]
+          }
+        }
+      }
+    },
+    "wholeL-day-ink.png": {
+      "ref": "wholeL-day.png",
+      "sha256": "66c98b141a7a55454f6a23e5aad026f4e0992f87cca4bf534bf14ab4901d099a",
+      "masks": {
+        "active shared": {
+          "pixels": 3729,
+          "ray_count": 384,
+          "first_surface": {
+            "Body": 384
+          },
+          "sample_xy": {
+            "Body": [
+              1731,
+              406
+            ]
+          }
+        }
+      }
+    },
+    "top-day-ink.png": {
+      "ref": "top-day.png",
+      "sha256": "4976191c78de683369d23bd223311720b4f4eed55a7ab294ae9cd09e0be41b3c",
+      "masks": {
+        "active shared": {
+          "pixels": 1228,
+          "ray_count": 384,
+          "first_surface": {
+            "Spine": 360,
+            "Body": 21,
+            "FinBase": 3
+          },
+          "sample_xy": {
+            "Spine": [
+              1081,
+              343
+            ],
+            "Body": [
+              928,
+              394
+            ],
+            "FinBase": [
+              519,
+              539
+            ]
+          }
+        }
+      }
+    }
+  },
+  "inside_day": {
+    "R": [
+      {
+        "pixel_xy": [
+          232,
+          110
+        ],
+        "section": "In_Visor_R",
+        "without_section": "In_Brace_R"
+      },
+      {
+        "pixel_xy": [
+          200,
+          278
+        ],
+        "section": "CanopyLiner_R",
+        "without_section": "In_Carrier"
+      },
+      {
+        "pixel_xy": [
+          200,
+          298
+        ],
+        "section": "In_SillLiner_R",
+        "without_section": "In_CombinerFoot"
+      },
+      {
+        "pixel_xy": [
+          900,
+          220
+        ],
+        "section": "CanopyLiner_R",
+        "without_section": "ShoulderPad_R"
+      },
+      {
+        "pixel_xy": [
+          900,
+          246
+        ],
+        "section": "In_SillLiner_R",
+        "without_section": "Backrest"
+      },
+      {
+        "pixel_xy": [
+          1580,
+          182
+        ],
+        "section": "CanopyLiner_R",
+        "without_section": "CabinAftLayer_R"
+      },
+      {
+        "pixel_xy": [
+          1580,
+          204
+        ],
+        "section": "In_SillLiner_R",
+        "without_section": "AftDeck"
+      },
+      {
+        "pixel_xy": [
+          1640,
+          186
+        ],
+        "section": "CanopyLiner_R",
+        "without_section": "AftDeck"
+      },
+      {
+        "pixel_xy": [
+          1660,
+          207
+        ],
+        "section": "Backdrop · Tarmac",
+        "without_section": "AftDeck"
+      }
+    ],
+    "L": [
+      {
+        "pixel_xy": [
+          1591,
+          110
+        ],
+        "section": "In_Visor_L",
+        "without_section": "In_Brace_L"
+      },
+      {
+        "pixel_xy": [
+          1623,
+          278
+        ],
+        "section": "CanopyLiner_L",
+        "without_section": "In_Carrier"
+      },
+      {
+        "pixel_xy": [
+          1623,
+          298
+        ],
+        "section": "In_SillLiner_L",
+        "without_section": "In_CombinerFoot"
+      },
+      {
+        "pixel_xy": [
+          923,
+          220
+        ],
+        "section": "CanopyLiner_L",
+        "without_section": "ShoulderPad_L"
+      },
+      {
+        "pixel_xy": [
+          923,
+          246
+        ],
+        "section": "In_SillLiner_L",
+        "without_section": "Backrest"
+      },
+      {
+        "pixel_xy": [
+          243,
+          182
+        ],
+        "section": "CanopyLiner_L",
+        "without_section": "CabinAftLayer_L"
+      },
+      {
+        "pixel_xy": [
+          243,
+          204
+        ],
+        "section": "In_SillLiner_L",
+        "without_section": "AftDeck"
+      },
+      {
+        "pixel_xy": [
+          183,
+          186
+        ],
+        "section": "CanopyLiner_L",
+        "without_section": "AftDeck"
+      },
+      {
+        "pixel_xy": [
+          163,
+          207
+        ],
+        "section": "Backdrop · Tarmac",
+        "without_section": "AftDeck"
+      }
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+ "source": "98a174012205992c87a2cb760b066227eb6abb2d7658a13e701330f98df72a75",
+ "method": "c800346741208caf3c7f83604b820a5e5862c8a22d896bdf55d63e00e8179264",
+ "script": "a69e6345c9a571e3dc8ac591af13ff720f89b2b573ffc822f372ae7e99f31d26",
+ "eye": [
+  2.913,
+  0,
+  2.681
+ ],
+ "eye_offsets": {
+  "centre": [
+   0,
+   0,
+   0
+  ],
+  "low": [
+   0,
+   0,
+   -0.052
+  ],
+  "high": [
+   0,
+   0,
+   0.047
+  ],
+  "left": [
+   0,
+   0.067,
+   0.012
+  ],
+  "right": [
+   0,
+   -0.067,
+   0.012
+  ],
+  "lowL": [
+   0,
+   0.067,
+   -0.052
+  ],
+  "lowR": [
+   0,
+   -0.067,
+   -0.052
+  ]
+ },
+ "angles": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+ "deck": "8c167d575f153d002436eb5df034c2ded6742b1b789ad971cdea7f7c505c122b",
+ "results": {
+  "left": {
+   "surface": "SM_TJ_In_Display_left",
+   "added": "SM_TJ_In_GlassEdge_L",
+   "forward_depth_art": [
+    0.00013984610268380493,
+    0.0016001276671886444
+   ],
+   "frame_contacts": 136,
+   "key_contacts": 0,
+   "display_contacts": 0,
+   "self_crossings": 0,
+   "eye": {
+    "centre": {
+     "behind_trim": 1734,
+     "additionally_masked": 1191,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "low": {
+     "behind_trim": 1730,
+     "additionally_masked": 1187,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "high": {
+     "behind_trim": 1741,
+     "additionally_masked": 927,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "left": {
+     "behind_trim": 1482,
+     "additionally_masked": 938,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "right": {
+     "behind_trim": 1739,
+     "additionally_masked": 926,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "lowL": {
+     "behind_trim": 1480,
+     "additionally_masked": 1208,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "lowR": {
+     "behind_trim": 1736,
+     "additionally_masked": 1194,
+     "ink_touched": 0,
+     "strong_touched": 0
+    }
+   },
+   "pixels": 73984,
+   "edge": 29007,
+   "strong": 24109,
+   "cards": 175
+  },
+  "right": {
+   "surface": "SM_TJ_In_Display_right",
+   "added": "SM_TJ_In_GlassEdge_R",
+   "forward_depth_art": [
+    0.00013984610268380493,
+    0.0016001276671886444
+   ],
+   "frame_contacts": 136,
+   "key_contacts": 0,
+   "display_contacts": 0,
+   "self_crossings": 0,
+   "eye": {
+    "centre": {
+     "behind_trim": 1908,
+     "additionally_masked": 1023,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "low": {
+     "behind_trim": 1906,
+     "additionally_masked": 1315,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "high": {
+     "behind_trim": 2185,
+     "additionally_masked": 1299,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "left": {
+     "behind_trim": 1916,
+     "additionally_masked": 736,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "right": {
+     "behind_trim": 1642,
+     "additionally_masked": 1050,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "lowL": {
+     "behind_trim": 1909,
+     "additionally_masked": 1023,
+     "ink_touched": 0,
+     "strong_touched": 0
+    },
+    "lowR": {
+     "behind_trim": 1638,
+     "additionally_masked": 1342,
+     "ink_touched": 0,
+     "strong_touched": 0
+    }
+   },
+   "pixels": 87616,
+   "edge": 25104,
+   "strong": 19058,
+   "cards": 165
+  }
+ },
+ "limit": "Rays to the centre of each source texel. Additional means unmasked by the existing frame. Ink is any linear RGB channel differing from the corner by over 0.00025 on any packed card, strong over 0.025. Excludes other blockers, filtering, field of view and simulator rendering."
+}

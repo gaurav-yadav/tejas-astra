@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>39 · Intake shoulders · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--celadon:#abefde;--amber:#fed58f}
+main{max-width:1690px}
+h1{margin:16px 0 6px;font-size:clamp(1.7rem,3vw,2.7rem)}
+header{padding-bottom:10px}
+#sets{margin:14px 0 9px}
+#sets button{border-radius:40px;padding-inline:1.15em}
+#angles{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#angles button{font-size:.92rem;min-height:35px}
+#caption{margin:13px 0 4px;display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#caption h2{font-size:1.35rem}
+#desc{max-width:112ch}
+#tools{border-top:1px solid var(--rule);margin-top:12px;padding:11px 0 5px}
+#tools button,#tools select{min-height:35px;font-size:.91rem}
+#view{display:grid;gap:13px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#view.single{max-width:min(100%,960px);margin:auto}
+.media{background:#020609;border:1px solid #243543}
+.media>a{display:block;width:100%;height:100%;position:absolute;inset:0}
+.media img{object-fit:fill}
+.media a:focus-visible{outline-offset:-4px}
+.divider{position:absolute;top:0;bottom:0;width:2px;background:var(--mint);box-shadow:0 0 3px #0c131b;pointer-events:none}
+.media .edge{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:21px;height:21px;font-size:12px;font-weight:750;line-height:17px;text-align:center;color:#07171b;background:var(--celadon);border:2px solid #0b2526;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 5px #0007}
+.pin.warm{background:var(--amber)}
+.pin.offset{--d:-1;--tone:var(--celadon);transform:translate(calc(-50% + var(--d)*26px),-50%);overflow:visible}
+.pin.warm.offset{--tone:var(--amber)}
+.pin.offset:nth-of-type(2){--d:1}
+.pin.offset:before,.pin.offset:after{position:absolute;content:'';background:var(--tone);box-shadow:0 0 1px #000}
+.pin.offset:before{width:18px;height:1.4px;left:calc(50% - 9px - var(--d)*18px);top:calc(50% - .7px)}
+.pin.offset:after{width:4px;height:4px;left:calc(50% - 2px - var(--d)*26px);top:calc(50% - 2px);border-radius:50%;outline:1px solid #061519}
+.missing{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:5px;padding:12px;background:#101a23;text-align:center;font-size:.9rem}
+#legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0}
+#legend b{margin-right:.42rem}
+#range{display:flex;align-items:center;gap:12px;width:min(100%,800px);margin:12px auto}
+#range input{flex:1;min-width:45px}
+#leg{max-width:120ch}
+#foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#foot .mini{margin-left:auto}
+@media(max-width:1090px){#view[data-n="3"]{grid-template-columns:1fr 1fr}#view[data-n="3"] figure:first-child{grid-column:1/-1;width:65%;margin:auto}}
+@media(max-width:720px){#view,#view[data-n="3"]{grid-template-columns:1fr;gap:7px}#view[data-n="3"] figure:first-child{width:100%}#sets{gap:6px}#sets button,#angles button,#tools button{font-size:.835rem;padding:.46em .66em;min-height:34px}#tools{gap:8px}#caption{gap:4px}#foot .mini{margin-left:0}.pin{width:17px;height:17px;font-size:10px;line-height:13px}}
+
+#view.square.single{max-width:min(100%,760px)}
+#view.square[data-n="2"]{max-width:1370px;margin:auto}
+#angles{margin:8px 0 12px}#foot{margin-top:18px}
+img{display:block}
+span.key{color:var(--mint);font-weight:bold}
+#view.detail{margin:auto;max-width:min(100%,calc(var(--n)*clamp(285px, 34vh, 465px)))}
+#view.oblique{margin:auto;max-width:min(100%,calc(var(--n)*clamp(365px, 56vh, 610px)))}
+#view.detail.single{max-width:min(100%,480px)}#view.oblique.single{max-width:min(100%,820px)}
+@media(max-width:780px){#view.detail,#view.oblique{max-width:100%}}
+</style></head><body>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL &nbsp; 39</b>
+<nav><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r39/Tejas-Mk1-visual-r39.blend">Blender file</a><a href="review.md">Review notes</a><a href="../mac-visual-r38/review.html#port/three/upper">38 · Display edges</a><a href="#both/change">Front ↗</a></nav></header>
+<h1>Intake shoulders</h1>
+<p>Compare the space between the inner wing and the intake lip on both sides. Use Full frame for camera context or Wipe for the shape change.</p>
+<nav id="sets" aria-label="Camera family"></nav><nav id="angles" aria-label="Camera match"></nav>
+<div class="bar" id="tools"><nav id="modes" aria-label="Comparison type"></nav>
+<nav aria-label="View controls">
+<button id="crop" hidden>Full frame</button><button id="marks">Landmarks</button><button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
+</nav></div><div id="caption"><h2 id="heading"></h2><output id="count"></output></div>
+<section id="view" aria-live="polite" aria-label="Intake shoulders comparisons"></section>
+<label id="range" hidden>38<input type="range" min="0" max="100" value="50" aria-label="View divider">39</label>
+<div id="legend" hidden></div><p class="hint" id="explain"></p><p class="mini" id="extra"></p>
+<footer class="under" id="foot"><a id="credit" hidden target="_blank" rel="noopener noreferrer">Public source ↗</a><a href="captures.json">Camera records</a><a href="tip.html#R/low/blend">Lower join ↗</a> <a href="root-check.json">Join checks</a> <a href="band-39.json">Rim test</a> <a href="poses.json">Camera estimates</a><a href="canopy-check.json">Canopy</a><a href="display-check.json">Displays</a><a href="../../flight/cockpit/RESEARCH.md">Cockpit research</a><span class="mini">Select an image to open the full frame. Arrow keys move between views.</span></footer>
+</main><script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const groups={
+ "Matched photos": [
+  "meena",
+  "taxi",
+  "ahead",
+  "singapore",
+  "early",
+  "parked",
+  "v08",
+  "v07"
+ ],
+ "Shape": [
+  "both",
+  "whole",
+  "top",
+  "under",
+  "below"
+ ],
+ "Under the wing": [
+  "sideR",
+  "sideL",
+  "acrossR",
+  "acrossL",
+  "lowerR",
+  "lowerL",
+  "belowR",
+  "belowL"
+ ],
+ "Grazing and high": [
+  "crossR",
+  "crossL",
+  "aboveR",
+  "aboveL"
+ ],
+ "Camera tests": [
+  "up",
+  "down"
+ ]
+}
+const order=Object.values(groups).flat()
+const data={
+ "meena": [
+  "Port · 07:30",
+  "Port intake · approaching the camera",
+  "Follow the strip between the first two points. It was almost lost in 38. The mouth now starts lower. The opening still sits further out than in this estimated match. The probe, tanks and number differ.",
+  "https://www.youtube.com/watch?v=DehzNw_W7CA&t=450s"
+ ],
+ "taxi": [
+  "Right · 00:25",
+  "Starboard intake · taxi",
+  "The upper edge now curves into the shoulder below the wing. The inner channel in the photograph is darker. Use Full frame to see where the canopy and nose still drift.",
+  "https://www.youtube.com/watch?v=og2wUpurALo&t=25s"
+ ],
+ "ahead": [
+  "Right · 00:14",
+  "Nearly ahead · same taxi sequence",
+  "The intake sits farther below the wing and the belly line is less exposed. The upper band looks deeper in the source. The plate catches glare in the original image.",
+  "https://www.youtube.com/watch?v=og2wUpurALo&t=14s"
+ ],
+ "singapore": [
+  "Singapore",
+  "Opposite side · air show arrival",
+  "The upper arc and lower kick are easier to distinguish. This small picture tests the shape at a different angle. The centre tank, lighting and placement of the probe limit the comparison.",
+  "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1797867&lang=2&reg=48"
+ ],
+ "early": [
+  "Earlier jet",
+  "Higher view · earlier aircraft",
+  "The wider curve above the warning artwork is clearer. A dark wedge beside the last two cross marks is still conspicuous. The earlier aircraft and the model have different fittings.",
+  "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+ ],
+ "parked": [
+  "LA-5022",
+  "Parked aircraft · Tarang Shakti",
+  "The wing almost touched the top lip in this view of 38. The camera is low and a person obscures some nose landmarks. The opening in the photograph spans only a few dozen pixels.",
+  "https://commons.wikimedia.org/wiki/File:Air_Marshal_AP_SIngh_posing_with_HAL_Tejas_%28LA5022%29_of_18_squadron_during_Ex_Tarangshakti_2024.jpg"
+ ],
+ "v08": [
+  "V08 · Profile",
+  "Where the wing ends",
+  "Compare the forward end of the wing root beneath the canopy, the body grille above the root, and the intake beneath it. The wing and the grille stay fixed. The triangle sits lower. A tank conceals part of the underside in the photo.",
+  "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+ ],
+ "v07": [
+  "V07 · Quarter",
+  "The shoulder from ahead of the wing",
+  "The mouth now has more room under the wing. The upper band remains narrower than the photographed one. The original crop and the approximate parallel projection limit the comparison.",
+  "https://www.youtube.com/watch?v=og2wUpurALo&t=30s"
+ ],
+ "both": [
+  "Front",
+  "Both openings head on",
+  "Compare the width and floor of each mouth relative to the belly. The gear doors frame this view. The new rim catches a thinner line of light."
+ ],
+ "top": [
+  "Above",
+  "What the wing hides",
+  "The upper wing outline, root tips and grilles are unchanged. The forward shoulder remains mostly concealed."
+ ],
+ "under": [
+  "Below",
+  "Both shoulders from underneath",
+  "Follow the round lower edges towards the gear area. Check the retained body joins and the ends of the dividers."
+ ],
+ "below": [
+  "Low front",
+  "Under the nose",
+  "Compare the approach to the lower edge of each lip. The short marks inside the gap still read as small bars under some light."
+ ],
+ "whole": [
+  "Whole",
+  "At aircraft scale",
+  "Watch the relative weight of the nose, below-wing openings and outer delta. A close-up correction should hold together at distance."
+ ],
+ "up": [
+  "Higher fit",
+  "Port camera · two degrees higher",
+  "One camera angle was displaced by two degrees and the remaining free terms were refitted. The nose and canopy registration is poorer. Check how much shoulder still shows."
+ ],
+ "down": [
+  "Lower fit",
+  "Port camera · two degrees lower",
+  "Repeat the sensitivity check in the opposite direction. The photograph does not fix the eye height. The appearance of the shadow changes."
+ ],
+ "acrossL": [
+  "Across · L",
+  "Port · across",
+  "Look for a continuous curve above the opening and an even turn around the rim. The existing warning artwork has been remapped to keep it off the new arc."
+ ],
+ "acrossR": [
+  "Across · R",
+  "Starboard · across",
+  "Look for a continuous curve above the opening and an even turn around the rim. The existing warning artwork has been remapped to keep it off the new arc."
+ ],
+ "lowerL": [
+  "Low · L",
+  "Port · low",
+  "Look back between the divider and body. The low crosspiece rises towards the fuselage. Its shadow can exaggerate its apparent thickness."
+ ],
+ "lowerR": [
+  "Low · R",
+  "Starboard · low",
+  "Look back between the divider and body. The low crosspiece rises towards the fuselage. Its shadow can exaggerate its apparent thickness."
+ ],
+ "crossL": [
+  "Grazing · L",
+  "Port · grazing",
+  "Light skims the curve where the intake enters the side. Look at the narrow turn above the lip and the seam on the painted face."
+ ],
+ "crossR": [
+  "Grazing · R",
+  "Starboard · grazing",
+  "Light skims the curve where the intake enters the side. Look at the narrow turn above the lip and the seam on the painted face."
+ ],
+ "aboveL": [
+  "High · L",
+  "Port · high",
+  "The wing largely hides the new crown. Check the transition at its inboard end and the unchanged shoulder vent."
+ ],
+ "aboveR": [
+  "High · R",
+  "Starboard · high",
+  "The wing largely hides the new crown. Check the transition at its inboard end and the unchanged shoulder vent."
+ ],
+ "sideL": [
+  "Side · L",
+  "Port · side",
+  "The triangle now follows the new lower rim. The panel crossing the triangle in the photograph remains faint and aft on this version."
+ ],
+ "sideR": [
+  "Side · R",
+  "Starboard · side",
+  "The triangle now follows the new lower rim. The panel crossing the triangle in the photograph remains faint and aft on this version."
+ ],
+ "belowL": [
+  "Underwing · L",
+  "Port · underwing",
+  "Check the underside of the junction and the width of the shadowed gap. No extra vertical plate was retained over the lettering."
+ ],
+ "belowR": [
+  "Underwing · R",
+  "Starboard · underwing",
+  "Check the underside of the junction and the width of the shadowed gap. No extra vertical plate was retained over the lettering."
+ ]
+}
+const labels={three:'All three',pair:'Photo + 39',ref:'Photo',change:'38 + 39',wipe:'Wipe','38':'38 only','39':'39 only'}
+let key='meena',mode='change',pins=false,wide=false
+function elem(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+function button(id,title,active,action){
+ const btn=elem('button','',title);btn.setAttribute('aria-pressed',String(active));btn.onclick=action;$(id).append(btn)
+}
+function show(k,style,marks,write=true,full=false){
+ key=order.includes(k)&&pictures[k]?k:'meena'
+ const p=pictures[key],set=Object.keys(groups).find(id=>groups[id].includes(key))
+ const allowed=p.ref?['three','pair','ref','change','wipe','38','39']:['change','wipe','38','39']
+ mode=allowed.includes(style)?style:allowed[0];pins=!!(marks&&p.ref&&mode!=='wipe');wide=!!(full&&p.ref)
+ const listing=mode==='three'?['ref','38','39']:mode==='pair'?['ref','39']:mode==='change'?['38','39']:[mode]
+ for(const id of ['sets','angles','modes','view','legend'])$(id).replaceChildren()
+ for(const group in groups)button('sets',group,set===group,()=>show(groups[group][0]))
+ for(const lens of groups[set])button('angles',data[lens][0],key===lens,()=>show(lens,mode,pins,true,wide))
+ for(const kind of allowed)button('modes',labels[kind],mode===kind,()=>show(key,kind,pins,true,wide))
+ $('crop').hidden=!p.ref;$('crop').setAttribute('aria-pressed',String(wide));$('crop').textContent=wide?'Close crop':'Full frame'
+ $('marks').hidden=!p.ref||mode==='wipe';$('marks').setAttribute('aria-pressed',String(pins))
+ $('heading').textContent=data[key][1]
+ $('count').textContent='VIEW '+String(order.indexOf(key)+1).padStart(2,'0')+' / '+order.length+'   ·   FRAME '+p.frame
+ const credit=$('credit');credit.hidden=!data[key][3];if(data[key][3])credit.href=data[key][3]
+ const view=$('view');view.style.setProperty('--n',listing.length);view.dataset.n=listing.length
+ view.classList.toggle('single',listing.length===1);view.classList.toggle('detail',false);view.classList.toggle('oblique',!wide&&!!p.ref)
+ for(const kind of listing){
+   const ref=kind==='ref',wipe=kind==='wipe',plate=elem('figure'),cap=elem('figcaption'),media=elem('div','media')
+   const title=ref?(wide?'Reference frame':'Reference crop'):wipe?'38 · Previous   /   39 · Revised':kind==='38'?'38 · Previous':'39 · Revised'
+   const dimensions=ref?(wide?p.native:p.crop.slice(2)):(p.ref&&wide?p.full.size:p.size)
+   cap.append(elem('b','',title),elem('small','',dimensions.join(' × ')))
+   plate.append(cap,media);view.append(plate);media.style.aspectRatio=dimensions.join(' / ')
+   function picture(code,container){
+     const im=new Image(),link=elem('a');im.alt=title+' · '+data[key][1]
+     link.href=wide&&code!=='ref'&&p.full?p.full[code]:p[code];link.rel='noopener';link.target='_blank'
+     if(p.ref&&!wide){
+       const [W,H]=code==='ref'?p.native:p.size,[x,y,w,h]=code==='ref'?p.crop:p.zone
+       im.style.width=(100*W/w)+'%';im.style.height=(100*H/h)+'%'
+       im.style.left=(-100*x/w)+'%';im.style.top=(-100*y/h)+'%'
+     }
+     im.onerror=()=>{
+       const msg=elem('div','missing',ref?'Original image is local to the research machine.':'Render unavailable.')
+       if(ref){const a=elem('a','','Open the public source');a.href=data[key][3];a.target='_blank';a.rel='noopener';msg.append(a)}
+       media.replaceChildren(msg)
+     }
+     im.src=link.href
+     if(container===media){link.append(im);container.append(link)}else container.append(im)
+   }
+   picture(wipe?'39':kind,media)
+   if(wipe){const layer=elem('div','edge');picture('38',layer);media.append(layer,elem('div','divider'))}
+   if(pins){
+     const marks=ref?p.reference:wide?p.full.location[kind]:p.location[kind],part=ref?p.crop:p.zone
+     for(const [i,pt]of marks.entries()){
+       const pin=elem('span','pin'+(ref?' warm':''),String(i+1))
+       pin.style.left=100*(pt[0]+(wide?part[0]:0))/dimensions[0]+'%';pin.style.top=100*(pt[1]+(wide?part[1]:0))/dimensions[1]+'%'
+       if(i<2&&!['v07','v08'].includes(key))pin.classList.add('offset')
+       pin.setAttribute('aria-label',p.names[i]);media.append(pin)
+     }
+   }
+ }
+ $('range').hidden=mode!=='wipe';move()
+ $('legend').hidden=!pins
+ if(pins)for(const [i,t]of p.names.entries()){
+   const name=elem('span','mini');name.append(elem('b','tag',String(i+1)),document.createTextNode(t));$('legend').append(name)
+ }
+ $('explain').textContent=data[key][2]
+ $('extra').textContent=p.ref?"Photographs stay local. Perspective views use hand-picked photo edges and projected model points. V07 and V08 use visual picks on older profile fits. Lights, gear stance and aircraft standard vary.":"Both versions share the same camera and lighting. The wing, grille and main body stay fixed. Only the intake and nearby joins change."
+ if(write)history.replaceState(null,'','#'+key+'/'+mode+(pins?'/marks':'')+(wide?'/full':''))
+}
+function move(){
+ const n=$('range').querySelector('input').value
+ if(mode==='wipe'){
+   document.querySelector('.edge').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+   document.querySelector('.divider').style.left=n+'%'
+ }
+}
+function step(i){
+ const n=order[(order.length+order.indexOf(key)+i)%order.length]
+ show(n,!!pictures[key].ref===!!pictures[n].ref?mode:'',pins,true,wide)
+}
+function read(){
+ const [k,m,...d]=location.hash.slice(1).split('/')
+ show(k,m,d.includes('marks'),false,d.includes('full'))
+}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('marks').onclick=()=>show(key,mode,!pins,true,wide)
+$('crop').onclick=()=>show(key,mode,pins,true,!wide)
+$('range').querySelector('input').oninput=move
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+})
+read()
+</script></body></html>

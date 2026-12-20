@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stance and fin · Tejas Mk1 · 20</title>
+<link href="../mac-visual-r12/look.css" rel="stylesheet">
+<style>
+body{background:#0b131b}main{max-width:1620px}
+h1{margin:0}.title{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin:21px 0}
+#categories>button{border-radius:7px;padding:.6em 1em}
+#choices{border-top:1px solid var(--rule);padding-top:13px}
+#choices button,#modes button,.miniBar button{font-size:14px;min-height:35px}
+#modes{margin:0}
+#view{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:14px}
+#view figcaption{font-size:.96rem}#view[data-n="1"]{max-width:1360px;margin:auto}
+#view.tall{max-width:1440px;margin:auto}#view.tall[data-n="2"]{max-width:1260px}.tall[data-n="1"]{max-width:715px!important}
+.media a,.layer{display:block;position:absolute;inset:0;overflow:hidden}
+#view img{user-select:none;-webkit-user-drag:none;pointer-events:none}
+.tag{letter-spacing:.05em}
+.comparison{touch-action:pan-y;cursor:ew-resize}
+.divider{position:absolute;top:0;height:100%;width:2px;background:var(--mint);box-shadow:0 0 5px #092029;pointer-events:none}
+.divider:after{content:"↔";position:absolute;top:46%;left:-17px;font-size:22px;font-weight:700;color:#0a2427;width:35px;height:35px;background:var(--mint);border-radius:50%;display:grid;place-items:center}
+#slide{margin:8px auto 0;max-width:1360px}#pct,#seek{flex:1}
+.badge{position:absolute;width:11px;height:11px;border:2px solid #ffce7b;border-radius:50%;background:#0e1c2144;box-shadow:0 0 0 1px #16303a;transform:translate(-50%,-50%);color:#ffcd73;pointer-events:none}
+.badge b{font:700 11px/1.4 -apple-system,sans-serif;position:absolute;bottom:12px;left:50%;background:#0a171ee8;padding:1px 6px;border-radius:3px;transform:translateX(-50%);white-space:nowrap}
+.badge.below b{bottom:auto;top:12px}
+.badge.fixed{border-color:var(--mint);color:var(--mint)}
+#stats{border:1px solid var(--rule);border-radius:9px;padding:14px;overflow:auto}
+.tabular{font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{padding:.34em .47em;text-align:right}th:first-child,td:first-child{text-align:left}
+td:last-child,.cell{color:var(--mint)}th{font-size:.89rem;color:var(--sub)}tr+tr{border-top:1px solid #243745}
+#text{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(370px,1fr);gap:3vw;margin-top:16px}
+#soil{margin-top:6px}#text h2{margin:3px 0 11px}#text p{max-width:85ch;margin:.45em 0}
+#text #focus{color:#eaf1f4}#text #numbers{display:flex;flex-wrap:wrap;gap:5px;justify-content:space-between}
+#stats p,#meta{font-size:.87rem}#meta{letter-spacing:.04em;text-transform:uppercase;color:#a3dcd2;margin:0}
+#movie{max-width:1450px;margin:auto}video{aspect-ratio:32/9}#play{min-width:78px}#steps{justify-content:center}
+#help{font-size:.88rem;margin:9px 0;color:var(--sub)}
+[hidden]{display:none!important}
+#gallery .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.tiles button{padding:0 0 7px;overflow:hidden}#gallery img{height:132px;width:100%;object-fit:contain;background:#202d3a;margin-bottom:5px}
+#photoIssue{position:absolute;inset:0;background:#1d2d3b;padding:5%;display:flex;align-items:center;justify-content:center;text-align:center}
+@media(max-width:1080px){.title{margin:14px 0}#text{grid-template-columns:1fr}#categories{gap:5px}}
+@media(max-width:840px){#view{grid-template-columns:1fr}#view[data-n="3"]{max-width:660px}.badge b{display:none}#categories>button,#choices>button,#modes>button{padding:.47em .59em;font-size:14px}#choices{padding-top:9px}.badge{height:8px;width:8px}#stats{padding:7px}td,th{padding:.34em;font-size:.88rem}figcaption small{font-size:.8rem}}
+@media(max-width:540px){header nav{gap:11px}#choices{gap:5px}#categories,.bar,.title,.row,#modes{gap:5px}#modes button,#choices button,#categories button,.miniBar button{font-size:13px;min-height:32px}#categories{width:100%}.tag{font-size:.73rem}#view figure figcaption{font-size:.84rem}#view{gap:6px}#help{font-size:.8rem}#view img{image-rendering:auto}.divider:after{width:26px;height:26px;left:-12px;top:39%;font-size:17px}#gallery .tiles{grid-template-columns:1fr 1fr}.tiles button{font-size:.82rem}#gallery img{height:100px}}
+</style></head>
+<body><main>
+<header><b>TEJAS MK1 &nbsp; / &nbsp; MAC VISUAL 20</b><nav><a href="../mac-visual-r19/review.html#pane/373/wipe">19 · Cockpit</a><a href="../mac-visual-r09/height.html">Earlier picks</a><a href="review.md">Findings</a><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r20/Tejas-Mk1-visual-r20.blend">Blender file</a></nav></header>
+<div class="title"><h1>Stance and fin</h1><nav id="categories" aria-label="Groups"></nav></div>
+<nav id="choices" aria-label="Camera"></nav>
+<div class="bar"><nav id="modes" aria-label="Compare"></nav><div class="row miniBar" id="tools"><button id="pin">Landmarks</button><button id="tail">Zoom tail</button><button id="fit">Lock floor</button></div></div>
+<section id="view" aria-label="Comparisons"></section>
+<div id="slide" class="row" hidden><span class="tag" id="start"></span><input type="range" id="pct" aria-label="Position of comparison split" value="50" min="0" max="100"><span class="tag">20</span></div>
+<section id="movie" hidden><div class="bar"><span>19 · Before</span><span class="tag">24 FPS &nbsp; / &nbsp; SAME CAMERA</span><span>20 · Selected</span></div>
+<video playsinline preload="metadata" muted id="clip" aria-label="Grounded stance comparison, 19 on the left and 20 on the right"></video>
+<div class="row miniBar"><button id="play">Play</button><button id="back" aria-label="Previous frame">−1</button><button id="next" aria-label="Next frame">+1</button><input id="seek" type="range" aria-label="Frame"><output id="time"></output><button id="speed">1×</button></div>
+<div id="steps" class="row miniBar"></div></section>
+<div id="text"><article><p id="meta"></p><h2 id="reason"></h2><p id="focus"></p><p id="caution"></p><p id="links"></p></article>
+<aside id="stats" class="tabular"><div id="numbers"><b id="statTitle">Projected gaps</b><button id="method">Along image vertical</button></div>
+<div id="table"></div><p id="explain"></p></aside></div>
+<details class="under" id="gallery"><summary>Browse all 43 still pairs</summary><div class="tiles"></div></details>
+<p id="help">← and → move between views or step a film. M toggles landmarks. W opens the model wipe. Drag the divider over the image. Original photos stay local. All distances here are image estimates.</p>
+</main><script src="views.js"></script><script>
+const groups={
+ 'Photo matches':['runR','runL','hal','nw','pf','v02','event','p21'],
+ 'Floor locked':['groundR','groundL','groundH'],
+ 'Walkaround':['normalR','normalL','nose','threeL','threeRPair','top','highL','highRPair','aftLPair','aftR','six','keel'],
+ 'Tail':['finR','finL','finRRake','finLRake','capR','capL','edgeR','edgeL','tailFace'],
+ 'Gear':['wheelSideR','wheelSideL','nosePairR','nosePairL','lowR','lowLPair'],
+ 'Motion':['rollOut','settle']}
+const names={runR:'R21 · Right',runL:'L21 · Left',hal:'H · Apron',nw:'NW · Roll',pf:'PF · Climb',v02:'V02 · In flight',event:'D · Rear quarter',p21:'P · Bank',groundR:'R21 · Right',groundL:'L21 · Left',groundH:'H · Apron',
+ normalR:'Right',normalL:'Left',nose:'Front',threeL:'Forward left',threeRPair:'Forward right + tanks',top:'Plan',highL:'High left',highRPair:'High right + tanks',aftLPair:'Rollout left + tanks',aftR:'Rollout right',six:'Rear',keel:'Underside',
+ finL:'Left',finR:'Right',finLRake:'Left · Rake',finRRake:'Right · Rake',capL:'Left cap',capR:'Right cap',edgeL:'Rudder left',edgeR:'Rudder right',tailFace:'Aft',
+ wheelSideR:'Right main',wheelSideL:'Left main',nosePairL:'Nose left',nosePairR:'Nose right',lowLPair:'Transit + tanks',lowR:'Transit clean',rollOut:'Rising · Left',settle:'Settling · Right'}
+const refs={runR:'R21 · LA-5021',runL:'L21 · LA-5021',hal:'H · LA-5018',nw:'NW · LA-5009',pf:'PF · LA-5019',v02:'V02 · LA-5021',event:'D · LA-5022',p21:'P · LA-5020'}
+const sw={runR:'groundR',groundR:'runR',runL:'groundL',groundL:'runL',hal:'groundH',groundH:'hal'}
+const tips={
+ runR:['Two errors hidden in the same height','On LA-5021 the crown stands farther above the rear foot and the wheels sit closer to the nozzle. The new pose moves both gaps towards the photograph. The top still reads a little low.','The 08 long-lens approximation uses the solid nose, rim and separation of the main hubs. The wheel centres remain too far forward. The posed brakes and external fit differ.'],
+ runL:['The opposite side','The port view also favours a taller exposed fin and less space between the hubs and the belly. The main hub still reads low and forward.','This is another view of LA-5021. The images share an aircraft and have different cameras, illumination and ground loads. Their errors are related.'],
+ hal:['A separate aircraft on the apron','Compare the rear cap above the body, then the distance from the metal rim to the wheels. The revised gap runs slightly short here. Toggle Lock floor to see the whole body settle.','This perspective approximation has a different wheel overlap and a residual nose offset. The apron loading and the exact height reference are unknown.'],
+ nw:['A runway check away from LA-5021','LA-5009 gives a fourth look at relative fin and wheel height. The wheel gap agrees closely here, with a small remaining deficit above the fin foot.','The frame is soft. The hub, base of fin and blurred ground line were picked by eye on a 930 × 364 grid. Pitch and lens are uncertain.'],
+ pf:['What stays when the tyres leave the runway','The fin is taller in both poses. During the illustrated climb the wheels already use the inherited free pose, so the position change is confined to the tail.','Use the exposure of the fin, not a vertical measure to the tilted wheel line. The ground height has no meaning in this frame.'],
+ v02:['Clean silhouette, gear stowed','Watch the front edge of the fin and the break before the top. The longer exposed fin tracks the photograph more closely here.','The external fit is different. The image and pose support an outline comparison. The serial, exposure, small lights and underside details are approximate.'],
+ event:['Rear quarter in flight','Check the crown against the upper edge, the lower rudder line and the width of the shoulders. The upper lip remains visible without a permanent dark patch beneath it.','The view is oblique. Strong reflections and the uncertain roll angle limit a strict match.'],
+ p21:['A different light direction','Follow the slim projection at the crown and the dark area below it. Compare the contrast of the cap, serial and fin flash.','This is an oblique view of LA-5020. Angle and lighting alter the shadow. The studio does not recreate the sun or ground below.'],
+ floor:['Same studio floor, fixed camera','Here the wheels and the crown keep their height in the studio. The fuselage moves down between them. Compare the space below the engine with the exposed fin, then switch back to the body registration.','This control holds the original camera fixed in world space. The body will no longer sit on its original photo anchors. Use the relative gaps to compare proportions.'],
+ Walkaround:['One standing envelope','The ground views use the same floor and camera height. Compare both contact patches and the shape above the spine. In flight, only the upper tail changes against the fuselage.','The reference dimensions describe the overall Mk1. Wheel loading and local contours remain visual estimates. The optional tank pair is a separate visibility check.'],
+ Tail:['Tail outline under changing light','The fin reaches higher above the spine. The small upper lip casts a real shadow, the short rounded cap replaces the sharp end, and the fin flash keeps a flatter shape. Look across the moving seam at frames 373 and 421.','The inset ends, light intensity and crown thickness are inferred. The small bright edge at the rudder foot and facets under hard light are still visible.'],
+ Gear:['Same wheels, less exposed leg at rest','Look at the cover attached to the main leg and the top of the nose support. The unloaded folding path, cutouts and wheel size remain as in 19. Transit pairs are controls for unintended changes.','The model shows visual compression only. No real suspension travel or timing is assumed. Shadows near the upper support hide some joins.'],
+ rollOut:['Leaving the loaded pose','The body rises while the wheels turn and the contact line stays fixed. Both halves use the same camera, frame, wheel rotation and illustrative ground strip.','The amount and timing are art choices. This is a short ground study. No performance, speed or rotation distance is implied.'],
+ settle:['Returning to the ground pose','Compare the body lowering relative to the fixed wheels. The contact line stays on the same studio floor, with cover and lamp moving with their supports.','No real load or tyre deformation was measured. Darkness on the support can hide the attachment from this angle.']}
+const $=id=>document.getElementById(id),el=(tag,cl='',txt='')=>{let b=document.createElement(tag);if(cl)b.className=cl;b.textContent=txt;return b}
+function button(target,caption,active,fn){let b=el('button','',caption);b.setAttribute('aria-pressed',active);b.onclick=fn;$(target).append(b);return b}
+const rows=Object.values(plates),keys=Object.values(groups).flat()
+let key,group,row,mode,frame,show=false,zoom=false,column=0,playing=false,clip=$('clip'),first=0,last=0
+function route(k,f,m){return '#'+k+'/'+f+'/'+m}
+function go(k,f=0,m=''){let a=route(k,f,m);if(location.hash===a)load();else location.hash=a}
+function setHash(){history.replaceState(null,'',route(key,frame,mode))}
+function identify(k){return k.startsWith('ground')?sw[k]:k}
+function reset(node){$(node).replaceChildren()}
+const title=v=>v==='ref'?refs[identify(key)]+' · Photo':v==='19'?'19 · Before':'20 · Selected'
+const marks={crown:'Crown',foot:'Foot',rim:'Rim',solid:'Nose',main:'Hub',contact:'Floor',nose:'Hub'}
+function picture(v,box){
+ const layer=el('div','layer'),anchor=el('a'),img=new Image(),photo=v==='ref'
+ const [W,H]=photo?row.native:row.size
+ let [x,y,w,h]=photo?row.crop:[0,0,...row.size]
+ const [l,t,dx,dy]=box
+ x+=w*l;y+=h*t;w*=dx;h*=dy
+ img.alt=title(v)+' · '+names[key]
+ Object.assign(img.style,{width:100*W/w+'%',height:100*H/h+'%',left:-100*x/w+'%',top:-100*y/h+'%'})
+ img.onerror=()=>{anchor.id='photoIssue';anchor.textContent=photo?'Photo stored locally · See source notes':'Image unavailable';anchor.href='review.md'}
+ anchor.href=row[v];anchor.append(img);img.src=row[v];layer.append(anchor)
+ if(show&&row.marks){
+   const grid=row.grid
+   for(const [id,[a,b]]of Object.entries(row.marks[v])){
+    const x=(a/grid[0]-l)/dx,y=(b/grid[1]-t)/dy
+    if(x<0||x>1||y<0||y>1)continue
+    const pin=el('span','badge'+(['rim','solid'].includes(id)?' fixed':'')+((id==='contact'||id==='rim'||y<.085)?' below':''))
+    pin.style.left=100*x+'%';pin.style.top=100*y+'%'
+    pin.append(el('b','',marks[id]));layer.append(pin)
+   }
+ }
+ return layer
+}
+function display(v){
+ const split=['wipe','overlay','oldPhoto'].includes(v)
+ const a=split?(v==='wipe'?'19':'ref'):v,b=v==='oldPhoto'?'19':'20'
+ const fig=el('figure'),cap=el('figcaption','',title(a)+(split?'   /   '+title(b):'')),box=el('div','media')
+ let crop=[0,0,1,1]
+ if(zoom&&row.marks){
+   const isLeft=row.marks.ref.crown[0]>row.grid[0]/2
+   crop=[isLeft ? .645:0,0,.355,.775]
+ }
+ const [w,h]=row.size
+ box.style.aspectRatio=w*crop[2]+'/'+(h*crop[3])
+ box.append(picture(a,crop))
+ cap.append(el('small','',split?'Drag across the image':v==='ref'?'Original':w+' × '+h))
+ if(split){
+  box.classList.add('comparison')
+  const layer=picture(b,crop),rule=el('div','divider')
+  box.append(layer,rule);for(const z of box.querySelectorAll('a'))z.removeAttribute('href')
+  function adjust(){
+   const p=$('pct').value
+   layer.style.clipPath='inset(0 0 0 '+p+'%)';rule.style.left=p+'%'
+  }
+  function slide(e){let r=box.getBoundingClientRect();$('pct').value=Math.round(100*(e.clientX-r.left)/r.width);adjust()}
+  box.onpointerdown=e=>{box.setPointerCapture(e.pointerId);slide(e)}
+  box.onpointermove=e=>{if(box.hasPointerCapture(e.pointerId))slide(e)}
+  $('pct').oninput=adjust;adjust()
+ }
+ fig.append(cap,box);$('view').append(fig)
+}
+function describe(){
+ const info=tips[key]||tips[key.startsWith('ground')?'floor':group]
+ $('reason').textContent=info[0];$('focus').textContent=info[1];$('caution').textContent=info[2]
+ $('meta').textContent=playing?'19 and 20  /  33 consecutive frames':(row.anchor==='floor'?'Camera fixed to floor':'Camera follows body')+'  /  Frame '+frame+'  /  '+(row.tanks?'Pair':'Clean')+'  /  '+row.light
+ $('links').innerHTML=playing?'<a href="views/'+key+'.mp4">Open film</a> &nbsp; <a href="film.json">Frame record</a>':'<a href="captures.json">Camera record</a> &nbsp; <a href="height.json">Grid picks</a>'
+ if(!playing&&row.ref)$('links').innerHTML+=' &nbsp; <a href="'+row.ref+'">Original photograph</a>'
+ const metrics=!playing&&row.metrics
+ $('method').hidden=!metrics
+ $('statTitle').textContent=metrics?'Projected gaps · px':playing?'Motion check':'Study notes'
+ $('method').textContent=column?'Perpendicular to body':'Along image vertical'
+ if(!metrics){
+  $('table').innerHTML=''
+  $('explain').textContent=playing?'Pause and step forward or backward to see the in-between poses. Both sides are rendered from the same ground registration at 24 fps.':'Studio render of the saved visual asset. The aircraft carries a fictional LA-5097 identity. Cockpit readings are synthetic. The accepted master remains unchanged.'
+  return
+ }
+ const lines=[['fin','Crown to foot'],['stance','Rim to hub'],['height','Crown to floor']]
+ let html='<table><thead><tr><th>Gap</th><th>Photo</th><th>19</th><th>20</th></tr></thead><tbody>'
+ for(const [id,caption]of lines)if(metrics.ref[id]&&!(key==='pf'&&id==='stance')){
+   html+='<tr><td>'+caption+'</td>'+['ref','19','20'].map(v=>'<td>'+Math.round(metrics[v][id][column])+'</td>').join('')+'</tr>'
+ }
+ $('table').innerHTML=html+'</tbody></table>'
+ $('explain').textContent=row.grid.join(' × ')+' grid. Photo positions are estimated by eye. Both model versions have independent projected marks. Small differences may reflect blur, pitch or lens choice.'
+}
+function layout(){
+ const list=mode==='three'?['ref','19','20']:mode==='change'?['19','20']:mode==='pair'?['ref','20']:[mode]
+ const view=$('view')
+ view.style.setProperty('--n',list.length);view.dataset.n=list.length
+ view.classList.toggle('tall',row.size[1]/row.size[0]>.8||!!(zoom&&row.marks))
+ reset('view');for(const v of list)display(v)
+ $('pin').hidden=$('tail').hidden=!row.marks
+ $('fit').hidden=!sw[key];$('fit').textContent=row.anchor==='floor'?'Lock body':'Lock floor'
+ $('pin').setAttribute('aria-pressed',show);$('tail').setAttribute('aria-pressed',zoom)
+ $('slide').hidden=!['wipe','overlay','oldPhoto'].includes(mode)
+ $('start').textContent=mode==='wipe'?'19':'PHOTO'
+ $('slide').lastElementChild.textContent=mode==='oldPhoto'?'19':'20'
+}
+function choose(k){
+ const near=rows.find(v=>v.name===k&&v.frame===frame)||rows.find(v=>v.name===k)
+ go(k,near?near.frame:0,mode)
+}
+function draw(){
+ const movie=group==='Motion'
+ playing=movie;$('view').hidden=$('tools').hidden=movie;$('movie').hidden=!movie
+ for(const id of ['categories','choices','modes'])reset(id)
+ for(const g of Object.keys(groups))button('categories',g,g===group,()=>choose(groups[g][0]))
+ for(const k of groups[group])button('choices',names[k],key===k,()=>choose(k))
+ if(movie){
+  mode='split';$('slide').hidden=true
+  first=key==='settle'?573:189;last=first+32
+  if(frame<first||frame>last)frame=first+16
+  let url='views/'+key+'.mp4'
+  if(clip.getAttribute('src')!==url){clip.onloadedmetadata=()=>jump(frame);clip.src=url}
+  reset('steps')
+  for(const n of [0,4,10,16,22,28,32])button('steps',String(first+n),first+n===frame,()=>jump(first+n))
+  $('seek').min=first;$('seek').max=last
+  jump(frame)
+ }else{
+  const frames=rows.filter(a=>a.name===key).sort((a,b)=>a.frame-b.frame)
+  row=frames.find(a=>a.frame===frame)||frames[0];frame=row.frame
+  if(frames.length>1)for(const f of frames)button('choices','F '+f.frame,frame===f.frame,()=>go(key,f.frame,mode))
+  let modes={pair:'Photo + 20',three:'All three',overlay:'Photo wipe',oldPhoto:'Photo + 19 wipe',change:'19 + 20',wipe:'Model wipe','19':'19','20':'20'}
+  if(!row.ref)for(const v of ['pair','three','overlay','oldPhoto'])delete modes[v]
+  if(!Object.hasOwn(modes,mode))mode=row.ref?'pair':'change'
+  for(let k of ['pair','three','overlay','oldPhoto','change','wipe','19','20'])if(modes[k])button('modes',modes[k],mode===k,()=>go(key,frame,k))
+  layout()
+ }
+ describe();setHash()
+}
+function refresh(f){
+ frame=Math.min(last,Math.max(first,Math.round(f)))
+ $('seek').value=frame;$('time').textContent='F '+frame
+ for(const b of $('steps').children)b.setAttribute('aria-pressed',Number(b.textContent)===frame)
+}
+function jump(f){
+ clip.pause();refresh(f)
+ if(clip.readyState>0)clip.currentTime=(frame-first+.15)/24
+ setHash()
+}
+function load(){
+ if(!clip.paused)clip.pause()
+ const [k,n,m]=location.hash.slice(1).split('/')
+ key=keys.includes(k)?k:'runR';group=Object.keys(groups).find(g=>groups[g].includes(key))
+ frame=Number(n)||0;mode=m||'';draw()
+}
+function step(dir){
+ if(playing){jump(frame+dir);return}
+ const arr=groups[group],i=arr.indexOf(key)
+ choose(arr[(i+dir+arr.length)%arr.length])
+}
+$('method').onclick=()=>{column=1-column;describe()}
+$('fit').onclick=()=>go(sw[key],1,mode)
+$('pin').onclick=()=>{show=!show;layout()}
+$('tail').onclick=()=>{zoom=!zoom;layout()}
+$('seek').oninput=e=>jump(+e.target.value)
+$('play').onclick=()=>{if(!clip.paused)clip.pause();else{if(frame>=last)jump(first);clip.play()}}
+$('speed').onclick=()=>{clip.playbackRate=clip.playbackRate===1 ? .25:clip.playbackRate===.25 ? .5:1;$('speed').textContent=clip.playbackRate+'×'}
+$('next').onclick=()=>step(1);$('back').onclick=()=>step(-1)
+clip.onpause=()=>{$('play').textContent='Play';if(playing&&!location.hash.startsWith('#'+key+'/'))return;if(playing)setHash()}
+clip.onplay=()=>{$('play').textContent='Pause'}
+clip.ontimeupdate=()=>{if(playing&&(!clip.paused||clip.ended))refresh(first+Math.floor(clip.currentTime*24+.001))}
+clip.onended=()=>{refresh(last);setHash()}
+window.addEventListener('hashchange',load)
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.metaKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+ if(e.key==='m'&&!playing&&row.marks)$('pin').click()
+ if(e.key==='w'&&!playing)go(key,frame,'wipe')
+ if(e.key===' '&&playing&&e.target.tagName!=='BUTTON'){e.preventDefault();$('play').click()}
+})
+const tiles=document.querySelector('.tiles')
+for(const r of rows){
+ const b=el('button'),im=new Image();im.loading='lazy';im.alt=names[r.name]
+ im.src=r['20'];b.append(im,names[r.name]+' · '+r.frame)
+ b.onclick=()=>{go(r.name,r.frame,r.ref?'pair':'change');$('gallery').open=false;window.scrollTo(0,0)}
+ tiles.append(b)
+}
+load()
+</script></body></html>

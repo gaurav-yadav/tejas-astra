@@ -1,0 +1,197 @@
+{
+  "revision": "mac-visual-r45",
+  "file": "Tejas-Mk1-visual-r45.blend",
+  "sha256": "4ecc6ab7d798943d5d62cf6757e0e5c3bbd5b6f4d576543ca705380c385a9d67",
+  "direct_parent": "production/evidence/mac-visual-r44/Tejas-Mk1-visual-r44.blend",
+  "direct_parent_sha256": "9e5c3157dd160d885ad82297eb703c7e9d7451957bb4c58b73f21d54635d5fc6",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Broaden the top of the soft shroud below the glass, with low shoulders and returned corners. Reveal a small arc behind the lip. Preserve all instruments, displays, camera positions and moving parts.",
+  "changes": {
+    "option": "f",
+    "crest": {
+      "move": 0.005,
+      "lift": 0.00412,
+      "inset_lift": 0.0011,
+      "recess": 0.007
+    },
+    "profile": [
+      [
+        0.043,
+        0.0163
+      ],
+      [
+        0.036,
+        0.0163
+      ],
+      [
+        0.033,
+        0.0166
+      ],
+      [
+        0.03,
+        0.0179
+      ],
+      [
+        0.027,
+        0.0218
+      ],
+      [
+        0.0219,
+        0.0319
+      ],
+      [
+        0.0207,
+        0.0415
+      ],
+      [
+        0.0202,
+        0.0496
+      ],
+      [
+        0.0184,
+        0.0537
+      ],
+      [
+        0.0158,
+        0.0558
+      ],
+      [
+        0.0104,
+        0.0565
+      ],
+      [
+        0.0,
+        0.0566
+      ]
+    ],
+    "offsets": [
+      0.003,
+      0.0,
+      0.0,
+      0.0008,
+      0.003,
+      0.0055,
+      0.008
+    ],
+    "before": {
+      "extent": [
+        [
+          3.3340299129486084,
+          3.3817100524902344
+        ],
+        [
+          -0.07084000110626221,
+          0.07084000110626221
+        ],
+        [
+          2.5319998264312744,
+          2.595892906188965
+        ]
+      ],
+      "volume": 0.00024362389473196955,
+      "min_area": 1.0535349019846763e-06,
+      "maximum_span": 0.14168000221252441,
+      "near_cap": 0.018400000408291817,
+      "vertices": 294,
+      "faces": 254,
+      "closed": true,
+      "nonadjacent_triangles": 3
+    },
+    "after": {
+      "extent": [
+        [
+          3.3340299129486084,
+          3.3747100830078125
+        ],
+        [
+          -0.07084000110626221,
+          0.07084000110626221
+        ],
+        [
+          2.5319998264312744,
+          2.595892906188965
+        ]
+      ],
+      "volume": 0.00020830538008946695,
+      "min_area": 2.9051643650745973e-06,
+      "maximum_span": 0.14168000221252441,
+      "near_cap": 0.029071997851133347,
+      "vertices": 294,
+      "faces": 254,
+      "closed": true,
+      "nonadjacent_triangles": 0
+    },
+    "change": "A single existing soft outer surface in the static cockpit. All dimensions are visual estimates."
+  },
+  "delta": {
+    "objects": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "shapes": {
+      "new": [],
+      "removed": [],
+      "changed": [
+        "SM_TJ_In_Crest",
+        "SM_TJ_In_Lip"
+      ]
+    },
+    "curves": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "uvs": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "slots": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "actions": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "packed": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/follow.py": "484abca21d7822f794b08b6df4f6a17aab15ce666756b9a248153fbddc09c604",
+    "production/flight/visual/r45/pass_art.py": "f6dffdd075cbb5439262e5af9cb2fa70b04c5d008173643fb3e7c2e77e3aafc6"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d5f3b5ccbf617246813c3fac04e549bd2ff373a40480d3a6cd3fc74e0b7f5210",
+    "shapes": "476d73d71d4002918aa249de1ae64571691d041624556cb76e5a6cfc21fc945f",
+    "curves": "2d6f0d9dd2691fbaa932861f500a619c1154d2ace5c4e49e03d5bcdcd714c002",
+    "uvs": "0632c6d8e9f88e381f41415c1656f8f566cc49e1e07024c7c2102ce02f4e69fd",
+    "slots": "da11f428c9351dfd6930077a2819f367d6efe7d3f93af0fefea0b218104d03b2",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "3a76427db65e1ed6b58778f6ed9b0bb1a563c79755ff3be8017a1a0818de6af0"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d5f3b5ccbf617246813c3fac04e549bd2ff373a40480d3a6cd3fc74e0b7f5210",
+    "shapes": "a420b2ce1a4a260541f53ed85c40e3d1ecc321dc25b2739b17d2726dcfde9c2e",
+    "curves": "2d6f0d9dd2691fbaa932861f500a619c1154d2ace5c4e49e03d5bcdcd714c002",
+    "uvs": "0632c6d8e9f88e381f41415c1656f8f566cc49e1e07024c7c2102ce02f4e69fd",
+    "slots": "da11f428c9351dfd6930077a2819f367d6efe7d3f93af0fefea0b218104d03b2",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "3a76427db65e1ed6b58778f6ed9b0bb1a563c79755ff3be8017a1a0818de6af0"
+  },
+  "new_data_maps": {}
+}

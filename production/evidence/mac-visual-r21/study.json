@@ -1,0 +1,155 @@
+{
+  "revision": "mac-visual-r21",
+  "file": "Tejas-Mk1-visual-r21.blend",
+  "sha256": "b3448e1fab019f2a014a25a5a3d0be101e621e9718b42c5b29e3ab3d06997e94",
+  "direct_parent": "production/evidence/mac-visual-r20/Tejas-Mk1-visual-r20.blend",
+  "direct_parent_sha256": "ddfd7fc205baab843ef863a6bfb5c7c6da3eabaefebbbfe12542622c45ac5a18",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "A restrained reflection on the three main screens, with a larger, clearer TEST DATA card in the keypad. All display data remains synthetic and all existing actions are retained.",
+  "changes": {
+    "faces": {
+      "left": {
+        "mesh": "SM_TJ_In_Display_left",
+        "material": "M_TJ_V21_Display_left",
+        "source": "TEST FLIGHT • left",
+        "weight": 0.43,
+        "roughness": 0.153,
+        "power": 2.83,
+        "specular": 0.49,
+        "base": [
+          0.003,
+          0.01,
+          0.015
+        ],
+        "card_factor": 1.6131
+      },
+      "centre": {
+        "mesh": "SM_TJ_In_Display_centre",
+        "material": "M_TJ_V21_Display_centre",
+        "source": "TEST FLIGHT • centre",
+        "weight": 0.43,
+        "roughness": 0.153,
+        "power": 2.83,
+        "specular": 0.49,
+        "base": [
+          0.003,
+          0.01,
+          0.015
+        ],
+        "card_factor": 1.6131
+      },
+      "right": {
+        "mesh": "SM_TJ_In_Display_right",
+        "material": "M_TJ_V21_Display_right",
+        "source": "TEST FLIGHT • right",
+        "weight": 0.43,
+        "roughness": 0.153,
+        "power": 2.83,
+        "specular": 0.49,
+        "base": [
+          0.003,
+          0.01,
+          0.015
+        ],
+        "card_factor": 1.6131
+      }
+    },
+    "mode": "mid",
+    "original_card": "66cc73458130ca5525a3a93e2c9fb9aecd5e2be89936438b618a60e91adebbb1",
+    "menu": "91ad046b472a973fd9e233062b4878957f53e7ac92b5e3f534b743e5a8bc22cc",
+    "drawing": "d2b49e4481af146bc185d9498e417ab819e2549c0a8d4ae40d084d60a934c466",
+    "level": 0.6850000023841858,
+    "previous": 0.55,
+    "previous_glass": [
+      0.145,
+      0.195,
+      2.05,
+      0.5,
+      [
+        0.003,
+        0.008,
+        0.009
+      ]
+    ],
+    "scope": "The four ON labels are static test artwork. No switch behaviour, extra menus, avionics or real data."
+  },
+  "delta": {
+    "objects": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "curves": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "slots": {
+      "changed": [
+        "SM_TJ_In_Display_centre",
+        "SM_TJ_In_Display_left",
+        "SM_TJ_In_Display_right"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "actions": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [
+        "TJ • V21 • Menu test"
+      ],
+      "removed": [
+        "UPPER TEST • key"
+      ]
+    }
+  },
+  "scripts": {
+    "production/flight/motion/later.py": "dd829fd4cda22907cb1c6229c2c58846aacc13eec95fc5fb7dc3b5cb5df0099f",
+    "production/flight/visual/r21/coating.py": "b344dde16c164e6e25e7e07608f4d3060756b0e43c14ebff3ac9d7ffd04f70ff",
+    "production/flight/visual/r21/pass_art.py": "f3673eee1c1660df4c20ea0477fa7c5278183517da5b476f43585e2c348f75dc"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "24e05b3bd3d4326d2709a70d84975da0480d21468d72c6c06a3cfc72b984852e",
+    "shapes": "2cbd4c15baa3f1fe602598ae5c9525ed369a81677606159b7b4bc8b7c66c87d8",
+    "curves": "d170e6dc50f19efe5ed81d2727a3bb5a305ff96a9bc4f9b28d0027a9f73157bd",
+    "uvs": "90e21c84cd310666399cd93d7390764b4dc0cd5d0c54fe1dbb078bfe95961aa2",
+    "slots": "2c0b1d144e53737c09ef253dd811b251e58879c122803bff5570d27607947210",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "ea94ff64eeafa88f529ebd33f5a908e70b9c859cb8e0a6d994021a2acd556131",
+    "packed": "55a11d9d8b8ed1ad9b4788bd4deaf0fc65891a77f974ce773225fe14633c5301"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "24e05b3bd3d4326d2709a70d84975da0480d21468d72c6c06a3cfc72b984852e",
+    "shapes": "2cbd4c15baa3f1fe602598ae5c9525ed369a81677606159b7b4bc8b7c66c87d8",
+    "curves": "d170e6dc50f19efe5ed81d2727a3bb5a305ff96a9bc4f9b28d0027a9f73157bd",
+    "uvs": "90e21c84cd310666399cd93d7390764b4dc0cd5d0c54fe1dbb078bfe95961aa2",
+    "slots": "28668faf31da6faea5b6c78bfe8c5c6d8ebec1eb6e69d43b99bdaf2bb5667176",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "ea94ff64eeafa88f529ebd33f5a908e70b9c859cb8e0a6d994021a2acd556131",
+    "packed": "a92587a73cc387c1f6187acdcca232fc75d8200c9f63931959d4866c46a68004"
+  },
+  "new_data_maps": {
+    "TJ • V21 • Menu test": "91ad046b472a973fd9e233062b4878957f53e7ac92b5e3f534b743e5a8bc22cc"
+  }
+}

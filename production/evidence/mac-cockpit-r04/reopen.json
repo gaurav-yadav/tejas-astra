@@ -1,0 +1,426 @@
+{
+  "file": "Tejas-Mk1-cockpit-r04.blend",
+  "sha256": "a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17",
+  "direct_parent_sha256": "e4e1a6b3b7f8664b90dab1cf8fe48a1a0f8766959c4ab0755efa536aaa7587f8",
+  "master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "frame": 1,
+  "clean": true,
+  "external_dependencies": [],
+  "packed_images": {
+    "TEST DATA · centre": "f72c90367f5093c9440bd009f63fb7b3274eea65eb8f9ea3df578593bb9b7c07",
+    "TEST DATA · left": "7e4c6ea4f2b6f940075b01995d039ec65bc4957b3306966fdb46c0bda7aaba6b",
+    "TEST DATA · right": "b567f5f583cd4710342fa5392b9a88fd59e42c06de47cb4c686cff09c1ff27c2",
+    "TJ • Cheeks • LA-5097": "2546919e41fee2bfe73cb19e921b3441a52def343579c0643a9fca8422e86afe",
+    "TJ • Covers • LA-5097": "46f689d1804588dcfa7006ea717a070c2b700577de88c4d345525bc61ee0968f",
+    "TJ • Deck • LA-5097": "4bc77f57a5d696a412816ffbed53b7a0cf7700f5fc2cd230feb347a912123940",
+    "TJ • Fin • LA-5097": "2899ee26310857dae6b222e67e863b749d67bedafc4b60edf65e2c2bce22c0a0",
+    "TJ • Fuselage • LA-5097": "57f77bdda8dcca368ed3c17f116d38d3fdeed202676cd887ff1e54c6a159fe22",
+    "TJ • Metal • LA-5097": "ce4593a922d5b835692541aa3977d8903e3e0e66c4dbd3ec19c4b1592c9e5123",
+    "TJ • Wheels • LA-5097": "94232937400ec1fbb9aab49868eed8f11016656b2632f7da166c0e33a8cfd322",
+    "TJ • Wings • LA-5097": "2481e5c7aba9ce4cf0601d1ab2dfabe5f828e4c601d13582cbcd5db0074b7700"
+  },
+  "interior_geometry": {
+    "study_objects": 105,
+    "evaluated_study_triangles": 139192,
+    "edited_exterior_proxies": 17,
+    "evaluated_proxy_triangles": 9580,
+    "intentional_single_faces": [
+      "SM_TJ_CabinGlassEdge",
+      "SM_TJ_In_Display_centre",
+      "SM_TJ_In_Display_left",
+      "SM_TJ_In_Display_right"
+    ],
+    "other_open_meshes": [],
+    "sub_threshold_faces": [],
+    "sub_threshold_triangles": []
+  },
+  "forward_projected_corners_px": {
+    "SM_TJ_In_Display_centre": [
+      [
+        868,
+        1043
+      ],
+      [
+        1052,
+        1043
+      ],
+      [
+        1054,
+        867
+      ],
+      [
+        866,
+        867
+      ]
+    ],
+    "SM_TJ_In_Display_left": [
+      [
+        612,
+        914
+      ],
+      [
+        803,
+        914
+      ],
+      [
+        800,
+        728
+      ],
+      [
+        604,
+        728
+      ]
+    ],
+    "SM_TJ_In_Display_right": [
+      [
+        1117,
+        914
+      ],
+      [
+        1308,
+        914
+      ],
+      [
+        1316,
+        728
+      ],
+      [
+        1120,
+        728
+      ]
+    ]
+  },
+  "eye_to_face_grid_first_hits": {
+    "SM_TJ_In_Display_centre": {
+      "SM_TJ_In_Display_centre": 425,
+      "SM_TJ_In_GripCap": 9,
+      "SM_TJ_In_GripCrown": 7
+    },
+    "SM_TJ_In_Display_left": {
+      "SM_TJ_In_Display_left": 441
+    },
+    "SM_TJ_In_Display_right": {
+      "SM_TJ_In_Display_right": 441
+    }
+  },
+  "stationary_surface_contacts": {
+    "Body": [
+      "SM_TJ_Coaming"
+    ],
+    "Screen": [],
+    "Sill_L": [],
+    "Sill_R": [],
+    "Bow": [],
+    "AftFrame": [],
+    "CabinGlassEdge": [
+      "SM_TJ_In_BraceFlanges_L",
+      "SM_TJ_In_BraceFlanges_R",
+      "SM_TJ_In_Brace_L",
+      "SM_TJ_In_Brace_R"
+    ],
+    "HeadPad": [
+      "SM_TJ_Backrest",
+      "SM_TJ_Headrest",
+      "SM_TJ_In_CushionBacking",
+      "SM_TJ_In_HeadBorder",
+      "SM_TJ_In_HeadCorners",
+      "SM_TJ_In_PadBinding",
+      "SM_TJ_Seat"
+    ],
+    "Backrest": [
+      "SM_TJ_Bolster_L",
+      "SM_TJ_Bolster_R",
+      "SM_TJ_Cushion",
+      "SM_TJ_HeadPad",
+      "SM_TJ_Headrest",
+      "SM_TJ_In_CushionBacking",
+      "SM_TJ_In_CushionSeam",
+      "SM_TJ_In_HeadBorder",
+      "SM_TJ_In_PadBinding",
+      "SM_TJ_In_TrimPanel_L",
+      "SM_TJ_In_TrimPanel_R",
+      "SM_TJ_Seat",
+      "SM_TJ_ShoulderPad_L",
+      "SM_TJ_ShoulderPad_R"
+    ],
+    "Cushion": [
+      "SM_TJ_Backrest",
+      "SM_TJ_Bolster_L",
+      "SM_TJ_Bolster_R",
+      "SM_TJ_In_CushionSeam",
+      "SM_TJ_Seat",
+      "SM_TJ_SeatRail_L",
+      "SM_TJ_SeatRail_R"
+    ],
+    "Bolster_L": [
+      "SM_TJ_Backrest",
+      "SM_TJ_Cushion",
+      "SM_TJ_In_LapEdge_L",
+      "SM_TJ_In_SideHem_L",
+      "SM_TJ_In_TrimPanel_L",
+      "SM_TJ_Seat",
+      "SM_TJ_SeatRail_L",
+      "SM_TJ_SeatSide_L"
+    ],
+    "Bolster_R": [
+      "SM_TJ_Backrest",
+      "SM_TJ_Cushion",
+      "SM_TJ_In_LapEdge_R",
+      "SM_TJ_In_SideHem_R",
+      "SM_TJ_In_TrimPanel_R",
+      "SM_TJ_Seat",
+      "SM_TJ_SeatRail_R",
+      "SM_TJ_SeatSide_R"
+    ]
+  },
+  "canopy_sweep": {
+    "frames": [
+      1,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "moving": [
+      "SM_TJ_AftFrame",
+      "SM_TJ_AftFrameSeal",
+      "SM_TJ_Canopy",
+      "SM_TJ_CanopyArch",
+      "SM_TJ_CanopyArchLiner",
+      "SM_TJ_CanopyFlange_L",
+      "SM_TJ_CanopyFlange_R",
+      "SM_TJ_CanopyInnerBead",
+      "SM_TJ_CanopyLiner_L",
+      "SM_TJ_CanopyLiner_R",
+      "SM_TJ_CanopyRail_L",
+      "SM_TJ_CanopyRail_R",
+      "SM_TJ_In_ArchFixings",
+      "SM_TJ_In_VisorMount_C",
+      "SM_TJ_In_VisorMount_L",
+      "SM_TJ_In_VisorMount_R",
+      "SM_TJ_In_Visor_C",
+      "SM_TJ_In_Visor_L",
+      "SM_TJ_In_Visor_R"
+    ],
+    "fixed_art_count": 545,
+    "fixed_study_count": 115,
+    "crossings": []
+  },
+  "r03_comparison": {
+    "unchanged_shapes": 485,
+    "added": [
+      "SM_TJ_In_Adjuster_L",
+      "SM_TJ_In_Adjuster_R",
+      "SM_TJ_In_Boot",
+      "SM_TJ_In_BootBand",
+      "SM_TJ_In_BraceFlanges_L",
+      "SM_TJ_In_BraceFlanges_R",
+      "SM_TJ_In_Brace_L",
+      "SM_TJ_In_Brace_R",
+      "SM_TJ_In_ConsoleReturn_L",
+      "SM_TJ_In_ConsoleReturn_R",
+      "SM_TJ_In_Crest",
+      "SM_TJ_In_CrownBushing_L",
+      "SM_TJ_In_CrownBushing_R",
+      "SM_TJ_In_CrownLink",
+      "SM_TJ_In_CrownUpright_L",
+      "SM_TJ_In_CrownUpright_R",
+      "SM_TJ_In_CushionBacking",
+      "SM_TJ_In_CushionSeam",
+      "SM_TJ_In_EndCaps_centre",
+      "SM_TJ_In_EndCaps_left",
+      "SM_TJ_In_EndCaps_right",
+      "SM_TJ_In_GripCap",
+      "SM_TJ_In_GripCrown",
+      "SM_TJ_In_HeadBorder",
+      "SM_TJ_In_HeadCheek_L",
+      "SM_TJ_In_HeadCheek_R",
+      "SM_TJ_In_HeadCorners",
+      "SM_TJ_In_HousingSide_L",
+      "SM_TJ_In_HousingSide_R",
+      "SM_TJ_In_KeyCollars",
+      "SM_TJ_In_LapEdge_L",
+      "SM_TJ_In_LapEdge_R",
+      "SM_TJ_In_LapTab_L",
+      "SM_TJ_In_LapTab_R",
+      "SM_TJ_In_Lip",
+      "SM_TJ_In_LowerBead",
+      "SM_TJ_In_LowerReturn",
+      "SM_TJ_In_NeckFold_L",
+      "SM_TJ_In_NeckFold_R",
+      "SM_TJ_In_PadBinding",
+      "SM_TJ_In_ShoulderRail_L",
+      "SM_TJ_In_ShoulderRail_R",
+      "SM_TJ_In_ShoulderTrim_L",
+      "SM_TJ_In_ShoulderTrim_R",
+      "SM_TJ_In_ShoulderWeb_L",
+      "SM_TJ_In_ShoulderWeb_R",
+      "SM_TJ_In_SideHem_L",
+      "SM_TJ_In_SideHem_R",
+      "SM_TJ_In_TopRails",
+      "SM_TJ_In_TrimPanel_L",
+      "SM_TJ_In_TrimPanel_R",
+      "SM_TJ_In_VisorMount_C",
+      "SM_TJ_In_VisorMount_L",
+      "SM_TJ_In_VisorMount_R",
+      "SM_TJ_In_Visor_C",
+      "SM_TJ_In_Visor_L",
+      "SM_TJ_In_Visor_R",
+      "SM_TJ_In_WebSlider_L",
+      "SM_TJ_In_WebSlider_R",
+      "SM_TJ_In_WindowStrip_L",
+      "SM_TJ_In_WindowStrip_R"
+    ],
+    "edited": [
+      "SM_TJ_Backrest",
+      "SM_TJ_Bolster_L",
+      "SM_TJ_Bolster_R",
+      "SM_TJ_Brow",
+      "SM_TJ_CabinGlassEdge",
+      "SM_TJ_Coaming",
+      "SM_TJ_Cushion",
+      "SM_TJ_GlareShield",
+      "SM_TJ_HeadPad",
+      "SM_TJ_Headrest",
+      "SM_TJ_In_AftBank_L",
+      "SM_TJ_In_ArchFixings",
+      "SM_TJ_In_CentreGrip",
+      "SM_TJ_In_CombinerFoot",
+      "SM_TJ_In_ConsoleRail_L",
+      "SM_TJ_In_ConsoleRail_R",
+      "SM_TJ_In_GripPlinth",
+      "SM_TJ_In_KeyMarks",
+      "SM_TJ_In_KeypadButtons",
+      "SM_TJ_In_KeypadHousing",
+      "SM_TJ_In_Keys_centre",
+      "SM_TJ_In_Keys_left",
+      "SM_TJ_In_Keys_right",
+      "SM_TJ_In_PowerGrip",
+      "SM_TJ_In_Projector",
+      "SM_TJ_In_RailInsert_L",
+      "SM_TJ_In_RailInsert_R",
+      "SM_TJ_In_Shade",
+      "SM_TJ_In_ShoulderKeys_L",
+      "SM_TJ_In_ShoulderKeys_R",
+      "SM_TJ_In_SidePanel_L",
+      "SM_TJ_In_SidePanel_R",
+      "SM_TJ_In_Standby_L",
+      "SM_TJ_In_Standby_R",
+      "SM_TJ_In_ThumbRest",
+      "SM_TJ_In_ToePad_L",
+      "SM_TJ_In_ToePad_R",
+      "SM_TJ_Seat",
+      "SM_TJ_SeatRail_L",
+      "SM_TJ_SeatRail_R",
+      "SM_TJ_SeatSide_L",
+      "SM_TJ_SeatSide_R",
+      "SM_TJ_ShoulderPad_L",
+      "SM_TJ_ShoulderPad_R"
+    ],
+    "retired": [
+      "SM_TJ_BrowEdge_L",
+      "SM_TJ_BrowEdge_R",
+      "SM_TJ_CabinBrowLayer",
+      "SM_TJ_CabinDrape_L",
+      "SM_TJ_CabinDrape_R",
+      "SM_TJ_CabinGlassRim_L",
+      "SM_TJ_CabinGlassRim_R",
+      "SM_TJ_CabinLapFold_L",
+      "SM_TJ_CabinLapFold_R",
+      "SM_TJ_CabinShoulder_L",
+      "SM_TJ_CabinShoulder_R",
+      "SM_TJ_CabinUpperBorder_L",
+      "SM_TJ_CabinUpperBorder_R",
+      "SM_TJ_HeadPadSide_L",
+      "SM_TJ_HeadPadSide_R",
+      "SM_TJ_HeadSeam_L",
+      "SM_TJ_HeadSeam_R",
+      "SM_TJ_SeatCushionSeam_L",
+      "SM_TJ_SeatCushionSeam_R",
+      "SM_TJ_SeatFold_L",
+      "SM_TJ_SeatFold_R",
+      "SM_TJ_SeatTrim_L",
+      "SM_TJ_SeatTrim_R",
+      "SM_TJ_SeatWeb_L",
+      "SM_TJ_SeatWeb_R"
+    ],
+    "retained_pose_hash": "7033e9bc8d6df6a70b79d91e95031622ebec57e7d3c4714210de6eb89bb37e92",
+    "shared_coaming_to_body_contact": true
+  },
+  "P5_comparison": {
+    "master_items": 510,
+    "retained_transforms": 485,
+    "inherited_glass_material_overrides": [
+      "SM_TJ_Canopy",
+      "SM_TJ_Screen"
+    ],
+    "sampled_poses": [
+      1,
+      25,
+      37,
+      49,
+      61,
+      73,
+      121,
+      145,
+      169,
+      217,
+      241,
+      289,
+      337,
+      373,
+      421,
+      517,
+      565,
+      601
+    ],
+    "sampled_pose_hash": "853f2e92d7bde5a82963e24ef5b773349916aea0c987bc8125a92ab2a19e15f2",
+    "matches_master": true
+  },
+  "limits": "Triangle surface tests at sampled poses cannot establish continuous clearance. Stationary trim, upholstery, side plates and support faces meet or nest intentionally. Screen rays check obstruction from one position only. Review actual renders for readability and source photographs for visual plausibility. No physical fit or flight validation."
+}

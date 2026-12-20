@@ -1,0 +1,2047 @@
+{
+ "packer": "6f6d6516bdeaa93573809b5aaebbaf822b44bb21ea2576320350cdf9f4c5a540",
+ "sources": {
+  "41": {
+   "sha256": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "parent": "06306e32098349202d4f65eb5eb63cae41c462a9629ca2747a3f3673a7b02149",
+   "scripts": {
+    "production/flight/motion/follow.py": "484abca21d7822f794b08b6df4f6a17aab15ce666756b9a248153fbddc09c604",
+    "production/flight/visual/r41/pass_art.py": "a93ee07240572ae9cb53769a325aa76981df8648137f3bc2cff7e4630dbbf518"
+   }
+  },
+  "42": {
+   "sha256": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "parent": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "scripts": {
+    "production/flight/motion/follow.py": "484abca21d7822f794b08b6df4f6a17aab15ce666756b9a248153fbddc09c604",
+    "production/flight/visual/r42/pass_art.py": "af9d427ab95f09afc398658cb88166edce48c40476fc8d2ee6a47606967b3730"
+   }
+  },
+  "a": {
+   "sha256": "102ebcb52a9bfdef85eebfbdb0bc632d10128f495d05a323a31fae6eec46239a",
+   "parent": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "scripts": {
+    "production/flight/motion/follow.py": "484abca21d7822f794b08b6df4f6a17aab15ce666756b9a248153fbddc09c604",
+    "production/flight/visual/r42/pass_art.py": "5e8625bc907a5343ff8e17afabbd55e670df6014781d6afcdd478e7fccc7295b"
+   }
+  },
+  "b": {
+   "sha256": "4da901c31c0c3736ebdb10390bf9c24473c07ddb622979db8e65f7610ed1a56f",
+   "parent": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "scripts": {
+    "production/flight/motion/follow.py": "484abca21d7822f794b08b6df4f6a17aab15ce666756b9a248153fbddc09c604",
+    "production/flight/visual/r42/pass_art.py": "e87f81ba32ca7bc594a5460594a8e30b11afcd133063447385faa7e633cd2a45"
+   }
+  },
+  "c": {
+   "sha256": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "parent": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "scripts": {
+    "production/flight/motion/follow.py": "484abca21d7822f794b08b6df4f6a17aab15ce666756b9a248153fbddc09c604",
+    "production/flight/visual/r42/pass_art.py": "af9d427ab95f09afc398658cb88166edce48c40476fc8d2ee6a47606967b3730"
+   }
+  }
+ },
+ "images": {
+  "views/a-returnFace.webp": {
+   "source": "102ebcb52a9bfdef85eebfbdb0bc632d10128f495d05a323a31fae6eec46239a",
+   "render": "4aac6bf594a9958d2645f5ca848ea1c1374c0d56aa34443381efdba045bf7e94",
+   "sha256": "b9df402c18e6f220577045de2af6011e08eff81cd5e88a3839366bca4686cad5"
+  },
+  "views/b-returnFace.webp": {
+   "source": "4da901c31c0c3736ebdb10390bf9c24473c07ddb622979db8e65f7610ed1a56f",
+   "render": "c8f569519e773d6729caefa84e5c8f401b1bbbc852559995912087e612df2225",
+   "sha256": "7318c0effc0244d0627ef37f9cb4f1a19d6772cfa786dcfa2c71310e22e7d5c7"
+  },
+  "views/c-returnFace.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "0b49b7f6b3abf2426518de5e6e22aa3332dc132065c5ac1af17cb8da712f2978",
+   "sha256": "6c46f34936517c353274de81543e01ec49c7bde8395fd19d471506e0b12df887"
+  },
+  "views/a-frontBridge.webp": {
+   "source": "102ebcb52a9bfdef85eebfbdb0bc632d10128f495d05a323a31fae6eec46239a",
+   "render": "4de4aace326a900fef3f62329cfc7e23beaed5c67d8b8ec1765615935c4736e0",
+   "sha256": "e0678914e6606a516d95cc8c392a998d3ceb92bf0b7add10bb0935859e3fb424"
+  },
+  "views/b-frontBridge.webp": {
+   "source": "4da901c31c0c3736ebdb10390bf9c24473c07ddb622979db8e65f7610ed1a56f",
+   "render": "7fe8ac5b8d10a48c38e71178b538b890f2af36978158dc5daa610e7d6af90539",
+   "sha256": "93756ea8565a1544daf5c6ebc981292de7ed6ce9beed45d28ede73f770f26868"
+  },
+  "views/c-frontBridge.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "3607d45e4594d57072bdc528d050ffab7beec43f11226d6ca5d07d1376856859",
+   "sha256": "44faf09bde6e4beaeef28ea468d9c5626933895a11529a605c60c013f5c5c48c"
+  },
+  "views/a-limaBridge.webp": {
+   "source": "102ebcb52a9bfdef85eebfbdb0bc632d10128f495d05a323a31fae6eec46239a",
+   "render": "18f5e83f246b0411515223738cb53b84a8601843ef9213c30146047a0a7c3887",
+   "sha256": "511b259bdb6e287754cca982929ca90e134375e0234e84eec6ad43a0d6ef53dd"
+  },
+  "views/b-limaBridge.webp": {
+   "source": "4da901c31c0c3736ebdb10390bf9c24473c07ddb622979db8e65f7610ed1a56f",
+   "render": "75abda07bc52d7340f7c231aa028ea9520292a4e5912db0c97316c6b158c3de8",
+   "sha256": "040bd2746bffe44ecbb0cd6e6ca3089c9c2aad6a7e28bbaa72cd057fa6690850"
+  },
+  "views/c-limaBridge.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "d469ee89e8667d07ebba30ae4c05dd636ace50dc318d21f66581a9f8fc7bfa6b",
+   "sha256": "7130bffb78456f26dd0ac68d2f8eccfca9244283d43facf1f0852611166c6372"
+  },
+  "views/a-returnLow.webp": {
+   "source": "102ebcb52a9bfdef85eebfbdb0bc632d10128f495d05a323a31fae6eec46239a",
+   "render": "c4cea7ce3f588dddc19bc0b2dcd4a68cc9f0ced82078b8a245df75bf3df7fae4",
+   "sha256": "4d56e4791f64bdefa4f39df7f2086a4861c40a20cd83dcf02af471c4e86078fa"
+  },
+  "views/b-returnLow.webp": {
+   "source": "4da901c31c0c3736ebdb10390bf9c24473c07ddb622979db8e65f7610ed1a56f",
+   "render": "959282da21dccb6616061ccff7c3a714aff352b274d17e501f959089bc89a7a5",
+   "sha256": "aed9798b5d50342e512c4d7a23875a749d21a137d9f7065b55541ff75bf9b595"
+  },
+  "views/c-returnLow.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "0007ce46b9a032b579bbdbf58ea2bce471ff99763b4a2a0fb4d73e54ec55e02e",
+   "sha256": "cc82b6248873cf4c4c04816873e9b02aeaebdbdd126875aeeb1fe6ba02bef660"
+  },
+  "views/41-frontBridge.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "13ffde83980538dbac9007f668f6a89d23d3c7a9476cd5cd8af437c868e6516b",
+   "sha256": "cb4901f2bfb0eb03f3bf628a5e2c01e891614170ff37d8064c0c516e13472840"
+  },
+  "views/42-frontBridge.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "7699b8a833c220ab345f021dcec4bf2fec7f1689f297bd6d4bd7ff285a0a3d62",
+   "sha256": "f4f5491fa519cb5e4398fe3bb270bab440ef2e6d231598a6a090aebe9b66916b"
+  },
+  "views/41-limaBridge.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "cca2077cd0b4efe04c1d6c20b9fc2eace9fc016475ce86a9b295deb0426533bd",
+   "sha256": "c09d34f7bf2901215acbc9c62e5345e6dfd4af8449039d0adea24cc060c188c1"
+  },
+  "views/42-limaBridge.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "75eb0099a68e68e07984fd1e394b56cb9c9b456396c9da8ce9980b06d16c980c",
+   "sha256": "c4d23ea4b3e8441de666a4a5a41eba5763b40f65a1818c9de93e35e5af706002"
+  },
+  "views/41-returnFace.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "16027d0214418b8ca5b0421dcaa004f2fd22a17d675b0b1a78d5682e7d7404b1",
+   "sha256": "3b87bd218053a6fa3b5c57619c3521fa349549ec1cfab1cf3fbc88eaa4089635"
+  },
+  "views/42-returnFace.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "be875bba47aa391c51853d0bcf3195fdf3ae8e31b2d7e5c7127f586ceb7c7b62",
+   "sha256": "0cba04043d9ec74f6e70cb0abb4d6e422375c284944582ed0700692ebfccb68e"
+  },
+  "views/41-returnLow.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "b8876437fdf9faafdec0e8d691257e8aec5cd2a391bc75e871c5fd3af9cad610",
+   "sha256": "4a74329b3f978ebaac3508bb819d9e6e81d41da6df1cb7d69ae58ca7014c551b"
+  },
+  "views/42-returnLow.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "2a7c96c6adc70cb34ec81e2bca5254b963cf2bd94ffd1be5636660c8710ac6c8",
+   "sha256": "24f755c54ee66a447798bec13da2d9d7dbd87e42cea7163572285413314d5cc2"
+  },
+  "views/41-returnFaceDim.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "d45da21c30b3da8bfc330a5ab7595c3b7a27ae34098b578cb0f39fbef5451bb2",
+   "sha256": "2ccfff1ba9dc923a774d3f695d754c2a090fd123c085634e771c42f7f273a1d9"
+  },
+  "views/42-returnFaceDim.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "f44de3fa102c9aaac1a23d9641562ad91f124d242df1e0e955339b97dc12fa71",
+   "sha256": "eebdb8d7f3f2d9f7c75092bd5b49443276744c3516ab75f6f1ff07f8b6aa3a1a"
+  },
+  "views/41-portInsideSun.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "9ea3501d1a67444a97e2cfb59dc513bca47741ba96b4eb4fa0b423428054b5c0",
+   "sha256": "5dcc58be73427960fbe04b427e9151e72fbb8b08978dae8acfd9f2a6ab44cf96"
+  },
+  "views/42-portInsideSun.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "014b94dc428af3c8602e393bb3c8c3254d3af7e50cfcf608ade55948f202bda5",
+   "sha256": "bd99e0b5f6c3f880964c369f4e4c70a4ca4bf591c9ac0c977b7100cf0dca03f4"
+  },
+  "views/41-starInsideSun.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "e0ff374d4433cab366f7d3ee250f5348cfb8af8afe8089f948a8cc9cb08e78df",
+   "sha256": "e7da0fec3b1b6aa612cdabc9a49f12eb1b1b474af395866fe0197563dc9c958c"
+  },
+  "views/42-starInsideSun.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "87b76c854ab422c6170ef7cc880cd66a98c6165c9f250cbe00bb716403bf67e4",
+   "sha256": "25519a05a54b4758dc757c5f643a8b95a5abde4ab167167dfd88e234a6800edc"
+  },
+  "views/41-panel.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "403af55ab4bb4078864115c59c4d1830879b9e86b23150b366d459a8358e0794",
+   "sha256": "a56625372cbe7155e32c29a41146d002333caa2c582e980271fdef9edd18ea39"
+  },
+  "views/42-panel.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "095bd311d296d0274dd6f77922bf289ad86fb31e316c03e273f75d71d7b03672",
+   "sha256": "56982204123130bfb21a03c42c8c01793505e01964b7b3a4b1c0a2efc29732e0"
+  },
+  "views/41-panelDim.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "39171b9da8add660f6786ef73c586d1c1cad4b33030fb2bf6133312bcf9b12b8",
+   "sha256": "bbb61d5e1c0e2885c88e0d78ca156e8e6024a7f8177a8bb931d171662682e5de"
+  },
+  "views/42-panelDim.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "8a4e6351288b6707ea91f733cbff27993ccfcd22476e6825337b6024fe58cb73",
+   "sha256": "70b091c8bfa72e7e38c6cba64ac843c9cc18ffcb8d199c582f28264de6142301"
+  },
+  "views/41-left.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "997e1323218e20c9af04f7858e082a7a43363a9911fc27dac373aaa8f04f3839",
+   "sha256": "30e067fb1ab2e77fc16fea8baa44f1ebfb67a12441c6059b564675ad37147903"
+  },
+  "views/42-left.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "a116ac054f1906a244333207f69c9d03d032dd26dcb47931cd3d5f57cd823b00",
+   "sha256": "e0f69cd5d78787f7cb6717763ac6a714866dbd5f320150490660335235e644ab"
+  },
+  "views/41-right.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "242b5b5bda25526196e49aee8d29440fec07ce67857d8a77e20d9de45084bedd",
+   "sha256": "aef6e4c02ec874ef9460c7f0c3e4f97e3c2416d37ffa867b8aaf39b193c232be"
+  },
+  "views/42-right.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "6e44a2ee573db5f09deac72b5a18c155b1a14ce63baee412f29bfb47069439b0",
+   "sha256": "051b18813006bbcae5d0b7ea564712164152f7b8c4c4d4d71287b17a557aba8f"
+  },
+  "views/41-start.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "edce01b7b4af23b78482563771d66c1fe9e2343fe231d27d2ab06c49e9ca1c7a",
+   "sha256": "9375011d299fafb3b9da3e13f7d8f3545b8e7db4b72aaec5ec8078b2367d3ccb"
+  },
+  "views/42-start.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "4c19d011ac12341ad57707f8b38401c7affdc650c3c5d7a7d96df0fd44aa8212",
+   "sha256": "78729502843aee59963d3c40ff7f896541fde8b51b9f2ab4f67ac236e2f5835b"
+  },
+  "views/41-low.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "f853de4835505e4f1934cabed46c490e660ab82a441a7e2ca4079622efb824c1",
+   "sha256": "a76e98dc15f255fb92dee8909bb50e77d7e7c57204e50cc5c58dd7aabc8fe29a"
+  },
+  "views/42-low.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "1a74b3944e50ae108cb5c3e6e5f1de718c5914a15349a997e340e1135dffc10f",
+   "sha256": "4db6bf3caa22109acf6c04fb0f2bb6533eb43fdcaaedf944be2d45a2fd15f2f6"
+  },
+  "views/41-retract.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "49b1e9bcbdf249014f94a478b15f407a2c4d55cfc085ff43e3499c4386bf0093",
+   "sha256": "02ccf26a93216c0440e43636027837c2528faf06a4a011f44089d5c62184339d"
+  },
+  "views/42-retract.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "6107053f3d4203c8ddf96c908467798e3ea347f1238c0d2cddf3262ef8447e40",
+   "sha256": "4ceb63261d9c0bf9258adadf5bbeb3b580122791f5c0c50ac30403d949491827"
+  },
+  "views/41-landing.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "ff5a4b6fd88d583180dea3a9f786dd6ae878afe59d2e7174dbc81ca825f52cf9",
+   "sha256": "9dfc767f8863bc57c494557a0f9ed495867531a65aa4500a35cf56fcb4ee7110"
+  },
+  "views/42-landing.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "5b0ea7a2fa379a4a3449eba63c431c0aae77f21193ceae2cb737a80dc210daaa",
+   "sha256": "2a7cf63996edeb01b217c5ec3501325c3a255d09eed43b6e934d183f43c37750"
+  },
+  "views/41-open.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "69c36aab67fcc87f3d4501a0cd4e05999113a4336039bf06f153db7e4db614ad",
+   "sha256": "be5404a7921ddc99f0e9497fb0f39d576d57808f893776487fcd571e3ad72515"
+  },
+  "views/42-open.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "c4a12365f5388dc1d054576e0cde184ce1a78007a48807a2cc8e3041594109a9",
+   "sha256": "fc29c003de3a5def2820fd272b60fb1411a77fbc30a92e3b8baebd37caa13bc6"
+  },
+  "views/41-forward.webp": {
+   "source": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "render": "e3002c245a6fbab4dba906f0798427d129015836ef4d601138c34b22aa2a5298",
+   "sha256": "80991374bc84fc0dbadc4bb2648d9734f051f6bb0156e0fc80c93c2f44fa1a34"
+  },
+  "views/42-forward.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "6d1c577a8c83748379668506f0edc0bbfe099c659d7380f6eeaeda9841837d46",
+   "sha256": "ddba554b8a19926131d5b9aa86e4141d7f73b075116769aa0f39ee4929f72b40"
+  }
+ },
+ "records": {
+  "study-returnFace": {
+   "lens": "returnFace",
+   "frame": 373,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 4,
+   "size": [
+    640,
+    360
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     7.549790126404332e-08,
+     0.5626405477523804,
+     -0.8267016410827637,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     1.1679754940985276e-08,
+     -8.33751769846458e-08,
+     0.0
+    ],
+    [
+     -3.7254579865475534e-08,
+     0.8267016410827637,
+     0.5626405477523804,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 88.47282409667969,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "study-frontBridge": {
+   "lens": "frontBridge",
+   "frame": 1,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 4,
+   "size": [
+    640,
+    360
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -0.02152342163026333,
+     -0.02800317294895649,
+     -0.9993760585784912,
+     2.9381275177001953
+    ],
+    [
+     -0.9956047534942627,
+     -0.09053245186805725,
+     0.023978978395462036,
+     0.045887116342782974
+    ],
+    [
+     -0.09114745259284973,
+     0.9954997301101685,
+     -0.025931525975465775,
+     2.38700532913208
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 50.65630340576172,
+   "shift": [
+    0.1484375,
+    0.05078125
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "photo": "References/Cockpit-19/Frontlines-03m28s6.png",
+   "photo_digest": "08cc444b6450c30cc850bc3bd4f9f245ef4f30976a958abfb60e7c3bf3916c24",
+   "fit": {
+    "original_frame": [
+     1280,
+     720
+    ],
+    "photo": [
+     [
+      350,
+      392
+     ],
+     [
+      558,
+      382
+     ],
+     [
+      350,
+      494
+     ],
+     [
+      564,
+      485
+     ],
+     [
+      454,
+      336
+     ],
+     [
+      459,
+      548
+     ],
+     [
+      844,
+      355
+     ],
+     [
+      1033,
+      332
+     ],
+     [
+      858,
+      454
+     ],
+     [
+      1051,
+      425
+     ],
+     [
+      930,
+      295
+     ],
+     [
+      963,
+      500
+     ]
+    ],
+    "model": [
+     [
+      350.5,
+      388.1
+     ],
+     [
+      561.5,
+      368.9
+     ],
+     [
+      351.3,
+      508.0
+     ],
+     [
+      570.0,
+      487.3
+     ],
+     [
+      454.5,
+      333.5
+     ],
+     [
+      462.9,
+      547.2
+     ],
+     [
+      827.5,
+      344.7
+     ],
+     [
+      1031.9,
+      326.1
+     ],
+     [
+      845.5,
+      461.1
+     ],
+     [
+      1057.2,
+      441.0
+     ],
+     [
+      922.1,
+      291.6
+     ],
+     [
+      961.0,
+      499.1
+     ]
+    ],
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     0.48,
+     1.0,
+     1.0,
+     0.48,
+     1.0,
+     0.48,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "sides": [
+     -1,
+     1
+    ],
+    "per_side": [
+     "first left",
+     "first right",
+     "last left",
+     "last right",
+     "middle upper",
+     "middle lower"
+    ],
+    "distance_px": [
+     4.0,
+     13.6,
+     14.1,
+     6.4,
+     2.6,
+     4.0,
+     19.5,
+     6.0,
+     14.3,
+     17.2,
+     8.6,
+     2.2
+    ],
+    "holdout_photo": [
+     [
+      312,
+      357
+     ],
+     [
+      310,
+      447
+     ],
+     [
+      1053,
+      293
+     ],
+     [
+      1070,
+      375
+     ]
+    ],
+    "holdout_r33": [
+     [
+      319.7,
+      385.7
+     ],
+     [
+      319.5,
+      469.0
+     ],
+     [
+      1057.0,
+      318.7
+     ],
+     [
+      1075.1,
+      398.3
+     ]
+    ],
+    "holdout_error_px": [
+     29.7,
+     24.0,
+     26.0,
+     23.9
+    ],
+    "starting_guess": [
+     2.958,
+     0.055,
+     2.462,
+     0.01,
+     -0.03,
+     -0.093,
+     682.0
+    ],
+    "regularisation": [
+     0.067,
+     0.09,
+     0.063,
+     0.22,
+     0.2,
+     0.079,
+     105.0
+    ],
+    "eye_angles_focal": [
+     2.938127571242288,
+     0.04588711802952311,
+     2.3870052332359113,
+     -0.023989288692185806,
+     0.0259343872345886,
+     -0.09130492956634523,
+     720.4451865055813
+    ],
+    "limit": "Estimated key centres used. Small window centres withheld. Unknown distortion, crop and lens centre. All coordinates in full photo pixels. Model positions from the authored screen layout."
+   },
+   "crop": [
+    460,
+    190,
+    512,
+    288
+   ]
+  },
+  "study-limaBridge": {
+   "lens": "limaBridge",
+   "frame": 1,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 4,
+   "size": [
+    640,
+    360
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     0.03490346297621727,
+     0.17633432149887085,
+     -0.983711302280426,
+     2.6829190254211426
+    ],
+    [
+     -0.9988217353820801,
+     0.03936399519443512,
+     -0.028383443132042885,
+     -0.150150328874588
+    ],
+    [
+     0.03371783345937729,
+     0.9835429191589355,
+     0.17750050127506256,
+     2.90794038772583
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 59.50740432739258,
+   "shift": [
+    -0.37890625,
+    -0.7734375
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "photo": "References/Cockpit-19/LIMA-03m18s.png",
+   "photo_digest": "df6379864e915cb64701353848ae53e163dea63b123e99cf7f1cc5d4b3c5699c",
+   "fit": {
+    "original_frame": [
+     1920,
+     1080
+    ],
+    "photo": [
+     [
+      895,
+      947
+     ],
+     [
+      1042,
+      954
+     ],
+     [
+      892,
+      1014
+     ],
+     [
+      1039,
+      1022
+     ],
+     [
+      970,
+      912
+     ],
+     [
+      964,
+      1054
+     ]
+    ],
+    "model": [
+     [
+      898.3,
+      939.9
+     ],
+     [
+      1040.1,
+      947.4
+     ],
+     [
+      895.1,
+      1019.5
+     ],
+     [
+      1037.1,
+      1027.4
+     ],
+     [
+      970.3,
+      912.3
+     ],
+     [
+      964.7,
+      1055.2
+     ]
+    ],
+    "weights": [
+     0.67,
+     1.0,
+     0.67,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "sides": [
+     1
+    ],
+    "per_side": [
+     "first left",
+     "first right",
+     "last left",
+     "last right",
+     "middle upper",
+     "middle lower"
+    ],
+    "distance_px": [
+     7.9,
+     6.9,
+     6.3,
+     5.7,
+     0.4,
+     1.4
+    ],
+    "holdout_photo": [
+     [
+      1080,
+      921
+     ],
+     [
+      1079,
+      985
+     ]
+    ],
+    "holdout_r33": [
+     [
+      1064.6,
+      937.7
+     ],
+     [
+      1062.5,
+      994.5
+     ]
+    ],
+    "holdout_error_px": [
+     22.7,
+     19.1
+    ],
+    "starting_guess": [
+     2.69,
+     -0.155,
+     2.83,
+     -0.01,
+     -0.058,
+     0.0166,
+     895.0
+    ],
+    "regularisation": [
+     0.067,
+     0.09,
+     0.063,
+     0.22,
+     0.2,
+     0.079,
+     105.0
+    ],
+    "eye_angles_focal": [
+     2.682919088122352,
+     -0.15015033539719083,
+     2.907940464215422,
+     0.02884543900314824,
+     -0.17844602964822323,
+     0.03426859280249533,
+     846.327536260851
+    ],
+    "limit": "Estimated key centres used. Small window centres withheld. Unknown distortion, crop and lens centre. All coordinates in full photo pixels. Model positions from the authored screen layout."
+   },
+   "crop": [
+    510,
+    792,
+    512,
+    288
+   ]
+  },
+  "study-returnLow": {
+   "lens": "returnLow",
+   "frame": 373,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 4,
+   "size": [
+    640,
+    360
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4965292513370514,
+     -0.8680199980735779,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -1.2170757202056848e-07,
+     -1.9262204276060402e-08,
+     0.0
+    ],
+    [
+     -1.1520885578875095e-07,
+     0.8680199980735779,
+     0.4965292513370514,
+     2.628999948501587
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 88.47282409667969,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "frontBridge": {
+   "lens": "frontBridge",
+   "frame": 1,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 6,
+   "size": [
+    768,
+    432
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -0.02152342163026333,
+     -0.02800317294895649,
+     -0.9993760585784912,
+     2.9381275177001953
+    ],
+    [
+     -0.9956047534942627,
+     -0.09053245186805725,
+     0.023978978395462036,
+     0.045887116342782974
+    ],
+    [
+     -0.09114745259284973,
+     0.9954997301101685,
+     -0.025931525975465775,
+     2.38700532913208
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 50.65630340576172,
+   "shift": [
+    0.1484375,
+    0.05078125
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "photo": "References/Cockpit-19/Frontlines-03m28s6.png",
+   "photo_digest": "08cc444b6450c30cc850bc3bd4f9f245ef4f30976a958abfb60e7c3bf3916c24",
+   "fit": {
+    "original_frame": [
+     1280,
+     720
+    ],
+    "photo": [
+     [
+      350,
+      392
+     ],
+     [
+      558,
+      382
+     ],
+     [
+      350,
+      494
+     ],
+     [
+      564,
+      485
+     ],
+     [
+      454,
+      336
+     ],
+     [
+      459,
+      548
+     ],
+     [
+      844,
+      355
+     ],
+     [
+      1033,
+      332
+     ],
+     [
+      858,
+      454
+     ],
+     [
+      1051,
+      425
+     ],
+     [
+      930,
+      295
+     ],
+     [
+      963,
+      500
+     ]
+    ],
+    "model": [
+     [
+      350.5,
+      388.1
+     ],
+     [
+      561.5,
+      368.9
+     ],
+     [
+      351.3,
+      508.0
+     ],
+     [
+      570.0,
+      487.3
+     ],
+     [
+      454.5,
+      333.5
+     ],
+     [
+      462.9,
+      547.2
+     ],
+     [
+      827.5,
+      344.7
+     ],
+     [
+      1031.9,
+      326.1
+     ],
+     [
+      845.5,
+      461.1
+     ],
+     [
+      1057.2,
+      441.0
+     ],
+     [
+      922.1,
+      291.6
+     ],
+     [
+      961.0,
+      499.1
+     ]
+    ],
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     0.48,
+     1.0,
+     1.0,
+     0.48,
+     1.0,
+     0.48,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "sides": [
+     -1,
+     1
+    ],
+    "per_side": [
+     "first left",
+     "first right",
+     "last left",
+     "last right",
+     "middle upper",
+     "middle lower"
+    ],
+    "distance_px": [
+     4.0,
+     13.6,
+     14.1,
+     6.4,
+     2.6,
+     4.0,
+     19.5,
+     6.0,
+     14.3,
+     17.2,
+     8.6,
+     2.2
+    ],
+    "holdout_photo": [
+     [
+      312,
+      357
+     ],
+     [
+      310,
+      447
+     ],
+     [
+      1053,
+      293
+     ],
+     [
+      1070,
+      375
+     ]
+    ],
+    "holdout_r33": [
+     [
+      319.7,
+      385.7
+     ],
+     [
+      319.5,
+      469.0
+     ],
+     [
+      1057.0,
+      318.7
+     ],
+     [
+      1075.1,
+      398.3
+     ]
+    ],
+    "holdout_error_px": [
+     29.7,
+     24.0,
+     26.0,
+     23.9
+    ],
+    "starting_guess": [
+     2.958,
+     0.055,
+     2.462,
+     0.01,
+     -0.03,
+     -0.093,
+     682.0
+    ],
+    "regularisation": [
+     0.067,
+     0.09,
+     0.063,
+     0.22,
+     0.2,
+     0.079,
+     105.0
+    ],
+    "eye_angles_focal": [
+     2.938127571242288,
+     0.04588711802952311,
+     2.3870052332359113,
+     -0.023989288692185806,
+     0.0259343872345886,
+     -0.09130492956634523,
+     720.4451865055813
+    ],
+    "limit": "Estimated key centres used. Small window centres withheld. Unknown distortion, crop and lens centre. All coordinates in full photo pixels. Model positions from the authored screen layout."
+   },
+   "crop": [
+    460,
+    190,
+    512,
+    288
+   ]
+  },
+  "limaBridge": {
+   "lens": "limaBridge",
+   "frame": 1,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 6,
+   "size": [
+    768,
+    432
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     0.03490346297621727,
+     0.17633432149887085,
+     -0.983711302280426,
+     2.6829190254211426
+    ],
+    [
+     -0.9988217353820801,
+     0.03936399519443512,
+     -0.028383443132042885,
+     -0.150150328874588
+    ],
+    [
+     0.03371783345937729,
+     0.9835429191589355,
+     0.17750050127506256,
+     2.90794038772583
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 59.50740432739258,
+   "shift": [
+    -0.37890625,
+    -0.7734375
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "photo": "References/Cockpit-19/LIMA-03m18s.png",
+   "photo_digest": "df6379864e915cb64701353848ae53e163dea63b123e99cf7f1cc5d4b3c5699c",
+   "fit": {
+    "original_frame": [
+     1920,
+     1080
+    ],
+    "photo": [
+     [
+      895,
+      947
+     ],
+     [
+      1042,
+      954
+     ],
+     [
+      892,
+      1014
+     ],
+     [
+      1039,
+      1022
+     ],
+     [
+      970,
+      912
+     ],
+     [
+      964,
+      1054
+     ]
+    ],
+    "model": [
+     [
+      898.3,
+      939.9
+     ],
+     [
+      1040.1,
+      947.4
+     ],
+     [
+      895.1,
+      1019.5
+     ],
+     [
+      1037.1,
+      1027.4
+     ],
+     [
+      970.3,
+      912.3
+     ],
+     [
+      964.7,
+      1055.2
+     ]
+    ],
+    "weights": [
+     0.67,
+     1.0,
+     0.67,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "sides": [
+     1
+    ],
+    "per_side": [
+     "first left",
+     "first right",
+     "last left",
+     "last right",
+     "middle upper",
+     "middle lower"
+    ],
+    "distance_px": [
+     7.9,
+     6.9,
+     6.3,
+     5.7,
+     0.4,
+     1.4
+    ],
+    "holdout_photo": [
+     [
+      1080,
+      921
+     ],
+     [
+      1079,
+      985
+     ]
+    ],
+    "holdout_r33": [
+     [
+      1064.6,
+      937.7
+     ],
+     [
+      1062.5,
+      994.5
+     ]
+    ],
+    "holdout_error_px": [
+     22.7,
+     19.1
+    ],
+    "starting_guess": [
+     2.69,
+     -0.155,
+     2.83,
+     -0.01,
+     -0.058,
+     0.0166,
+     895.0
+    ],
+    "regularisation": [
+     0.067,
+     0.09,
+     0.063,
+     0.22,
+     0.2,
+     0.079,
+     105.0
+    ],
+    "eye_angles_focal": [
+     2.682919088122352,
+     -0.15015033539719083,
+     2.907940464215422,
+     0.02884543900314824,
+     -0.17844602964822323,
+     0.03426859280249533,
+     846.327536260851
+    ],
+    "limit": "Estimated key centres used. Small window centres withheld. Unknown distortion, crop and lens centre. All coordinates in full photo pixels. Model positions from the authored screen layout."
+   },
+   "crop": [
+    510,
+    792,
+    512,
+    288
+   ]
+  },
+  "returnFace": {
+   "lens": "returnFace",
+   "frame": 373,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 6,
+   "size": [
+    768,
+    432
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     7.549790126404332e-08,
+     0.5626405477523804,
+     -0.8267016410827637,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     1.1679754940985276e-08,
+     -8.33751769846458e-08,
+     0.0
+    ],
+    [
+     -3.7254579865475534e-08,
+     0.8267016410827637,
+     0.5626405477523804,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 88.47282409667969,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "returnLow": {
+   "lens": "returnLow",
+   "frame": 373,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 6,
+   "size": [
+    768,
+    432
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4965292513370514,
+     -0.8680199980735779,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -1.2170757202056848e-07,
+     -1.9262204276060402e-08,
+     0.0
+    ],
+    [
+     -1.1520885578875095e-07,
+     0.8680199980735779,
+     0.4965292513370514,
+     2.628999948501587
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 88.47282409667969,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "returnFaceDim": {
+   "lens": "returnFaceDim",
+   "frame": 373,
+   "light": {
+    "base": 0.207,
+    "sun": 0.0
+   },
+   "samples": 6,
+   "size": [
+    768,
+    432
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     7.549790126404332e-08,
+     0.5626405477523804,
+     -0.8267016410827637,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     1.1679754940985276e-08,
+     -8.33751769846458e-08,
+     0.0
+    ],
+    [
+     -3.7254579865475534e-08,
+     0.8267016410827637,
+     0.5626405477523804,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 88.47282409667969,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "portInsideSun": {
+   "lens": "portInsideSun",
+   "frame": 373,
+   "light": {
+    "base": 1.0,
+    "sun": 4.349999904632568
+   },
+   "samples": 6,
+   "size": [
+    768,
+    432
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -0.13852624595165253,
+     0.5672978758811951,
+     -0.8117780685424805,
+     2.9130001068115234
+    ],
+    [
+     -0.9903587698936462,
+     -0.07935070246458054,
+     0.11354729533195496,
+     0.06700000166893005
+    ],
+    [
+     -1.9761566605325243e-08,
+     0.8196807503700256,
+     0.5728206038475037,
+     2.693000078201294
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 84.68334197998047,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "starInsideSun": {
+   "lens": "starInsideSun",
+   "frame": 373,
+   "light": {
+    "base": 1.0,
+    "sun": 4.349999904632568
+   },
+   "samples": 6,
+   "size": [
+    768,
+    432
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     0.13852615654468536,
+     0.5672978758811951,
+     -0.8117780685424805,
+     2.9130001068115234
+    ],
+    [
+     -0.9903587698936462,
+     0.0793505609035492,
+     -0.11354728788137436,
+     -0.06700000166893005
+    ],
+    [
+     -8.950001983976108e-08,
+     0.8196808099746704,
+     0.5728205442428589,
+     2.693000078201294
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 84.68334197998047,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "panel": {
+   "lens": "panel",
+   "frame": 373,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4999999701976776,
+     -0.866025447845459,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -5.346582909737663e-08,
+     1.9605055356919365e-08,
+     0.0
+    ],
+    [
+     -3.650023927548318e-08,
+     0.866025447845459,
+     0.4999999701976776,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 29.37333106994629,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "panelDim": {
+   "lens": "panelDim",
+   "frame": 373,
+   "light": {
+    "base": 0.207,
+    "sun": 0.0
+   },
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4999999701976776,
+     -0.866025447845459,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -5.346582909737663e-08,
+     1.9605055356919365e-08,
+     0.0
+    ],
+    [
+     -3.650023927548318e-08,
+     0.866025447845459,
+     0.4999999701976776,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 29.37333106994629,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "left": {
+   "lens": "left",
+   "frame": 373,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -0.01745259016752243,
+     0.5591076612472534,
+     -0.8289113640785217,
+     2.9130001068115234
+    ],
+    [
+     -0.9998477101325989,
+     -0.009759393520653248,
+     0.01446883287280798,
+     0.06700000166893005
+    ],
+    [
+     -3.6511451639853476e-08,
+     0.829037606716156,
+     0.5591928362846375,
+     2.693000078201294
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 29.37333106994629,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "right": {
+   "lens": "right",
+   "frame": 373,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     0.017452383413910866,
+     0.5591077208518982,
+     -0.828911304473877,
+     2.9130001068115234
+    ],
+    [
+     -0.9998477101325989,
+     0.009759215638041496,
+     -0.014468703418970108,
+     -0.06700000166893005
+    ],
+    [
+     -4.0251979527283765e-08,
+     0.8290375471115112,
+     0.5591928958892822,
+     2.693000078201294
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 29.37333106994629,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "start": {
+   "lens": "start",
+   "frame": 1,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4999999701976776,
+     -0.866025447845459,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -5.346582909737663e-08,
+     1.9605055356919365e-08,
+     0.0
+    ],
+    [
+     -3.650023927548318e-08,
+     0.866025447845459,
+     0.4999999701976776,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 29.37333106994629,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "low": {
+   "lens": "low",
+   "frame": 373,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -1.6292068494294654e-07,
+     0.4067366123199463,
+     -0.9135454893112183,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -1.6830378202215002e-09,
+     1.7758954129476479e-07,
+     0.0
+    ],
+    [
+     7.06946394757324e-08,
+     0.9135454893112183,
+     0.4067366123199463,
+     2.628999948501587
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 26.686098098754883,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "retract": {
+   "lens": "retract",
+   "frame": 289,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4999999701976776,
+     -0.866025447845459,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -5.346582909737663e-08,
+     1.9605055356919365e-08,
+     0.0
+    ],
+    [
+     -3.650023927548318e-08,
+     0.866025447845459,
+     0.4999999701976776,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 29.37333106994629,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "landing": {
+   "lens": "landing",
+   "frame": 601,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4999999701976776,
+     -0.866025447845459,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -5.346582909737663e-08,
+     1.9605055356919365e-08,
+     0.0
+    ],
+    [
+     -3.650023927548318e-08,
+     0.866025447845459,
+     0.4999999701976776,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 29.37333106994629,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "open": {
+   "lens": "open",
+   "frame": 73,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     -4.371138828673793e-08,
+     0.4999999701976776,
+     -0.866025447845459,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -5.346582909737663e-08,
+     1.9605055356919365e-08,
+     0.0
+    ],
+    [
+     -3.650023927548318e-08,
+     0.866025447845459,
+     0.4999999701976776,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 29.37333106994629,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  },
+  "forward": {
+   "lens": "forward",
+   "frame": 373,
+   "light": {
+    "base": 1.0,
+    "sun": 0.0
+   },
+   "samples": 7,
+   "size": [
+    1280,
+    720
+   ],
+   "projection": "PERSP",
+   "transform": [
+    [
+     7.549790126404332e-08,
+     0.2923717796802521,
+     -0.9563047289848328,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -1.0752509638223273e-07,
+     -1.1182125803088638e-07,
+     0.0
+    ],
+    [
+     -1.3552013911066751e-07,
+     0.9563047289848328,
+     0.2923717796802521,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens_mm": 17.38239860534668,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "capture": "926b0940472da0a5c5b3207c8cdb461e26b00c88ed6537938a98b9e7dd97278a",
+   "calibration": "e669f4890014664c0f9176ac1c6b84d94ddd2aec10d64ae5e2566a12b254201d",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea"
+  }
+ },
+ "notes": "41 and 42 are the selected, reopened pair. All three alternatives start at 41. Trial c and 42 have the same binary. Pixel dimensions and samples differ for auditions. Photographs are external local files."
+}

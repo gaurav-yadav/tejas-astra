@@ -1,0 +1,145 @@
+{
+  "revision": "mac-visual-r19",
+  "file": "Tejas-Mk1-visual-r19.blend",
+  "sha256": "00fa1315ec1c34302f80a39174980041b61bc5d24384b662cfd0b229daf58537",
+  "direct_parent": "production/evidence/mac-visual-r18/Tejas-Mk1-visual-r18.blend",
+  "direct_parent_sha256": "2f8c35587680fbd418aa257ef94457b6873901bf74dcc3d1397590414060de40",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Make the existing combiner pane legible by transmission, reflection and a fine edge. Reduce glare on the three inner arch inserts and lighten the weight of the paired trace.",
+  "changes": {
+    "uv": "UV_V18_Crown",
+    "uv_range": [
+      2.18,
+      1.35,
+      0.16875
+    ],
+    "trace": {
+      "aft": 2.26,
+      "turn": 3.329,
+      "radius": 0.026,
+      "outer": 0.0076,
+      "core": 0.0017
+    },
+    "pack": "TJ_V19_Crown_RG",
+    "moving_glass": "M_TJ_V19_MovingGlass",
+    "insert": "M_TJ_V19_BowSilver",
+    "insert_colour": [
+      0.131,
+      0.162,
+      0.171,
+      1
+    ],
+    "mask_source": "6431834a1efb8b7e42aae51b90f7c737420ab6025536741c6b5ab4c565d710e1",
+    "optic": {
+      "name": "M_TJ_V19_Combiner",
+      "transmit": [
+        [
+          0.8,
+          0.947,
+          0.907,
+          1
+        ],
+        [
+          0.939,
+          0.778,
+          0.903,
+          1
+        ]
+      ],
+      "uv": "UV_V19_Pane",
+      "edge": 0.00155,
+      "pack": "TJ_V19_OpticEdge"
+    },
+    "visual_basis": [
+      "IAF LIMA 03:07.5, 03:36 and 00:12.5",
+      "WAC open",
+      "Closed MoD LA-5018",
+      "18 visual review"
+    ],
+    "choices": "Apparent hue, edge width and reflectivity depend on view, exposure and lighting. This is a clear unlit window with no projected graphics or game binding."
+  },
+  "delta": {
+    "objects": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "curves": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [],
+      "new": [
+        "SM_TJ_CabinGlassEdge / UV_V19_Pane"
+      ],
+      "removed": []
+    },
+    "slots": {
+      "changed": [
+        "SM_TJ_CabinGlassEdge",
+        "SM_TJ_Canopy",
+        "SM_TJ_In_Visor_C",
+        "SM_TJ_In_Visor_L",
+        "SM_TJ_In_Visor_R"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "actions": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [
+        "TJ_V19_Crown_RG",
+        "TJ_V19_OpticEdge"
+      ],
+      "removed": [
+        "TJ_V18_Crown_RG"
+      ]
+    }
+  },
+  "scripts": {
+    "production/flight/motion/study.py": "b0192adb84cf88bd9e92ccaac0c11fa5c5e1acf6b2ceb7dbebcacc53cd846f9a",
+    "production/flight/visual/r19/pass_art.py": "7a4c2ac2f4daac2a46e730c5b984ac58695c677e40be4fbd6781abadb7891ad5"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "4a304a3da1836d6cff5a58fdf39096a900f89f874b2cd6ed504c9fc75018f23f",
+    "shapes": "c3d9e5d8af397ab84a465edbc886ee26233ebb353b1376efa9552166d678fff8",
+    "curves": "e7695e3de8055ea78086bdbd2709d9f124b4902c2234735a81a145f166bb4f28",
+    "uvs": "9d9a3e411b36a5fbd81d259bcd48e178eab2a6496f58b1bbd54792ccd413957e",
+    "slots": "d58296b1663fde4f70dfa39e7234622c9a8bdbaad5226db56f812ad02a83df2b",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "d55a8d6c7ecef1de9259a079de88934d3af203418acfe744f94972cd8b294e1b",
+    "packed": "f3bcb147882932d510e72e2023ed4d8289b0b849fa2bfebb9b5ca9a0d8739bf9"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "4a304a3da1836d6cff5a58fdf39096a900f89f874b2cd6ed504c9fc75018f23f",
+    "shapes": "c3d9e5d8af397ab84a465edbc886ee26233ebb353b1376efa9552166d678fff8",
+    "curves": "e7695e3de8055ea78086bdbd2709d9f124b4902c2234735a81a145f166bb4f28",
+    "uvs": "b4e4d26b49be5240f64f10807e23933786d233c18921d46e851f3ea2c27629f7",
+    "slots": "222df0e254e4f9b1882dbc7667bed2655ad4ee3dd983f8a0083b42b853523eab",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "d55a8d6c7ecef1de9259a079de88934d3af203418acfe744f94972cd8b294e1b",
+    "packed": "0255d202eceea3ba0f3f85ef676f243e47735ea37db2c896609caabfa82e150a"
+  },
+  "new_data_maps": {
+    "TJ_V19_Crown_RG": "bea4eba18bdff1d3e701bb6ce51bd72167c863b827d619eef95a746e8b4ca062",
+    "TJ_V19_OpticEdge": "2f11c6a2e12489783469a41bedaaf48a5f45627794a9ccbc745a35549c09cc5d"
+  }
+}

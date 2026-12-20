@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>14 · Gear in motion · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+.bar h2{font-size:1.15rem}.screen{max-width:1080px;margin:auto}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.split .media{outline:1px solid #263a46}.missing{display:flex;align-items:center;justify-content:center;position:absolute;inset:0;padding:14px;color:var(--sub)}
+.media img{object-fit:fill}.strip{display:flex;flex-wrap:wrap;gap:6px}.strip button{padding:.48em .79em;font-variant-numeric:tabular-nums}
+.strip+.strip{margin-top:9px}.strip span{display:flex;align-items:center;color:var(--sub);min-width:93px}
+.mint{color:var(--mint)}.gold{color:var(--gold)}
+#clock{min-width:10ch;text-align:center}#seek{flex:1}
+#top{padding-bottom:14px}#choices{padding:13px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:13px}
+#status{font-variant-numeric:tabular-nums;min-height:21px}
+#media video{aspect-ratio:16/9;max-height:68vh;background:#05090d}
+#media .large{max-width:1190px;margin:auto}
+#title{letter-spacing:-.022em}#marks{white-space:nowrap}
+@media(max-width:750px){.split{grid-template-columns:1fr;gap:6px}.strip span{min-width:100%}#choices button{font-size:.83rem}#seek{flex:100%;order:-1}.strip button{min-height:38px}.bar button{padding:.49em .64em}}
+</style></head>
+<body><main><header><b>TEJAS MK1 &nbsp; / &nbsp; VISUAL STUDY &nbsp; 14</b><nav><a href="../mac-visual-r13/review.html#gear/517">Seat view</a><a href="../mac-visual-r12/review.html#motion/hingeR/25">Canopy</a><a href="review.md">Notes</a><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r14/Tejas-Mk1-visual-r14.blend">Blender file</a></nav></header>
+<h1>Gear in motion</h1>
+<div class="bar" id="top"><nav id="tabs" aria-label="Study"></nav><span class="mini">LA-5097 &nbsp; · &nbsp; Visual timing study &nbsp; · &nbsp; 24 fps</span></div>
+<div id="choices"></div>
+<div class="bar"><h2 id="title"></h2><div class="row" id="viewtools"></div></div>
+<div id="media"></div>
+<div id="status" class="mini"></div><p id="note" class="hint"></p>
+<footer class="under">The footage guide uses locally held frame grabs. Original camera calibration, aircraft loads and timing are unknown. Playing a clip shows the Blender study only. <a href="../../../References/Motion-19/README.md#gear-extension">Extension evidence</a> · <a href="captures.json">Render record</a> · <a href="surface-check.json">Surface checks</a> · <a href="tank-check.json">Tanks fitted</a></footer>
+</main><script src="views.js"></script><script>
+'use strict'
+const $=id=>document.getElementById(id),{movies,source,pairs,detail}=REVIEW
+const names={downR:'Gear up',downL:'Gear down',rollerL:'Roll & turn',spin:'Starboard roll',apronL:'Port roll',ground:'Ground line',apron:'Starboard tread',floorPair:'Belly + tanks',rearFloorPair:'Rear + tanks',
+wellL:'Port well',wellR:'Starboard well',stance:'Head-on',frontWell:'Nose bay',wheel:'Lamps',mainL:'Port main',mainR:'Starboard main',underLPair:'Port + tanks',underRPair:'Starboard + tanks',underL:'Port clean',underR:'Starboard clean'}
+const group={films:'Motion',ref:'Match footage',diff:'Door timing',detail:'Close-ups'}
+const starts={films:'downR/241',ref:'T99',diff:'wellR306',detail:'detail/stance/589'}
+const captions={downR:['Retraction · starboard underside','Follow the marked leaf as it travels with each main leg. The other panel folds against the belly. The paired nose wheels swing forward into their own bay.'],
+downL:['Extension · port underside','The nose starts to emerge before both main tyres are visible. Watch the separate lower leaf move clear of the marked cover. See the stationary nose bay and main wells in Close-ups.'],
+rollerL:['First roll · port side','Look for the valve and hub details moving under the stationary legs. The wheel motion and steering are an illustrative preview on a fixed studio stage.'],
+apronL:['Second roll · port tyre on a marked surface','The temporary studio floor travels with the drawn main-wheel rotation. Watch the two small sidewall dots and the contact shadow. The effect is staged solely for this review.'],
+spin:['Second roll · starboard main','The wheels turn again after extension. The lamps fade before the end of this sample. This clip does not model touchdown, speed or ground contact.']}
+let current='',mode='',k='',v=0,annotate=true,speed=1
+const button=(label,dest,on=false)=>'<button type="button" data-to="'+dest+'" aria-pressed="'+on+'">'+label+'</button>'
+const strip=(label,buttons)=>'<div class="strip">'+(label?'<span>'+label+'</span>':'')+buttons.join('')+'</div>'
+const poster=(url,label,info='',box='',ratio=16/9,layer='')=>'<figure><div class="media" style="aspect-ratio:'+ratio+'"><img alt="'+label+'" src="'+url+'" style="'+box+'">'+layer+'</div><figcaption><span>'+label+'</span><small>'+info+'</small></figcaption></figure>'
+let saveLater
+const save=h=>{clearTimeout(saveLater);if(location.hash.slice(1)!==h)history.replaceState(null,'','#'+h)}
+function clock(){
+ const vid=$('vid'),m=movies[k]
+ if(!vid||!m)return
+ v=Math.min(m.end,m.start+Math.floor(vid.currentTime*24+.005))
+ $('clock').value='F '+v+' / '+m.end;$('seek').value=v
+}
+function jump(f,drag=false){
+ const vid=$('vid'),m=movies[k];if(!vid||!m)return
+ vid.pause();v=Math.max(m.start,Math.min(f,m.end));vid.currentTime=(v-m.start+.08)/24
+ clock();if(drag){clearTimeout(saveLater);saveLater=setTimeout(()=>save(k+'/'+v),110)}else save(k+'/'+v)
+}
+function clips(target){
+ const [title,hint]=captions[k],m=movies[k]
+ const f=Number.isFinite(+target)?Math.max(m.start,Math.min(+target,m.end)):m.start
+ $('choices').innerHTML=strip('',Object.keys(movies).map(n=>button(names[n],n,n===k)))
+ $('title').textContent=title
+ $('viewtools').innerHTML='<label class="mini" for="rate">Playback</label><select id="rate"><option value=".25">¼ speed</option><option value=".5">½ speed</option><option value="1">1× speed</option></select><a href="'+m.path+'">MP4</a>'
+ $('media').innerHTML='<div class="screen"><video id="vid" playsinline controls preload="auto" muted loop src="'+m.path+'"></video><div class="bar"><button id="prev" aria-label="Previous frame">−1</button><input type="range" aria-label="Blender frame" id="seek" min="'+m.start+'" max="'+m.end+'" step="1" value="'+f+'"><button id="next" aria-label="Next frame">+1</button><output id="clock">F '+f+' / '+m.end+'</output></div></div>'
+ const vid=$('vid');$('rate').value=String(speed).replace(/^0/,'')
+ vid.defaultPlaybackRate=speed;vid.playbackRate=speed
+ vid.onloadedmetadata=()=>{if(vid===$('vid'))jump(f)}
+ vid.ontimeupdate=clock;vid.onseeked=clock;vid.onpause=()=>{if(vid===$('vid')){clock();save(k+'/'+v)}}
+ $('rate').onchange=e=>{speed=+e.target.value;vid.playbackRate=speed}
+ $('prev').onclick=()=>jump(v-1);$('next').onclick=()=>jump(v+1);$('seek').oninput=e=>jump(+e.target.value,true);$('seek').onchange=e=>jump(+e.target.value)
+ $('status').textContent=(m.end-m.start+1)+' consecutive Blender frames · '+m.start+'–'+m.end+' · Use the arrow keys for a single step'
+ $('note').textContent=hint
+ save(k+'/'+f)
+}
+function overlay(layout,anchors,pts){
+ if(!annotate)return ''
+ let w=layout[0],h=layout[1],r=w*.012
+ return '<svg aria-hidden="true" viewBox="0 0 '+w+' '+h+'">'+[...anchors.slice(0,2),...pts].map(([x,y],i)=>{
+   const a=i<2?'#97ead6':'#ffcb7e'
+   return '<g transform="translate('+x+' '+y+')" fill="none">'+['#05111b',a].map((c,t)=>'<circle r="'+r+'" stroke="'+c+'" stroke-width="'+(r*(t?.21:.46))+'"/>').join('')+'<circle r="'+r*.18+'" fill="'+a+'"/></g>'
+ }).join('')+'</svg>'
+}
+function compare(){
+ const it=source[k],take=k.startsWith('T'),[x,y,w,h]=it.crop,[iw,ih]=it.original,ratio=it.layout[0]/it.layout[1]
+ const time=n=>Math.floor(source[n].time/60)+':'+(source[n].time%60).toFixed(1).padStart(4,'0')
+ $('choices').innerHTML=['T','L'].map(c=>strip(c==='T'?'Gear up':'Gear down',Object.keys(source).filter(t=>t[0]===c).map(n=>button(time(n),n,n===k)))).join('')
+ $('title').textContent=take?'Departure · rear starboard':'Approach · rear quarter'
+ $('viewtools').innerHTML='<button id="marks" aria-pressed="'+annotate+'">Landmarks</button>'
+ $('marks').onclick=()=>{annotate=!annotate;compare()}
+ const crop='width:'+iw/w*100+'%;height:'+ih/h*100+'%;left:'+-x/w*100+'%;top:'+-y/h*100+'%'
+ const name=take?'Praneeth Franklin':'FlyOne404 · LIMA 2019'
+ const url='https://www.youtube.com/watch?v='+(take?'4y6Wn_BEPbA':'ZffbHuBxDnM')+'&amp;t='+Math.floor(it.time)+'s'
+ $('media').innerHTML='<div class="split">'+poster(it.photo,'Footage · '+time(k),'<a target="_blank" rel="noopener noreferrer" href="'+url+'">'+name+'</a> · '+w+' × '+h+' crop',crop,ratio,overlay(it.layout,it.anchors,it.tyres))+poster(it.art,'Visual 14 · F '+it.pose,'Approximate camera match','',ratio,overlay(it.layout,it.rim,it.projected))+'</div>'
+ let img=$('media').querySelector('img')
+ img.onerror=()=>{img.outerHTML='<div class="missing">Local reference unavailable. Open the linked public footage below.</div>'}
+ $('status').innerHTML='<span class="mint">● Nose &amp; nozzle</span> &nbsp; '+(it.tyres.length?'<span class="gold">● Approximate wheel centres</span>':'Wheel centres left unmarked where obscured')+' &nbsp; · &nbsp; Independent points on each image'
+ $('note').textContent=take?'The front and rear tips plus the wing span set the viewing angle. The nearer main sits wider in the early model frames. Stores and bank obscure the far wheel. The serial and video description differ.':'The fixed silhouette guided the view. The nose wheel appears lower in the model around 8:15. The small blurred source and unknown lens make exact separation and timing uncertain. The model shows a clean aircraft.'
+}
+function diff(){
+ const p=pairs[k]
+ $('choices').innerHTML=['wellR','wellL','downR'].map(t=>strip(t==='downR'?'Underside':names[t],Object.keys(pairs).filter(n=>pairs[n].k===t).map(n=>button(pairs[n].f,n,n===k)))).join('')
+ $('title').textContent=(p.k==='downR'?'Underside':names[p.k])+' · frame '+p.f
+ $('media').innerHTML='<div class="split">'+poster(p.before,'Visual 13','Earlier motion')+poster(p.after,'Visual 14','Revised timing')+'</div>'
+ $('status').textContent='Same camera, light, sample count and Blender frame'
+ $('note').textContent=p.f===337?'Both versions come to rest at the same endpoints. Compare frame 306 to isolate what changed during travel.':'Use the dark line around the panel carrying 97 to judge the opening. A gap remains while the gear moves. The model keeps its previous open and closed poses.'
+}
+function views(id){
+ const frames=Object.keys(detail[k]),f=frames.includes(id)?id:frames[0]
+ $('choices').innerHTML=strip('',Object.keys(detail).map(n=>button(names[n],'detail/'+n,n===k)))+strip('Frame',frames.map(t=>button(t,'detail/'+k+'/'+t,f===t)))
+ $('title').textContent=names[k]+' · frame '+f
+ $('media').innerHTML='<div class="large">'+poster(detail[k][f],'Visual 14',k.endsWith('Pair')?'Optional tank pair':'Clean study')+'</div>'
+ $('note').textContent=['ground','apron'].includes(k)?'The moving review surface follows the main wheel turn. The nose uses an approximate roll ratio. Compare the two contact shadows.':k.includes('loorPair')?'Sight between the marked covers and the two tank bodies as the legs move. The extra panels sit closer to the aircraft centreline.':k.startsWith('well')?'Compare the dark opening on the way up and down. The leaf with 97 travels with the strut.':'Inspect the nose doors, landing lamps and marked panels in profile and from below. The optional tanks hide part of the main stroke.'
+ save('detail/'+k+'/'+f)
+}
+function go(h){
+ if($('vid')){$('vid').onpause=null;$('vid').pause()}
+ const [a,b,c]=h.split('/')
+ k=a;mode=Object.hasOwn(movies,a)?'films':Object.hasOwn(source,a)?'ref':Object.hasOwn(pairs,a)?'diff':a==='detail'&&Object.hasOwn(detail,b)?'detail':''
+ if(!mode)return go(starts.films)
+ $('tabs').innerHTML=Object.keys(group).map(n=>button(group[n],starts[n],n===mode)).join('')
+ $('viewtools').replaceChildren();$('status').replaceChildren()
+ if(mode==='films')return clips(b)
+ if(mode==='detail'){k=b;return views(c)}
+ save(a)
+ if(mode==='ref')compare();else diff()
+}
+document.addEventListener('click',e=>{const n=e.target.closest('[data-to]');if(n)go(n.dataset.to)})
+addEventListener('keydown',e=>{if(mode!=='films'||/SELECT|INPUT|VIDEO/.test(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();jump(v+(e.key==='ArrowRight'?1:-1))}})
+addEventListener('hashchange',()=>go(location.hash.slice(1)))
+go(location.hash.slice(1))
+</script></body></html>

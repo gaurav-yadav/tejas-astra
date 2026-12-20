@@ -2,9 +2,13 @@
 
 **Exterior supplement · source study 16 December 2026 · aligned to P5-r04 on 17 December 2026**
 
-[Project guide](README.md) · [Main visual specification](Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md) · [Numbered photo guide](Tejas-Mk1-photo-guide.html) · [Current poses](production/evidence/P5-r04/review.html#poses) · [Review findings](production/evidence/P5-r04/review.md)
+[Project guide](README.md) · [Main visual specification](Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md) · [Numbered photo guide](Tejas-Mk1-photo-guide.html) · [P5 poses](production/evidence/P5-r04/review.html#poses) · [Review findings](production/evidence/P5-r04/review.md)
 
-**What is saved.** The accepted aircraft has a 601-frame visual study at 24 fps. The tank pair is hidden by default. The empty seat remains visible through the glass. Frame numbers describe this presentation. They give no real aircraft timings or simulator argument values.
+**Working aircraft · 20 December 2026.** [r45](Tejas-Mk1.blend) carries the 673-frame [presentation](README.md#open-the-aircraft). The [motion record](production/flight/MAC_MOTION.md) covers the later gear and canopy changes, moving upper brakes, cockpit test screens and outer wing tips. On rollout the plates rise at 577–601, hold through 625 and close by 657. The final parked frame is 673.
+
+**P5 archive.** P5-r04 has a 601-frame visual study at 24 fps. The tank pair is hidden by default. The empty seat remains visible through the glass. Frame numbers describe this presentation. They give no real aircraft timings or simulator argument values.
+
+The saved poses and original proposals below refer to P5-r04 unless a separate study is named. See the [Mac addendum through 15](#mac-addendum--19-december-2026) for the later animation and cockpit artwork.
 
 | Frames | What to compare |
 | --- | --- |
@@ -107,6 +111,14 @@ These are **proposed visual review poses**, independent of the gear track. No re
 
 Keep the preview transform editable. Use stepped poses before smoothing, then clamp the endpoints to prevent overshoot. Until the motion is verified, the two static looks are acceptable for review while the intermediate clip remains a study.
 
+## Upper air brakes · Mac visual study
+
+The original exterior treated the upper breaks as static. The [19 December evidence](References/Airbrakes-19/README.md) shows a raised plate on LA-5021 and four pairs of dark openings on both flanks of other production Mk1s. The [landing short](https://www.youtube.com/shorts/7BURXIhxDmM) turns from a bright starboard face to an almost edge-on view. The [Dubai sequence](https://www.youtube.com/watch?v=4owkriuLwHg&t=389s) supports the port-side reading. The video serials are uncertain.
+
+The [separate Mac 10 study](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r10/Tejas-Mk1-visual-r10.blend) has a matching opening in the body under each curved panel. Check the [closed and raised silhouettes](production/evidence/mac-visual-r10/brakes/review.html#pass19/day/three) and [rear quarter](production/evidence/mac-visual-r10/brakes/review.html#pass22/day/reference). The pale strip remains on the aircraft. The perforations move with the face. Keep the panel easy to miss when it sits flush.
+
+On a disposable copy, use the two named panel objects and [inspection settings](production/evidence/mac-visual-r10/brief.md#saved-selection). The stills use 0°, 24° and 50° as visual choices. The new objects have no timeline keys. The apparent attachment, inside finish and opening angle remain estimates. No new motion has been assigned to the accepted exterior.
+
 ## 5 · Animation handoff
 
 These eight names describe proposed motion groups for planning. The [saved timeline and sampled checks](production/evidence/P5-r04/gear-checks.json) document the actual study. Do not assume eight Blender actions with these names or any verified mapping to DCS. The [animation guide](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.cursor/skills/animation/SKILL.md) informs the stepped review and interpolation pass.
@@ -129,3 +141,14 @@ These eight names describe proposed motion groups for planning. The [saved timel
 **Remaining evidence priorities.** First seek a continuous single-seat canopy opening and closing view, a clear lower view of the doors during extension and an unobstructed parked profile. Then check tyre settling and the hidden tank contours. No measured travel, physical dimensions or animation seconds are inferred from these clips.
 
 **Attribution.** Guide 13–16 uses Praneeth Franklin’s video linked above. Guide 17 uses the [Indian Air Force photograph, 9 September 2024](https://commons.wikimedia.org/wiki/File:Air_Marshal_AP_SIngh_posing_with_HAL_Tejas_%28LA5022%29_of_18_squadron_during_Ex_Tarangshakti_2024.jpg), [IAF source](https://x.com/IAF_MCC/status/1833141935051096195), listed under [Government Open Data License – India](https://www.data.gov.in/government-open-data-license-india). Guide 01–12 and 18–19 use [Aviation Wall, 1 July 2023](https://www.youtube.com/watch?v=og2wUpurALo). Annotations are separate overlays. Exclude all reference images and media from the distributable asset.
+
+## Mac addendum · 19 December 2026
+
+The original [P5-r04 poses](production/evidence/P5-r04/review.html#poses) predate these changes. This addendum follows the Mac studies through 15. Later work carried the presentation into the selected [r45 build](Tejas-Mk1.blend). Frame numbers and angles are visual choices.
+
+- **10 → 11 · Air brakes.** The [10 study](production/evidence/mac-visual-r10/brief.md#saved-selection) records the unkeyed static poses described above. [11](production/evidence/mac-visual-r11/review.md) adds a separate keyed curve for each plate, rising during the 577–601 settle, holding through 625 and returning flush at 657. The 673-frame presentation and keyed brakes carry through 15. The pale strips remain fixed. Exact angles, synchronisation, recess details and timings remain provisional.
+- **12 · Canopy.** The [open and closing comparisons](production/evidence/mac-visual-r12/review.html#A73) use the [additional motion sources](References/Motion-19/README.md#canopy), including the LA-5014 closing view. The [12 study](production/evidence/mac-visual-r12/review.md) retains the rigid glazing and revises the moving rims, pivot and separate opening and closing curves. The artist's 79° open pose at 73 still appears high in several comparisons. The sampled clearance checks do not establish continuous clearance or actual travel limits.
+- **14 · Gear and roll.** The [13-to-14 revision](production/evidence/mac-visual-r14/review.md) eases intermediate main support and separate flap curves, preserves the nose group and endpoint poses, and adds visible wheel roll in both ground phases and the return lamp appearance. The [near-closure view](production/evidence/mac-visual-r14/review.html#wellR306) shows a narrower dark slit, with a seam still visible during transit. The [departure and extension references](References/Motion-19/README.md#gear-extension) and [LIMA fit](production/evidence/mac-visual-r14/review.html#L495) support broad silhouette changes. Small crops, loading, lens and pose differences leave precise wheel positions and timing uncertain. The chosen spin is illustrative and subtly visible against the dark tyres. The lamps can clip at their brightest. The [link check](production/evidence/mac-visual-r14/link-check.json) and [clean](production/evidence/mac-visual-r14/surface-check.json) and [paired](production/evidence/mac-visual-r14/tank-check.json) surface samples cover the authored poses and tested surfaces. Physical ground travel, locks, continuous clearance and the in-game appearance remain open.
+- **13 and 15 · Cockpit presentation.** [13](production/evidence/mac-visual-r13/review.html#film/1) introduces the packed synthetic main-display playback. [15](production/evidence/mac-visual-r15/review.html#panel/373) adds the upper-face exercise to the same layout and carries the 14 motion. See the [cockpit addendum](production/flight/cockpit/RESEARCH.md#mac-only-follow-up--19-december-2026) for the source limits and [15 display verification](production/evidence/mac-visual-r15/display-check.json).
+
+Use the [Mac motion handoff](production/flight/MAC_MOTION.md) for the current visual checklist. Photographic discrepancies, exact travel, native simulator bindings, LOD transitions, export and runtime acceptance remain open. The original P5 decisions and proposed runtime treatment above retain their historical scope.

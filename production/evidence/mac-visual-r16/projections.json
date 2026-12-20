@@ -1,0 +1,489 @@
+{
+ "sources": {
+  "15": "eea8fb820fa79d84fc7cdd2edece331f8bd15abb0e1d3f7edbe6a8cfd6c800c0",
+  "16": "25c2fb82710c707f4b2519e90227a8667f367064dd5f55e1cf92e1051b6621c9"
+ },
+ "shape": {
+  "finR-1": {
+   "source": {
+    "grid": [
+     1040,
+     806
+    ],
+    "corners": [
+     [
+      117,
+      195
+     ],
+     [
+      263,
+      195
+     ],
+     [
+      363,
+      600
+     ],
+     [
+      190,
+      594
+     ]
+    ],
+    "forward_drift": 0.247,
+    "top_to_base": 0.844
+   },
+   "15": {
+    "grid": [
+     1216,
+     942
+    ],
+    "corners": [
+     [
+      116,
+      278
+     ],
+     [
+      210,
+      278
+     ],
+     [
+      456,
+      702
+     ],
+     [
+      212,
+      700
+     ]
+    ],
+    "forward_drift": 0.58,
+    "top_to_base": 0.385
+   },
+   "16": {
+    "grid": [
+     1216,
+     942
+    ],
+    "corners": [
+     [
+      116,
+      278
+     ],
+     [
+      289,
+      278
+     ],
+     [
+      404,
+      702
+     ],
+     [
+      212,
+      700
+     ]
+    ],
+    "forward_drift": 0.271,
+    "top_to_base": 0.901
+   }
+  },
+  "finL-1": {
+   "source": {
+    "grid": [
+     382,
+     296
+    ],
+    "corners": [
+     [
+      250,
+      72
+     ],
+     [
+      206,
+      71
+     ],
+     [
+      183,
+      184
+     ],
+     [
+      231,
+      186
+     ]
+    ],
+    "forward_drift": 0.204,
+    "top_to_base": 0.917
+   },
+   "15": {
+    "grid": [
+     1216,
+     942
+    ],
+    "corners": [
+     [
+      814,
+      252
+     ],
+     [
+      741,
+      252
+     ],
+     [
+      554,
+      584
+     ],
+     [
+      744,
+      582
+     ]
+    ],
+    "forward_drift": 0.563,
+    "top_to_base": 0.384
+   },
+   "16": {
+    "grid": [
+     1216,
+     942
+    ],
+    "corners": [
+     [
+      814,
+      252
+     ],
+     [
+      678,
+      252
+     ],
+     [
+      596,
+      584
+     ],
+     [
+      744,
+      582
+     ]
+    ],
+    "forward_drift": 0.247,
+    "top_to_base": 0.919
+   }
+  }
+ },
+ "offset": {
+  "M": {
+   "grid": [
+    507,
+    394
+   ],
+   "source": {
+    "points": [
+     [
+      191,
+      324
+     ],
+     [
+      334,
+      314
+     ],
+     [
+      361,
+      136
+     ],
+     [
+      325,
+      357
+     ],
+     [
+      416,
+      308
+     ]
+    ],
+    "lower_px": 143.3,
+    "aft_px": 180.0,
+    "strip": -0.018,
+    "collar": 0.573,
+    "strip_by_dot_product": -0.084,
+    "strip_corners_3px": [
+     -0.076,
+     0.048
+    ]
+   },
+   "prior": {
+    "points": [
+     [
+      135,
+      310
+     ],
+     [
+      279,
+      282
+     ],
+     [
+      292,
+      128
+     ],
+     [
+      317,
+      296
+     ],
+     [
+      399,
+      258
+     ]
+    ],
+    "lower_px": 146.7,
+    "aft_px": 154.5,
+    "strip": 0.277,
+    "collar": 0.833,
+    "strip_by_dot_product": 0.236,
+    "strip_corners_3px": [
+     0.217,
+     0.348
+    ]
+   },
+   "selected": {
+    "points": [
+     [
+      135,
+      310
+     ],
+     [
+      279,
+      282
+     ],
+     [
+      292,
+      128
+     ],
+     [
+      276,
+      305
+     ],
+     [
+      399,
+      258
+     ]
+    ],
+    "lower_px": 146.7,
+    "aft_px": 154.5,
+    "strip": -0.007,
+    "collar": 0.833,
+    "strip_by_dot_product": -0.05,
+    "strip_corners_3px": [
+     -0.058,
+     0.05
+    ]
+   }
+  },
+  "P": {
+   "grid": [
+    455,
+    410
+   ],
+   "source": {
+    "points": [
+     [
+      330,
+      186
+     ],
+     [
+      238,
+      302
+     ],
+     [
+      143,
+      244
+     ],
+     [
+      252,
+      330
+     ],
+     [
+      176,
+      380
+     ]
+    ],
+    "lower_px": 148.1,
+    "aft_px": 111.3,
+    "strip": 0.113,
+    "collar": 0.673,
+    "strip_by_dot_product": 0.089,
+    "strip_corners_3px": [
+     0.04,
+     0.194
+    ]
+   },
+   "prior": {
+    "points": [
+     [
+      347,
+      130
+     ],
+     [
+      249,
+      232
+     ],
+     [
+      168,
+      186
+     ],
+     [
+      224,
+      281
+     ],
+     [
+      164,
+      320
+     ]
+    ],
+    "lower_px": 141.4,
+    "aft_px": 93.2,
+    "strip": 0.401,
+    "collar": 0.864,
+    "strip_by_dot_product": 0.372,
+    "strip_corners_3px": [
+     0.312,
+     0.501
+    ]
+   },
+   "selected": {
+    "points": [
+     [
+      347,
+      130
+     ],
+     [
+      249,
+      232
+     ],
+     [
+      168,
+      186
+     ],
+     [
+      255,
+      255
+     ],
+     [
+      164,
+      320
+     ]
+    ],
+    "lower_px": 141.4,
+    "aft_px": 93.2,
+    "strip": 0.124,
+    "collar": 0.864,
+    "strip_by_dot_product": 0.088,
+    "strip_corners_3px": [
+     0.048,
+     0.21
+    ]
+   }
+  },
+  "V": {
+   "grid": [
+    883,
+    463
+   ],
+   "source": {
+    "points": [
+     [
+      515,
+      251
+     ],
+     [
+      382,
+      261
+     ],
+     [
+      355,
+      193
+     ],
+     [
+      377,
+      284
+     ],
+     [
+      277,
+      269
+     ]
+    ],
+    "lower_px": 133.4,
+    "aft_px": 73.2,
+    "strip": 0.103,
+    "collar": 0.79,
+    "strip_by_dot_product": 0.05,
+    "strip_corners_3px": [
+     0.027,
+     0.205
+    ]
+   },
+   "prior": {
+    "points": [
+     [
+      565,
+      231
+     ],
+     [
+      430,
+      241
+     ],
+     [
+      406,
+      184
+     ],
+     [
+      384,
+      262
+     ],
+     [
+      311,
+      250
+     ]
+    ],
+    "lower_px": 135.4,
+    "aft_px": 61.8,
+    "strip": 0.394,
+    "collar": 0.882,
+    "strip_by_dot_product": 0.35,
+    "strip_corners_3px": [
+     0.304,
+     0.517
+    ]
+   },
+   "selected": {
+    "points": [
+     [
+      565,
+      231
+     ],
+     [
+      430,
+      241
+     ],
+     [
+      406,
+      184
+     ],
+     [
+      422,
+      259
+     ],
+     [
+      311,
+      250
+     ]
+    ],
+    "lower_px": 135.4,
+    "aft_px": 61.8,
+    "strip": 0.112,
+    "collar": 0.882,
+    "strip_by_dot_product": 0.069,
+    "strip_corners_3px": [
+     0.037,
+     0.214
+    ]
+   }
+  }
+ },
+ "fin_method": "Upper aft, upper forward, lower forward, lower aft in image pixels. Absolute change of forward-edge x divided by its y span. Upper to lower projected widths at the chosen corners. The cap shadow and lower step make the choice ambiguous.",
+ "strip_method": "See 10 brakes/spacing.json. Same stationary cameras. Carry forward the rough panel picks on unchanged geometry. Re-pick the light centres. V09 detail moves about 88 pixels right and 7 up on the 531 grid. Transfer to the wider 883 grid using crops of 900 and 3516.83 pixels respectively. The corner test samples all sign combinations of three-pixel offsets at four points and omits parallax, uncertainty in the cameras and the surfaces at different depths. It is not a confidence interval.",
+ "inherited": "2d5498ce4d7b551b2201cc4e83de6da3f83a7539038aafb978a9df04c129bc5a",
+ "calculation": "c980914a6d8f7f45f1d25f8dd0440ecb76f7414304e3b67c774adf2cdc1acae0"
+}

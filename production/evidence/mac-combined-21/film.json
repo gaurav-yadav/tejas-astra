@@ -1,0 +1,157 @@
+{
+ "source": "b3448e1fab019f2a014a25a5a3d0be101e621e9718b42c5b29e3ab3d06997e94",
+ "frames": 673,
+ "rate": 24,
+ "layout": [
+  "whole",
+  "station",
+  "paired",
+  "detail"
+ ],
+ "cell": [
+  1152,
+  648
+ ],
+ "registration": "7d0c20a51d8196a63de3af8a2a297d2abf7fcdd47d9072d18f10a494bce84e5a",
+ "encoder": "2f4fb081e2a331cb79980eaefb758a1ac10b2990f6126c9e9141629d52d7afa1",
+ "cuts": {
+  "whole": [
+   [
+    1,
+    "parked"
+   ],
+   [
+    145,
+    "roll"
+   ],
+   [
+    241,
+    "pull"
+   ],
+   [
+    349,
+    "flight"
+   ],
+   [
+    457,
+    "reach"
+   ],
+   [
+    577,
+    "settle"
+   ]
+  ],
+  "station": [
+   [
+    1,
+    "seatLow"
+   ],
+   [
+    146,
+    "panel"
+   ]
+  ],
+  "detail": [
+   [
+    1,
+    "pivot"
+   ],
+   [
+    145,
+    "lamp"
+   ],
+   [
+    193,
+    "tread"
+   ],
+   [
+    241,
+    "noseWell"
+   ],
+   [
+    349,
+    "rearWing"
+   ],
+   [
+    457,
+    "mainWells"
+   ],
+   [
+    577,
+    "petal"
+   ]
+  ],
+  "paired": [
+   [
+    1,
+    "parkedOpposite"
+   ],
+   [
+    145,
+    "rollOpposite"
+   ],
+   [
+    241,
+    "pullOpposite"
+   ],
+   [
+    349,
+    "flightOpposite"
+   ],
+   [
+    457,
+    "reachOpposite"
+   ],
+   [
+    577,
+    "settleOpposite"
+   ]
+  ]
+ },
+ "files": {
+  "forward": {
+   "file": "forward.mp4",
+   "bytes": 52701984,
+   "sha256": "e5eee82ea640c8b049a6ad62ca9a2cc23e228da175651f655e7f875d4b20bf38",
+   "stream": {
+    "codec_name": "h264",
+    "width": 2304,
+    "height": 1296,
+    "sample_aspect_ratio": "1:1",
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "start_time": "0.000000",
+    "duration": "28.041667",
+    "nb_frames": "673"
+   }
+  },
+  "reverse": {
+   "file": "reverse.mp4",
+   "bytes": 52819257,
+   "sha256": "4b4a85edb313ad485231119c400900703d5ed2fdc37d19c110a505ff86c215c7",
+   "stream": {
+    "codec_name": "h264",
+    "width": 2304,
+    "height": 1296,
+    "sample_aspect_ratio": "1:1",
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "start_time": "0.000000",
+    "duration": "28.041667",
+    "nb_frames": "673"
+   }
+  }
+ },
+ "preview": false,
+ "note": "One image per frame, each tile at its original raster size. Independent forward and reverse encodes from the same original sequence. No tweening or retiming."
+}

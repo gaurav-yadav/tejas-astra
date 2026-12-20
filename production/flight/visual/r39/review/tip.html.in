@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lower divider · Visual @NUM@</title>
+<style>
+:root{color-scheme:dark;font:16px/1.45 system-ui,sans-serif;color:#e9f4fa;background:#0b151d}
+*{box-sizing:border-box}
+main{max-width:1420px;margin:auto;padding:clamp(12px,3vw,38px)}
+header,nav,footer,section,.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;font-size:14px;color:#a5f2dc}
+header b{letter-spacing:.1em;font-size:13px}
+header,footer{padding:8px 0 14px;border-bottom:1px solid #314652}
+footer{margin-top:16px;border:0;border-top:1px solid #314652;padding-top:14px;font-size:14px}
+nav{gap:17px}a{color:#a5efdd;text-underline-offset:3px}
+h1{margin:18px 0 4px;letter-spacing:-.04em;line-height:1.1;font-size:clamp(27px,3vw,44px)}
+p{color:#bdd0dc;max-width:98ch;margin:10px 0 18px}
+.tools{gap:6px;padding:5px 0}section{gap:20px}
+button{color:inherit;background:#142430;padding:.61em .96em;border:1px solid #39505c;border-radius:8px;font:600 14px system-ui;cursor:pointer}
+button[aria-pressed=true]{background:#a6eedb;color:#06241d}
+button:focus-visible,a:focus-visible{outline:3px solid #ffe09f}
+#plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+figure{margin:10px 0 0}figcaption{display:flex;gap:10px;justify-content:space-between;margin-bottom:6px;font-size:15px}
+figcaption span{color:#a7becc;font-size:14px}
+img,canvas{display:block;position:absolute;inset:0;width:100%;height:100%}
+.plate{position:relative;aspect-ratio:4/3;background:#132535;border-radius:10px;overflow:hidden}
+canvas{cursor:crosshair;image-rendering:pixelated}
+#key{gap:7px 15px;margin:13px 0;font-size:14px}
+#key span{display:inline-flex;align-items:center;gap:6px}
+i{display:inline-block;width:14px;height:14px;border-radius:4px;border:1px solid #ffffff56}
+#read{font-weight:600;font-size:15px;min-height:1.5em;color:#ffda98}
+@media(max-width:730px){#plates{grid-template-columns:1fr;gap:0}section{gap:2px 14px}button{font-size:13px;padding:.5em .77em}figcaption{font-size:14px}}
+</style>
+<main>
+<header><b>TEJAS MK1 &nbsp; / &nbsp; VISUAL @NUM@</b><nav><a href="review.html">Main comparison</a><a href="review.md">Review notes</a></nav></header>
+<h1>Inside the lower join</h1>
+<p>Follow the thin line just inside the curled tip. Reverse the light or switch to the surface colours. Pink identifies any part of the recessed shading strip visible from this angle.</p>
+<section><div id="side" class="tools"></div><div id="light" class="tools"></div><div id="mode" class="tools"></div></section>
+<div id="plates"></div>
+<section id="key"></section>
+<div id="read">Move across either view or tap to identify a surface.</div>
+<footer>Each colour shows the first surface hit by a local camera ray on a 320 × 240 grid. At this angle, highlights and shadows can be wider than the visible strip. A feature narrower than the grid can go undetected.</footer>
+</main>
+<script src="trace.js"></script><script>
+const $=id=>document.getElementById(id),el=(tag,text)=>{const e=document.createElement(tag);if(text)e.textContent=text;return e}
+const groups={side:{R:'Right',L:'Left'},light:{high:'Light above',low:'Light below'},mode:{photo:'Render',blend:'Overlay',id:'Surface'}}
+const colours={ShoulderShade:['Shading strip','#ff5787'],ShoulderWeb:['Divider','#84adce'],ShoulderReturn:['Leading edge','#efe0ac'],DividerMarks:['Crosspiece','#ffc275'],Lip:['Rim','#8fd7bf'],Mouth:['Opening','#203e57'],Body:['Body','#385e78'],Cheek:['Skin','#90a0bc'],CheekSeam:['Seam','#a27798'],DividerHeel:['Return','#6f789b']}
+function name(s){return s.replace(/^SM_TJ_/,'').replace(/_[RL]$/,'')}
+const entries=new URL(location).hash.slice(1).split('/')
+const state={};for(const [i,k]of Object.keys(groups).entries()){
+ state[k]=Object.hasOwn(groups[k],entries[i])?entries[i]:Object.keys(groups[k])[0]
+ for(const [v,label]of Object.entries(groups[k])){
+   const b=el('button',label);b.value=v;b.onclick=()=>{state[k]=v;draw()};$(k).append(b)
+ }
+}
+for(const [label,tone]of Object.values(colours)){
+ const n=el('span',label),c=el('i');c.style.backgroundColor=tone;n.prepend(c);$('key').append(n)
+}
+function draw(){
+ for(const k in groups)for(const b of $(k).children)b.setAttribute('aria-pressed',b.value===state[k])
+ const {side,light,mode}=state
+ $('plates').replaceChildren()
+ $('read').textContent='Move across either view or tap to identify a surface.'
+ for(const v of [check.before,check.after]){
+   const src=check.versions[v].sides[side],area=el('figure'),fig=el('figcaption'),box=el('div'),photo=new Image(),plot=el('canvas')
+   const codes=src.names.map(n=>colours[name(n)])
+   const count=src.counts['SM_TJ_ShoulderShade_'+side]||0
+   fig.append(el('b',v+' · '+(v===check.after?'Revised':'Previous')),el('span',count+' pink samples'))
+   box.className='plate';plot.width=320;plot.height=240;plot.style.opacity=mode==='id'?1:mode==='blend'?.57:0
+   photo.alt='Visual '+v+' · '+groups.side[side]+' divider';photo.src=src.images[light].path
+   const ctx=plot.getContext('2d'),pixels=[]
+   for(const [y,row]of src.rows.entries()){
+     const line=[]
+     for(const [k,n]of row){
+        ctx.fillStyle=codes[k][1];ctx.fillRect(line.length,y,n,1);line.push(...new Array(n).fill(k))
+     }
+     pixels.push(line)
+   }
+   function identify(evt){
+     const b=plot.getBoundingClientRect(),x=Math.floor(320*(evt.clientX-b.left)/b.width),y=Math.floor(240*(evt.clientY-b.top)/b.height)
+     const k=pixels[y]?.[x]
+     if(k!==undefined)$('read').textContent=v+' · '+codes[k][0]+' · '+src.names[k]
+   }
+   plot.onpointermove=identify;plot.onclick=identify
+   box.append(photo,plot);area.append(fig,box);$('plates').append(area)
+ }
+ history.replaceState(null,'','#'+[side,light,mode].join('/'))
+}
+draw()
+</script></html>

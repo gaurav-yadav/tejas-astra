@@ -1,0 +1,217 @@
+{
+  "sha256": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+  "direct_parent_sha256": "47ef95be50ddaf5267802f4a1eaeabfdb9bd568a77ad72f982683bd87e3346ff",
+  "script": "5487d99d8ba59718547603a9c1c89cf3a6c244d750b322d38116c3c687ee64ef",
+  "scope": "Art samples in local object space on frame 1. Tiny distances are model coordinates. Projected ribbons have free boundaries.",
+  "weight_fields": {
+    "In_CentreGrip": {
+      "vertices": 336,
+      "active": 246,
+      "peak": 0.9995531439781189,
+      "sha256": "a074c61c06821e2c56276e3e29b157dc352e71996966a51851c3c3e9338e3295"
+    },
+    "In_ThumbRest": {
+      "vertices": 644,
+      "active": 125,
+      "peak": 1.0,
+      "sha256": "dcb849d5e7c077434e10bac644d813f6d7a0cadc2a63762a96143ca2aa07dbdf"
+    },
+    "In_PowerGrip": {
+      "vertices": 204,
+      "active": 8,
+      "peak": 0.9996558427810669,
+      "sha256": "71ba922d63b4121b85b67fb799f84c3e8a8a1ea5ce28a4c7537e2386bdca8cd1"
+    },
+    "In_SillLiner_L": {
+      "vertices": 133,
+      "active": 48,
+      "peak": 0.994758665561676,
+      "sha256": "1ab7197d324bef5edc474baa6a6c458859288fa970cb974bacd9d442caadc52d"
+    },
+    "In_SillLiner_R": {
+      "vertices": 154,
+      "active": 69,
+      "peak": 0.9994884729385376,
+      "sha256": "e36f82072584ba1d30f479e0034450e3babb972496c12946277647ebdf384396"
+    },
+    "Sill_L": {
+      "vertices": 1240,
+      "active": 77,
+      "peak": 0.9752199649810791,
+      "sha256": "81750b3809713e3d431a186af10e86be37397a1ffe9195eb689bc4577e226b72"
+    },
+    "Sill_R": {
+      "vertices": 1240,
+      "active": 82,
+      "peak": 0.9798566699028015,
+      "sha256": "633134208754d0c56eebc7e26d0791b072f25463f860aa11396283c01d21af82"
+    }
+  },
+  "glass_shares": {
+    "left": 0.145,
+    "right": 0.145,
+    "centre": 0.145
+  },
+  "projected_strips": {
+    "SM_TJ_AftSeam0_L": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.001298666000366211,
+      "maximum_gap": 0.0014704465866088867,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_AftSeam0_L": 24
+      }
+    },
+    "SM_TJ_AftSeam0_R": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.0013591647148132324,
+      "maximum_gap": 0.001538991928100586,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_AftSeam0_R": 24
+      }
+    },
+    "SM_TJ_AftSeam1_L": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.001194775104522705,
+      "maximum_gap": 0.0014706254005432129,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_AftSeam1_L": 24
+      }
+    },
+    "SM_TJ_AftSeam1_R": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.001177281141281128,
+      "maximum_gap": 0.0015755295753479004,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_AftSeam1_R": 24
+      }
+    },
+    "SM_TJ_RearMark00_L": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.0017497539520263672,
+      "maximum_gap": 0.0017504692077636719,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark00_L": 24
+      }
+    },
+    "SM_TJ_RearMark00_R": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.0017498135566711426,
+      "maximum_gap": 0.0017504096031188965,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark00_R": 24
+      }
+    },
+    "SM_TJ_RearMark01_L": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.0016672611236572266,
+      "maximum_gap": 0.0017504096031188965,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark01_L": 24
+      }
+    },
+    "SM_TJ_RearMark01_R": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.0017497539520263672,
+      "maximum_gap": 0.0019355416297912598,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark01_R": 24
+      }
+    },
+    "SM_TJ_RearMark02_L": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.000749051570892334,
+      "maximum_gap": 0.0017504692077636719,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark02_L": 24
+      }
+    },
+    "SM_TJ_RearMark02_R": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.00039643049240112305,
+      "maximum_gap": 0.0017505884170532227,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark02_R": 24
+      }
+    },
+    "SM_TJ_RearMark10_L": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.0017498135566711426,
+      "maximum_gap": 0.001750349998474121,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark10_L": 24
+      }
+    },
+    "SM_TJ_RearMark10_R": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.0017497539520263672,
+      "maximum_gap": 0.0018682479858398438,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark10_R": 24
+      }
+    },
+    "SM_TJ_RearMark11_L": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.0017381906509399414,
+      "maximum_gap": 0.0017504692077636719,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark11_L": 24
+      }
+    },
+    "SM_TJ_RearMark11_R": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.0017497539520263672,
+      "maximum_gap": 0.0017504692077636719,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark11_R": 24
+      }
+    },
+    "SM_TJ_RearMark12_L": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.0014488697052001953,
+      "maximum_gap": 0.001750558614730835,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark12_L": 24
+      }
+    },
+    "SM_TJ_RearMark12_R": {
+      "count": 672,
+      "below": 0,
+      "minimum_gap": 0.0014414191246032715,
+      "maximum_gap": 0.0020450353622436523,
+      "directly_visible": 24,
+      "first_surfaces": {
+        "SM_TJ_RearMark12_R": 24
+      }
+    }
+  }
+}

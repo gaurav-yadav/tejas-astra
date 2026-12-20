@@ -1,0 +1,191 @@
+{
+  "revision": "mac-visual-r02",
+  "file": "Tejas-Mk1-visual-r02.blend",
+  "sha256": "19d67bde6bbd8be94fb7b24b8c2ef44231fac41c33b2b2dafaf74669026487c7",
+  "direct_parent": "production/evidence/mac-visual-r01/Tejas-Mk1-visual-r01.blend",
+  "direct_parent_sha256": "e78f8b85e4040ab3f4dd2ea30df7de7048e7d4840fa082ac9c156d48e22a197a",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Raised rear cover, main outer rim, shoulder return and both B surface choices.",
+  "changes": {
+    "finish": {
+      "M_TJ_V02_MainOuterRecess": {
+        "part": "MainOuterRecess",
+        "factor": 0.61,
+        "original": "M_TJ_V01_PaintedCaps"
+      },
+      "M_TJ_V02_MainInset": {
+        "part": "MainInset",
+        "factor": 0.8,
+        "original": "M_TJ_V01_PaintedCaps"
+      },
+      "M_TJ_V02_Handhold": {
+        "users": [
+          "SM_TJ_In_CentreGrip",
+          "SM_TJ_In_ThumbRest"
+        ],
+        "factor": 1.8,
+        "original": "M_TJ_Study_Bakelite"
+      }
+    },
+    "cockpit": {
+      "created": [
+        "SM_TJ_In_RearCover",
+        "SM_TJ_In_RearInset_L",
+        "SM_TJ_In_RearInset_R",
+        "SM_TJ_In_RearFront",
+        "SM_TJ_In_RearTop",
+        "SM_TJ_In_RearReturn_L",
+        "SM_TJ_In_RearReturn_R",
+        "SM_TJ_In_RearRuns_L",
+        "SM_TJ_In_RearRuns_R"
+      ],
+      "mode": "Additive, stationary artist study. Existing deck and moving pieces unchanged."
+    },
+    "gear": {
+      "created": [
+        {
+          "object": "SM_TJ_V02_MainOuterLip_L",
+          "parent": "CTRL_TJ_MainWheel_L",
+          "mesh": "TJ • V02 Main outer lip_L",
+          "inner_radius": 0.184815,
+          "outer_radius": 0.208557,
+          "pale_diameter_fraction": 0.6,
+          "faces": 448
+        },
+        {
+          "object": "SM_TJ_V02_MainOuterLip_R",
+          "parent": "CTRL_TJ_MainWheel_R",
+          "mesh": "TJ • V02 Main outer lip_R",
+          "inner_radius": 0.184815,
+          "outer_radius": 0.208557,
+          "pale_diameter_fraction": 0.6,
+          "faces": 448
+        }
+      ],
+      "material": "M_TJ_V02_MainOuterLip"
+    },
+    "exterior": {
+      "checkpoint": "mac-visual-r02",
+      "objects": {
+        "SM_TJ_ShoulderRamp_L": {
+          "mesh": "ShoulderRamp_L",
+          "vertices_moved": 105,
+          "delta_z_range_m": [
+            -0.006,
+            0.046297
+          ]
+        },
+        "SM_TJ_ShoulderRamp_R": {
+          "mesh": "ShoulderRamp_R",
+          "vertices_moved": 105,
+          "delta_z_range_m": [
+            -0.006,
+            0.046384
+          ]
+        }
+      }
+    }
+  },
+  "delta": {
+    "objects": {
+      "new": [
+        "SM_TJ_In_RearCover",
+        "SM_TJ_In_RearFront",
+        "SM_TJ_In_RearInset_L",
+        "SM_TJ_In_RearInset_R",
+        "SM_TJ_In_RearReturn_L",
+        "SM_TJ_In_RearReturn_R",
+        "SM_TJ_In_RearRuns_L",
+        "SM_TJ_In_RearRuns_R",
+        "SM_TJ_In_RearTop",
+        "SM_TJ_V02_MainOuterLip_L",
+        "SM_TJ_V02_MainOuterLip_R"
+      ],
+      "changed": []
+    },
+    "shapes": {
+      "new": [
+        "SM_TJ_In_RearCover",
+        "SM_TJ_In_RearFront",
+        "SM_TJ_In_RearInset_L",
+        "SM_TJ_In_RearInset_R",
+        "SM_TJ_In_RearReturn_L",
+        "SM_TJ_In_RearReturn_R",
+        "SM_TJ_In_RearRuns_L",
+        "SM_TJ_In_RearRuns_R",
+        "SM_TJ_In_RearTop",
+        "SM_TJ_V02_MainOuterLip_L",
+        "SM_TJ_V02_MainOuterLip_R"
+      ],
+      "changed": [
+        "SM_TJ_ShoulderRamp_L",
+        "SM_TJ_ShoulderRamp_R"
+      ]
+    },
+    "uvs": {
+      "new": [],
+      "changed": []
+    },
+    "slots": {
+      "new": [
+        "SM_TJ_In_RearCover",
+        "SM_TJ_In_RearFront",
+        "SM_TJ_In_RearInset_L",
+        "SM_TJ_In_RearInset_R",
+        "SM_TJ_In_RearReturn_L",
+        "SM_TJ_In_RearReturn_R",
+        "SM_TJ_In_RearRuns_L",
+        "SM_TJ_In_RearRuns_R",
+        "SM_TJ_In_RearTop",
+        "SM_TJ_V02_MainOuterLip_L",
+        "SM_TJ_V02_MainOuterLip_R"
+      ],
+      "changed": [
+        "SM_TJ_In_CentreGrip",
+        "SM_TJ_In_ThumbRest",
+        "SM_TJ_MainInset_L",
+        "SM_TJ_MainInset_R",
+        "SM_TJ_MainOuterRecess_L",
+        "SM_TJ_MainOuterRecess_R"
+      ]
+    },
+    "packed": {
+      "new": [],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/visual/finish_branch.py": "ea0ce19cf69031d1a2b33e9eff7c7e08b3580b9bc06a1fd2319a3a5e23a187ae",
+    "production/flight/visual/parts.py": "f7cd98159dcaffc588d74d542c1dc7e005abc570d0a9471d06240f100ead732e",
+    "production/flight/visual/r02/behind_seat.py": "c131ea189cda0aed408e0c2fcb3e615a4a37b40bb017bc04c614fa0d76dfcff9",
+    "production/flight/visual/r02/choices.py": "8a7b1784fd89aa557e33510120e948171a5e3991c81b7257cf447d73bad6ef6d",
+    "production/flight/visual/r02/gear_shape.py": "d812795a7602a32f2d523ed05174684850160a2aaacc94d627e62bf7357e9de9",
+    "production/flight/visual/r02/pass_art.py": "ea69117be9f67f0cb5cc3e7cfc0978b112b08ea3b4295c2e5189272c6a97ef8b",
+    "production/flight/visual/r02/shoulder_shape.py": "ac8d63dcc86f901499dc157f35bef4d3064322d685190d4e0edbca1c8d3ba76c"
+  },
+  "before": {
+    "objects": "1e83519594dfae45d8c7a135e55033841097551305586dc2669e4d697d248e95",
+    "shapes": "0eee877990f13d05592c7e12575a77fad00679f40fba5ad968b375d11bb214b9",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "083aeda893a6e199c5f9d0b6cb2e64206d47ab28c8bf89f1ccea981c94ae3053",
+    "slots": "70d4bfd87f21f2df4e3267b8eb693465d44c116aa9f7fa31848216d69db1ad1c",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "58349cea97471dbb4a442997c7016f29a7805cde130d6a86c2d9a39485dc9914"
+  },
+  "after": {
+    "objects": "f6d85f420c071e7628c560ff11cdf47abefce5cd2416d4d6ea1e398cd052cf97",
+    "shapes": "d0d709254455febb081ddc75287cb2bea236bd24ddd4db057a8389c80342b558",
+    "curves": "f3e5b52f3db8514762245d86b606dee14d7412fb0e9f5f6b8cf27361d8ed5332",
+    "uvs": "083aeda893a6e199c5f9d0b6cb2e64206d47ab28c8bf89f1ccea981c94ae3053",
+    "slots": "82e1d321ee963329ffee6038094abb1e86efbc545bb9b0677c0160cebe61f785",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "02a7720d54e02ae948100441f682b1da4c35410e0585fcaa74f5962cb62c590f",
+    "packed": "58349cea97471dbb4a442997c7016f29a7805cde130d6a86c2d9a39485dc9914"
+  },
+  "new_data_maps": {}
+}

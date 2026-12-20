@@ -1,0 +1,106 @@
+{
+  "revision": "mac-visual-r26",
+  "file": "Tejas-Mk1-visual-r26.blend",
+  "sha256": "7a46f66c25fcb90085afaef807c5e5b8cf6074ceaa3b0d4e5eb8477befa6a5b4",
+  "direct_parent": "production/evidence/mac-visual-r25/Tejas-Mk1-visual-r25.blend",
+  "direct_parent_sha256": "7d22c4781bc46eebf57d37c7fdef41d42b2f1f10d9169eec1a1f99ab4fad8ee0",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Upper right TEST face only. Dimmer background, fewer repeated readouts, larger figures and slim pointers at the same 235 sample times.",
+  "changes": {
+    "previous": {
+      "level": 1.2200000286102295,
+      "ink": [
+        0.013000000268220901,
+        0.03099999949336052,
+        0.02800000086426735,
+        1.0
+      ],
+      "image": "50035280d4e6019c54d46be8090dd3a1847a515b7a745ac2a93074083db467c2"
+    },
+    "level": 1.0399999618530273,
+    "ink": [
+      0.004000000189989805,
+      0.012500000186264515,
+      0.013000000268220901,
+      1.0
+    ],
+    "material": "M_TJ_Study15_right",
+    "image": "23759a1abec1ed27f27a1338dc1d9c436e6aadbe83177174bdc80dd48a474250",
+    "drawing": "37eb69458967081617cec278797c6c05d140e822a60d8cd6c38d913ff5464ac1",
+    "limit": "Synthetic test instrument for visual review only. The values and markings are illustrative."
+  },
+  "delta": {
+    "objects": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "shapes": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "curves": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "uvs": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "slots": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "actions": {
+      "new": [],
+      "removed": [],
+      "changed": []
+    },
+    "packed": {
+      "new": [
+        "TJ • V26 • Upper right test"
+      ],
+      "removed": [
+        "UPPER TEST • right"
+      ],
+      "changed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/later.py": "dd829fd4cda22907cb1c6229c2c58846aacc13eec95fc5fb7dc3b5cb5df0099f",
+    "production/flight/visual/r26/pass_art.py": "fc645bffe74252332759ef169e5c269b2741b0390e0a75cf396169c04eb1537f"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "88602ccb5779efd88199c01119eb8f734df34e0da34fa269638a309d4b872cdc",
+    "shapes": "d4676980e59e1c1fa53356e59a9d456233d12497423f563d6c15d53d432b9212",
+    "curves": "d170e6dc50f19efe5ed81d2727a3bb5a305ff96a9bc4f9b28d0027a9f73157bd",
+    "uvs": "ce7ec9380eafdd44eb9a331fb6869c49a6e24f4278a3faf5721d18009ead7ed5",
+    "slots": "84e443bb6252686e678934400686e699457f15fd23f678e5b53e8bf6fa731b05",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "ea94ff64eeafa88f529ebd33f5a908e70b9c859cb8e0a6d994021a2acd556131",
+    "packed": "a92587a73cc387c1f6187acdcca232fc75d8200c9f63931959d4866c46a68004"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "88602ccb5779efd88199c01119eb8f734df34e0da34fa269638a309d4b872cdc",
+    "shapes": "d4676980e59e1c1fa53356e59a9d456233d12497423f563d6c15d53d432b9212",
+    "curves": "d170e6dc50f19efe5ed81d2727a3bb5a305ff96a9bc4f9b28d0027a9f73157bd",
+    "uvs": "ce7ec9380eafdd44eb9a331fb6869c49a6e24f4278a3faf5721d18009ead7ed5",
+    "slots": "84e443bb6252686e678934400686e699457f15fd23f678e5b53e8bf6fa731b05",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "ea94ff64eeafa88f529ebd33f5a908e70b9c859cb8e0a6d994021a2acd556131",
+    "packed": "632b8c7878990a2f610aec991e9baf8cd383f370ff456afbdaab3803d1d3e7e4"
+  },
+  "new_data_maps": {
+    "TJ • V26 • Upper right test": "23759a1abec1ed27f27a1338dc1d9c436e6aadbe83177174bdc80dd48a474250"
+  }
+}

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24 · Glare shield · Tejas Mk1</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--celadon:#abefde;--amber:#fed58f}
+main{max-width:1690px}
+h1{margin:16px 0 6px;font-size:clamp(1.7rem,3vw,2.7rem)}
+header{padding-bottom:10px}
+#sets{margin:14px 0 9px}
+#sets button{border-radius:40px;padding-inline:1.15em}
+#angles{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+#angles button{font-size:.92rem;min-height:35px}
+#caption{margin:13px 0 4px;display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+#caption h2{font-size:1.35rem}
+#desc{max-width:112ch}
+#tools{border-top:1px solid var(--rule);margin-top:12px;padding:11px 0 5px}
+#tools button,#tools select{min-height:35px;font-size:.91rem}
+#view{display:grid;gap:13px;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+#view.single{max-width:min(100%,960px);margin:auto}
+.media{background:#020609;border:1px solid #243543}
+.media>a{display:block;width:100%;height:100%;position:absolute;inset:0}
+.media img{object-fit:fill}
+.media a:focus-visible{outline-offset:-4px}
+.divider{position:absolute;top:0;bottom:0;width:2px;background:var(--mint);box-shadow:0 0 3px #0c131b;pointer-events:none}
+.media .edge{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:21px;height:21px;font-size:12px;font-weight:750;line-height:17px;text-align:center;color:#07171b;background:var(--celadon);border:2px solid #0b2526;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 1px 5px #0007}
+.pin.warm{background:var(--amber)}
+.missing{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:5px;padding:12px;background:#101a23;text-align:center;font-size:.9rem}
+#legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0}
+#legend b{margin-right:.42rem}
+#range{display:flex;align-items:center;gap:12px;width:min(100%,800px);margin:12px auto}
+#range input{flex:1;min-width:45px}
+#leg{max-width:120ch}
+#foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#foot .mini{margin-left:auto}
+@media(max-width:1090px){#view[data-n="3"]{grid-template-columns:1fr 1fr}#view[data-n="3"] figure:first-child{grid-column:1/-1;width:65%;margin:auto}}
+@media(max-width:720px){#view,#view[data-n="3"]{grid-template-columns:1fr;gap:7px}#view[data-n="3"] figure:first-child{width:100%}#sets{gap:6px}#sets button,#angles button,#tools button{font-size:.835rem;padding:.46em .66em;min-height:34px}#tools{gap:8px}#caption{gap:4px}#foot .mini{margin-left:0}.pin{width:17px;height:17px;font-size:10px;line-height:13px}}
+
+#view.square.single{max-width:min(100%,760px)}
+#view.square[data-n="2"]{max-width:1370px;margin:auto}
+#angles{margin:8px 0 12px}#foot{margin-top:18px}
+img{display:block}
+span.key{color:var(--mint);font-weight:bold}
+</style></head><body>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL &nbsp; 24</b>
+<nav><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r24/Tejas-Mk1-visual-r24.blend">Blender file</a><a href="review.md">Review notes</a><a href="../mac-visual-r23/review.html">23 · Air brakes</a><a href="../mac-combined-21/poses.html">21 · Full aircraft</a></nav></header>
+<h1>Glare-shield shoulders</h1>
+<p>Follow the upper rim into each side of the panel. Switch between the close views and the pilot’s seat to judge the softer edge in context.</p>
+<nav id="sets" aria-label="Camera family"></nav><nav id="angles" aria-label="Camera match"></nav>
+<div class="bar" id="tools"><nav id="modes" aria-label="Comparison type"></nav>
+<nav aria-label="View controls">
+<button id="crop" hidden>Full frame</button><button id="marks">Landmarks</button><button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button>
+</nav></div><div id="caption"><h2 id="heading"></h2><output id="count"></output></div>
+<section id="view" aria-live="polite" aria-label="Glare shield comparison"></section>
+<label id="range" hidden>23<input type="range" min="0" max="100" value="50" aria-label="View divider">24</label>
+<div id="legend" hidden></div><p class="hint" id="explain"></p><p class="mini" id="extra"></p>
+<footer class="under" id="foot"><a href="captures.json">Camera fits</a><a href="hood-check.json">Surface checks</a><a href="canopy-check.json">Canopy</a><a href="display-check.json">Displays</a><a href="../../flight/cockpit/RESEARCH.md">Cockpit research</a><span class="mini">Select an image to open the full frame. Arrow keys move between views.</span></footer>
+</main><script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const groups={'Shoulders':['shoulderR','shoulderL','returnR','returnL','upper'],'In the aircraft':['front','A2','A3'],'From the seat':['forward','panel','pilot','left','right','high','low'],'Light and glass':['sweepL','sweepR','dark','openEye'],'From outside':['deck','openL','openR','externalL','externalR']}
+const order=Object.values(groups).flat()
+const data={
+ shoulderR:['Right','Right · outer brow','Follow the dome behind the folded front edge as it turns down the side. The narrow bright facets in 23 give way to a broader highlight.'],
+ shoulderL:['Left','Left · outer brow','The standby and its surround keep their positions. Compare the hard break behind the top edge and the shading above the left screen.'],
+ returnR:['Right edge','Right · downward turn','A close, low look along the return. Inspect the silhouette and the junction behind the lighter strip.'],
+ returnL:['Left edge','Left · downward turn','Look across the junction toward the windscreen. The folded lip is still a separate piece.'],
+ upper:['Across the top','Across the upper surfaces','The central cover, projector and brackets are unchanged. A visible layer remains where the hood meets the instrument surround.'],
+ front:['Frontlines','Frontlines · 03:26','Both corners roll down into the side strips in this earlier view. Height, depth, the keypad foot and the upper shadow do not coincide in projection. The camera was estimated from the two large outer screens in 21.','https://www.youtube.com/watch?v=aneh4XkzOgY&t=206s'],
+ A2:['IAF · 03:07.5','LIMA · sun across the right shoulder','The narrow outside edge runs over the dark upper instrument and turns down before the window strip. The bright patch changes the sense of depth. The left side is obscured.','https://www.youtube.com/watch?v=osG6GuHuBPg&t=187s'],
+ A3:['IAF · 03:36','LIMA · right shoulder in shadow','Compare the continuous top edge as it curves down. The model has a heavier layered lip and a brighter instrument. This second view comes from the same recording.','https://www.youtube.com/watch?v=osG6GuHuBPg&t=216s'],
+ forward:['Wide','Wide pilot view','Check the outer arc against the windscreen and the distant runway. The change is deliberately small at this distance.'],
+ panel:['Panel','Main instruments','The display artwork and front layout carry forward. The left and right edges frame the same bezel corners.'],
+ pilot:['Ahead','Looking over the hood','The synthetic runway, central panel lip and glass remain fixed. Only the two surrounding hood surfaces change.'],
+ left:['Left offset','Offset toward the left','Check the longer return on the opposite side. The offset and camera tilt are for inspection only.'],
+ right:['Right offset','Offset toward the right','Check the near shoulder next to the right upper display. The offset and camera tilt are for inspection only.'],
+ high:['Higher','Higher than the stored eye','A raised angle exposes the top joints and central housing. The housing is unchanged.'],
+ low:['Lower','Below the stored eye','The shot checks the profile at a lower angle. It does not establish a pilot head position.'],
+ sweepL:['Light L','Key light from the left','A temporary angled light tests the return under stronger illumination.'],
+ sweepR:['Light R','Key light from the right','Look for an unexpected bright edge and compare the other side. Reflections can wash out the synthetic cards.'],
+ dark:['Dim','Dim panel','Reduced illumination for inspection. The screens are synthetic and remain illustrative.'],
+ openEye:['Open','From the seat · canopy raised','Check the hood against the fixed windscreen while the rear canopy is open.'],
+ deck:['Deck','Looking over the seat','Both shoulders from above and behind, through the closed canopy.'],
+ openL:['Open L','Left · open','The existing bow, cockpit aperture and raised hood frame the new edge.'],
+ openR:['Open R','Right · open','Judge whether the local change affects the surrounding silhouette.'],
+ externalL:['Closed L','Left · closed','The change is faint through the curved canopy.'],
+ externalR:['Closed R','Right · closed','Check the older edge against the changed return through the glazing.']}
+const labels={three:'All three',pair:'Photo + 24',ref:'Photo',change:'23 + 24',wipe:'Wipe','23':'23 only','24':'24 only'}
+let key='shoulderR',mode='change',pins=false,wide=false
+function elem(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n}
+function button(id,title,active,action){
+ const btn=elem('button','',title);btn.setAttribute('aria-pressed',String(active));btn.onclick=action;$(id).append(btn)
+}
+function show(k,style,marks,write=true,full=false){
+ key=order.includes(k)&&pictures[k]?k:'shoulderR'
+ const p=pictures[key],set=Object.keys(groups).find(id=>groups[id].includes(key))
+ const allowed=p.ref?['three','pair','ref','change','wipe','23','24']:['change','wipe','23','24']
+ mode=allowed.includes(style)?style:allowed[0];pins=!!(marks&&p.ref);wide=!!(full&&p.ref)
+ const listing=mode==='three'?['ref','23','24']:mode==='pair'?['ref','24']:mode==='change'?['23','24']:[mode]
+ for(const id of ['sets','angles','modes','view','legend'])$(id).replaceChildren()
+ for(const group in groups)button('sets',group,set===group,()=>show(groups[group][0]))
+ for(const lens of groups[set])button('angles',data[lens][0],key===lens,()=>show(lens,mode,pins,true,wide))
+ for(const kind of allowed)button('modes',labels[kind],mode===kind,()=>show(key,kind,pins,true,wide))
+ $('crop').hidden=!p.ref;$('crop').setAttribute('aria-pressed',String(wide));$('crop').textContent=wide?'Close crop':'Full frame'
+ $('marks').hidden=!p.ref;$('marks').setAttribute('aria-pressed',String(pins))
+ $('heading').textContent=data[key][1]
+ $('count').textContent='VIEW '+String(order.indexOf(key)+1).padStart(2,'0')+' / 24   ·   FRAME '+p.frame
+ const view=$('view');view.style.setProperty('--n',listing.length);view.dataset.n=listing.length
+ view.classList.toggle('single',listing.length===1);view.classList.toggle('square',false)
+ for(const kind of listing){
+   const ref=kind==='ref',wipe=kind==='wipe',plate=elem('figure'),cap=elem('figcaption'),media=elem('div','media')
+   const title=ref?'Reference crop':wipe?'23 · Previous   /   24 · Revised':kind==='23'?'23 · Previous':'24 · Revised'
+   const dimensions=ref?(wide?p.native:p.crop.slice(2)):(p.ref&&!wide?p.zone.slice(2):p.size)
+   cap.append(elem('b','',title),elem('small','',dimensions.join(' × ')))
+   plate.append(cap,media);view.append(plate);media.style.aspectRatio=dimensions.join(' / ')
+   function picture(code,container){
+     const im=new Image(),link=elem('a');im.alt=title+' · '+data[key][1]
+     link.href=p[code];link.rel='noopener';link.target='_blank'
+     if(p.ref&&!wide){
+       const [W,H]=code==='ref'?p.native:p.size,[x,y,w,h]=code==='ref'?p.crop:p.zone
+       im.style.width=(100*W/w)+'%';im.style.height=(100*H/h)+'%'
+       im.style.left=(-100*x/w)+'%';im.style.top=(-100*y/h)+'%'
+     }
+     im.onerror=()=>{
+       const msg=elem('div','missing',ref?'Original image is local to the research machine.':'Render unavailable.')
+       if(ref){const a=elem('a','','Open the public source');a.href=data[key][3];a.target='_blank';a.rel='noopener';msg.append(a)}
+       media.replaceChildren(msg)
+     }
+     im.src=p[code]
+     if(container===media){link.append(im);container.append(link)}else container.append(im)
+   }
+   picture(wipe?'24':kind,media)
+   if(wipe){const layer=elem('div','edge');picture('23',layer);media.append(layer,elem('div','divider'))}
+   if(pins){
+     const marks=ref?p.reference:p.location,part=ref?p.crop:p.zone
+     for(const [i,pt]of marks.entries()){
+       const pin=elem('span','pin'+(ref?' warm':''),String(i+1))
+       pin.style.left=100*(pt[0]+(wide?part[0]:0))/dimensions[0]+'%';pin.style.top=100*(pt[1]+(wide?part[1]:0))/dimensions[1]+'%'
+       pin.setAttribute('aria-label',p.names[i]);media.append(pin)
+     }
+   }
+ }
+ $('range').hidden=mode!=='wipe';move()
+ $('legend').hidden=!pins
+ if(pins)for(const [i,t]of p.names.entries()){
+   const name=elem('span','mini');name.append(elem('b','tag',String(i+1)),document.createTextNode(t));$('legend').append(name)
+ }
+ $('explain').textContent=data[key][2]
+ $('extra').textContent=p.ref?'Guide pins are hand picks on the photo and on the shared render framing. Full frame restores the two different crops. The reference cameras are estimates.':'Both versions use the same pose and light. No instruments, head position, display values or camera settings were changed in the saved aircraft.'
+ if(write)history.replaceState(null,'','#'+key+'/'+mode+(pins?'/marks':'')+(wide?'/full':''))
+}
+function move(){
+ const n=$('range').querySelector('input').value
+ if(mode==='wipe'){
+   document.querySelector('.edge').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+   document.querySelector('.divider').style.left=n+'%'
+ }
+}
+function step(i){
+ const n=order[(order.length+order.indexOf(key)+i)%order.length]
+ show(n,!!pictures[key].ref===!!pictures[n].ref?mode:'',pins,true,wide)
+}
+function read(){
+ const [k,m,...d]=location.hash.slice(1).split('/')
+ show(k,m,d.includes('marks'),false,d.includes('full'))
+}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('marks').onclick=()=>show(key,mode,!pins,true,wide)
+$('crop').onclick=()=>show(key,mode,pins,true,!wide)
+$('range').querySelector('input').oninput=move
+window.addEventListener('hashchange',read)
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||e.target.tagName==='INPUT')return
+ if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+})
+read()
+</script></body></html>

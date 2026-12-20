@@ -1,0 +1,19 @@
+# 31 · Fin, rear edges and stance
+
+[Cap against AFP](airframe.html#AFP/pair/marks) · [Aviation Wall](airframe.html#V01/pair/marks) · [Rudder](airframe.html#edgeL-0373/change) · [Full span](airframe.html#rearWing-0421/change) · [Right profile](airframe.html#normalR-0001/wipe) · [Seat study](review.md)
+
+**Keep the current normal-range appearance.** This review covers the [same 31 file](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r31/Tejas-Mk1-visual-r31.blend) as the seat study. It adds comparison images only. The aircraft, original studio lights and earlier reviews are intact.
+
+## Findings
+
+- **Projection and lip.** The [AFP photograph of LA-5021](https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2026/07/10/c02790f9-29a6-4a27-b66f-4fe89f1d40ea_e06fa845.jpg) and [Aviation Wall at 03:34](https://www.youtube.com/watch?v=og2wUpurALo&t=214s) show a darker triangle and small step at the forward end. Both views concern the same aircraft. The [model end](airframe.html#capR-0001/current) reads smoother. Depth and the [opposite end face](airframe.html#capL-0001/current) remain uncertain. Treat the larger dark quadrangle lower down as cast shadow, consistent with [the wider lighting study](../mac-visual-r20/review.md). The high-contrast bright flecks stay small at normal scale. The studio does not reproduce the source sun direction or runway.
+- **Rear edges.** The [left](airframe.html#edgeL-0421/current), [right](airframe.html#edgeR-0373/current) and [tail-on](airframe.html#tailFace-0373/current) crops retain a continuous outline through the illustrated deflections. At the two extremes a thin dark foot line remains. The [higher camera](airframe.html#rearWing-0397/current) shows the whole span, with less sensitivity to small gaps. Matching photographs at these deflections are unavailable. Do not infer a real range of motion.
+- **Stance.** Compare the [right profile](airframe.html#normalR-0001/wipe), [left profile](airframe.html#normalL-0601/wipe), [front](airframe.html#nose-0001/wipe) and [quarter with tanks](airframe.html#threeRPair-0001/wipe). The leg changes in [28](../mac-visual-r28/review.html#runR/three/marks) reduce tyre dominance and expose more of the diagonal. The front tyre can still read large and the exposed upright short. The [profile comparison](../mac-visual-r28/review.html#runL/three/marks) shows the limits of loading and camera matches. The body line and fin height remain those of [20](../mac-visual-r20/review.html#runR/1/overlay). These images establish no new real dimensions.
+
+## Independent review and scope
+
+The reviewer checked the selected 31 digest, all 19 studio views against their 20 camera transforms and five rear views against the 21 detail sequence. They recommended keeping the sampled profile, deflected silhouette and cap at normal visual distance. The end simplification, foot line and stance uncertainties above remain. Real wheel loads, continuous contacts and in-simulator appearance are open.
+
+[Camera and image record](airframe.json) · [Offline viewer check](outer-check.json) · [20 studio lenses](../../flight/visual/r20/review/studio.py) · [21 rear lens on 31](../../flight/visual/r31/review/rear.py) · [Comparison assembly](../../flight/visual/r31/review/outer.py)
+
+Each of the 24 pairs has the same orthographic transform, light, frame, sample count, floor setting and optional tank state. The archive uses matching lossless WebPs rebuilt directly from the old and new render pixels, avoiding differences in earlier compression. Two extra local photo comparisons reuse the starboard raking image. The landmark pins identify three regions, independently picked on each photo and the shared studio crop. They do not fit perspective. Use **Full frame** to see the limits. All 26 comparisons and wipes were checked at desktop and phone widths. Only model renders are distributed.

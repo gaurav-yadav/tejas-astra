@@ -2,7 +2,7 @@
 
 [Project guide](../README.md) · [Current status and chronology](PROGRESS.md) · [Registry](COMPONENT_REGISTRY.json) · [QA record](QA_REPORT.md)
 
-Read these decisions in date order. Later decisions supersede earlier scope and approval statements. P5-r04 is the selected exterior. Runtime acceptance is open.
+Read these decisions in date order. Later decisions supersede earlier scope and approval statements. The working file is r45. P5-r04 is the last exterior pass on record. Runtime acceptance is open.
 
 ## Original setup · 16 December 2026
 
@@ -56,3 +56,9 @@ The user selected P5-r04 as the foundation for future changes and requested clea
 ## 17 December 2026 · Planning the first flyable version
 
 The [research brief](flight/README.md) compares a permitted reference to installed avionics with a small original panel and a separate flight provider. The [roadmap](flight/ROADMAP.md) proposes a local cockpit review and a Windows control case before Tejas conversion. The [test plan](flight/FIRST_FLIGHT.md) defines the evidence needed. No donor, simulator build or integration route has been validated. This is a planning record. P5-r04 remains unchanged and P6 is open.
+
+## 20 December 2026 · Promote r45 to main
+
+The user selected r45 as the milestone. The [root aircraft](../Tejas-Mk1.blend) is an exact copy of the [reviewed r45 file](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r45/Tejas-Mk1-visual-r45.blend). The cockpit, exterior and visual motion had already been integrated in that file. No resave or geometry merge was needed. The [checkpoint snapshot](https://github.com/gaurav-yadav/tejas-astra/tree/54b56d28126e970ca5aa0c3308176cb81ed074c1) retains every source file and the previous P5-r04 root. Only the working file is tracked as a Blender file on main. The [review history](PROGRESS.md) and [archive](history/index.html#mac) identify what belongs to each revision.
+
+The [r45 review](evidence/mac-visual-r45/review.md) concerns the shroud, its sightline and checks of inherited work. This decision changes the starting file. P6, in-game indications and first flight remain untested. Later intake and deck experiments stay outside the milestone.

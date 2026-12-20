@@ -1,0 +1,154 @@
+{
+  "file": "Tejas-Mk1-visual-r06.blend",
+  "sha256": "e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960",
+  "script": "1120ad7a60dfba8c54810ef3e8b5cc86b3e805c4a2dc8db46a279b6d22942ae9",
+  "browser": "500a3fe597f8ae6e00c2d84a8fd1471f833f87f075080c9aed67b6c571e06511",
+  "blender": "5.1.1",
+  "pose": 1,
+  "light": "shade",
+  "world": "Review • Sea haze",
+  "world_fill": 0.13223999738693237,
+  "eye": [
+    [
+      7.549790126404332e-08,
+      0.2923717796802521,
+      -0.9563047289848328,
+      2.9130001068115234
+    ],
+    [
+      -1.0,
+      -1.0752509638223273e-07,
+      -1.1182125803088638e-07,
+      0.0
+    ],
+    [
+      -1.3552013911066751e-07,
+      0.9563047289848328,
+      0.2923717796802521,
+      2.5950000286102295
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "gaze": [
+    0,
+    -17,
+    92
+  ],
+  "exposure": -0.27000001072883606,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "samples": 16,
+  "lights": {
+    "Key": 184.24000549316406,
+    "Edge": 213.61500549316406,
+    "Fill": 100.34500122070312,
+    "Review • long white card": 78.25499725341797,
+    "Review • low fill": 37.3650016784668,
+    "Review • rim": 35.01499938964844,
+    "Review • well bounce": 34.07500076293945,
+    "Studio • low card R": 12.6899995803833,
+    "Studio • low card L": 14.805000305175781,
+    "Review · canopy bounce": 1.034000039100647,
+    "Review · side bounce": 2.2325000762939453
+  },
+  "images": {
+    "level": {
+      "file": "level-shade.png",
+      "sha256": "d33b84d8f1640b101ad1b770130332cbbe4b815116ad29ebd89c48d5e6647cb9",
+      "cards": [
+        "7e4c6ea4f2b6f940075b01995d039ec65bc4957b3306966fdb46c0bda7aaba6b",
+        "b567f5f583cd4710342fa5392b9a88fd59e42c06de47cb4c686cff09c1ff27c2",
+        "f72c90367f5093c9440bd009f63fb7b3274eea65eb8f9ea3df578593bb9b7c07"
+      ],
+      "labels": [
+        "Test data. Indicated airspeed 245 KT. Level.",
+        "Test data. Vertical speed 0 FT/MIN. Level.",
+        "Test data. Centre display unavailable."
+      ],
+      "seconds": 36.44
+    },
+    "climb": {
+      "file": "climb-shade.png",
+      "sha256": "ceb32ceb5d15a3eab414075833c6401e812e5d3670af352a7b85cfd0d0a1c3d0",
+      "cards": [
+        "cf296cdb6e01cf41e3a54f4d9266cfda811cb198fad89dc613ba915bd66e0011",
+        "28f096d57eeec31ba526b0ecf3271efd7991fd4066a9560c3adbebc4327e6830",
+        "f72c90367f5093c9440bd009f63fb7b3274eea65eb8f9ea3df578593bb9b7c07"
+      ],
+      "labels": [
+        "Test data. Indicated airspeed 286 KT. Climb.",
+        "Test data. Vertical speed +1500 FT/MIN. Climb.",
+        "Test data. Centre display unavailable."
+      ],
+      "seconds": 34.7
+    },
+    "descent": {
+      "file": "descent-shade.png",
+      "sha256": "59bc1bbeb892a4aa42350b584d201fa28c1e762c370b2a0750f99c8e0e90897d",
+      "cards": [
+        "21aa3dfe0e28a65eddfd70f1a149a521e098c867429ad3856444bb538458cd7f",
+        "8a744f0e495ea7aff23a9678e185c711aa5ffa5c7d436e8372ff21e7f53085e3",
+        "f72c90367f5093c9440bd009f63fb7b3274eea65eb8f9ea3df578593bb9b7c07"
+      ],
+      "labels": [
+        "Test data. Indicated airspeed 312 KT. Descent.",
+        "Test data. Vertical speed −1000 FT/MIN. Descent.",
+        "Test data. Centre display unavailable."
+      ],
+      "seconds": 34.09
+    },
+    "zero": {
+      "file": "zero-shade.png",
+      "sha256": "2012dabde33df59c8501443dbc894db8c382b912339815181cd237811dc4ad2b",
+      "cards": [
+        "2bad73bc60e379b0cdbc1015ffa3b5036ed81866e7ec4edf5428849adc635f7b",
+        "b567f5f583cd4710342fa5392b9a88fd59e42c06de47cb4c686cff09c1ff27c2",
+        "f72c90367f5093c9440bd009f63fb7b3274eea65eb8f9ea3df578593bb9b7c07"
+      ],
+      "labels": [
+        "Test data. Indicated airspeed 0 KT. Zero.",
+        "Test data. Vertical speed 0 FT/MIN. Zero.",
+        "Test data. Centre display unavailable."
+      ],
+      "seconds": 36.15
+    },
+    "lost": {
+      "file": "lost-shade.png",
+      "sha256": "e5c1944dda92a8d843cc3ca6bacff3bcaf998e1b7d410a529c56ea34c8f4d287",
+      "cards": [
+        "0d2959dabb83b77e95fbbbffa45e7045f1a0ee5fd3652d3de60d79d4a9649b8d",
+        "f98012fbebd3c76c715a91335333bcabe21e902ff9efe6040b870d93ff440648",
+        "f72c90367f5093c9440bd009f63fb7b3274eea65eb8f9ea3df578593bb9b7c07"
+      ],
+      "labels": [
+        "Test data. Indicated airspeed unavailable.",
+        "Test data. Vertical speed unavailable.",
+        "Test data. Centre display unavailable."
+      ],
+      "seconds": 34.44
+    },
+    "restored": {
+      "file": "restored-shade.png",
+      "sha256": "1495ffc8529d36ae6cd4999b2d347a1babb810da9277b20ac45c117aabe0c20d",
+      "cards": [
+        "8f8755151b4cb0ae50dad8312a017a8038423ab513157e777063cdd34f41d1c1",
+        "de038f0959e1db6a18ac9b75c86d9efd69691037a1c16b08bea35a5fa2872e54",
+        "f72c90367f5093c9440bd009f63fb7b3274eea65eb8f9ea3df578593bb9b7c07"
+      ],
+      "labels": [
+        "Test data. Indicated airspeed 268 KT. Restored.",
+        "Test data. Vertical speed +500 FT/MIN. Restored.",
+        "Test data. Centre display unavailable."
+      ],
+      "seconds": 36.23
+    }
+  },
+  "note": "Only two card image inputs change during capture. The central unavailable card, geometry, light, view and stored materials are held for each set. No runtime connected."
+}

@@ -1,0 +1,47 @@
+{
+  "method": "Offline browser, disposable test session. Replaced each original photo URL in memory with a nonexistent image. All three-way comparisons reverted to the intended pair of renders and displayed a local-photo notice. Original HTML and rendered images left untouched.",
+  "results": [
+    {
+      "file": "review.html",
+      "sha256": "60f9fa25085a9490ec259600c33d0c920d1fd38444d5dd62b0bdfcf08262ad7a",
+      "cases": [
+        "brake",
+        "brakeL",
+        "runR",
+        "runL",
+        "bank",
+        "p21",
+        "hal",
+        "nw",
+        "pf",
+        "event",
+        "v02",
+        "v08tanks",
+        "v09",
+        "nightPair",
+        "tankV02"
+      ]
+    },
+    {
+      "file": "brakes/review.html",
+      "sha256": "defcee44d6272ca991db80d8cafbc481279f55e14ea4139d7629c69f076ebd5a",
+      "cases": [
+        "r21",
+        "studio",
+        "pass18",
+        "pass19",
+        "pass20",
+        "pass21",
+        "pass22",
+        "ani",
+        "dubai",
+        "l21",
+        "runR",
+        "runL",
+        "matchM",
+        "matchP",
+        "matchV"
+      ]
+    }
+  ]
+}

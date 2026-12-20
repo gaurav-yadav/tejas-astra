@@ -1,0 +1,96 @@
+{
+  "revision": "mac-visual-r30",
+  "file": "Tejas-Mk1-visual-r30.blend",
+  "sha256": "082d19aad674be1caae5887606605acf5652f5b3441b0f7914056bbe2fd02aea",
+  "direct_parent": "production/evidence/mac-visual-r29/Tejas-Mk1-visual-r29.blend",
+  "direct_parent_sha256": "22d224871ef3fa65d1ebbcd227c94e40942e0fba4f93b6ded2686ecb90d2a7d8",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Narrow both dark divisions either side of the short stowed nose-gear return. Keep the rest of the aircraft and the existing travel.",
+  "changes": {
+    "stowed_panel_interval": {
+      "L": [
+        0.0040000006556510925,
+        0.0040000006556510925
+      ],
+      "R": [
+        0.0040000006556510925,
+        0.0040000006556510925
+      ]
+    },
+    "prior": 0.012,
+    "limit": "Provisional visible line weight in the artwork. No measured gap or hidden construction is asserted."
+  },
+  "delta": {
+    "objects": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [
+        "SM_TJ_FrontReturn_L",
+        "SM_TJ_FrontReturn_R",
+        "SM_TJ_FrontShoulder_L",
+        "SM_TJ_FrontShoulder_R"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "curves": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "slots": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "actions": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/next.py": "124f903c338a902c511a6dce2dcc524f54c35852423f5a260a1cb36a10d7c4db",
+    "production/flight/visual/r30/pass_art.py": "f43bb26445eb765c31b11cd1226414f7d87c91002be02c1f2c91aed7b884cfaa"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d0c7bafa29bd2b9ab30bea933d492253dd98bfc555a55815b6d0c8fe7430ecb1",
+    "shapes": "78822a7cb3c1499a995be71376040b429646903264272ffb1d213a7b37bac14a",
+    "curves": "e1900931c45d541833b81b5d80929dd1e00292a4fe88702da0783738ae5a2a83",
+    "uvs": "11bfa48a510fcee35e2278d44d75cba7a17c544d3ee19bf9d79852624e108c6c",
+    "slots": "492d0bd1a55e4e96821ed9c145588b49e9e9e3006f0fbe3b596cf2a791443897",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "f50737ed112f2f2ea54a9a5df5c77b461d68ee8168682c013d3191b759f7e701"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d0c7bafa29bd2b9ab30bea933d492253dd98bfc555a55815b6d0c8fe7430ecb1",
+    "shapes": "5c6e5b9414e2c131992636c44972352348c9279c8f5e74d41374dd665bd6a29b",
+    "curves": "e1900931c45d541833b81b5d80929dd1e00292a4fe88702da0783738ae5a2a83",
+    "uvs": "11bfa48a510fcee35e2278d44d75cba7a17c544d3ee19bf9d79852624e108c6c",
+    "slots": "492d0bd1a55e4e96821ed9c145588b49e9e9e3006f0fbe3b596cf2a791443897",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "f50737ed112f2f2ea54a9a5df5c77b461d68ee8168682c013d3191b759f7e701"
+  },
+  "new_data_maps": {}
+}

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canopy in motion · Tejas Mk1 · 12</title>
+<link rel="stylesheet" href="look.css">
+<main>
+<header><b>TEJAS MK1　 /　 MAC VISUAL 12</b><nav><a href="../mac-visual-r11/review.html">Air brakes</a><a href="review.md">Findings</a><a href="../../../References/Motion-19/README.md">Sources</a><a href="https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r12/Tejas-Mk1-visual-r12.blend">Blender file</a></nav></header>
+<div class="bar"><div><h1>Canopy in motion</h1><p>Follow the free edge as it lifts to aircraft right. Check the height above the fixed screen, the inner lip and the return to the sill.</p></div>
+<nav><button id="compare">Photographs</button><button id="film">Play the stroke</button></nav></div>
+<section id="studies">
+<div class="row" id="lens"></div>
+<div class="row" id="phases"></div>
+<div class="bar under"><h2 id="caption"></h2>
+<div class="row" id="mode"><button data-mode="grid">Side by side</button><button data-mode="photo">Photo mix</button><button data-mode="wipe">11 / 12 wipe</button><button data-mode="new">12 alone</button></div></div>
+<div class="bar" style="padding-top:0"><div class="row"><button id="pins" aria-pressed="true">Landmarks</button><span class="mini" id="pininfo"><b style="color:var(--gold)">●</b> Moving rim　<b style="color:var(--mint)">●</b> Fixed bow</span></div><div class="row" id="amount" hidden><label for="alpha" id="amtText">Model opacity</label><input id="alpha" type="range" min="0" max="100" value="52"><output id="pct">52%</output></div><a id="original" rel="noopener" target="_blank">Public source ↗</a></div>
+<div class="panes" id="frames"></div>
+<p class="hint" id="detail"></p>
+<p id="basis" class="mini"></p>
+</section>
+<section id="movies" hidden>
+<div class="playback">
+<div class="bar"><div class="row"><button data-k="A">Left · closing view</button><button data-k="hingeR">Right · hinge side</button></div>
+<label>Speed <select id="speed"><option value="1">1×</option><option value=".5">½×</option><option value=".25">¼×</option></select></label></div>
+<video playsinline muted loop controls preload="none" aria-label="Canopy opening, holding above the fixed windscreen and closing from the chosen angle"></video>
+<div class="bar"><output id="counter">025</output><input aria-label="Frame" type="range" id="scrub" min="25" max="145" style="flex:1"><button id="prev" aria-label="Previous frame">−1</button><button id="next" aria-label="Next frame">+1</button></div>
+<div class="row" id="keys"></div>
+<p class="hint">Each angle covers frames 25–145 of the reopened scene at 24 fps. Both runs include the hold. Timing and the open stop are visual choices. Look through the glass on the right as the arch crosses the bow.</p>
+</div></section>
+<details class="under" id="extras"><summary><b>More angles</b><span class="mini">Right side · reverse · head-on · from the seat</span></summary>
+<div class="gallery" id="gallery"></div></details>
+<footer class="under">Original Blender renders. Local photos stay on the research Mac. Use the public links if a photo is missing. Camera fits and landmarks are estimates. The accepted model and simulator checks are separate.</footer>
+</main>
+<script src="views.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const photos={
+ A:['A · Port','Closing sequence · LA-5014 context','https://www.youtube.com/watch?v=DehzNw_W7CA&t=343s','The earlier open edge sat too high and looked very thin. The new lip and small fittings read more clearly. The photo rises slightly toward the rear. The new bar still looks too level. Crew and ladder hide the far lower attachment.'],
+ B:['B · Quarter','Front quarter · LA-5015','https://www.youtube.com/watch?v=Drj45_2o7Fc&t=96s','The raised edge sits lower than in 11, but still stands noticeably high. The tip of the fixed windscreen misses the photograph. A cut obscures the initial lift.'],
+ C:['C · Front','Near frontal · second angle on A','https://www.youtube.com/watch?v=6KjuSdbCLrk&t=8s','The thicker lip and its fittings are more distinct. The refuelling probe crosses the render on the left. The photo has a different equipment silhouette. This angle shares the event in A.'],
+ bengaluru:['I2 · Bengaluru','Bengaluru · 2021','https://images.livemint.com/img/2021/08/25/original/iaf_1629860630509.jfif','The model rim remains substantially higher. Look at the seat and fixed bow before judging it. The Ministry identifies the sortie as IOC. The complete serial cannot be read in this shot.'],
+ guide17:['17 · LA-5022','Photo guide 17 · Tarang Shakti 2024','https://commons.wikimedia.org/wiki/File:Air_Marshal_AP_SIngh_posing_with_HAL_Tejas_%28LA5022%29_of_18_squadron_during_Ex_Tarangshakti_2024.jpg','This angle also retains a high rim. The source crop is small. Use the two fixed and raised arcs as guides to relative height only.']
+}
+let key='A73',mode='grid',marks=true,movie=false,angle='A',target=25
+const v=document.querySelector('video')
+function pressed(b,on){b.setAttribute('aria-pressed',String(on))}
+function make(tag,parent,cls='',txt=''){let x=document.createElement(tag);if(cls)x.className=cls;if(txt)x.textContent=txt;parent.append(x);return x}
+function choose(k){if(location.hash==='#'+k)route();else location.hash=k}
+for(let [n,x] of Object.entries(photos)){let b=make('button',$('lens'),'',x[0]);b.dataset.lens=n;b.onclick=()=>choose(n+'73')}
+for(let [k,item] of Object.entries(VIEWS)){
+ if(item.lens!='A')continue
+ let b=make('button',$('phases'),'',item.frame===73?'Raised':item.frame===145?'Shut':String(item.frame))
+ b.dataset.step=k;b.onclick=()=>choose(k)
+}
+for(let b of $('mode').children)b.onclick=()=>{mode=b.dataset.mode;show()}
+$('pins').onclick=()=>{marks=!marks;show()}
+$('compare').onclick=()=>choose(key)
+$('film').onclick=()=>choose('motion/'+angle+'/'+(VIEWS[key].frame===73?25:VIEWS[key].frame))
+function annotation(stage,data,index){
+ if(!data.marks||!marks)return
+ const [x,y,w,h]=data.crop,[rx,ry,bx,by]=data.marks[index],r=w*.011
+ let layer=make('div',stage)
+ const guide=(u,z,c)=>'<g stroke="'+c+'" stroke-width="'+(w*.0036)+'" fill="none"><path d="M0 '+z+'H'+w+'" stroke-dasharray="'+(w*.014)+' '+(w*.011)+'" opacity=".72"/><circle cx="'+u+'" cy="'+z+'" r="'+r+'" stroke="black" stroke-width="'+(w*.0072)+'"/><circle cx="'+u+'" cy="'+z+'" r="'+r+'"/></g>'
+ layer.innerHTML='<svg viewBox="0 0 '+w+' '+h+'" aria-hidden="true">'+guide(rx,ry,'#ffce8b')+guide(bx,by,'#92f8df')+'</svg>'
+}
+function pane(data,list,label){
+ const fig=make('figure',$('frames')),cap=make('figcaption',fig,'',label)
+ const [x,y,w,h]=data.crop,stage=make('div',fig,'media')
+ stage.style.aspectRatio=w+'/'+h
+ let src=data.photo
+ for(let j of list){
+  let im=make('img',stage)
+  im.alt=['Local source photo','11 · previous canopy','12 · revised canopy'][j]
+  if(j===0){
+   Object.assign(im.style,{width:(100*data.original[0]/w)+'%',height:(100*data.original[1]/h)+'%',left:(-100*x/w)+'%',top:(-100*y/h)+'%'})
+   im.onerror=()=>{im.remove();stage.style.background='var(--paper)';let a=make('a',stage,'','View public reference ↗');a.href=photos[data.lens][2];a.style.cssText='position:absolute;bottom:14px;left:14px';if(list.length>1){let last=stage.querySelector('img');if(last)last.style.opacity=1}}
+  }
+  im.src=[src,data.old,data.new][j]
+  if(j===2&&list.length>1)im.id='frontImage'
+ }
+ if(list.length===1){
+  if(data.gap&&marks)make('small',cap,'','Δy ≈ '+Math.round(data.gap[list[0]])+' px')
+  annotation(stage,data,list[0])
+ }else if(mode==='photo'){annotation(stage,data,0);annotation(stage,data,2)}
+ else{let line=make('div',stage);line.id='line';line.style.cssText='position:absolute;inset:0 auto 0 0;width:2px;background:var(--mint)'}
+}
+function setAmount(){
+ const a=$('alpha').valueAsNumber,top=$('frontImage')
+ $('pct').textContent=a+'%'
+ if(!top)return
+ if(mode==='photo')top.style.opacity=a/100
+ if(mode==='wipe'){top.style.clipPath='inset(0 0 0 '+a+'%)';$('line').style.left=a+'%'}
+}
+$('alpha').oninput=setAmount
+function show(){
+ const data=VIEWS[key],n=data.lens,p=photos[n]
+ for(let b of $('lens').children)pressed(b,b.dataset.lens===n)
+ for(let b of $('phases').children)pressed(b,b.dataset.step===key)
+ for(let b of $('mode').children)pressed(b,b.dataset.mode===mode)
+ $('phases').hidden=n!=='A'
+ $('caption').textContent=p[1]+'　 /　 '+data.frame
+ $('original').href=p[2]
+ $('frames').className=mode==='grid'?'panes':'full'
+ $('frames').replaceChildren()
+ $('pins').disabled=!data.marks||mode==='wipe'
+ pressed($('pins'),marks&&!$('pins').disabled)
+ $('pininfo').hidden=!marks||$('pins').disabled
+ $('amount').hidden=mode!=='photo'&&mode!=='wipe'
+ $('amtText').textContent=mode==='wipe'?'Divider':'Model opacity'
+ const photo='Reference'+(data.time?' · '+data.time+' s':n==='A'?' · 343.40 s':'')
+ if(mode==='grid'){pane(data,[0],photo);pane(data,[1],'11　/　Previous');pane(data,[2],'12　/　Revised')}
+ else if(mode==='new')pane(data,[2],'12　/　Revised')
+ else if(mode==='photo')pane(data,[0,2],photo+'　+　12')
+ else pane(data,[1,2],'11　←　Previous　　 /　　 Revised　→　12')
+ setAmount()
+ $('detail').textContent=data.time?'Compare the moving lip to the fixed screen, seat back and sill. The shot moves slightly during closure. The paired times are approximate visual matches chosen from one continuous clip. Both models use the same frame.':p[3]
+ $('basis').textContent=(['A','B','C'].includes(n)?'Long-lens approximation. ':'Approximate perspective. ')+(data.marks?'Δy is the vertical separation of the two marked heights in this source crop. The highest point can move along the rim. Compare within each view only.':'No landmark picks for this part of the stroke. The camera remains tied to the raised view.')
+}
+function index(){return Math.max(25,Math.min(145,25+Math.floor(v.currentTime*24+.0001)))}
+function feedback(){
+ $('counter').textContent='F '+String(index()).padStart(3,'0')
+ $('scrub').value=index()
+ for(let b of $('keys').children)pressed(b,+b.dataset.f===index())
+}
+function remember(){history.replaceState(null,'','#motion/'+angle+'/'+index())}
+function seek(n){
+ target=Math.min(145,Math.max(25,Math.round(n)))
+ v.pause()
+ if(v.readyState>=1){v.currentTime=(target-25+.26)/24;feedback();remember()}
+}
+function playFilm(q,n){
+ const same=v.getAttribute('src')==='views/'+q+'.mp4'
+ angle=q;target=n
+ for(let b of document.querySelectorAll('[data-k]'))pressed(b,b.dataset.k===angle)
+ if(!same){v.pause();v.preload='auto';v.src='views/'+q+'.mp4';v.load()}
+ else seek(n)
+}
+v.onloadedmetadata=()=>{v.playbackRate=+$('speed').value;seek(target)}
+v.onseeked=feedback
+v.onpause=()=>{if(movie&&!v.seeking&&v.readyState>0)remember()}
+function tick(){if(movie&&!v.paused){feedback();requestAnimationFrame(tick)}}
+v.onplay=tick
+for(let b of document.querySelectorAll('[data-k]'))b.onclick=()=>playFilm(b.dataset.k,index())
+$('speed').onchange=()=>v.playbackRate=+$('speed').value
+$('scrub').oninput=e=>seek(+e.target.value)
+$('prev').onclick=()=>seek(index()-1)
+$('next').onclick=()=>seek(index()+1)
+for(let f of [25,35,48,62,73,97,103,109,115,121,129,137,145]){let b=make('button',$('keys'),'',String(f));b.dataset.f=f;b.onclick=()=>seek(f)}
+function route(){
+ const [name,q,f]=location.hash.slice(1).split('/')
+ movie=name==='motion';$('studies').hidden=movie;$('movies').hidden=!movie
+ pressed($('compare'),!movie);pressed($('film'),movie)
+ if(movie){playFilm(q==='hingeR'?'hingeR':'A',+f>=25&&+f<=145?+f:25);return}
+ v.pause();key=Object.hasOwn(VIEWS,name)?name:'A73';show()
+}
+for(let [id,label,nums] of [['glassR','Right side',[1,48,97,121,145]],['hingeL','Left rear',[1,48,73,121]],['head','Head-on',[1,48,73,121]],['forward','Forward eye',[1,48,73]],['turn-L','Over left shoulder',[73]],['turn-R','Over right shoulder',[73]]]){
+ for(let f of nums){
+  let fig=make('figure',$('gallery')),caption=label+' · '+f;make('figcaption',fig,'',caption)
+  let a=make('a',fig),im=make('img',a);a.href=im.src='views/r12-'+id+'-'+f+'.webp';im.alt=caption
+ }
+}
+window.onhashchange=route
+route()
+</script></html>
