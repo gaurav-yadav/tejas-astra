@@ -132,8 +132,11 @@ class Stage:
             if name in ('edges','delta','pass'):
                 scale=.079 if name in ('edges','delta') else .106
             self.flow.default_value=3.72*u
-            self.hot.data.energy=1.23*scale*(1.+.033*sin(43.*u)+.016*sin(17.*u))
-            self.ember.default_value=scale**1.23*3.79*(1.+.073*sin(52.*u)+.049*sin(23.*u))
+            self.hot.data.energy=.396*scale*(1.+.033*sin(43.*u)+.016*sin(17.*u))
+            self.ember.default_value=scale**1.13*.843*(1.+.024*sin(52.*u)+.027*sin(23.*u))
+            if name in ('jetpipe','rotate'):
+                self.wind.default_value=u*(26. if name=='jetpipe' else 54.)
+                self.intensity.default_value=(.109+.196*scale if name=='jetpipe' else .783)
         elif hasattr(self,'ember'):
             self.ember.default_value=0.
         for ch,v in zip(backlight.channels,level):

@@ -16,8 +16,10 @@ This 70-second film follows the fictional **LA-5097** from the illuminated keypa
 
 - [render.py](render.py) checks the packed file and retimes its existing animation curves in a background Blender process. The changing attitude display is a **test pattern**. The display, brake and last canopy shots use independent time ranges so the movements read at screen speed. See [the original motion guide](../../MAC_MOTION.md) for the source animation.
 - [lenses.py](lenses.py) and [flight.py](flight.py) control the camera, focus, shutter travel and an extra parent for the whole aircraft. The taxi insert keeps the original wheel animation. The travel shots add spin to match the moving ground. Copies of wheel parts have their local origins at the axles so the blur follows the rim. Original material coordinates stay fixed to the surface.
-- [light.py](light.py) directs the six editable H01 lighting groups. [airfield.py](airfield.py) builds the apron and a warm light cue on the existing exhaust face. [heights.py](heights.py) builds a fictional valley, water and layered cloud cover. Sun direction and distances are composed for each shot. The clean aircraft carries no tanks or pilot.
+- [light.py](light.py) directs the six editable H01 lighting groups. [airfield.py](airfield.py) builds the apron and a warm light cue on the existing exhaust face. A tapered refracting surface behind the nozzle gives the background a slight shimmer in the run-up and takeoff shots. [heights.py](heights.py) builds a fictional valley, water and layered cloud cover. Sun direction and distances are composed for each shot. The clean aircraft carries no tanks or pilot.
 - These are illustrative poses and time cuts. Neither the imagined route nor the test graphics, exhaust cue or animation timing describe aircraft operation. This is a Blender presentation, with DCS integration still open. No generated scene is saved to the aircraft.
+
+A [rear-quarter takeoff photograph](https://static.wixstatic.com/media/25716f_d01130a6d5db44b6baff3d7dea9e54e5~mv2.jpg/v1/fill/w_980%2Ch_615%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_auto/25716f_d01130a6d5db44b6baff3d7dea9e54e5~mv2.jpg) from the [Aeronautical Society of India, Bengaluru](https://www.aesibangalore.com/) helped set the contrast between the warmer centre, dark rim and rippled background. The exposure, airframe identification and lighting differ from our invented dawn scene. No pixels from that photograph enter the film.
 
 ## Rebuild the picture
 
@@ -65,3 +67,13 @@ The four maps come from Poly Haven under [CC0](https://polyhaven.com/en/license)
 "$P" -B "$K/inputs.py" audio --fetch
 "$P" -B "$K/mix.py"
 ```
+
+## Encode and inspect
+
+[encode.py](encode.py) creates `.research/tejas-film/Tejas-Mk1-First-Light.mp4`. The movie has nine named chapters, BT.709 video and stereo AAC. It checks the duration, frame count, metadata, chapter starts and decoded audio levels. It also runs a complete FFmpeg decode with errors treated as failures. Add `--frames 360` for just the opening with a short audio fade. Use `--verify path/to/movie.mp4` to check a finished file without encoding it.
+
+```sh
+"$P" -B "$K/encode.py"
+```
+
+Watch the full movie at normal speed, then step through the key lighting cues, the end of the cockpit shot, the gear doors, both mains at touchdown, both airbrakes and the fade. Technical checks alone cannot judge continuity.

@@ -2,8 +2,6 @@
 Nothing here changes the source aircraft or supplies real flight data.
 """
 from math import sin,cos,pi,radians
-from random import Random
-from pathlib import Path
 from mathutils import Vector as V
 import bpy
 from hardware import scene as sc,root
@@ -165,7 +163,6 @@ class Set:
 
 def runway(kit):
     field=Set('First light • strip')
-    rng=Random(97)
     field.plane(tarmac(kit.folder),0,0,0,3200,38)
     field.plane(grass(),0,0,-.004,4500,2400)
     lamp=Paint('Ceramic • white').glow((1.,.812,.523),24.)
@@ -188,32 +185,6 @@ def runway(kit):
     # A few distant silhouettes, softened by the morning haze.
     def hazy(name,color,strength):
         return Paint(name,color,.67).glow((.252,.292,.354),strength)
-    pine=[hazy('Scrub • %s'%i,c,t) for i,(c,t) in enumerate([
-        ((.025,.036,.029),.236),((.038,.047,.032),.199),((.057,.056,.032),.266),((.019,.029,.023),.18)])]
-    for shrub in pine:
-        bs=shrub.node_tree.nodes['Principled BSDF']
-        bs.inputs['Specular IOR Level'].default_value=.01
-        bs.inputs['Roughness'].default_value=1.
-    for sign in (-1,1):
-        for i in range(850):
-            x=rng.uniform(-1550,1550)
-            y=sign*rng.uniform(290,366)
-            h=rng.uniform(2.6,9.6)*(1.04+.28*sin(x*.05)+.13*cos(x*.147))
-            r=h*rng.uniform(.32,.99)
-            tone=rng.choice(pine)
-            # Low leafy crowns with a broken outline, well beyond the hangars.
-            for j in range(3):
-                px=x+rng.uniform(-r*.65,r*.65)
-                d=h*rng.uniform(.64,1.12)
-                points=[];polys=[]
-                for n in range(23):
-                    a=pi*n/22
-                    points.extend([(px+r*.914*cos(a),y+j,-.04),
-                                   (px+r*.914*cos(a),y+j,d*(.199+.71*sin(a)**.699)*rng.uniform(.893,1.047))])
-                    if n:
-                        k=2*n
-                        polys.append((k-2,k-1,k+1,k))
-                field.poly(tone,points,polys)
     deck=hazy('Distant roofs',(.158,.185,.21),.194)
     steel=hazy('Hangars',(.268,.249,.21),.209)
     seam=hazy('Ribs',(.121,.143,.145),.19)
@@ -222,27 +193,35 @@ def runway(kit):
     mast=hazy('Field aerial • warm',(.261,.072,.036),.114)
     white=hazy('Field aerial • white',(.433,.406,.334),.124)
     beacon=Paint('Porch').glow((1,.527,.224),5.1)
-    for sign in (-1,1):
-        pos=-1040.
-        while pos<950:
-            pos+=rng.uniform(87.,238.)
-            y=sign*rng.uniform(176,262)
-            for i in range(rng.randrange(1,4)):
-                w=rng.uniform(34.,64.)
-                x=pos
-                h=rng.uniform(5.,10.)
-                pos+=w+6.
-                field.box(steel,x,y,h*.5,w,39,h)
-                field.box(deck,x,y,h+.06,w+2,41,.36)
-                field.box(rng.choice([void,deck,seam]),x,y-sign*19.66,h*.407,w*.728,.41,h*.811)
-                field.box(glass,x,y-sign*19.82,h*.885,w*.877,.12,.45)
-                for j in range(-6,7):
-                    field.box(seam,x+w*j*.0691,y-sign*19.94,h*.485,.23,.13,h*.962)
-                for a in (-.367,0,.367):
-                    field.box(beacon,x+w*a,y-sign*20.1,h*.814,.42,.2,.236)
-        for x in [-609.,-147.,172.,545.]:
-            y=sign*rng.uniform(114.,153.)
-            h=rng.uniform(13.,21.)
+    # Keep the horizon silhouettes in the sky map visible through these gaps.
+    # Hangar centre, width, height, door finish. Then the four mast locations.
+    yards=[
+        (-1, [
+            (-905.5, -197.6, 41.6, 5.2, 0), (-857.9, -197.6, 57.3, 7.9, 1), (-558.7, -225.0, 34.2, 9.2, 0),
+            (-518.5, -225.0, 38.5, 9.0, 1), (-377.6, -199.7, 62.9, 5.7, 2), (-117.4, -224.1, 49.6, 9.2, 2),
+            (-61.9, -224.1, 34.1, 6.6, 0), (77.3, -190.3, 51.4, 7.6, 0), (272.7, -257.9, 42.9, 5.7, 1),
+            (444.5, -198.6, 42.7, 9.5, 0), (493.2, -198.6, 61.5, 9.2, 1), (786.6, -225.3, 61.4, 7.2, 1),
+            (854.0, -225.3, 55.6, 5.7, 2), (915.6, -225.3, 58.4, 9.7, 1),
+        ], [(-609.0, -143.9, 14.2), (-147.0, -119.1, 15.3), (172.0, -121.3, 17.0), (545.0, -124.8, 15.3)]),
+        (1, [
+            (-919.1, 209.4, 54.1, 6.5, 0), (-859.0, 209.4, 63.9, 6.0, 0), (-567.5, 219.9, 51.5, 8.7, 0),
+            (-510.0, 219.9, 38.0, 7.9, 2), (-273.5, 183.1, 63.3, 6.0, 0), (-204.2, 183.1, 52.2, 9.5, 0),
+            (-50.2, 251.0, 58.0, 9.2, 1), (13.8, 251.0, 44.6, 7.0, 2), (278.2, 235.3, 50.6, 6.1, 1),
+            (334.8, 235.3, 63.0, 7.4, 2), (403.8, 235.3, 61.3, 6.7, 1), (636.5, 193.2, 41.5, 5.1, 1),
+            (684.1, 193.2, 63.3, 6.1, 0), (924.8, 260.6, 46.8, 8.2, 2),
+        ], [(-609.0, 128.0, 19.7), (-147.0, 148.7, 17.5), (172.0, 134.5, 20.5), (545.0, 134.8, 17.3)]),
+    ]
+    for sign,hangars,masts in yards:
+        for x,y,w,h,finish in hangars:
+            field.box(steel,x,y,h*.5,w,39,h)
+            field.box(deck,x,y,h+.06,w+2,41,.36)
+            field.box([void,deck,seam][finish],x,y-sign*19.66,h*.407,w*.728,.41,h*.811)
+            field.box(glass,x,y-sign*19.82,h*.885,w*.877,.12,.45)
+            for j in range(-6,7):
+                field.box(seam,x+w*j*.0691,y-sign*19.94,h*.485,.23,.13,h*.962)
+            for a in (-.367,0,.367):
+                field.box(beacon,x+w*a,y-sign*20.1,h*.814,.42,.2,.236)
+        for x,y,h in masts:
             for j in range(7):
                 field.post(mast if j%2==0 else white,x,y,h*j/7,.173,h/7)
             field.post(red,x,y,h,.118,.21)
@@ -254,6 +233,11 @@ def runway(kit):
         field.post(seam,x,y,13.4,3.26,2.61,6.12)
         field.post(white,x,y,16.,6.13,.449)
         field.post(glass,x,y,16.449,4.64,3.1,5.98)
+        for k in range(12):
+            a=k*pi/6
+            field.post(seam,x+5.47*cos(a),y+5.47*sin(a),16.45,.12,3.08)
+            if k%3==0:
+                field.post(beacon,x+6.27*cos(a),y+6.27*sin(a),16.16,.13,.139)
         field.post(deck,x,y,19.549,6.46,.429)
         field.post(seam,x,y,19.978,3.6,.84)
         for j in (-2.,0.,1.6):
@@ -293,9 +277,15 @@ def stage(kit,name):
         cap.material=kit.original_cap
     if name=='eye':
         return
+    if name in ('jetpipe','rotate') and not hasattr(kit,'haze'):
+        kit.haze,kit.wind,kit.intensity=air_shimmer()
+    if hasattr(kit,'haze'):
+        kit.haze.hide_render=name not in ('jetpipe','rotate')
     if name in ('jetpipe','rotate','fold','pass','edges','delta'):
         core=kit.lamp('Warm bounce','POINT',(-5.991,0.,2.02),(-5.811,0.,2.02),16.,(1.,.242,.048),parent=root)
         core.data.shadow_soft_size=.121
+        core.visible_transmission=False
+        core.data.transmission_factor=0.
         kit.hot=core
         if not hasattr(kit,'ember'):
             kit.original_cap=cap.material
@@ -325,12 +315,51 @@ def ember():
     flow=node(a.nt,'Value').outputs[0]
     wobble=a.op('TexNoise',{'Vector':yz,'W':flow,'Scale':5.45,'Detail':4.36,'Roughness':.617},noise_dimensions='4D')
     r=a.add(radius,a.mul(wobble,.096))
-    ring=a.math('ABSOLUTE',a.math('SINE',a.mul(r,12.08)))
+    ring=a.math('ABSOLUTE',a.math('SINE',a.mul(r,10.64)))
     streak=a.math('POWER',ring,11.)
-    p=a.mul(a.fit(r,1.17,.24,.23,1.12),a.fit(wobble,.312,.687,.25,.96))
-    fire=a.mul(a.fit(radius,.82,1.037,1.,.195),a.add(a.mul(streak,.218),p))
-    a.put('Emission Color',a.tint((.217,.021,.003,1.),(1.,.387,.117,1.),fire))
+    p=a.mul(a.fit(r,1.12,.24,.13,.976),a.fit(wobble,.24,.686,.68,.94))
+    fire=a.mul(a.fit(radius,.78,1.02,1.,.147),a.add(a.mul(streak,.103),p))
+    a.put('Emission Color',a.tint((.231,.023,.009,1.),(1.,.197,.052,1.),fire))
     knob=node(a.nt,'Value').outputs[0]
     a.put('Emission Strength',a.mul(knob,fire))
     a.mat.cycles.emission_sampling='NONE'
     return knob,flow,a.mat
+
+def air_shimmer():
+    """An invisible, tapered refractor behind the aircraft, solely for the lens."""
+    a=Paint('Hot air')
+    nt=a.nt
+    core=node(nt,'NewGeometry')
+    ray=core.outputs['Incoming']
+    f=node(nt,'TexCoord')
+    axial=node(nt,'SeparateXYZ',{0:f.outputs['Generated']}).outputs[0]
+    drift=node(nt,'Value').outputs[0]
+    amount=node(nt,'Value').outputs[0]
+    coord=f.outputs['Object']
+    shift=a.op('CombineXYZ',{0:drift})
+    v=a.op('VectorMath',{0:a.vector(coord,(2.4,6.3,5.23)),1:shift},operation='ADD')
+    w=a.op('TexNoise',{'Vector':v,'Scale':1.,'Detail':3.18,'Roughness':.593},index=1)
+    noise=a.op('VectorMath',{0:w,1:(.5,.5,.5)},operation='SUBTRACT')
+    ndot=a.op('VectorMath',{0:ray,1:core.outputs['Normal']},index='Value',operation='DOT_PRODUCT')
+    edge=a.fit(ndot,.021,.393)
+    strength=a.mul(a.mul(edge,amount),a.mul(a.fit(axial,.005,.575),a.fit(axial,1.,.924)))
+    warp=a.op('VectorMath',{0:noise,'Scale':strength},operation='SCALE')
+    bumped=a.op('VectorMath',{0:ray,1:warp},operation='ADD')
+    normal=a.op('VectorMath',{0:bumped},operation='NORMALIZE')
+    refract=a.op('BsdfRefraction',{'Color':(1.,1.,1.,1.),'Roughness':.0,'IOR':1.037,'Normal':normal})
+    pass_through=a.op('BsdfTransparent')
+    camera=node(nt,'LightPath').outputs['Is Camera Ray']
+    out=a.op('MixShader',{0:camera,1:pass_through,2:refract})
+    feed(nt,nt.nodes['Material Output'].inputs[0],out)
+    field=Set('First light • rising air')
+    n=52
+    verts=[(x,r*cos(i*2*pi/n),2.02+r*sin(i*2*pi/n))for x,r in
+           [(-6.599,.342),(-8.51,.448),(-11.7,.764),(-16.9,1.54)]for i in range(n)]
+    faces=[(j+i,j+n+i,j+n+(i+1)%n,j+(i+1)%n) for j in (0,n,2*n) for i in range(n)]
+    field.poly(a.mat,verts,faces)
+    ob=field.build().objects[0]
+    ob.parent=root
+    ob.visible_diffuse=ob.visible_shadow=ob.visible_glossy=ob.visible_transmission=False
+    for p in ob.data.polygons:
+        p.use_smooth=True
+    return ob,drift,amount
