@@ -1,0 +1,194 @@
+{
+  "revision": "mac-visual-r39",
+  "file": "Tejas-Mk1-visual-r39.blend",
+  "sha256": "70737993fb7c7f59c9af10004d0e2c7efd6eef7a6bec8b5af59e2ea945d8b59c",
+  "direct_parent": "production/evidence/mac-visual-r38/Tejas-Mk1-visual-r38.blend",
+  "direct_parent_sha256": "98a174012205992c87a2cb760b066227eb6abb2d7658a13e701330f98df72a75",
+  "accepted_master": "Tejas-Mk1.blend",
+  "accepted_master_sha256": "c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3",
+  "blender": "5.1.1",
+  "scope": "Adjust the two intake shoulders below the inner wing, with a curved transition above the lips. Photo estimates only.",
+  "changes": {
+    "edits": {
+      "R": {
+        "part": "SM_TJ_Cheek_R",
+        "warning_faces": 169,
+        "rows": 6,
+        "mouth_drop_art": 0.076,
+        "inboard_art": 0.033,
+        "outboard_art": 0.155
+      },
+      "L": {
+        "part": "SM_TJ_Cheek_L",
+        "warning_faces": 169,
+        "rows": 6,
+        "mouth_drop_art": 0.076,
+        "inboard_art": 0.033,
+        "outboard_art": 0.155
+      }
+    },
+    "widths": [
+      [
+        50,
+        50,
+        0.0033732056617736816
+      ],
+      [
+        70,
+        70,
+        1.7285346984863281e-06
+      ],
+      [
+        90,
+        90,
+        0.006981909275054932
+      ],
+      [
+        130,
+        130,
+        0.009864211082458496
+      ],
+      [
+        150,
+        150,
+        5.543231964111328e-06
+      ],
+      [
+        170,
+        170,
+        0.011481404304504395
+      ],
+      [
+        190,
+        190,
+        1.1682510375976562e-05
+      ],
+      [
+        210,
+        210,
+        0.011589348316192627
+      ],
+      [
+        230,
+        230,
+        1.6808509826660156e-05
+      ],
+      [
+        250,
+        250,
+        0.007183730602264404
+      ],
+      [
+        270,
+        270,
+        1.6689300537109375e-05
+      ],
+      [
+        290,
+        290,
+        0.0026966333389282227
+      ],
+      [
+        310,
+        310,
+        2.390146255493164e-05
+      ]
+    ],
+    "limit": "Upper band, narrowing, depth and taper are visual choices. No measured local dimensions."
+  },
+  "delta": {
+    "objects": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "shapes": {
+      "changed": [
+        "SM_TJ_Cheek_L",
+        "SM_TJ_Cheek_R",
+        "SM_TJ_DividerHeel_L",
+        "SM_TJ_DividerHeel_R",
+        "SM_TJ_DividerMarks_L",
+        "SM_TJ_DividerMarks_R",
+        "SM_TJ_Gap_L",
+        "SM_TJ_Gap_R",
+        "SM_TJ_InletBacking_L",
+        "SM_TJ_InletBacking_R",
+        "SM_TJ_Lip_L",
+        "SM_TJ_Lip_R",
+        "SM_TJ_Mouth_L",
+        "SM_TJ_Mouth_R",
+        "SM_TJ_ShoulderWeb_L",
+        "SM_TJ_ShoulderWeb_R"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "curves": {
+      "changed": [
+        "SM_TJ_CheekSeam_L",
+        "SM_TJ_CheekSeam_R",
+        "SM_TJ_ShoulderReturn_L",
+        "SM_TJ_ShoulderReturn_R",
+        "SM_TJ_ShoulderShade_L",
+        "SM_TJ_ShoulderShade_R",
+        "SM_TJ_ShoulderTop_L",
+        "SM_TJ_ShoulderTop_R"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "uvs": {
+      "changed": [
+        "SM_TJ_Cheek_L / UV_V04_Intake",
+        "SM_TJ_Cheek_R / UV_V04_Intake"
+      ],
+      "new": [],
+      "removed": []
+    },
+    "slots": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "actions": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    },
+    "packed": {
+      "changed": [],
+      "new": [],
+      "removed": []
+    }
+  },
+  "scripts": {
+    "production/flight/motion/next.py": "124f903c338a902c511a6dce2dcc524f54c35852423f5a260a1cb36a10d7c4db",
+    "production/flight/visual/r39/pass_art.py": "230605cd95c6711e6bfd4f2d3a85a799c1e0cc0d5c2ea5672a7b0f2e20387f86"
+  },
+  "before": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d883c25d72c1ced232aeb5b0459f396a572a490c500c3afdeb1e44ea85a6a3fc",
+    "shapes": "f385ffb9127055355dab678548470f93c9815d22f6d5d054ee94013810e0fec4",
+    "curves": "ba4a01a2c43e16bd981989f053804d22fda1211c5c717d5a4b88b01e8d652d8b",
+    "uvs": "f38abb33c90cc6f118bfaabae3d88923309b19f80df6759f2cf5eee2dc7fda82",
+    "slots": "a02762aca50e04caab1f3c733c534f6617249210dbfe0a9939d22a993d4ca304",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "b76f16450e3a9bbc610bf20fae2ee5ffe476c1e124a828651c72b85315573ec6"
+  },
+  "after": {
+    "timeline": "e35bda5cc5f7902e2a4e0bf8e5470b0e5b7dc85e03bcd17ec00f625778461cc7",
+    "objects": "d883c25d72c1ced232aeb5b0459f396a572a490c500c3afdeb1e44ea85a6a3fc",
+    "shapes": "4aa4842571979cd6faab0dc5960d9cc2ad2112fbc8dc0de323a8669aaae4a7fa",
+    "curves": "430bfc67e48e081b11d3ef55995908f0ec7c5513e5d252ac2f814b02d21769e9",
+    "uvs": "eabaa1d1220a420dff2982790206a27e2e4bcdd271bd1d60a702c0efc335c8b6",
+    "slots": "a02762aca50e04caab1f3c733c534f6617249210dbfe0a9939d22a993d4ca304",
+    "eyes": "37f61b0b504e725211c2f0b51ad6319c91e10e222842512297f499db358baa0e",
+    "lighting": "1a0d44ab79b0cc02d9b4361140f6d2ff63ad19b1f3d03f92d4c53ae760d85ec6",
+    "actions": "3fc88dff8fb03006aa5484e337e01f537af2e69f7e8f8a8953c7e0a94a13a5f6",
+    "packed": "b76f16450e3a9bbc610bf20fae2ee5ffe476c1e124a828651c72b85315573ec6"
+  },
+  "new_data_maps": {}
+}

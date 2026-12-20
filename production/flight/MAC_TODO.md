@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · Selected 39.** [Blender copy](../evidence/mac-visual-r39/Tejas-Mk1-visual-r39.blend) · [Head on](../evidence/mac-visual-r39/review.html#both/change) · [Profile](../evidence/mac-visual-r39/review.html#v08/three/marks) · [Review](../evidence/mac-visual-r39/review.md). The shoulder shape is closer. Test the exposed shading strip separately and continue the centre display work. No new measurement claim.
+
 **20 December 2026 IST · Selected 38.** [Blender copy](../evidence/mac-visual-r38/Tejas-Mk1-visual-r38.blend) · [Close comparison](../evidence/mac-visual-r38/review.html#star/three/lower) · [Review](../evidence/mac-visual-r38/review.md). Keep the narrower dark edges. Check a compact centre test card from the low seats before moving the grip. Geometry and checks are local art studies.
 
 **20 December 2026 IST · Selected 37.** [Blender copy](../evidence/mac-visual-r37/Tejas-Mk1-visual-r37.blend) · [Front comparison](../evidence/mac-visual-r37/review.html#taxi/three/marks) · [Below](../evidence/mac-visual-r37/review.html#lowerL/change) · [Review](../evidence/mac-visual-r37/review.md). Eight trials narrowed the lower ends of the dividers. Four perspective comparisons still show a shallow upper band. Check another side and several camera elevations before testing that transition. No overall rescaling.

@@ -10,10 +10,12 @@
 
 **36 · From the seat** · [Read the displays](production/evidence/mac-eye-36/review.html#forward/day/1280/centre/marks) · [Panel scan](production/evidence/mac-eye-36/review.html#panel/day/1920/menu) · [Evidence and limits](production/evidence/mac-eye-36/review.md) · [Four-view opening stills](production/evidence/mac-flight-36/opening.md)
 
-**[Mac visual 38](production/evidence/mac-visual-r38/Tejas-Mk1-visual-r38.blend)** · [Left](production/evidence/mac-visual-r38/review.html#port/three/upper) · [Right](production/evidence/mac-visual-r38/review.html#star/three/lower) · [Review](production/evidence/mac-visual-r38/review.md). The dark outer surrounds now curve into both displays. Lowering the eye still lets the grip obscure the middle and right gear words on the centre test card.
+**[Mac visual 39](production/evidence/mac-visual-r39/Tejas-Mk1-visual-r39.blend)** · [Port](production/evidence/mac-visual-r39/review.html#meena/three/marks) · [Right](production/evidence/mac-visual-r39/review.html#taxi/three/marks) · [V08](production/evidence/mac-visual-r39/review.html#v08/three/marks) · [Review](production/evidence/mac-visual-r39/review.md). The intake now sits lower beneath the wing. The band is still shallow against photos. A [thin exposed strip](production/evidence/mac-visual-r39/tip.html#R/low/blend) remains at the foot.
 
 <details>
-<summary>Earlier visual studies · 10 through 37</summary>
+<summary>Earlier visual studies · 10 through 38</summary>
+
+**[Mac visual 38](production/evidence/mac-visual-r38/Tejas-Mk1-visual-r38.blend)** · [Left](production/evidence/mac-visual-r38/review.html#port/three/upper) · [Right](production/evidence/mac-visual-r38/review.html#star/three/lower) · [Review](production/evidence/mac-visual-r38/review.md). The dark outer surrounds now curve into both displays. Lowering the eye still lets the grip obscure the middle and right gear words on the centre test card.
 
 **[Mac visual 37](production/evidence/mac-visual-r37/Tejas-Mk1-visual-r37.blend)** · [Photo match](production/evidence/mac-visual-r37/review.html#taxi/three/marks) · [Left in raking light](production/evidence/mac-visual-r37/review.html#crossL/change) · [Review](production/evidence/mac-visual-r37/review.md). Both lower tips are shorter. The gap above each intake still looks shallow in the front comparisons. The cockpit and moving parts carry over from 36.
 
