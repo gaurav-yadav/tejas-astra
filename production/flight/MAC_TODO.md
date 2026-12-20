@@ -9,7 +9,7 @@
 ## H01 handoff
 
 - [x] Carry the reviewed chart revision, physical control shapes, light masks and exterior detail into a single root file. Verify the [saved result](../evidence/hardware-h01/QA.md).
-- [ ] Produce a 70-second film from the selected model. Open with 15 seconds inside the cockpit, then show the exterior animation.
+- [x] Render and review [First Light](../evidence/tejas-film/Tejas-Mk1-First-Light.mp4) from H01. The opening 15 seconds stay inside the cockpit, followed by 55 seconds outside. [Chapters](../evidence/tejas-film/review.html) · [Film checks](../QA_REPORT.md#first-light).
 - [ ] On an export copy, assess the cost of the new hardware. Preserve cap silhouettes and dial edges when baking small details. Recheck [dim lettering](../evidence/hardware-h01/review.html#pilot/dark/low) and [cover reflections](../evidence/hardware-h01/review.html#glass/used) at the intended viewing size.
 
 ## Checkpoint history

@@ -4,6 +4,19 @@
 
 **How to read this record.** Reviews describe the evidence available at the time. P4-r08 was reopened after user feedback. P4-r10 superseded it. P5-r02 passed the earlier scope. P5-r04 passed the expanded exterior review. The user selected [H01](../Tejas-Mk1.blend) as the working file. No runtime or [first-flight test](flight/FIRST_FLIGHT.md) has passed.
 
+<a id="first-light"></a>
+## 20 December 2026 · First Light
+
+[Watch the 70-second film](evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Chapter guide](evidence/tejas-film/README.md) · [Print checks](evidence/tejas-film/print.json)
+
+The draft review identified a misleading change in the visible gap under the main wheels at the approach cut. Lowering the approach camera kept the wheel path intact. A separate shutter test found a smear from off-axis wheel origins. The in-memory render copies use the axle as their origin. The title lettering was enlarged for small screens.
+
+The complete MP4 decoded to 1,680 distinct source renders and 70 seconds of stereo sound. A frame scan found no frozen or flat intervals outside the fades. The nine chapter positions matched the local player, including clicks and number keys. I sampled the decoded picture across all 18 shots, stepped through the approach and wheel contact and listened to the encoded cockpit, flyby and landing transitions. The test card reads 263 and 283 on both sides of the cut at frames 239–240. The cockpit holds through frame 359. The first exterior frame is 360.
+
+An independent reviewer sampled the same file, including the handoff, retraction, bank and extension. The near tyre appears to touch down around frames 1373–1376. The close angle shows the nearer perforated panel opening. Both panels are distinguishable from behind around 1520–1530. The title is legible before the fade. Camera motion makes the precise steering and lamp cues difficult to separate. The wheel close-up changes scale at the cut, and the view from the seat cannot fully establish the canopy angle. These are observations from sampled frames. Exact contact, clearance throughout travel and continuous visual acceptance remain open for review. No shot was redone after the first cut was requested.
+
+The working file still matches the [H01 reopen record](evidence/hardware-h01/reopen.json). These film checks leave the DCS gates unchanged.
+
 <a id="h01-consolidation"></a>
 ## 20 December 2026 · H01 consolidation
 

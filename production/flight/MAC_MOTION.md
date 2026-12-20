@@ -6,6 +6,12 @@
 
 **Previous milestone.** [45](https://github.com/gaurav-yadav/tejas-astra/blob/7c5f028fcdb93625bd0c1e638cced18bea993146/Tejas-Mk1.blend) continues 10 → 45. [Comparison](../evidence/mac-visual-r45/review.html#brow/pair) · [Local photographs](../evidence/mac-visual-r45/review.html#vacantSun/three/marks) · [Glass](../evidence/mac-visual-r45/sight.html#low) · [Review](../evidence/mac-visual-r45/review.md). The wider centre hides a little more of the lower edge. The keys and moving parts are unchanged.
 
+## First Light · H01
+
+[Film](../evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Local chapter player](../evidence/tejas-film/review.html) · [Shot list and checked file](../evidence/tejas-film/README.md) · [Camera and sound sources](visual/tejas-film/README.md)
+
+The 70-second film uses separate camera paths and retimes the original actions. It holds the first 360 frames inside the cockpit and stages the exterior for the next 1,320. The display test, upper airbrakes and final canopy reveal have independent cues. Use the original 1–673 timeline for the motion studies below.
+
 ## Moving reviews by source aircraft
 
 Select a film by the version that supplied its frames. Newer copies can differ. Each player offers reverse playback and precise frame selection.

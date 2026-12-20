@@ -1,6 +1,6 @@
 # Tejas Mk1 · H01
 
-**[Open the aircraft in Blender](Tejas-Mk1.blend)** · [Cockpit comparison](production/evidence/hardware-h01/review.html#panel/used/original) · [Day and night](production/evidence/hardware-h01/review.html#panel/light-test/levels/caps) · [Motion guide](production/flight/MAC_MOTION.md) · [Windows handoff](production/flight/WINDOWS.md)
+**[Open the aircraft in Blender](Tejas-Mk1.blend)** · **[Watch First Light · 70 seconds](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light.mp4)** · [Cockpit comparison](production/evidence/hardware-h01/review.html#panel/used/original) · [Day and night](production/evidence/hardware-h01/review.html#panel/light-test/levels/caps) · [Motion guide](production/flight/MAC_MOTION.md) · [Windows handoff](production/flight/WINDOWS.md)
 
 **20 December 2026** · H01 is the working single-seat Tejas Mk1 on `main`. The fictional IAF aircraft **LA-5097** combines the r45 airframe and motion with 38 reshaped keys, three revised display surrounds, independently lit markings, a tapered service panel and new exhaust surfacing. The displays carry synthetic data. DCS export and first flight remain open.
 
@@ -27,6 +27,10 @@
 | 577, 601, 625, 657, 673 | Rollout, upper air brakes raised, hold, close and final park |
 
 ## Review without Blender
+
+[![Tejas Mk1 on the apron at first light](production/evidence/tejas-film/poster.jpg)](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light.mp4)
+
+**[First Light](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light.mp4)** opens with 15 seconds inside the cockpit, followed by the canopy, takeoff, gear, wing movement, flyby, landing and airbrakes. [Local chapter player](production/evidence/tejas-film/review.html) · [Film notes](production/evidence/tejas-film/README.md) · [Cameras, score and credits](production/flight/visual/tejas-film/README.md).
 
 Open the HTML files locally with their neighbouring files. The [H01 viewer](production/evidence/hardware-h01/review.html) includes 163 renders from 38 angles. Press **C** to compare, **F** to enlarge or **R** for a reference. Select **Light test** to isolate the lettering. The rendered views travel with the repository. Source photographs and footage stay on the research Mac. Each comparison represents the revision named in its link.
 

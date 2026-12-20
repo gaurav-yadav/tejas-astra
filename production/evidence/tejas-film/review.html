@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>First Light · Tejas Mk1</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c1013;color:#f7f6f0;font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(94vw,calc((100svh - 252px)*2.388),1800px);min-width:min(960px,94vw);margin:clamp(14px,3vh,40px) auto}
+header,footer,.chapters{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{margin-bottom:16px}h1{font-weight:540;font-size:clamp(18px,2vw,27px);letter-spacing:-.035em;margin:0}
+h1 span{font-size:.56em;color:#a4b5be;letter-spacing:.18em;vertical-align:middle;margin-left:12px}
+a{color:inherit;text-decoration:none}a:focus-visible,video:focus-visible,button:focus-visible{outline:2px solid #ffb472;outline-offset:4px}
+.download{font-size:14px;color:#c1cfd6;white-space:nowrap}
+.download svg{vertical-align:-4px;margin-right:5px}
+.screen{position:relative;background:black;aspect-ratio:160/67}
+video{display:block;width:100%;height:100%;object-fit:contain}
+button{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);cursor:pointer;border:1px solid #ffffffb3;
+background:#07101680;border-radius:50%;width:clamp(46px,5vw,76px);aspect-ratio:1}
+button svg{width:45%;margin:6px 0 0 5px}button:hover{background:#09171cd6}
+.chapters{margin:19px 0 9px;color:#a4b5be;font-size:12px}
+h2{font:inherit;color:#d8e0e4;letter-spacing:.15em;text-transform:uppercase;margin:0}
+nav{display:grid;grid-template-columns:repeat(9,1fr);gap:clamp(7px,1vw,18px)}
+nav a{min-width:0;display:block;font-size:clamp(12px,1vw,15px)}
+nav a::before{content:"";display:block;aspect-ratio:160/67;background:url(chapters.jpg) no-repeat;
+background-size:100% 900%;background-position:center calc(var(--n)*12.5%);opacity:.69;margin-bottom:7px;box-shadow:inset 0 -2px transparent}
+nav a:hover::before,nav a[aria-current]::before,nav a:focus-visible::before{opacity:1;box-shadow:inset 0 -2px #ffb472}
+nav a[aria-current],a:hover{color:#ffb472}
+time{font:11px/1.4 ui-monospace,monospace;color:#a4b5be;display:block;margin-bottom:1px}
+footer{margin:22px 0 15px;border-top:1px solid #273238;padding-top:12px;color:#83939e;font-size:12px}
+@media(max-width:850px){nav{grid-template-columns:repeat(3,1fr);gap:16px 10px}.hint{display:none}nav a::before{margin-bottom:4px}time{display:inline;margin-right:6px}}
+@media(max-width:460px){time{display:block}h1 span{margin-left:5px;letter-spacing:.12em}.download{font-size:12px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>First Light <span>TEJAS MK1</span></h1>
+<a class="download" href="Tejas-Mk1-First-Light.mp4" download><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 14v6h16v-6"/></svg>Save MP4</a></header>
+<div class="screen">
+<video controls playsinline preload="metadata" poster="poster.jpg" aria-label="First Light, a 70-second Blender film of the Tejas Mk1">
+<source src="Tejas-Mk1-First-Light.mp4" type="video/mp4">
+<a href="Tejas-Mk1-First-Light.mp4">Play the MP4 directly</a>
+</video>
+<button type="button" aria-label="Play First Light"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M5 2 22 12 5 22Z"/></svg></button>
+</div>
+<div class="chapters"><h2>Chapters</h2><span class="hint">Press 1–9 to jump to a chapter</span></div>
+<nav aria-label="Jump to chapter">
+<a style="--n:0" href="Tejas-Mk1-First-Light.mp4#t=0"><time>00:00</time>Cockpit</a>
+<a style="--n:1" href="Tejas-Mk1-First-Light.mp4#t=15"><time>00:15</time>Canopy</a>
+<a style="--n:2" href="Tejas-Mk1-First-Light.mp4#t=22.5"><time>00:22.5</time>Takeoff</a>
+<a style="--n:3" href="Tejas-Mk1-First-Light.mp4#t=30"><time>00:30</time>Gear up</a>
+<a style="--n:4" href="Tejas-Mk1-First-Light.mp4#t=35"><time>00:35</time>Flyby</a>
+<a style="--n:5" href="Tejas-Mk1-First-Light.mp4#t=47.5"><time>00:47.5</time>Gear down</a>
+<a style="--n:6" href="Tejas-Mk1-First-Light.mp4#t=56.25"><time>00:56.25</time>Touchdown</a>
+<a style="--n:7" href="Tejas-Mk1-First-Light.mp4#t=58.75"><time>00:58.75</time>Airbrakes</a>
+<a style="--n:8" href="Tejas-Mk1-First-Light.mp4#t=65"><time>01:05</time>Home</a>
+</nav>
+<footer><span>H01 &nbsp; / &nbsp; LA-5097 &nbsp; · &nbsp; Blender animation</span><span>01:10 &nbsp; · &nbsp; 24 fps &nbsp; · &nbsp; Stereo</span></footer>
+</main>
+<script>
+const film=document.querySelector("video"), start=document.querySelector("button")
+const cards=[...document.querySelectorAll("nav a")]
+const marks=cards.map(link=>Number(link.hash.slice(3)))
+function highlight(){
+  const active=marks.filter(t=>t<=film.currentTime+.001).length-1
+  cards.forEach((a,i)=>i===active?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"))
+}
+function play(){film.play().catch(()=>{start.hidden=false})}
+function jump(i){
+  film.currentTime=marks[i]
+  play()
+}
+start.addEventListener("click",play)
+film.addEventListener("play",()=>{start.hidden=true})
+film.addEventListener("ended",()=>{start.hidden=false})
+for (const name of ["timeupdate","seeking","loadedmetadata"]) film.addEventListener(name,highlight)
+cards.forEach((link,i)=>link.addEventListener("click",event=>{
+  if(event.metaKey||event.altKey||event.shiftKey||event.ctrlKey) return
+  event.preventDefault()
+  jump(i)
+}))
+document.addEventListener("keydown",event=>{
+  if(event.defaultPrevented||event.repeat||event.metaKey||event.altKey||event.ctrlKey||!/^[1-9]$/.test(event.key)) return
+  event.preventDefault()
+  jump(Number(event.key)-1)
+})
+highlight()
+</script>
+</body>
+</html>
