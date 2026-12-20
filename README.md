@@ -10,10 +10,12 @@
 
 **36 · From the seat** · [Read the displays](production/evidence/mac-eye-36/review.html#forward/day/1280/centre/marks) · [Panel scan](production/evidence/mac-eye-36/review.html#panel/day/1920/menu) · [Evidence and limits](production/evidence/mac-eye-36/review.md) · [Four-view opening stills](production/evidence/mac-flight-36/opening.md)
 
-**[Mac visual 44](production/evidence/mac-visual-r44/Tejas-Mk1-visual-r44.blend)** · [Moving edge](production/evidence/mac-visual-r44/review.html#highR/pair) · [Wingtip references](production/evidence/mac-visual-r44/review.html#bankR/three/marks) · [Review](production/evidence/mac-visual-r44/review.md). Both ends now carry broader colour and a moving aft corner. The rotation lines changed. The earlier [36 close-ups](production/evidence/mac-flight-36/edges.html#wingPick/410) preserve the original projection.
+**[Mac visual 45](production/evidence/mac-visual-r45/Tejas-Mk1-visual-r45.blend)** · [Crest](production/evidence/mac-visual-r45/review.html#a3Sun/three/marks) · [Lower glass](production/evidence/mac-visual-r45/sight.html#low) · [Notes](production/evidence/mac-visual-r45/review.md). A flatter shroud with a narrow change to the visible bottom of the glass.
 
 <details>
-<summary>Earlier visual studies · 10 through 43</summary>
+<summary>Earlier visual studies · 10 through 44</summary>
+
+**[Mac visual 44](production/evidence/mac-visual-r44/Tejas-Mk1-visual-r44.blend)** · [Moving edge](production/evidence/mac-visual-r44/review.html#highR/pair) · [Wingtip references](production/evidence/mac-visual-r44/review.html#bankR/three/marks) · [Review](production/evidence/mac-visual-r44/review.md). Both ends now carry broader colour and a moving aft corner. The rotation lines changed. The earlier [36 close-ups](production/evidence/mac-flight-36/edges.html#wingPick/410) preserve the original projection.
 
 **[Mac visual 43](production/evidence/mac-visual-r43/Tejas-Mk1-visual-r43.blend)** · [Compare the glass](production/evidence/mac-visual-r43/review.html#glanceR/pair) · [Four treatments](production/evidence/mac-visual-r43/options.html) · [Review](production/evidence/mac-visual-r43/review.md). The interior reflection is a little sharper. The exterior and control timing carry through.
 

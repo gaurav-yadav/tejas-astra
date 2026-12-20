@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The shroud below the HUD · Mac visual 45</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--mint:#9ef0dc;--light:#eaf4f6;--rule:#314450;--amber:#ffd28c;--sub:#b8cbd5}
+body{margin:0;font-family:system-ui,sans-serif;font-size:16px;background:#0c151e;line-height:1.46;color:var(--light)}
+main{width:min(100%,1720px);max-width:1720px;margin:auto;padding:clamp(14px,2.2vw,36px)}
+header,nav,.row,.control,footer,#meta,figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+header,#meta,figcaption{justify-content:space-between}
+header{border-bottom:1px solid var(--rule);padding-bottom:15px;font-size:14px}
+header>b{font-size:13px;color:var(--mint);letter-spacing:.12em}
+header a{margin-left:6px}a{color:var(--mint);text-underline-offset:3px}
+h1{font-size:clamp(29px,3vw,46px);line-height:1.14;margin:16px 0 7px;letter-spacing:-.035em}
+h2{font-size:clamp(20px,1.6vw,25px);line-height:1.23;letter-spacing:-.015em;margin:0}
+p{max-width:108ch;color:var(--sub);margin:7px 0 13px}
+nav{gap:6px}button{font-size:14px;padding:.55em .91em;border-radius:8px}
+#tabs button{border-radius:999px}
+#views{margin:8px 0 12px}
+.control{border-top:1px solid var(--rule);padding-top:12px;justify-content:space-between}
+#meta{margin:13px 0 5px}
+#meta span,figcaption small,footer,.muted,#explain{font-size:14px;color:var(--sub)}
+#plates{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:14px;margin:auto}
+#plates.near{max-width:min(100%,calc(var(--n)*max(380px,53vh)))}
+#plates.solo{max-width:1280px}#plates.solo.near{max-width:min(100%,max(420px,59vh))}
+figure{margin:0;min-width:0}figcaption{margin:4px 0 7px}
+figcaption small{font-weight:450;letter-spacing:.02em}
+.surface{border:1px solid #344a59;border-radius:9px;overflow:hidden;position:relative;background:#070c11}
+.surface img,.surface a,.layer{display:block;position:absolute;inset:0;height:100%;width:100%;object-fit:fill}
+.layer{pointer-events:none}
+.divider{background:var(--mint);position:absolute;top:0;bottom:0;width:2px;z-index:3;box-shadow:0 0 4px #000;pointer-events:none}
+#slider{display:block;width:min(98%,640px);margin:10px auto;accent-color:var(--mint)}
+#slider[hidden],button[hidden]{display:none}
+#plates.native{display:block;max-width:100%}
+#plates.native figure{padding-bottom:4px;overflow-x:auto;overscroll-behavior-x:contain}
+#plates.native .surface{margin:auto;box-sizing:content-box;max-width:none}
+#plates.native img{max-width:none}
+#info{margin:15px 0 9px;display:grid;grid-template-columns:1fr minmax(310px,490px);gap:clamp(15px,3vw,56px);align-items:start}
+#info p{margin-top:3px}#caption{color:var(--light);font-weight:520;max-width:86ch}
+footer{padding-top:13px;border-top:1px solid var(--rule);gap:8px 19px;font-size:14px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+@media(max-width:1050px){#plates[data-n="3"]{grid-template-columns:repeat(2,minmax(0,1fr))}#plates[data-n="3"] figure:last-child{grid-column:1/-1;width:61%;margin:auto}#info{grid-template-columns:1fr}}
+@media(max-width:710px){#plates,#plates[data-n="3"]{grid-template-columns:1fr;gap:10px}#plates[data-n="3"] figure:last-child{width:100%}button{font-size:13px;padding:.51em .74em}header nav{gap:8px}header a{margin-left:0}#numbers{gap:5px;font-size:13px}#numbers strong{font-size:13px}#meta{margin-top:16px}h1{margin-top:12px}}
+#plates{align-items:start}
+#plates:not(.native) figure{width:100%;max-width:min(100%,calc(66vh * var(--ratio)));margin:0 auto}
+#plates.solo:not(.native){max-width:min(1100px,100%)}
+#hint{font-size:.93rem;margin-bottom:10px;display:flex;align-items:baseline;flex-wrap:wrap;gap:7px 16px}
+#hint span{color:var(--sub)}
+#caption{font-size:16px}
+.surface .missing{display:grid;align-content:center;position:absolute;inset:0;padding:20px;color:var(--sub)}
+#slider{cursor:ew-resize}.wipe{touch-action:pan-y;cursor:ew-resize}
+[hidden]{display:none!important}
+@media(max-width:710px){#plates:not(.native) figure{max-width:100%}}
+.guides{position:absolute;inset:0;overflow:visible;width:100%;height:100%;pointer-events:none;z-index:2}
+.guide-key{display:flex;align-items:baseline;flex-wrap:wrap;gap:7px 17px;margin-top:10px;font-size:14px}
+.guide-key b{color:var(--amber)}
+</style>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL 45</b>
+<nav><a href="Tejas-Mk1-visual-r45.blend">Blender file</a><a href="review.md">Review notes</a><a href="sight.html#low">Lower glass</a><a href="../mac-visual-r44/review.html">Visual 44</a></nav></header>
+<h1>The shroud below the HUD</h1>
+<p>Compare the broad centre, curved return and top row of keys. Open the <a href="sight.html#low">lower-glass overlay</a> to inspect what changes from five eye positions.</p>
+<nav id="tabs" aria-label="View groups"></nav><nav id="views" aria-label="View"></nav>
+<div class="control"><nav id="modes" aria-label="Comparison"></nav>
+<nav><button id="marks" hidden>Landmarks</button><button id="native" title="Inspect the selected render at one image pixel per CSS pixel">Native size</button>
+<button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></nav></div>
+<div id="meta"><h2 id="title"></h2><span id="count"></span></div>
+<div id="plates"></div>
+<input type="range" id="slider" aria-label="Before and after boundary" value="50" min="0" max="100" hidden>
+<div id="guideKey" class="guide-key" hidden></div><p id="caption"></p><div id="hint"><span id="explain"></span><a id="source" hidden>Open local frame</a></div>
+<footer><a href="shroud-check.json">Shroud checks</a><a href="../../flight/cockpit/RESEARCH.md">Reference notes</a><a href="captures.json">Camera records</a><span>Use ← and → for views. Select a render to open it.</span></footer>
+</main>
+<script src="views.js"></script>
+<script>
+const before='44',after='45'
+const groups={'Shape':['brow','ridge','barrel','portSun','starSun','under','glass'],
+ 'Photographs':['a3Sun','vacantSun','a3','vacant','a1','a2'],
+ 'Eyes':['forward','low','high','left','right','level-eye'],
+ 'Wider checks':['panel','pilotDim','shoulderL','shoulderR','open','landing']}
+const labels={44:'Rounded centre',45:'Flatter centre'}
+const names={
+ brow:['Straight on','The lip above the keypad','Look at the width of the flat top and where it turns down. The base of the shroud and the clear gap above the first keys have stayed in place.'],
+ ridge:['Low angle','The crest against the sky','This artificial low camera isolates the silhouette. The shoulders still roll in smoothly. The change is easiest to see at the two upper corners.'],
+ barrel:['Behind','Rounded return behind the crest','A short curved edge now shows above the flat forehead. Its length, exposed height and finish are estimates. The large dark surface farther ahead still needs research.'],
+ portSun:['Port','Raking light from the port side','Check the short round return where it meets the flat area. The two forms touch by design. Look for stray slivers or a flash of sky.'],
+ starSun:['Starboard','Raking light from the starboard side','The reflected band across the top has widened. The narrow secondary line behind it is a separate part.'],
+ under:['From below','Below the normal eye height','The dark underside should stay attached to the housing without swallowing the top row. This is a studio check from an unusual angle.'],
+ glass:['Through glass','The shroud in its surroundings','Judge the dark shape against the foot of the glass and the button colours. The long black deck farther ahead remains provisional.'],
+ a3Sun:['A3 · bright','Flat front and rounded return','Compare the central silhouette, right step and first row. This is an estimated camera from the keys, with extra fill to expose the surface. The model shows a deeper band of dark deck beyond it.'],
+ vacantSun:['Vacant · bright','Separate curved profile behind the front face','Compare the narrow dark break with the secondary rounded band. The vacant aircraft is a useful shape check. Its exact panel fit, exposure and identity are uncertain.'],
+ a3:['A3','Flight frame with the left corner clear','The left shoulder is more legible here than in the two earlier frames from the same clip. The front face looks softer than in the photograph.'],
+ vacant:['Vacant','An unobstructed view of the panel','The central window and surrounding keys anchor this estimate. Printed legends, panel graphics and colour rendition differ.'],
+ a1:['A1','Oblique, partly obscured','The left edge and part of the keyboard are hidden in the local frame. Use the right shoulder and centre crest. The model has no pilot.'],
+ a2:['A2','Light catching the upper edge','The local highlight breaks at the dark rounded edge. This and A1 and A3 are three moments from the same recording.'],
+ forward:['Centre','Nominal eye · wide view','Look at the bottom of the HUD glass. The separate lower-glass check shows the affected strip at higher magnification.'],
+ low:['Low','Lower eye · greatest change in the sample','The revised crest hides slightly more of the bottom of the glass. All nine nominal top key centres clear these two objects from this eye.'],
+ high:['High','Higher eye · perspective','The dark plate behind the crest is more obvious from here. This camera is inside the cockpit. The glass test omits other possible obstructions.'],
+ left:['Left','Eye shifted to port','Trace the edge against the right HUD support. This camera keeps a forward heading while moving to the side.'],
+ right:['Right','Eye shifted to starboard','The apparent displacement across the glass reverses. This is a sampled viewpoint, with no simulated head tracking.'],
+ 'level-eye':['Level','Look straight ahead','The lower portion of the keyboard sits at the bottom of this view. The top row remains easy to place.'],
+ panel:['Panel','Whole front panel at the bank test pose','The test artwork and its timing are unchanged. Judge the shroud at cockpit scale alongside the three displays.'],
+ pilotDim:['Dim','Lower illumination','Compare the dark boundary and first row of keys. Only the study illumination changes for this view.'],
+ shoulderL:['Port lean','An exaggerated port offset','Check the shoulder near the side of the combiner foot. This close inspection sits outside the five sampled eyes.'],
+ shoulderR:['Starboard lean','An exaggerated starboard offset','Compare the other end of the shoulder. The underlying side mounts are unchanged.'],
+ open:['Opening','Under the partly open canopy','Frame 73 of the saved motion. Check that the shroud still reads against a lighter background.'],
+ landing:['Return','Panel during the return','Frame 601 of the saved motion. The figures on the instruments are synthetic playback cues.']
+}
+const order=Object.values(groups).flat(),$=k=>document.getElementById(k)
+const modes={pair:'Side by side',wipe:'Wipe',three:'With local photo',[before]:before+' only',[after]:after+' only'}
+let key,mode,native,visible=false
+const landmarks={"a1":{"names":["Left turn at crest","Right turn at crest","Shoulder","Top row · right"],"photo":[[137,100,105,68],[181,99,222,67],[198,156,225,123],[244,207,288,219]],"initial":[[383,275,304,171],[465,275,566,166],[521,376,602,318],[612,506,704,529]],"final":[[370,268,304,171],[478,269,566,166],[521,376,602,318],[612,506,704,529]]},"a2":{"names":["Left turn at crest","Right turn at crest","Shoulder","Top row · right"],"photo":[[139,85,107,46],[175,86,212,43],[195,147,229,112],[244,194,290,226]],"initial":[[356,223,266,131],[431,225,540,130],[482,318,574,269],[565,439,665,499]],"final":[[344,217,266,131],[443,220,540,130],[482,318,574,269],[565,439,665,499]]},"a3":{"names":["Left turn at crest","Right turn at crest","Shoulder","Top row · right"],"photo":[[178,82,146,44],[214,83,253,43],[239,141,272,104],[293,188,342,211]],"initial":[[456,216,380,131],[531,215,617,129],[585,305,661,236],[671,421,765,460]],"final":[[444,211,380,131],[542,210,617,129],[585,305,661,236],[671,421,765,460]]},"vacant":{"names":["Left turn at crest","Right turn at crest","Shoulder","Top row · right"],"photo":[[211,105,178,61],[256,111,289,68],[272,177,306,141],[296,218,357,249]],"initial":[[451,253,362,148],[530,261,627,152],[569,353,667,278],[632,465,757,526]],"final":[[440,246,362,148],[543,256,627,152],[569,353,667,278],[632,465,757,526]]},"a3Sun":{"names":["Left turn at crest","Right turn at crest","Shoulder","Top row · right"],"photo":[[178,82,146,44],[214,83,253,43],[239,141,272,104],[293,188,342,211]],"initial":[[456,216,380,131],[531,215,617,129],[585,305,661,236],[671,421,765,460]],"final":[[444,211,380,131],[542,210,617,129],[585,305,661,236],[671,421,765,460]]},"vacantSun":{"names":["Left turn at crest","Right turn at crest","Shoulder","Top row · right"],"photo":[[211,105,178,61],[256,111,289,68],[272,177,306,141],[296,218,357,249]],"initial":[[451,253,362,148],[530,261,627,152],[569,353,667,278],[632,465,757,526]],"final":[[440,246,362,148],[543,256,627,152],[569,353,667,278],[632,465,757,526]]}}
+function annotate(frame,id){
+ const spec=landmarks[key]
+ if(!spec||!visible)return
+ const which=id==='photo'?'photo':id===before?'initial':'final'
+ const dims=which==='photo'?views[key].local.crop.slice(2):views[key].size
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg')
+ svg.setAttribute('class','guides');svg.setAttribute('aria-hidden',true);svg.setAttribute('viewBox','0 0 '+dims.join(' '))
+ const scale=dims[0]/500
+ for(const [i,line] of spec[which].entries()){
+   const [x,y,tx,ty]=line,u=tx-x,v=ty-y,d=Math.hypot(u,v)
+   const edge=4.4*scale
+   svg.innerHTML+='<g fill="none" stroke="#ffda93" stroke-width="'+1.55*scale+'"><path d="M'+(x+edge*u/d)+' '+(y+edge*v/d)+' L'+tx+' '+ty+'"/><circle cx="'+x+'" cy="'+y+'" r="'+edge+'"/><circle cx="'+tx+'" cy="'+ty+'" r="'+10.4*scale+'" fill="#0b1925"/></g><text text-anchor="middle" x="'+tx+'" y="'+(ty+5*scale)+'" style="font:bold '+14*scale+'px system-ui;fill:#ffde9e">'+(i+1)+'</text>'
+ }
+ frame.append(svg)
+}
+$('marks').onclick=()=>{visible=!visible;show(key,mode,native)}
+function el(tag,text){const e=document.createElement(tag);if(text)e.textContent=text;return e}
+function button(to,label,active,cb){const b=el('button',label);b.onclick=cb;b.setAttribute('aria-pressed',active);$(to).append(b)}
+function divide(){
+ if(mode!=='wipe')return
+ const percent=Number($('slider').value)
+ document.querySelector('.layer').style.clipPath='inset(0 '+(100-percent)+'% 0 0)'
+ document.querySelector('.divider').style.left=percent+'%'
+}
+function plane(m,area,p){
+ const local=m==='photo',im=new Image()
+ im.alt=(local?'Local frame':m)+' · '+names[key][1]
+ if(local){
+    const [x,y,w,h]=p.local.crop,[a,b]=p.local.size
+    im.style.cssText='max-width:none;width:'+100*a/w+'%;height:'+100*b/h+'%;left:'+(-100*x/w)+'%;top:'+(-100*y/h)+'%'
+    im.onerror=()=>{const q=el('span','Local frame unavailable. Restore the reference folder to compare.');q.className='missing';im.replaceWith(q)}
+ }
+ im.src=local?p.local.path:p[m]
+ area.append(im)
+}
+function show(id,style,requested=false){
+ key=order.includes(id)?id:order[0]
+ const p=views[key],row=!!p.local,current=Object.keys(groups).find(g=>groups[g].includes(key))
+ mode=Object.hasOwn(modes,style)?style:'pair'
+ if(!row&&mode==='three')mode='pair'
+ native=requested&&!['pair','three'].includes(mode)
+ for(const k of ['tabs','views','modes','plates'])$(k).replaceChildren()
+ for(const [name,group] of Object.entries(groups))button('tabs',name,current===name,()=>show(group[0],mode,native))
+ for(const k of groups[current])button('views',names[k][0],key===k,()=>show(k,mode,native))
+ for(const k of ['pair','three','wipe',before,after])if(k!=='three'||row)button('modes',modes[k],k===mode,()=>show(key,k,native))
+ $('native').setAttribute('aria-pressed',native)
+ $('native').textContent=native?'Fit view':'Native size'
+ const list=mode==='three'?['photo',before,after]:mode==='pair'?[before,after]:[mode]
+ const box=$('plates')
+ box.dataset.n=String(list.length)
+ box.style.setProperty('--n',list.length);box.style.setProperty('--ratio',String(p.size[0]/p.size[1]))
+ box.className=native?'native':list.length===1?'solo':mode==='three'?'group':'pair'
+ for(const m of list){
+    const fig=el('figure'),cap=el('figcaption'),frame=el('div')
+    const local=m==='photo'
+    frame.className='surface'
+    frame.style.aspectRatio=p.size.join(' / ')
+    if(native)frame.style.width=p.size[0]+'px'
+    cap.append(el('b',local?(p.local.label||'Local reference'):m==='wipe'?before+'   /   '+after:m+' · '+labels[m]),el('small',(local?p.local.crop.slice(2):p.size).join(' × ')))
+    if(m==='wipe'){
+        plane(after,frame,p)
+        const layer=el('div'),line=el('div');layer.className='layer';line.className='divider'
+        plane(before,layer,p);frame.append(layer,line);frame.classList.add('wipe')
+        const drag=e=>{const r=frame.getBoundingClientRect();$('slider').value=100*(e.clientX-r.left)/r.width;divide()}
+        frame.onpointerdown=e=>{e.preventDefault();frame.setPointerCapture(e.pointerId);drag(e)}
+        frame.onpointermove=e=>{if(frame.hasPointerCapture(e.pointerId))drag(e)}
+        frame.ondragstart=e=>e.preventDefault()
+    }else{
+        const link=el('a')
+        link.href=local?p.local.path:p[m];link.target='_blank';link.rel='noopener';plane(m,link,p);frame.append(link)
+    }
+    if(m!=='wipe')annotate(frame,m)
+    fig.append(cap,frame);box.append(fig)
+    if(native)fig.scrollLeft=(fig.scrollWidth-fig.clientWidth)/2
+ }
+ $('slider').hidden=mode!=='wipe';divide()
+ $('marks').hidden=!landmarks[key]||mode==='wipe'
+ $('marks').setAttribute('aria-pressed',visible)
+ $('guideKey').hidden=$('marks').hidden||!visible
+ $('guideKey').replaceChildren()
+ if(!$('guideKey').hidden){
+    for(const [i,cue]of landmarks[key].names.entries()){
+      const item=el('span');item.append(el('b',(i+1)+'  '),cue);$('guideKey').append(item)
+    }
+    $('guideKey').append(el('small','Photo picks by eye. Model guides from the outer edge and nominal key centre.'))
+ }
+ $('title').textContent=names[key][1]
+ $('count').textContent='View '+(order.indexOf(key)+1)+' / '+order.length+'   ·   Frame '+p.frame
+ $('caption').textContent=names[key][2]
+ $('source').hidden=!row
+ if(row)$('source').href=p.local.path
+ $('explain').textContent=(mode==='wipe'?'Drag across the image to compare. ':'')+(native?'One image pixel per CSS pixel. Pan if needed. ':'Scaled to fit. ')+(row?'Reference angle estimated. The image crop is local to this project.':'')
+ history.replaceState(null,'','#'+key+'/'+mode+(native?'/native':'')+(!$('guideKey').hidden?'/marks':''))
+}
+function jump(d){show(order[(order.indexOf(key)+d+order.length)%order.length],mode,native)}
+$('native').onclick=()=>show(key,['pair','three'].includes(mode)?after:mode,!native)
+$('back').onclick=()=>jump(-1);$('next').onclick=()=>jump(1);$('slider').oninput=divide
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return
+ if(e.key==='ArrowRight')jump(1);if(e.key==='ArrowLeft')jump(-1)})
+function openHash(){const [k,m,...flags]=location.hash.slice(1).split('/');visible=flags.includes('marks');show(k,m,flags.includes('native'))}
+window.onhashchange=openHash;openHash()
+</script></html>

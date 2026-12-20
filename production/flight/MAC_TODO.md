@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · Selected 45.** [Blender copy](../evidence/mac-visual-r45/Tejas-Mk1-visual-r45.blend) · [LIMA](../evidence/mac-visual-r45/review.html#a3Sun/three/marks) · [Visibility](../evidence/mac-visual-r45/sight.html#low) · [Review](../evidence/mac-visual-r45/review.md). Verify the deck beyond the glass from the installed aircraft before refining it. The in-game sightline is open.
+
 **20 December 2026 IST · Selected 44.** [Blender copy](../evidence/mac-visual-r44/Tejas-Mk1-visual-r44.blend) · [Both sides](../evidence/mac-visual-r44/review.html#highL/pair) · [Local bank comparison](../evidence/mac-visual-r44/review.html#bankL/three/marks) · [Review](../evidence/mac-visual-r44/review.md). Check the exposed corner and pale rim in continuous motion. The earlier [36 tip](../evidence/mac-flight-36/edges.html#wingPick/410) is preserved.
 
 **20 December 2026 IST · Selected 43.** [Blender copy](../evidence/mac-visual-r43/Tejas-Mk1-visual-r43.blend) · [Near the glass](../evidence/mac-visual-r43/review.html#starRight/pair) · [Review](../evidence/mac-visual-r43/review.md). Check the faint gold marks in motion. The outside pairs match at both limits. Keep the Cycles finish separate from future runtime shaders.
