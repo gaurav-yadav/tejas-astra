@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · Selected 42.** [Blender copy](../evidence/mac-visual-r42/Tejas-Mk1-visual-r42.blend) · [Local comparison](../evidence/mac-visual-r42/review.html#limaBridge/three/marks) · [Review](../evidence/mac-visual-r42/review.md). Kept trial C after the shallow and higher views. The separate instrument lab and synthetic playback are unchanged.
+
 **20 December 2026 IST · Selected 41.** [Blender copy](../evidence/mac-visual-r41/Tejas-Mk1-visual-r41.blend) · [Intake repair](../evidence/mac-visual-r41/review.html#Rlow/pair) · [Review](../evidence/mac-visual-r41/review.md). Four control points per side moved into the existing plate. Compare the separate surface traces and wider views.
 
 **20 December 2026 IST · Selected 40.** [Blender copy](../evidence/mac-visual-r40/Tejas-Mk1-visual-r40.blend) · [Three layouts](../evidence/mac-visual-r40/review.html#transit/three) · [Review](../evidence/mac-visual-r40/review.md). The selected column clears the sampled grip overlap. Retest small lettering at wide angles and real game framing on Windows.

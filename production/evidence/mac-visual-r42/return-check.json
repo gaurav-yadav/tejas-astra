@@ -1,0 +1,118 @@
+{
+ "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+ "parent": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+ "script": "33a50b088b8a71e25fdc435faffe42afa08e28622d6c4dbdc129dbb2c7b41678",
+ "frame_geometry_hash": "ac79dd483152695911273b1fd2ce2467426c14c0b23d3910fd7f9673601c691c",
+ "frame_material_change": {
+  "index": 6,
+  "was": "M_TJ_Study_Bezel",
+  "now": "M_TJ_V03_Edge"
+ },
+ "new_object": "SM_TJ_In_CentreReturn",
+ "local_neighbours": 118,
+ "overlap_pairs": {
+  "SM_TJ_In_Fascia": 20,
+  "SM_TJ_In_Frame_centre": 16
+ },
+ "vertex_distances": {
+  "SM_TJ_In_Fascia": 0.0005996765685267746,
+  "SM_TJ_In_CombinerFoot": 0.011600157245993614,
+  "SM_TJ_In_Frame_centre": 9.323721315013245e-05,
+  "SM_TJ_In_Display_centre": 0.016164537519216537,
+  "SM_TJ_In_Keys_centre": 0.004082396160811186,
+  "SM_TJ_In_EndCaps_centre": 0.001811065711081028,
+  "SM_TJ_In_LowerBead": 0.041105762124061584,
+  "SM_TJ_In_GripCap": 0.12853612005710602
+ },
+ "pieces": [
+  {
+   "name": "return",
+   "start": 0,
+   "count": 82,
+   "front": 30.7,
+   "attached_to": []
+  },
+  {
+   "name": "dark ledge",
+   "start": 82,
+   "count": 42,
+   "front": 32.38,
+   "attached_to": [
+    0
+   ]
+  },
+  {
+   "name": "short centre plate",
+   "start": 124,
+   "count": 62,
+   "front": 34.31,
+   "attached_to": [
+    1
+   ]
+  },
+  {
+   "name": "outer ring",
+   "start": 186,
+   "count": 202,
+   "front": 35.11,
+   "attached_to": [
+    1
+   ]
+  },
+  {
+   "name": "neighbour",
+   "start": 388,
+   "count": 62,
+   "front": 34.42,
+   "attached_to": [
+    1
+   ]
+  },
+  {
+   "name": "centre dot",
+   "start": 450,
+   "count": 62,
+   "front": 34.77,
+   "attached_to": [
+    2
+   ]
+  },
+  {
+   "name": "outer ring",
+   "start": 512,
+   "count": 202,
+   "front": 35.11,
+   "attached_to": [
+    1
+   ]
+  },
+  {
+   "name": "neighbour",
+   "start": 714,
+   "count": 62,
+   "front": 34.42,
+   "attached_to": [
+    1
+   ]
+  },
+  {
+   "name": "centre dot",
+   "start": 776,
+   "count": 62,
+   "front": 34.77,
+   "attached_to": [
+    2
+   ]
+  },
+  {
+   "name": "centre round",
+   "start": 838,
+   "count": 102,
+   "front": 35.86,
+   "attached_to": [
+    2
+   ]
+  }
+ ],
+ "limits": "Frame 1. Tests the added static form against visible cockpit meshes and curves named SM_TJ_In_. The new piece intentionally beds into the fascia and frame. Distances sample vertices in the artwork. No physical clearance claim."
+}
