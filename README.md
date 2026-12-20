@@ -10,10 +10,12 @@
 
 **36 · From the seat** · [Read the displays](production/evidence/mac-eye-36/review.html#forward/day/1280/centre/marks) · [Panel scan](production/evidence/mac-eye-36/review.html#panel/day/1920/menu) · [Evidence and limits](production/evidence/mac-eye-36/review.md) · [Four-view opening stills](production/evidence/mac-flight-36/opening.md)
 
-**[Mac visual 39](production/evidence/mac-visual-r39/Tejas-Mk1-visual-r39.blend)** · [Port](production/evidence/mac-visual-r39/review.html#meena/three/marks) · [Right](production/evidence/mac-visual-r39/review.html#taxi/three/marks) · [V08](production/evidence/mac-visual-r39/review.html#v08/three/marks) · [Review](production/evidence/mac-visual-r39/review.md). The intake now sits lower beneath the wing. The band is still shallow against photos. A [thin exposed strip](production/evidence/mac-visual-r39/tip.html#R/low/blend) remains at the foot.
+**[Mac visual 40](production/evidence/mac-visual-r40/Tejas-Mk1-visual-r40.blend)** · [Compare the three layouts](production/evidence/mac-visual-r40/review.html#transit/three) · [Full panel](production/evidence/mac-visual-r40/review.html#panel/40/native) · [Review](production/evidence/mac-visual-r40/review.md). The centre display now groups the three leg readings in a column beside the compass.
 
 <details>
-<summary>Earlier visual studies · 10 through 38</summary>
+<summary>Earlier visual studies · 10 through 39</summary>
+
+**[Mac visual 39](production/evidence/mac-visual-r39/Tejas-Mk1-visual-r39.blend)** · [Port](production/evidence/mac-visual-r39/review.html#meena/three/marks) · [Right](production/evidence/mac-visual-r39/review.html#taxi/three/marks) · [V08](production/evidence/mac-visual-r39/review.html#v08/three/marks) · [Review](production/evidence/mac-visual-r39/review.md). The intake now sits lower beneath the wing. The band is still shallow against photos. A [thin exposed strip](production/evidence/mac-visual-r39/tip.html#R/low/blend) remains at the foot.
 
 **[Mac visual 38](production/evidence/mac-visual-r38/Tejas-Mk1-visual-r38.blend)** · [Left](production/evidence/mac-visual-r38/review.html#port/three/upper) · [Right](production/evidence/mac-visual-r38/review.html#star/three/lower) · [Review](production/evidence/mac-visual-r38/review.md). The dark outer surrounds now curve into both displays. Lowering the eye still lets the grip obscure the middle and right gear words on the centre test card.
 

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Centre display and grip · Mac visual 40</title>
+<link rel="stylesheet" href="../mac-visual-r12/look.css">
+<style>
+:root{--mint:#9ef0dc;--light:#eaf4f6;--rule:#314450;--amber:#ffd28c;--sub:#b8cbd5}
+body{margin:0;font-family:system-ui,sans-serif;font-size:16px;background:#0c151e;line-height:1.46;color:var(--light)}
+main{width:min(100%,1720px);max-width:1720px;margin:auto;padding:clamp(14px,2.2vw,36px)}
+header,nav,.row,.control,footer,#meta,figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+header,#meta,figcaption{justify-content:space-between}
+header{border-bottom:1px solid var(--rule);padding-bottom:15px;font-size:14px}
+header>b{font-size:13px;color:var(--mint);letter-spacing:.12em}
+header a{margin-left:6px}a{color:var(--mint);text-underline-offset:3px}
+h1{font-size:clamp(29px,3vw,46px);line-height:1.14;margin:16px 0 7px;letter-spacing:-.035em}
+h2{font-size:clamp(20px,1.6vw,25px);line-height:1.23;letter-spacing:-.015em;margin:0}
+p{max-width:108ch;color:var(--sub);margin:7px 0 13px}
+nav{gap:6px}button{font-size:14px;padding:.55em .91em;border-radius:8px}
+#tabs button{border-radius:999px}
+#views{margin:8px 0 12px}
+.control{border-top:1px solid var(--rule);padding-top:12px;justify-content:space-between}
+#meta{margin:13px 0 5px}
+#meta span,figcaption small,footer,.muted,#explain{font-size:14px;color:var(--sub)}
+#plates{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:14px;margin:auto}
+#plates.near{max-width:min(100%,calc(var(--n)*max(380px,53vh)))}
+#plates.solo{max-width:1280px}#plates.solo.near{max-width:min(100%,max(420px,59vh))}
+figure{margin:0;min-width:0}figcaption{margin:4px 0 7px}
+figcaption small{font-weight:450;letter-spacing:.02em}
+.surface{border:1px solid #344a59;border-radius:9px;overflow:hidden;position:relative;background:#070c11}
+.surface img,.surface a,.layer{display:block;position:absolute;inset:0;height:100%;width:100%;object-fit:fill}
+.layer{pointer-events:none}
+.divider{background:var(--mint);position:absolute;top:0;bottom:0;width:2px;z-index:3;box-shadow:0 0 4px #000;pointer-events:none}
+#slider{display:block;width:min(98%,640px);margin:10px auto;accent-color:var(--mint)}
+#slider[hidden],button[hidden]{display:none}
+#plates.native{display:block;max-width:100%}
+#plates.native figure{padding-bottom:4px;overflow-x:auto;overscroll-behavior-x:contain}
+#plates.native .surface{margin:auto;box-sizing:content-box;max-width:none}
+#plates.native img{max-width:none}
+#info{margin:15px 0 9px;display:grid;grid-template-columns:1fr minmax(310px,490px);gap:clamp(15px,3vw,56px);align-items:start}
+#info p{margin-top:3px}#caption{color:var(--light);font-weight:520;max-width:86ch}
+#numbers{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:4px 12px;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}
+#numbers>*:nth-child(4n+1){text-align:left}
+#numbers small{grid-column:1/-1;text-align:left;color:var(--sub);font-size:13px}
+#numbers strong{color:var(--mint);font-size:14px}#numbers .some{color:var(--amber)}
+footer{padding-top:13px;border-top:1px solid var(--rule);gap:8px 19px;font-size:14px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+@media(max-width:1050px){#plates[data-n="3"]{grid-template-columns:repeat(2,minmax(0,1fr))}#plates[data-n="3"] figure:last-child{grid-column:1/-1;width:61%;margin:auto}#info{grid-template-columns:1fr}}
+@media(max-width:710px){#plates,#plates[data-n="3"]{grid-template-columns:1fr;gap:10px}#plates[data-n="3"] figure:last-child{width:100%}button{font-size:13px;padding:.51em .74em}header nav{gap:8px}header a{margin-left:0}#numbers{gap:5px;font-size:13px}#numbers strong{font-size:13px}#meta{margin-top:16px}h1{margin-top:12px}}
+</style>
+<main>
+<header><b>TEJAS MK1 &nbsp;/&nbsp; MAC VISUAL 40</b>
+<nav><a href="Tejas-Mk1-visual-r40.blend">Blender file</a><a href="review.md">Review notes</a><a href="../mac-visual-r39/review.html#meena/three/marks">39 · Intakes</a><a href="../mac-eye-36/review.html#forward/day/1280/centre/marks">Eye study</a></nav></header>
+<h1>Centre display and grip</h1>
+<p>Compare the original face with a raised row and the selected column. Follow the three gear words as the eye drops. All displays use synthetic test data.</p>
+<nav id="tabs" aria-label="View groups"></nav><nav id="views" aria-label="View"></nav>
+<div class="control"><nav id="modes" aria-label="Comparison"></nav>
+<nav><button id="native" title="Inspect the selected render at one image pixel per CSS pixel">Native size</button>
+<button id="back" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></nav></div>
+<div id="meta"><h2 id="title"></h2><span id="count"></span></div>
+<div id="plates"></div>
+<input type="range" id="slider" aria-label="Before and after boundary" value="50" min="0" max="100" hidden>
+<div id="info">
+<div><p id="caption"></p><p id="explain"></p></div>
+<div id="numbers" aria-label="Words behind the grip"></div>
+</div>
+<footer><a href="grip-39.json">39 sightlines</a><a href="grip-40.json">40 sightlines</a><a href="display-check.json">Playback checks</a><a href="captures.json">Camera records</a><a href="../../flight/cockpit/CONNECTIONS.md">DCS questions</a><span>Use arrow keys to step through the views. Select a render to open it.</span></footer>
+</main>
+<script src="views.js"></script>
+<script>
+const groups={'Grip and words':['transit','down','up','head','drop'],'Mixed states':['lowL','first','second','high','split'],'Offset and light':['lowR','left','dim'],'Panel':['panel','chin','lower','right','panelDim'],'Forward view':['seat','brief','seatDim','level']}
+const names={
+transit:['Transit','Transit · low eye','The grip crosses two amber words in 39. The raised row clears the grip. The column spreads the words vertically and leaves room for a larger heading.'],
+down:['Down','Down · low eye','The nose and right indications disappear behind the grip in 39. Check that all three names, symbols and green words remain distinct on 40.'],
+up:['Up','Up · low eye','The short blue words also disappear on the earlier face. The right column preserves the difference between the arrow and the letters.'],
+head:['Default eye','Down · original eye','All three layouts clear the grip here. Compare the size of the heading number and the spacing of the three state words.'],
+drop:['Slight drop','Down · smaller eye displacement','A smaller drop already clips part of the earlier nose and right words. The artwork uses the space above the grip for the revised cues.'],
+lowL:['Low left','Left and right in transit · nose down','The nose is still down as the other two readings change. Each word and its symbol refer to the same line.'],
+first:['Main up','Left and right up · nose in transit','Look for the different amber middle indication. This state is held only briefly in the synthetic sequence.'],
+second:['Return','First return change · eye right','On the return, the centre indication changes to transit before the other two. The original eye height is raised slightly here.'],
+high:['Higher eye','Nose down · different eye height','At this point the outboard indications still read transit. A higher eye makes the original display easier to see.'],
+split:['Dim','Nose down · low and dim','Separate the symbol from the mixed amber and green words. The room lighting is reduced. The card uses the same output level.'],
+lowR:['Low right','Up · rightward head shift','The obstruction moves across to the left of the older face. The new column still clears the grip.'],
+left:['Left','Up · eye left','From slightly left and high, compare the side spacing of the new readouts with the untouched lower keys.'],
+dim:['Dim','Transit · subdued light','Watch the space between the white heading and the amber entries under the keypad. The row of fittings just above this display remains dark.'],
+panel:['Main panel','Reading the whole panel','Use this view to judge the heading and readout grouping at normal panel distance. The revised column keeps the compass closer to the scale of the outer dials.'],
+chin:['Low glance','Looking across the lower panel','The grip and display coexist in a wider glance. Select a single view at native size to judge text spacing.'],
+lower:['Slight drop','Panel from the slightly lower eye','Inspect the first partial occlusion in the original face. The view shows the whole front panel around the changed display.'],
+right:['Low right','Panel from low and right','The grip shifts across the lower lettering. The side displays use the retained rounded corners from 38.'],
+panelDim:['Dim','Panel in subdued light','The card sits beneath the five upper keys. Some of the surrounding lettering still takes a closer look.'],
+seat:['Normal','Forward glance · 92°','The larger heading is easier to find. The state words are small at this scale. Native size shows the available image detail on this 1280 × 720 render.'],
+brief:['Mixed','Forward from a lower eye','The left and right are changing while the nose still reads down. Distinguish what is obscured by the grip from what is too small to read quickly.'],
+seatDim:['Dim','Forward glance in subdued light','Compare the height of both lower groups next to the pilot’s view of the world. The lighting is illustrative.'],
+level:['Level','Looking straight ahead','Level gaze excludes the lower display from the picture. A clear physical sightline cannot make absent pixels readable. Look down towards the panel to use the comparison.']}
+const order=Object.values(groups).flat(),$=k=>document.getElementById(k)
+const modes={three:'All three',pair:'39 + 40',wipe:'Wipe',39:'39 only',strip:'Row trial',40:'40 only'}
+const labels={39:'39 · Original',strip:'Raised row · Trial',40:'40 · Column',wipe:'39 · Original  /  40 · Column'}
+let key,mode,native
+function el(t,v){const n=document.createElement(t);if(v)n.textContent=v;return n}
+function btn(area,txt,on,cb){const b=el('button',txt);b.setAttribute('aria-pressed',on);b.onclick=cb;$(area).append(b)}
+function move(){if(mode!=='wipe')return
+ const n=$('slider').value
+ document.querySelector('.layer').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+ document.querySelector('.divider').style.left=n+'%'
+}
+function show(id,kind,real=false){
+ key=order.includes(id)?id:'transit'
+ const p=pictures[key],row=!!p.plates.strip
+ const active=Object.keys(groups).find(g=>groups[g].includes(key))
+ mode=Object.hasOwn(modes,kind)?kind:row?'three':'pair'
+ if(!row&&['three','strip'].includes(mode))mode='pair'
+ native=real&&['39','40','strip','wipe'].includes(mode)
+ for(const t of ['tabs','views','modes','plates','numbers'])$(t).replaceChildren()
+ for(const [group,set]of Object.entries(groups))btn('tabs',group,active===group,()=>show(set[0]))
+ for(const k of groups[active])btn('views',names[k][0],key===k,()=>show(k,mode,native))
+ for(const k of ['three','pair','wipe','39','strip','40'])if(row||!['three','strip'].includes(k))btn('modes',modes[k],k===mode,()=>show(key,k,native))
+ $('native').setAttribute('aria-pressed',native)
+ $('native').textContent=native?'Fit view':'Native size'
+ const list=mode==='three'?['39','strip','40']:mode==='pair'?['39','40']:[mode]
+ const box=$('plates')
+ box.dataset.n=String(list.length);box.style.setProperty('--n',list.length)
+ box.className=[native?'native':'',p.near?'near':'',list.length===1?'solo':''].join(' ')
+ for(const m of list){
+    const fg=el('figure'),cap=el('figcaption'),frame=el('div')
+    frame.className='surface';frame.style.aspectRatio=p.size.join(' / ')
+    if(native)frame.style.width=p.size[0]+'px'
+    cap.append(el('b',labels[m]),el('small',p.size.join(' × ')))
+    const image=(name,area)=>{const im=new Image();im.src=p.plates[name];im.alt=labels[name]+' · '+names[key][1];area.append(im)}
+    const link=el('a');link.href=p.plates[m==='wipe'?'40':m];link.target='_blank';link.rel='noopener'
+    image(m==='wipe'?'40':m,link);frame.append(link)
+    if(m==='wipe'){const layer=el('div'),bar=el('div');layer.className='layer';bar.className='divider';image('39',layer);frame.append(layer,bar)}
+    fg.append(cap,frame);box.append(fg)
+    if(native)fg.scrollLeft=(fg.scrollWidth-fg.clientWidth)/2
+ }
+ $('slider').hidden=mode!=='wipe';move()
+ $('title').textContent=names[key][1];$('caption').textContent=names[key][2]
+ $('count').textContent='View '+(order.indexOf(key)+1)+' / '+order.length+'   ·   Frame '+p.frame+'   ·   '+(p.light==='dim'?'Dim':'Day')
+ $('explain').textContent=(p.near?'Zoomed inspection from the selected eye. ':'Full 1280 × 720 image. ')+(mode==='strip'||mode==='three'?'The trial uses a temporary drawing on copy 39. ':'')+(native?'One rendered pixel per CSS pixel. Pan if needed.':'The page scales images to fit.')
+ const q=$('numbers')
+ q.append(el('b','Blocked'),...['Left','Nose','Right'].map(n=>el('b',n)))
+ for(const v of ['39','40']){
+   q.append(el('span',v==='39'?'Original':'Column'))
+   for(const [b,w]of p[v]){
+      const text=el('strong',b===0?'Clear':b===w?'Hidden':Math.min(99,Math.max(1,Math.round(b*100/w)))+'%')
+      text.title=b+' of '+w+' sampled text pixels covered'
+      if(b)text.className='some'
+      q.append(text)
+   }
+ }
+ q.append(el('small','State-word samples behind the grip at this eye. Framing and reading size are separate.'))
+ history.replaceState(null,'','#'+key+'/'+mode+(native?'/native':''))
+}
+function jump(d){show(order[(order.indexOf(key)+d+order.length)%order.length],mode,native)}
+$('slider').oninput=move
+$('native').onclick=()=>show(key,['pair','three'].includes(mode)?'40':mode,!native)
+$('back').onclick=()=>jump(-1);$('next').onclick=()=>jump(1)
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return
+ if(e.key==='ArrowRight')jump(1);if(e.key==='ArrowLeft')jump(-1)})
+function openHash(){const [k,m,h]=location.hash.slice(1).split('/');show(k,m,h==='native')}
+window.onhashchange=openHash;openHash()
+</script></html>
