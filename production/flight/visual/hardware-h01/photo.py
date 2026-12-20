@@ -82,6 +82,11 @@ def cockpit_lights(t,u,v,n,scale,rake=False):
 # focal length, roll, light scale, rake and image aspect.
 inside={
     'pilot':None,
+    'sunSeat':None,
+    'bank':(panel,(-150.,48.4,27),(.186,.449,1.),.132,69,0,1.34,True,2.643),
+    'mount':(panel,(-211.46,41.877,30.8),(.334,.269,1),.040,78,-5,.94,True,1.13),
+    'action':(key,(-37.59,-11.3,24.852),(-.804,-.126,.841),.094,63,4,1.187,True,1.563),
+    'optic':(key,(.24,3.44,21.785),(.461,.32,1),.154,83,-5,1.542,True,1.669),
     'detail':None,
     'keys':(key,(-48,-13.6,23.5),(.296,.245,1),.061,71,-3,1.,False,1.225),
     'face':(key,(-48,-13.5,23.6),(.013,.005,1),.056,95,0,1.,False,1.06),
@@ -99,22 +104,28 @@ inside={
     'bFace':(panel,(151.,-23.,29.),(-.098,.056,1),.195,81,0,1.823,False,1.081),
     'bLow':(panel,(0.,-86.,40.),(.254,.307,1),.181,58,2,1.93,False,1.318),
     'bBottom':(panel,(-143.,-82.,29.),(.157,-.238,1),.19,71,1,1.83,False,2.748),
+    'fixing':(key,(65.74,17.83,22.82),(.636,.397,1),.046,77,2,.966,True,1.351),
+    'grip':(key,(35.13,-71.,19.78),(-.53,-.308,1),.077,79,1,1.336,False,1.774),
     'glint':(panel,(-179,15,28),(.516,.071,1),.141,78,1,1.3,False,1.49),
     'glass':(panel,(-151,-25,29),(.35,.14,1),.208,72,-3,1.91,False,1.17),
 }
 def cabin(k):
-    if k in ('pilot','detail'):
+    if k in ('pilot','detail','sunSeat'):
         # Reuse the recorded pilot point. Keep the model in its saved frame 1.
         ref=Path.cwd()/'production/evidence/mac-visual-r45/captures.json'
         known=json.loads(ref.read_text())['images']['views/45-panel.webp']['render']
         assert known['source']==parent_sha
         basis=Matrix(known['transform'])
-        cam.matrix_basis=basis if k=='pilot' else aim(basis.translation,(3.361,.099,2.43))
-        d.lens=known['lens_mm'] if k=='pilot' else 59.
+        cam.matrix_basis=basis if k!='detail' else aim(basis.translation,(3.361,.099,2.43))
+        d.lens=known['lens_mm'] if k!='detail' else 59.
         t=V((3.341,0.,2.433))
         box(t,V((3.112,.177,2.717)),.239,.179,1.54,(1.,.915,.836),-11)
         box(t,V((3.05,-.202,2.554)),.206,.254,.728,(.718,.823,1.),18)
-        return 16/9 if k=='pilot' else 1.49
+        if k=='sunSeat':
+            # Additional warm directional light and a large sky bounce.
+            box(t,V((3.112,-.292,2.838)),.123,.124,7.85,(1.,.817,.605),-15)
+            box(t,V((2.924,.148,2.595)),.369,.249,2.732,(.574,.796,1.),-4)
+        return 16/9 if k!='detail' else 1.49
     func,q,eye,span,lens,roll,scale,rake,aspect=inside[k]
     t=func(*q)
     up=(func(0,1,0)-func(0,0,0)).normalized()
@@ -184,6 +195,7 @@ def lamp_record(o):
                 tint=list(o.data.color),size=[o.data.size,o.data.size_y] if o.data.type=='AREA' else None)
 assert len({task.split('.')[0] in inside for task in jobs})==1
 day_world=s.world
+day_env=bpy.data.collections['Review • Horizon and fill'].hide_render,s.objects['Studio • matte sweep'].hide_render
 dark_world=None
 nominal=[]
 def illuminate(style):
@@ -192,27 +204,33 @@ def illuminate(style):
         return
     import backlight
     backlight.set_look(style if style in backlight.looks else 'day')
-    night=style in ('dark','low','check')
-    bpy.data.collections['Review • Horizon and fill'].hide_render=night
-    s.objects['Studio • matte sweep'].hide_render=night
+    night=style in ('dark','low','check','black','keys','print')
+    bpy.data.collections['Review • Horizon and fill'].hide_render=night or day_env[0]
+    s.objects['Studio • matte sweep'].hide_render=night or day_env[1]
+    if prefix+'Test framing' in bpy.data.node_groups:
+        control=bpy.data.node_groups[prefix+'Test framing'].nodes['Framing']
+        control.outputs[0].default_value=0. if style=='wide' else 1.
     if night:
         if dark_world is None:
             dark_world=bpy.data.worlds.new('H01 night preview')
-            dark_world.color=(.0011,.0018,.0033)
+            dark_world.use_nodes=True
+            background=dark_world.node_tree.nodes['Background']
+            background.inputs[0].default_value=(.0028,.0054,.0119,1.)
+            background.inputs[1].default_value=.336
         s.world=dark_world
     elif current in inside:
         s.world=day_world
     for lamp,(power,c) in zip(lamps,nominal):
         if night:
-            lamp.data.energy=power*.131
-            lamp.data.color=(c[0]*.436,c[1]*.665,c[2])
+            lamp.data.energy=power*(.351 if current in ('pilot','detail') else .201)
+            lamp.data.color=(c[0]*.606,c[1]*.832,c[2])
         else:
             lamp.data.energy=power
             lamp.data.color=c
 
 current=None
 for task in jobs:
-    assert re.fullmatch('[A-Za-z0-9]+[.](original|clay|clean|used|off|lit|dark|low|check)',task)
+    assert re.fullmatch('[A-Za-z0-9]+[.](original|clay|clean|used|off|lit|dark|low|check|wide|black|keys|print)',task)
     k,style=task.split('.')
     assert original==(style=='original')
     if current!=k:

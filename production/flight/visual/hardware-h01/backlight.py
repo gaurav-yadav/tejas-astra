@@ -14,11 +14,14 @@ controls=prefix+'Cockpit illumination'
 channels=('Key legends','Lightplate','Keypad LCD','Other screens','Bezel marks','Lamp test')
 looks={
     'off':(0.,0.,0.,0.,0.,0.),
-    'day':(.326,.028,.71,.681,.029,0.),
+    'day':(.346,.025,.697,.654,.027,0.),
     'lit':(1.574,.103,1.167,.715,.082,0.),
-    'dark':(.61,.234,.713,.281,.125,0.),
-    'low':(.159,.061,.181,.078,.034,0.),
-    'check':(.61,.234,.713,.281,.125,.844),
+    'dark':(.633,.279,.698,.263,.205,0.),
+    'low':(.227,.114,.249,.106,.089,0.),
+    'check':(.633,.279,.698,.263,.205,.872),
+    'keys':(.633,0.,0.,0.,0.,0.),
+    'print':(0.,.279,0.,0.,.205,0.),
+    'black':(0.,0.,0.,0.,0.,0.),
 }
 def lighting():
     if controls not in bpy.data.node_groups:
@@ -71,7 +74,7 @@ def resin(letter):
     nick=f.mul(f.wear,dirt)
     tint=f.lerp(cloud,[v*.941 for v in body],[v*1.074 for v in body])
     tint=f.lerp(rub,tint,[v*.796 for v in body])
-    tint=f.lerp(f.mul(shoulder,.532),tint,(.412,.449,.435))
+    tint=f.lerp(f.mul(shoulder,.593),tint,(.412,.449,.435))
     tint=f.lerp(f.mul(guide,.31),tint,(.266,.31,.295))
     legend=f.lerp(f.mul(f.wear,touch),(.635,.749,.672),(.546,.633,.553))
     c=f.lerp(glyph,tint,legend,label='Light-transmitting insert')
@@ -80,12 +83,12 @@ def resin(letter):
     n=f.relief(f.add(f.mul(nick,-.9),f.mul(glyph,-.122)),.345,.000041,normal)
     # Feathering is confined to the key. Neither grease nor mounting sleeve
     # becomes a light source. Polished highlights come from the review lamps.
-    light=f.add(f.mul(glyph,.871),f.mul(guide,.185),f.mul(halo,.177),f.mul(tail,.084))
+    light=f.add(f.mul(glyph,.871),f.mul(guide,.185),f.mul(halo,.144),f.mul(tail,.078))
     energy=f.mul(light,f.ramp(cloud,.927,1.058),f.ramp(nick,1.,.62))
     glow(f,'Key legends',energy)
-    rough=f.add(f.ramp(grain,.413,.538),f.mul(rub,-.182),f.mul(.137,nick),
-                f.mul(glyph,-.055),f.mul(shoulder,-.069))
-    return f.finish(c,rough,0.,n,.396,**{'IOR':1.468,'Coat Weight':.128,'Coat Roughness':.287})
+    rough=f.add(f.ramp(grain,.361,.483),f.mul(rub,-.185),f.mul(.137,nick),
+                f.mul(glyph,-.055),f.mul(shoulder,-.082))
+    return f.finish(c,rough,0.,n,.424,**{'IOR':1.484,'Coat Weight':.183,'Coat Roughness':f.ramp(rub,.238,.144)})
 
 def all_keys():
     # Preserve the H01 nine-key mesh on the working branch. The new atlas
@@ -140,7 +143,7 @@ def recess():
     delta=xf.inverted().to_3x3() @ (key(0.,0.,22.482)-key(0.,0.,26.3))
     for v in housing.data.vertices[80:96]:
         v.co+=delta
-    cut('In_KeypadHousing',176,[(48,80)])
+    cut('In_KeypadHousing',176,[(48,80),(112,136),(152,176)])
     outer=plain('Black cover',(.008,.011,.013),.471,.115,.229,4890,.363)
     lip=plain('Lip  /  lacquered',(.019,.022,.024),.382,.148,.137,6430)
     liner=plain('Angled optical mask',(.009,.011,.013),.477,.064,.213,4440)
@@ -170,6 +173,20 @@ def recess():
     haze=f.mul(f.wear,f.ramp(trace,-.093,.207,clamp=True))
     f.finish((.0025,.0051,.0059),f.add(.147,haze),0.,None,.379,
              **{'Coat Weight':.085,'Coat Tint':(.875,.619,.814),'Coat Roughness':.237})
+
+def attachment():
+    from math import radians
+    from fasteners import turned_metal,large_slot
+    metal=turned_metal('Panel screws',(.278,.227,.15),(.152,.13,.098),.411,.809)
+    edges=turned_metal('Panel screw slot',(.39,.358,.271),(.504,.411,.264),.356,.879)
+    dark=plain('Fastener collar',(.014,.017,.018),.482,.272)
+    heads=Part('01  /  Nine keys','Control head fixings')
+    for sign in (-1,1):
+        basis=local(key,75.261*sign,18.287,radians(44 if sign>0 else -27))
+        def place(x,y,z):
+            return basis(.688*x,.688*y,19.177+.799*(z-35.57))
+        large_slot(heads,place,metal,edges,dark)
+    heads.finish()
 
 def surrounding_displays():
     """Keep every existing test film. Reduce the emphasis in the seat view."""
@@ -222,5 +239,6 @@ def build():
     all_keys()
     fascia()
     recess()
+    attachment()
     surrounding_displays()
     set_look('day')

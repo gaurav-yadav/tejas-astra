@@ -85,6 +85,10 @@ def keypad(n=352):
     x,y=np.meshgrid((np.arange(n)+.5)*16/n-8.,(np.arange(n)+.5)*16/n-8.)
     for r,c,word,shape,colour,rotation in placements():
         lens=cast(word,n)
+        # Optical weight at pilot distance and in the close lightbox. Trim
+        # part of a texel from each stroke before scattering the illumination.
+        lens=Image.blend(lens,lens.filter(ImageFilter.MinFilter(3)),
+                         .456 if word in angles else .714)
         optical=Image.merge('RGB',(
             lens.filter(ImageFilter.GaussianBlur(n*.0123)),
             lens.filter(ImageFilter.GaussianBlur(n*.033)),
@@ -161,10 +165,11 @@ def knobs(n=2048):
     def pos(x,y):
         return round((x+80)*unit),round((-y+6)*unit)
     for i,(x,name) in enumerate(zip(plate_x,plate_names)):
-        dx=(-7.1,-7.31,-8.37,-9.41,8.41,7.657)[i]
+        dx=(-7.961,-7.87,-9.33,-9.71,9.257,8.798)[i]
         for j,char in enumerate(name):
             if char=='/':continue
-            tile=font_shape(char,1.89*unit,2.13*unit,False)
+            width={'I':.319,'L':1.559,'F':1.661,'T':1.79}.get(char,1.89)
+            tile=font_shape(char,width*unit,2.13*unit,False)
             u,v=pos(x+dx,-73.48+(len(name)*.5-.5-j)*3.049)
             a.paste((236,0,0),(u-tile.width//2,v-tile.height//2,
                                u-tile.width//2+tile.width,v-tile.height//2+tile.height),tile)
@@ -172,6 +177,8 @@ def knobs(n=2048):
     for i in range(2,5):
         for k in range(8):
             phi=(k*39-64)*pi/180
+            if (i in (2,3) and cos(phi)<-.857) or (i==4 and cos(phi)>.857):
+                continue
             d.line([pos(plate_x[i]+r*cos(phi),-73.9+r*sin(phi)) for r in (7.54,8.16)],
                    fill=(141,0,0),width=3)
     return a
