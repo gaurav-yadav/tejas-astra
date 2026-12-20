@@ -1,0 +1,142 @@
+"""Assemble the local H01 contact views from saved Blender renders.
+PNG files and their sidecars stay in .research. Only loss-minimized WebP
+copies of original renders are made for the viewer. No reference art is read.
+"""
+from pathlib import Path
+import argparse,hashlib,json,os
+from PIL import Image
+root=Path.cwd()
+work=root/'.research/hardware-h01'
+public=root/'production/evidence/hardware-h01'
+model_name='Tejas-Mk1-hardware-h01.blend'
+master=root/'Tejas-Mk1.blend'
+plan={
+    "panel": "original clay clean used off lit dark low check black keys print",
+    "keys": "original clay clean used off dark",
+    "profile": "original clay clean used",
+    "legend": "original used dark",
+    "edge": "original clay clean used dark",
+    "stem": "original clay clean used dark check",
+    "dial": "original used check",
+    "fixing": "original used",
+    "grip": "original used check",
+    "action": "original used dark",
+    "pilot": "original clay clean used off wide dark low",
+    "sunSeat": "original used",
+    "detail": "original used dark",
+    "glass": "original clay clean used off dark wide",
+    "bezel": "original clay clean used dark",
+    "mount": "original clay clean used dark",
+    "bRight": "original clay clean used dark",
+    "rake": "original used",
+    "bank": "original used",
+    "bFace": "original used dark",
+    "bLow": "original used",
+    "bBottom": "original used",
+    "glint": "original used",
+    "plate": "original clay clean used",
+    "rivet": "original clean used",
+    "line": "original used",
+    "sill": "original used",
+    "nose": "original used",
+    "metal": "original clay clean used",
+    "lip": "original clean used",
+    "aft": "original used",
+    "tail": "original used"
+}
+early=('keys','profile','face')
+night={'low','dark','black','check','keys','print'}
+test={'A':'d4','B':'d5'}
+def read(p):
+    return json.loads(p.read_text())
+
+def sha(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+def write(p,text):
+    if p.exists() and p.read_text()==text:
+        return
+    stage=p.with_suffix(p.suffix+'.tmp')
+    stage.write_text(text)
+    stage.replace(p)
+
+def entries():
+    for view,looks in plan.items():
+        for variant in looks.split():
+            yield view,variant,'r45' if variant=='original' else 'selected',variant
+    for view in early:
+        for look in ('clean','clay'):
+            for profile in test:
+                yield 'study'+view,profile+look,profile,look
+
+def digest(j):
+    return hashlib.sha256(json.dumps(j,sort_keys=True).encode()).hexdigest()
+
+def generate(folder,partial=False):
+    s=work/'proof'
+    target=folder/'frames'
+    target.mkdir(parents=True,exist_ok=True)
+    record=read(work/'audit/compare-review.json')
+    sources={'r45':sha(master),'selected':sha(public/model_name)}
+    assert sources['r45']==record['r45'] and sources['selected']==record['branch']
+    for tag,path in test.items():
+        sources[tag]=sha(work/path/model_name)
+    by_view={}
+    frames={}
+    recipes={}
+    poses={}
+    missing=[]
+    for name,mode,origin,look in entries():
+        view=name.removeprefix('study')
+        src=s/origin/(view+'.'+look+'.png')
+        sidecar=src.with_suffix('.json')
+        if not sidecar.is_file():
+            missing.append(name+'.'+mode)
+            continue
+        shot=read(sidecar)
+        assert shot['view']==view and shot['style']==look
+        assert shot['source']==sources[origin] and shot['sha256']==sha(src),src
+        r=shot['recipe']
+        assert r['samples']==25 and r['size'][0]==1552 and r['frame']==1 and r['engine']=='CYCLES'
+        key=view+('/night' if mode in night else '/day')
+        assert recipes.setdefault(key,r)==r,(key,{k for k in r if r[k]!=recipes[key][k]})
+        posed={k:v for k,v in r.items() if k not in ('world','lamps')}
+        assert poses.setdefault(view,posed)==posed,view
+        dst=target/(name+'.'+mode+'.webp')
+        # File names remain human readable and evidence can be unpacked offline.
+        if not dst.is_file() or dst.stat().st_mtime_ns<src.stat().st_mtime_ns:
+            temp=dst.with_suffix('.partial')
+            with Image.open(src) as ref:
+                assert ref.mode=='RGB' and list(ref.size)==r['size']
+                ref.save(temp,format='WEBP',quality=96,method=5)
+            temp.replace(dst)
+        with Image.open(dst) as out:
+            assert list(out.size)==r['size'] and out.format=='WEBP'
+            out.load()
+        rel=dst.relative_to(folder).as_posix()
+        frames[rel]=dict(origin=origin,view=name,mode=mode,rig=key,png=shot['sha256'],webp=sha(dst))
+        card=by_view.setdefault(name,dict(shape=r['size'],looks=[]))
+        assert card['shape']==r['size'] and mode not in card['looks']
+        card['looks'].append(mode)
+    if not partial:
+        assert not missing,missing
+        assert len(frames)==len(set(x for x in entries()))
+        assert len(by_view)==len(plan)+len(early)
+        assert {p.name for p in target.glob('*.webp')}=={Path(k).name for k in frames}
+    # These files contain no paths to the owner’s computer.
+    data=dict(title='Tejas Mk1 · Hardware H01',model=model_name,
+              sources=sources,views=by_view,partial=bool(missing))
+    write(folder/'plates.js','window.H01 = '+json.dumps(data,ensure_ascii=False,indent=1)+'\n')
+    if not missing:
+        complete={**data,'blender':'5.1.1','shader_controls':'See the README for controls and assumptions',
+                  'capture_recipes':recipes,'frames':frames,'audit':record,
+                  'photo_script':sha(Path(__file__).with_name('photo.py'))}
+        write(folder/'study.json',json.dumps(complete,ensure_ascii=False,indent=1)+'\n')
+    print(len(by_view),'viewpoints,',len(frames),'frames,',len(recipes),'lighting setups,',len(missing),'pending')
+    return frames
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('--draft',action='store_true',help='Allow partial results while rendering.')
+    args=p.parse_args()
+    generate(public,args.draft)
