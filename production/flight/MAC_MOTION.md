@@ -12,6 +12,7 @@ Select a film by the version that supplied its frames. Newer copies can differ. 
 
 | Film | Sequence | Scope |
 | --- | --- | --- |
+| [43 · Turning in the cockpit](../evidence/mac-visual-r43/turn.html#1/all/forward) | 121 matched camera samples on 42 and 43, aircraft held at 373 | [Glass in motion](../evidence/mac-visual-r43/review.md#moving-eye-with-the-canopy-closed) with nine lossless pauses. The small gold marks are most visible on the right. |
 | [36 · Main covers](../evidence/mac-flight-36/edges.html#covers/306) · [Wing](../evidence/mac-flight-36/edges.html#wingPick/410) · [Fin](../evidence/mac-flight-36/edges.html#tailPick/421) | Nine closure poses, three deflections including neutral, two enlarged details | [Surface findings](../evidence/mac-flight-36/edges.md) for the original tip and fin. Step through the stills. |
 | [36 · Wheel paint](../evidence/mac-flight-36/close.html#roll/204/marks) · [Door edge](../evidence/mac-flight-36/close.html#door/319/marks) | Two wheel views at 145–240, eight door poses at 304–337 | Follow the existing dots and identify the visible front leg and band. [Findings](../evidence/mac-flight-36/close.md) |
 | [30 · Parked to rollout](../evidence/mac-cycle-30/review.html#1/cycle/forward) | 1–673 · 10 shots | One clean cycle including the revised nose gear and left instruments. Later seat and hood excluded. [Review](../evidence/mac-cycle-30/review.md) |

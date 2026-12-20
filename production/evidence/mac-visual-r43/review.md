@@ -26,3 +26,13 @@ An independent reviewer inspected all 30 pairs in two groups of 15. The reviewer
 [Study](study.json) · [Reopen](reopen.json) · [Original motion](motion-check.json) · [Displays](display-check.json) · [Gear and cards](link-check.json) · [Canopy](canopy-check.json) · [Gear](surface-check.json) · [Wings and fin](wing-check.json) · [Combinations](mixed-check.json) · [Clean](scrub-clean.json) · [Tanks](scrub-pair.json)
 
 The stored visual animation is unchanged. The scrub and surface checks screen for regressions in the saved copy. They cannot prove continuous clearance or a likeness to the real aeroplane. The Cycles near-eye treatment is a reference for a future game material. Its nodes do not establish simulator behaviour. Check the result in the intended renderer at normal, offset and wide views before matching the effect there. No export, runtime, systems or phase change follows.
+
+## Moving eye with the canopy closed
+
+[Full turn](turn.html#1/all/forward) · [Port](turn.html#26/look43/forward) · [Forward](turn.html#61/all/forward) · [Starboard](turn.html#95/look43/forward) · [Reverse](turn.html#121/all/reverse)
+
+Retain 43 for this test. The pale diagonal and small warm patches travel with the view. The ambient light and roadway stay readable through the side glass. The right-side patches remain slightly distracting. Independent QA reviewed all seven sheets and enlarged 37 matched source pairs. Samples 39–42 showed no clear jump. The centre crossing at 55–68 left the forward view clear, while 78–82 and 93–96 made the gold flecks most apparent on the right. Mild mottling persists near 115–121.
+
+The two columns compare the saved 42 and 43, both held at aircraft frame 373. The 121 **camera samples** sweep from 68° left to 68° right with a small sideways and vertical offset. Neither aircraft is opening the canopy. This is one synthetic hard-light shot. The result leaves the raised canopy, other lighting, real-time perception, VR and game shaders open. The later shroud change in 45 is absent.
+
+The [source check](film-frames.json) pairs 242 original 864 × 486 PNGs at 16 samples per pixel using the [same camera trajectory](../../flight/visual/r43/review/turn.py). Both directions of the 24 fps [film](film.json) passed [decode, timing and half-size colour checks](decode.json). The [nine lossless pauses](stills.json) preserve the source RGB values. The [local browser check](turn-check.json) covered stepping, seeking, enlarged columns, both directions and two viewport widths. A clean decode cannot establish the quality of the motion.

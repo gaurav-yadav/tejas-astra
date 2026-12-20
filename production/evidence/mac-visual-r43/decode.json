@@ -1,0 +1,69 @@
+{
+ "sources": {
+  "42": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+  "43": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d"
+ },
+ "encode": "b492a6d94099405ac6d336fbac6e914f5309317576f1c727eaa33158010c3be8",
+ "decoder": "936c593656bec656a4781687a36ea634937462459cdf0473f7c2d59c42b30471",
+ "results": {
+  "forward": {
+   "sha256": "c9c89f464b0866ca5cb10b233761ae9a254a3b7c33859ec847446336f433a459",
+   "frame_count": 121,
+   "max_timestamp_error_seconds": 3.33333333379926e-07,
+   "raster_per_tile": [
+    432,
+    243
+   ],
+   "views": {
+    "look42": {
+     "count": 121,
+     "mean_absolute_rgb": 2.3474,
+     "worst_mean": 2.4559,
+     "worst_mean_frame": 36,
+     "largest_single_channel_error": 52,
+     "most_channels_over_20_fraction": 0.0007049,
+     "most_over_20_frame": 62
+    },
+    "look43": {
+     "count": 121,
+     "mean_absolute_rgb": 2.3468,
+     "worst_mean": 2.4414,
+     "worst_mean_frame": 48,
+     "largest_single_channel_error": 53,
+     "most_channels_over_20_fraction": 0.0007081,
+     "most_over_20_frame": 62
+    }
+   }
+  },
+  "reverse": {
+   "sha256": "4e72dc3debc83bcbea388838b27c4fdf634c1c7f16de191aa153a26de219583f",
+   "frame_count": 121,
+   "max_timestamp_error_seconds": 3.33333333379926e-07,
+   "raster_per_tile": [
+    432,
+    243
+   ],
+   "views": {
+    "look42": {
+     "count": 121,
+     "mean_absolute_rgb": 2.3484,
+     "worst_mean": 2.4733,
+     "worst_mean_frame": 38,
+     "largest_single_channel_error": 54,
+     "most_channels_over_20_fraction": 0.0006732,
+     "most_over_20_frame": 55
+    },
+    "look43": {
+     "count": 121,
+     "mean_absolute_rgb": 2.3484,
+     "worst_mean": 2.4518,
+     "worst_mean_frame": 38,
+     "largest_single_channel_error": 53,
+     "most_channels_over_20_fraction": 0.0006668,
+     "most_over_20_frame": 55
+    }
+   }
+  }
+ },
+ "limit": "Half-size RGB check for ordered transfer and tile pairing. Inspect the moving surfaces separately."
+}
