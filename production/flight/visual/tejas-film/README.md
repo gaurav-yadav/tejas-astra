@@ -46,3 +46,22 @@ The four maps come from Poly Haven under [CC0](https://polyhaven.com/en/license)
 ```sh
 "$P" -B "$K/finish.py" all
 ```
+
+## Sound
+
+[The score](score.py) runs for 28 bars in 4/4 at 96 bpm. A piano and harp phrase gives way to bowed strings, short bow strokes and horn. The music falls back as the jet passes the listener. The first phrase returns in D major over the title. The original arrangement uses individual CC0 instrument notes from [Versilian Studios Chamber Orchestra 2 Community Edition](https://versilian-studios.com/vsco-community/), pinned to [the source library revision](https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e).
+
+[The effects track](foley.py) combines original synthetic clicks, lamp cues, air, wheel and mechanical sounds with excerpts of three CC0 sounds from Freesound. The jet sound is a composite. None of the recordings is identified as this aircraft.
+
+| Source | Use |
+| --- | --- |
+| [Air show flyby, xyzr_kx](https://freesound.org/people/xyzr_kx/sounds/40625/) | Pan across the frame in the closest pass |
+| [Two Royal Dutch Air Force F-16s, Rudmer_Rotteveel](https://freesound.org/people/Rudmer_Rotteveel/sounds/343746/) | Run-up, distant roar and approach under the score |
+| [Jet engine startup, SamsterBirdies](https://freesound.org/people/SamsterBirdies/sounds/491407/) | Synthesised whine in the cockpit and on the apron |
+
+[The audio manifest](audio.json) identifies the 46 individual orchestral recordings and three effect files used for this mix. It includes the exact Freesound preview encodings. The public inputs are stored locally outside version control. The mix targets −16.2 LUFS integrated with headroom for AAC. The two individual stems and the master are 48 kHz stereo float WAV files under `.research/tejas-film/`.
+
+```sh
+"$P" -B "$K/inputs.py" audio --fetch
+"$P" -B "$K/mix.py"
+```
