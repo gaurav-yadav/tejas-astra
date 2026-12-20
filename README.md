@@ -10,10 +10,12 @@
 
 **36 · From the seat** · [Read the displays](production/evidence/mac-eye-36/review.html#forward/day/1280/centre/marks) · [Panel scan](production/evidence/mac-eye-36/review.html#panel/day/1920/menu) · [Evidence and limits](production/evidence/mac-eye-36/review.md) · [Four-view opening stills](production/evidence/mac-flight-36/opening.md)
 
-**[Mac visual 42](production/evidence/mac-visual-r42/Tejas-Mk1-visual-r42.blend)** · [Photo and models](production/evidence/mac-visual-r42/review.html#frontBridge/three/marks) · [Seated view](production/evidence/mac-visual-r42/review.html#returnFace/pair) · [Review](production/evidence/mac-visual-r42/review.md). The centre fitting now separates the projecting keypad from the display below it.
+**[Mac visual 43](production/evidence/mac-visual-r43/Tejas-Mk1-visual-r43.blend)** · [Compare the glass](production/evidence/mac-visual-r43/review.html#glanceR/pair) · [Four treatments](production/evidence/mac-visual-r43/options.html) · [Review](production/evidence/mac-visual-r43/review.md). The interior reflection is a little sharper. The exterior and control timing carry through.
 
 <details>
-<summary>Earlier visual studies · 10 through 41</summary>
+<summary>Earlier visual studies · 10 through 42</summary>
+
+**[Mac visual 42](production/evidence/mac-visual-r42/Tejas-Mk1-visual-r42.blend)** · [Photo and models](production/evidence/mac-visual-r42/review.html#frontBridge/three/marks) · [Seated view](production/evidence/mac-visual-r42/review.html#returnFace/pair) · [Review](production/evidence/mac-visual-r42/review.md). The centre fitting now separates the projecting keypad from the display below it.
 
 **[Mac visual 41](production/evidence/mac-visual-r41/Tejas-Mk1-visual-r41.blend)** · [Right tip](production/evidence/mac-visual-r41/review.html#Rlow/pair) · [Left tip](production/evidence/mac-visual-r41/review.html#Lhigh/pair) · [Review](production/evidence/mac-visual-r41/review.md) · [Centre display](production/evidence/mac-visual-r40/review.html#transit/three). Recessed both shading curves without moving the plates.
 

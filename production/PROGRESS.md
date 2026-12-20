@@ -6,10 +6,12 @@
 
 **20 December 2026 · [From the seat on 36](evidence/mac-eye-36/review.html#forward/day/1280/centre/marks).** Five glances at two resolutions and two light levels distinguish [frame clipping, grip overlap and small type](evidence/mac-eye-36/review.md). [Opening stills](evidence/mac-flight-36/opening.md) show the same canopy lift in four views. These are inspections of the 36 copy. The eye position, actual gestures and DCS visibility remain open.
 
-**20 December 2026 · [Mac visual 42](evidence/mac-visual-r42/Tejas-Mk1-visual-r42.blend).** [Compare the centre fitting](evidence/mac-visual-r42/review.html#frontBridge/three/marks) · [Review](evidence/mac-visual-r42/review.md). A shallow pale fitting and satin grey edge follow the broad grouping visible in earlier service views. Fastener count, depth and later fit remain estimates.
+**20 December 2026 · [Mac visual 43](evidence/mac-visual-r43/Tejas-Mk1-visual-r43.blend).** [Compare the glass](evidence/mac-visual-r43/review.html#glanceR/pair) · [Reference frames](evidence/mac-visual-r43/options.html#photos) · [Review](evidence/mac-visual-r43/review.md). A sharper reflection from the cabin, with the original strength and tint. Independent review covered 30 pairs.
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 41</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 42</summary>
+
+**20 December 2026 · [Mac visual 42](evidence/mac-visual-r42/Tejas-Mk1-visual-r42.blend).** [Compare the centre fitting](evidence/mac-visual-r42/review.html#frontBridge/three/marks) · [Review](evidence/mac-visual-r42/review.md). A shallow pale fitting and satin grey edge follow the broad grouping visible in earlier service views. Fastener count, depth and later fit remain estimates.
 
 **20 December 2026 · [Mac visual 41](evidence/mac-visual-r41/Tejas-Mk1-visual-r41.blend).** [Intake repair](evidence/mac-visual-r41/review.html#Rlow/pair) · [Review](evidence/mac-visual-r41/review.md). The lower dark streak cleared in all four close pairs. The sharper lower toe remains provisional.
 

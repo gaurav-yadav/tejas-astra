@@ -1,0 +1,88 @@
+{
+ "script": "274ccbb388c3214cd80e36f8514e205f9abd5e5605a03cc04019399f040a068f",
+ "before": {
+  "fixed": {
+   "material": "M_TJ_Study_Optical",
+   "object": "SM_TJ_Screen",
+   "users": 1,
+   "nodes": 12,
+   "links": 11,
+   "network": "5b00e9ec766c44f79c5967228b3ca7b0f0772fb9e52bac169ac4a3a0a071b766"
+  },
+  "hood": {
+   "material": "M_TJ_V19_MovingGlass",
+   "object": "SM_TJ_Canopy",
+   "users": 1,
+   "nodes": 22,
+   "links": 24,
+   "network": "e7b9e011d0eca8353f587b2fbbc7771d9f2f3fb7e0aaacf7326fdd0fe97011ff"
+  },
+  "sha256": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+  "eye": [
+   2.9130001068115234,
+   0.0,
+   2.680999994277954
+  ],
+  "clips": [
+   0.012000000104308128,
+   3000.0
+  ]
+ },
+ "after": {
+  "fixed": {
+   "material": "M_TJ_Study_Optical",
+   "object": "SM_TJ_Screen",
+   "users": 1,
+   "nodes": 12,
+   "links": 11,
+   "network": "5b00e9ec766c44f79c5967228b3ca7b0f0772fb9e52bac169ac4a3a0a071b766"
+  },
+  "hood": {
+   "material": "M_TJ_V43_MovingGlass",
+   "object": "SM_TJ_Canopy",
+   "users": 1,
+   "nodes": 23,
+   "links": 26,
+   "network": "46dbc3d197b71f17894d8f77a5e42e4f79d638a748b74e0244d2c8d4e8b81b08"
+  },
+  "sha256": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+  "eye": [
+   2.9130001068115234,
+   0.0,
+   2.680999994277954
+  ],
+  "clips": [
+   0.012000000104308128,
+   3000.0
+  ]
+ },
+ "fixed_glass_graph_matches": true,
+ "paths": "Cycles surface → crown mix → transparent / reflection mix → Sky reflection roughness",
+ "added": {
+  "label": "Cabin reflection roughness",
+  "kind": "ShaderNodeMix",
+  "links": [
+   [
+    "Cabin reflection roughness",
+    "Result_Float",
+    "Principled BSDF",
+    "Roughness",
+    true,
+    false
+   ],
+   [
+    "Math",
+    "Value",
+    "Cabin reflection roughness",
+    "Factor_Float",
+    true,
+    false
+   ]
+  ],
+  "outer": 0.163,
+  "inward_near_eye": 0.046,
+  "factor": "Same backfacing × distance mask as the existing reflection weight"
+ },
+ "existing_nodes_defaults_and_links_match": true,
+ "limits": "Compares node types, selected options, socket defaults and edges in the two active materials. No runtime shader or optical measurement."
+}

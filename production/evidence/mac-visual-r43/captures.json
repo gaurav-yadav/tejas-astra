@@ -1,0 +1,2374 @@
+{
+ "packer": "e89112b1f7ac3b0eede7dc4064ee42eb386dc4ce6e018172b029f05f3c642492",
+ "sources": {
+  "42": {
+   "sha256": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "parent": "461d0c62de2b5cf0a140bc44ad65971a3e749147c7a3b62c30855b8d1a86ffe3",
+   "scripts": {
+    "production/flight/motion/follow.py": "484abca21d7822f794b08b6df4f6a17aab15ce666756b9a248153fbddc09c604",
+    "production/flight/visual/r42/pass_art.py": "af9d427ab95f09afc398658cb88166edce48c40476fc8d2ee6a47606967b3730"
+   }
+  },
+  "43": {
+   "sha256": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "parent": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "scripts": {
+    "production/flight/motion/follow.py": "484abca21d7822f794b08b6df4f6a17aab15ce666756b9a248153fbddc09c604",
+    "production/flight/visual/r43/pass_art.py": "c987a446b16ed9d941df864c4985f6957abff418aaa5ae62bb45061665152204"
+   }
+  }
+ },
+ "images": {
+  "views/saved-star.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "6a64c53241640d8ceae34ee21727ac36f62a8007b47b1904a9a8344ff02c7aa9",
+   "method": "saved",
+   "sha256": "c18da19e238ef51c23f85e7b9b38dfee578481567a55fe0baadecbec87d813d8"
+  },
+  "views/weight-star.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "86c61ab036a86bdaa5256a1a1da910b98b12c3e605e1caad0d91fa3096545ba2",
+   "method": "weight",
+   "sha256": "5111e6dc4667de2692789cf6f8a1a987a4f0b10376dd1842020722fa3fb64449"
+  },
+  "views/both-star.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "24006fe0cd533b310a10875d371cce1a2f1d07918cc9c98abf34dc210c613ec2",
+   "method": "both",
+   "sha256": "9a9f1a104d36a00110dee9b82b334fa94d278515024bcad334b5f9be5395f639"
+  },
+  "views/gloss-star.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "c4842157b47adc9d1baf4399849a9cb505e4b44dac5b196fb9854abdb1703e6e",
+   "method": "gloss",
+   "sha256": "5130c15a69052f88d962be07a22edaed652c88899772b0a04885da778e0fb121"
+  },
+  "views/saved-portScene.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "56da60db8269d72124ffc05150a9b17678c63056d2ea515b1100353e5e24847a",
+   "method": "saved",
+   "sha256": "d45b79e1785d303b562aa4f4b814f6d4b83a22b75b5a432d99e8b37f19f81cbe"
+  },
+  "views/weight-portScene.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "1061e68cdfe46991919928479ca9308daeb8f5158734e3bfab8e0adb17f18bd6",
+   "method": "weight",
+   "sha256": "97e63a32ec1bb3c0447276289fee5708463ccfa813898ca7ba4574fad7cfb5c1"
+  },
+  "views/both-portScene.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "b8ebbfae9fb5a9e422f966bb0ebe6a0a1f6060e87d1a156d7b238cdcdfda8be1",
+   "method": "both",
+   "sha256": "48a099373e248e7425232489084d773d8585a7e4c17f7da270fccf25dbfa9882"
+  },
+  "views/gloss-portScene.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "8aa5a1ee435ffd50ccf6ab071f920769588a709826135a84e6a531b5009da617",
+   "method": "gloss",
+   "sha256": "c7f9f8ebf0fa62ddd8cd5916dccbd2a9bbd365f4ad6357e74a4e0c88b27330c9"
+  },
+  "views/saved-glanceR.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "50af46fe9013088f89ceeb5a7aae3661a02815bd75a1cc04c7d954db7fbd845e",
+   "method": "saved",
+   "sha256": "ce1af40e35519e415b4f956df55c40b31578bc4d3087aa756c7f84105469f5ba"
+  },
+  "views/weight-glanceR.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "8a46c86f2fbf12befce5b830581dd5d6e48f281cc8564302f6c6ce684eac8394",
+   "method": "weight",
+   "sha256": "db91f9e9fe9280c4cb837f7206ff808bb6ea2924448f6e4428a3aa86aa0b3fa0"
+  },
+  "views/both-glanceR.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "c00a9f4cab9cc26c37440ea477e00e1ef51b572a450480abd7000be8c3f7af10",
+   "method": "both",
+   "sha256": "68c288a6a066affaaf4fe617a44fdab85d44e12b94c044fe7044cc504125597a"
+  },
+  "views/gloss-glanceR.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "29072a6f81c9a4d3227346bde10a60bf8268c1c49a8d2e9f33d37854abb7bdb0",
+   "method": "gloss",
+   "sha256": "ea7b3c5f498cf8e9bb81b0dc2fc8d709dad59ebf8bd7a966844b2fc4281c2c77"
+  },
+  "views/saved-aftL.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "cf6539837086c5d56fdc1d114419da1fcf3a5668814a88c217fd2d342900bd74",
+   "method": "saved",
+   "sha256": "aea0a6942f192725c2eacdf9c5228c0ec1aa6db1d0d16a562cc1331bc1804ae8"
+  },
+  "views/weight-aftL.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "db4164175eb645bc27ad2378090d7fd774378f7bbf3d96a551773a23d69cee04",
+   "method": "weight",
+   "sha256": "eb3c2e024061cb68eb18d23cd2cf9d15c08bbe4a4f9a9a3adba53b87c8deec04"
+  },
+  "views/both-aftL.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "55dd244112a6318cf437a492cf7e966039398b786daa6721975c726b24319ee8",
+   "method": "both",
+   "sha256": "8714f2e798c01d468f3e21851c083d2abd599c516cbff0e33f4a87d2ae409cf0"
+  },
+  "views/gloss-aftL.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "7bac6b56c14728aab46740f686d957aa8ae4b8ff8c566040b1d89a313bd0efc7",
+   "method": "gloss",
+   "sha256": "1cf1a48b0a77e8fff6c1e59ae3d44cab75e8144d460fe6f8ae287d2567e8ad27"
+  },
+  "views/42-star.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "f43601a5a4d43d1cec15595213493e88830882fc0a935526271a9bdeeef3cb49",
+   "method": "saved",
+   "sha256": "111bdcde90039ed2e2cadd69509a5525cad28033dba3332672b6d3ba5a35b2c1"
+  },
+  "views/43-star.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "495e709de736792eba90980447a2e83f627250ce717e2fa80a71cf0a8f9ded3d",
+   "method": "saved",
+   "sha256": "a6116f8bd9cb797a25d18a630f982eafc246c80a825172298817e0e4325176d8"
+  },
+  "views/42-port.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "b15b6cf7808ad3b2d105ab04976c6436081f25afd2d49d8f1d4e3e341bc7858e",
+   "method": "saved",
+   "sha256": "120083533736d988d21fd284dc095dccfd112ab2372327cb20f9828043bd3b07"
+  },
+  "views/43-port.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "e9a17401a1d5d42aaf55575e5d3bdb2cdc0c7cc2ff3b081241eb6c0c421ef531",
+   "method": "saved",
+   "sha256": "d1bbdb712cee267565910d68a7e55b038c7e8b1db69ff7c28a86d4e1f39f2c57"
+  },
+  "views/42-starScene.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "6d01b220771616a125acf47a6c268b440010ff63ef306c9c6adab9da378bcaf9",
+   "method": "saved",
+   "sha256": "abe6faeda69ded2c9b3b5a5514e80960e9048d5663e9867862c2b4199565627a"
+  },
+  "views/43-starScene.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "cb80b597d8109a5e876f96fda6357ecd0007bcc00888aba90fd6b070f4f80f9f",
+   "method": "saved",
+   "sha256": "73e3e698dda4d6fad5a6b0f3bfccee710cc391397eb3809f7e51f7a57f859e03"
+  },
+  "views/42-portScene.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "958deaef28788ff94fb832825baa3bd876cf1b1bb62c77e564954ed64a64b936",
+   "method": "saved",
+   "sha256": "79c388b98ac39ed36e7e2ef56a1bcbc031b5b91436159e3dad3bfd6fa7924297"
+  },
+  "views/43-portScene.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "7b16e4a61928bd0f94bc900a2e5de6e4261e87db0f9089c4a74a5256badca188",
+   "method": "saved",
+   "sha256": "91379cb552887db5a913bf559b9a2aefc6615bfdbba67e5adbe1fa68cf50ef1e"
+  },
+  "views/42-glanceR.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "6ed2ddae3c7d1239d93f984b9d7e90058d278fa8b139d6c2c43c2c8ff46127c6",
+   "method": "saved",
+   "sha256": "7ccc19342eed1819c2129f44459019405d73a1e8eced5ece2d86b2d451961784"
+  },
+  "views/43-glanceR.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "3d87adce6ceb95e90767fdcb64ee67d4c1cf8185e5cba2f0e3d5445e20149e4e",
+   "method": "saved",
+   "sha256": "506446f9151eab1fbc10f429d03ae5fe44004c93ac09b35050bce91c588572ac"
+  },
+  "views/42-glanceL.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "2129d2a50ab4dd2a606bff5002f076643c4dee8d1ebcd1f61f8fff80677c756c",
+   "method": "saved",
+   "sha256": "091129dad9067f1cb5fb91783d7d5959606c68c88f02972b71b1e4816b973725"
+  },
+  "views/43-glanceL.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "b3ff3acb73501fc23ee122ab182b6e83e3bb949804986494a83ac9ddb89b415e",
+   "method": "saved",
+   "sha256": "4fe87ae6c16be29461f9f5c655c73817cef59822218e80df5d5ac152687f6a25"
+  },
+  "views/42-otherR.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "c3e8941381e4dc2e88015d841a49cab1be0946b863dd2f31b7177e350368bdc0",
+   "method": "saved",
+   "sha256": "0d585b2fab01500ba76fc08fd074bc096e29da32b99ee92a0ec1948ad0fbf8ec"
+  },
+  "views/43-otherR.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "23ea082adc3d65bc3c5cfbb8b073925acc9496880356ea649b607da21c2f844d",
+   "method": "saved",
+   "sha256": "f9bd70b2ca027c329fff17fbb5b3bb88ff8a9e54ae7cf52e6cf7451a1921e37c"
+  },
+  "views/42-otherL.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "5737977f9817aa2a88d2a2d82aec4424421c14dc268503f202abad06d00a9491",
+   "method": "saved",
+   "sha256": "3322c2615104b0d5803ce881fb7dcf9b8737c8e24d07c14e268a87391d36768c"
+  },
+  "views/43-otherL.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "81ac2dfd976a7d758990fc3de3707563dd37c39fd966adee6547b6393aa2963b",
+   "method": "saved",
+   "sha256": "8b6eaa5e29ae276fc7ae4815ece86044bf90fd6e65c1785f12ea872d5f6d6bd0"
+  },
+  "views/42-aftL.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "95198086d0e91e15551434c38df47dc883c4f9cf3f1a44d0301217889336b54a",
+   "method": "saved",
+   "sha256": "a72c8b15776f6681ffd472dd5a378612f07e9728b24fefa199dc500dceddd3e4"
+  },
+  "views/43-aftL.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "941e35e98ec4e1d714a6314e1a86d1545b73529cf3a4658566b85380b7b1b836",
+   "method": "saved",
+   "sha256": "12e6878d85ef535bfbf428a964b30315acbb5ad366eb3cdccf08d6452ef8ea6a"
+  },
+  "views/42-aftR.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "4504531cc4925e9e4d029c9904bd3c256e41ba39d6b591af7c0aa3d0778f3991",
+   "method": "saved",
+   "sha256": "979cabab8d08843dc6bd189c70ea0b643b42c2c020813382bbb5654e15ecf30e"
+  },
+  "views/43-aftR.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "1b511db60d9465de43eaadac27963c8689b5c244f49a03d397da3d1a381d612c",
+   "method": "saved",
+   "sha256": "ebc37a2ed56c0f2ac40ac1e0831ad128e8bccd4581aba8d35e2898c694e74152"
+  },
+  "views/42-forward.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "a428bb0f87375ae141a59f3db949105cf6f2b2acb53cb49c313c7388efe9ac50",
+   "method": "saved",
+   "sha256": "9b388b59fab05ff9fc27e47f760d293f2cf93d8cc84f9fc68af228360cc05d26"
+  },
+  "views/43-forward.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "c9263c59fb8b5b5c14daef8a1455902ffd931cd48086c4e06a427a6fc1039da9",
+   "method": "saved",
+   "sha256": "8510631d885569f1e8d10bc94745480060a72ed947abb29b9aae4f2d7b8530c5"
+  },
+  "views/42-dim.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "b5b044a73b4b4557453cc0dc5ddeb239af2d59d7c7c25c67690bda385e35f9cc",
+   "method": "saved",
+   "sha256": "c7c673f5ba7a0017bfd1cf5d58f7fd5479f37419847262cf3ae080f5e592702d"
+  },
+  "views/43-dim.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "783338a3e527459ef9886fdaa73d69f79a7dbd29169495faa105e6cd9bb5da7f",
+   "method": "saved",
+   "sha256": "ed5d8b68d77c85ea94b35ce957f5eae014416f13331a14d94d5226e9cd610e94"
+  },
+  "views/42-starLeft.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "ac7b43d84f22f192d8f229c0070803186d0e1cbb3cf54e392179ef67de99e842",
+   "method": "saved",
+   "sha256": "a2928a694e2a545ffc0e0d675b68a1ea42d76e376c20b2b93df1d41d61eed0ba"
+  },
+  "views/43-starLeft.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "cb63fe57d6b9164be0ad8ca13b1fab7e6f174b791e1521cddc10bf0f2cdd4f0b",
+   "method": "saved",
+   "sha256": "b9e5b65498640719f5ce3f22637fea170e7a611eb1661e2613cde987a623fc02"
+  },
+  "views/42-starRight.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "b42d76d01ee53fcb4895001848287a9328b165e188da4f93e9276e01998602fa",
+   "method": "saved",
+   "sha256": "eae764120352a24937fac93fbb097c8860e4228cef76fb31aa2d8476b42f4f21"
+  },
+  "views/43-starRight.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "661b3333a67973cfd82da4f0cead5a1bd09a9c4fcb213d7ccf5bc1d941b5262c",
+   "method": "saved",
+   "sha256": "ae25fe6ee750c2e918851016f7b19b14d4a5470a53a942fe5348f7e5ccbf6cc3"
+  },
+  "views/42-portLeft.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "ecd8a3a01c7c30abf55c8d7e5e14be3fc977c5006def2bb8d3efc200b50db358",
+   "method": "saved",
+   "sha256": "dbca05cc8fc101bf4a7d9e5e6c5fcfcadb011d218be18cba6129cd121655cdcb"
+  },
+  "views/43-portLeft.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "fbb9c86e77c7f246f8f508da0a09f2b6fc2dbe09884154d87975db140a26d5ba",
+   "method": "saved",
+   "sha256": "aa86030cee1282763f63a8cb8ed50bcb249a464c6689c79b55f41d148d5df369"
+  },
+  "views/42-portRight.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "0f822fe80f25fc32d4ed693809bc849cfb86a33290de2c474af58753b18b0a4a",
+   "method": "saved",
+   "sha256": "f3cea39ebcef10ff0182ce4cc082285e478e39ae5f444b92996f2363cc07e68b"
+  },
+  "views/43-portRight.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "1b455c046932ee4dbc30cc2ac18f504632444879e29b069ba10cfd004897c63d",
+   "method": "saved",
+   "sha256": "e35f040c5c9fb4b19f84420b4e6daa6d780d7534467ae1bcb23a3b825f82925d"
+  },
+  "views/42-above.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "ad7b196cf6b7c4c2e656628de1186501475576cac17c2e46b88c625207c8979e",
+   "method": "saved",
+   "sha256": "a1a4136b59baa2ac4722cabbfd56bc780c55fd6f4553eda98ef6e8347b2a8441"
+  },
+  "views/43-above.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "644af64487fa9847be331e219bf7b82e7ccaeb8c4c88292e38ecf16bd8061cbc",
+   "method": "saved",
+   "sha256": "40f20fde4b9580f0b8b033e52f3f35cde59b2cfa6f0c50d8d06bccbe72e9662f"
+  },
+  "views/42-crownL.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "980aef85b1be708248fd00ed255ddb1ead502e5c92511db209a2543db5443688",
+   "method": "saved",
+   "sha256": "3e2a1efd19fbc28baeb53a2474be9eae362b783163f89230be7167199acbfb60"
+  },
+  "views/43-crownL.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "eef5f31ac3d579cae6f35927acd9d5d553058307ab619d493b74b38b0a2b7030",
+   "method": "saved",
+   "sha256": "63aa323b62737a5c72b6724b83b30e65451fe6160e48f21f052a97c0942990ee"
+  },
+  "views/42-crownR.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "5c9f7cfd816733e8abab6eae052955dd03e0970823c0aa5b604d6508438bb8d5",
+   "method": "saved",
+   "sha256": "66bef85b762a8bf708e7d9cb1e57a754fb250848e417e366ae643ae3c068c007"
+  },
+  "views/43-crownR.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "a35aca13538dc14960ff401ff431de66366958b91c99326663839373359d514d",
+   "method": "saved",
+   "sha256": "2ffc5e554bc412160a4b888b83daabe4137af691a8db88c077d08580f8cdf71c"
+  },
+  "views/42-shut.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "bf1005eaffc2b4552f9d57baddad6749b57fd51eaec656b6905fcc33b8c7d1da",
+   "method": "saved",
+   "sha256": "2c7afbe048eb71b84c2c9a4ee9c21895392376f2c97cfca8f3d5dbc1845fcf7b"
+  },
+  "views/43-shut.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "efb8733b37c3ba901b35bfdb01ad5fbb37e91652b36b0f920baa8738c6ca37ca",
+   "method": "saved",
+   "sha256": "4d80e6bee34fa078254c23f255ddf67e1ed94d4b3f628d7ba74b28d70dca13a0"
+  },
+  "views/42-rising.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "c32fbd6a8ec76fd41eaac435c1b11e880a8623f76137b04322acfee3afe37946",
+   "method": "saved",
+   "sha256": "d7aeb295b5a5a1a1067b70bc1e7210e0c6b56ef8394bdf0e66438a5b2c2736cf"
+  },
+  "views/43-rising.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "12e3e37d2c3c19ed06d9f3e7548d9037247c7ced80c738b94904b0a714cdcb0f",
+   "method": "saved",
+   "sha256": "767ba3bc00f5371ec239a0b12ffed8db96c453a72505a3208ff4a08e1699e39f"
+  },
+  "views/42-lift.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "7ea91c12e9a8d4c0479d6006ade2e0351b29953adfd226c0d74c09d4f1924ef6",
+   "method": "saved",
+   "sha256": "a756c834d59a5a109b3da1b04703261568493efcec8b0f924230245b366202da"
+  },
+  "views/43-lift.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "b0d7e6b124947c66710b131a49b9fd9a8fd8259d379cb9708e8a138e6eafb910",
+   "method": "saved",
+   "sha256": "a756c834d59a5a109b3da1b04703261568493efcec8b0f924230245b366202da"
+  },
+  "views/42-raised.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "006cd7218c1ea80cd2b293c0b4f1c2825fc40509468621283f6cfe920c811200",
+   "method": "saved",
+   "sha256": "f62541364d9b7dcf6594c84ecc6f3f0bde6a6ecbff974fa6021d9f77089e1aa2"
+  },
+  "views/43-raised.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "8a02c9db9205f7df5f0b92af92a7dd19efa8f7c3b73eaee8f1c2a769c2e86afa",
+   "method": "saved",
+   "sha256": "f62541364d9b7dcf6594c84ecc6f3f0bde6a6ecbff974fa6021d9f77089e1aa2"
+  },
+  "views/42-return.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "6274b0ef6abf4f6966b56098dccb9a8b514de35f548bdf9e889b85e8882f6991",
+   "method": "saved",
+   "sha256": "15c8bc9c4b3de454578ff716eaaab9496db9d773f1e35b4d84567af0eca23f2a"
+  },
+  "views/43-return.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "9d7fbf0f773568bbfb6dd6f604344a2fe9d101d4e18be3478d54156b6f29c8fc",
+   "method": "saved",
+   "sha256": "e0bcb63f6735d75a6d5588cb031d71c5d525a1f6b26a36f2a54d2f363c8b81b0"
+  },
+  "views/42-settle.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "21a6bfff1091393eb303a71270979f3dabdc3afaae4b1040b7cda78d3cb0f3dc",
+   "method": "saved",
+   "sha256": "366a9a4dfbf71650aadee13f7331e711163a6a278e12cd523b1cc2f0d9ba0951"
+  },
+  "views/43-settle.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "4f7f32f4103c4baf6b8e53f04cf3a35b7944c0ea8003516b33cd354e8de9b8aa",
+   "method": "saved",
+   "sha256": "59008ffd095cabfd735620639f03e1c5a3399e1ddd12bf31915af91bd837336a"
+  },
+  "views/42-closed.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "b5cf65f47357c9826df4a1e6a62759796b674a46bde589c4a167a76d594a9179",
+   "method": "saved",
+   "sha256": "2dde63efc7965d099c3394d619a28ff6298f301842bd5a119a45dc661b51c225"
+  },
+  "views/43-closed.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "667ef4dc63df31c26baeb515c476a77d9af66b632354dee3291010a20769674f",
+   "method": "saved",
+   "sha256": "557b60ca017eda5548d9fc0492ed17d4cd37a46b888be4c9a44959062205ac27"
+  },
+  "views/42-outerR.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "ff32fdc278871c7dba8cf67b1200bb02107884cd6a28f1e671cdbc554869764f",
+   "method": "saved",
+   "sha256": "11daf1460bdd210971909ec5d195aa2546283b88d0fba0b06b1df886b5bcc1d1"
+  },
+  "views/43-outerR.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "970e7ff3cc9c224fd0a57d28da8081922f18bee3d62a06a118f595b0c864a843",
+   "method": "saved",
+   "sha256": "11daf1460bdd210971909ec5d195aa2546283b88d0fba0b06b1df886b5bcc1d1"
+  },
+  "views/42-openR.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "e12d2b8cb34c98886261ac2c4de73b418c35cb00a2accf466a11ff78ccbb9b07",
+   "method": "saved",
+   "sha256": "9c396ca2abeaefb258b752747ded226910f23ee9cce3d20d4449518597c260a8"
+  },
+  "views/43-openR.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "a1c216f522a4cff3acb8811153b5b0af6a1f25466c2a580ffbe8adbd8f5cc56b",
+   "method": "saved",
+   "sha256": "9c396ca2abeaefb258b752747ded226910f23ee9cce3d20d4449518597c260a8"
+  },
+  "views/42-outerL.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "a1853193d268dafd53663ff5d0667d8dbcdac2bf8ad93e5b8f413c3487e5e865",
+   "method": "saved",
+   "sha256": "aa26174e8e298d06a9fca8485df69b3c7446d8aa3dba649a6be0f71070cb191d"
+  },
+  "views/43-outerL.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "ec837d89ed1beaa43b9981e375d27850c2ba92359e02edd44083bbadf73de17b",
+   "method": "saved",
+   "sha256": "aa26174e8e298d06a9fca8485df69b3c7446d8aa3dba649a6be0f71070cb191d"
+  },
+  "views/42-openL.webp": {
+   "source": "3e8817ce907b1e5694e7eac75f371c2c49e50de54593efa093212a270d990237",
+   "render": "5d6a3216f8940588dd7098da67a19555ec8636ff7a6dacfb6ddbc52970790113",
+   "method": "saved",
+   "sha256": "9dfa649d2bbc77e82d2b2ec32ec7b267c941264c18cb3d207e54e01ca0706776"
+  },
+  "views/43-openL.webp": {
+   "source": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+   "render": "82972cf2f7626b3e9098bd476c24040b7f2556b12d2c5b0bfcc59a54bb344283",
+   "method": "saved",
+   "sha256": "9dfa649d2bbc77e82d2b2ec32ec7b267c941264c18cb3d207e54e01ca0706776"
+  }
+ },
+ "records": {
+  "test-star": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "star",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 10,
+   "lighting": "day",
+   "size": [
+    640,
+    360
+   ],
+   "horizon_gloss": false,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.9781476259231567,
+     0.02533797360956669,
+     -0.20636187493801117,
+     2.9130001068115234
+    ],
+    [
+     -0.20791161060333252,
+     -0.11920620501041412,
+     0.9708566665649414,
+     0.0
+    ],
+    [
+     -7.513786215440632e-08,
+     0.9925461411476135,
+     0.12186932563781738,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -78,
+    -7,
+    94
+   ],
+   "type": "PERSP",
+   "lens": 16.78527069091797
+  },
+  "test-portScene": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "port",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 10,
+   "lighting": "scene",
+   "size": [
+    640,
+    360
+   ],
+   "horizon_gloss": true,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     0.9781476259231567,
+     0.025338055565953255,
+     -0.20636194944381714,
+     2.9130001068115234
+    ],
+    [
+     -0.20791170001029968,
+     0.11920618265867233,
+     -0.9708566665649414,
+     0.0
+    ],
+    [
+     1.2820215999909124e-09,
+     0.9925461411476135,
+     0.12186932563781738,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    78,
+    -7,
+    94
+   ],
+   "type": "PERSP",
+   "lens": 16.78527069091797
+  },
+  "test-glanceR": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "glanceR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 10,
+   "lighting": "hard",
+   "size": [
+    640,
+    360
+   ],
+   "horizon_gloss": true,
+   "sun": 4.099999904632568,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.7431448101997375,
+     0.1161932647228241,
+     -0.6589650511741638,
+     2.9130001068115234
+    ],
+    [
+     -0.6691306233406067,
+     -0.12904568016529083,
+     0.7318547368049622,
+     0.0
+    ],
+    [
+     -8.509886129104416e-10,
+     0.9848077893257141,
+     0.17364810407161713,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -48,
+    -10,
+    81
+   ],
+   "type": "PERSP",
+   "lens": 21.075292587280273
+  },
+  "test-aftL": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "aftL",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 10,
+   "lighting": "day",
+   "size": [
+    640,
+    360
+   ],
+   "horizon_gloss": false,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     0.9063077569007874,
+     0.022118188440799713,
+     0.4220391809940338,
+     2.9130001068115234
+    ],
+    [
+     0.4226183593273163,
+     -0.047432705760002136,
+     -0.905065655708313,
+     0.0
+    ],
+    [
+     4.6270656639535446e-08,
+     0.9986295104026794,
+     -0.052336178719997406,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    115,
+    3,
+    90
+   ],
+   "type": "PERSP",
+   "lens": 18.0
+  },
+  "star": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "star",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.9781476259231567,
+     0.02533797360956669,
+     -0.20636187493801117,
+     2.9130001068115234
+    ],
+    [
+     -0.20791161060333252,
+     -0.11920620501041412,
+     0.9708566665649414,
+     0.0
+    ],
+    [
+     -7.513786215440632e-08,
+     0.9925461411476135,
+     0.12186932563781738,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -78,
+    -7,
+    94
+   ],
+   "type": "PERSP",
+   "lens": 16.78527069091797
+  },
+  "port": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "port",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     0.9781476259231567,
+     0.025338055565953255,
+     -0.20636194944381714,
+     2.9130001068115234
+    ],
+    [
+     -0.20791170001029968,
+     0.11920618265867233,
+     -0.9708566665649414,
+     0.0
+    ],
+    [
+     1.2820215999909124e-09,
+     0.9925461411476135,
+     0.12186932563781738,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    78,
+    -7,
+    94
+   ],
+   "type": "PERSP",
+   "lens": 16.78527069091797
+  },
+  "starScene": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "star",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "scene",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.9781476259231567,
+     0.02533797360956669,
+     -0.20636187493801117,
+     2.9130001068115234
+    ],
+    [
+     -0.20791161060333252,
+     -0.11920620501041412,
+     0.9708566665649414,
+     0.0
+    ],
+    [
+     -7.513786215440632e-08,
+     0.9925461411476135,
+     0.12186932563781738,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -78,
+    -7,
+    94
+   ],
+   "type": "PERSP",
+   "lens": 16.78527069091797
+  },
+  "portScene": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "port",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "scene",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     0.9781476259231567,
+     0.025338055565953255,
+     -0.20636194944381714,
+     2.9130001068115234
+    ],
+    [
+     -0.20791170001029968,
+     0.11920618265867233,
+     -0.9708566665649414,
+     0.0
+    ],
+    [
+     1.2820215999909124e-09,
+     0.9925461411476135,
+     0.12186932563781738,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    78,
+    -7,
+    94
+   ],
+   "type": "PERSP",
+   "lens": 16.78527069091797
+  },
+  "glanceR": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "glanceR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "hard",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 4.099999904632568,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.7431448101997375,
+     0.1161932647228241,
+     -0.6589650511741638,
+     2.9130001068115234
+    ],
+    [
+     -0.6691306233406067,
+     -0.12904568016529083,
+     0.7318547368049622,
+     0.0
+    ],
+    [
+     -8.509886129104416e-10,
+     0.9848077893257141,
+     0.17364810407161713,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -48,
+    -10,
+    81
+   ],
+   "type": "PERSP",
+   "lens": 21.075292587280273
+  },
+  "glanceL": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "glanceL",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "hard",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 4.099999904632568,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     0.7431448101997375,
+     0.11619329452514648,
+     -0.6589650511741638,
+     2.9130001068115234
+    ],
+    [
+     -0.6691306233406067,
+     0.12904581427574158,
+     -0.7318547368049622,
+     0.0
+    ],
+    [
+     6.103740446405936e-08,
+     0.9848077297210693,
+     0.17364822328090668,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    48,
+    -10,
+    81
+   ],
+   "type": "PERSP",
+   "lens": 21.075292587280273
+  },
+  "otherR": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "glanceR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "back",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 4.099999904632568,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.7431448101997375,
+     0.1161932647228241,
+     -0.6589650511741638,
+     2.9130001068115234
+    ],
+    [
+     -0.6691306233406067,
+     -0.12904568016529083,
+     0.7318547368049622,
+     0.0
+    ],
+    [
+     -8.509886129104416e-10,
+     0.9848077893257141,
+     0.17364810407161713,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -48,
+    -10,
+    81
+   ],
+   "type": "PERSP",
+   "lens": 21.075292587280273
+  },
+  "otherL": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "glanceL",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "back",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 4.099999904632568,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     0.7431448101997375,
+     0.11619329452514648,
+     -0.6589650511741638,
+     2.9130001068115234
+    ],
+    [
+     -0.6691306233406067,
+     0.12904581427574158,
+     -0.7318547368049622,
+     0.0
+    ],
+    [
+     6.103740446405936e-08,
+     0.9848077297210693,
+     0.17364822328090668,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    48,
+    -10,
+    81
+   ],
+   "type": "PERSP",
+   "lens": 21.075292587280273
+  },
+  "aftL": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "aftL",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     0.9063077569007874,
+     0.022118188440799713,
+     0.4220391809940338,
+     2.9130001068115234
+    ],
+    [
+     0.4226183593273163,
+     -0.047432705760002136,
+     -0.905065655708313,
+     0.0
+    ],
+    [
+     4.6270656639535446e-08,
+     0.9986295104026794,
+     -0.052336178719997406,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    115,
+    3,
+    90
+   ],
+   "type": "PERSP",
+   "lens": 18.0
+  },
+  "aftR": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "aftR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.9063077569007874,
+     0.022118153050541878,
+     0.42203912138938904,
+     2.9130001068115234
+    ],
+    [
+     0.4226183295249939,
+     0.047432590276002884,
+     0.9050657153129578,
+     0.0
+    ],
+    [
+     -2.743286664497191e-08,
+     0.9986295104026794,
+     -0.052336059510707855,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -115,
+    3,
+    90
+   ],
+   "type": "PERSP",
+   "lens": 18.0
+  },
+  "forward": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "forward",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     7.549790126404332e-08,
+     0.2923717796802521,
+     -0.9563047289848328,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -1.0752509638223273e-07,
+     -1.1182125803088638e-07,
+     0.0
+    ],
+    [
+     -1.3552013911066751e-07,
+     0.9563047289848328,
+     0.2923717796802521,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    0,
+    -17,
+    92
+   ],
+   "type": "PERSP",
+   "lens": 17.38239860534668
+  },
+  "dim": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "forward",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "dim",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     7.549790126404332e-08,
+     0.2923717796802521,
+     -0.9563047289848328,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     -1.0752509638223273e-07,
+     -1.1182125803088638e-07,
+     0.0
+    ],
+    [
+     -1.3552013911066751e-07,
+     0.9563047289848328,
+     0.2923717796802521,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    0,
+    -17,
+    92
+   ],
+   "type": "PERSP",
+   "lens": 17.38239860534668
+  },
+  "starLeft": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "star",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "hard",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 4.099999904632568,
+   "world": "Review \u2022 Sea haze",
+   "origin": "left",
+   "recorded_camera": [
+    [
+     -0.9781476259231567,
+     0.02533797360956669,
+     -0.20636187493801117,
+     2.9130001068115234
+    ],
+    [
+     -0.20791161060333252,
+     -0.11920620501041412,
+     0.9708566665649414,
+     0.06700000166893005
+    ],
+    [
+     -7.513786215440632e-08,
+     0.9925461411476135,
+     0.12186932563781738,
+     2.693000078201294
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -78,
+    -7,
+    94
+   ],
+   "type": "PERSP",
+   "lens": 16.78527069091797
+  },
+  "starRight": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "star",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "hard",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 4.099999904632568,
+   "world": "Review \u2022 Sea haze",
+   "origin": "right",
+   "recorded_camera": [
+    [
+     -0.9781476259231567,
+     0.02533797360956669,
+     -0.20636187493801117,
+     2.9130001068115234
+    ],
+    [
+     -0.20791161060333252,
+     -0.11920620501041412,
+     0.9708566665649414,
+     -0.06700000166893005
+    ],
+    [
+     -7.513786215440632e-08,
+     0.9925461411476135,
+     0.12186932563781738,
+     2.693000078201294
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -78,
+    -7,
+    94
+   ],
+   "type": "PERSP",
+   "lens": 16.78527069091797
+  },
+  "portLeft": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "port",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "back",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 4.099999904632568,
+   "world": "Review \u2022 Sea haze",
+   "origin": "left",
+   "recorded_camera": [
+    [
+     0.9781476259231567,
+     0.025338055565953255,
+     -0.20636194944381714,
+     2.9130001068115234
+    ],
+    [
+     -0.20791170001029968,
+     0.11920618265867233,
+     -0.9708566665649414,
+     0.06700000166893005
+    ],
+    [
+     1.2820215999909124e-09,
+     0.9925461411476135,
+     0.12186932563781738,
+     2.693000078201294
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    78,
+    -7,
+    94
+   ],
+   "type": "PERSP",
+   "lens": 16.78527069091797
+  },
+  "portRight": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "port",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "back",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 4.099999904632568,
+   "world": "Review \u2022 Sea haze",
+   "origin": "right",
+   "recorded_camera": [
+    [
+     0.9781476259231567,
+     0.025338055565953255,
+     -0.20636194944381714,
+     2.9130001068115234
+    ],
+    [
+     -0.20791170001029968,
+     0.11920618265867233,
+     -0.9708566665649414,
+     -0.06700000166893005
+    ],
+    [
+     1.2820215999909124e-09,
+     0.9925461411476135,
+     0.12186932563781738,
+     2.693000078201294
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    78,
+    -7,
+    94
+   ],
+   "type": "PERSP",
+   "lens": 16.78527069091797
+  },
+  "above": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "hood",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -1.6292068494294654e-07,
+     -0.5735764503479004,
+     -0.8191519975662231,
+     2.9130001068115234
+    ],
+    [
+     -1.0,
+     3.094026368444247e-08,
+     1.7722481970849913e-07,
+     0.0
+    ],
+    [
+     -7.630720944007408e-08,
+     0.8191519975662231,
+     -0.5735764503479004,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    0,
+    35,
+    97
+   ],
+   "type": "PERSP",
+   "lens": 15.925054550170898
+  },
+  "crownL": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "ridgeL",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     0.9961947202682495,
+     -0.022557582706212997,
+     -0.08418597280979156,
+     2.9130001068115234
+    ],
+    [
+     -0.08715573698282242,
+     -0.2578344941139221,
+     -0.9622501134872437,
+     0.0
+    ],
+    [
+     -1.2160307427677708e-08,
+     0.9659257531166077,
+     -0.2588193714618683,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    85,
+    15,
+    86
+   ],
+   "type": "PERSP",
+   "lens": 19.302637100219727
+  },
+  "crownR": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "ridgeR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 373,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.9961947202682495,
+     -0.02255772240459919,
+     -0.08418598026037216,
+     2.9130001068115234
+    ],
+    [
+     -0.0871557742357254,
+     0.25783416628837585,
+     0.9622501730918884,
+     0.0
+    ],
+    [
+     -1.5099580252808664e-07,
+     0.9659258127212524,
+     -0.2588190734386444,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -85,
+    15,
+    86
+   ],
+   "type": "PERSP",
+   "lens": 19.302637100219727
+  },
+  "shut": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "coneR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 1,
+   "samples": 16,
+   "lighting": "scene",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.7547096610069275,
+     0.005725081078708172,
+     -0.656033992767334,
+     2.9130001068115234
+    ],
+    [
+     -0.6560589671134949,
+     -0.006586070638149977,
+     0.754680871963501,
+     0.0
+    ],
+    [
+     -7.687069825124127e-08,
+     0.9999619126319885,
+     0.008726561442017555,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -49,
+    -0.5,
+    62
+   ],
+   "type": "PERSP",
+   "lens": 29.95703125
+  },
+  "rising": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "coneR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 42,
+   "samples": 16,
+   "lighting": "scene",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.7547096610069275,
+     0.005725081078708172,
+     -0.656033992767334,
+     2.9130001068115234
+    ],
+    [
+     -0.6560589671134949,
+     -0.006586070638149977,
+     0.754680871963501,
+     0.0
+    ],
+    [
+     -7.687069825124127e-08,
+     0.9999619126319885,
+     0.008726561442017555,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -49,
+    -0.5,
+    62
+   ],
+   "type": "PERSP",
+   "lens": 29.95703125
+  },
+  "lift": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "coneR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 52,
+   "samples": 16,
+   "lighting": "scene",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.7547096610069275,
+     0.005725081078708172,
+     -0.656033992767334,
+     2.9130001068115234
+    ],
+    [
+     -0.6560589671134949,
+     -0.006586070638149977,
+     0.754680871963501,
+     0.0
+    ],
+    [
+     -7.687069825124127e-08,
+     0.9999619126319885,
+     0.008726561442017555,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -49,
+    -0.5,
+    62
+   ],
+   "type": "PERSP",
+   "lens": 29.95703125
+  },
+  "raised": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "coneR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 73,
+   "samples": 16,
+   "lighting": "scene",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.7547096610069275,
+     0.005725081078708172,
+     -0.656033992767334,
+     2.9130001068115234
+    ],
+    [
+     -0.6560589671134949,
+     -0.006586070638149977,
+     0.754680871963501,
+     0.0
+    ],
+    [
+     -7.687069825124127e-08,
+     0.9999619126319885,
+     0.008726561442017555,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -49,
+    -0.5,
+    62
+   ],
+   "type": "PERSP",
+   "lens": 29.95703125
+  },
+  "return": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "coneR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 115,
+   "samples": 16,
+   "lighting": "scene",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.7547096610069275,
+     0.005725081078708172,
+     -0.656033992767334,
+     2.9130001068115234
+    ],
+    [
+     -0.6560589671134949,
+     -0.006586070638149977,
+     0.754680871963501,
+     0.0
+    ],
+    [
+     -7.687069825124127e-08,
+     0.9999619126319885,
+     0.008726561442017555,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -49,
+    -0.5,
+    62
+   ],
+   "type": "PERSP",
+   "lens": 29.95703125
+  },
+  "settle": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "coneR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 135,
+   "samples": 16,
+   "lighting": "scene",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.7547096610069275,
+     0.005725081078708172,
+     -0.656033992767334,
+     2.9130001068115234
+    ],
+    [
+     -0.6560589671134949,
+     -0.006586070638149977,
+     0.754680871963501,
+     0.0
+    ],
+    [
+     -7.687069825124127e-08,
+     0.9999619126319885,
+     0.008726561442017555,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -49,
+    -0.5,
+    62
+   ],
+   "type": "PERSP",
+   "lens": 29.95703125
+  },
+  "closed": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "coneR",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 145,
+   "samples": 16,
+   "lighting": "scene",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": true,
+   "sun": 0.0,
+   "world": "Review \u2022 Sea haze",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.7547096610069275,
+     0.005725081078708172,
+     -0.656033992767334,
+     2.9130001068115234
+    ],
+    [
+     -0.6560589671134949,
+     -0.006586070638149977,
+     0.754680871963501,
+     0.0
+    ],
+    [
+     -7.687069825124127e-08,
+     0.9999619126319885,
+     0.008726561442017555,
+     2.680999994277954
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    -49,
+    -0.5,
+    62
+   ],
+   "type": "PERSP",
+   "lens": 29.95703125
+  },
+  "outerR": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "ext-R",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 1,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 1.5399999618530273,
+   "world": "Studio \u2022 cool horizon",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     0.9717218279838562,
+     -0.06199270114302635,
+     0.2278454601764679,
+     11.041589736938477
+    ],
+    [
+     0.23612846434116364,
+     0.2551139295101166,
+     -0.9376354813575745,
+     -32.94723892211914
+    ],
+    [
+     7.3831269986612824e-09,
+     0.9649216532707214,
+     0.26253801584243774,
+     11.715827941894531
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    [
+     0.243,
+     -1,
+     0.28
+    ],
+    [
+     3.067,
+     -0.13,
+     2.527
+    ],
+    3.78,
+    1536,
+    884
+   ],
+   "type": "ORTHO",
+   "lens": 3.7799999713897705
+  },
+  "openR": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "ext-R",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 73,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 1.5399999618530273,
+   "world": "Studio \u2022 cool horizon",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     0.9717218279838562,
+     -0.06199270114302635,
+     0.2278454601764679,
+     11.041589736938477
+    ],
+    [
+     0.23612846434116364,
+     0.2551139295101166,
+     -0.9376354813575745,
+     -32.94723892211914
+    ],
+    [
+     7.3831269986612824e-09,
+     0.9649216532707214,
+     0.26253801584243774,
+     11.715827941894531
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    [
+     0.243,
+     -1,
+     0.28
+    ],
+    [
+     3.067,
+     -0.13,
+     2.527
+    ],
+    3.78,
+    1536,
+    884
+   ],
+   "type": "ORTHO",
+   "lens": 3.7799999713897705
+  },
+  "outerL": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "ext-L",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 1,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 1.5399999618530273,
+   "world": "Studio \u2022 cool horizon",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.971721887588501,
+     -0.06199252977967262,
+     0.2278454303741455,
+     11.041589736938477
+    ],
+    [
+     0.23612838983535767,
+     -0.2551136016845703,
+     0.9376355409622192,
+     32.68723678588867
+    ],
+    [
+     7.110173783075879e-08,
+     0.964921772480011,
+     0.2625376582145691,
+     11.715827941894531
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    [
+     0.243,
+     1,
+     0.28
+    ],
+    [
+     3.067,
+     -0.13,
+     2.527
+    ],
+    3.78,
+    1536,
+    884
+   ],
+   "type": "ORTHO",
+   "lens": 3.7799999713897705
+  },
+  "openL": {
+   "script": "fd6cc0940b11369c58895d56ba55103ca45f8e6f47c375babc2bf4fbc17df369",
+   "look": "ext-L",
+   "base": "b98cb15dd6af50832c4f49fdb8940aef6bfed771ab10237a17ae83347bd4c20a",
+   "eyes": "279c65e1bd7d0840d12fe37daea4ec402e90d83a2ba595e963e27232b38c8aea",
+   "frame": 73,
+   "samples": 16,
+   "lighting": "day",
+   "size": [
+    1024,
+    576
+   ],
+   "horizon_gloss": false,
+   "sun": 1.5399999618530273,
+   "world": "Studio \u2022 cool horizon",
+   "origin": "eye",
+   "recorded_camera": [
+    [
+     -0.971721887588501,
+     -0.06199252977967262,
+     0.2278454303741455,
+     11.041589736938477
+    ],
+    [
+     0.23612838983535767,
+     -0.2551136016845703,
+     0.9376355409622192,
+     32.68723678588867
+    ],
+    [
+     7.110173783075879e-08,
+     0.964921772480011,
+     0.2625376582145691,
+     11.715827941894531
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "field": [
+    [
+     0.243,
+     1,
+     0.28
+    ],
+    [
+     3.067,
+     -0.13,
+     2.527
+    ],
+    3.78,
+    1536,
+    884
+   ],
+   "type": "ORTHO",
+   "lens": 3.7799999713897705
+  }
+ },
+ "comparison": {
+  "star": {
+   "rgb_equal": false,
+   "peak_channel_delta": 17,
+   "pixels_at_least_four": 1681
+  },
+  "port": {
+   "rgb_equal": false,
+   "peak_channel_delta": 17,
+   "pixels_at_least_four": 2148
+  },
+  "starScene": {
+   "rgb_equal": false,
+   "peak_channel_delta": 28,
+   "pixels_at_least_four": 1217
+  },
+  "portScene": {
+   "rgb_equal": false,
+   "peak_channel_delta": 22,
+   "pixels_at_least_four": 1911
+  },
+  "glanceR": {
+   "rgb_equal": false,
+   "peak_channel_delta": 28,
+   "pixels_at_least_four": 3565
+  },
+  "glanceL": {
+   "rgb_equal": false,
+   "peak_channel_delta": 15,
+   "pixels_at_least_four": 3125
+  },
+  "otherR": {
+   "rgb_equal": false,
+   "peak_channel_delta": 17,
+   "pixels_at_least_four": 2508
+  },
+  "otherL": {
+   "rgb_equal": false,
+   "peak_channel_delta": 17,
+   "pixels_at_least_four": 3664
+  },
+  "aftL": {
+   "rgb_equal": false,
+   "peak_channel_delta": 16,
+   "pixels_at_least_four": 3651
+  },
+  "aftR": {
+   "rgb_equal": false,
+   "peak_channel_delta": 16,
+   "pixels_at_least_four": 3419
+  },
+  "forward": {
+   "rgb_equal": false,
+   "peak_channel_delta": 29,
+   "pixels_at_least_four": 527
+  },
+  "dim": {
+   "rgb_equal": false,
+   "peak_channel_delta": 16,
+   "pixels_at_least_four": 272
+  },
+  "starLeft": {
+   "rgb_equal": false,
+   "peak_channel_delta": 19,
+   "pixels_at_least_four": 2015
+  },
+  "starRight": {
+   "rgb_equal": false,
+   "peak_channel_delta": 16,
+   "pixels_at_least_four": 3469
+  },
+  "portLeft": {
+   "rgb_equal": false,
+   "peak_channel_delta": 22,
+   "pixels_at_least_four": 4445
+  },
+  "portRight": {
+   "rgb_equal": false,
+   "peak_channel_delta": 22,
+   "pixels_at_least_four": 1963
+  },
+  "above": {
+   "rgb_equal": false,
+   "peak_channel_delta": 18,
+   "pixels_at_least_four": 11233
+  },
+  "crownL": {
+   "rgb_equal": false,
+   "peak_channel_delta": 19,
+   "pixels_at_least_four": 6241
+  },
+  "crownR": {
+   "rgb_equal": false,
+   "peak_channel_delta": 21,
+   "pixels_at_least_four": 6414
+  },
+  "shut": {
+   "rgb_equal": false,
+   "peak_channel_delta": 14,
+   "pixels_at_least_four": 3168
+  },
+  "rising": {
+   "rgb_equal": false,
+   "peak_channel_delta": 23,
+   "pixels_at_least_four": 691
+  },
+  "lift": {
+   "rgb_equal": true,
+   "peak_channel_delta": 0,
+   "pixels_at_least_four": 0
+  },
+  "raised": {
+   "rgb_equal": true,
+   "peak_channel_delta": 0,
+   "pixels_at_least_four": 0
+  },
+  "return": {
+   "rgb_equal": false,
+   "peak_channel_delta": 7,
+   "pixels_at_least_four": 12
+  },
+  "settle": {
+   "rgb_equal": false,
+   "peak_channel_delta": 15,
+   "pixels_at_least_four": 2386
+  },
+  "closed": {
+   "rgb_equal": false,
+   "peak_channel_delta": 14,
+   "pixels_at_least_four": 3172
+  },
+  "outerR": {
+   "rgb_equal": true,
+   "peak_channel_delta": 0,
+   "pixels_at_least_four": 0
+  },
+  "openR": {
+   "rgb_equal": true,
+   "peak_channel_delta": 0,
+   "pixels_at_least_four": 0
+  },
+  "outerL": {
+   "rgb_equal": true,
+   "peak_channel_delta": 0,
+   "pixels_at_least_four": 0
+  },
+  "openL": {
+   "rgb_equal": true,
+   "peak_channel_delta": 0,
+   "pixels_at_least_four": 0
+  }
+ },
+ "notes": "Matched saved 42 and 43. The four trials use 42 and temporary node choices. Lower trial samples and dimensions. Synthetic horizon and temporary lighting. Pixel deltas include sampling and denoising."
+}
