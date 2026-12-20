@@ -130,6 +130,7 @@ outside_views={
     'rivet':((2.745,-.592,1.93),(.361,-1,.033),.314,92,-5,1.345),
     'nose':((2.842,-.558,2.123),(.168,-1,.112),3.91,97,0,1.89),
     'metal':((-5.962,-.227,2.065),(-.416,-1,.146),1.942,86,0,1.389),
+    'return':((-6.065,-.221,2.004),(-.569,-1,-.067),1.64,117,0,1.352),
     'lip':((-6.227,-.431,2.158),(-.653,-1,.445),.976,79,4,1.485),
     'aft':((-5.952,.236,2.06),(-.96,1,.255),2.059,79,0,1.455),
     'tail':((-4.978,-.275,2.384),(-.23,-1,.109),4.14,96,0,1.821),
@@ -154,6 +155,10 @@ def outside(k):
     sun.color=(1,.90,.786)
     sun.angle=radians(3.38 if low else (7.25 if metal else 23))
     sun.energy=3.06 if low else (2.42 if metal else 1.81)
+    if k=='return':
+        sun.angle=radians(38.)
+        sky.default_value=1.19
+        sun.energy=1.65
     o=bpy.data.objects.new('Field sun',sun)
     s.collection.objects.link(o)
     o.parent=root
