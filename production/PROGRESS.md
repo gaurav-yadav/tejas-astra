@@ -6,10 +6,12 @@
 
 **20 December 2026 · [From the seat on 36](evidence/mac-eye-36/review.html#forward/day/1280/centre/marks).** Five glances at two resolutions and two light levels distinguish [frame clipping, grip overlap and small type](evidence/mac-eye-36/review.md). [Opening stills](evidence/mac-flight-36/opening.md) show the same canopy lift in four views. These are inspections of the 36 copy. The eye position, actual gestures and DCS visibility remain open.
 
-**20 December 2026 · [Mac visual 43](evidence/mac-visual-r43/Tejas-Mk1-visual-r43.blend).** [Compare the glass](evidence/mac-visual-r43/review.html#glanceR/pair) · [Reference frames](evidence/mac-visual-r43/options.html#photos) · [Review](evidence/mac-visual-r43/review.md). A sharper reflection from the cabin, with the original strength and tint. Independent review covered 30 pairs.
+**20 December 2026 · [Mac visual 44](evidence/mac-visual-r44/Tejas-Mk1-visual-r44.blend).** [Before and after](evidence/mac-visual-r44/review.html#highR/pair) · [Review](evidence/mac-visual-r44/review.md). The tip follows the outer edge. The keyed curves remain the same and their local rotation frames changed. The photo crops constrain the outline and colour grouping. Finish and the small step remain uncertain.
 
 <details>
-<summary>Earlier Mac studies · cockpit and exterior through visual 42</summary>
+<summary>Earlier Mac studies · cockpit and exterior through visual 43</summary>
+
+**20 December 2026 · [Mac visual 43](evidence/mac-visual-r43/Tejas-Mk1-visual-r43.blend).** [Compare the glass](evidence/mac-visual-r43/review.html#glanceR/pair) · [Reference frames](evidence/mac-visual-r43/options.html#photos) · [Review](evidence/mac-visual-r43/review.md). A sharper reflection from the cabin, with the original strength and tint. Independent review covered 30 pairs.
 
 **20 December 2026 · [Mac visual 42](evidence/mac-visual-r42/Tejas-Mk1-visual-r42.blend).** [Compare the centre fitting](evidence/mac-visual-r42/review.html#frontBridge/three/marks) · [Review](evidence/mac-visual-r42/review.md). A shallow pale fitting and satin grey edge follow the broad grouping visible in earlier service views. Fastener count, depth and later fit remain estimates.
 

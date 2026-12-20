@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**20 December 2026 IST · Selected 44.** [Blender copy](../evidence/mac-visual-r44/Tejas-Mk1-visual-r44.blend) · [Both sides](../evidence/mac-visual-r44/review.html#highL/pair) · [Local bank comparison](../evidence/mac-visual-r44/review.html#bankL/three/marks) · [Review](../evidence/mac-visual-r44/review.md). Check the exposed corner and pale rim in continuous motion. The earlier [36 tip](../evidence/mac-flight-36/edges.html#wingPick/410) is preserved.
+
 **20 December 2026 IST · Selected 43.** [Blender copy](../evidence/mac-visual-r43/Tejas-Mk1-visual-r43.blend) · [Near the glass](../evidence/mac-visual-r43/review.html#starRight/pair) · [Review](../evidence/mac-visual-r43/review.md). Check the faint gold marks in motion. The outside pairs match at both limits. Keep the Cycles finish separate from future runtime shaders.
 
 **20 December 2026 IST · Selected 42.** [Blender copy](../evidence/mac-visual-r42/Tejas-Mk1-visual-r42.blend) · [Local comparison](../evidence/mac-visual-r42/review.html#limaBridge/three/marks) · [Review](../evidence/mac-visual-r42/review.md). Kept trial C after the shallow and higher views. The separate instrument lab and synthetic playback are unchanged.
