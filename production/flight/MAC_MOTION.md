@@ -12,6 +12,7 @@ Select a film by the version that supplied its frames. Newer copies can differ. 
 
 | Film | Sequence | Scope |
 | --- | --- | --- |
+| [36 · Wheel paint](../evidence/mac-flight-36/close.html#roll/204/marks) · [Door edge](../evidence/mac-flight-36/close.html#door/319/marks) | Two wheel views at 145–240, eight door poses at 304–337 | Follow the existing dots and identify the visible front leg and band. [Findings](../evidence/mac-flight-36/close.md) |
 | [30 · Parked to rollout](../evidence/mac-cycle-30/review.html#1/cycle/forward) | 1–673 · 10 shots | One clean cycle including the revised nose gear and left instruments. Later seat and hood excluded. [Review](../evidence/mac-cycle-30/review.md) |
 | [21 · Four views](../evidence/mac-combined-21/review.html#1/all/forward) | 1–673 · 4 × 673 frames | Clean, seat, tanks and detail together. Earlier cockpit and front wheels. [Review](../evidence/mac-combined-21/review.md) |
 | [32 · Canopy inside and out](../evidence/mac-visual-r32/travel.html#25/all/forward) | 25–145 · 121 pairs | Seated and starboard views with the finer rim finish. Before the port edge change. [Review](../evidence/mac-visual-r32/review.md#inside-and-outside-in-motion) |
