@@ -55,3 +55,9 @@ Use the V4 save and its digest with `build.py`, followed by `brake_shaft brake_p
 Start from V5. Run `.venv/bin/python -B "$A/hood_marks.py"` once for the local ink mask. Use the parent digest with `build.py` and the sequence `scoops fin_fairing shoulder hood_marks strip_surround`. The fin base gets a denser patch only on the left. The rolled edges and small fixed details retain the original object and mesh data names. Four open sheets are now closed returns with explicit thickness. The verifier checks that exact change. The [V6 log](../../../evidence/mk1-exterior/log/V6.md) records reference and lighting limits.
 
 Useful paired views include `'fortyEight+' 'finRun+' 'finFly+' peakL peakR browN finLipL 'backFairL^' coverL coverR lampStripL lampStripR slotGlance`. The first three views are closed at 337. Use the raised `slotGlance` to judge relief behind the plate.
+
+## V7 · Rear wing
+
+Use `build.py` with the V6 digest and `planform`. This applies a shared displacement to the fixed skin, cap and tip assembly, separately fits both moving panels and turns the four static parent frames. It also carries the upper dots and separates the roundel projection from the original painted lines. The inherited artwork is packed in the parent. There is no offline drawing step. See the [photo comparison and limitations](../../../evidence/mk1-exterior/log/V7.md).
+
+In addition to the earlier checks, reopen each of the two saved copies with `-P "$A/wing_test.py"` in background Blender. Keep each model and its build record together in `models`. The test writes `tests/<tag>-wing.json` once. It checks the deflected surfaces against one another and selected fixed neighbours, including both lower grilles. `verify.py` checks the exact new transforms and inherited controls. Compare `aeroPlan`, `practice`, `'lowPlan+'`, `rollPlan`, `wingPort`, `wingStar`, `joinL@373`, `endBelowL@373`, `grilleR@421` and `grilleBack@421`.

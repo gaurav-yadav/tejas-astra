@@ -1,5 +1,628 @@
 const BOOK=[
  {
+  "id": "V7",
+  "from": "V6",
+  "title": "Rear wing silhouette and panel seams",
+  "short": "Wing outline",
+  "sha": "13c00574a089bed5fdb3a9a95bf6fd42383ba34e15ff45b2baf7d55b270a3844",
+  "shots": [
+   {
+    "id": "aeroPlan",
+    "title": "Upper surface · Aero India",
+    "note": "Follow the straight join behind the roundels and the extra depth of the inner panels. The nozzles and nose tips give a common scale.",
+    "limit": "Government of India photo. The bank, lens and control positions are estimated. Compare the outline and seam, allowing for the fin silhouette.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      0,
+      0,
+      1440,
+      960
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V6/aeroPlan.webp",
+    "now": "frames/V7/aeroPlan.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "practice",
+    "title": "Upper surface · Second pass",
+    "note": "Check the rear outline across both halves in a more distant view. The separation from the fixed skin holds closer to the body.",
+    "limit": "The second photograph shows a similar configuration. It provides a useful angle, though the fine print is too small to compare.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Practice-2023.jpg",
+     "crop": [
+      0,
+      0,
+      1600,
+      1066
+     ],
+     "full": [
+      1600,
+      1066
+     ],
+     "label": "IAF · Practice · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:IAF_Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V6/practice.webp",
+    "now": "frames/V7/practice.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     932
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowPlan-pair",
+    "title": "Below with tanks",
+    "note": "The almost straight seam passes behind both tanks. Compare the inboard depth with the bare outer panel.",
+    "limit": "The lower wing is clipped by the video frame. Small underwing forms and stronger surface wear remain open.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.356",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V6/lowPlan-pair.webp",
+    "now": "frames/V7/lowPlan-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rollPlan",
+    "title": "Tank-free roll",
+    "note": "Follow both hinges and the trailing outline as the aircraft rolls. Check the wedge between the panel root and the nozzle.",
+    "limit": "Distant, oblique source. Configuration, roll and lighting differ. The long fairings crossing the break are still absent in V7.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0521.jpg",
+     "crop": [
+      1411,
+      842,
+      1279,
+      840
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "08:41.020",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=521s"
+    },
+    "old": "frames/V6/rollPlan.webp",
+    "now": "frames/V7/rollPlan.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     919
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank23",
+    "title": "Port · Outer join",
+    "note": "Use the position light, roundel, two stencils and root as a group. The registration keeps the circle and the fine printed line independent.",
+    "limit": "A tighter virtual lens crops the banked view. Fine lettering and fastener counts remain estimates. Two tiny bright marks near the real edge remain open.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      211,
+      89,
+      424,
+      339
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V6/bank23.webp",
+    "now": "frames/V7/bank23.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1118
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "top",
+    "title": "Both wings · Above",
+    "note": "Use the wipe to track the new rear outline. The centre sections gain the most visible depth.",
+    "limit": "Straight model view. The wing span and the jet’s nose and tail extremes have been preserved.",
+    "ref": null,
+    "old": "frames/V6/top.webp",
+    "now": "frames/V7/top.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly",
+    "title": "Both wings · Below",
+    "note": "Look for discontinuities at the centre breaks on the unladen side of the wing.",
+    "limit": "These are the existing closed gear and control poses. No load-specific motion is inferred.",
+    "ref": null,
+    "old": "frames/V6/belly.webp",
+    "now": "frames/V7/belly.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "seeHalf",
+    "title": "Rear quarter",
+    "note": "The new panels occupy more of the visible root in this receding view.",
+    "limit": "The top surface still needs more of the small edge accents visible from above.",
+    "ref": null,
+    "old": "frames/V6/seeHalf.webp",
+    "now": "frames/V7/seeHalf.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stripL",
+    "title": "Port · Rear panels",
+    "note": "The stencils retain their previous scale on the deeper panels. Read the seam against the printed fastener row.",
+    "limit": "Studio angle. Small mid-span slot and print contrast remain provisional.",
+    "ref": null,
+    "old": "frames/V6/stripL.webp",
+    "now": "frames/V7/stripL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     819
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stripR",
+    "title": "Starboard · Rear panels",
+    "note": "The stencils retain their previous scale on the deeper panels. Read the seam against the printed fastener row.",
+    "limit": "Studio angle. Small mid-span slot and print contrast remain provisional.",
+    "ref": null,
+    "old": "frames/V6/stripR.webp",
+    "now": "frames/V7/stripR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     819
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stripLow",
+    "title": "Port · Under the break",
+    "note": "Inspect the panel edge and its shadow from below.",
+    "limit": "Clean configuration. The open sky visible in a narrow panel clearance is distinct from the pressed lines in the paint.",
+    "ref": null,
+    "old": "frames/V6/stripLow.webp",
+    "now": "frames/V7/stripLow.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     818
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "joinL",
+    "title": "Port · Root to body",
+    "note": "See where the deeper panel meets the immobile strip below the air brake.",
+    "limit": "The short triangular transition at the tail is an estimate. Use the held light to check the surface.",
+    "ref": null,
+    "old": "frames/V6/joinL.webp",
+    "now": "frames/V7/joinL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     854
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "joinR",
+    "title": "Starboard · Root to body",
+    "note": "See where the deeper panel meets the immobile strip below the air brake.",
+    "limit": "The short triangular transition at the tail is an estimate. Use the held light to check the surface.",
+    "ref": null,
+    "old": "frames/V6/joinR.webp",
+    "now": "frames/V7/joinR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     854
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pointL",
+    "title": "Port · Tip light",
+    "note": "Inspect the lens, cap, stencil and new start of the moving part in the same frame.",
+    "limit": "The existing coloured lens follows the outer contour. The crisp edge gap is visible from this low angle.",
+    "ref": null,
+    "old": "frames/V6/pointL.webp",
+    "now": "frames/V7/pointL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     721
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pointR",
+    "title": "Starboard · Tip light",
+    "note": "Inspect the lens, cap, stencil and new start of the moving part in the same frame.",
+    "limit": "The existing coloured lens follows the outer contour. The crisp edge gap is visible from this low angle.",
+    "ref": null,
+    "old": "frames/V6/pointR.webp",
+    "now": "frames/V7/pointR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     721
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wingPort",
+    "title": "Upper roundel · Port",
+    "note": "The circular mark now has its own projection on the reshaped skin. The original stencil and the fine line are outside that projection.",
+    "limit": "View nearly normal to the wing. Compare the circle with the tip cap and lettering.",
+    "ref": null,
+    "old": "frames/V6/wingPort.webp",
+    "now": "frames/V7/wingPort.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     909
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wingStar",
+    "title": "Lower roundel · Starboard",
+    "note": "Check the underside registration on the opposite wing.",
+    "limit": "Existing colour, plate and material response. The effect of grazing light differs from the port view.",
+    "ref": null,
+    "old": "frames/V6/wingStar.webp",
+    "now": "frames/V7/wingStar.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     909
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "seeRear",
+    "title": "Tail view · Rest",
+    "note": "Compare the two inner panels above the nozzle shoulders and the symmetry of the split at midspan.",
+    "limit": "Straight rear perspective emphasizes height and hides much of the planform.",
+    "ref": null,
+    "old": "frames/V6/seeRear.webp",
+    "now": "frames/V7/seeRear.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     500
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "seeRear-373",
+    "title": "Tail view · Lowered",
+    "note": "Follow the fixed seam and the gap between moving areas. These are the same keyed poses in both files.",
+    "limit": "Existing visual demonstration. This pose is a check on the mesh and does not establish a real angle or operating sequence.",
+    "ref": null,
+    "old": "frames/V6/seeRear-373.webp",
+    "now": "frames/V7/seeRear-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     500
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "seeRear-421",
+    "title": "Tail view · Raised",
+    "note": "Follow the fixed seam and the gap between moving areas. These are the same keyed poses in both files.",
+    "limit": "Existing visual demonstration. This pose is a check on the mesh and does not establish a real angle or operating sequence.",
+    "ref": null,
+    "old": "frames/V6/seeRear-421.webp",
+    "now": "frames/V7/seeRear-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     500
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "seeLower-373-pair",
+    "title": "Below the tail · Tanks",
+    "note": "Follow the fixed seam and the gap between moving areas. These are the same keyed poses in both files.",
+    "limit": "Existing visual demonstration. This pose is a check on the mesh and does not establish a real angle or operating sequence.",
+    "ref": null,
+    "old": "frames/V6/seeLower-373-pair.webp",
+    "now": "frames/V7/seeLower-373-pair.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     500
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "stripL-373-rake",
+    "title": "Port · Light across the lowered panels",
+    "note": "Follow the fixed seam and the gap between moving areas. These are the same keyed poses in both files.",
+    "limit": "Existing visual demonstration. This pose is a check on the mesh and does not establish a real angle or operating sequence.",
+    "ref": null,
+    "old": "frames/V6/stripL-373-rake.webp",
+    "now": "frames/V7/stripL-373-rake.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     819
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "stripR-421-rake",
+    "title": "Starboard · Light across the raised panels",
+    "note": "Follow the fixed seam and the gap between moving areas. These are the same keyed poses in both files.",
+    "limit": "Existing visual demonstration. This pose is a check on the mesh and does not establish a real angle or operating sequence.",
+    "ref": null,
+    "old": "frames/V6/stripR-421-rake.webp",
+    "now": "frames/V7/stripR-421-rake.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     819
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "pointR-373",
+    "title": "Right tip · Lowered",
+    "note": "Follow the fixed seam and the gap between moving areas. These are the same keyed poses in both files.",
+    "limit": "Existing visual demonstration. This pose is a check on the mesh and does not establish a real angle or operating sequence.",
+    "ref": null,
+    "old": "frames/V6/pointR-373.webp",
+    "now": "frames/V7/pointR-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     721
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "joinL-373",
+    "title": "Port · Root lowered",
+    "note": "The lowered panel projects across the louvered grille from this angle. Use the next view to see the space between them.",
+    "limit": "The triangle seen here changes with the panel pose and the line of sight. The real aircraft’s precise travel is unknown.",
+    "ref": null,
+    "old": "frames/V6/joinL-373.webp",
+    "now": "frames/V7/joinL-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     854
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "endBelowL-373",
+    "title": "Port · Below the lowered root",
+    "note": "Follow the grille, fixed skin and panel end from the rear. The two surfaces are separated along the span.",
+    "limit": "This check addresses apparent contact in the upper view. The grille belongs to the lower fuselage.",
+    "ref": null,
+    "old": "frames/V6/endBelowL-373.webp",
+    "now": "frames/V7/endBelowL-373.webp",
+    "frame": 373,
+    "pixels": [
+     1184,
+     728
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "joinR-373",
+    "title": "Starboard · Root lowered",
+    "note": "The lowered panel projects across the louvered grille from this angle. Use the next view to see the space between them.",
+    "limit": "The triangle seen here changes with the panel pose and the line of sight. The real aircraft’s precise travel is unknown.",
+    "ref": null,
+    "old": "frames/V6/joinR-373.webp",
+    "now": "frames/V7/joinR-373.webp",
+    "frame": 373,
+    "pixels": [
+     1184,
+     722
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "grilleR-373",
+    "title": "Starboard · Below the lowered root",
+    "note": "Follow the grille, fixed skin and panel end from the rear. The two surfaces are separated along the span.",
+    "limit": "This check addresses apparent contact in the upper view. The grille belongs to the lower fuselage.",
+    "ref": null,
+    "old": "frames/V6/grilleR-373.webp",
+    "now": "frames/V7/grilleR-373.webp",
+    "frame": 373,
+    "pixels": [
+     1184,
+     728
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "grilleBack-373",
+    "title": "Rear · Both roots at 373",
+    "note": "Both inboard corners and the neighbouring lower grilles, seen against the central nozzle.",
+    "limit": "The roots are shown at one of the existing demonstration extremes.",
+    "ref": null,
+    "old": "frames/V6/grilleBack-373.webp",
+    "now": "frames/V7/grilleBack-373.webp",
+    "frame": 373,
+    "pixels": [
+     1184,
+     413
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "joinL-421",
+    "title": "Port · Root raised",
+    "note": "The raised panel projects across the louvered grille from this angle. Use the next view to see the space between them.",
+    "limit": "The triangle seen here changes with the panel pose and the line of sight. The real aircraft’s precise travel is unknown.",
+    "ref": null,
+    "old": "frames/V6/joinL-421.webp",
+    "now": "frames/V7/joinL-421.webp",
+    "frame": 421,
+    "pixels": [
+     1184,
+     722
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "endBelowL-421",
+    "title": "Port · Below the raised root",
+    "note": "Follow the grille, fixed skin and panel end from the rear. The two surfaces are separated along the span.",
+    "limit": "This check addresses apparent contact in the upper view. The grille belongs to the lower fuselage.",
+    "ref": null,
+    "old": "frames/V6/endBelowL-421.webp",
+    "now": "frames/V7/endBelowL-421.webp",
+    "frame": 421,
+    "pixels": [
+     1184,
+     728
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "joinR-421",
+    "title": "Starboard · Root raised",
+    "note": "The raised panel projects across the louvered grille from this angle. Use the next view to see the space between them.",
+    "limit": "The triangle seen here changes with the panel pose and the line of sight. The real aircraft’s precise travel is unknown.",
+    "ref": null,
+    "old": "frames/V6/joinR-421.webp",
+    "now": "frames/V7/joinR-421.webp",
+    "frame": 421,
+    "pixels": [
+     1184,
+     722
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "grilleR-421",
+    "title": "Starboard · Below the raised root",
+    "note": "Follow the grille, fixed skin and panel end from the rear. The two surfaces are separated along the span.",
+    "limit": "This check addresses apparent contact in the upper view. The grille belongs to the lower fuselage.",
+    "ref": null,
+    "old": "frames/V6/grilleR-421.webp",
+    "now": "frames/V7/grilleR-421.webp",
+    "frame": 421,
+    "pixels": [
+     1184,
+     728
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "grilleBack-421",
+    "title": "Rear · Both roots at 421",
+    "note": "Both inboard corners and the neighbouring lower grilles, seen against the central nozzle.",
+    "limit": "The roots are shown at one of the existing demonstration extremes.",
+    "ref": null,
+    "old": "frames/V6/grilleBack-421.webp",
+    "now": "frames/V7/grilleBack-421.webp",
+    "frame": 421,
+    "pixels": [
+     1184,
+     413
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V6",
   "from": "V5",
   "title": "Spine, shoulders and fin base",

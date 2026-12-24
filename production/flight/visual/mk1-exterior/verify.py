@@ -21,6 +21,48 @@ def motion(name,mode):
         for k in ('frame','controls','wheels'):assert a[k]==b[k],(a['frame'],k)
     assert not m['contacts'] and not m['findings'],list(m['contacts'])
     return dict(frames=m['nposes'],checked=m['checked'],contacts=0,matched=['controls','wheel bounds','tyre floor samples'])
+# Exact frame-one transforms, including world transforms, for the static
+# frame edits in V7 and the controls and art which inherit each frame.
+WING_POSE={
+    "CTRL_TJ_InnerEdge_L": "ff04867edbb76d198f6361cc94216ba771b5e426c6bfb3262c6fbd71c0b19044",
+    "CTRL_TJ_InnerEdge_R": "a82da3953f07a5c9d6ef94c11b328f4d8f7771d06c7ee4b1c0e1795a26f8eb74",
+    "CTRL_TJ_OuterEdge_L": "05d24adaac5a6a30c912c83312b2cff97bd44ce651189c2ee08a9bd2b90dd8aa",
+    "CTRL_TJ_OuterEdge_R": "02a8a1107e60db999ae5e4f0163081ebdcedf2f31e26d8ceb130cf65226c1d66",
+    "FRAME_TJ_InnerEdge_L": "71249abdeb4d7731a8706b32dd2cc5e8e0830d5b0df61d86ee9bb8dea27a0799",
+    "FRAME_TJ_InnerEdge_R": "b648a5fa4efaa12d4a13e389885041f4e203eb6aeea83492d75d6379161fb773",
+    "FRAME_TJ_OuterEdge_L": "5459ac484c476d2900589ecc7ed4c0f68d4e90bd9b799c90f96a8283bfee3043",
+    "FRAME_TJ_OuterEdge_R": "dfe606f724b4afaa6ce1e9725562ebdd222c5b1ea2b8496a13da70cb4009a77d",
+    "SM_TJ_InnerEdge_L": "3df57016f55f21a30c02f17eb45fd79bf110ed7e5904b00652846ec5a0ea61f8",
+    "SM_TJ_InnerEdge_R": "2b65f98260dab7cffe904cfed1aa36888f4223ad75efa6fcb891a7874926f50b",
+    "SM_TJ_OuterEdge_L": "40b72ee10855c4e1771b61eeb4978a589417e91a9853cc39c51a1c3ccac7811c",
+    "SM_TJ_OuterEdge_R": "e0c001a847bd8728c61e918c1542327e20127eb884422b69da5d7eb70f978c5d"
+}
+def wing_checks(name,original,parent,candidate,rec):
+    changes=delta(original['transforms'],candidate['transforms'])
+    def registered(side):
+        return any(v[0]=='UV_V7_Registration' for v in candidate['uv']['SM_TJ_Wing_'+side]['layers'])
+    moved=registered('L')
+    assert moved==registered('R')
+    if not moved:
+        assert not changes,changes
+        return None
+    assert changes==sorted(WING_POSE)
+    assert all(candidate['transforms'][k]==v for k,v in WING_POSE.items())
+    if 'planform' in rec['modules']:
+        assert set(delta(parent['transforms'],candidate['transforms']))==set(WING_POSE)
+    else:
+        assert not delta(parent['transforms'],candidate['transforms'])
+    w=read(W/f'tests/{name}-wing.json')
+    assert w['sha256']==candidate['source'] and w['source']==sha(Path(__file__).with_name('wing_test.py'))
+    assert w['poses']==717 and not w['crossings'] and w['tanks']
+    assert w['counts']['fixed_matrix_drift']<1e-5 and w['counts']['largest_return_error']<1e-5
+    before=read(W/f'tests/{Path(rec["parent"]).stem}-wing.json')
+    assert before['sha256']==parent['source'] and before['selected']==w['selected']
+    assert set(w['grille_span_gaps'])=={'L','R'}
+    assert all(g['low']>0. for g in w['grille_span_gaps'].values())
+    return dict(frames=w['poses'],groups=w['groups'],tests=w['counts'],crossings=0,
+                compared=before['sha256'],scope=w['scope'],script=w['source'],transforms=sorted(WING_POSE),
+                grille_span_gaps=w['grille_span_gaps'])
 def review(name,parent):
     a=audit('v1c');p=audit(parent);b=audit(name)
     rec=read(W/f'models/{name}.json')
@@ -52,7 +94,8 @@ def review(name,parent):
         else:
             assert 'scoops' in rec['modules'] and 'shoulder' in rec['modules']
     assert not delta(objects,b['objects']),delta(objects,b['objects'])
-    for key in ('visibility','transforms','owners'):
+    wing=wing_checks(name,a,p,b,rec)
+    for key in ('visibility','owners'):
         changes=delta(a[key],b[key])
         assert not changes,(key,changes)
     for key in ('images','packed'):
@@ -86,7 +129,7 @@ def review(name,parent):
                 mesh_triangle_delta=count(b)-count(p),changed_existing_materials=delta(p['material_digests'],b['material_digests']),
                 preserved=dict(actions=len(a['actions']),cabin_objects=len(cabin),cabin_materials=len(finishes),
                                original_packed_images=len(a['packed']),camera=b['scene']['camera']),
-                sampled_motion=motions,interfaces={key:len(q) for key,q in joints['frames'].items()},
+                sampled_motion=motions,wing=wing,interfaces={key:len(q) for key,q in joints['frames'].items()},
                 local_flags=0,open='Image review required. Sampled poses and nominated contacts only. DCS, LOD and export untested.')
 if __name__=='__main__':
     name,parent=sys.argv[1:]
