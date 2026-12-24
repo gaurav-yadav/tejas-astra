@@ -1,5 +1,1040 @@
 const BOOK=[
  {
+  "id": "V11",
+  "from": "V10",
+  "title": "Fin tip, rudder edges and tail-cover finish",
+  "short": "Fin and cover",
+  "sha": "0f66bb562af5640509e643c204d1acbc55163a0eda51d5669aad66e2812eaf62",
+  "shots": [
+   {
+    "id": "afpFin",
+    "title": "LA-5021 · Right side",
+    "note": "Look along the full outline from the staggered ends to the lower turn. Check the two raised points beside the break and the fin base.",
+    "limit": "Both renders use the earlier body registration. The fin sits at a different projected height from the photograph. The deployed chute in the photo is excluded from this model view.",
+    "ref": {
+     "path": "../../../References/Finish-19f/AFP-LA5021.jpg",
+     "crop": [
+      225,
+      1060,
+      1024,
+      1024
+     ],
+     "full": [
+      4095,
+      2730
+     ],
+     "label": "LA-5021 · AFP via SCMP",
+     "url": "https://www.scmp.com/week-asia/politics/article/3360123/why-india-turning-retired-jets-sustain-its-depleted-air-force"
+    },
+    "old": "frames/V10/afpFin.webp",
+    "now": "frames/V11/afpFin.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     1400
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "afpCrown",
+    "title": "LA-5021 · End details",
+    "note": "The small bright tip is low on this side. Look above it for the fine pin, then follow the thinner ledge and the recess at the front.",
+    "limit": "Both renders use the earlier body registration. The fin sits at a different projected height from the photograph. The dark parallelogram is a cast shadow whose direction is estimated.",
+    "ref": {
+     "path": "../../../References/Finish-19f/AFP-LA5021.jpg",
+     "crop": [
+      309,
+      1083,
+      510,
+      384
+     ],
+     "full": [
+      4095,
+      2730
+     ],
+     "label": "LA-5021 · AFP via SCMP",
+     "url": "https://www.scmp.com/week-asia/politics/article/3360123/why-india-turning-retired-jets-sustain-its-depleted-air-force"
+    },
+    "old": "frames/V10/afpCrown.webp",
+    "now": "frames/V11/afpCrown.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     1054
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "portCrown",
+    "title": "LA-5021 · Left tip",
+    "note": "The upper pale end is visible here. Read the front return, exposed shelf and overlap at the edges.",
+    "limit": "A short span of the port photo covers the whole cap. The ends and the thin projection are soft in the source.",
+    "ref": {
+     "path": "../../../References/Finish-19f/LA5021-port.jpg",
+     "crop": [
+      917,
+      95,
+      192,
+      109
+     ],
+     "full": [
+      1200,
+      675
+     ],
+     "label": "LA-5021 · Careers360",
+     "url": "https://news.careers360.com/afcat-2025-registration-from-june-2-afcat-cdac-in-for-284-flying-ground-staff-posts"
+    },
+    "old": "frames/V10/portCrown.webp",
+    "now": "frames/V11/portCrown.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     795
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "portFin",
+    "title": "LA-5021 · Left side",
+    "note": "The upper and lower points pick up light along the finer rudder seam. The left rim is more subdued than on the right.",
+    "limit": "Both renders use the earlier body registration. The fin sits at a different projected height from the photograph. The serial and flag artwork belong to the LA-5097 scheme.",
+    "ref": {
+     "path": "../../../References/Finish-19f/LA5021-port.jpg",
+     "crop": [
+      724,
+      93,
+      411,
+      339
+     ],
+     "full": [
+      1200,
+      675
+     ],
+     "label": "LA-5021 · Careers360",
+     "url": "https://news.careers360.com/afcat-2025-registration-from-june-2-afcat-cdac-in-for-284-flying-ground-staff-posts"
+    },
+    "old": "frames/V10/portFin.webp",
+    "now": "frames/V11/portFin.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1155
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sgCap",
+    "title": "LA-5017 · Forward quarter",
+    "note": "The two dark ends step across each other in front. Check the side silhouette against the shelf and the aft interruption.",
+    "limit": "Singapore. Local fit only. A different serial and backlighting limit any estimate of how far the ends project.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      650,
+      1104,
+      606,
+      322
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V10/sgCap.webp",
+    "now": "frames/V11/sgCap.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "usCap",
+    "title": "LA-5025 · Low forward view",
+    "note": "Follow the slope into the notched end. Look for a narrow ledge behind it and a small rear interruption.",
+    "limit": "Jodhpur. The camera is a local estimate from the tail. The two ends overlap and the view is backlit.",
+    "ref": {
+     "path": "../../../References/Exterior-25/USAF-8634217-LA5025.jpg",
+     "crop": [
+      413,
+      1513,
+      591,
+      342
+     ],
+     "full": [
+      4438,
+      2953
+     ],
+     "label": "LA-5025 · SrA Sabrina Fuller-Judd, U.S. Air Force · Jodhpur 2024",
+     "url": "https://www.dvidshub.net/image/8634217/allies-partners-showcase-aircraft-capabilities-india"
+    },
+    "old": "frames/V10/usCap.webp",
+    "now": "frames/V11/usCap.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     810
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "finClose",
+    "title": "LA-5021 · Flight view",
+    "note": "Follow the fine return around the rudder and the stippled line under the lip. The side marks keep their distance from the seam.",
+    "limit": "The profile fit is approximate. Small soft details and glare obscure the degree of relief. Compare the overall width of the return.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      130,
+      440,
+      936,
+      1040
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V10/finClose.webp",
+    "now": "frames/V11/finClose.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1555
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "base21",
+    "title": "Fin foot and end cap",
+    "note": "Compare the short angular turn low on the rudder and the marks near the end of the tube.",
+    "limit": "The photo has a trailing line and shows a different cap state. The model holds the closed pose. The line and rim may hide the rear surface.",
+    "ref": {
+     "path": "../../../References/Finish-19f/AFP-LA5021.jpg",
+     "crop": [
+      302,
+      1556,
+      719,
+      305
+     ],
+     "full": [
+      4095,
+      2730
+     ],
+     "label": "LA-5021 · AFP via SCMP",
+     "url": "https://www.scmp.com/week-asia/politics/article/3360123/why-india-turning-retired-jets-sustain-its-depleted-air-force"
+    },
+    "old": "frames/V10/base21.webp",
+    "now": "frames/V11/base21.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     594
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint21",
+    "title": "Shoulder context",
+    "note": "Check the skin and front end of the fin base. This area is carried over from V10.",
+    "limit": "The photo has stronger glints. This view checks the transition with the earlier work.",
+    "ref": {
+     "path": "../../../References/Finish-19f/AFP-LA5021.jpg",
+     "crop": [
+      864,
+      1574,
+      712,
+      353
+     ],
+     "full": [
+      4095,
+      2730
+     ],
+     "label": "LA-5021 · AFP via SCMP",
+     "url": "https://www.scmp.com/week-asia/politics/article/3360123/why-india-turning-retired-jets-sustain-its-depleted-air-force"
+    },
+    "old": "frames/V10/glint21.webp",
+    "now": "frames/V11/glint21.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     694
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "crownL",
+    "title": "Left · shelf and cap",
+    "note": "Check the thickness of the shelf and the small supports, the two ends and the crown in between.",
+    "limit": "Model inspection view. No photo registration.",
+    "ref": null,
+    "old": "frames/V10/crownL.webp",
+    "now": "frames/V11/crownL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     505
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "crownL-rake",
+    "title": "Left · raking light",
+    "note": "Look for any sudden break in the highlight across the top.",
+    "limit": "Low-angle light can exaggerate the seam and tiny bumps.",
+    "ref": null,
+    "old": "frames/V10/crownL-rake.webp",
+    "now": "frames/V11/crownL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     505
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "topFaceL",
+    "title": "Left · forward recess",
+    "note": "Look for the dark rounded end set into the stepped outer skin.",
+    "limit": "The inner surfaces and the length of the recess are provisional.",
+    "ref": null,
+    "old": "frames/V10/topFaceL.webp",
+    "now": "frames/V11/topFaceL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     758
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edgeRearL",
+    "title": "Left · rear returns",
+    "note": "Check the pair of rounded plugs, their collars and the fine overhang.",
+    "limit": "The shadowed rear face is largely hidden in the source images.",
+    "ref": null,
+    "old": "frames/V10/edgeRearL.webp",
+    "now": "frames/V11/edgeRearL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     901
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "postL",
+    "title": "Left · two points and return",
+    "note": "Check the narrow rolled rim and its short angled turn before the trailing panel meets the fixed fin.",
+    "limit": "Model inspection view. No photo registration.",
+    "ref": null,
+    "old": "frames/V10/postL.webp",
+    "now": "frames/V11/postL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1316
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "postL-rake",
+    "title": "Left · edge light",
+    "note": "Compare the raking glints on the studs, the panel face and the return.",
+    "limit": "Hard grazing light is a surface test.",
+    "ref": null,
+    "old": "frames/V10/postL-rake.webp",
+    "now": "frames/V11/postL-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1316
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "postL-373",
+    "title": "Left · rudder at 373",
+    "note": "Check how the bright edge and upper interruption travel with the trailing surface.",
+    "limit": "Art pose only. Overlap in projection can hide the clearance.",
+    "ref": null,
+    "old": "frames/V10/postL-373.webp",
+    "now": "frames/V11/postL-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     1316
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "postL-421",
+    "title": "Left · rudder at 421",
+    "note": "Check how the bright edge and upper interruption travel with the trailing surface.",
+    "limit": "Art pose only. Overlap in projection can hide the clearance.",
+    "ref": null,
+    "old": "frames/V10/postL-421.webp",
+    "now": "frames/V11/postL-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     1316
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowFinL",
+    "title": "Left · low return",
+    "note": "Look through the gap under the rudder in the side pose at 373.",
+    "limit": "Check the end-on view as well. The rim is a turned edge for appearance.",
+    "ref": null,
+    "old": "frames/V10/lowFinL.webp",
+    "now": "frames/V11/lowFinL.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     594
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowFinL-361",
+    "title": "Left · intermediate return",
+    "note": "Check the gap as the bright return passes above the fixed sill.",
+    "limit": "The frame samples one point in the interpolation.",
+    "ref": null,
+    "old": "frames/V10/lowFinL-361.webp",
+    "now": "frames/V11/lowFinL-361.webp",
+    "frame": 361,
+    "pixels": [
+     1400,
+     594
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chuteTipL",
+    "title": "Left · closed end",
+    "note": "Check the small broken outlines at the rim and the lower stripe around the turn.",
+    "limit": "Only the model views share a camera. The source supports the grouping and a change of sheen. Depth, exact order and handedness remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      2562,
+      494,
+      825,
+      466
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V10/chuteTipL.webp",
+    "now": "frames/V11/chuteTipL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     570
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chuteSkinL",
+    "title": "Left · closed edge",
+    "note": "The interrupted outlines stop short of the dark rim. Look for the change of sheen at the upper turn.",
+    "limit": "The precise outline is an interpretation of small visible interruptions.",
+    "ref": null,
+    "old": "frames/V10/chuteSkinL.webp",
+    "now": "frames/V11/chuteSkinL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     690
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chuteSkinL-empty",
+    "title": "Left · open edge",
+    "note": "Compare the paired outlines with the seated view. The marks on the moving halves use the closed surface coordinates.",
+    "limit": "The two outer halves are displayed open for inspection. This does not establish how the real cover opens.",
+    "ref": null,
+    "old": "frames/V10/chuteSkinL-empty.webp",
+    "now": "frames/V11/chuteSkinL-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     690
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chuteLipL-empty",
+    "title": "Left · end and sill",
+    "note": "The stagger and the short stroke at the base of the rudder are visible over an empty opening.",
+    "limit": "The empty opening is a diagnostic state. The inner colour is inherited.",
+    "ref": null,
+    "old": "frames/V10/chuteLipL-empty.webp",
+    "now": "frames/V11/chuteLipL-empty.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     843
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "crownR",
+    "title": "Right · shelf and cap",
+    "note": "Check the thickness of the shelf and the small supports, the two ends and the crown in between.",
+    "limit": "Model inspection view. No photo registration.",
+    "ref": null,
+    "old": "frames/V10/crownR.webp",
+    "now": "frames/V11/crownR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     505
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "crownR-rake",
+    "title": "Right · raking light",
+    "note": "Look for any sudden break in the highlight across the top.",
+    "limit": "Low-angle light can exaggerate the seam and tiny bumps.",
+    "ref": null,
+    "old": "frames/V10/crownR-rake.webp",
+    "now": "frames/V11/crownR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     505
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "topFaceR",
+    "title": "Right · forward recess",
+    "note": "Look for the dark rounded end set into the stepped outer skin.",
+    "limit": "The inner surfaces and the length of the recess are provisional.",
+    "ref": null,
+    "old": "frames/V10/topFaceR.webp",
+    "now": "frames/V11/topFaceR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     758
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edgeRearR",
+    "title": "Right · rear returns",
+    "note": "Check the pair of rounded plugs, their collars and the fine overhang.",
+    "limit": "The shadowed rear face is largely hidden in the source images.",
+    "ref": null,
+    "old": "frames/V10/edgeRearR.webp",
+    "now": "frames/V11/edgeRearR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     901
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "postR",
+    "title": "Right · two points and return",
+    "note": "Check the narrow rolled rim and its short angled turn before the trailing panel meets the fixed fin.",
+    "limit": "Model inspection view. No photo registration.",
+    "ref": null,
+    "old": "frames/V10/postR.webp",
+    "now": "frames/V11/postR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1316
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "postR-rake",
+    "title": "Right · edge light",
+    "note": "Compare the raking glints on the studs, the panel face and the return.",
+    "limit": "Hard grazing light is a surface test.",
+    "ref": null,
+    "old": "frames/V10/postR-rake.webp",
+    "now": "frames/V11/postR-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1316
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "postR-373",
+    "title": "Right · rudder at 373",
+    "note": "Check how the bright edge and upper interruption travel with the trailing surface.",
+    "limit": "Art pose only. Overlap in projection can hide the clearance.",
+    "ref": null,
+    "old": "frames/V10/postR-373.webp",
+    "now": "frames/V11/postR-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     1316
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "postR-421",
+    "title": "Right · rudder at 421",
+    "note": "Check how the bright edge and upper interruption travel with the trailing surface.",
+    "limit": "Art pose only. Overlap in projection can hide the clearance.",
+    "ref": null,
+    "old": "frames/V10/postR-421.webp",
+    "now": "frames/V11/postR-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     1316
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowFinR",
+    "title": "Right · low return",
+    "note": "Look through the gap under the rudder in the side pose at 421.",
+    "limit": "Check the end-on view as well. The rim is a turned edge for appearance.",
+    "ref": null,
+    "old": "frames/V10/lowFinR.webp",
+    "now": "frames/V11/lowFinR.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     594
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowFinR-409",
+    "title": "Right · intermediate return",
+    "note": "Check the gap as the bright return passes above the fixed sill.",
+    "limit": "The frame samples one point in the interpolation.",
+    "ref": null,
+    "old": "frames/V10/lowFinR-409.webp",
+    "now": "frames/V11/lowFinR-409.webp",
+    "frame": 409,
+    "pixels": [
+     1400,
+     594
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chuteTipR",
+    "title": "Right · closed end",
+    "note": "Check the small broken outlines at the rim and the lower stripe around the turn.",
+    "limit": "Only the model views share a camera. The source supports the grouping and a change of sheen. Depth, exact order and handedness remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      190,
+      1076,
+      689,
+      336
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V10/chuteTipR.webp",
+    "now": "frames/V11/chuteTipR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     570
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chuteSkinR",
+    "title": "Right · closed edge",
+    "note": "The interrupted outlines stop short of the dark rim. Look for the change of sheen at the upper turn.",
+    "limit": "The precise outline is an interpretation of small visible interruptions.",
+    "ref": null,
+    "old": "frames/V10/chuteSkinR.webp",
+    "now": "frames/V11/chuteSkinR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     690
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chuteSkinR-empty",
+    "title": "Right · open edge",
+    "note": "Compare the paired outlines with the seated view. The marks on the moving halves use the closed surface coordinates.",
+    "limit": "The two outer halves are displayed open for inspection. This does not establish how the real cover opens.",
+    "ref": null,
+    "old": "frames/V10/chuteSkinR-empty.webp",
+    "now": "frames/V11/chuteSkinR-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     690
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chuteLipR-empty",
+    "title": "Right · end and sill",
+    "note": "The stagger and the short stroke at the base of the rudder are visible over an empty opening.",
+    "limit": "The empty opening is a diagnostic state. The inner colour is inherited.",
+    "ref": null,
+    "old": "frames/V10/chuteLipR-empty.webp",
+    "now": "frames/V11/chuteLipR-empty.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     843
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "endBlock",
+    "title": "End details from the front",
+    "note": "Follow the two offset round ends into the common centre web.",
+    "limit": "The exact arrangement hidden behind the front lip is provisional.",
+    "ref": null,
+    "old": "frames/V10/endBlock.webp",
+    "now": "frames/V11/endBlock.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     943
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bladeUp",
+    "title": "Top-down inspection",
+    "note": "Check the shelf pair and the contrast of the small tip against the fin.",
+    "limit": "Overhead inspection of the model only.",
+    "ref": null,
+    "old": "frames/V10/bladeUp.webp",
+    "now": "frames/V11/bladeUp.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     830
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turnFin",
+    "title": "From behind · neutral",
+    "note": "Check the lower recess with the fin viewed nearly on edge.",
+    "limit": "The oblique projection can bring two pieces together visually. The lower side views separate them.",
+    "ref": null,
+    "old": "frames/V10/turnFin.webp",
+    "now": "frames/V11/turnFin.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1571
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turnFin-373",
+    "title": "From behind · 373",
+    "note": "Check the lower recess with the fin viewed nearly on edge.",
+    "limit": "The oblique projection can bring two pieces together visually. The lower side views separate them.",
+    "ref": null,
+    "old": "frames/V10/turnFin-373.webp",
+    "now": "frames/V11/turnFin-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     1571
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turnFin-421",
+    "title": "From behind · 421",
+    "note": "Check the lower recess with the fin viewed nearly on edge.",
+    "limit": "The oblique projection can bring two pieces together visually. The lower side views separate them.",
+    "ref": null,
+    "old": "frames/V10/turnFin-421.webp",
+    "now": "frames/V11/turnFin-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     1571
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "endOn",
+    "title": "Sill from behind · turn",
+    "note": "Look for separation from the fixed spine along the bottom edge.",
+    "limit": "A model inspection view checking the return in motion.",
+    "ref": null,
+    "old": "frames/V10/endOn.webp",
+    "now": "frames/V11/endOn.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     628
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "endOn-397",
+    "title": "Sill from behind · return",
+    "note": "Look for separation from the fixed spine along the bottom edge.",
+    "limit": "A model inspection view checking the return in motion.",
+    "ref": null,
+    "old": "frames/V10/endOn-397.webp",
+    "now": "frames/V11/endOn-397.webp",
+    "frame": 397,
+    "pixels": [
+     1400,
+     628
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "finClose-shade",
+    "title": "Flight view · shade",
+    "note": "Compare the width of the glints and dots when the direct light is reduced.",
+    "limit": "Same framing as the flight view with soft light.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      130,
+      440,
+      936,
+      1040
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V10/finClose-shade.webp",
+    "now": "frames/V11/finClose-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1555
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "chuteAft",
+    "title": "Closed cover split",
+    "note": "Check both painted sides and the original centre split from behind.",
+    "limit": "No claim of exact radius or split thickness.",
+    "ref": null,
+    "old": "frames/V10/chuteAft.webp",
+    "now": "frames/V11/chuteAft.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     765
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chuteAft-empty",
+    "title": "Open cover split",
+    "note": "Check where the new lower stripe ends on each exposed half.",
+    "limit": "The open halves are shown without a canopy or lines as an inspection state.",
+    "ref": null,
+    "old": "frames/V10/chuteAft-empty.webp",
+    "now": "frames/V11/chuteAft-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     765
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fortyEight-pair",
+    "title": "48 · Left fin and skin",
+    "note": "Step back from the close views and check the fin, shoulder, closed brake and rounded rear cap together.",
+    "limit": "The overlap with the wing and tank differs from LA-5022. Some of the crest is off screen.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      112,
+      0,
+      3550,
+      1430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V11/before-fortyEight-pair.webp",
+    "now": "frames/V11/fortyEight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     564
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fourRight-pair",
+    "title": "Right quarter",
+    "note": "Compare the fading surface marks along the rear body and fin foot.",
+    "limit": "LA-5021 is in different lighting. The fin tip is outside the crop.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      0,
+      865,
+      1910,
+      840
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V11/before-fourRight-pair.webp",
+    "now": "frames/V11/fourRight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     616
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear54-pair",
+    "title": "54 · Tail from behind",
+    "note": "Compare the narrow tail base with the upper skin, tank pair and open brakes. The tip falls outside this view.",
+    "limit": "Photo roll, wheel contact and heat haze differ. The source carries extra items outside the visual scope.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      28,
+      695,
+      2290,
+      955
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.015",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V10/rear54-pair.webp",
+    "now": "frames/V11/rear54-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     584
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rearGlide",
+    "title": "Whole rear quarter",
+    "note": "Inspect the surface changes at a wider distance.",
+    "limit": "No photographic registration.",
+    "ref": null,
+    "old": "frames/V11/before-rearGlide.webp",
+    "now": "frames/V11/rearGlide.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     702
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V10",
   "from": "V9",
   "title": "Aft skin, brake surrounds and fin-base wear",

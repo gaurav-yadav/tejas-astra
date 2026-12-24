@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V11 · Fin and cover.** V11 refines the fin tip, narrows the rudder seam and separates the cover markings from the moving rim. [Review](evidence/mk1-exterior/review.html#V11/afpFin/photo) · [Checks and limits](evidence/mk1-exterior/log/V11.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V10 · Rear skin.** V10 brings the body markings, worn brake plates and fine rows below the fin into the rear-quarter close-ups. [Review](evidence/mk1-exterior/review.html#V10/flashL-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V10.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V9 · Tank fairings.** The optional tanks now have longer, tapered fairings, darker caps, broken seams and new markings. Their hulls and positions are unchanged. [Review](evidence/mk1-exterior/review.html#V9/nearApron-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V9.md) · [Build history](evidence/mk1-exterior/README.md).

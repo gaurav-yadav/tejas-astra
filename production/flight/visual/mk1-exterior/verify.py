@@ -125,12 +125,48 @@ def check_images(name,original,parent,b,rec):
             image='TJ • V10 • '+k
             assert use[image]==[slot(label)] and b['images'][image][-1]==1
             bindings[image]=use[image]
+        if 'TJ • V11 • Fin coat' in b['packed']:
+            def links(label,names):
+                image='TJ • '+label
+                assert len(names)==len(set(names))
+                assert use[image]==sorted(names) and b['images'][image][-1]==len(names)
+                bindings[image]=use[image]
+            assert all(slot('V1_Chute'+state+'_'+side)==slot('V1_ChuteClosed_L')
+                       for side in 'LR' for state in ('Open','Closed'))
+            for label in ('V11 • Fin coat','Fin sheen','V05 • Fin relief','V20 • Fin'):
+                links(label,[slot('Fin'),slot('FinRear')])
+            links('V11 • End paint',[slot('FinBase'),slot('V1_ChuteClosed_L')])
+            if 'fin_coat' in rec['modules']:
+                assert set(b['packed'])-set(parent['packed'])=={'TJ • V11 • Fin coat','TJ • V11 • End paint'}
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
         if image in bindings:check[-1]=len(bindings[image])
         assert check==b['images'][image],image
     return bindings
+
+
+def tail_check(name,b,rec):
+    if 'crown_detail' not in rec['modules']:return None
+    f=read(W/f'tests/{name}-fin.json')
+    assert f['sha256']==b['source'] and f['source']==sha(Path(__file__).with_name('fin_test.py'))
+    assert f['poses']==385 and f['span']==[349,445,.25] and not f['contacts']
+    assert abs(f['apex']-4.666)<1e-6 and f['return_drift']<1e-6
+    assert len(f['moving'])==9 and f['checks']==385*9*19
+    for side in 'LR':
+        key='V11_RudderLip_'+side
+        n,p,q=f['strip_vertices']['FinStrip_'+side]
+        assert n==26 and .001<p<=q<.00131
+        assert f['moving_touch'][key] and key in f['moving']
+        for part,fixed in [('FinGlint_'+side,'V11_CrownBack'),('CapStrip_'+side,'Fin'),
+                           ('V11_Cheek_'+side,'Fin'),('V11_Cheek_'+side,'CapStrip_'+side),
+                           ('V11_CrownFront_'+side,'FinCap'),('V11_CrownPin','V11_CrownBack'),
+                           ('V11_CrownBack','Fin'),('FinCap','Fin')]:
+            assert f['fixed_touch'][part][fixed]
+    for part in rec['added']+['SM_TJ_Fin','SM_TJ_FinCap','SM_TJ_FinInnerEdge']:
+        t=b['topology'][part]
+        assert not t['nonmanifold_edges'] and t['signed_volume']>0
+    return f
 
 
 def review(name,parent):
@@ -198,7 +234,7 @@ def review(name,parent):
                 mesh_triangle_delta=count(b)-count(p),changed_existing_materials=delta(p['material_digests'],b['material_digests']),
                 preserved=dict(actions=len(a['actions']),cabin_objects=len(cabin),cabin_materials=len(finishes),
                                original_packed_images=len(a['packed']),camera=b['scene']['camera']),
-                sampled_motion=motions,wing=wing,interfaces={key:len(q) for key,q in joints['frames'].items()},
+                sampled_motion=motions,wing=wing,fin=tail_check(name,b,rec),interfaces={key:len(q) for key,q in joints['frames'].items()},
                 local_flags=0,open='Image review required. Sampled poses and nominated contacts only. DCS, LOD and export untested.')
 if __name__=='__main__':
     name,parent=sys.argv[1:]

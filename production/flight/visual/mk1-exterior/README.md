@@ -79,3 +79,9 @@ Compare `'nearApron+'`, `'broadside+'`, `'panel25+'`, `'rear54+'`, `'sgpWall+'`,
 In isolated background Blender run `plate_paint.py` on the V9 copy once to write the plate coordinates under the local art directory. Draw the maps with the project interpreter using `base_paint.py`, `plate_paint.py`, `aft_paint.py` and `aft_marks.py`. Run `build.py` on V9 with modules `base_paint plate_paint aft_paint aft_marks` in that order. Repeat the V9 checks. The reopened audit also records which materials refer to each packed image.
 
 Compare `'flashL+'`, `'flashR+'`, `'fortyEight+'`, `'buttonsR^'`, `rubL`, `'upLeafL@589'`, `upLeafR` and `topsR`. See the [art choices and review](../../../evidence/mk1-exterior/log/V10.md).
+
+## V11 · Crown, rudder and cover
+
+Draw the two sheets offline with `fin_coat.py` and `end_ink.py`. Run `build.py` on the V10 save and digest with modules `crown_detail fin_coat end_ink`. The rear cap takes the existing fin through the new shell and retains a tapered lip. The movable bright returns are parented to the existing rudder control. No new action is required.
+
+Run `fin_test.py` in background Blender on the reopened copy in addition to the V10 checks. It writes the named parts, fixed contacts, moving samples, strip and return checks to the local tests directory. Inspect `afpCrown`, `portCrown`, `sgCap`, `usCap`, `lowFinL`, `'lowFinR@409'`, `endOn`, `postR`, `chuteSkinL` and `'chuteSkinL!'` beside the [photo notes](../../../evidence/mk1-exterior/log/V11.md).
