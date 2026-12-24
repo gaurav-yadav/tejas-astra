@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V16 · Wing leading edges.** Replaces the narrow front rim with three rounded fixed panels, including the inboard notch, short lower returns and repositioned lettering on both wings. [Review](evidence/mk1-exterior/review.html#V16/awStrip-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V16.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V15 · Wing finish.** Softens the upper wing crests and moves the red centres and lettering away from the rim, with a separate wash on each wing, small amber numbers and recessed cover rings. [Review](evidence/mk1-exterior/review.html#V15/upperML/photo) · [Checks and limits](evidence/mk1-exterior/log/V15.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V14 · Nose brace.** The lowered nose leg now exposes a stepped diagonal, two narrow attachments and a painted inner panel. The dark blade behind it stays visible with the doors closed. [Review](evidence/mk1-exterior/review.html#V14/portLink-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V14.md) · [Build history](evidence/mk1-exterior/README.md).

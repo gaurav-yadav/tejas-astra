@@ -1,5 +1,1250 @@
 const BOOK=[
  {
+  "id": "V16",
+  "from": "V15",
+  "title": "Three shallow leading panels from root notch to tip",
+  "short": "Wing leading edges",
+  "sha": "41ed7432c1940a4b6fbe9c75a20337f994ce6c40389b3feaf3d9c36a2852eaa6",
+  "shots": [
+   {
+    "id": "awStrip-pair",
+    "title": "12:51 · Three strips",
+    "note": "Start with the short notch above the red centre. Two cross seams divide the narrow band into three sections, with one small print on each.",
+    "limit": "The near-plan projection favours the wing corners. The canopy, tank overlap and aft join still show a residual shift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      1670,
+      391,
+      1702,
+      787
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V15/awStrip-pair.webp",
+    "now": "frames/V16/awStrip-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     647
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aeroL",
+    "title": "Aero India · Near wing",
+    "note": "Compare the depth of the lighter strip between edge and seam, then the spacing to the roundel. The old forward rule was much closer to the rim.",
+    "limit": "The photograph has harder light and a small additional marking at the trailing edge. The exact aircraft identity is open.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      271,
+      76,
+      588,
+      329
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V15/aeroL.webp",
+    "now": "frames/V16/aeroL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     783
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aeroR",
+    "title": "Aero India · Opposite wing",
+    "note": "Check the second outline and three narrow sections as the light moves around the leading lip.",
+    "limit": "The source puts this wing in heavy shadow. The crop cannot settle individual tiny marks.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      261,
+      551,
+      599,
+      327
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V15/aeroR.webp",
+    "now": "frames/V16/aeroR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     764
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aeroTooth",
+    "title": "Aero India · Inboard end",
+    "note": "Follow the short cut aft, then its turn toward the tip. The first swept stencil now sits on a broader panel.",
+    "limit": "The prominent diagonal lettering on the shoulder in this photo is not clear across other aircraft. It stays off the fictional scheme.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      554,
+      212,
+      308,
+      209
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V15/aeroTooth.webp",
+    "now": "frames/V16/aeroTooth.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     950
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aeroJoins",
+    "title": "Aero India · Cross seams",
+    "note": "The two breaks now pass around the lip at a shallow slant, with the corner light beyond the last panel.",
+    "limit": "The photo does not fix the profile of the edge or the three-dimensional depth of the splits.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      343,
+      118,
+      361,
+      214
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V15/aeroJoins.webp",
+    "now": "frames/V16/aeroJoins.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     830
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aeroPlan",
+    "title": "Aero India · Full fit",
+    "note": "Compare the two whole leading outlines before looking at details. The original plan registration is retained.",
+    "limit": "Sun, deflections, outboard equipment and the small roundels at the rear differ.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      0,
+      0,
+      1440,
+      960
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V15/aeroPlan.webp",
+    "now": "frames/V16/aeroPlan.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "awBank-pair",
+    "title": "12:51 · Full bank",
+    "note": "Use the visible wing corners, nose tip and canopy as context. Judge the thin panels at the scale of the aircraft.",
+    "limit": "The photograph clips the tail and a tip. The tank appears farther forward in this projection. The rest of the wing fit is also approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V15/awBank-pair.webp",
+    "now": "frames/V16/awBank-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "awTooth-pair",
+    "title": "12:51 · Notch",
+    "note": "A short darker line enters the wing immediately before the first long seam.",
+    "limit": "The shadow is softer in the model. The reference is cropped from a moving image.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      1702,
+      723,
+      837,
+      430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V15/awTooth-pair.webp",
+    "now": "frames/V16/awTooth-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     719
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "awBreaks-pair",
+    "title": "12:51 · Outer divisions",
+    "note": "Look for the two breaks at different distances from the tip. The text follows the slope of each panel.",
+    "limit": "The last marks are close to the resolution limit of the footage. The fine cuts are interpretive.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      2151,
+      476,
+      944,
+      477
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V15/awBreaks-pair.webp",
+    "now": "frames/V16/awBreaks-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     707
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "awFar-pair",
+    "title": "12:51 · Other side",
+    "note": "Trace the lower outline in the frame and the subtle change from the inboard notch to the next panel.",
+    "limit": "Caption, bank and near tank obscure part of the edge. One outer end is cropped.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      1778,
+      1350,
+      1534,
+      776
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V15/awFar-pair.webp",
+    "now": "frames/V16/awFar-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     708
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "mediaLE",
+    "title": "SunMedia · Near edge",
+    "note": "Compare the first step, two transverse grooves and slight difference in level between the three noses.",
+    "limit": "The model uses a nearly seated pose. The photographed seams have stronger shadows and a warmer cast.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      2912,
+      2154,
+      1997,
+      751
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V16/before-mediaLE.webp",
+    "now": "frames/V16/mediaLE.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     526
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sunSlot",
+    "title": "SunMedia · Inboard shadow",
+    "note": "The joint turns back at the shoulder. Compare its width where it meets the light on the forward edge.",
+    "limit": "Foreshortening changes the apparent angle. The photograph has a deeper, longer dark wedge.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      2802,
+      2477,
+      876,
+      423
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V15/sunSlot.webp",
+    "now": "frames/V16/sunSlot.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     676
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sunJoin",
+    "title": "SunMedia · Mid and outer breaks",
+    "note": "Trace the two crossing lines over the rounded front and check the inscription centres.",
+    "limit": "Both steps are more pronounced in the photograph. The six small points are much clearer in the Ministry banks.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      3570,
+      2470,
+      1196,
+      443
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V15/sunJoin.webp",
+    "now": "frames/V16/sunJoin.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     519
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperML",
+    "title": "LA-5018 · Port",
+    "note": "Compare the tip and amber 2 against the new front breaks. The narrow strip carries three prints.",
+    "limit": "The photographed panels stand clear. This model holds the quieter fixed pose seen at 12:51.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1572,
+      1368,
+      2064,
+      1196
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V16/before-upperML.webp",
+    "now": "frames/V16/upperML.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     811
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperMR",
+    "title": "LA-5018 · Starboard",
+    "note": "Check the swept strip on the opposite side with the green light and the red wing circle as landmarks.",
+    "limit": "Apparent panel width varies with roll, camera elevation and surface pose.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1362,
+      130,
+      1458,
+      1095
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V16/before-upperMR.webp",
+    "now": "frames/V16/upperMR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1051
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "modStrip",
+    "title": "LA-5018 · More exposed strip",
+    "note": "Look for three small interruptions on the second panel and another three on the third. The middle marks are wider.",
+    "limit": "There is a strong open shadow in the reference. The fixed model has narrower interrupted accents.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1982,
+      1770,
+      1398,
+      766
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V15/modStrip.webp",
+    "now": "frames/V16/modStrip.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     767
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "modNotch",
+    "title": "LA-5018 · Open shadow",
+    "note": "Compare the position of the inner turn relative to the red disc and the pale margin behind the strip.",
+    "limit": "The dark open area in this source is substantially larger. This study does not model that pose.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1898,
+      1632,
+      629,
+      360
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V15/modNotch.webp",
+    "now": "frames/V16/modNotch.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     801
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "modMarks",
+    "title": "LA-5018 · Six points",
+    "note": "Use the terminal and middle points to judge spacing on the two outer segments. The strip catches a broken highlight behind the joint.",
+    "limit": "The photograph has greater contrast. These marks suggest a recess. Their construction remains unresolved.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      2512,
+      2006,
+      836,
+      460
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V15/modMarks.webp",
+    "now": "frames/V16/modMarks.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     770
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "modFar",
+    "title": "LA-5018 · Reverse light",
+    "note": "Check whether the breaks and clusters stay coherent on the far wing.",
+    "limit": "The foreshortened bank leaves the inboard depth uncertain. The panel opening differs.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1378,
+      231,
+      683,
+      729
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V15/modFar.webp",
+    "now": "frames/V16/modFar.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1494
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge15-pair",
+    "title": "14:16 · Lower outline",
+    "note": "Follow the slender return along the bright side of the swept edge, using the roundel and wing corner as anchors.",
+    "limit": "The light and other carried equipment create different shadows on the real wing. The paired strokes are estimated.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      600,
+      398,
+      1117,
+      660
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V15/edge15-pair.webp",
+    "now": "frames/V16/edge15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     827
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge15tip-pair",
+    "title": "14:16 · Tip from below",
+    "note": "Look for the outermost transition before the corner light. Compare the distance from the joint to the roundel.",
+    "limit": "Several parts obscure the real strip. Tonal differences are most useful here.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      727,
+      382,
+      769,
+      447
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V15/edge15tip-pair.webp",
+    "now": "frames/V16/edge15tip-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     814
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge15",
+    "title": "14:16 · Lower wing without tanks",
+    "note": "Same camera with the optional tanks hidden. Trace the return through the area usually in shadow.",
+    "limit": "The source is unchanged and still carries tanks. The configurations differ by design.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      600,
+      398,
+      1117,
+      660
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V15/edge15.webp",
+    "now": "frames/V16/edge15.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     827
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "closedSweptL",
+    "title": "Port · Swept face",
+    "note": "Read the three prints and the stagger across the edge in the broad reflection.",
+    "limit": "A display view of the fixed shape. The panels have no independent motion.",
+    "ref": null,
+    "old": "frames/V15/closedSweptL.webp",
+    "now": "frames/V16/closedSweptL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     607
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "closedSweptR",
+    "title": "Starboard · Swept face",
+    "note": "Read the three prints and the stagger across the edge in the broad reflection.",
+    "limit": "A display view of the fixed shape. The panels have no independent motion.",
+    "ref": null,
+    "old": "frames/V15/closedSweptR.webp",
+    "now": "frames/V16/closedSweptR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     607
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "quarterLipL",
+    "title": "Port · Inner notch",
+    "note": "Check the short dark cut where the bright front roll starts. The old raised line near the intake is gone.",
+    "limit": "Some narrow seams in the adjoining fixed area stop short of the new groove.",
+    "ref": null,
+    "old": "frames/V15/quarterLipL.webp",
+    "now": "frames/V16/quarterLipL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     675
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "quarterLipR",
+    "title": "Starboard · Inner notch",
+    "note": "Check the short dark cut where the bright front roll starts. The old raised line near the intake is gone.",
+    "limit": "Some narrow seams in the adjoining fixed area stop short of the new groove.",
+    "ref": null,
+    "old": "frames/V15/quarterLipR.webp",
+    "now": "frames/V16/quarterLipR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     675
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "outerLipL",
+    "title": "Port · Outer margin",
+    "note": "Find the mid-panel mark with the tiny lighter centre. Check how the grey changes against the roundel.",
+    "limit": "Contrast is a compromise between the open bank and the nearly closed views.",
+    "ref": null,
+    "old": "frames/V15/outerLipL.webp",
+    "now": "frames/V16/outerLipL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     699
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "outerLipR",
+    "title": "Starboard · Outer margin",
+    "note": "Find the mid-panel mark with the tiny lighter centre. Check how the grey changes against the roundel.",
+    "limit": "Contrast is a compromise between the open bank and the nearly closed views.",
+    "ref": null,
+    "old": "frames/V15/outerLipR.webp",
+    "now": "frames/V16/outerLipR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     699
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lapFirstL",
+    "title": "Port · First cross joint",
+    "note": "The dark joint carries around the radius. The surface sheen changes a little across the divide.",
+    "limit": "The brightness of the rim and the step in height are estimates.",
+    "ref": null,
+    "old": "frames/V15/lapFirstL.webp",
+    "now": "frames/V16/lapFirstL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     762
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lapFirstR",
+    "title": "Starboard · First cross joint",
+    "note": "The dark joint carries around the radius. The surface sheen changes a little across the divide.",
+    "limit": "The brightness of the rim and the step in height are estimates.",
+    "ref": null,
+    "old": "frames/V15/lapFirstR.webp",
+    "now": "frames/V16/lapFirstR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     762
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lapLastL",
+    "title": "Port · Second cross joint",
+    "note": "Trace the second division from the upper seam to the lower edge. Check the reflection immediately before the end.",
+    "limit": "The shape of the folded return is provisional.",
+    "ref": null,
+    "old": "frames/V15/lapLastL.webp",
+    "now": "frames/V16/lapLastL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     645
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lapLastR",
+    "title": "Starboard · Second cross joint",
+    "note": "Trace the second division from the upper seam to the lower edge. Check the reflection immediately before the end.",
+    "limit": "The shape of the folded return is provisional.",
+    "ref": null,
+    "old": "frames/V15/lapLastR.webp",
+    "now": "frames/V16/lapLastR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     645
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aroundTipL",
+    "title": "Port · Tip transition",
+    "note": "Look at the narrow edge between the last strip and the existing coloured glass.",
+    "limit": "The lamp housing is unchanged. This inspection checks the revised transition beside the glass.",
+    "ref": null,
+    "old": "frames/V15/aroundTipL.webp",
+    "now": "frames/V16/aroundTipL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     744
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aroundTipR",
+    "title": "Starboard · Tip transition",
+    "note": "Look at the narrow edge between the last strip and the existing coloured glass.",
+    "limit": "The lamp housing is unchanged. This inspection checks the revised transition beside the glass.",
+    "ref": null,
+    "old": "frames/V15/aroundTipR.webp",
+    "now": "frames/V16/aroundTipR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     744
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lineFrontL",
+    "title": "Port · Front silhouette",
+    "note": "Read the rolled profile across the span where the cross seams meet the light.",
+    "limit": "A low camera exaggerates the thickness of the highlight.",
+    "ref": null,
+    "old": "frames/V15/lineFrontL.webp",
+    "now": "frames/V16/lineFrontL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     491
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lineFrontR",
+    "title": "Starboard · Front silhouette",
+    "note": "Read the rolled profile across the span where the cross seams meet the light.",
+    "limit": "A low camera exaggerates the thickness of the highlight.",
+    "ref": null,
+    "old": "frames/V15/lineFrontR.webp",
+    "now": "frames/V16/lineFrontR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     491
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wingFaceL",
+    "title": "Port · Whole surface",
+    "note": "Check the scale of the interruptions and the relative weight of the fixed and moving surfaces.",
+    "limit": "Under this light the dark points can stand out more than in the distant footage.",
+    "ref": null,
+    "old": "frames/V16/before-wingFaceL.webp",
+    "now": "frames/V16/wingFaceL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     836
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wingFaceR",
+    "title": "Starboard · Whole surface",
+    "note": "Check the scale of the interruptions and the relative weight of the fixed and moving surfaces.",
+    "limit": "Under this light the dark points can stand out more than in the distant footage.",
+    "ref": null,
+    "old": "frames/V16/before-wingFaceR.webp",
+    "now": "frames/V16/wingFaceR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     836
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "underSweptL",
+    "title": "Port · Lower wing",
+    "note": "Trace the short return in shadow and the longer cover silhouettes farther aft.",
+    "limit": "The underside has fewer resolved cues than the upper surface.",
+    "ref": null,
+    "old": "frames/V15/underSweptL.webp",
+    "now": "frames/V16/underSweptL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     648
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "underSweptR",
+    "title": "Starboard · Lower wing",
+    "note": "Trace the short return in shadow and the longer cover silhouettes farther aft.",
+    "limit": "The underside has fewer resolved cues than the upper surface.",
+    "ref": null,
+    "old": "frames/V15/underSweptR.webp",
+    "now": "frames/V16/underSweptR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     648
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "underJoinL",
+    "title": "Port · Lower divisions",
+    "note": "Follow the lower edge past the small paired marks toward the lamp.",
+    "limit": "The plate positions are clearer than the spacing of these small accents.",
+    "ref": null,
+    "old": "frames/V15/underJoinL.webp",
+    "now": "frames/V16/underJoinL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     570
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "underJoinR",
+    "title": "Starboard · Lower divisions",
+    "note": "Follow the lower edge past the small paired marks toward the lamp.",
+    "limit": "The plate positions are clearer than the spacing of these small accents.",
+    "ref": null,
+    "old": "frames/V15/underJoinR.webp",
+    "now": "frames/V16/underJoinR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     570
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "underDogL",
+    "title": "Port · Lower root",
+    "note": "Check the change of direction near the intake from a low angle.",
+    "limit": "The exact shadow in this corner is a visual estimate.",
+    "ref": null,
+    "old": "frames/V15/underDogL.webp",
+    "now": "frames/V16/underDogL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     773
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "underDogR",
+    "title": "Starboard · Lower root",
+    "note": "Check the change of direction near the intake from a low angle.",
+    "limit": "The exact shadow in this corner is a visual estimate.",
+    "ref": null,
+    "old": "frames/V15/underDogR.webp",
+    "now": "frames/V16/underDogR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     773
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "closedSweptL-rake",
+    "title": "Port · Swept face in low light",
+    "note": "Compare the reading direction and the highlight through the whole row.",
+    "limit": "Grazing light emphasizes the leading roll.",
+    "ref": null,
+    "old": "frames/V15/closedSweptL-rake.webp",
+    "now": "frames/V16/closedSweptL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     607
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "closedSweptR-rake",
+    "title": "Starboard · Swept face in low light",
+    "note": "Compare the reading direction and the highlight through the whole row.",
+    "limit": "Grazing light emphasizes the leading roll.",
+    "ref": null,
+    "old": "frames/V15/closedSweptR-rake.webp",
+    "now": "frames/V16/closedSweptR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     607
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "lapFirstL-rake",
+    "title": "Port · First joint in low light",
+    "note": "Inspect the intersection of the new seams and the small point just aft of the leading face.",
+    "limit": "A close inspection under a harder light.",
+    "ref": null,
+    "old": "frames/V15/lapFirstL-rake.webp",
+    "now": "frames/V16/lapFirstL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     762
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "lapFirstR-rake",
+    "title": "Starboard · First joint in low light",
+    "note": "Inspect the intersection of the new seams and the small point just aft of the leading face.",
+    "limit": "A close inspection under a harder light.",
+    "ref": null,
+    "old": "frames/V15/lapFirstR-rake.webp",
+    "now": "frames/V16/lapFirstR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     762
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "top",
+    "title": "Planform",
+    "note": "Compare both front strips and the shape near the lamps.",
+    "limit": "Near-plan model inspection. The banked references do not establish a true plan.",
+    "ref": null,
+    "old": "frames/V16/before-top.webp",
+    "now": "frames/V16/top.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly",
+    "title": "Underneath",
+    "note": "Look along both front edges and check the rest of the underside for paint spill.",
+    "limit": "The optional tanks are hidden.",
+    "ref": null,
+    "old": "frames/V16/before-belly.webp",
+    "now": "frames/V16/belly.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank-pair",
+    "title": "Full bank with tanks",
+    "note": "Check the new profile in flight at a wider angle with the two tanks visible.",
+    "limit": "The original tank positions and paint remain for comparison.",
+    "ref": null,
+    "old": "frames/V16/before-bank-pair.webp",
+    "now": "frames/V16/bank-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     766
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aroundTipL-rake",
+    "title": "Port · Glass in low light",
+    "note": "Look for a continuous rolled highlight up to the front of the glass.",
+    "limit": "The glint in the lamp belongs to the same original lens as V15.",
+    "ref": null,
+    "old": "frames/V15/aroundTipL-rake.webp",
+    "now": "frames/V16/aroundTipL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     744
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cornerUnderL",
+    "title": "Port · Lower corner",
+    "note": "Trace the dark groove as it curls under the wing. Check the blend into the pale frame of the lens.",
+    "limit": "Panel depth and the shape behind the lens are estimates.",
+    "ref": null,
+    "old": "frames/V15/cornerUnderL.webp",
+    "now": "frames/V16/cornerUnderL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     753
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aroundTipR-rake",
+    "title": "Starboard · Glass in low light",
+    "note": "Look for a continuous rolled highlight up to the front of the glass.",
+    "limit": "The glint in the lamp belongs to the same original lens as V15.",
+    "ref": null,
+    "old": "frames/V15/aroundTipR-rake.webp",
+    "now": "frames/V16/aroundTipR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     744
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cornerUnderR",
+    "title": "Starboard · Lower corner",
+    "note": "Trace the dark groove as it curls under the wing. Check the blend into the pale frame of the lens.",
+    "limit": "Panel depth and the shape behind the lens are estimates.",
+    "ref": null,
+    "old": "frames/V15/cornerUnderR.webp",
+    "now": "frames/V16/cornerUnderR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     753
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "beamFront",
+    "title": "Level head-on",
+    "note": "Check that the three front panels each side form a single silhouette from directly ahead.",
+    "limit": "A long lens in the studio. The original gear-up pose is unchanged.",
+    "ref": null,
+    "old": "frames/V15/beamFront.webp",
+    "now": "frames/V16/beamFront.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     571
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slantCutL",
+    "title": "Port · Inner corner",
+    "note": "Trace the panel end around the inboard turn and look for light leaks or a detached strip.",
+    "limit": "This is the edge of one continuous wing mesh. The exact depth and turn are provisional.",
+    "ref": null,
+    "old": "frames/V15/slantCutL.webp",
+    "now": "frames/V16/slantCutL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     705
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slantCutR",
+    "title": "Starboard · Inner corner",
+    "note": "Trace the panel end around the inboard turn and look for light leaks or a detached strip.",
+    "limit": "This is the edge of one continuous wing mesh. The exact depth and turn are provisional.",
+    "ref": null,
+    "old": "frames/V15/slantCutR.webp",
+    "now": "frames/V16/slantCutR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     705
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V15",
   "from": "V14",
   "title": "Softening the wing crest and restoring the upper paint",

@@ -557,7 +557,45 @@ def top_marks(pose):
             pose.review.append(dict(frame=pose.frame,a=mark,reason='upper marks need seating check',
                                     low=low,high=high))
 
+def strip_faces(pose):
+    """Check all eight old curves against the new high and low edge slots."""
+    for side in 'LR':
+        host='SM_TJ_Wing_'+side
+        skin=pose.surface(host)
+        primary=pose.scene.objects[host].data
+        primary.calc_loop_triangles()
+        coords=primary.uv_layers['UV_V16_Band'].uv
+        sign=1 if side=='L' else -1
+        n=folds=0
+        for tri in primary.loop_triangles:
+            u,v,w=[coords[k].vector for k in tri.loops]
+            if min(u.x,v.x,w.x)<.01:continue
+            n+=1
+            # Consistent face direction across each roll. Exclude the
+            # unpainted border. The mirror has opposite UV winding.
+            if ((u-v).cross(w-v)*sign>=0 or tri.normal.z*(u.y+v.y+w.y-1.5)<-.00001 or
+                    tri.normal.dot(primary.polygons[tri.polygon_index].normal)<.70):
+                folds+=1
+        pose.rows.append(dict(kind='edge faces',a=host,count=n,flagged=folds))
+        if not n or folds:
+            pose.review.append(dict(a=host,reason='review rolled faces',faces=n,flagged=folds))
+        for k in ('LeadingJoint1','LeadingJoint15','LeadingBreak16','LeadingBreak24'):
+            name='SM_TJ_'+k+'_'+side
+            obj=pose.scene.objects[name].evaluated_get(pose.graph)
+            matrix=pose.inverse @ obj.matrix_world
+            points=[matrix@pt.co.xyz for pt in obj.data.splines[0].points]
+            samples=points+[(a+b)/2. for a,b in zip(points,points[1:])]
+            gap=max(skin.tree.find_nearest(point)[3] for point in samples)
+            crossings(pose,[name])
+            hits=len(skin.tree.overlap(pose.surface(name).tree))
+            pose.rows.append(dict(kind='edge ink',a=name,b=host,count=len(samples),high=gap,hits=hits))
+            if not hits or gap>.00002:
+                pose.review.append(dict(a=name,b=host,reason='check strip contrast line',high=gap))
+
+
 def rear(pose):
+    if pose.scene.objects["SM_TJ_Wing_L"].data.uv_layers.get("UV_V16_Band"):
+        strip_faces(pose)
     if pose.scene.objects["SM_TJ_Wing_L"].data.uv_layers.get("UV_V15_Field"):
         top_marks(pose)
     base = "SM_TJ_FinBase"

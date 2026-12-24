@@ -238,6 +238,18 @@ def check_images(name,original,parent,b,rec):
             assert not rec['added'] and rec['modules']==['step_ink','root_blend','upper_finish']
             assert set(delta(parent['geometry'],b['geometry']))=={
                 'SM_TJ_'+obj+s for obj in ('Wing_','V1_SkinWing_') for s in 'LR'}
+    if 'TJ • V16 • Swept edge' in b['packed']:
+        links('V16 • Swept edge',[slot('Wing_L')])
+        for side in 'LR':
+            layers=b['uv']['SM_TJ_Wing_'+side]['layers']
+            assert len(layers)==8 and layers[-1][0]=='UV_V16_Band'
+        if 'swept' in rec['modules']:
+            assert rec['modules']==['swept','strip_ink'] and not rec['added']
+            assert set(b['packed'])-set(parent['packed'])=={'TJ • V16 • Swept edge'}
+            assert set(delta(parent['geometry'],b['geometry']))=={
+                'SM_TJ_'+obj+'_'+s for s in 'LR' for obj in (
+                    'Wing','LeadingJoint1','LeadingJoint15','LeadingBreak16','LeadingBreak24')}
+            assert delta(parent['material_digests'],b['material_digests'])==[slot('Wing_L')]
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
@@ -338,6 +350,17 @@ def review(name,parent):
                    if q.get('kind')=='upper marks' and q.get('b')=='SM_TJ_Wing_'+side]
             assert len(marks)==len(joints['frames']['rear'])>0
             assert all(q['count']==478 and .00002<q['low']<=q['high']<.00088 for q in marks)
+    if 'TJ • V16 • Swept edge' in b['packed']:
+        for side in 'LR':
+            host='SM_TJ_Wing_'+side
+            edges=[r for t in joints['samples'] for r in t['pairs']
+                   if r.get('kind')=='edge ink' and r.get('b')==host]
+            faces=[r for t in joints['samples'] for r in t['pairs']
+                   if r.get('kind')=='edge faces' and r.get('a')==host]
+            assert len(edges)==4*len(faces)==4*len(joints['frames']['rear'])
+            assert all(r['count']==2184 and not r['flagged'] for r in faces)
+            assert sorted(r['count'] for r in edges)==sorted([41,41,73,73]*len(faces))
+            assert all(r['hits'] and r['high']<.00002 for r in edges)
     motions={k:motion(name,k,refit) for k in ('clean','pair')}
     return dict(saved=b['source'],parent=p['source'],blender=b['blender'],objects=len(b['objects']),
                 shared_airframe_maps=bindings,explicit_returns=rolled,packed=len(b['packed']),new_maps={k:v for k,v in b['packed'].items()if p['packed'].get(k)!=v},
