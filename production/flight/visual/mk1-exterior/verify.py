@@ -89,6 +89,50 @@ def wing_checks(name,original,parent,candidate,rec):
     return dict(frames=w['poses'],groups=w['groups'],tests=w['counts'],crossings=0,
                 compared=before['sha256'],scope=w['scope'],script=w['source'],transforms=sorted(WING_POSE),
                 grille_span_gaps=w['grille_span_gaps'],cover_seats=seats,tank_seats=tank_seats)
+def check_images(name,original,parent,b,rec):
+    # Preserve every prior map, including its bytes, type and path.
+    # Only the six airframe inputs are shared by two extra materials
+    # after V10 separated the moving plate and the fixed fin base.
+    for base in (original,parent):
+        assert not delta(base['packed'],b['packed'])
+    expected={k:list(v) for k,v in original['images'].items()}
+    bindings={}
+    if 'TJ • V10 • Brake skins' in b['packed']:
+        actual=b
+        if 'image_materials' not in b:
+            actual=read(W/f'tests/{name}-bindings-audit.json')
+            assert actual['source']==b['source']
+            for k in ('images','packed','materials','material_digests'):
+                assert actual[k]==b[k],k
+        use=actual['image_materials']
+        slot=lambda key:b['materials']['SM_TJ_'+key][0][1]
+        labels=sorted(['M_TJ_Airframe',slot('Body'),slot('AirBrake_L'),slot('FinBase')])
+        assert len(set(labels))==4 and slot('AirBrake_R')==slot('AirBrake_L')
+        if 'aft_marks' in rec['modules']:
+            assert labels==sorted(['M_TJ_Airframe','M_TJ_V10Base_Airframe',
+                                   'M_TJ_V10Plate_Airframe','M_TJ_V10Quarter_V6_Airframe'])
+            assert set(b['packed'])-set(parent['packed'])=={
+                'TJ • V10 • '+v for v in ('Brake skins','Brake surround','Fin base','Shoulder finish')}
+            assert delta(parent['geometry'],b['geometry'])==['SM_TJ_AftJoin']
+        for k in ('Deck • LA-5097','Fuselage sheen','V04 • Fuselage',
+                  'V05 • Deck relief','V05 • Fuselage relief','V06 Aft skin'):
+            image='TJ • '+k
+            assert expected[image][-1]==2 and use[image]==labels
+            expected[image][-1]=4
+            bindings[image]=labels
+        for k,label in [('Brake skins','AirBrake_L'),('Brake surround','Body'),
+                        ('Shoulder finish','Body'),('Fin base','FinBase')]:
+            image='TJ • V10 • '+k
+            assert use[image]==[slot(label)] and b['images'][image][-1]==1
+            bindings[image]=use[image]
+    assert not delta(expected,b['images']),delta(expected,b['images'])
+    for image,row in parent['images'].items():
+        check=list(row)
+        if image in bindings:check[-1]=len(bindings[image])
+        assert check==b['images'][image],image
+    return bindings
+
+
 def review(name,parent):
     a=audit('v1c');p=audit(parent);b=audit(name)
     rec=read(W/f'models/{name}.json')
@@ -124,8 +168,7 @@ def review(name,parent):
     for key in ('visibility','owners'):
         changes=delta(a[key],b[key])
         assert not changes,(key,changes)
-    for key in ('images','packed'):
-        assert not delta(a[key],b[key]),key
+    bindings=check_images(name,a,p,b,rec)
     # Check the saved mesh, UVs, parent transforms, slots, materials and controls
     # used by the canopy, hardware and interior independently of this revision.
     cabin={n for n,v in a['objects'].items() if any(c.startswith(('03  |  Cockpit','11','H01 • 01','H01 • 02')) for c in v['collections'])}
@@ -150,7 +193,7 @@ def review(name,parent):
     assert not joints['review'],joints['review'][:2]
     motions={k:motion(name,k) for k in ('clean','pair')}
     return dict(saved=b['source'],parent=p['source'],blender=b['blender'],objects=len(b['objects']),
-                explicit_returns=rolled,packed=len(b['packed']),new_maps={k:v for k,v in b['packed'].items()if p['packed'].get(k)!=v},
+                shared_airframe_maps=bindings,explicit_returns=rolled,packed=len(b['packed']),new_maps={k:v for k,v in b['packed'].items()if p['packed'].get(k)!=v},
                 newly_parented=added,changed_geometry=changed,changed_uv=delta(p['uv'],b['uv']),
                 mesh_triangle_delta=count(b)-count(p),changed_existing_materials=delta(p['material_digests'],b['material_digests']),
                 preserved=dict(actions=len(a['actions']),cabin_objects=len(cabin),cabin_materials=len(finishes),

@@ -73,3 +73,9 @@ Repeat the V7 checks including `wing_test.py` on the reopened candidate. It chec
 Run `.venv/bin/python -B "$A/tank_paint.py"` to draw the two original packed maps. Use the V8 save and digest with `build.py` and modules `tank_wall tank_print`, in order. Repeat the saved-file checks including `wing_test.py`. It checks the shared shell and its seating with the tank collection enabled. See the [sources and review](../../../evidence/mk1-exterior/log/V9.md).
 
 Compare `'nearApron+'`, `'broadside+'`, `'panel25+'`, `'rear54+'`, `'sgpWall+'`, `'tankSun+'`, `'sidewallR+^'` and `'floorBadge+'`. The full and cropped Jodhpur views refer to the local file `References/Exterior-25/USAF-8634217-LA5025.jpg` from the DVIDS link in the review. Original photographs stay local.
+
+## V10 · Aft surface finish
+
+In isolated background Blender run `plate_paint.py` on the V9 copy once to write the plate coordinates under the local art directory. Draw the maps with the project interpreter using `base_paint.py`, `plate_paint.py`, `aft_paint.py` and `aft_marks.py`. Run `build.py` on V9 with modules `base_paint plate_paint aft_paint aft_marks` in that order. Repeat the V9 checks. The reopened audit also records which materials refer to each packed image.
+
+Compare `'flashL+'`, `'flashR+'`, `'fortyEight+'`, `'buttonsR^'`, `rubL`, `'upLeafL@589'`, `upLeafR` and `topsR`. See the [art choices and review](../../../evidence/mk1-exterior/log/V10.md).

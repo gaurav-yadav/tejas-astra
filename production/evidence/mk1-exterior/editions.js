@@ -1,5 +1,870 @@
 const BOOK=[
  {
+  "id": "V10",
+  "from": "V9",
+  "title": "Aft skin, brake surrounds and fin-base wear",
+  "short": "Rear skin",
+  "sha": "1971050acce40c2d22fdc32cc128e031b5bae368b5dc613a20ff96e895ed6859",
+  "shots": [
+   {
+    "id": "flashL-pair",
+    "title": "Port shoulder in direct light",
+    "note": "Follow the red circle on the body, the hood, the arc of marks and the plate recess from left to right.",
+    "limit": "LA-5022. Local registration at the cowl and hinge line. Wing height and sunlight differ. The outermost hole is cut off.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      3360,
+      900
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V9/flashL-pair.webp",
+    "now": "frames/V10/flashL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     380
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flashR-pair",
+    "title": "Opposite shoulder in flight",
+    "note": "The pale circle, warm patch and varied line of small heads sit ahead of the closed plate.",
+    "limit": "LA-5021. Profile, light and overlap with the wing are approximate. The circle may be catching the sun.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20180.jpg",
+     "crop": [
+      200,
+      920,
+      1240,
+      510
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.674",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V9/flashR-pair.webp",
+    "now": "frames/V10/flashR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     584
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fortyEight-pair",
+    "title": "48 · Fin and skin",
+    "note": "Read the low contrast on the port rear body from the original review distance. Check the shoulder, bright mouth, arc and lower marks together.",
+    "limit": "The crop follows LA-5022. The wing hides a different amount of the body in each view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      112,
+      0,
+      3550,
+      1430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V9/fortyEight-pair.webp",
+    "now": "frames/V10/fortyEight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     572
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fourLeft-pair",
+    "title": "Left in profile",
+    "note": "The former wing disc moved onto the curved skin in front of the small hood. Check the change of finish at the foot of the fin.",
+    "limit": "The surface behind the wing cannot be registered reliably.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      464,
+      0,
+      3376,
+      1056
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V9/fourLeft-pair.webp",
+    "now": "frames/V10/fourLeft-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     444
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fourRight-pair",
+    "title": "Right in profile",
+    "note": "The small bright post has a faint warmer stain aft. Check how the markings recede at distance.",
+    "limit": "A different airframe and exposure. Stain shape and contrast are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      0,
+      865,
+      1910,
+      840
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V9/fourRight-pair.webp",
+    "now": "frames/V10/fourRight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     625
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "finPaint-pair",
+    "title": "Below the long crest",
+    "note": "Look for short staggered rows running below the crest and a soft rubbed finish.",
+    "limit": "Glare obscures the small heads and the change of roughness.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      838,
+      0,
+      2880,
+      830
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V9/finPaint-pair.webp",
+    "now": "frames/V10/finPaint-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     409
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "finFly-pair",
+    "title": "Opposite lower seam",
+    "note": "Compare the irregular dots, arc and seam below the pale fin-base opening.",
+    "limit": "The highlights are brighter in the photograph. Absolute paint values are unknown.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      173,
+      1108,
+      1410,
+      364
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V9/finFly-pair.webp",
+    "now": "frames/V10/finFly-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     366
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "coverL",
+    "title": "Closed port brake",
+    "note": "Check the short rows around the tabs, lower arc, slots and the fine seam behind the plate.",
+    "limit": "The photo is taken at a different height. Reflections hide some of the finer marks.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2850,
+      470,
+      983,
+      788
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V9/coverL.webp",
+    "now": "frames/V10/coverL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     1139
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coverR",
+    "title": "Closed right brake",
+    "note": "The line below the plate has dark and light heads. The slots remain open in both saves.",
+    "limit": "The photograph is closer to a side view. No exact count is implied.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      326,
+      1066,
+      707,
+      424
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V9/coverR.webp",
+    "now": "frames/V10/coverR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     1139
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "buttonsL",
+    "title": "Left · seated tabs",
+    "note": "Inspect the narrow seams and the staggered little heads surrounding each tab.",
+    "limit": "Close view. Contrast of the largest marks may still be high.",
+    "ref": null,
+    "old": "frames/V9/buttonsL.webp",
+    "now": "frames/V10/buttonsL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     1166
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "circlesL",
+    "title": "Left · body mark",
+    "note": "The red graphic has an open centre and small strokes near the rim. It follows the curved body.",
+    "limit": "The oblique model view isolates placement. Hue, small strokes and reflectivity are inferred.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      75,
+      239,
+      1289,
+      542
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V9/circlesL.webp",
+    "now": "frames/V10/circlesL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     615
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "twosL",
+    "title": "Left · hood",
+    "note": "Check the small yellow numeral and nearby panel lines.",
+    "limit": "The appearance follows the fictional LA-5097 scheme.",
+    "ref": null,
+    "old": "frames/V9/twosL.webp",
+    "now": "frames/V10/twosL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     548
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mouthL",
+    "title": "Left · closed surface",
+    "note": "Check the continuation of the fixed rows below the open slots and around the tabs.",
+    "limit": "A close view of the artwork. The moving outline is unchanged.",
+    "ref": null,
+    "old": "frames/V9/mouthL.webp",
+    "now": "frames/V10/mouthL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     848
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rubL",
+    "title": "Left · slot edges",
+    "note": "Inspect the broken lip rubs and isolated flecks outside the eight cutouts.",
+    "limit": "In a few places a pale halo is visible at this magnification.",
+    "ref": null,
+    "old": "frames/V9/rubL.webp",
+    "now": "frames/V10/rubL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     1243
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "paintLipL",
+    "title": "Left · lower return",
+    "note": "Check the line of marks below the plate against the lower strip.",
+    "limit": "A model check of the spacing around the existing insert.",
+    "ref": null,
+    "old": "frames/V9/paintLipL.webp",
+    "now": "frames/V10/paintLipL.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     528
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shoulderL",
+    "title": "Left · curved skin",
+    "note": "Compare the interrupted seam, fine dots and quiet tonal change toward the small hood.",
+    "limit": "There is no photographic registration in this view.",
+    "ref": null,
+    "old": "frames/V9/shoulderL.webp",
+    "now": "frames/V10/shoulderL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     497
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "backFairL",
+    "title": "Left · lower fairing",
+    "note": "Read the long line below the fin against the shape of the shoulder.",
+    "limit": "The stagger and size of each mark are artistic estimates.",
+    "ref": null,
+    "old": "frames/V9/backFairL.webp",
+    "now": "frames/V10/backFairL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     577
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "trailsL",
+    "title": "Left · low light on the fairing",
+    "note": "Look along the ledge for changes in tone and sheen.",
+    "limit": "Simulated light. The surface finish is an estimate.",
+    "ref": null,
+    "old": "frames/V9/trailsL.webp",
+    "now": "frames/V10/trailsL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     408
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "troughL",
+    "title": "Left · open recess",
+    "note": "Follow the edge where the new surface meets the raised plate.",
+    "limit": "The recess is an appearance study. Its interior is partially obscured in the footage.",
+    "ref": null,
+    "old": "frames/V9/troughL.webp",
+    "now": "frames/V10/troughL.webp",
+    "frame": 601,
+    "pixels": [
+     1420,
+     846
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mouthL-rake",
+    "title": "Left · brake in low light",
+    "note": "Check the plate surround and the highlights on the tab edges.",
+    "limit": "Grazing light exaggerates relief.",
+    "ref": null,
+    "old": "frames/V9/mouthL-rake.webp",
+    "now": "frames/V10/mouthL-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     848
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "buttonsL-rake",
+    "title": "Left · tabs in low light",
+    "note": "Inspect the small dark heads beside each of the tabs.",
+    "limit": "Grazing light exaggerates relief.",
+    "ref": null,
+    "old": "frames/V9/buttonsL-rake.webp",
+    "now": "frames/V10/buttonsL-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     1166
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "shoulderL-rake",
+    "title": "Left · shoulder in low light",
+    "note": "Follow the highlight over the grouped dots and short bands of wear.",
+    "limit": "Grazing light exaggerates relief.",
+    "ref": null,
+    "old": "frames/V9/shoulderL-rake.webp",
+    "now": "frames/V10/shoulderL-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     497
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "upLeafL",
+    "title": "Left · raised plate",
+    "note": "Check the moving coating and the fixed rim with the brake raised.",
+    "limit": "The existing open pose is retained. The view does not establish a deployment angle.",
+    "ref": null,
+    "old": "frames/V9/upLeafL.webp",
+    "now": "frames/V10/upLeafL.webp",
+    "frame": 601,
+    "pixels": [
+     1420,
+     816
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upLeafL-589",
+    "title": "Left · intermediate plate",
+    "note": "Check the coating and tab separation part way through the existing pose.",
+    "limit": "Inspection pose only.",
+    "ref": null,
+    "old": "frames/V9/upLeafL-589.webp",
+    "now": "frames/V10/upLeafL-589.webp",
+    "frame": 589,
+    "pixels": [
+     1420,
+     816
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "topsL",
+    "title": "Left · from above",
+    "note": "Check the disc against the hood and red wing line. The swept wing keeps its earlier markings.",
+    "limit": "The inherited line runs close to small stencil blocks. This remains a separate wing issue.",
+    "ref": null,
+    "old": "frames/V9/topsL.webp",
+    "now": "frames/V10/topsL.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     734
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "buttonsR",
+    "title": "Right · seated tabs",
+    "note": "Inspect the narrow seams and the staggered little heads surrounding each tab.",
+    "limit": "Close view. Contrast of the largest marks may still be high.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20162.jpg",
+     "crop": [
+      730,
+      1142,
+      747,
+      229
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:00.923",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=840s"
+    },
+    "old": "frames/V9/buttonsR.webp",
+    "now": "frames/V10/buttonsR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     1166
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "circlesR",
+    "title": "Right · body mark",
+    "note": "A pale disc replaces the red wing mark. Compare its position with the hood and the join.",
+    "limit": "The oblique model view isolates placement. Hue, small strokes and reflectivity are inferred.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20137.jpg",
+     "crop": [
+      825,
+      1171,
+      677,
+      210
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "13:59.881",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=839s"
+    },
+    "old": "frames/V9/circlesR.webp",
+    "now": "frames/V10/circlesR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     615
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "twosR",
+    "title": "Right · hood",
+    "note": "Check the small yellow numeral and nearby panel lines.",
+    "limit": "The appearance follows the fictional LA-5097 scheme.",
+    "ref": null,
+    "old": "frames/V9/twosR.webp",
+    "now": "frames/V10/twosR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     548
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mouthR",
+    "title": "Right · closed surface",
+    "note": "Check the continuation of the fixed rows below the open slots and around the tabs.",
+    "limit": "A close view of the artwork. The moving outline is unchanged.",
+    "ref": null,
+    "old": "frames/V9/mouthR.webp",
+    "now": "frames/V10/mouthR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     848
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rubR",
+    "title": "Right · slot edges",
+    "note": "Inspect the broken lip rubs and isolated flecks outside the eight cutouts.",
+    "limit": "In a few places a pale halo is visible at this magnification.",
+    "ref": null,
+    "old": "frames/V9/rubR.webp",
+    "now": "frames/V10/rubR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     1243
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "paintLipR",
+    "title": "Right · lower return",
+    "note": "Check the line of marks below the plate against the lower strip.",
+    "limit": "A model check of the spacing around the existing insert.",
+    "ref": null,
+    "old": "frames/V9/paintLipR.webp",
+    "now": "frames/V10/paintLipR.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     528
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shoulderR",
+    "title": "Right · curved skin",
+    "note": "Compare the interrupted seam, fine dots and quiet tonal change toward the small hood.",
+    "limit": "There is no photographic registration in this view.",
+    "ref": null,
+    "old": "frames/V9/shoulderR.webp",
+    "now": "frames/V10/shoulderR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     497
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "backFairR",
+    "title": "Right · lower fairing",
+    "note": "Read the long line below the fin against the shape of the shoulder.",
+    "limit": "The stagger and size of each mark are artistic estimates.",
+    "ref": null,
+    "old": "frames/V9/backFairR.webp",
+    "now": "frames/V10/backFairR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     577
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "trailsR",
+    "title": "Right · low light on the fairing",
+    "note": "Look along the ledge for changes in tone and sheen.",
+    "limit": "Simulated light. The surface finish is an estimate.",
+    "ref": null,
+    "old": "frames/V9/trailsR.webp",
+    "now": "frames/V10/trailsR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     408
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "troughR",
+    "title": "Right · open recess",
+    "note": "Follow the edge where the new surface meets the raised plate.",
+    "limit": "The recess is an appearance study. Its interior is partially obscured in the footage.",
+    "ref": null,
+    "old": "frames/V9/troughR.webp",
+    "now": "frames/V10/troughR.webp",
+    "frame": 601,
+    "pixels": [
+     1420,
+     846
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mouthR-rake",
+    "title": "Right · brake in low light",
+    "note": "Check the plate surround and the highlights on the tab edges.",
+    "limit": "Grazing light exaggerates relief.",
+    "ref": null,
+    "old": "frames/V9/mouthR-rake.webp",
+    "now": "frames/V10/mouthR-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     848
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "buttonsR-rake",
+    "title": "Right · tabs in low light",
+    "note": "Inspect the small dark heads beside each of the tabs.",
+    "limit": "Grazing light exaggerates relief.",
+    "ref": null,
+    "old": "frames/V9/buttonsR-rake.webp",
+    "now": "frames/V10/buttonsR-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     1166
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "shoulderR-rake",
+    "title": "Right · shoulder in low light",
+    "note": "Follow the highlight over the grouped dots and short bands of wear.",
+    "limit": "Grazing light exaggerates relief.",
+    "ref": null,
+    "old": "frames/V9/shoulderR-rake.webp",
+    "now": "frames/V10/shoulderR-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     497
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "upLeafR",
+    "title": "Right · raised plate",
+    "note": "Check the moving coating and the fixed rim with the brake raised.",
+    "limit": "The existing open pose is retained. The view does not establish a deployment angle.",
+    "ref": null,
+    "old": "frames/V9/upLeafR.webp",
+    "now": "frames/V10/upLeafR.webp",
+    "frame": 601,
+    "pixels": [
+     1420,
+     816
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upLeafR-589",
+    "title": "Right · intermediate plate",
+    "note": "Check the coating and tab separation part way through the existing pose.",
+    "limit": "Inspection pose only.",
+    "ref": null,
+    "old": "frames/V9/upLeafR-589.webp",
+    "now": "frames/V10/upLeafR-589.webp",
+    "frame": 589,
+    "pixels": [
+     1420,
+     816
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "topsR",
+    "title": "Right · from above",
+    "note": "Check the disc against the hood and red wing line. The swept wing keeps its earlier markings.",
+    "limit": "The inherited line runs close to small stencil blocks. This remains a separate wing issue.",
+    "ref": null,
+    "old": "frames/V9/topsR.webp",
+    "now": "frames/V10/topsR.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     734
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rearGlide",
+    "title": "Rear three-quarter",
+    "note": "Check the contribution of the surface changes at a wider scale.",
+    "limit": "An inspection view without photographic registration.",
+    "ref": null,
+    "old": "frames/V9/rearGlide.webp",
+    "now": "frames/V10/rearGlide.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     712
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "top",
+    "title": "Whole aircraft from above",
+    "note": "Read the shoulder and tail in the context of the entire upper surface.",
+    "limit": "Fine marks are expected to fade at this distance.",
+    "ref": null,
+    "old": "frames/V9/top.webp",
+    "now": "frames/V10/top.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     947
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V9",
   "from": "V8",
   "title": "Longer tank fairings and painted shells",

@@ -303,6 +303,15 @@ def survey():
         for m in bpy.data.materials}
     for obj in bpy.data.objects:
         inspect_object(obj, state)
+    # A copied surface material can raise an image's Blender user count
+    # without changing the image or how it is stored. Record every binding.
+    bindings = {}
+    for mat in bpy.data.materials:
+        if mat.node_tree:
+            for node in mat.node_tree.nodes:
+                if getattr(node, "image", None):
+                    bindings.setdefault(node.image.name, []).append(mat.name)
+    state["image_materials"] = {k: sorted(v) for k,v in bindings.items()}
     for image in bpy.data.images:
         hashes = [hashlib.sha256(p.packed_file.data).hexdigest() for p in image.packed_files]
         if hashes:
