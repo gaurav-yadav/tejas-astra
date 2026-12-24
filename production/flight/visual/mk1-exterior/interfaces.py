@@ -244,6 +244,11 @@ def brake_finish(pose,side,plate,lip):
     for k in (plate,detail,rod):clear(k,"SM_TJ_Body")
     clear(rod,plate)
     clear(plate,bed)
+    if "SM_TJ_V6_Scoop_Brow" in pose.visible:
+        new_surfaces=["SM_TJ_FinBase"]+[name(n) for n in
+            ("AftStrip","AftStripEdge","AftTaper","CrownReturn","AftInset","CrownTrim","AftLip")]
+        for a in (plate,detail,rod,lip):
+            for b in new_surfaces:clear(a,b)
     if pose.frame==1:
         clear(well,"SM_TJ_Body")
         clear(rail,"SM_TJ_Body")
@@ -505,8 +510,35 @@ def nose(pose):
         seated_islands(pose,lower,names("ForkStay_L ForkStay_R UpperFork_L UpperFork_R FrontAxle"))
 
 
+def crossings(pose, names):
+    """Ignore adjacent facets and intentional contact between distinct shells."""
+    for n in names:
+        a=pose.surface(n)
+        island={v:k for k,group in enumerate(a.islands) for v in group}
+        hits=[]
+        for i,j in a.tree.overlap(a.tree):
+            if i>=j:continue
+            fa,fb=a.faces[i],a.faces[j]
+            if island[fa[0]]==island[fb[0]] and not set(fa).intersection(fb):
+                hits.append((i,j))
+        pose.rows.append(dict(kind='self overlap',a=n,triangle_pairs=len(hits)))
+        if hits:
+            pose.review.append(dict(frame=pose.frame,a=n,reason='triangles cross within a shell',
+                                    hits=hits[:3],count=len(hits)))
+
+
 def rear(pose):
     base = "SM_TJ_FinBase"
+    brow="SM_TJ_V6_Scoop_Brow"
+    if brow in pose.visible:
+        seated_islands(pose,[brow],[base,"SM_TJ_Spine"])
+        crossings(pose,[base,brow])
+        for side in "LR":
+            for host,keys in [(base,"AftInset CrownReturn CrownTrim AftLip"),
+                        ("SM_TJ_Body","BackInlet AftGlint AftGlintLens AftTaper AftStrip AftStripEdge")]:
+                trim=[f"SM_TJ_{k}_{side}" for k in keys.split()]
+                seated_islands(pose,trim,[host])
+                crossings(pose,trim)
     leaves = {f"SM_TJ_V1_Chute{state}_{side}" for state in ("Closed", "Open") for side in "LR"}
     for state in ("Closed", "Open"):
         left, right = [f"SM_TJ_V1_Chute{state}_{side}" for side in "LR"]

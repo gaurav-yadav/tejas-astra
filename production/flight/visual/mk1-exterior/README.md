@@ -49,3 +49,9 @@ For the tight door corner, `cover_check.py` runs in a fresh background load just
 ## V5 · Air-brake surfaces
 
 Use the V4 save and its digest with `build.py`, followed by `brake_shaft brake_plate rear_detail well_dress` in that order. The first two edit existing animated meshes. The next two add the underside bands, the wall and line detail in model-local space. Their owner assignments keep each part with its own moving or fixed surface. `interfaces.py` checks the trim contacts, both sleeve ends and the selected moving clearances. The same captured V4 and V5 views include `silverR troughR coverL returnface brakeL@645 'doorplate!'`. The exclamation mark uses the open tail cap without fabric in a temporary render setup. The [pose comparison](../../../evidence/mk1-exterior/log/V5.md) records a disposable rotation study as well as the saved result.
+
+## V6 · Spine, flanks and fin base
+
+Start from V5. Run `.venv/bin/python -B "$A/hood_marks.py"` once for the local ink mask. Use the parent digest with `build.py` and the sequence `scoops fin_fairing shoulder hood_marks strip_surround`. The fin base gets a denser patch only on the left. The rolled edges and small fixed details retain the original object and mesh data names. Four open sheets are now closed returns with explicit thickness. The verifier checks that exact change. The [V6 log](../../../evidence/mk1-exterior/log/V6.md) records reference and lighting limits.
+
+Useful paired views include `'fortyEight+' 'finRun+' 'finFly+' peakL peakR browN finLipL 'backFairL^' coverL coverR lampStripL lampStripR slotGlance`. The first three views are closed at 337. Use the raised `slotGlance` to judge relief behind the plate.

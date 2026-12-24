@@ -1,5 +1,946 @@
 const BOOK=[
  {
+  "id": "V6",
+  "from": "V5",
+  "title": "Spine, shoulders and fin base",
+  "short": "Fin base and scoops",
+  "sha": "2d554f7f7f3fdb1829dfe4ab8ad946f894b71ce99548a641f477ba9834de65b9",
+  "shots": [
+   {
+    "id": "fortyEight-pair",
+    "title": "48 · Left fin and skin",
+    "note": "Start with the spine mouth, silver opening, pointed ridge and shoulder hood. Both model captures have the brake closed like the photograph.",
+    "limit": "The view approximates LA-5022. Compare the upper outline and landmarks first. The wing and lower tank sit at different projected heights.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      112,
+      0,
+      3550,
+      1430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V5/fortyEight-pair.webp",
+    "now": "frames/V6/fortyEight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     572
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "finRun-pair",
+    "title": "The four landmarks",
+    "note": "Follow the spine from the dark front edge to the bright cheek and on to the ridge. Look down to the small dark hood ahead of the brake.",
+    "limit": "The wing partially hides the fixed skin. The canopy and airframe angles come from a visual camera fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1204,
+      401,
+      1990,
+      847
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V5/finRun-pair.webp",
+    "now": "frames/V6/finRun-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     604
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "finPaint-pair",
+    "title": "Port crest in profile",
+    "note": "The crest starts in a fine taper behind the bright cheek. Check the changing highlight and the seam above the brake.",
+    "limit": "The sun gives the photographed crest a stronger glint. Its depth and the hidden flank are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      838,
+      0,
+      2880,
+      830
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V5/finPaint-pair.webp",
+    "now": "frames/V6/finPaint-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     409
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fourLeft-pair",
+    "title": "Port shoulder",
+    "note": "A low dot replaces the prominent bright post on this side. The hood now sits above one upright yellow mark.",
+    "limit": "A bright matching post is difficult to resolve in two port sequences. This leaves its presence open.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      464,
+      0,
+      3376,
+      1056
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V5/fourLeft-pair.webp",
+    "now": "frames/V6/fourLeft-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     444
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fourRight-pair",
+    "title": "Right shoulder",
+    "note": "Look for the dark mouth behind the silver cheek and a narrow hood below. The small bright post remains on this side.",
+    "limit": "LA-5021 has different lighting, attitude and markings. A matching long ridge is unclear on this side.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      0,
+      865,
+      1910,
+      840
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V5/fourRight-pair.webp",
+    "now": "frames/V6/fourRight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     625
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "finFly-pair",
+    "title": "Right flight profile",
+    "note": "Read the short metallic reflection and compact post at flight-view scale. Compare the pale insert below the closed brake.",
+    "limit": "The dark wedge near the yellow mark is clearer in the photo. The amount due to shadow is unknown.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      173,
+      1108,
+      1410,
+      364
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V5/finFly-pair.webp",
+    "now": "frames/V6/finFly-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     366
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tailL-337",
+    "title": "Left side · closed brake",
+    "note": "Check the long ridge and the bright strip against the closed perforated plate. The fin outline and fictional number are retained.",
+    "limit": "This is a wider side inspection. The earlier study 48 showed a raised brake here.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      112,
+      0,
+      3550,
+      1430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V5/tailL-337.webp",
+    "now": "frames/V6/tailL-337.webp",
+    "frame": 337,
+    "pixels": [
+     1280,
+     859
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tailR-337",
+    "title": "Right side · closed brake",
+    "note": "Check how the silver opening, post and pale strip read on the opposite side.",
+    "limit": "View height changes the amount of wing visible. These aircraft carry different serials.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      0,
+      865,
+      1910,
+      840
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V5/tailR-337.webp",
+    "now": "frames/V6/tailR-337.webp",
+    "frame": 337,
+    "pixels": [
+     1280,
+     859
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "browN",
+    "title": "Along the spine",
+    "note": "The dark rectangular mouth has a small rolled lip, separate from the centre blade farther forward.",
+    "limit": "The source shows a side silhouette. Width, depth and the far wall in this front inspection remain provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1240,
+      377,
+      701,
+      394
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V5/browN.webp",
+    "now": "frames/V6/browN.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     758
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "browL",
+    "title": "Spine from the left",
+    "note": "The narrow upper lip tapers into the existing curved spine. Watch the highlight along the join.",
+    "limit": "The photograph is lower and farther to the side. Local curvature is an artistic fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1240,
+      377,
+      701,
+      394
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V5/browL.webp",
+    "now": "frames/V6/browL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     860
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "browR",
+    "title": "Spine from the right",
+    "note": "Check the rolled edge and the join. LA-5017 confirms a small dark face above the curved spine, in line with the lower hood.",
+    "limit": "The photograph shows a side silhouette. Width, corner shape and hidden depth are inferred.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      733,
+      1490,
+      797,
+      307
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V5/browR.webp",
+    "now": "frames/V6/browR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     860
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "peakL",
+    "title": "Near hood",
+    "note": "Look for one raised shoulder, a small dark leading edge and a single upright 2 beside it.",
+    "limit": "The source angle compresses its length. The roof and apparent depth change with lighting.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2400,
+      681,
+      385,
+      237
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V5/peakL.webp",
+    "now": "frames/V6/peakL.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     882
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "peakR",
+    "title": "Right hood",
+    "note": "A separate IAF photograph shows the dark forward mouth above the yellow 2 and a brighter raised feature farther back.",
+    "limit": "LA-5017 is viewed from lower down. The mark immediately forward of the 2 remains for the paint pass.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      970,
+      1536,
+      467,
+      276
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V5/peakR.webp",
+    "now": "frames/V6/peakR.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     882
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chineL",
+    "title": "Left at a higher angle",
+    "note": "The shoulder rises out of the surface. The low dot between the two openings stays quiet.",
+    "limit": "A glint could disappear under other lighting. Shape and exact placement are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2296,
+      514,
+      918,
+      397
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V5/chineL.webp",
+    "now": "frames/V6/chineL.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     735
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chineR",
+    "title": "Right at a higher angle",
+    "note": "Find the darker raised detail with a light tip, the small hood and the two pale reflections at different heights.",
+    "limit": "The post is easier to distinguish on this airframe. Its shape and height are unresolved.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      801,
+      1090,
+      797,
+      369
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V5/chineR.webp",
+    "now": "frames/V6/chineR.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     735
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dorsalFair",
+    "title": "Over the centreline",
+    "note": "Check separation of the centre scoop and the two shoulder openings. Compare the ridge on the left with the smoother opposite face.",
+    "limit": "Inspection view from above. The full top pattern is assembled from separate views.",
+    "ref": null,
+    "old": "frames/V5/dorsalFair.webp",
+    "now": "frames/V6/dorsalFair.webp",
+    "frame": 337,
+    "pixels": [
+     1420,
+     901
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "finLipL",
+    "title": "Left silver opening",
+    "note": "The curved bright surface turns into a dark aft-facing recess. Two thin rows pick up light on the backing.",
+    "limit": "LA-5019 provides the clearest edge here. Fastener count and recess depth are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2890,
+      535,
+      330,
+      205
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V5/finLipL.webp",
+    "now": "frames/V6/finLipL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     869
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "finLipR",
+    "title": "Right silver opening",
+    "note": "The head-on reflection shortens as the narrow opening shows. The thin dark line follows the backing.",
+    "limit": "The source is nearly broadside. Reflection and motion obscure the edge.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      859,
+      1110,
+      331,
+      190
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V5/finLipR.webp",
+    "now": "frames/V6/finLipR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     869
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "finLipL-rake",
+    "title": "Silver edge · grazing light",
+    "note": "Check the side highlight around the rolled lip and the narrow contact line below the backing.",
+    "limit": "Diagnostic lighting. The observed bright band varies strongly between airframes.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2890,
+      535,
+      330,
+      205
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V5/finLipL-rake.webp",
+    "now": "frames/V6/finLipL-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     869
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "backFairL",
+    "title": "Long port ridge",
+    "note": "The surface behind the bright opening rises into a ridge and tapers back into the fin base.",
+    "limit": "The source is more oblique. Its very fine leading tip and highlights remain a harder match.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      1699,
+      0,
+      2141,
+      475
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V5/backFairL.webp",
+    "now": "frames/V6/backFairL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     577
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "backFairR",
+    "title": "Opposite fin base",
+    "note": "The broad right-hand surface remains smooth behind the metal. Look underneath for the line above the brake.",
+    "limit": "No comparably clear right-side ridge in the sampled footage. Exact asymmetry is open.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      173,
+      1108,
+      1410,
+      364
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V5/backFairR.webp",
+    "now": "frames/V6/backFairR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     577
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "backFairL-rake",
+    "title": "Port ridge · grazing light",
+    "note": "Check the shadow under the crest and its transition back to the round tail cover.",
+    "limit": "A light test of the model surface. Highlights in the photograph also depend on the paint.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      1699,
+      0,
+      2141,
+      475
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V5/backFairL-rake.webp",
+    "now": "frames/V6/backFairL-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     577
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "backFairR-rake",
+    "title": "Right side · grazing light",
+    "note": "Use the paired light angle to compare the smoother right side.",
+    "limit": "The source has a much brighter reflection than this test lighting.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      173,
+      1108,
+      1410,
+      364
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V5/backFairR-rake.webp",
+    "now": "frames/V6/backFairR-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     577
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "coverL",
+    "title": "Left closed plate",
+    "note": "Find the triangular inset and the pale strip below the eight openings. Compare the upper silver fitting and plate together.",
+    "limit": "The photo gives a different view of the tail-cover seam. Small fittings remain provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2850,
+      470,
+      983,
+      788
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V6/before-coverL.webp",
+    "now": "frames/V6/coverL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     1139
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coverR",
+    "title": "Right closed plate",
+    "note": "The two small accents sit on the fixed skin below the moving edge. The brake retains its original motion.",
+    "limit": "The source is lower and closer to a pure profile.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      326,
+      1066,
+      707,
+      424
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V6/before-coverR.webp",
+    "now": "frames/V6/coverR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     1139
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lampStripL",
+    "title": "Dark taper and pale strip",
+    "note": "The small triangular mark has a narrow upper facet. Bright points follow the rim of the rounded insert behind it.",
+    "limit": "These are two visual landmarks. Their function, exact size and dot count remain unresolved.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      3162,
+      932,
+      544,
+      193
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V5/lampStripL.webp",
+    "now": "frames/V6/lampStripL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     653
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lampStripR",
+    "title": "Opposite inset",
+    "note": "Check the triangular silhouette and how the pale insert sits in the curved skin.",
+    "limit": "The source has a warmer cast on the strip and much less fine detail.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      524,
+      1325,
+      286,
+      172
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V5/lampStripR.webp",
+    "now": "frames/V6/lampStripR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     653
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "taperL",
+    "title": "Left lower edge",
+    "note": "The triangular recess and the strip have narrow borders and turn with the body curvature.",
+    "limit": "The dark opening in the source includes shadow. Its apparent width changes with camera angle.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      3162,
+      932,
+      544,
+      193
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V5/taperL.webp",
+    "now": "frames/V6/taperL.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     816
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "taperR",
+    "title": "Right lower edge",
+    "note": "Compare the taper with the longer strip. Look for the break between the body and the wing below.",
+    "limit": "One oblique view gives weak evidence for the smaller contour.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      524,
+      1325,
+      286,
+      172
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V5/taperR.webp",
+    "now": "frames/V6/taperR.webp",
+    "frame": 1,
+    "pixels": [
+     1420,
+     816
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slotGlance",
+    "title": "Brake up · left side",
+    "note": "The fixed hood and strip stay on the body. The raised plate clears the long fairing above it.",
+    "limit": "High inspection view. No matching single photograph for this exact combination.",
+    "ref": null,
+    "old": "frames/V5/slotGlance.webp",
+    "now": "frames/V6/slotGlance.webp",
+    "frame": 601,
+    "pixels": [
+     1280,
+     794
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rimplate",
+    "title": "Brake up · rear quarter",
+    "note": "The shallow highlights above the raised brake stay distinct from its edge. The nozzle is unchanged.",
+    "limit": "Reference pitch, load and light differ from the model.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0180.jpg",
+     "crop": [
+      595,
+      650,
+      1050,
+      712
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:00.013",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=180s"
+    },
+    "old": "frames/V6/before-rimplate.webp",
+    "now": "frames/V6/rimplate.webp",
+    "frame": 601,
+    "pixels": [
+     1280,
+     683
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear",
+    "title": "Rear check · both sides",
+    "note": "Check the two small dark mouths on the centre housing above the air-brake recesses.",
+    "limit": "The source is more oblique. The internal surfaces are artistic interpretations.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0242.jpg",
+     "crop": [
+      1299,
+      591,
+      853,
+      534
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:01.992",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=241s"
+    },
+    "old": "frames/V6/before-rear.webp",
+    "now": "frames/V6/rear.webp",
+    "frame": 601,
+    "pixels": [
+     1280,
+     653
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V5",
   "from": "V4",
   "title": "Air brakes, pocket relief and closed edges",

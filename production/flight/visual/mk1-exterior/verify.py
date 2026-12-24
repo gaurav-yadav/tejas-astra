@@ -31,7 +31,28 @@ def review(name,parent):
     assert b['pair_excluded']
     assert a['scene']['camera']==b['scene']['camera']=='Review • Eye'
     assert set(a['objects'])<=set(p['objects'])<=set(b['objects'])
-    for key in ('objects','visibility','transforms','owners'):
+    # V6 replaced four open sheets with explicit double-sided, closed
+    # geometry. Verify the exact conversion and keep every other original
+    # object field, including the mesh data name and parent, invariant.
+    objects=a['objects'].copy()
+    rolled=[]
+    if 'SM_TJ_V6_Scoop_Brow' in b['objects']:
+        for part in ['BackInlet','CrownReturn']:
+            for side in 'LR':
+                n=f'SM_TJ_{part}_{side}'
+                assert a['objects'][n]['modifiers']==[['Thin return','SOLIDIFY']]
+                assert a['topology'][n]['boundary_edges']>0
+                objects[n]=dict(a['objects'][n],modifiers=[])
+                topo=b['topology'][n]
+                assert topo['islands']==1 and topo['nonmanifold_edges']==0
+                assert topo['signed_volume']>0 and not topo['inconsistent_winding']
+                rolled.append(n)
+        if 'SM_TJ_V6_Scoop_Brow' in p['objects']:
+            assert not delta(p['objects'],b['objects'])
+        else:
+            assert 'scoops' in rec['modules'] and 'shoulder' in rec['modules']
+    assert not delta(objects,b['objects']),delta(objects,b['objects'])
+    for key in ('visibility','transforms','owners'):
         changes=delta(a[key],b[key])
         assert not changes,(key,changes)
     for key in ('images','packed'):
@@ -60,7 +81,7 @@ def review(name,parent):
     assert not joints['review'],joints['review'][:2]
     motions={k:motion(name,k) for k in ('clean','pair')}
     return dict(saved=b['source'],parent=p['source'],blender=b['blender'],objects=len(b['objects']),
-                packed=len(b['packed']),new_maps={k:v for k,v in b['packed'].items()if p['packed'].get(k)!=v},
+                explicit_returns=rolled,packed=len(b['packed']),new_maps={k:v for k,v in b['packed'].items()if p['packed'].get(k)!=v},
                 newly_parented=added,changed_geometry=changed,changed_uv=delta(p['uv'],b['uv']),
                 mesh_triangle_delta=count(b)-count(p),changed_existing_materials=delta(p['material_digests'],b['material_digests']),
                 preserved=dict(actions=len(a['actions']),cabin_objects=len(cabin),cabin_materials=len(finishes),

@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V6 · Fin base and scoops.** The dorsal opening, silver cheeks, left ridge, shoulder scoops and lower strips now follow closer views of the Mk1. Study 48 uses closed brakes on both sides of the comparison. [Review](evidence/mk1-exterior/review.html#V6/fortyEight-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V6.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V5 · Air brakes.** Refined both air-brake panels, their interior bands, glints, bent lines and recessed walls. The 45 matched pairs and a separate four-view comparison support keeping the earlier opening pose provisional. [Review](evidence/mk1-exterior/review.html#V5/silverR/photo) · [Checks and limits](evidence/mk1-exterior/log/V5.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **24 December 2026 · V4 · Main wheels.** V4 reshapes the main gear sleeves and lower links, adds distinct inner and outer wheel faces, and corrects a brief overlap with the secondary covers. [Review](evidence/mk1-exterior/review.html#V4/stanceRear/photo) · [Checks and limits](evidence/mk1-exterior/log/V4.md) · [Build history](evidence/mk1-exterior/README.md).
