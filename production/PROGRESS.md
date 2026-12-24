@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V9 · Tank fairings.** The optional tanks now have longer, tapered fairings, darker caps, broken seams and new markings. Their hulls and positions are unchanged. [Review](evidence/mk1-exterior/review.html#V9/nearApron-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V9.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V8 · Wing covers.** Two tapered covers now cross each wing’s rear join. Their short ends follow the moving panels. The split sits farther inboard and carries a finer paint edge. [Review](evidence/mk1-exterior/review.html#V8/flatRoll/photo) · [Checks and limits](evidence/mk1-exterior/log/V8.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V7 · Wing outline.** Deepened the inboard rear wing panels, straightened their seams and refitted the tip lights and artwork. Matched upper and lower views record the remaining tip uncertainty. [Review](evidence/mk1-exterior/review.html#V7/aeroPlan/photo) · [Checks and limits](evidence/mk1-exterior/log/V7.md) · [Build history](evidence/mk1-exterior/README.md).

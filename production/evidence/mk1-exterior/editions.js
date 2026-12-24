@@ -1,5 +1,960 @@
 const BOOK=[
  {
+  "id": "V9",
+  "from": "V8",
+  "title": "Longer tank fairings and painted shells",
+  "short": "Tank fairings",
+  "sha": "d72b160c148ef6adc7c1f12fd652e330016538aa6d2c95c91138a4d90ad53519",
+  "shots": [
+   {
+    "id": "nearApron-pair",
+    "title": "37 · Left tank and wing",
+    "note": "Compare the length of the side wall, the two pairs of circular accents, red block, nose cap and the gap between the arrows.",
+    "limit": "LA-5022. A foreground object cuts across the far end in the film. The aft sweep is interpreted.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      319,
+      861,
+      2589,
+      1027
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V8/nearApron-pair.webp",
+    "now": "frames/V9/nearApron-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     555
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "broadside-pair",
+    "title": "38 · Starboard in flight",
+    "note": "Look past the nearer silhouette in the photo. The tank has a dark nose, an interrupted ring and a short tapered aft section.",
+    "limit": "Several parts overlap on LA-5021. This comparison is strongest for the tank surface.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1018,
+      1274,
+      1706,
+      520
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V8/broadside-pair.webp",
+    "now": "frames/V9/broadside-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     427
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "panel25-pair",
+    "title": "Jodhpur · Profile",
+    "note": "The long face now returns towards the wing at its rear. A dark crease frames the narrow bright lip on the lower edge.",
+    "limit": "The camera fit used the aircraft outline. The model tank still reaches farther forward in the image. Deep shade hides the rear joint.",
+    "ref": {
+     "path": "../../../References/Exterior-25/USAF-8634217-LA5025.jpg",
+     "crop": [
+      744,
+      1744,
+      1244,
+      514
+     ],
+     "full": [
+      4438,
+      2953
+     ],
+     "label": "LA-5025 · SrA Sabrina Fuller-Judd, U.S. Air Force · Jodhpur 2024",
+     "url": "https://www.dvidshub.net/image/8634217/allies-partners-showcase-aircraft-capabilities-india"
+    },
+    "old": "frames/V8/panel25-pair.webp",
+    "now": "frames/V9/panel25-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     578
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear54-pair",
+    "title": "54 · Rear span",
+    "note": "Compare both supports below the wing against the nozzle. The longer side walls show mostly edge-on. The tank centres appear slightly wider apart in the model.",
+    "limit": "The new camera matches the rear three-quarter angle more closely. Roll, load, wheel contact and heat haze limit the fit. The extra outboard equipment in the video is outside this study.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      28,
+      695,
+      2290,
+      955
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.015",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V8/rear54-pair.webp",
+    "now": "frames/V9/rear54-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     584
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tankSun-pair",
+    "title": "31 · Sun across the tank",
+    "note": "The forward break is close to the first arrow. Follow the other two arrows, the fine transverse line and the small pale spot.",
+    "limit": "Both sun direction and viewing angle are approximate. Colour varies strongly with the reflections.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      740,
+      742,
+      1402,
+      533
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V8/tankSun-pair.webp",
+    "now": "frames/V9/tankSun-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     532
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sgpWall-pair",
+    "title": "Singapore · Looking along the wing",
+    "note": "The swept nose of the wall and its short silver return catch the light at different angles.",
+    "limit": "The parked aircraft has a different configuration. People and nearby shapes hide portions of the support.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      185,
+      1660,
+      2285,
+      664
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V8/sgpWall-pair.webp",
+    "now": "frames/V9/sgpWall-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     407
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dusk25-pair",
+    "title": "LA-5025 · Overall fit",
+    "note": "Compare the tank noses relative to the inlet and the tank tails relative to the fin. Both model tanks are unchanged in length and position.",
+    "limit": "The two aircraft differ in gear pose, paint, lighting and equipment. The photograph is cropped. Check broad placement only.",
+    "ref": {
+     "path": "../../../References/Exterior-25/USAF-8634217-LA5025.jpg",
+     "crop": [
+      441,
+      1395,
+      2476,
+      1047
+     ],
+     "full": [
+      4438,
+      2953
+     ],
+     "label": "LA-5025 · SrA Sabrina Fuller-Judd, U.S. Air Force · Jodhpur 2024",
+     "url": "https://www.dvidshub.net/image/8634217/allies-partners-showcase-aircraft-capabilities-india"
+    },
+    "old": "frames/V8/dusk25-pair.webp",
+    "now": "frames/V9/dusk25-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     592
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sgpFront-pair",
+    "title": "Singapore · Overall fit",
+    "note": "Trace the underside of the parked LA-5017 past the nearest tank. Use the full frame to distinguish the visible silhouettes.",
+    "limit": "A short virtual lens approximates the photograph. The aircraft behind and foreground objects complicate the left side.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      0,
+      0,
+      4096,
+      2731
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V8/sgpFront-pair.webp",
+    "now": "frames/V9/sgpFront-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "farApron-pair",
+    "title": "LA-5022 · Full crop context",
+    "note": "Read the scale of the nose cap, dark arrows and bright return against the wing and air brake.",
+    "limit": "The white foreground item in the footage partly hides the rear. It is excluded from the model.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V8/farApron-pair.webp",
+    "now": "frames/V9/farApron-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "return841-pair",
+    "title": "LA-5021 · Full flight view",
+    "note": "Read the tank against the length of the aircraft. The short bright patch on the support is intentionally small.",
+    "limit": "The plate ahead of the tank in the photo is closer to the camera. Its outline is not the tank silhouette.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V8/return841-pair.webp",
+    "now": "frames/V9/return841-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowPlan-pair",
+    "title": "Full underside",
+    "note": "Compare the appearance of the two tanks from below. Each has a restrained pair of surface breaks, a dark cap and three sets of arrows.",
+    "limit": "This view has different outer equipment. At this scale the dark shapes make a better reference than the lettering.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.356",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V9/before-lowPlan-pair.webp",
+    "now": "frames/V9/lowPlan-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rearpass-pair",
+    "title": "Rollout · Full-height rear view",
+    "note": "Check both wing joints, wheel clearance and the separation under the exhaust.",
+    "limit": "The wheels and brake outlines are useful for orientation. Heat shimmer and wing attitude reduce accuracy.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      92,
+      612,
+      2152,
+      1152
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.015",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V8/rearpass-pair.webp",
+    "now": "frames/V9/rearpass-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     750
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spread-pair",
+    "title": "54 · Earlier camera",
+    "note": "The original camera is retained for continuity with the first review. Compare the side-on and quarter views for the fairing shape.",
+    "limit": "It centres the aircraft more directly than the source and overstates symmetry.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      28,
+      695,
+      2290,
+      955
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.015",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V8/spread-pair.webp",
+    "now": "frames/V9/spread-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     690
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "levelpair-pair",
+    "title": "Directly aft",
+    "note": "Check tank separation and the visible height of the wall without the offset of camera 54.",
+    "limit": "This view isolates symmetry. It has no closely matched source.",
+    "ref": null,
+    "old": "frames/V8/levelpair-pair.webp",
+    "now": "frames/V9/levelpair-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     524
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "underGlare-pair",
+    "title": "Counterlight · Right tank",
+    "note": "Use the same camera as the sun study to inspect the aft seam in reverse light.",
+    "limit": "Lighting test only.",
+    "ref": null,
+    "old": "frames/V8/underGlare-pair.webp",
+    "now": "frames/V9/underGlare-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     532
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "panel25L-pair",
+    "title": "Opposite quarter",
+    "note": "Check the opposite return at the reflected camera angle.",
+    "limit": "This is an inspection view. The Jodhpur photograph only supports the right side directly.",
+    "ref": null,
+    "old": "frames/V8/panel25L-pair.webp",
+    "now": "frames/V9/panel25L-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     578
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sidewallL-pair",
+    "title": "Side face · Left",
+    "note": "Look for the rounded front corner, short pale accent and shallow patch in the tapered return.",
+    "limit": "The silhouette is better supported than the precise folds, circles or patch depth.",
+    "ref": null,
+    "old": "frames/V8/sidewallL-pair.webp",
+    "now": "frames/V9/sidewallL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     532
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sidewallR-pair",
+    "title": "Side face · Right",
+    "note": "Look for the rounded front corner, short pale accent and shallow patch in the tapered return.",
+    "limit": "The silhouette is better supported than the precise folds, circles or patch depth.",
+    "ref": null,
+    "old": "frames/V8/sidewallR-pair.webp",
+    "now": "frames/V9/sidewallR-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     532
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sidewallL-pair-rake",
+    "title": "Grazing light · Left",
+    "note": "Look for a continuous highlight over the front corner and a broken line of small accents above the lip.",
+    "limit": "Folds and sheen are artistic estimates.",
+    "ref": null,
+    "old": "frames/V8/sidewallL-pair-rake.webp",
+    "now": "frames/V9/sidewallL-pair-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     532
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   },
+   {
+    "id": "sidewallR-pair-rake",
+    "title": "Grazing light · Right",
+    "note": "Look for a continuous highlight over the front corner and a broken line of small accents above the lip.",
+    "limit": "Folds and sheen are artistic estimates.",
+    "ref": null,
+    "old": "frames/V8/sidewallR-pair-rake.webp",
+    "now": "frames/V9/sidewallR-pair-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     532
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   },
+   {
+    "id": "lowWallL-pair",
+    "title": "Front quarter · Left",
+    "note": "Check the thickness of the narrow face towards the nose and its transition to the tank.",
+    "limit": "Only the visible surfaces were modelled.",
+    "ref": null,
+    "old": "frames/V8/lowWallL-pair.webp",
+    "now": "frames/V9/lowWallL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     691
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowWallR-pair",
+    "title": "Front quarter · Right",
+    "note": "Check the thickness of the narrow face towards the nose and its transition to the tank.",
+    "limit": "Only the visible surfaces were modelled.",
+    "ref": null,
+    "old": "frames/V8/lowWallR-pair.webp",
+    "now": "frames/V9/lowWallR-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     691
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tankAftL-pair",
+    "title": "Aft quarter · Left",
+    "note": "Follow the curved return from the tank to the wing and the nearby underside cover.",
+    "limit": "The rear extent is partly obscured in all direct sources.",
+    "ref": null,
+    "old": "frames/V8/tankAftL-pair.webp",
+    "now": "frames/V9/tankAftL-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     706
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tankAftR-pair",
+    "title": "Aft quarter · Right",
+    "note": "Follow the curved return from the tank to the wing and the nearby underside cover.",
+    "limit": "The rear extent is partly obscured in all direct sources.",
+    "ref": null,
+    "old": "frames/V8/tankAftR-pair.webp",
+    "now": "frames/V9/tankAftR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     706
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastCuffL-pair",
+    "title": "Aft profile · Left",
+    "note": "Look for a clean separation between the rounded rear profile and the wing above it.",
+    "limit": "A close view of a provisional transition. No hidden internal details inferred.",
+    "ref": null,
+    "old": "frames/V8/pastCuffL-pair.webp",
+    "now": "frames/V9/pastCuffL-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     597
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastCuffR-pair",
+    "title": "Aft profile · Right",
+    "note": "Look for a clean separation between the rounded rear profile and the wing above it.",
+    "limit": "A close view of a provisional transition. No hidden internal details inferred.",
+    "ref": null,
+    "old": "frames/V8/pastCuffR-pair.webp",
+    "now": "frames/V9/pastCuffR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     597
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "channel54L-pair",
+    "title": "From behind · Left",
+    "note": "Check the wall in shadow and the gap beside it.",
+    "limit": "A deliberate low view with the brakes raised.",
+    "ref": null,
+    "old": "frames/V8/channel54L-pair.webp",
+    "now": "frames/V9/channel54L-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     607
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "channel54R-pair",
+    "title": "From behind · Right",
+    "note": "Check the wall in shadow and the gap beside it.",
+    "limit": "A deliberate low view with the brakes raised.",
+    "ref": null,
+    "old": "frames/V8/channel54R-pair.webp",
+    "now": "frames/V9/channel54R-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     607
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "arrowL-pair",
+    "title": "Cap and leading arrow · Left",
+    "note": "Compare the small forward red spot, the darker cap and the long interval before the second arrow.",
+    "limit": "The tiny text is an impression at aircraft viewing distance.",
+    "ref": null,
+    "old": "frames/V8/arrowL-pair.webp",
+    "now": "frames/V9/arrowL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     642
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "arrowR-pair",
+    "title": "Cap and leading arrow · Right",
+    "note": "Compare the small forward red spot, the darker cap and the long interval before the second arrow.",
+    "limit": "The tiny text is an impression at aircraft viewing distance.",
+    "ref": null,
+    "old": "frames/V8/arrowR-pair.webp",
+    "now": "frames/V9/arrowR-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     642
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "arrowL-pair-rake",
+    "title": "Cap under grazing light · Left",
+    "note": "Check the change in sheen where the darker paint starts.",
+    "limit": "Colour values are illustrative.",
+    "ref": null,
+    "old": "frames/V8/arrowL-pair-rake.webp",
+    "now": "frames/V9/arrowL-pair-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     642
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   },
+   {
+    "id": "arrowR-pair-rake",
+    "title": "Cap under grazing light · Right",
+    "note": "Check the change in sheen where the darker paint starts.",
+    "limit": "Colour values are illustrative.",
+    "ref": null,
+    "old": "frames/V8/arrowR-pair-rake.webp",
+    "now": "frames/V9/arrowR-pair-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     642
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   },
+   {
+    "id": "noticeL-pair",
+    "title": "Ink close-up · Left",
+    "note": "The small red and dark patches are broken strokes. The earlier graphic partly disappeared under the curved hull.",
+    "limit": "These enlarged shapes suggest print density only. The words cannot be recovered reliably from the sources.",
+    "ref": null,
+    "old": "frames/V8/noticeL-pair.webp",
+    "now": "frames/V9/noticeL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1170,
+     395
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "noticeR-pair",
+    "title": "Ink close-up · Right",
+    "note": "The small red and dark patches are broken strokes. The earlier graphic partly disappeared under the curved hull.",
+    "limit": "These enlarged shapes suggest print density only. The words cannot be recovered reliably from the sources.",
+    "ref": null,
+    "old": "frames/V8/noticeR-pair.webp",
+    "now": "frames/V9/noticeR-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1170,
+     395
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "floorTankR-pair",
+    "title": "Below · Right",
+    "note": "Trace three pairs of marks between the two cap ends.",
+    "limit": "The reference rolls away from the camera. Compare broad spacing.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      787,
+      807,
+      1368,
+      381
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V8/floorTankR-pair.webp",
+    "now": "frames/V9/floorTankR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     391
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "floorTankL-pair",
+    "title": "Below · Left",
+    "note": "Look for the pale spot behind the first break counted from the aft end.",
+    "limit": "Subtitles and a cropped wing affect this comparison.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      787,
+      1677,
+      1368,
+      381
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V8/floorTankL-pair.webp",
+    "now": "frames/V9/floorTankL-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     391
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "floorBadge-pair",
+    "title": "Underside detail",
+    "note": "Check the small pale inset and the fine fasteners beside the rear break.",
+    "limit": "Depth, head count and colour are estimated from a small highlight.",
+    "ref": null,
+    "old": "frames/V8/floorBadge-pair.webp",
+    "now": "frames/V9/floorBadge-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1170,
+     488
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "satinL-pair",
+    "title": "Side elevation · Left",
+    "note": "Compare both tank ends with the leading and trailing limits of the new wall.",
+    "limit": "Model inspection under broad light.",
+    "ref": null,
+    "old": "frames/V8/satinL-pair.webp",
+    "now": "frames/V9/satinL-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     500
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "satinR-pair",
+    "title": "Side elevation · Right",
+    "note": "Compare both tank ends with the leading and trailing limits of the new wall.",
+    "limit": "Model inspection under broad light.",
+    "ref": null,
+    "old": "frames/V8/satinR-pair.webp",
+    "now": "frames/V9/satinR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     500
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pairFace-pair",
+    "title": "From ahead",
+    "note": "Both dark caps should read as small points against the larger body.",
+    "limit": "Inspection angle only.",
+    "ref": null,
+    "old": "frames/V8/pairFace-pair.webp",
+    "now": "frames/V9/pairFace-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     509
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "carried-pair",
+    "title": "Flight quarter",
+    "note": "Check the support planes, cap scale and position against the inlet.",
+    "limit": "Tank placement kept from the parent.",
+    "ref": null,
+    "old": "frames/V8/carried-pair.webp",
+    "now": "frames/V9/carried-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     663
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dropPair-pair",
+    "title": "Aft flight quarter",
+    "note": "Look along the pair towards the nose. The lower blister ends remain separate from the tank walls.",
+    "limit": "The two tanks share one surface design.",
+    "ref": null,
+    "old": "frames/V8/dropPair-pair.webp",
+    "now": "frames/V9/dropPair-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     640
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly-pair",
+    "title": "Belly · Both tanks",
+    "note": "Compare the density of the printed details with the centre of the underside.",
+    "limit": "Full-frame scale check only.",
+    "ref": null,
+    "old": "frames/V8/belly-pair.webp",
+    "now": "frames/V9/belly-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tankL-pair",
+    "title": "Earlier profile · Left",
+    "note": "Compare the new side face in the earlier camera. The hull shape is retained.",
+    "limit": "The new strap of light is intentionally shorter than the full length of the side face.",
+    "ref": null,
+    "old": "frames/V8/tankL-pair.webp",
+    "now": "frames/V9/tankL-pair.webp",
+    "frame": 565,
+    "pixels": [
+     1400,
+     729
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tankR-pair",
+    "title": "Earlier profile · Right",
+    "note": "Compare the new side face in the earlier camera. The hull shape is retained.",
+    "limit": "The new strap of light is intentionally shorter than the full length of the side face.",
+    "ref": null,
+    "old": "frames/V8/tankR-pair.webp",
+    "now": "frames/V9/tankR-pair.webp",
+    "frame": 565,
+    "pixels": [
+     1400,
+     729
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tankR-pair-rake",
+    "title": "Earlier camera · Rake",
+    "note": "Follow the narrow low highlight beneath the face.",
+    "limit": "The measured response of the actual coating is unknown.",
+    "ref": null,
+    "old": "frames/V8/tankR-pair-rake.webp",
+    "now": "frames/V9/tankR-pair-rake.webp",
+    "frame": 565,
+    "pixels": [
+     1400,
+     729
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   }
+  ]
+ },
+ {
   "id": "V8",
   "from": "V7",
   "title": "Underwing covers and the rear panel split",

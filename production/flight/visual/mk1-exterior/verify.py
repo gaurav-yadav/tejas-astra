@@ -66,13 +66,29 @@ def wing_checks(name,original,parent,candidate,rec):
                     t=candidate['topology'][n]
                     assert t['islands']==1 and t['nonmanifold_edges']==0 and t['signed_volume']>0
                     assert candidate['uv'][n]['active']
+    tank_seats=w.get('tank_seats',{})
+    skins=['SM_TJ_TankShell_'+side for side in 'LR']
+    if any(uv[0]=='UV_V9Shell' for uv in candidate['uv'][skins[0]]['layers']):
+        assert len(tank_seats)==26 and sum(bool(v) for v in tank_seats.values())==14
+        for side,n in zip('LR',skins):
+            assert candidate['geometry'][n]==original['geometry'][n]
+            for stem,count in [('TankGraphic',1),('TankBlend',5)]:
+                part='SM_TJ_'+stem+'_'+side
+                t=candidate['topology'][part]
+                assert t['islands']==count and t['nonmanifold_edges']==0 and t['signed_volume']>0
+                assert candidate['uv'][part]['active']
+        if 'tank_print' in rec['modules']:
+            assert set(delta(parent['geometry'],candidate['geometry']))=={
+                'SM_TJ_'+stem+'_'+side for side in 'LR' for stem in ('TankGraphic','TankBlend')}
+            assert all(name in candidate['packed'] for name in
+                       ('TJ • V9 • Tank finish','TJ • V9 • Tank markings'))
     before=read(W/f'tests/{Path(rec["parent"]).stem}-wing.json')
     assert before['sha256']==parent['source'] and before['selected']==w['selected']
     assert set(w['grille_span_gaps'])=={'L','R'}
     assert all(g['low']>0. for g in w['grille_span_gaps'].values())
     return dict(frames=w['poses'],groups=w['groups'],tests=w['counts'],crossings=0,
                 compared=before['sha256'],scope=w['scope'],script=w['source'],transforms=sorted(WING_POSE),
-                grille_span_gaps=w['grille_span_gaps'],cover_seats=seats)
+                grille_span_gaps=w['grille_span_gaps'],cover_seats=seats,tank_seats=tank_seats)
 def review(name,parent):
     a=audit('v1c');p=audit(parent);b=audit(name)
     rec=read(W/f'models/{name}.json')

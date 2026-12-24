@@ -67,3 +67,9 @@ In addition to the earlier checks, reopen each of the two saved copies with `-P 
 Generate the original wing paint with `.venv/bin/python -B "$A/wing_ink.py"`. Start `build.py` from V7 with the V7 digest and `painted_edge underwing wing_ink`, in that order. The first module changes the panel division and edge finish. The second makes the paired shells in the closed rest pose and the last module registers the paint on the edited surfaces. See the [comparison and review notes](../../../evidence/mk1-exterior/log/V8.md).
 
 Repeat the V7 checks including `wing_test.py` on the reopened candidate. It checks the eight new pieces against their owners, static neighbours and moving panels. Compare `flatRoll`, `'sunDetail+'`, `aeroPlan`, `innL@373`, `innR@421` and the four tanked combinations of `pastTankL`, `pastTankR` at 373 and 421. A plus sign follows the frame override as in `'pastTankR@421+'`. The short-lens `pastInnerL` and `pastInnerR` views are for inspection of the gap.
+
+## V9 · Optional tank fairings and finish
+
+Run `.venv/bin/python -B "$A/tank_paint.py"` to draw the two original packed maps. Use the V8 save and digest with `build.py` and modules `tank_wall tank_print`, in order. Repeat the saved-file checks including `wing_test.py`. It checks the shared shell and its seating with the tank collection enabled. See the [sources and review](../../../evidence/mk1-exterior/log/V9.md).
+
+Compare `'nearApron+'`, `'broadside+'`, `'panel25+'`, `'rear54+'`, `'sgpWall+'`, `'tankSun+'`, `'sidewallR+^'` and `'floorBadge+'`. The full and cropped Jodhpur views refer to the local file `References/Exterior-25/USAF-8634217-LA5025.jpg` from the DVIDS link in the review. Original photographs stay local.
