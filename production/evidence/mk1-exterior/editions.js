@@ -1,5 +1,944 @@
 const BOOK=[
  {
+  "id": "V14",
+  "from": "V13",
+  "title": "Nose leg · Diagonal, lining and blade",
+  "short": "Nose brace",
+  "sha": "7ad668e73617b1896dfef4b54aff91ad9f082e72eb39b65dc335a08d2d7f3a3b",
+  "shots": [
+   {
+    "id": "portLink-pair",
+    "title": "47 s · Port diagonal",
+    "note": "Trace the upper line from the pale sleeve to the shadow at the back. A narrow lower strip now stands clear of the tube.",
+    "limit": "The intake still projects into the view. The near tank hides the dark blade, exposed in the photograph.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      935,
+      866,
+      1400,
+      815
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V13/portLink-pair.webp",
+    "now": "frames/V14/portLink-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     815
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "starLink-pair",
+    "title": "07 · Opposite diagonal",
+    "note": "Follow the pale margin below the darker section. The small patch of ink sits on this side only.",
+    "limit": "The cylinder is darker under this light. The tank nose, intake and lines behind the door still overlap differently.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-30.jpg",
+     "crop": [
+      650,
+      1724,
+      1196,
+      436
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Guide 07 · 00:30",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=30s"
+    },
+    "old": "frames/V13/starLink-pair.webp",
+    "now": "frames/V14/starLink-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     510
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "afpShort",
+    "title": "Port · Without tanks",
+    "note": "The blade has a blunter lower edge and a steeper leading side. Compare its depth with the marked door.",
+    "limit": "Approximate long-lens fit. The blade sits a little high and the leg tilts differently. Serial and exact version unresolved.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-IAF-Yelahanka-20250213.jpg",
+     "crop": [
+      795,
+      458,
+      405,
+      248
+     ],
+     "full": [
+      1200,
+      799
+     ],
+     "label": "AFP · 13 February 2025",
+     "url": "https://gulfnews.com/world/asia/india/india-signs-7-billion-deal-for-97-domestically-made-fighter-jets-1.500283134"
+    },
+    "old": "frames/V13/afpShort.webp",
+    "now": "frames/V14/afpShort.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     857
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "starMark-pair",
+    "title": "07 · Inside the far door",
+    "note": "Look past the symbol on the near panel. Two staggered pairs of dark circles and an angled edge should read on the far lining.",
+    "limit": "The relief is painted. The far edge is only partial in the photo and the other lining remains plain.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-30.jpg",
+     "crop": [
+      1102,
+      1738,
+      790,
+      422
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Guide 07 · 00:30",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=30s"
+    },
+    "old": "frames/V13/starMark-pair.webp",
+    "now": "frames/V14/starMark-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     748
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "portSpur-pair",
+    "title": "47 s · Pale sleeve",
+    "note": "A lighter length ends at a narrow band with a short support to the strip below. The fine upper stroke turns back towards it.",
+    "limit": "The line merges with the door in places. Its concealed end, colours and section are inferred.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      1137,
+      1184,
+      803,
+      436
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V13/portSpur-pair.webp",
+    "now": "frames/V14/portSpur-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     760
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "farPlate-pair",
+    "title": "07 · Both plates",
+    "note": "Check the gap between the marked plate and the rear edge of the opening. The upper leg remains visible through it.",
+    "limit": "Apparent length depends on the oblique camera and the position of the far tank.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-30.jpg",
+     "crop": [
+      520,
+      1481,
+      1623,
+      679
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Guide 07 · 00:30",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=30s"
+    },
+    "old": "frames/V13/farPlate-pair.webp",
+    "now": "frames/V14/farPlate-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     586
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "runStar-pair",
+    "title": "07 · Wider view",
+    "note": "Compare the position of the short plate to the intake and cockpit before reading the small circles.",
+    "limit": "The bottom of the wheel and terrain are outside this crop. The fuselage spine, plate and tank cannot all be registered together.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-30.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Guide 07 · 00:30",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=30s"
+    },
+    "old": "frames/V13/runStar-pair.webp",
+    "now": "frames/V14/runStar-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "takeflat-pair",
+    "title": "47 s · Wider view",
+    "note": "The diagonal now reads farther up to the belly at aircraft scale. The doors share the old timing.",
+    "limit": "The intake still lands aft of the photograph when the wheel is used for scale.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V14/before-takeflat-pair.webp",
+    "now": "frames/V14/takeflat-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "small36-pair",
+    "title": "47 s · Wheel for scale",
+    "note": "Compare the projected distance between the plate, sleeve, wheel, fork and intake.",
+    "limit": "The plate looks a little broad in this fit. Ground compression, shadow and the long lens affect the comparison.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      752,
+      958,
+      1500,
+      1202
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V14/before-small36-pair.webp",
+    "now": "frames/V14/small36-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1122
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "afpWheel",
+    "title": "Independent view · Wheel",
+    "note": "The raised door sits close to the belly. Follow the separation between the diagonal and its lower strip.",
+    "limit": "The axle position looks closer than the upper case. The AFP source crops the rear of the opening.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-IAF-Yelahanka-20250213.jpg",
+     "crop": [
+      792,
+      381,
+      408,
+      418
+     ],
+     "full": [
+      1200,
+      799
+     ],
+     "label": "AFP · 13 February 2025",
+     "url": "https://gulfnews.com/world/asia/india/india-signs-7-billion-deal-for-97-domestically-made-fighter-jets-1.500283134"
+    },
+    "old": "frames/V13/afpWheel.webp",
+    "now": "frames/V14/afpWheel.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1434
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "afpWhole",
+    "title": "Independent view · Context",
+    "note": "Judge the plate and blade against the canopy, radome joint and wheel in this second port view.",
+    "limit": "The photo caption identifies an IAF Tejas at Yelahanka. The order described in the article cannot identify the pictured variant.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-IAF-Yelahanka-20250213.jpg",
+     "crop": [
+      0,
+      0,
+      1200,
+      799
+     ],
+     "full": [
+      1200,
+      799
+     ],
+     "label": "AFP · 13 February 2025",
+     "url": "https://gulfnews.com/world/asia/india/india-signs-7-billion-deal-for-97-domestically-made-fighter-jets-1.500283134"
+    },
+    "old": "frames/V13/afpWhole.webp",
+    "now": "frames/V14/afpWhole.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     932
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "portLink-pair-shade",
+    "title": "Port · Softer light",
+    "note": "Check that the sleeve and thin highlight remain distinct when the shadow softens.",
+    "limit": "The shade variant is a material check. The lamp, tire contact patch and finish vary in the photograph.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      935,
+      866,
+      1400,
+      815
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V13/portLink-pair-shade.webp",
+    "now": "frames/V14/portLink-pair-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     815
+    ],
+    "paired": true,
+    "light": "Soft light"
+   },
+   {
+    "id": "starLink-pair-shade",
+    "title": "Starboard · Softer light",
+    "note": "Compare the soft dark circles with the small block on the cylinder. Read the marks at working distance.",
+    "limit": "The photographed right side is much brighter. No view establishes a mirror pattern behind the other door.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-30.jpg",
+     "crop": [
+      650,
+      1724,
+      1196,
+      436
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Guide 07 · 00:30",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=30s"
+    },
+    "old": "frames/V13/starLink-pair-shade.webp",
+    "now": "frames/V14/starLink-pair-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     510
+    ],
+    "paired": true,
+    "light": "Soft light"
+   },
+   {
+    "id": "leaf36-pair",
+    "title": "36 · Closed again",
+    "note": "Follow the boundary from the raised blade to the paired small plates and the long field. The new diagonal is covered.",
+    "limit": "The same shifted fit as V13. The lens and the two ends of the opening still disagree slightly.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      2054,
+      1318,
+      766,
+      327
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V14/before-leaf36-pair.webp",
+    "now": "frames/V14/leaf36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     598
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "closeL",
+    "title": "Port leg · Existing camera",
+    "note": "Check the marked plate above the thin lines and case, and follow the diagonal to the back of the opening.",
+    "limit": "The visible section of the strut is still taller in the model. The photo shows a different compression state.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      858,
+      1054,
+      1290,
+      1106
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V14/before-closeL.webp",
+    "now": "frames/V14/closeL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     972
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plainSide",
+    "title": "Port · Straight across",
+    "note": "Read the thin upper line and clear lower gap. The straight slit over the marked plate has closed.",
+    "limit": "Long lens, no tanks. A diagnostic side view does not establish the hidden attachments.",
+    "ref": null,
+    "old": "frames/V13/plainSide.webp",
+    "now": "frames/V14/plainSide.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     541
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plainStar",
+    "title": "Starboard · Straight across",
+    "note": "Compare the cover gap on the opposite side. A small light block appears on this face of the cylinder.",
+    "limit": "The reference only supports an indistinct patch here.",
+    "ref": null,
+    "old": "frames/V13/plainStar.webp",
+    "now": "frames/V14/plainStar.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     541
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plainSide-pair",
+    "title": "Port · Same lens with tanks",
+    "note": "Use the previous port silhouette to find the blade now obscured behind the nearest tank.",
+    "limit": "The tank is in the same place as V13. Small camera shifts change this overlap greatly.",
+    "ref": null,
+    "old": "frames/V13/plainSide-pair.webp",
+    "now": "frames/V14/plainSide-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     541
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "armL",
+    "title": "Port · Side light",
+    "note": "Trace the fine line across the dark wall and the two narrow supports under the diagonal.",
+    "limit": "The shape where the far end enters the well is a visual approximation.",
+    "ref": null,
+    "old": "frames/V13/armL.webp",
+    "now": "frames/V14/armL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     706
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "armR",
+    "title": "Starboard · Side light",
+    "note": "Read the lighter face near the leg and the free gap around the lower strip.",
+    "limit": "An appearance check. The exact sheen and profile vary with the lighting.",
+    "ref": null,
+    "old": "frames/V13/armR.webp",
+    "now": "frames/V14/armR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     706
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bladeClose",
+    "title": "Behind the wheel · Blade",
+    "note": "The dark face projects farther beneath its existing dotted base. The tip has eased corners.",
+    "limit": "The tip shape is a silhouette estimate. The references give little information on the thin edge.",
+    "ref": null,
+    "old": "frames/V13/bladeClose.webp",
+    "now": "frames/V14/bladeClose.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     854
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bladeBack",
+    "title": "Closed · Looking forward",
+    "note": "Check the blade against the surrounding body, intake and short rear strip from below.",
+    "limit": "The fixed blade remains part of the existing plate. Its thickness is a judgement call.",
+    "ref": null,
+    "old": "frames/V13/bladeBack.webp",
+    "now": "frames/V14/bladeBack.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     783
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "linkRear",
+    "title": "Aft quarter · Raised view",
+    "note": "Follow the stepped edge from the bright sleeve into the well, with the marked door in front.",
+    "limit": "The panel edges remain simple in the deep shadows.",
+    "ref": null,
+    "old": "frames/V13/linkRear.webp",
+    "now": "frames/V14/linkRear.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "linkFore",
+    "title": "Aft quarter · Opposite",
+    "note": "Read the width of the lower strip, its two rails and the dark opening alongside.",
+    "limit": "No photo from this angle resolves the inner surfaces.",
+    "ref": null,
+    "old": "frames/V13/linkFore.webp",
+    "now": "frames/V14/linkFore.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     872
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "linkBack",
+    "title": "From behind",
+    "note": "Check the lower edge against the post and the two panels outside it.",
+    "limit": "This angle compresses the length of the diagonal.",
+    "ref": null,
+    "old": "frames/V13/linkBack.webp",
+    "now": "frames/V14/linkBack.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     793
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innerPad",
+    "title": "From ahead",
+    "note": "Look up past the paired lights to the opposite inner surface. The pale bevel was already there.",
+    "limit": "The far lining is only partially visible.",
+    "ref": null,
+    "old": "frames/V13/innerPad.webp",
+    "now": "frames/V14/innerPad.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     780
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innerPadR",
+    "title": "From ahead · Opposite",
+    "note": "Compare the angled border with the flat inner paint and dark circles on the other plate.",
+    "limit": "Only one lining has the circular details. The lamps obscure part of it.",
+    "ref": null,
+    "old": "frames/V13/innerPadR.webp",
+    "now": "frames/V14/innerPadR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     780
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rimBelly",
+    "title": "Belly · Wheel and strip",
+    "note": "Look down the centre of the opening at the new narrow strip, between the existing wheels and blade.",
+    "limit": "The strip and its two supports read almost as one from here.",
+    "ref": null,
+    "old": "frames/V13/rimBelly.webp",
+    "now": "frames/V14/rimBelly.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "closeR",
+    "title": "Starboard leg · Existing camera",
+    "note": "Compare the old overhang with the longer visible diagonal against the plain background.",
+    "limit": "Check the whole leg for continuity. No change to the wheel or fork in this pass.",
+    "ref": null,
+    "old": "frames/V14/before-closeR.webp",
+    "now": "frames/V14/closeR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     972
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "linkFly",
+    "title": "Lifting off",
+    "note": "The dark blade and the lower strip should remain distinct with the leg extended.",
+    "limit": "This is a posed game-art sample. The visible gap changes with compression.",
+    "ref": null,
+    "old": "frames/V13/linkFly.webp",
+    "now": "frames/V14/linkFly.webp",
+    "frame": 241,
+    "pixels": [
+     1400,
+     734
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "linkSwing",
+    "title": "273 · Port",
+    "note": "The marked door hangs beside the leg. The two short rear faces sit up inside the opening.",
+    "limit": "The leg angle is interpolated. No frame establishes the real movement of the two returns.",
+    "ref": null,
+    "old": "frames/V13/linkSwing.webp",
+    "now": "frames/V14/linkSwing.webp",
+    "frame": 273,
+    "pixels": [
+     1400,
+     758
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "linkSwingR",
+    "title": "273 · Starboard",
+    "note": "Follow the top of the leg and the thin edge on the opposite side while the diagonal recedes.",
+    "limit": "A mirrored camera at the same frame.",
+    "ref": null,
+    "old": "frames/V13/linkSwingR.webp",
+    "now": "frames/V14/linkSwingR.webp",
+    "frame": 273,
+    "pixels": [
+     1400,
+     758
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "braceCove",
+    "title": "284 · From below",
+    "note": "Trace the end of the visible lower strip and the two panels on either side.",
+    "limit": "The sleeve meets the post inside the opening. This is an appearance model only.",
+    "ref": null,
+    "old": "frames/V13/braceCove.webp",
+    "now": "frames/V14/braceCove.webp",
+    "frame": 284,
+    "pixels": [
+     1400,
+     866
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "braceFloor",
+    "title": "314 · Near closure",
+    "note": "Follow the dark inner faces on both sides of the retracted assembly.",
+    "limit": "The opening here is almost edge-on. The old and new versions expose different sides of the returns.",
+    "ref": null,
+    "old": "frames/V13/braceFloor.webp",
+    "now": "frames/V14/braceFloor.webp",
+    "frame": 314,
+    "pixels": [
+     1400,
+     723
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "braceTip",
+    "title": "317 · Aft corner",
+    "note": "Check the visible side of the small blade and the longer painted edge alongside it.",
+    "limit": "The short inner faces are only glimpsed from this angle.",
+    "ref": null,
+    "old": "frames/V13/braceTip.webp",
+    "now": "frames/V14/braceTip.webp",
+    "frame": 317,
+    "pixels": [
+     1400,
+     795
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turnRim",
+    "title": "330 · Closing",
+    "note": "Watch the final taper between the small plates as the rear strip closes.",
+    "limit": "Compare with the fully closed banked view. A dark wedge is still visible mid-move.",
+    "ref": null,
+    "old": "frames/V13/turnRim.webp",
+    "now": "frames/V14/turnRim.webp",
+    "frame": 330,
+    "pixels": [
+     1400,
+     735
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turnRim-477",
+    "title": "477 · Reopening",
+    "note": "Inspect the same rim as the covers part in the opposite direction.",
+    "limit": "The opening timing comes from the existing animation.",
+    "ref": null,
+    "old": "frames/V13/turnRim-477.webp",
+    "now": "frames/V14/turnRim-477.webp",
+    "frame": 477,
+    "pixels": [
+     1400,
+     735
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "braceFloor-491",
+    "title": "491 · Floor",
+    "note": "The reverse view checks the position of the short faces against the brace and the well.",
+    "limit": "Paired frames can look identical when the action retraces its path.",
+    "ref": null,
+    "old": "frames/V13/braceFloor-491.webp",
+    "now": "frames/V14/braceFloor-491.webp",
+    "frame": 491,
+    "pixels": [
+     1400,
+     723
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "braceCove-526",
+    "title": "526 · Extended again",
+    "note": "Check both edges of the exposed channel as the brace returns.",
+    "limit": "Inward movement of the short rear faces is an inferred way of revealing the diagonal.",
+    "ref": null,
+    "old": "frames/V13/braceCove-526.webp",
+    "now": "frames/V14/braceCove-526.webp",
+    "frame": 526,
+    "pixels": [
+     1400,
+     866
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sideL-330",
+    "title": "330 · Whole aircraft",
+    "note": "Find the dark blade just under the forward edge of the intake. The wheel is already inside.",
+    "limit": "The clean side view isolates the projection that looked large in the underside close-up.",
+    "ref": null,
+    "old": "frames/V13/sideL-330.webp",
+    "now": "frames/V14/sideL-330.webp",
+    "frame": 330,
+    "pixels": [
+     1400,
+     495
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sideL-337",
+    "title": "337 · Whole aircraft",
+    "note": "The dark projection stays in place after the last cover closes. Compare its depth with the smaller blade near the nose.",
+    "limit": "The long-lens view checks the silhouette without a tank.",
+    "ref": null,
+    "old": "frames/V13/sideL-337.webp",
+    "now": "frames/V14/sideL-337.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     495
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "takeflat-330",
+    "title": "330 · Near side",
+    "note": "The dark blade sits on the fixed skin aft of the returns. Compare the gap above the moving door.",
+    "limit": "The ground in this diagnostic setup is just a lighting reference.",
+    "ref": null,
+    "old": "frames/V13/takeflat-330.webp",
+    "now": "frames/V14/takeflat-330.webp",
+    "frame": 330,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "takeflat-337",
+    "title": "337 · Near side",
+    "note": "The marked plate is flush. The fixed projection should be the same height as at frame 330.",
+    "limit": "The dark overlap by the intake changes with yaw.",
+    "ref": null,
+    "old": "frames/V13/takeflat-337.webp",
+    "now": "frames/V14/takeflat-337.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "studL-1",
+    "title": "Port · Light from below",
+    "note": "Examine the strip below the diagonal, its rolled edge and the narrow connection by the rear band.",
+    "limit": "Bright light from below is for checking the surface.",
+    "ref": null,
+    "old": "frames/V13/studL-1.webp",
+    "now": "frames/V14/studL-1.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     780
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "studR-1",
+    "title": "Starboard · Light from below",
+    "note": "Compare the dark blade, the lower strip and rear attachment from the other side.",
+    "limit": "Both ends overhang the narrow supports slightly. Their exposed lengths are estimates.",
+    "ref": null,
+    "old": "frames/V13/studR-1.webp",
+    "now": "frames/V14/studR-1.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     780
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V13",
   "from": "V12",
   "title": "36 · Nose doors, hanging plates and lower skin",

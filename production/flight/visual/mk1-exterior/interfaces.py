@@ -505,6 +505,13 @@ def nose(pose):
         pose.pair(f"SM_TJ_Fork_{side}","SM_TJ_FrontAxle","seat")
         if pose.frame==1:
             seated_islands(pose,[rim],names(f"FrontRim_{side} Front_{side}Centre FrontBoss_{side}"))
+    arm="SM_TJ_FrontBrace"
+    if len(pose.scene.objects[arm].material_slots)==8:
+        # The V14 stepped brace must remain connected to the post.
+        # As in V1c this deliberately seats inside the dressed leg.
+        seated_islands(pose,[arm],names("FrontPost FrontLeg"))
+        if pose.frame==1:
+            crossings(pose,names("FrontBrace FrontCowl FrontReturn_L FrontReturn_R V2_ChinPlate"))
     if pose.frame==1:
         seated_islands(pose,upper,names("FrontPost FrontLeg NoseBand0 NoseBand1 NoseBand2"))
         seated_islands(pose,lower,names("ForkStay_L ForkStay_R UpperFork_L UpperFork_R FrontAxle"))

@@ -10,7 +10,27 @@ def audit(tag):
     assert a['source']==sha(W/f'models/{tag}.blend')
     return a
 def delta(a,b):return sorted(k for k in a if a[k]!=b.get(k))
-def motion(name,mode):
+def front_controls(a,b):
+    """Independently predict the two pairs of corrected axes in root space."""
+    assert a.keys()==b.keys()
+    for name,orig in a.items():
+        side=1 if name.endswith('_L') else -1
+        if name in ('FrontReturn_L','FrontReturn_R'):
+            # Left multiply by the half-turn and translate its origin.
+            signs=(-1,1,-1,1)
+            shift=(4.811,-side*.013,2.8113967,0)
+        elif name in ('FrontDoor_L','FrontDoor_R'):
+            signs=(1,1,1,1)
+            shift=(0,-side*.0066,.0033,0)
+        else:
+            assert orig==b[name],name
+            continue
+        for i,row in enumerate(orig):
+            for j,val in enumerate(row):
+                expected=val*signs[i]+(shift[i] if j==3 else 0)
+                assert abs(b[name][i][j]-expected)<1e-6,(name,i,j,expected,b[name][i][j])
+
+def motion(name,mode,refit):
     m=read(W/f'tests/{name}-{mode}-full.json')
     assert m['sha256']==sha(W/f'models/{name}.blend') and m['nposes']==len(m['samples'])==491
     basefile=W/f'tests/v1c-{mode}-full.json'
@@ -18,9 +38,11 @@ def motion(name,mode):
     old=read(basefile)
     assert old['sha256']==sha(W/'models/v1c.blend') and m['frames']==old['frames']
     for a,b in zip(old['samples'],m['samples'],strict=True):
-        for k in ('frame','controls','wheels'):assert a[k]==b[k],(a['frame'],k)
+        for k in ('frame','wheels'):assert a[k]==b[k],(a['frame'],k)
+        if refit:front_controls(a['controls'],b['controls'])
+        else:assert a['controls']==b['controls'],a['frame']
     assert not m['contacts'] and not m['findings'],list(m['contacts'])
-    return dict(frames=m['nposes'],checked=m['checked'],contacts=0,matched=['controls','wheel bounds','tyre floor samples'])
+    return dict(frames=m['nposes'],checked=m['checked'],contacts=0,matched=['V14 front axes and all original controls' if refit else 'controls','wheel bounds','tyre floor samples'])
 # Exact frame-one transforms, including world transforms, for the static
 # frame edits in V7 and the controls and art which inherit each frame.
 WING_POSE={
@@ -37,6 +59,25 @@ WING_POSE={
     "SM_TJ_OuterEdge_L": "40b72ee10855c4e1771b61eeb4978a589417e91a9853cc39c51a1c3ccac7811c",
     "SM_TJ_OuterEdge_R": "e0c001a847bd8728c61e918c1542327e20127eb884422b69da5d7eb70f978c5d"
 }
+FRONT_POSE={
+    "CTRL_TJ_FrontDoor_L": "b475f47ebeaf057b7c817ecbe0b4122c69f487fa733a1290bf2d604f1e5fb74e",
+    "CTRL_TJ_FrontDoor_R": "53c3de6a1f06c5be2cf6b3d982bced1f5dfa9afccd56488800961811ee6591c0",
+    "CTRL_TJ_FrontReturn_L": "4c981432cd16e17876d21e06b86efc3fbd7530310c76c299c5d59f629ce1460d",
+    "CTRL_TJ_FrontReturn_R": "9c2f9b0175ee7000e083ef04f37062735184e4e1870f7bee4ed7c2038e393025",
+    "SM_TJ_FrontDoorEdge_L": "57449660254ce5cb34bae94f94857d09ae2de146ed731a4fb7a4d436e9d25bb6",
+    "SM_TJ_FrontDoorEdge_R": "be2770495994409f7ed975f4088f7e22ddff124d63035b7e2d98cfeb539c82db",
+    "SM_TJ_FrontDoorInset_L": "57449660254ce5cb34bae94f94857d09ae2de146ed731a4fb7a4d436e9d25bb6",
+    "SM_TJ_FrontDoorInset_R": "be2770495994409f7ed975f4088f7e22ddff124d63035b7e2d98cfeb539c82db",
+    "SM_TJ_FrontDoor_L": "57449660254ce5cb34bae94f94857d09ae2de146ed731a4fb7a4d436e9d25bb6",
+    "SM_TJ_FrontDoor_R": "be2770495994409f7ed975f4088f7e22ddff124d63035b7e2d98cfeb539c82db",
+    "SM_TJ_FrontReturn_L": "bd393d65280d2f2f0a0a263b59ccbfcccfdc9640ffaffe787830e86de2a9b688",
+    "SM_TJ_FrontReturn_R": "a715e14415fc2479ed869d84da0bf2e3129733aa3b912cd64334b2e2496a9b04",
+    "SM_TJ_FrontStep_L": "57449660254ce5cb34bae94f94857d09ae2de146ed731a4fb7a4d436e9d25bb6",
+    "SM_TJ_FrontStep_R": "be2770495994409f7ed975f4088f7e22ddff124d63035b7e2d98cfeb539c82db",
+    "SM_TJ_V1_ChinDots_L": "91d4a923c63f2a951c4a837435fcd96d65a88b38b4086d228a93d7f68b09026e",
+    "SM_TJ_V1_ChinDots_R": "92fe8fe9ac0a69035a30cbe078418b6ce68eea34acdd6f2f1a043864fb39b572"
+}
+
 def wing_checks(name,original,parent,candidate,rec):
     changes=delta(original['transforms'],candidate['transforms'])
     def registered(side):
@@ -46,10 +87,14 @@ def wing_checks(name,original,parent,candidate,rec):
     if not moved:
         assert not changes,changes
         return None
-    assert changes==sorted(WING_POSE)
-    assert all(candidate['transforms'][k]==v for k,v in WING_POSE.items())
+    refit='TJ • V14 • Nose lining' in candidate['packed']
+    expected=WING_POSE | (FRONT_POSE if refit else {})
+    assert changes==sorted(expected)
+    assert all(candidate['transforms'][k]==v for k,v in expected.items())
     if 'planform' in rec['modules']:
         assert set(delta(parent['transforms'],candidate['transforms']))==set(WING_POSE)
+    elif 'return_frame' in rec['modules']:
+        assert refit and set(delta(parent['transforms'],candidate['transforms']))==set(FRONT_POSE)
     else:
         assert not delta(parent['transforms'],candidate['transforms'])
     w=read(W/f'tests/{name}-wing.json')
@@ -168,6 +213,15 @@ def check_images(name,original,parent,b,rec):
                             key='SM_TJ_V1_ChinDots_'+side
                             assert b['topology'][key]['islands']==5
                             assert b['objects'][key]['parent']=='SM_TJ_FrontDoor_'+side
+    if 'TJ • V14 • Nose lining' in b['packed']:
+        left,right=[b['materials']['SM_TJ_FrontDoorInset_'+s] for s in 'LR']
+        assert left[0]==right[0]==right[1]==['DATA','M_TJ_Lining']
+        assert left[1]==['DATA','M_TJ_V14Lining_Lining']
+        links('V14 • Nose lining',[left[1][1]])
+        assert b['topology']['SM_TJ_FrontBrace']['islands']==12
+        if 'nose_lining' in rec['modules']:
+            assert set(b['packed'])-set(parent['packed'])=={'TJ • V14 • Nose lining'}
+            assert not rec['added'] and 'return_frame' in rec['modules']
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
@@ -257,7 +311,12 @@ def review(name,parent):
     joints=read(W/f'tests/{name}-interfaces.json')
     assert joints['sha256']==b['source']
     assert not joints['review'],joints['review'][:2]
-    motions={k:motion(name,k) for k in ('clean','pair')}
+    refit='TJ • V14 • Nose lining' in b['packed']
+    if refit:
+        arm=['SM_TJ_FrontBrace']
+        seats=[q for s in joints['samples'] for q in s['pairs'] if q.get('objects')==arm]
+        assert len(seats)==len(joints['frames']['gear']) and all(q['attached']==q['count']==12 for q in seats)
+    motions={k:motion(name,k,refit) for k in ('clean','pair')}
     return dict(saved=b['source'],parent=p['source'],blender=b['blender'],objects=len(b['objects']),
                 shared_airframe_maps=bindings,explicit_returns=rolled,packed=len(b['packed']),new_maps={k:v for k,v in b['packed'].items()if p['packed'].get(k)!=v},
                 newly_parented=added,changed_geometry=changed,changed_uv=delta(p['uv'],b['uv']),

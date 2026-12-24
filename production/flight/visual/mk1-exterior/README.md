@@ -97,3 +97,9 @@ Reopen for the regular saved-file, contact and both motion checks. Pay particula
 Draw the V13 sheet offline with `chin_coat.py`. Run `build.py` on the V12 save, providing its digest and modules `chin_breaks chin_coat`. The mesh edit works in the folded pose and preserves the original parents. The print uses local coordinates across eight surfaces. Blank rules stand in for unresolved values. Do not interpret these markings as service data.
 
 Reopen for both full sweeps, the wing test, interface checks and audit. The faster check now includes the short closure overlap found around 329–332.5 and 473.5–477 in the seventh trial. Inspect `'nose36+'`, `'leaf36+'`, `'dot36+'`, both `'keelL^'` and `'keelR^'`, `'small36+'`, `'block36+'`, `platestepR`, `platestepL`, `fairLow` and `fairOut`. Keep [the forward-end alignment and whole aircraft fit](../../../evidence/mk1-exterior/log/V13.md) separate.
+
+## V14 · Visible nose diagonal
+
+Draw the door lining with `nose_lining.py` in the project environment. Use `build.py` on the saved V13 file and its digest with `return_frame nose_lining brace_profile chin_blade`. The frame change preserves the original actions and closed alignment. It alters the visible path of the two narrow rear returns and lifts the lowered marked plates slightly. The contact test now checks the 12 connected brace pieces across the 31 gear poses in `interfaces.py`. In addition to exact saved transform checks, `verify.py` predicts the four revised control matrices at every sampled pose in both sweeps.
+
+Compare `'portLink+'`, `'starLink+'`, `'starMark+'`, `afpShort`, `plainSide`, `'plainSide+'`, `linkSwing`, `linkSwingR`, `braceCove`, `turnRim` and `'leaf36+'` against the [three sight lines](../../../evidence/mk1-exterior/log/V14.md). Use `'sideL@330'`, `'sideL@337'`, `'takeflat@330'`, `'takeflat@337'`, `'studL@1'` and `'studR@1'` to distinguish the stationary blade from the moving covers and check the two small ties from below.
