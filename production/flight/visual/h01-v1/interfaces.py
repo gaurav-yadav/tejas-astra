@@ -1,0 +1,452 @@
+"""Q2 local visual joins. From project root, reopen the isolated saved copy:
+blender -b --disable-autoexec <copy.blend> --python-exit-code 1 -P production/flight/visual/h01-v1/interfaces.py -- <label>
+"""
+import ast
+from functools import cached_property
+import hashlib
+import json
+from pathlib import Path
+import re
+import sys
+
+
+def digest(path):
+    result = hashlib.sha256()
+    with path.open("rb") as stream:
+        for block in iter(lambda: stream.read(1048576), b""):
+            result.update(block)
+    return result.hexdigest()
+
+
+def paths(bpy):
+    project = Path(__file__).resolve().parents[4]
+    if Path.cwd().resolve() != project or not bpy.app.background or bpy.app.version != (5, 1, 1):
+        raise ValueError("Run background Blender 5.1.1 from project root")
+    if not bpy.data.filepath or bpy.data.is_dirty:
+        raise ValueError("Reopen a saved V1 copy")
+    label, = sys.argv[sys.argv.index("--") + 1:]
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,95}", label):
+        raise ValueError("Expected one filename label")
+    base = project / "production/evidence/h01-v1"
+    tests = base / "tests"
+    source = Path(bpy.data.filepath).resolve(strict=True)
+    if (base.resolve(strict=True) != base or tests.resolve(strict=True) != tests
+            or not tests.is_dir() or not source.is_file() or source.suffix.lower() != ".blend"
+            or not (source.parent == base or source.is_relative_to(base / "iterations"))):
+        raise ValueError("Expected a saved V1 candidate or iteration and local tests directory")
+    output = tests / f"{label}-interfaces.json"
+    if output.exists() or output.is_symlink():
+        raise FileExistsError(output)
+    return source, output
+
+
+def schedule():
+    # H01 final36 motion and r11 brake keys. Include the hold and both seated ends.
+    brakes = {1, *(i / 2 for i in range(565 * 2, 673 * 2 + 1))}
+    sill = {1, 85, 673}
+    for start in (25, 97):
+        sill.update(range(start, start + 49))
+        sill.update((start + .5, start + 47.5))
+    gear = {1, 145, 169, 193, 217, 337, 565, 577, 589, 601, 657, 673}
+    for start in (241, 469):
+        gear.update(range(start, start + 97, 12))
+    return {"brakes": brakes, "sill": sill, "gear": gear, "rear": {1}}
+
+
+def bounds(points):
+    return [(min(axis), max(axis)) for axis in zip(*points)]
+
+
+def nearby(a, b, pad=.015):
+    return all(lo <= end + pad and start <= hi + pad
+               for (lo, hi), (start, end) in zip(a, b))
+
+
+class Surface:
+    def __init__(self, obj, matrix, static=False):
+        mesh = obj.data if static else obj.to_mesh()
+        try:
+            if not mesh or not mesh.polygons:
+                raise ValueError("No surface for " + obj.name)
+            # Reading loop_triangles uses Blender's tessellation, including ngons.
+            mesh.calc_loop_triangles()
+            self.points = [matrix @ vertex.co for vertex in mesh.vertices]
+            self.faces = [tuple(t.vertices) for t in mesh.loop_triangles]
+            if not self.faces:
+                raise ValueError("No triangles for " + obj.name)
+            self.box = bounds(self.points)
+            if obj.name.startswith("SM_TJ_V1_Joint_"):
+                self.caps = [tuple(poly.vertices) for poly in mesh.polygons
+                             if len(poly.vertices) in (8, 12)]
+        finally:
+            if not static:
+                obj.to_mesh_clear()
+
+    @cached_property
+    def tree(self):
+        from mathutils.bvhtree import BVHTree
+        return BVHTree.FromPolygons(self.points, self.faces, all_triangles=True)
+
+    @cached_property
+    def islands(self):
+        # Separate tab pairs, reflector cups, trim marks and Joint shells.
+        edges = [set() for _ in self.points]
+        for face in self.faces:
+            for vertex in face:
+                edges[vertex].update(face)
+        result = []
+        for index, neighbours in enumerate(edges):
+            if not neighbours:
+                continue
+            stack = [index]
+            island = []
+            while stack:
+                i = stack.pop()
+                if edges[i]:
+                    island.append(i)
+                    stack.extend(edges[i])
+                    edges[i].clear()
+            result.append(island)
+        return result
+
+
+def compare(a, b, kind, seats=()):
+    hits = a.tree.overlap(b.tree)
+    row = {"kind": kind, "triangle_pairs": len(hits)}
+    if seats:
+        row["outside_seat"] = sum(not set(a.faces[i]).intersection(seats) for i, _ in hits)
+    if hits:
+        row["examples"] = hits[:3]
+        row["affected_a_bounds"] = bounds(a.points[i] for t, _ in hits for i in a.faces[t])
+    # Vertex samples complement overlaps at coplanar seats. Track each piece
+    # independently so one touching tab cannot conceal a floating second tab.
+    nearest = [b.tree.find_nearest(point) for point in a.points]
+    row["a_to_b"] = min(item[3] for item in nearest)
+    if kind != "clearance":
+        row["island_gaps"] = [min(nearest[i][3] for i in island) for island in a.islands]
+        row["near_vertices"] = sum(item[3] < .0001 for item in nearest)
+        # Local indication only. Closest-face normals can flip at seams.
+        offsets = [(point - item[0]).dot(item[1]) for point, item in zip(a.points, nearest)]
+        row["normal_range"] = [min(offsets), max(offsets)]
+        row["behind_0015"] = sum(value < -.0015 for value in offsets)
+    if len(b.points) <= 5000:
+        row["b_to_a"] = min(a.tree.find_nearest(p)[3] for p in b.points)
+    return row
+
+
+class Pose:
+    def __init__(self, scene, graph, frame, visible, review):
+        scene.frame_set(int(frame), subframe=frame % 1)
+        self.frame = frame
+        self.scene = scene
+        self.graph = graph
+        self.visible = visible
+        self.inverse = scene.objects["TJ • Root"].evaluated_get(graph).matrix_world.inverted()
+        self.cache = {}
+        self.rows = []
+        self.seats = []
+        self.review = review
+
+    def surface(self, name):
+        if name not in self.cache:
+            obj = self.scene.objects[name]
+            if name.startswith("SM_TJ_V1_Chute") and (obj.hide_viewport or obj.hide_render):
+                # Hidden variants may be absent from the evaluated graph.
+                # tail.py installs plain meshes directly in root space.
+                if (obj.parent != self.scene.objects["TJ • Root"] or obj.type != 'MESH'
+                        or obj.modifiers or obj.constraints or obj.animation_data or obj.data.shape_keys):
+                    raise ValueError("Cannot inspect hidden variant as a static mesh: " + name)
+                # A disabled leaf can retain a stale world transform after
+                # reopening. Recover the authored parent-relative placement.
+                local = obj.matrix_parent_inverse @ obj.matrix_basis
+                self.cache[name] = Surface(obj, local, static=True)
+            else:
+                if name not in self.visible:
+                    raise ValueError("Unavailable surface: " + name)
+                item = obj.evaluated_get(self.graph)
+                self.cache[name] = Surface(item, self.inverse @ item.matrix_world)
+        return self.cache[name]
+
+    def pair(self, a, b, kind="clearance", seats=()):
+        result = compare(self.surface(a), self.surface(b), kind, seats)
+        result.update(a=a, b=b)
+        self.rows.append(result)
+        reason = None
+        if kind == "clearance" and result["triangle_pairs"]:
+            reason = "unexpected surface overlap"
+        elif kind == "clearance" and min(result["a_to_b"], result.get("b_to_a", 1)) < .0005:
+            reason = "close clearance sample"
+        elif kind == "seat" and not result["triangle_pairs"] and min(
+                result["a_to_b"], result.get("b_to_a", 1)) > .001:
+            reason = "possible detached seat"
+        elif kind == "overlay" and (not result["triangle_pairs"] or max(result["island_gaps"]) > .0015):
+            reason = "check trim attachment"
+        if result.get("outside_seat"):
+            reason = "Joint crosses host outside end rings"
+        if reason:
+            self.review.append(dict(frame=self.frame, a=a, b=b, reason=reason))
+        return result
+
+    def neighbours(self, name, candidates, exclude):
+        from mathutils import Vector
+        box = self.surface(name).box
+        for other in sorted(candidates - exclude - {name}):
+            obj = self.scene.objects[other].evaluated_get(self.graph)
+            matrix = self.inverse @ obj.matrix_world
+            if nearby(box, bounds(matrix @ Vector(p) for p in obj.bound_box)):
+                self.pair(name, other)
+
+
+def brakes(pose):
+    for side in "LR":
+        plate = "SM_TJ_AirBrake_" + side
+        lip = "SM_TJ_AirBrakeReturn_" + side
+        for part in ("Side", "Line"):
+            art = f"SM_TJ_V1_Brake{part}_{side}"
+            pose.pair(art, plate)
+            pose.pair(art, lip)
+            pose.pair(art, "SM_TJ_AirBrakeDiagonal_" + side)
+            if pose.frame == 1:
+                # The applique lies on the body cutout wall. The bent line
+                # is on the separate well floor. Inspect both adjacencies.
+                pose.pair(art, "SM_TJ_AirBrakeLining_" + side,
+                          "seat" if part == "Line" else "clearance")
+                pose.pair(art, "SM_TJ_Body", "seat" if part == "Side" else "clearance")
+
+
+def sill(pose):
+    trim = "SM_TJ_V1_SillBreaks_R"
+    rim = "SM_TJ_CapRim_R"
+    pose.pair(trim, "SM_TJ_Body")
+    pose.pair(trim, rim, "overlay")
+    pose.neighbours(trim, pose.visible, {rim, "SM_TJ_Body"})
+
+
+def joint_reference():
+    # Read only the four literal placements, never import or execute the artist module.
+    path = Path(__file__).with_name("links.py")
+    code = path.read_bytes()
+    body = next(node for node in ast.parse(code).body
+                if isinstance(node, ast.FunctionDef) and node.name == "geometry")
+    calls = [node.value for node in body.body if isinstance(node, ast.Expr)
+             and isinstance(node.value, ast.Call) and isinstance(node.value.func, ast.Attribute)
+             and node.value.func.attr in ("diagonal", "sweep")]
+    lower, upper, foot, bow = calls
+    axis = next(arg.value for arg in foot.keywords if arg.arg == "start_axis")
+    placements = {
+        "lower": (lower.args[1], lower.args[2]),
+        "upper": (upper.args[1], upper.args[2]),
+        "foot": (foot.args[0].elts[0], axis),
+        "bow": (bow.args[0].elts[-1], bow.args[3]),
+    }
+    return dict(sha256=hashlib.sha256(code).hexdigest(), ends={
+        name: dict(point=ast.literal_eval(point), direction=ast.literal_eval(direction))
+        for name, (point, direction) in placements.items()})
+
+
+def joint_seats(pose, joint, side, reference):
+    # The two diagonals terminate on clipped octagons. Both sweeps have
+    # twelve corners. The foot uses the reversed first cap, the others the
+    # terminal face. links.py reverses right-hand winding after mirroring Y.
+    from mathutils import Vector
+    surface = pose.surface(joint)
+    seats = {"MainDoorInset": set(), "MainHubLip": set()}
+    for end, spec in reference["ends"].items():
+        part = "MainHubLip" if end == "foot" else "MainDoorInset"
+        host = "SM_TJ_" + part + "_" + side
+        tree = pose.surface(host).tree
+
+        def mirrored(xyz):
+            x, y, z = xyz
+            return Vector((x, y if side == "L" else -y, z))
+
+        def centre(face):
+            return sum((surface.points[i] for i in face), Vector((0, 0, 0))) / len(face)
+
+        if pose.frame == 1:
+            point = mirrored(spec["point"])
+            count = 8 if end in ("lower", "upper") else 12
+            ring = min((f for f in surface.caps if len(f) == count),
+                       key=lambda f: (centre(f) - point).length)
+            delta = (centre(ring) - point).length
+            a, b, c = (surface.points[i] for i in ring[:3])
+            outward = (b - a).cross(c - a).normalized()
+            agreement = outward.dot(-mirrored(spec["direction"]).normalized())
+            spec[side] = dict(ring=ring, centre_error=delta, outward_dot=agreement)
+            if delta > .0001 or agreement < .999:
+                pose.review.append(dict(frame=1, a=joint, end=end, reason="check parked centre or winding"))
+
+        ring = spec[side]["ring"]
+        seats[part].update(ring)
+        samples = [tree.find_nearest(surface.points[i])[3] for i in ring]
+        mid = centre(ring)
+        hit, normal, _, gap = tree.find_nearest(mid)
+        pose.seats.append(dict(object=joint, end=end, host=host, centre_gap=gap,
+                               centre_projection=(mid - hit).dot(normal), rim=[min(samples), max(samples)]))
+        # The foot is intentionally buried within the hub lip. The other
+        # three contact faces should sit flush against the door inset.
+        if (end == "foot" and gap > .012) or (end != "foot" and max(samples) > .002):
+            pose.review.append(dict(frame=pose.frame, a=joint, end=end, reason="check local seat gap"))
+    for part, vertices in seats.items():
+        host = "SM_TJ_" + part + "_" + side
+        pose.pair(joint, host, "embedded foot" if part == "MainHubLip" else "seat", vertices)
+
+
+def gear(pose, reference):
+    for side in "LR":
+        suffix = "_" + side
+        frame, mask, face, glass, cover, tabs = [
+            "SM_TJ_" + part + suffix for part in
+            ("LightFrame", "LightMask", "LightFace", "LightGlass", "V1_LampCover", "V1_LampTabs")]
+        lamps = {frame, mask, face, glass, cover, tabs}
+        seats = [(tabs, "SM_TJ_FrontLeg"), (tabs, frame), (frame, mask),
+                 (mask, face), (glass, face), (cover, face)]
+        for a, b in seats:
+            result = pose.pair(a, b, "seat")
+            if result["behind_0015"]:
+                pose.review.append(dict(frame=pose.frame, a=a, b=b, reason="check lamp seat depth"))
+            if a in (tabs, glass) and max(result["island_gaps"]) > .001:
+                pose.review.append(dict(frame=pose.frame, a=a, b=b, reason="check individual seat"))
+        joint = "SM_TJ_V1_Joint" + suffix
+        joint_seats(pose, joint, side, reference)
+        pose.pair(joint, "SM_TJ_MainDoor" + suffix)
+
+        # Include moving subgroups nested under the same support.
+        for control, targets in (("FrontSupport", lamps), ("MainSupport" + suffix, {joint})):
+            group = {obj.name for obj in pose.scene.objects["CTRL_TJ_" + control].children_recursive
+                     if obj.name in pose.visible}
+            if not targets <= group:
+                raise ValueError(f"Outside {control}: {sorted(targets - group)}")
+            for name in sorted(targets):
+                # Unordered internal lamp pairs only once. Keep every other neighbour.
+                done = {row["b"] for row in pose.rows if row["a"] == name}
+                done.update(row["a"] for row in pose.rows if row["b"] == name)
+                pose.neighbours(name, group, done)
+    # Decorative details on the nose support and moving lower carrier.
+    group = {o.name for o in pose.scene.objects["CTRL_TJ_FrontSupport"].children_recursive
+             if o.name in pose.visible}
+    hosts = {
+        "SM_TJ_V1_NoseTrim": {"SM_TJ_FrontPost"},
+        "SM_TJ_V1_BraceTrim": {"SM_TJ_FrontBrace"},
+        "SM_TJ_V1_ForkTrim": {"SM_TJ_"+p+"_"+side for p in ("UpperFork","ForkStay") for side in "LR"},
+    }
+    for name, seats in hosts.items():
+        if name not in pose.scene.objects:
+            continue  # A partial artist trial may not include this feature.
+        assert name in group and seats <= group
+        for host in sorted(seats):
+            pose.pair(name,host,"seat")
+        pose.neighbours(name, group, seats)
+    for side in "LR":
+        for part in ("ForkStay", "UpperFork"):
+            name = "SM_TJ_" + part + "_" + side
+            # On the same carrier, keep the reshaped diagonals off the tyre.
+            pose.pair(name,"SM_TJ_Front_"+side+"Tyre")
+            pose.pair(name,"SM_TJ_Front_"+side+"Hub")
+
+
+def rear(pose):
+    base = "SM_TJ_FinBase"
+    leaves = {f"SM_TJ_V1_Chute{state}_{side}" for state in ("Closed", "Open") for side in "LR"}
+    for state in ("Closed", "Open"):
+        left, right = [f"SM_TJ_V1_Chute{state}_{side}" for side in "LR"]
+        pose.pair(left, right, "inner seam" if state == "Closed" else "clearance")
+        for leaf, sign in ((left, 1), (right, -1)):
+            row = pose.pair(leaf, base, "seat")
+            row["min_own_side_y"] = min(sign * v.y for v in pose.surface(leaf).points)
+            if row["min_own_side_y"] < -.0001:
+                pose.review.append(dict(frame=pose.frame, a=leaf, reason="crosses centre seam"))
+            pose.neighbours(leaf, pose.visible, leaves | {base})
+
+
+def motion_checks(samples, review):
+    # Check the actual evaluated surfaces, independent of rotation channels.
+    boxes = {row["frame"]: row["bounds"] for row in samples}
+    checks = []
+    for name in boxes[1]:
+        if "AirBrake" in name:
+            start, peak, hold, end = 577, 601, 625, 657
+        elif "Sill" in name:
+            start, peak, hold, end = 25, 73, 97, 145
+        else:
+            start, peak, hold, end = 241, 337, 469, 565
+
+        def change(first, second):
+            return max(abs(x - y) for a, b in zip(boxes[first][name], boxes[second][name])
+                       for x, y in zip(a, b))
+
+        travel = change(start, peak)
+        drift = change(peak, hold)
+        closure = change(start, end)
+        checks.append(dict(object=name, start=start, peak=peak, hold=hold, end=end,
+                           excursion=travel, hold_delta=drift, return_delta=closure))
+        if travel < .01 or drift > .0001 or closure > .0001:
+            review.append(dict(a=name, reason="check motion endpoints or hold"))
+    return checks
+
+
+def inspect(bpy):
+    scene = bpy.context.scene
+    layer = bpy.context.view_layer
+    visible = {obj.name for obj in layer.objects if obj.type in {"MESH", "CURVE", "SURFACE", "FONT"}
+               and not obj.hide_render and not obj.hide_viewport}
+    if (scene.frame_start, scene.frame_end) != (1, 673):
+        raise ValueError("Expected saved H01 timeline 1–673")
+    frames = schedule()
+    samples = []
+    review = []
+    reference = joint_reference()
+    saved = scene.frame_current, scene.frame_subframe
+    try:
+        graph = bpy.context.evaluated_depsgraph_get()
+        for frame in sorted(set.union(*frames.values())):
+            pose = Pose(scene, graph, frame, visible, review)
+            probes = []
+            if frame in frames["brakes"]:
+                brakes(pose)
+                probes.extend("SM_TJ_AirBrake" + part + "_" + side
+                              for side in "LR" for part in ("", "Return"))
+            if frame in frames["sill"]:
+                sill(pose)
+                probes.append("SM_TJ_V1_SillBreaks_R")
+            if frame in frames["gear"]:
+                gear(pose, reference)
+                probes.extend("SM_TJ_" + part + "_" + side for side in "LR"
+                              for part in ("V1_Joint", "LightFrame"))
+            if frame in frames["rear"]:
+                rear(pose)
+            samples.append(dict(frame=frame, pairs=pose.rows, joint_seats=pose.seats,
+                                bounds={name: pose.surface(name).box for name in probes}))
+    finally:
+        scene.frame_set(saved[0], subframe=saved[1])
+    return dict(scene=scene.name, layer=layer.name, frames={k: sorted(v) for k, v in frames.items()},
+                joint_reference=reference, motion=motion_checks(samples, review), neighbours=sorted(visible),
+                samples=samples, review=review)
+
+
+def main():
+    import bpy
+
+    source, output = paths(bpy)
+    sha = digest(source)
+    report = inspect(bpy)
+    if sha != digest(source):
+        raise RuntimeError("Saved input changed during inspection")
+    report.update(revision="H01-V1", file=str(source.relative_to(Path.cwd().resolve())),
+                  sha256=sha, script_sha256=digest(Path(__file__)), blender=bpy.app.version_string,
+                  screens={"clearance_near": .0005, "seat_gap": .001, "joint_rim_gap": .002, "embedded_foot_gap": .012,
+                           "overlay_gap": .0015, "lamp_negative_projection": -.0015},
+                  method="Root-space evaluated triangles. Hidden static rear alternatives use their "
+                         "unmodified mesh and local transform. Opposite states never compared. "
+                         "Sill and rear screen renderable view-layer neighbours by bounds padded .015. "
+                         "Gear screens within support groups. Overlap counts include touches. "
+                         "Distances are vertex-to-surface samples in scene units, upper bounds on gaps. "
+                         "Normal ranges are signed nearest-face projections, not penetration depths. "
+                         "Review seats even when touching. No containment or continuous-motion proof.")
+    data = json.dumps(report, allow_nan=False, separators=(",", ":"))
+    with output.open("x", encoding="utf-8") as stream:
+        stream.write(data + "\n")
+
+
+if __name__ == "__main__":
+    main()
