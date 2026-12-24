@@ -56,13 +56,23 @@ def wing_checks(name,original,parent,candidate,rec):
     assert w['sha256']==candidate['source'] and w['source']==sha(Path(__file__).with_name('wing_test.py'))
     assert w['poses']==717 and not w['crossings'] and w['tanks']
     assert w['counts']['fixed_matrix_drift']<1e-5 and w['counts']['largest_return_error']<1e-5
+    seats=w.get('cover_seats',{})
+    if 'SM_TJ_V8_CoverInner_L' in candidate['objects']:
+        assert len(seats)==24 and sum(bool(v) for v in seats.values())==8
+        for half in ('Cover','End'):
+            for side in 'LR':
+                for area in ('Inner','Outer'):
+                    n='SM_TJ_V8_'+half+area+'_'+side
+                    t=candidate['topology'][n]
+                    assert t['islands']==1 and t['nonmanifold_edges']==0 and t['signed_volume']>0
+                    assert candidate['uv'][n]['active']
     before=read(W/f'tests/{Path(rec["parent"]).stem}-wing.json')
     assert before['sha256']==parent['source'] and before['selected']==w['selected']
     assert set(w['grille_span_gaps'])=={'L','R'}
     assert all(g['low']>0. for g in w['grille_span_gaps'].values())
     return dict(frames=w['poses'],groups=w['groups'],tests=w['counts'],crossings=0,
                 compared=before['sha256'],scope=w['scope'],script=w['source'],transforms=sorted(WING_POSE),
-                grille_span_gaps=w['grille_span_gaps'])
+                grille_span_gaps=w['grille_span_gaps'],cover_seats=seats)
 def review(name,parent):
     a=audit('v1c');p=audit(parent);b=audit(name)
     rec=read(W/f'models/{name}.json')

@@ -1,5 +1,972 @@
 const BOOK=[
  {
+  "id": "V8",
+  "from": "V7",
+  "title": "Underwing covers and the rear panel split",
+  "short": "Wing covers",
+  "sha": "9d0b5116580a14dff1efc1be17a71ee4a2fed46b59f540854ab4ec5513361ac2",
+  "shots": [
+   {
+    "id": "flatRoll",
+    "title": "Roll · No tanks",
+    "note": "Look for two long raised strips on each wing and their shadows across the rear join. Both were absent in V7.",
+    "limit": "The filmed aircraft carries different outboard equipment. Its blur and hard shadows obscure the contour of each short end.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0522.jpg",
+     "crop": [
+      1427,
+      799,
+      1394,
+      922
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "08:41.980",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=521s"
+    },
+    "old": "frames/V7/flatRoll.webp",
+    "now": "frames/V8/flatRoll.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     926
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rollPlan",
+    "title": "One second earlier",
+    "note": "The forms remain distinct as the angle changes. The inner pair starts slightly farther forward on the model.",
+    "limit": "These are two views of a single pass. Roll attitude and light direction differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0521.jpg",
+     "crop": [
+      1411,
+      842,
+      1279,
+      840
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "08:41.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=521s"
+    },
+    "old": "frames/V8/before-rollPlan.webp",
+    "now": "frames/V8/rollPlan.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     919
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dasRoll",
+    "title": "Earlier airshow · Lower view",
+    "note": "A second aircraft also shows the tapered streaks with shadow on one side. The nozzle and wing outline make useful anchors.",
+    "limit": "Bikash Das, Aero India 2015. Older configuration and different outboard equipment. Treat this as supporting evidence only.",
+    "ref": {
+     "path": "../../../References/Exterior-25/Das-Aero-India-2015.jpg",
+     "crop": [
+      0,
+      0,
+      1399,
+      838
+     ],
+     "full": [
+      1399,
+      838
+     ],
+     "label": "Bikash Das · Aero India 2015",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_MK1.jpg"
+    },
+    "old": "frames/V7/dasRoll.webp",
+    "now": "frames/V8/dasRoll.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     839
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sunDetail-pair",
+    "title": "Low sun · Rear of tank",
+    "note": "Compare the rounded ends behind the seam and the short division between them. A bright spot interrupts the outer strip.",
+    "limit": "Lighting direction approximated. The photo includes additional external pieces ahead of the painted cover. The narrow wall and cap shapes remain estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      327,
+      620,
+      1357,
+      642
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.356",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V7/sunDetail-pair.webp",
+    "now": "frames/V8/sunDetail-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     662
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowPlan-pair",
+    "title": "Underside · With tanks",
+    "note": "Find the small ends beyond both tanks. The new outer shapes extend over the rear division where V7 had plain skin.",
+    "limit": "The frame clips one wing. Compare broad spacing only. The equipment, tank paint and floor detail are still different.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.356",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V8/before-lowPlan-pair.webp",
+    "now": "frames/V8/lowPlan-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aeroPlan",
+    "title": "Wing division · Looking down",
+    "note": "The short split now lies nearer the fuselage. Use the corner of the root and the wingtip as the ends of the visible span.",
+    "limit": "Government of India, 2023. The contrasting circular details close to the rear edge are absent in the later footage used for this finish.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      0,
+      0,
+      1440,
+      960
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V8/before-aeroPlan.webp",
+    "now": "frames/V8/aeroPlan.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank23",
+    "title": "Port wing · 2023",
+    "note": "Compare the division against the two sets of short marks along the long join. Check how much wing is visible on each side of that division.",
+    "limit": "Small crop. The spot near the back is a local cue in this aircraft’s scheme. Its exact relevance to LA-5021 is unclear.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      177,
+      87,
+      464,
+      371
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V8/before-bank23.webp",
+    "now": "frames/V8/bank23.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1118
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "splitUpper",
+    "title": "Upper edge · Later footage",
+    "note": "Look for a thin broken highlight behind the fixed skin and the two separated NO STEP marks.",
+    "limit": "The darker patches change with illumination. The small painted pairs are an artistic approximation. No dimensions can be read at this scale.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18484.jpg",
+     "crop": [
+      2515,
+      274,
+      1238,
+      1226
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:50.937",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=770s"
+    },
+    "old": "frames/V7/splitUpper.webp",
+    "now": "frames/V8/splitUpper.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1386
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "blue84",
+    "title": "Full bank · Context",
+    "note": "Compare the upper paint and the size of the panel split in context. The lower covers are hidden at this angle.",
+    "limit": "Approximate perspective and bank. The aircraft serial, finish and lighting differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18484.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:50.937",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=770s"
+    },
+    "old": "frames/V7/blue84.webp",
+    "now": "frames/V8/blue84.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "webSun-pair",
+    "title": "Tanks · Reverse light",
+    "note": "Light from the other side isolates the long highlight over the cover and its narrow end.",
+    "limit": "Deliberately reversed lighting. Compare shape and paint across the two versions.",
+    "ref": null,
+    "old": "frames/V7/webSun-pair.webp",
+    "now": "frames/V8/webSun-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     743
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly",
+    "title": "Whole underside",
+    "note": "Check that the additions still read at an everyday viewing distance. Follow the paired forms toward the fuselage.",
+    "limit": "The clean display is the saved default.",
+    "ref": null,
+    "old": "frames/V8/before-belly.webp",
+    "now": "frames/V8/belly.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowTail",
+    "title": "Rear silhouette",
+    "note": "Look beneath each wing for the short rounded profiles near the rear edge.",
+    "limit": "This low angle compresses the distance between the covers and the trailing edge.",
+    "ref": null,
+    "old": "frames/V7/lowTail.webp",
+    "now": "frames/V8/lowTail.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     455
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slimBack-pair",
+    "title": "Rear · Tanks fitted",
+    "note": "The inner streak should remain separate from the optional tank and merge into the fixed wing ahead of the rear panel.",
+    "limit": "Foreshortening makes nearby details overlap in the image.",
+    "ref": null,
+    "old": "frames/V7/slimBack-pair.webp",
+    "now": "frames/V8/slimBack-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     521
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "seeLower",
+    "title": "Both wings · Neutral",
+    "note": "Compare the separation between the tapered forms and the belly grilles on the left and right.",
+    "limit": "This angle looks along their length. Use the oblique close views for contour.",
+    "ref": null,
+    "old": "frames/V7/seeLower.webp",
+    "now": "frames/V8/seeLower.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     500
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "seeLower-373-pair",
+    "title": "Both wings · Lowered",
+    "note": "Follow the two short ends with their panels. Compare left and right with the optional tanks in place.",
+    "limit": "Art pose. Dark overlapping silhouettes alone cannot establish clearance.",
+    "ref": null,
+    "old": "frames/V8/before-seeLower-373-pair.webp",
+    "now": "frames/V8/seeLower-373-pair.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     500
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "seeLower-421-pair",
+    "title": "Both wings · Opposite pose",
+    "note": "Watch the spacing under each wing when the panel edges rise beyond the fixed portions.",
+    "limit": "The amount of visible return is provisional.",
+    "ref": null,
+    "old": "frames/V7/seeLower-421-pair.webp",
+    "now": "frames/V8/seeLower-421-pair.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     500
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "skyline-373",
+    "title": "Trailing outline · First pose",
+    "note": "Look at the ends of the upper panel strokes across the span. The rear covers sit below that line.",
+    "limit": "Same airframe pose and light in both model views.",
+    "ref": null,
+    "old": "frames/V7/skyline-373.webp",
+    "now": "frames/V8/skyline-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     431
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "skyline-421",
+    "title": "Trailing outline · Second pose",
+    "note": "Check the changed extent of the inner panel when the panel lifts. Compare both tip silhouettes.",
+    "limit": "The short gap seen at the moving corner was present before the added covers.",
+    "ref": null,
+    "old": "frames/V7/skyline-421.webp",
+    "now": "frames/V8/skyline-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     431
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "raisedL",
+    "title": "Port · Lower surface",
+    "note": "Compare the two new contours and the small, interrupted marks between the fixed wing and moving surfaces.",
+    "limit": "The long shadows observed in sunlight change with the angle of the light.",
+    "ref": null,
+    "old": "frames/V7/raisedL.webp",
+    "now": "frames/V8/raisedL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     797
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shellsL",
+    "title": "Port · From behind",
+    "note": "Trace each highlight from the fixed wing across the thin dark join to the short tip.",
+    "limit": "The skin and short end are separate painted surfaces. The profile of the small rim is inferred.",
+    "ref": null,
+    "old": "frames/V7/shellsL.webp",
+    "now": "frames/V8/shellsL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     807
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ladderL",
+    "title": "Port · At wing height",
+    "note": "Look for the two softly rounded profiles under the roundel, with the vent on the body behind.",
+    "limit": "Low angle to check depth. The vent and wing occupy different planes.",
+    "ref": null,
+    "old": "frames/V7/ladderL.webp",
+    "now": "frames/V8/ladderL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     672
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innL",
+    "title": "Port · Inner cover",
+    "note": "Follow the lower highlight across the break and the small inset on the long side.",
+    "limit": "The narrow dark channel preserves room for the separate animated end. The photo cannot resolve its construction.",
+    "ref": null,
+    "old": "frames/V7/innL.webp",
+    "now": "frames/V8/innL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "outL",
+    "title": "Port · Outer cover",
+    "note": "Compare the shorter outer taper near the moving seam. Look at the interruption in the edge paint.",
+    "limit": "The end thickness and return are visual choices.",
+    "ref": null,
+    "old": "frames/V7/outL.webp",
+    "now": "frames/V8/outL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     771
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innL-373",
+    "title": "Port · Inner end · First pose",
+    "note": "Look at the rim beneath the dark wing line. The trailing piece follows the existing moving panel.",
+    "limit": "Check the continuity of the light band across both pieces. The width of the joint is provisional.",
+    "ref": null,
+    "old": "frames/V7/innL-373.webp",
+    "now": "frames/V8/innL-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innL-421",
+    "title": "Port · Inner end · Second pose",
+    "note": "Check how much of the small recessed area becomes visible as the end swings away.",
+    "limit": "Animation study only. The pose is inherited.",
+    "ref": null,
+    "old": "frames/V7/innL-421.webp",
+    "now": "frames/V8/innL-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "outL-421",
+    "title": "Port · Outer end · In motion",
+    "note": "The short cap follows the outer panel. Check the shape against the next inner cover.",
+    "limit": "The narrow shadow at the return changes with the angle.",
+    "ref": null,
+    "old": "frames/V7/outL-421.webp",
+    "now": "frames/V8/outL-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     771
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shellsL-373-pair",
+    "title": "Port · Tanks · Offset panel",
+    "note": "Check the underside behind the tank. Both ends move with their own panels while the long forms stay on the fixed skin.",
+    "limit": "This is a clearance view. The tank support remains the V7 shape.",
+    "ref": null,
+    "old": "frames/V7/shellsL-373-pair.webp",
+    "now": "frames/V8/shellsL-373-pair.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     807
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "shellsL-421",
+    "title": "Port · No tanks · Opposite pose",
+    "note": "Check the change of slope where each shorter part meets the long shell.",
+    "limit": "The thin edge becomes more visible at this angle.",
+    "ref": null,
+    "old": "frames/V7/shellsL-421.webp",
+    "now": "frames/V8/shellsL-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     807
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stripL",
+    "title": "Port · Upper rear panel",
+    "note": "The lettering now sits closer to the centre of each panel. Follow the thin strip of painted skin ahead of the dark join.",
+    "limit": "Colour and contrast vary in the source lighting.",
+    "ref": null,
+    "old": "frames/V8/before-stripL.webp",
+    "now": "frames/V8/stripL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     819
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stripL-373-rake",
+    "title": "Port · Upper edge · Low sun",
+    "note": "Grazing light separates the pale edge from the shadow below it. Check the small paint breaks along the line.",
+    "limit": "A deliberately severe angle for finding discontinuities.",
+    "ref": null,
+    "old": "frames/V8/before-stripL-373-rake.webp",
+    "now": "frames/V8/stripL-373-rake.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     819
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "wingPort",
+    "title": "Port · Outer wing",
+    "note": "Follow the unchanged roundel and tip lens toward the small marks behind the long join.",
+    "limit": "A top view for checking placement. The opposite side uses the same estimated pattern.",
+    "ref": null,
+    "old": "frames/V8/before-wingPort.webp",
+    "now": "frames/V8/wingPort.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     909
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "paleL",
+    "title": "Port · Close paint",
+    "note": "Small marks sit on both sides of the join. The marks behind it follow the moving panel.",
+    "limit": "Contrast, wear and individual heads are artistic cues. Fine detail cannot be confirmed one for one.",
+    "ref": null,
+    "old": "frames/V7/paleL.webp",
+    "now": "frames/V8/paleL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     742
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "raisedR",
+    "title": "Starboard · Lower surface",
+    "note": "Compare the two new contours and the small, interrupted marks between the fixed wing and moving surfaces.",
+    "limit": "The long shadows observed in sunlight change with the angle of the light.",
+    "ref": null,
+    "old": "frames/V7/raisedR.webp",
+    "now": "frames/V8/raisedR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     797
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shellsR",
+    "title": "Starboard · From behind",
+    "note": "Trace each highlight from the fixed wing across the thin dark join to the short tip.",
+    "limit": "The skin and short end are separate painted surfaces. The profile of the small rim is inferred.",
+    "ref": null,
+    "old": "frames/V7/shellsR.webp",
+    "now": "frames/V8/shellsR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     807
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ladderR",
+    "title": "Starboard · At wing height",
+    "note": "Look for the two softly rounded profiles under the roundel, with the vent on the body behind.",
+    "limit": "Low angle to check depth. The vent and wing occupy different planes.",
+    "ref": null,
+    "old": "frames/V7/ladderR.webp",
+    "now": "frames/V8/ladderR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     672
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innR",
+    "title": "Starboard · Inner cover",
+    "note": "Follow the lower highlight across the break and the small inset on the long side.",
+    "limit": "The narrow dark channel preserves room for the separate animated end. The photo cannot resolve its construction.",
+    "ref": null,
+    "old": "frames/V7/innR.webp",
+    "now": "frames/V8/innR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "outR",
+    "title": "Starboard · Outer cover",
+    "note": "Compare the shorter outer taper near the moving seam. Look at the interruption in the edge paint.",
+    "limit": "The end thickness and return are visual choices.",
+    "ref": null,
+    "old": "frames/V7/outR.webp",
+    "now": "frames/V8/outR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     771
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innR-373",
+    "title": "Starboard · Inner end · First pose",
+    "note": "Look at the rim beneath the dark wing line. The trailing piece follows the existing moving panel.",
+    "limit": "Check the continuity of the light band across both pieces. The width of the joint is provisional.",
+    "ref": null,
+    "old": "frames/V7/innR-373.webp",
+    "now": "frames/V8/innR-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innR-421",
+    "title": "Starboard · Inner end · Second pose",
+    "note": "Check how much of the small recessed area becomes visible as the end swings away.",
+    "limit": "Animation study only. The pose is inherited.",
+    "ref": null,
+    "old": "frames/V7/innR-421.webp",
+    "now": "frames/V8/innR-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "outR-373",
+    "title": "Starboard · Outer end · In motion",
+    "note": "The short cap follows the outer panel. Check the shape against the next inner cover.",
+    "limit": "The narrow shadow at the return changes with the angle.",
+    "ref": null,
+    "old": "frames/V7/outR-373.webp",
+    "now": "frames/V8/outR-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     771
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shellsR-421-pair",
+    "title": "Starboard · Tanks · Offset panel",
+    "note": "Check the underside behind the tank. Both ends move with their own panels while the long forms stay on the fixed skin.",
+    "limit": "This is a clearance view. The tank support remains the V7 shape.",
+    "ref": null,
+    "old": "frames/V7/shellsR-421-pair.webp",
+    "now": "frames/V8/shellsR-421-pair.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     807
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "shellsR-373",
+    "title": "Starboard · No tanks · Opposite pose",
+    "note": "Check the change of slope where each shorter part meets the long shell.",
+    "limit": "The thin edge becomes more visible at this angle.",
+    "ref": null,
+    "old": "frames/V7/shellsR-373.webp",
+    "now": "frames/V8/shellsR-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     807
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stripR",
+    "title": "Starboard · Upper rear panel",
+    "note": "The lettering now sits closer to the centre of each panel. Follow the thin strip of painted skin ahead of the dark join.",
+    "limit": "Colour and contrast vary in the source lighting.",
+    "ref": null,
+    "old": "frames/V8/before-stripR.webp",
+    "now": "frames/V8/stripR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     819
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stripR-421-rake",
+    "title": "Starboard · Upper edge · Low sun",
+    "note": "Grazing light separates the pale edge from the shadow below it. Check the small paint breaks along the line.",
+    "limit": "A deliberately severe angle for finding discontinuities.",
+    "ref": null,
+    "old": "frames/V8/before-stripR-421-rake.webp",
+    "now": "frames/V8/stripR-421-rake.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     819
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "wingStar",
+    "title": "Starboard · From below",
+    "note": "Follow the unchanged roundel to the painted cover and the new interruption at its rear.",
+    "limit": "The camera faces the underside. Use stripR to check the upper surface on the same wing.",
+    "ref": null,
+    "old": "frames/V8/before-wingStar.webp",
+    "now": "frames/V8/wingStar.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     909
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "paleR",
+    "title": "Starboard · Close paint",
+    "note": "Small marks sit on both sides of the join. The marks behind it follow the moving panel.",
+    "limit": "Contrast, wear and individual heads are artistic cues. Fine detail cannot be confirmed one for one.",
+    "ref": null,
+    "old": "frames/V7/paleR.webp",
+    "now": "frames/V8/paleR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     742
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastTankL-373-pair",
+    "title": "Port · Above tank · Lowered",
+    "note": "Look along the top of the tank toward its tail. The two wing covers show separate highlights. The following tip moves with the panel.",
+    "limit": "Oblique exterior view. The body is behind the gap. Compare the same area from the inboard inspection camera.",
+    "ref": null,
+    "old": "frames/V7/pastTankL-373-pair.webp",
+    "now": "frames/V8/pastTankL-373-pair.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     517
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastTankL-421-pair",
+    "title": "Port · Above tank · Raised",
+    "note": "Look along the top of the tank toward its tail. The two wing covers show separate highlights. The following tip moves with the panel.",
+    "limit": "Oblique exterior view. The body is behind the gap. Compare the same area from the inboard inspection camera.",
+    "ref": null,
+    "old": "frames/V7/pastTankL-421-pair.webp",
+    "now": "frames/V8/pastTankL-421-pair.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     517
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastInnerL-373-pair",
+    "title": "Port · Inside the gap",
+    "note": "From the fuselage side looking out, daylight separates the tank from the tapered forms under the wing.",
+    "limit": "An extremely wide inspection camera placed inside the space. It shows the gap but exaggerates nearby objects.",
+    "ref": null,
+    "old": "frames/V7/pastInnerL-373-pair.webp",
+    "now": "frames/V8/pastInnerL-373-pair.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     586
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastTankR-373-pair",
+    "title": "Starboard · Above tank · Lowered",
+    "note": "Look along the top of the tank toward its tail. The two wing covers show separate highlights. The following tip moves with the panel.",
+    "limit": "Oblique exterior view. The body is behind the gap. Compare the same area from the inboard inspection camera.",
+    "ref": null,
+    "old": "frames/V7/pastTankR-373-pair.webp",
+    "now": "frames/V8/pastTankR-373-pair.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     517
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastTankR-421-pair",
+    "title": "Starboard · Above tank · Raised",
+    "note": "Look along the top of the tank toward its tail. The two wing covers show separate highlights. The following tip moves with the panel.",
+    "limit": "Oblique exterior view. The body is behind the gap. Compare the same area from the inboard inspection camera.",
+    "ref": null,
+    "old": "frames/V7/pastTankR-421-pair.webp",
+    "now": "frames/V8/pastTankR-421-pair.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     517
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastInnerR-421-pair",
+    "title": "Starboard · Inside the gap",
+    "note": "From the fuselage side looking out, daylight separates the tank from the tapered forms under the wing.",
+    "limit": "An extremely wide inspection camera placed inside the space. It shows the gap but exaggerates nearby objects.",
+    "ref": null,
+    "old": "frames/V7/pastInnerR-421-pair.webp",
+    "now": "frames/V8/pastInnerR-421-pair.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     586
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V7",
   "from": "V6",
   "title": "Rear wing silhouette and panel seams",

@@ -2,16 +2,17 @@
 
 [Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
-**Current file · V7** · Rear wing silhouette and panel seams
+**Current file · V8** · Underwing covers and the rear panel split
 
 ```text
-13c00574a089bed5fdb3a9a95bf6fd42383ba34e15ff45b2baf7d55b270a3844
+9d0b5116580a14dff1efc1be17a71ee4a2fed46b59f540854ab4ec5513361ac2
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V8](log/V8.md) | Underwing covers and the rear panel split | [52 matched pairs](review.html#V8/flatRoll/photo) · [First still](frames/V8/flatRoll.webp) | [File and checks](log/V8.json) |
 | [V7](log/V7.md) | Rear wing silhouette and panel seams | [34 matched pairs](review.html#V7/aeroPlan/photo) · [First still](frames/V7/aeroPlan.webp) | [File and checks](log/V7.json) |
 | [V6](log/V6.md) | Spine, shoulders and fin base | [32 matched pairs](review.html#V6/fortyEight-pair/photo) · [First still](frames/V6/fortyEight-pair.webp) | [File and checks](log/V6.json) |
 | [V5](log/V5.md) | Air brakes, pocket relief and closed edges | [45 matched pairs](review.html#V5/silverR/photo) · [First still](frames/V5/silverR.webp) | [File and checks](log/V5.json) |

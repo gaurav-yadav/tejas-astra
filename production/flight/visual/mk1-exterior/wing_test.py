@@ -30,6 +30,14 @@ for side in 'LR':
     fixed.extend(stem+'_'+side for stem in ('Wing','AftStrip','AftStripEdge','AirBrakeLining','TankShell','TankBlend','TankGraphic',
             'V5_BrakeWell','V5_Recess','InnerEdgeReturn','OuterEdgeReturn','TipCap','TipGlass',
             'LeadingJoint1','LeadingJoint15','V1_SkinWing','V1_FloorGrille'))
+    if 'SM_TJ_V8_CoverInner_'+side in s.objects:
+        for group in ('Inner','Outer'):
+            cover='V8_Cover'+group+'_'+side
+            fixed.append(cover)
+            assert get(cover).parent==get('Wing_'+side)
+            end='V8_End'+group+'_'+side
+            assert end in groups[group+'Edge_'+side]
+            assert get(end).parent==get(group+'Edge_'+side)
 def mesh(k):
     deps=bpy.context.evaluated_depsgraph_get()
     o=get(k).evaluated_get(deps)
@@ -50,6 +58,20 @@ s.frame_set(349)
 stationary={k:local(get(k)) for k in fixed}
 scene={k:mesh(k)for k in fixed}
 neutral={k:mesh(k)for k in parts}
+seats={}
+for k in fixed:
+    if k.startswith('V8_Cover'):
+        side=k[-1]
+        for other in ('Wing_'+side,'TankBlend_'+side,'TankGraphic_'+side,'TankShell_'+side,'Body'):
+            hits=len(scene[k][1].overlap(scene[other][1]))
+            seats[k+' × '+other]=hits
+            assert bool(hits)==other.startswith('Wing_'), (k,other,hits)
+for group,names in groups.items():
+    for k in names:
+        if k.startswith('V8_End'):
+            hits=len(mesh(k)[1].overlap(neutral[group][1]))
+            seats[k+' × '+group]=hits
+            assert hits,k
 cache={}
 collisions={}
 stats={'ordered_pairs':0,'tri_tests':0,'largest_return_error':0.,'fixed_matrix_drift':0.}
@@ -115,7 +137,7 @@ for i,combo in enumerate(itertools.product(*[set((u,v))for u,v in zip(poses['373
     test('ends-'+str(i),397,(50,50),combo)
 print('Surface check',len(poses),stats,[(k,len(v),v[:1])for k,v in collisions.items()])
 record=dict(sha256=stamp['sha256'],source=digest(Path(__file__)),parts=parts,groups=groups,brakes=brakes,
-  fixed=fixed,tanks=True,grille_span_gaps=end_gaps,scope='Root-relative evaluated mesh intersections of the five trailing groups with one another, both air-brake groups and the listed fixed meshes. Excludes intra-group joins and unrelated pairs. Quarter-frame sweep forward and integer frames backward, half-frame with temporary open brakes, ten isolated tests with split brakes, and 32 combinations of deflection endpoints. No continuous or physical clearance claim. Angles describe the local X visual controls only.',counts=stats,poses=len(poses),crossings=collisions,
+  fixed=fixed,tanks=True,grille_span_gaps=end_gaps,cover_seats=seats,scope='Root-relative evaluated mesh intersections of the five trailing groups with one another, both air-brake groups and the listed fixed meshes. Excludes intra-group joins and unrelated pairs. Quarter-frame sweep forward and integer frames backward, half-frame with temporary open brakes, ten isolated tests with split brakes, and 32 combinations of deflection endpoints. No continuous or physical clearance claim. Angles describe the local X visual controls only.',counts=stats,poses=len(poses),crossings=collisions,
   selected={k:v for k,v in poses.items()if k in ['349.0','373.0','397.0','421.0','445.0']or not k.startswith(('open-','back-')) and k[0].isalpha()})
 assert digest(p)==record['sha256'] and len(poses)==717
 out.write_text(json.dumps(record,indent=1)+'\n')
