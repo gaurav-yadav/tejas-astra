@@ -534,7 +534,32 @@ def crossings(pose, names):
                                     hits=hits[:3],count=len(hits)))
 
 
+def top_marks(pose):
+    """The upper printed dots sit just above the two evaluated skins."""
+    for side in 'LR':
+        sheet='SM_TJ_Wing_'+side
+        mark='SM_TJ_V1_SkinWing_'+side
+        arch=pose.surface(sheet)
+        dots=pose.surface(mark)
+        crossings(pose,[sheet,mark])
+        # Include face interiors. A tiny disc placed across a ridge can
+        # bury its centre even when all rim vertices are just above it.
+        tests=dots.points+[(dots.points[a]+dots.points[b]+dots.points[c])/3.
+                           for a,b,c in dots.faces]
+        gaps=[]
+        for p in tests:
+            q,n,idx,d=arch.tree.find_nearest(p)
+            gaps.append((p-q).dot(n))
+        low=min(gaps);high=max(gaps)
+        pose.rows.append(dict(kind='upper marks',a=mark,b=sheet,count=len(gaps),
+                             low=low,high=high))
+        if arch.tree.overlap(dots.tree) or min(gaps)<.00002 or max(gaps)>.00088 or len(dots.islands)!=33:
+            pose.review.append(dict(frame=pose.frame,a=mark,reason='upper marks need seating check',
+                                    low=low,high=high))
+
 def rear(pose):
+    if pose.scene.objects["SM_TJ_Wing_L"].data.uv_layers.get("UV_V15_Field"):
+        top_marks(pose)
     base = "SM_TJ_FinBase"
     brow="SM_TJ_V6_Scoop_Brow"
     if brow in pose.visible:

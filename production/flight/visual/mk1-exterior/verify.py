@@ -222,6 +222,22 @@ def check_images(name,original,parent,b,rec):
         if 'nose_lining' in rec['modules']:
             assert set(b['packed'])-set(parent['packed'])=={'TJ • V14 • Nose lining'}
             assert not rec['added'] and 'return_frame' in rec['modules']
+    if 'TJ • V15 • Wing wash' in b['packed']:
+        paint=('Wing wash','Wing markings','Wing covers')
+        for name15 in paint:
+            links('V15 • '+name15,[slot('Wing_L')])
+        for side in 'LR':
+            key='SM_TJ_Wing_'+side
+            assert b['materials'][key][0]==['OBJECT','M_TJ_V1_SkinWingPrint']
+            assert {'UV_V15_Field','UV_V15_Detail'}<={q[0] for q in b['uv'][key]['layers']}
+            topo=b['topology'][key]
+            assert topo['islands']==1 and topo['nonmanifold_edges']==0
+            assert topo['signed_volume']>0 and not topo['inconsistent_winding']
+        if 'upper_finish' in rec['modules']:
+            assert set(b['packed'])-set(parent['packed'])=={'TJ • V15 • '+v for v in paint}
+            assert not rec['added'] and rec['modules']==['step_ink','root_blend','upper_finish']
+            assert set(delta(parent['geometry'],b['geometry']))=={
+                'SM_TJ_'+obj+s for obj in ('Wing_','V1_SkinWing_') for s in 'LR'}
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
@@ -316,6 +332,12 @@ def review(name,parent):
         arm=['SM_TJ_FrontBrace']
         seats=[q for s in joints['samples'] for q in s['pairs'] if q.get('objects')==arm]
         assert len(seats)==len(joints['frames']['gear']) and all(q['attached']==q['count']==12 for q in seats)
+    if 'TJ • V15 • Wing wash' in b['packed']:
+        for side in 'LR':
+            marks=[q for s in joints['samples'] for q in s['pairs']
+                   if q.get('kind')=='upper marks' and q.get('b')=='SM_TJ_Wing_'+side]
+            assert len(marks)==len(joints['frames']['rear'])>0
+            assert all(q['count']==478 and .00002<q['low']<=q['high']<.00088 for q in marks)
     motions={k:motion(name,k,refit) for k in ('clean','pair')}
     return dict(saved=b['source'],parent=p['source'],blender=b['blender'],objects=len(b['objects']),
                 shared_airframe_maps=bindings,explicit_returns=rolled,packed=len(b['packed']),new_maps={k:v for k,v in b['packed'].items()if p['packed'].get(k)!=v},

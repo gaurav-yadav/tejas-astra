@@ -1,5 +1,996 @@
 const BOOK=[
  {
+  "id": "V15",
+  "from": "V14",
+  "title": "Softening the wing crest and restoring the upper paint",
+  "short": "Wing finish",
+  "sha": "b980fe65349bd494e761e8d0324bcec26e19f40a34c403597c6a7f47f9301282",
+  "shots": [
+   {
+    "id": "upperML",
+    "title": "LA-5018 · Near wing",
+    "note": "Find the red circle under a dark block, then the pale centre in the next group. The red line now has a short jog above them.",
+    "limit": "The front strip is open in the photo. The fixed model still has a nearly continuous rim. The body casts a different shadow.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1572,
+      1368,
+      2064,
+      1196
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V14/upperML.webp",
+    "now": "frames/V15/upperML.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     811
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperMR",
+    "title": "LA-5018 · Far wing",
+    "note": "Read across the light. The circular covers land on the broad middle surface, with dark marks on their rims.",
+    "limit": "The green corner is rounder in the model. The front strip, gap and black marks still differ.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1362,
+      130,
+      1458,
+      1095
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V14/upperMR.webp",
+    "now": "frames/V15/upperMR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1051
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperM",
+    "title": "LA-5018 · Full bank",
+    "note": "Check the size of the new markings on the entire aircraft. The red boundary recedes before the roundel.",
+    "limit": "An orthographic fit to a long shot cannot recreate its perspective. The configuration, sun and the moving surfaces differ.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      0,
+      0,
+      4096,
+      2731
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V14/upperM.webp",
+    "now": "frames/V15/upperM.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stepML",
+    "title": "Near wing · Two rows",
+    "note": "Trace the five small prints on the outside of the red line and the two above it. Check the slight offset at its front end.",
+    "limit": "Spacing is approximate. The narrow dark opening and the grey material around the body have a different section in the photograph.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1624,
+      1372,
+      1467,
+      502
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V14/stepML.webp",
+    "now": "frames/V15/stepML.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     479
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stepMR",
+    "title": "Far wing · Two rows",
+    "note": "Read the prints on the other side. The nose is on the same side of the image as in the near view.",
+    "limit": "Check the letters rather than looking for reversed character shapes. Projected slopes vary with the camera.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1404,
+      836,
+      1326,
+      412
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V14/stepMR.webp",
+    "now": "frames/V15/stepMR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     435
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "skinML",
+    "title": "Near wing · Red and pale",
+    "note": "The red centre has a dark rectangular neighbour. Check the pale ring and the small writing on the grey.",
+    "limit": "The photograph shows strokes. Lettering on the smallest blocks is unresolved.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      2178,
+      1626,
+      1015,
+      527
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V14/skinML.webp",
+    "now": "frames/V15/skinML.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     727
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "skinMR",
+    "title": "Far wing · Centres",
+    "note": "Check the relationship of the small pale centre and the red circle across the two streaked panels.",
+    "limit": "The real highlights are crisper. The light in the render is broad.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1650,
+      459,
+      850,
+      528
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V14/skinMR.webp",
+    "now": "frames/V15/skinMR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     870
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sweepML",
+    "title": "Near wing · Wash",
+    "note": "Follow the warmer trails across the cool grey. They cross some seams and weaken towards the margin.",
+    "limit": "The amount of discolouration varies between photographs. The distribution here is original art.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1997,
+      1731,
+      1171,
+      582
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V14/sweepML.webp",
+    "now": "frames/V15/sweepML.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     696
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sweepMR",
+    "title": "Far wing · Wash",
+    "note": "Check the grazing colour and the pale ring against the outboard stamp.",
+    "limit": "This wing has its own painted variation. The tilt of the real aircraft brightens the forward edge more.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1342,
+      293,
+      687,
+      623
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V14/sweepMR.webp",
+    "now": "frames/V15/sweepMR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1270
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tipML",
+    "title": "Near wing · Second amber 2",
+    "note": "Look inboard of the roundel for the new small amber marking. The roundel and inset red glass retain their previous registration.",
+    "limit": "The tip silhouette, edge strip and brightness of the glass differ.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      2787,
+      1852,
+      843,
+      703
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V14/tipML.webp",
+    "now": "frames/V15/tipML.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1167
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tipMR",
+    "title": "Far wing · Second amber 2",
+    "note": "Check the amber mark on the other wing between the roundel and the circular lids.",
+    "limit": "The photograph shows an open dark slot near the green corner. Its apparent depth depends on pose.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1942,
+      144,
+      594,
+      548
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V14/tipMR.webp",
+    "now": "frames/V15/tipMR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1292
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mist",
+    "title": "Dubai · Full bank",
+    "note": "Read the separation between the markings and the swept outline under another angle.",
+    "limit": "The AFP photograph identifies a Tejas. The serial and exact configuration remain open.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-Dubai-20251120.jpg",
+     "crop": [
+      0,
+      0,
+      2157,
+      1438
+     ],
+     "full": [
+      2157,
+      1438
+     ],
+     "label": "AFP · 20 November 2025",
+     "url": "https://www.livemint.com/news/india/caught-on-camera-hal-tejas-aircrafts-last-manoeuvre-at-dubai-air-show-before-crash-11763800919597.html"
+    },
+    "old": "frames/V14/mist.webp",
+    "now": "frames/V15/mist.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mistL",
+    "title": "Dubai · Port",
+    "note": "Compare the red centre and the warmer pale streaks to the near wing in the Ministry view.",
+    "limit": "The pale areas of the photograph may include reflected sky and exposure changes.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-Dubai-20251120.jpg",
+     "crop": [
+      850,
+      639,
+      800,
+      411
+     ],
+     "full": [
+      2157,
+      1438
+     ],
+     "label": "AFP · 20 November 2025",
+     "url": "https://www.livemint.com/news/india/caught-on-camera-hal-tejas-aircrafts-last-manoeuvre-at-dubai-air-show-before-crash-11763800919597.html"
+    },
+    "old": "frames/V14/mistL.webp",
+    "now": "frames/V15/mistL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     719
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mistR",
+    "title": "Dubai · Starboard",
+    "note": "Locate the pale spot and its unfilled neighbour. Check the second amber number and the line at the root.",
+    "limit": "The camera fit and lower resolution make individual tiny marks uncertain.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-Dubai-20251120.jpg",
+     "crop": [
+      805,
+      198,
+      845,
+      437
+     ],
+     "full": [
+      2157,
+      1438
+     ],
+     "label": "AFP · 20 November 2025",
+     "url": "https://www.livemint.com/news/india/caught-on-camera-hal-tejas-aircrafts-last-manoeuvre-at-dubai-air-show-before-crash-11763800919597.html"
+    },
+    "old": "frames/V14/mistR.webp",
+    "now": "frames/V15/mistR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     724
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mistPanel",
+    "title": "Dubai · Inboard crop",
+    "note": "Follow the line from the small jog to the edge of the stepped print group.",
+    "limit": "The body shadow in this exposure obscures some of the real line.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-Dubai-20251120.jpg",
+     "crop": [
+      978,
+      639,
+      533,
+      260
+     ],
+     "full": [
+      2157,
+      1438
+     ],
+     "label": "AFP · 20 November 2025",
+     "url": "https://www.livemint.com/news/india/caught-on-camera-hal-tejas-aircrafts-last-manoeuvre-at-dubai-air-show-before-crash-11763800919597.html"
+    },
+    "old": "frames/V14/mistPanel.webp",
+    "now": "frames/V15/mistPanel.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     683
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mistTip",
+    "title": "Dubai · Port outer field",
+    "note": "Use the roundel as an anchor for the new number. The paint trails die away before the lamp.",
+    "limit": "The small dot of direct light and the outboard silhouette differ.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-Dubai-20251120.jpg",
+     "crop": [
+      1218,
+      805,
+      427,
+      249
+     ],
+     "full": [
+      2157,
+      1438
+     ],
+     "label": "AFP · 20 November 2025",
+     "url": "https://www.livemint.com/news/india/caught-on-camera-hal-tejas-aircrafts-last-manoeuvre-at-dubai-air-show-before-crash-11763800919597.html"
+    },
+    "old": "frames/V14/mistTip.webp",
+    "now": "frames/V15/mistTip.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     816
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sunMedia",
+    "title": "SunMedia · Full bank",
+    "note": "Check whether the panel treatment survives strong foreshortening from behind.",
+    "limit": "The serial is partly obscured. The photograph has a warm cast and a different configuration.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      0,
+      0,
+      7344,
+      4896
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V14/sunMedia.webp",
+    "now": "frames/V15/sunMedia.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mediaWing",
+    "title": "SunMedia · Raking view",
+    "note": "Read the new field as one painted surface under the small marks. Look for a repeated pattern across the large panels.",
+    "limit": "Sunlight produces a much warmer reflection in the original.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      2660,
+      1650,
+      2870,
+      1326
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V14/mediaWing.webp",
+    "now": "frames/V15/mediaWing.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     647
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mediaRoot",
+    "title": "SunMedia · Root",
+    "note": "Compare the high line below the shoulder. The old hard fold through the red paint is softened.",
+    "limit": "The neighbouring body recess is separate. The bright streak in the source does not determine the actual curvature.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      3032,
+      1575,
+      1828,
+      951
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V14/mediaRoot.webp",
+    "now": "frames/V15/mediaRoot.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     728
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mediaEnd",
+    "title": "SunMedia · Outer panel",
+    "note": "Check the separation of the small amber 2 and the roundel.",
+    "limit": "The photo is strongly foreshortened. The lamp, forward divisions and trailing panel contrast remain different.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      3896,
+      1853,
+      1717,
+      967
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V14/mediaEnd.webp",
+    "now": "frames/V15/mediaEnd.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     788
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mediaLE",
+    "title": "SunMedia · Leading strip",
+    "note": "Check how far the red centre sits behind the swept edge. The existing forward lettering has been left as a control.",
+    "limit": "The two strong transverse divisions and short inboard notch in the photo remain weak here.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      2912,
+      2154,
+      1997,
+      751
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V14/mediaLE.webp",
+    "now": "frames/V15/mediaLE.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     526
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "panelTop",
+    "title": "Port · Inboard covers",
+    "note": "Follow the narrow gap between the new small notice and the red disc. Compare the old disc location on the same skin.",
+    "limit": "An inspection angle. The small notice uses graphic strokes.",
+    "ref": null,
+    "old": "frames/V14/panelTop.webp",
+    "now": "frames/V15/panelTop.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     838
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "panelOpp",
+    "title": "Starboard · Inboard covers",
+    "note": "Inspect the same cluster from the opposite side. Check the reading direction of the 2.",
+    "limit": "This skin carries the same underlying cut pattern, with different staining.",
+    "ref": null,
+    "old": "frames/V14/panelOpp.webp",
+    "now": "frames/V15/panelOpp.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     838
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wingFaceL",
+    "title": "Port · Daylight",
+    "note": "Check the whole surface in flat light and the change of sheen through the red rule.",
+    "limit": "The forward strip is still too continuous.",
+    "ref": null,
+    "old": "frames/V14/wingFaceL.webp",
+    "now": "frames/V15/wingFaceL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     836
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wingFaceR",
+    "title": "Starboard · Daylight",
+    "note": "Follow the tone change past the paired circles on the opposite wing.",
+    "limit": "The amber numbers and small text positions are estimated.",
+    "ref": null,
+    "old": "frames/V14/wingFaceR.webp",
+    "now": "frames/V15/wingFaceR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     836
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wingWearL",
+    "title": "Port · Broad field",
+    "note": "Compare the three large patches of quieter and warmer grey at this distance.",
+    "limit": "A dark line can be a panel break, reflected light or staining in the photographs.",
+    "ref": null,
+    "old": "frames/V14/wingWearL.webp",
+    "now": "frames/V15/wingWearL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     671
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wingWearR",
+    "title": "Starboard · Broad field",
+    "note": "Check the different wear pattern on the other half of the material.",
+    "limit": "The small printed boxes and fine strokes are provisional.",
+    "ref": null,
+    "old": "frames/V14/wingWearR.webp",
+    "now": "frames/V15/wingWearR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     671
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lampSweepL-rake",
+    "title": "Port · Low light",
+    "note": "Check the soft crown where the old surface changed angle abruptly.",
+    "limit": "The low light is deliberately stronger along the edge.",
+    "ref": null,
+    "old": "frames/V14/lampSweepL-rake.webp",
+    "now": "frames/V15/lampSweepL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     663
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "lampSweepR-rake",
+    "title": "Starboard · Low light",
+    "note": "Follow the line over the high area and check the pale centre for any dark creases.",
+    "limit": "A grazing studio light picks out marks differently than the daylight comparisons.",
+    "ref": null,
+    "old": "frames/V14/lampSweepR-rake.webp",
+    "now": "frames/V15/lampSweepR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     663
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "nearRootL",
+    "title": "Port · Short jog",
+    "note": "Look along the painted line where it changes level, just outboard of the shoulder.",
+    "limit": "A small amber fleck still meets the edge of the separate body recess.",
+    "ref": null,
+    "old": "frames/V14/nearRootL.webp",
+    "now": "frames/V15/nearRootL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     577
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nearRootR",
+    "title": "Starboard · Short jog",
+    "note": "Check the thin lines under the scoop and the small ring beside the amber mark.",
+    "limit": "The recess and grille belong to the existing body.",
+    "ref": null,
+    "old": "frames/V14/nearRootR.webp",
+    "now": "frames/V15/nearRootR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     577
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "topsL",
+    "title": "Port · Fine row",
+    "note": "Compare the spacing across the two staggered rows and the fine round marks.",
+    "limit": "The character shapes reuse the existing lettering sheet. Spacing is estimated.",
+    "ref": null,
+    "old": "frames/V14/topsL.webp",
+    "now": "frames/V15/topsL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     724
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "topsR",
+    "title": "Starboard · Fine row",
+    "note": "Check that the starboard text and small number read correctly from the other side.",
+    "limit": "The aircraft carries the fictional 97 identity.",
+    "ref": null,
+    "old": "frames/V14/topsR.webp",
+    "now": "frames/V15/topsR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     724
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tipInkL",
+    "title": "Port · Outboard finish",
+    "note": "Follow the wash to the clean margin of the roundel.",
+    "limit": "Control surface paint is unchanged.",
+    "ref": null,
+    "old": "frames/V14/tipInkL.webp",
+    "now": "frames/V15/tipInkL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     730
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tipInkR",
+    "title": "Starboard · Outboard finish",
+    "note": "Check the small amber figure and preserved roundel centre.",
+    "limit": "The glass and front rim are separate concerns.",
+    "ref": null,
+    "old": "frames/V14/tipInkR.webp",
+    "now": "frames/V15/tipInkR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     730
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "top",
+    "title": "Whole aircraft · Plan",
+    "note": "Judge the new paint from above. Most individual strokes merge into a tonal shift.",
+    "limit": "The camera looks straight down in this inspection.",
+    "ref": null,
+    "old": "frames/V14/top.webp",
+    "now": "frames/V15/top.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly",
+    "title": "Whole aircraft · Underside",
+    "note": "Compare the underside in the same light for unwanted paint.",
+    "limit": "Narrow silhouette highlights can change with the upper surface.",
+    "ref": null,
+    "old": "frames/V14/belly.webp",
+    "now": "frames/V15/belly.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank-pair",
+    "title": "Bank · With tanks",
+    "note": "Check the finish at aircraft distance with the optional tanks visible.",
+    "limit": "This composition is a model inspection.",
+    "ref": null,
+    "old": "frames/V14/bank-pair.webp",
+    "now": "frames/V15/bank-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     766
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rearGlide-601-pair",
+    "title": "Raised plates · Rear quarter",
+    "note": "Compare the new upper skin with the previously weathered rear body on both sides of the raised plates.",
+    "limit": "The plate angle is an existing illustrative pose.",
+    "ref": null,
+    "old": "frames/V14/rearGlide-601-pair.webp",
+    "now": "frames/V15/rearGlide-601-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     702
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lidL",
+    "title": "Port · Joint at the covers",
+    "note": "Follow the seam to one rim. Check whether it stops and resumes on the opposite side.",
+    "limit": "This extreme close-up can resolve the edge of the paint mask.",
+    "ref": null,
+    "old": "frames/V14/lidL.webp",
+    "now": "frames/V15/lidL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     712
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lidR",
+    "title": "Starboard · Joint at the covers",
+    "note": "Compare the joint to the narrow band between the two covers. Check the centre of the grey ring.",
+    "limit": "This inspection uses a camera close to the normal of the wing.",
+    "ref": null,
+    "old": "frames/V14/lidR.webp",
+    "now": "frames/V15/lidR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     712
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "jogL",
+    "title": "Port · End of the rule",
+    "note": "Trace the red ink onto the rolled edge where its apparent brightness changes.",
+    "limit": "Projecting the line as far as the edge is an interpretation of the banked photograph.",
+    "ref": null,
+    "old": "frames/V14/jogL.webp",
+    "now": "frames/V15/jogL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     741
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "jogR",
+    "title": "Starboard · End of the rule",
+    "note": "Check the end of the same line in the opposing light.",
+    "limit": "The crease beneath it belongs to the older edge.",
+    "ref": null,
+    "old": "frames/V14/jogR.webp",
+    "now": "frames/V15/jogR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     741
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V14",
   "from": "V13",
   "title": "Nose leg · Diagonal, lining and blade",

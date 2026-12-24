@@ -2,16 +2,17 @@
 
 [Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
-**Current file · V14** · Nose leg · Diagonal, lining and blade
+**Current file · V15** · Softening the wing crest and restoring the upper paint
 
 ```text
-7ad668e73617b1896dfef4b54aff91ad9f082e72eb39b65dc335a08d2d7f3a3b
+b980fe65349bd494e761e8d0324bcec26e19f40a34c403597c6a7f47f9301282
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V15](log/V15.md) | Softening the wing crest and restoring the upper paint | [43 matched pairs](review.html#V15/upperML/photo) · [First still](frames/V15/upperML.webp) | [File and checks](log/V15.json) |
 | [V14](log/V14.md) | Nose leg · Diagonal, lining and blade | [45 matched pairs](review.html#V14/portLink-pair/photo) · [First still](frames/V14/portLink-pair.webp) | [File and checks](log/V14.json) |
 | [V13](log/V13.md) | 36 · Nose doors, hanging plates and lower skin | [40 matched pairs](review.html#V13/leaf36-pair/photo) · [First still](frames/V13/leaf36-pair.webp) | [File and checks](log/V13.json) |
 | [V12](log/V12.md) | Closed gear doors and center strip | [40 matched pairs](review.html#V12/row15-pair/photo) · [First still](frames/V12/row15-pair.webp) | [File and checks](log/V12.json) |
