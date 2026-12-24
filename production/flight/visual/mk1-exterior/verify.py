@@ -153,6 +153,21 @@ def check_images(name,original,parent,b,rec):
                     assert rec['added']==['SM_TJ_V12_CentreHeads']
                     heads=b['topology'][rec['added'][0]]
                     assert heads['islands']==8 and heads['nonmanifold_edges']==0 and heads['signed_volume']>0
+                if 'TJ • V13 • Chin coat' in b['packed']:
+                    links('V13 • Chin coat',[slot('FrontDoor_L'),slot('FrontLeaf_L')])
+                    for part in ('FrontDoor','FrontLeaf','FrontShoulder','FrontReturn'):
+                        for side in 'LR':
+                            key=part+'_'+side
+                            source=('FrontDoor_L' if part=='FrontDoor' else 'FrontLeaf_L')
+                            assert slot(key)==slot(source)
+                            assert any(q[0]=='UV_V13Chin' for q in b['uv']['SM_TJ_'+key]['layers'])
+                    if 'chin_breaks' in rec['modules']:
+                        assert set(b['packed'])-set(parent['packed'])=={'TJ • V13 • Chin coat'}
+                        assert not rec['added']
+                        for side in 'LR':
+                            key='SM_TJ_V1_ChinDots_'+side
+                            assert b['topology'][key]['islands']==5
+                            assert b['objects'][key]['parent']=='SM_TJ_FrontDoor_'+side
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

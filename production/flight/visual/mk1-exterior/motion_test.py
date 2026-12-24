@@ -64,6 +64,10 @@ def schedule(mode):
               577, 589, 601, 657, 673}
     for start in (241, 469):
         frames.update(range(start, start + 97, 24))
+    # The V13 narrow return trial touched its partner briefly at
+    # closure. Exercise the same region in both directions on fast runs.
+    if mode == 'fast':
+        frames.update((329,330.5,332.5,473.5,475.5,477))
     if mode == 'full':
         frames.update((249, 251, 315, 316, 490, 491, 492, 493, 541, 542, 555, 556))
         for start, end in ((193, 217), (241, 337), (469, 565), (577, 601)):

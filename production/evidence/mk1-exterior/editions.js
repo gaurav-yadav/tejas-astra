@@ -1,5 +1,878 @@
 const BOOK=[
  {
+  "id": "V13",
+  "from": "V12",
+  "title": "36 · Nose doors, hanging plates and lower skin",
+  "short": "Nose doors",
+  "sha": "36eaf4cc476737f5a376b70ddf803ca6c4606102dd8b8afdeee7b2aa20a62cb4",
+  "shots": [
+   {
+    "id": "leaf36-pair",
+    "title": "36 · Closed nose",
+    "note": "Follow the narrow aft strip, two short marked plates and the long forward field. The fourth, boxy shape at the junction has receded.",
+    "limit": "Both model images shift 46 pixels right and 4 down at source scale to line up the forward end. See the unshifted nose for the remaining error.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      2054,
+      1318,
+      766,
+      327
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V12/leaf36-pair.webp",
+    "now": "frames/V13/leaf36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     598
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose36-pair",
+    "title": "36 · Unshifted nose",
+    "note": "Compare the dark blade, small stencils, paired white marks and radome break in the fit for the entire aircraft.",
+    "limit": "The marked pair and the blade sit aft in this fit. The door group looks longer. Camera, posture and aircraft identity limit the estimate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      1870,
+      1140,
+      1620,
+      706
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V12/nose36-pair.webp",
+    "now": "frames/V13/nose36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     610
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "field36-pair",
+    "title": "36 · Local alignment",
+    "note": "Compare the light strip and the forward end of the long field. Its finer outer joint remains a little wider than the reference.",
+    "limit": "Both model images shift 46 pixels right and 4 down at source scale to line up the forward end. See the unshifted nose for the remaining error.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      2030,
+      1140,
+      1420,
+      670
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V12/field36-pair.webp",
+    "now": "frames/V13/field36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     661
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dot36-pair",
+    "title": "36 · Short pair",
+    "note": "Two stepped dark spots, two groups of small print and two bar symbols. The rows face opposite ways when the plates close.",
+    "limit": "The small hanging plate gives the shapes. The fly-under only resolves groups. Ink density is provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      2261,
+      1363,
+      252,
+      204
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V12/dot36-pair.webp",
+    "now": "frames/V13/dot36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1133
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "block36-pair",
+    "title": "47 s · Hanging plate",
+    "note": "Start at the bar symbol. Compare the relative heights of the printed rows, the indentation in the third row and the stepped spot.",
+    "limit": "The camera holds the near-side tyre. Lighting, plate shadow and projection differ. The folded return at the forward edge is estimated.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      881,
+      972,
+      887,
+      540
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V12/block36-pair.webp",
+    "now": "frames/V13/block36-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     852
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "small36-pair",
+    "title": "47 s · Wheel for scale",
+    "note": "Read the broad hanging plate against the wheel, bright case, top of the leg and diagonal brace.",
+    "limit": "The plate appears slightly larger in this fit. The case, wheel compression and shadow do not coincide.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      752,
+      958,
+      1500,
+      1202
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V12/small36-pair.webp",
+    "now": "frames/V13/small36-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1122
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "apron36-pair",
+    "title": "36 · Second bank",
+    "note": "The lower edge of the long field is darker than the upper one. The model uses an embossed line on the moving faces for that cue.",
+    "limit": "Same pass, about an eighth of a second later. The cause of the dark band and the precise panel boundaries are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      2048,
+      1270,
+      884,
+      468
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.48",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V12/apron36-pair.webp",
+    "now": "frames/V13/apron36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     741
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "back36-pair",
+    "title": "36 · Aft strip",
+    "note": "Check the narrow rectangular strip, the tiny strokes to either side and the light points around the dark patch.",
+    "limit": "Keep the physical joint at the shoulders faint. The real patch and the rear strip appear farther forward in this local fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      2020,
+      1322,
+      385,
+      302
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V12/back36-pair.webp",
+    "now": "frames/V13/back36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1098
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip36-pair",
+    "title": "36 · Front edge",
+    "note": "Look for two isolated points, then the last corners of the long field before the white marks. Check the amber flecks against the dark blade.",
+    "limit": "Metal highlights vary with light. The white marks look warmer and dimmer in the model.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      2540,
+      1327,
+      421,
+      270
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V12/tip36-pair.webp",
+    "now": "frames/V13/tip36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     898
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "mark36-pair",
+    "title": "36 · Change of angle",
+    "note": "Compare the subdued amber centres around the blade from a second angle.",
+    "limit": "Local forward-end alignment. The full nose retains the projection error.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      2490,
+      1306,
+      457,
+      398
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.48",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V12/mark36-pair.webp",
+    "now": "frames/V13/mark36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1219
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cross36-pair",
+    "title": "36 · Unshifted bank",
+    "note": "Follow the edge of the intake through the short pair to the pale nose at a second bank angle.",
+    "limit": "The fitted field is still aft here. Load and angle obscure the relationship between nose and intake.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1920,
+      1060,
+      1660,
+      802
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.48",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V12/cross36-pair.webp",
+    "now": "frames/V13/cross36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     676
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank36-pair",
+    "title": "14:16 · Aircraft fit",
+    "note": "Start at the radome break and pale wing edges. Check how much of the nose group survives at aircraft scale.",
+    "limit": "Uncalibrated long lens. Overall proportions, roll and framing are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V12/bank36-pair.webp",
+    "now": "frames/V13/bank36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "air36-pair",
+    "title": "14:16 · Change in bank",
+    "note": "See the whole second view before judging the locally aligned crop.",
+    "limit": "Adjacent frames of one aircraft do not establish a fleet-wide configuration.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.48",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V12/air36-pair.webp",
+    "now": "frames/V13/air36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "takeflat-pair",
+    "title": "47 s · Side fit",
+    "note": "The rearward view keeps the intake opening less exposed. Compare its leading edge with the tyre and plate.",
+    "limit": "The intake edge lands aft in this fit. The camera is an estimate constrained by the nose wheel.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V12/takeflat-pair.webp",
+    "now": "frames/V13/takeflat-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "take36-pair",
+    "title": "47 s · Alternate fit",
+    "note": "A slightly more forward viewpoint moves the intake and pale strip closer to their positions around the plate.",
+    "limit": "This exposes too much intake interior. Use both fits to bound the uncertainty.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V12/take36-pair.webp",
+    "now": "frames/V13/take36-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "platestepL",
+    "title": "Port · Lowered",
+    "note": "Compare the spot, label rows and outer edge under the intake. Blanks replace unresolved numbers.",
+    "limit": "The gap above the plate and the shadow vary with viewpoint.",
+    "ref": null,
+    "old": "frames/V12/platestepL.webp",
+    "now": "frames/V13/platestepL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     708
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "platestepR",
+    "title": "Starboard · Lowered",
+    "note": "Check that lettering reads the right way round and the stepped mark stays aft.",
+    "limit": "The opposite face in f01502 is much softer. The small print here is a mirrored layout with upright type.",
+    "ref": null,
+    "old": "frames/V12/platestepR.webp",
+    "now": "frames/V13/platestepR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     708
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "closeL",
+    "title": "Port profile",
+    "note": "Compare the lowered plate against the rim and the leg. The case and diagonal remain in their earlier positions.",
+    "limit": "The taxi wheel sits closer to the case than the fixed model does. Compression and lens angle both vary.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      858,
+      1054,
+      1290,
+      1106
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V12/closeL.webp",
+    "now": "frames/V13/closeL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     972
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "closeR",
+    "title": "Starboard · Whole leg",
+    "note": "Check the visible width of the plate above the case, shaft and wheel.",
+    "limit": "A symmetry check. The viewpoint is not a match to the banking close-up.",
+    "ref": null,
+    "old": "frames/V12/closeR.webp",
+    "now": "frames/V13/closeR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     972
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fieldsoft",
+    "title": "Straight below",
+    "note": "Look down the centre of the three fields. The narrow strip and the long field have quieter longitudinal splits.",
+    "limit": "A model inspection under neutral light. The shallow outer edge remains visible.",
+    "ref": null,
+    "old": "frames/V12/fieldsoft.webp",
+    "now": "frames/V13/fieldsoft.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     458
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fieldsoft-rake",
+    "title": "Straight below · Raking light",
+    "note": "Check how the rounded fields carry the broad reflection. Inspect the thin hairline beside the embossed run.",
+    "limit": "Low-angle light accentuates bevels. The aft casing is still wider than the stripe.",
+    "ref": null,
+    "old": "frames/V12/fieldsoft-rake.webp",
+    "now": "frames/V13/fieldsoft-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     458
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "tail36",
+    "title": "Aft strip · Detail",
+    "note": "Compare the tiny strokes to either side and the lower contrast of the longitudinal joints.",
+    "limit": "The strokes show the location of a paint mark. Fine lettering is unresolved.",
+    "ref": null,
+    "old": "frames/V12/tail36.webp",
+    "now": "frames/V13/tail36.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     697
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tgroove",
+    "title": "Small plate · Detail",
+    "note": "Inspect the meeting of the two plates, the interruption at the tab and the turn into the forward field.",
+    "limit": "The narrow bridge sits inside the hanging plate. Its shape and depth are provisional.",
+    "ref": null,
+    "old": "frames/V12/tgroove.webp",
+    "now": "frames/V13/tgroove.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     777
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "twinpale",
+    "title": "Blade · Beneath",
+    "note": "Compare the three restrained ochre touches in the dark surround. The two pale marks stay in place.",
+    "limit": "The footprint remains an appearance estimate.",
+    "ref": null,
+    "old": "frames/V12/twinpale.webp",
+    "now": "frames/V13/twinpale.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     707
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tap36",
+    "title": "Blade · Port",
+    "note": "Check the blade against its metal surround from the side.",
+    "limit": "The dark blade can cast a strong shadow. The footprint in the source is ambiguous.",
+    "ref": null,
+    "old": "frames/V12/tap36.webp",
+    "now": "frames/V13/tap36.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     801
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tipLow",
+    "title": "Blade · Starboard",
+    "note": "Look for any material or highlight break along the other side of the lower nose.",
+    "limit": "The painted flecks are a conservative reading of the photo.",
+    "ref": null,
+    "old": "frames/V12/tipLow.webp",
+    "now": "frames/V13/tipLow.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     635
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "noseL",
+    "title": "Port · Profile check",
+    "note": "Check the pale strip and amber bracket behind the radome. The cover work should leave the forward profile undisturbed.",
+    "limit": "Model consistency check.",
+    "ref": null,
+    "old": "frames/V12/noseL.webp",
+    "now": "frames/V13/noseL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     765
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "noseR",
+    "title": "Starboard · Profile check",
+    "note": "Inspect the matching lower profile with the probe in view.",
+    "limit": "Model consistency check.",
+    "ref": null,
+    "old": "frames/V12/noseR.webp",
+    "now": "frames/V13/noseR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     765
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "frontedge",
+    "title": "Forward corners",
+    "note": "Follow the subtle outer joint around the front corners and the darker painted boundary inboard.",
+    "limit": "The outer edge must still move with the door. At low angles both lines can show.",
+    "ref": null,
+    "old": "frames/V12/frontedge.webp",
+    "now": "frames/V13/frontedge.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     522
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "longside",
+    "title": "Opposite edge",
+    "note": "Inspect the reverse angle across the two isolated points and the transition to the marked pair.",
+    "limit": "The apparent strength of the two edges changes with the camera.",
+    "ref": null,
+    "old": "frames/V12/longside.webp",
+    "now": "frames/V13/longside.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     522
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "keelL-rake",
+    "title": "Port · Along the skin",
+    "note": "Check the short pair and narrow return under the brighter streak of light.",
+    "limit": "A highlight test. The angle and light differ from the fly-under.",
+    "ref": null,
+    "old": "frames/V12/keelL-rake.webp",
+    "now": "frames/V13/keelL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     846
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "keelR-rake",
+    "title": "Starboard · Along the skin",
+    "note": "Check the reflected gradient across the opposite shoulder, closed tab and main field.",
+    "limit": "The light makes panel depth look different on this side.",
+    "ref": null,
+    "old": "frames/V12/keelR-rake.webp",
+    "now": "frames/V13/keelR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     846
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "steprear",
+    "title": "Down · From aft",
+    "note": "The wheels clear the short hanging plates and narrow rear strip. Inspect the inside faces and fixed shoulders.",
+    "limit": "Open-bay geometry and the relative door timing are provisional.",
+    "ref": null,
+    "old": "frames/V12/steprear.webp",
+    "now": "frames/V13/steprear.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     753
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "deckLow",
+    "title": "284 · Through the opening",
+    "note": "Look at the clearance between the short doors, the wheel group and the fixed casing.",
+    "limit": "A model pose. Bay finish is sparse and partly hidden.",
+    "ref": null,
+    "old": "frames/V12/deckLow.webp",
+    "now": "frames/V13/deckLow.webp",
+    "frame": 284,
+    "pixels": [
+     1400,
+     754
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fairLow",
+    "title": "276 · Port",
+    "note": "Follow the short plate and the long moving cover at the side of the exposed well.",
+    "limit": "The inner panel lining is a visual approximation.",
+    "ref": null,
+    "old": "frames/V12/fairLow.webp",
+    "now": "frames/V13/fairLow.webp",
+    "frame": 276,
+    "pixels": [
+     1400,
+     867
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fairOut",
+    "title": "276 · Starboard",
+    "note": "Compare the other lower edge and the narrow return at the back.",
+    "limit": "Motion is inherited. The photo does not establish this pose.",
+    "ref": null,
+    "old": "frames/V12/fairOut.webp",
+    "now": "frames/V13/fairOut.webp",
+    "frame": 276,
+    "pixels": [
+     1400,
+     867
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fairLow-311",
+    "title": "311 · Port",
+    "note": "Check how the light catches the plate edges above the folded wheels.",
+    "limit": "The duration of this pose is unverified.",
+    "ref": null,
+    "old": "frames/V12/fairLow-311.webp",
+    "now": "frames/V13/fairLow-311.webp",
+    "frame": 311,
+    "pixels": [
+     1400,
+     867
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fairOut-311",
+    "title": "311 · Starboard",
+    "note": "Check the opposite edge of the moving panel as the wheel group clears it.",
+    "limit": "Only the model is shown.",
+    "ref": null,
+    "old": "frames/V12/fairOut-311.webp",
+    "now": "frames/V13/fairOut-311.webp",
+    "frame": 311,
+    "pixels": [
+     1400,
+     867
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "deckLow-316",
+    "title": "316 · Stowing",
+    "note": "Follow the dark gap at the short return and the late closure of the long covers.",
+    "limit": "A model-only transition. Interior details remain provisional.",
+    "ref": null,
+    "old": "frames/V12/deckLow-316.webp",
+    "now": "frames/V13/deckLow-316.webp",
+    "frame": 316,
+    "pixels": [
+     1400,
+     754
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tgroove-498",
+    "title": "498 · Opening",
+    "note": "Look up into the joint around the folded leg at the onset of the reverse motion.",
+    "limit": "Checks the return path. No claim of real timing or hidden arrangement.",
+    "ref": null,
+    "old": "frames/V12/tgroove-498.webp",
+    "now": "frames/V13/tgroove-498.webp",
+    "frame": 498,
+    "pixels": [
+     1400,
+     777
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V12",
   "from": "V11",
   "title": "Closed gear doors and center strip",

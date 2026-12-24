@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V13 · Nose doors.** Reworked the closed nose-door outlines, hanging plates and stencil fragments for view 36. The wheel path and cockpit are unchanged. [Review](evidence/mk1-exterior/review.html#V13/leaf36-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V13.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V12 · Main covers.** Refitted the closed main covers and tapered strips, resized the painted numbers and repositioned the four narrow marks and divided patch. Added local surface relief and checked both poses with brighter close views. [Review](evidence/mk1-exterior/review.html#V12/row15-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V12.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V11 · Fin and cover.** V11 refines the fin tip, narrows the rudder seam and separates the cover markings from the moving rim. [Review](evidence/mk1-exterior/review.html#V11/afpFin/photo) · [Checks and limits](evidence/mk1-exterior/log/V11.md) · [Build history](evidence/mk1-exterior/README.md).

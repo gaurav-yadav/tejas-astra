@@ -23,6 +23,40 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'bank36': ((1.16557, -1.54403, 1.52116), (0.10492, 0.12962, -0.986), 15.663490, 810.000, 1.777778, 337, 142.3996),
+ 'nose36': ((4.2771, 0.02992, 2.05917), (0.10492, 0.12962, -0.986), 6.608035, 1920.000, 2.294618, 337, 142.3996),
+ 'field36': ((4.33234, -0.06078, 2.05312), (0.10492, 0.12962, -0.986), 5.792228, 2190.423, 2.119403, 337, 142.3996),
+ 'leaf36': ((3.10386, 0.00364, 1.93087), (0.10492, 0.12962, -0.986), 3.124540, 4060.574, 2.342508, 337, 142.3996),
+ 'dot36': ((2.8999, -0.05677, 1.90123), (0.10492, 0.12962, -0.986), 1.027917, 12342.857, 1.235294, 337, 142.3996),
+ 'back36': ((2.19271, -0.00246, 1.83311), (0.10492, 0.12962, -0.986), 1.570428, 8078.961, 1.274834, 337, 142.3996),
+ 'tip36': ((4.37401, -0.11466, 2.05048), (0.10492, 0.12962, -0.986), 1.717273, 7388.124, 1.559259, 337, 142.3996),
+ 'cross36': ((4.62508, -0.37837, 2.10683), (0.12629, 0.46207, -0.87781), 6.819820, 1873.735, 2.069825, 337, 167.8389),
+ 'apron36': ((3.38202, -0.13709, 2.055), (0.12629, 0.46207, -0.87781), 3.631760, 3518.552, 1.888889, 337, 167.8389),
+ 'mark36': ((4.3131, -0.20795, 2.15165), (0.12629, 0.46207, -0.87781), 1.877505, 6806.127, 1.148241, 337, 167.8389),
+ 'air36': ((1.20734, -1.49038, 1.02977), (0.12629, 0.46207, -0.87781), 15.775970, 810.000, 1.777778, 337, 167.8389),
+ 'fieldsoft':((3.11,0,1.391),(0.,0.,-1.),3.45,385,3.06,337,0.),
+ 'tail36':((2.370,0,1.398),(.015,.035,-1.),1.67,249,2.008,337,0),
+ 'nosejoin':((2.84,0.,1.415),(.04,.035,-1.),.813,159,1.185,337,0),
+ 'frontedge':((3.674,.069,1.485),(.404,.734,-.729),2.23,247,2.68,337,3.7),
+ 'longside':((3.674,-.069,1.485),(.404,-.734,-.729),2.23,247,2.68,337,-3.7),
+ 'dotlow':((2.693,.0,1.433),(.063,.295,-.975),1.17,312,1.638,1,-2.5),
+ 'platestepL':((2.65,.179,1.328),(.202,.956,-.138),.901,294,1.977,1,2),
+ 'platestepR':((2.65,-.179,1.328),(.202,-.956,-.138),.901,294,1.977,1,-2),
+ 'keelR':((2.634,-.192,1.40),(-.546,-.768,-.552),1.86,169,1.655,337,3.1),
+ 'keelL':((2.634,.192,1.40),(-.546,.768,-.552),1.86,169,1.655,337,-3.1),
+ 'steprear':((2.73,.0,1.358),(-.298,-.020,-1.),2.12,187,1.86,1,-93),
+ 'twinpale':((4.497,0.,1.459),(.218,.123,-1.),.832,195,1.98,337,119.45),
+ 'tap36':((4.464,.031,1.445),(.21,.94,-.27),.899,246,1.748,337,1),
+ 'touch36':((3.06,.23,1.642),(.54,.9,-.386),3.648,207,2.154,1,1.35),
+ 'take36': ((2.14427, 0.39913, 1.41961), (0.23917, 0.96532, 0.10467), 3.816830, 320.000, 1.777778, 1, 0.9689),
+ 'takeflat': ((2.13665,0.15841,1.45249),(-0.09187,0.99519,0.03407),3.89958,320,1.77778,1,3.5072),
+ 'small36': ((2.52731, 0.21197, 0.9413), (-0.09187, 0.99519, 0.03407), 1.523273, 819.200, 1.247920, 1, 3.5072),
+ 'block36': ((2.72705, 0.2198, 1.25141), (-0.09187, 0.99519, 0.03407), 0.900762, 1385.344, 1.642593, 1, 3.5072),
+ 'tipLow':((4.466,.015,1.456),(.417,-.838,-.312),1.108,216,2.204,337,-1.2),
+ 'tgroove':((2.816,.025,1.452),(-.18,.024,-1.),1.134,245,1.801,337,-85.2),
+ 'deckLow':((2.713,.0,1.273),(.08,.153,-1),3.472,181,1.856,284,66.9),
+ 'fairLow':((2.878,.104,1.322),(-.283,.667,-.653),2.341,154,1.614,276,5.1),
+ 'fairOut':((2.878,-.104,1.322),(-.283,-.667,-.653),2.341,154,1.614,276,-5.1),
  'inSet':((-1.796,.004,1.353),(.105,.123,-.996),.694,137,1.26,337,132.9),
  'inOpen':((-1.816,.011,1.363),(.264,-.172,-.967),.97,164,1.48,1,58.9),
  'revealL':((-.823,.526,1.372),(.6,-.489,-.706),.745,136,1.68,1,3.11),
@@ -445,9 +479,13 @@ def light(eye,shade,grazing,bottom):
         a=(.35,.323*side,-1.)
     if k in ('insideL','insideR','inSet','inOpen','studUp','studOut'):
         a=(-.34,.37*side,-1)
+    if k in ('bank36','nose36','field36','leaf36','dot36','back36','tip36'):
+        a=(.14,-.72,-.816)
+    if k in ('air36','cross36','apron36','mark36'):
+        a=(-.412,-.362,-.821)
     sun.matrix_basis=pose((0,0,0),a,9)
     sun.data.angle=math.radians(4.3 if grazing else 12.7)
-    if k in ('flatRoll','dasRoll','webSun','sunDetail','tankSun','flashL','flashR','afpFin','afpCrown','base21','glint21','portCrown','portFin','row15','box15','left15','right15','slits15','turn15','bankAll','cut15','mcIntosh','mcDetail'):sun.data.angle=math.radians(2.5)
+    if k in ('flatRoll','dasRoll','webSun','sunDetail','tankSun','flashL','flashR','afpFin','afpCrown','base21','glint21','portCrown','portFin','row15','box15','left15','right15','slits15','turn15','bankAll','cut15','mcIntosh','mcDetail','bank36','nose36','field36','leaf36','dot36','back36','tip36','air36','cross36','apron36','mark36'):sun.data.angle=math.radians(2.5)
     sun.data.energy=.535 if shade else 3.15
     bounce.matrix_basis=pose((0,0,0),(-.305,-.365*side,.858 if bottom else -.827),9)
     bounce.data.energy=.51 if shade else .858
@@ -534,7 +572,7 @@ for job in jobs:
         for opened,state in ((True,"Open"),(False,"Closed")):
             obj=s.objects.get('SM_TJ_V1_Chute'+state+'_'+part)
             if obj:obj.hide_render=obj.hide_viewport=opened!=('!' in job)
-    ground.hide_render=k not in ("sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
+    ground.hide_render=k not in ("take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
     light(eye,'~' in job,'^' in job,eye[2]<-.43)
     if not ground.hide_render:
         bounce.data.energy=1.16 if '~' in job else 1.64

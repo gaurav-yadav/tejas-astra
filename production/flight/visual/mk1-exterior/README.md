@@ -91,3 +91,9 @@ Run `fin_test.py` in background Blender on the reopened copy in addition to the 
 Use V11 as input. Draw the center sheet offline with `keel_detail.py`. In a new background Blender process run `build.py` with a fresh tag, V11 digest and modules `door_profile keel_detail`. The first module fits the moving parts at frame 337, the second seats the new relief and paints each cheek in that same pose. Retain the inner lining and action tracks. The original V2 artwork still carries the markings on the plates. See [V12](../../../evidence/mk1-exterior/log/V12.md) for the section boundaries, held trials and camera offset.
 
 Reopen for the regular saved-file, contact and both motion checks. Pay particular attention to 259, 309, 496.5, 498.5 and 547. Inspect `'cut15+'` against the unshifted reference first, then `'row15+'`, `shade15`, `mcDetail`, `meet15L`, `meet15R`, `insideL`, `insideR`, `revealL`, `revealR`, `inSet`, `inOpen`, `studUp`, `studOut` and `trackwidth`. Keep the single tip accent visible in both poses. The edge treatment cannot demonstrate the real moving boundary.
+
+## V13 · Nose cover sequence and lowered plates
+
+Draw the V13 sheet offline with `chin_coat.py`. Run `build.py` on the V12 save, providing its digest and modules `chin_breaks chin_coat`. The mesh edit works in the folded pose and preserves the original parents. The print uses local coordinates across eight surfaces. Blank rules stand in for unresolved values. Do not interpret these markings as service data.
+
+Reopen for both full sweeps, the wing test, interface checks and audit. The faster check now includes the short closure overlap found around 329–332.5 and 473.5–477 in the seventh trial. Inspect `'nose36+'`, `'leaf36+'`, `'dot36+'`, both `'keelL^'` and `'keelR^'`, `'small36+'`, `'block36+'`, `platestepR`, `platestepL`, `fairLow` and `fairOut`. Keep [the forward-end alignment and whole aircraft fit](../../../evidence/mk1-exterior/log/V13.md) separate.
