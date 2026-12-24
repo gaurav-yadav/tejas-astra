@@ -1,6 +1,6 @@
 # Tejas Mk1 · Production desk
 
-**Working baseline · 20 December 2026.** Start new visual work from the selected [H01 root file](../Tejas-Mk1.blend). Verify its SHA-256 against the [reopen record](evidence/hardware-h01/reopen.json), then branch an isolated copy. Read the [H01 findings](evidence/hardware-h01/QA.md), [project guide](../README.md) and [archive](history/index.html#mac). Keep the root intact until the user selects a reviewed successor.
+**Working baseline.** Branch an isolated copy of the [current aircraft](../Tejas-Mk1.blend) after matching its SHA-256 to the [exterior log](evidence/mk1-exterior/README.md). See the [project guide](../README.md), [historical H01 findings](evidence/hardware-h01/QA.md) and [archive](history/index.html#mac). The user requested a reviewed change on main at each exterior checkpoint. The recorded P5 and P6 gates are separate.
 
 **What the passes mean.** The single-seat exterior passed P5. P6 remains open for runtime evidence, including LODs, reloads, viewer and simulator checks. P7 covers selective polish. The [flight roadmap](flight/ROADMAP.md) proposes a separate series of playable versions starting at v0.1. Neither a plan nor a cockpit preview advances an exterior gate. Follow the [project rules](../AGENTS.md) and work only within the requested scope.
 

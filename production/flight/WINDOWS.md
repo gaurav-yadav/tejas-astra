@@ -2,7 +2,7 @@
 
 [Project guide](../../README.md) · [Flight roadmap](ROADMAP.md) · [First-flight checklist](FIRST_FLIGHT.md) · [Reuse research](README.md)
 
-**Open H01 from main.** The [root Blender file](../../Tejas-Mk1.blend) contains the exterior, seated cockpit, synthetic indications and visual animation. Begin simulator work with the separate DCS control case below. The Tejas has no validated player slot, flight model or live indications. There is no flyable package yet.
+**Open the current exterior from main.** The [root Blender file](../../Tejas-Mk1.blend) contains the exterior, seated cockpit, synthetic indications and visual animation. Begin simulator work with the separate DCS control case below. The Tejas has no validated player slot, flight model or live indications. There is no flyable package yet.
 
 ## 1. Verify the checkout
 
@@ -16,9 +16,9 @@ git status --short --branch
 py -3 -B .\production\check.py --gate 5
 ```
 
-This downloads the current files without the entire checkpoint history. For an existing clean checkout of main, use `git pull --ff-only origin main`. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, download the [reviewed H01 file](https://github.com/gaurav-yadav/tejas-astra/blob/ab28925ea51f6b15cdb1405a0b88cf677cc99fc9/production/evidence/hardware-h01/Tejas-Mk1-hardware-h01.blend). The root file on main contains those exact bytes. The checks below use the full project tree.
+This downloads the current files without the entire checkpoint history. For an existing clean checkout of main, use `git pull --ff-only origin main`. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, download the [current root file](https://github.com/gaurav-yadav/tejas-astra/blob/main/Tejas-Mk1.blend). The [exterior log](../evidence/mk1-exterior/README.md) lists the revisions. The checks below use the full project tree.
 
-The baseline SHA-256 is `7b16ab70783ee5f54790ff20eb01d1c75f73c2b6cc6a066f69d8203a557de39d`. PowerShell may show uppercase letters. The checker uses standard Python 3 libraries. If your Python 3 command is `python`, substitute it for `py -3`. The original Mac virtual environment is unnecessary. Expect P5 to pass on record and P6 to have 0 of 21 groups ready. This verifies the saved review records and files.
+The baseline SHA-256 is `d187bd9eebfebeb61f6c411e13db0dad79acc42ced4fbb5d547ec2c96e6460ef`. PowerShell may show uppercase letters. The checker uses standard Python 3 libraries. If your Python 3 command is `python`, substitute it for `py -3`. The original Mac virtual environment is unnecessary. Expect P5 to pass on record and P6 to have 0 of 21 groups ready. This verifies the saved review records and files.
 
 ## 2. Establish the Windows control case
 
@@ -26,7 +26,7 @@ The baseline SHA-256 is `7b16ab70783ee5f54790ff20eb01d1c75f73c2b6cc6a066f69d8203
 2. Use a separate permitted test aircraft for [flight and avionics experiments](FIRST_FLIGHT.md#2-decide-what-to-reuse). Keep the DCS installation and the packed Tejas master intact. Check whether the chosen flight provider, player controls and live indications [work together after restart](FIRST_FLIGHT.md#integration-check-before-the-tejas-export).
 3. Only after that test passes, move to the [export-copy and viewer checks](FIRST_FLIGHT.md#4-bring-in-the-reviewed-exterior). Use the actual Windows tool versions. The first circuit and [P6 runtime acceptance](../QUALITY_GATES.md) have separate success criteria.
 
-The [Mac cockpit work](ROADMAP.md#first-build--cockpit-review-on-the-mac) is included in H01. Use the [connection map](cockpit/CONNECTIONS.md) to distinguish synthetic display artwork from the planned live instruments. The original cockpit and motion studies are available in the [archive](../history/index.html#mac).
+The [Mac cockpit work](ROADMAP.md#first-build--cockpit-review-on-the-mac) is included in the current aircraft. Use the [connection map](cockpit/CONNECTIONS.md) to distinguish synthetic display artwork from the planned live instruments. The original cockpit and motion studies are available in the [archive](../history/index.html#mac).
 
 **Later cockpit framing check.** Once the reviewed Tejas cockpit can be viewed in DCS, capture level, forward, downward and zoomed views with the same seated position and known indication state. Record the actual view angles or zoom, aspect ratio and resolution. Compare full-size 1280 × 720 and 1920 × 1080 captures where available, in daylight and shade. Check the main readouts, upper faces and menu, recording frame clipping, grip overlap and text legibility separately. The [36 Blender forward view](../evidence/mac-eye-36/review.html#forward/day/1280/centre/marks), [panel view](../evidence/mac-eye-36/review.html#panel/day/1920/menu) and [comparison report](../evidence/mac-eye-36/review.md) supply examples at a fixed provisional eye. Actual in-game settings, sightlines and readable limits remain to be established.
 

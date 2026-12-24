@@ -1,0 +1,239 @@
+"""Disposable capture rig for fresh comparisons of saved H01 and V1.
+Run in background Blender -- series width samples view ... . Use name@frame for a pose,
++ for tanks, ~ for overcast, ^ for raking light, ! for an empty chute cup.
+Only writes render evidence. No camera, lights or render options saved to the aircraft.
+"""
+import bpy,sys,hashlib,json,math,time,re
+from mathutils import Vector as V, Matrix as M, Quaternion as Q
+from pathlib import Path
+C=Path(__file__).resolve().parent
+E=C.parents[3]/'.research'/'mk1-exterior'
+source=Path(bpy.data.filepath).resolve()
+assert source.is_relative_to(E) and bpy.app.background
+sys.path.insert(0,str(C))
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+digest=sha(source)
+s=bpy.context.scene
+layer=bpy.context.view_layer
+root=s.objects['TJ • Root']
+assert s.frame_current==1 and s.frame_end==673
+label,width,ns,*jobs=sys.argv[sys.argv.index('--')+1:]
+assert re.fullmatch(r'[a-zA-Z0-9_-]+',label)
+out=E/'proofs'/label
+out.mkdir(exist_ok=True,parents=True)
+# target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
+shots={
+ 'studL':((1.878,0,1.396),(.102,.9,-.486),1.319,167,1.794,337,0),
+ 'studR':((1.878,0,1.396),(.102,-.9,-.486),1.319,167,1.794,337,0),
+ 'chinRim':((4.475,0,1.467),(.167,.967,-.552),.896,128,1.86,337,0),
+ 'linkL':((-1.335,.963,.868),(.527,.94,-.236),1.299,180,1.51,1,0),
+ 'linkR':((-1.335,-.963,.868),(.527,-.94,-.236),1.299,180,1.51,1,0),
+ 'chin': ((3.683,0,1.476),(0,0,-1),3.563,282,2.32,337,0),
+ 'row': ((-1.423,0,1.348),(.113,.238,-1),1.864,212,2.028,337,0),
+ 'grille': ((-4.845,-.568,1.752),(.206,-.559,-1),1.444,191,1.86,337,-5),
+ 'grilleL': ((-4.845,.568,1.752),(.206,.559,-1),1.444,191,1.86,337,5),
+ 'tankL': ((-1.301,1.872,1.544),(.02,1,.018),3.974,237,1.921,565,-4.1),
+ 'tankR': ((-1.301,-1.872,1.544),(.08,-1,-.006),3.974,237,1.921,565,3),
+ 'tarmac': ((.15,0,2.21),(.607,-1,.103),15.35,96,2.13,1,0),
+ 'taxi': ((.04,0,2.12),(.889,.645,.021),13.49,143,2.029,145,0),
+ 'spread': ((-3.71,0,2.178),(-1,-.032,-.021),10.506,512,2.03,601,.37),
+ 'front': ((-1.54,0,.912),(1,.010,.011),4.275,1480,2.43,1,-1.48),
+ 'frontlong': ((-1.54,0,.960),(1,0,.035),4.04,425,1.95,1,0),
+ 'face': ((-.07,0,2.414),(1,.010,.008),10.15,1280,2.036,1,-1.48),
+ 'returnR': ((-1.32,-.951,.867),(.958,-.285,.018),2.013,780,1.59,1,-.7),
+ 'returnL': ((-1.32,.951,.867),(.958,.285,.018),2.013,780,1.59,1,.7),
+ 'running': ((-1.34,-.43,1.076),(.915,-.438,-.083),4.43,533,1.910,565,-6),
+ 'profileR': ((-1.274,-1.1,.904),(.03,-1,-.031),2.25,220,1.49,1,0),
+ 'profileL': ((-1.274,1.1,.904),(.03,1,-.031),2.25,220,1.49,1,0),
+ 'lowR': ((-1.526,-.49,1.496),(.31,-.85,-.57),3.14,135,1.64,337,0),
+ 'lowL': ((-1.526,.49,1.496),(.31,.85,-.57),3.14,135,1.64,337,0),
+ 'sweep': ((-1.33,0,1.42),(.26,-.32,-1),3.42,168,1.34,319,0),
+ 'well': ((-1.38,0,1.468),(0,0,-1),2.84,315,1.26,337,0),
+ 'floor': ((-2.91,0,1.405),(0,0,-1),6.14,340,2.44,337,0),
+ 'vents': ((-4.35,-.14,1.511),(.36,-.42,-1),2.96,190,1.36,337,0),
+ 'belly': ((.24,0,1.588),(0,0,-1),15.09,433,1.50,337,1.6),
+ 'under': ((-.05,0,1.84),(.19,-.529,-1),15.13,125,1.81,337,0),
+ 'lamps': ((2.638,-.055,.937),(.721,-.692,-.352),2.66,395,1.46,565,-7.3),
+ 'lamphead': ((2.724,0,.974),(1,-.115,.011),.92,170,1.5,1,0),
+ 'lampface': ((2.724,0,1.0),(1,.41,-.006),.78,139,1.52,565,0),
+ 'leg': ((2.524,-.025,.966),(.058,1,-.024),2.007,302,1.305,1,0),
+ 'noseL': ((4.56,.34,1.92),(.095,1,-.109),2.63,280,1.83,1,0),
+ 'noseR': ((4.56,-.34,1.92),(.095,-1,-.109),2.63,280,1.83,1,0),
+ 'headL': ((4.502,.422,1.978),(.26,1,-.184),1.247,129,1.47,1,0),
+ 'headR': ((4.502,-.422,1.978),(.26,-1,-.184),1.247,129,1.47,1,0),
+ 'sillR': ((2.795,-.482,2.43),(.083,-1,.081),2.78,262,1.932,1,0),
+ 'sillL': ((2.795,.482,2.43),(.083,1,.081),2.78,262,1.932,1,0),
+ 'shoulder': ((2.32,-.512,2.363),(.303,-1,.151),3.216,171,1.848,1,0),
+ 'canopy': ((2.907,-.305,2.73),(.492,-1,.323),4.39,141,1.68,73,0),
+ 'brakeR': ((-4.661,-.552,2.44),(-.475,-1,.474),1.91,263,1.576,601,0),
+ 'brakeL': ((-4.661,.552,2.44),(-.475,1,.474),1.91,263,1.576,601,0),
+ 'holeR': ((-4.604,-.522,2.391),(-.86,-.89,.538),1.112,181,1.305,601,0),
+ 'flush': ((-4.693,-.561,2.396),(-.076,-1,.506),2.12,234,1.61,337,0),
+ 'rear': ((-4.842,0,2.461),(-1,-.062,.159),3.80,275,1.96,601,0),
+ 'tail': ((-5.922,-.083,2.407),(-.79,-.721,.08),2.074,146,1.617,601,0),
+ 'cup': ((-6.357,0,2.645),(-1,.057,.049),.983,160,1.495,1,0),
+ 'cap': ((-6.31,-.022,2.585),(-.522,-1,.169),1.248,130,1.72,1,0),
+ 'skinR': ((-1.61,-2.023,1.934),(.19,-.52,1),4.841,153,1.75,337,0),
+ 'skinL': ((-1.61,2.023,1.934),(.19,.52,1),4.841,153,1.75,337,0),
+ 'top': ((0,0,2),(0,0,1),14.98,394,1.5,337,0),
+ 'runR': ((.125,0,2.052),(.387,-1,.095),15.85,110,2.25,1,0),
+ 'runL': ((.125,0,2.052),(.387,1,.095),15.85,110,2.25,1,0),
+ 'sideR': ((.125,0,2.09),(0,-1,0),15.48,480,2.826,1,0),
+ 'sideL': ((.125,0,2.09),(0,1,0),15.48,480,2.826,1,0),
+ 'bank': ((-.317,0,2.14),(.49,-.68,.69),14.91,103,1.827,337,-15),
+ 'seven': ((-.501,0,2.03),(-.787,.764,.273),14.898,112,1.896,601,-2.95),
+ 'tailR': ((-4.75, -0.18, 3.129), (-0.085, -1, 0.12), 5.29, 318, 1.49, 601, 0),
+ 'tailL': ((-4.75, 0.18, 3.129), (-0.085, 1, 0.12), 5.29, 318, 1.49, 601, 0),
+ 'paintR': ((2.84, -0.468, 2.12), (0.062, -1, -0.038), 4.28, 305, 2.01, 1, 0),
+ 'paintL': ((2.84, 0.468, 2.12), (0.062, 1, -0.038), 4.28, 305, 2.01, 1, 0),
+ 'edgeR': ((1.801, -0.546, 2.352), (0.145, -1, 0.083), 2.19, 229, 2.08, 1, 0),
+ 'edgeL': ((1.801, 0.546, 2.352), (0.145, 1, 0.083), 2.19, 229, 2.08, 1, 0),
+ 'cheek': ((4.162, 0.448, 1.892), (0.082, 1, -0.016), 1.49, 224, 1.85, 1, 0),
+ 'closeR': ((2.642, -0.082, 0.864), (-0.11, -1, 0.031), 2.07, 199, 1.44, 1, 0),
+ 'closeL': ((2.642, 0.082, 0.864), (-0.11, 1, 0.031), 2.07, 199, 1.44, 1, 0),
+ 'set': ((-0.97, 0, 1.965), (-0.819, -0.619, -0.031), 13.16, 285, 2.016, 289, -13),
+ 'turn': ((-0.97, 0, 1.965), (-0.819, -0.619, -0.031), 13.16, 285, 2.016, 313, -13),
+ 'fold': ((-0.97, 0, 1.965), (-0.819, -0.619, -0.031), 13.16, 285, 2.016, 337, -13),
+ 'cross': ((-0.8, 0, 1.27), (0.32, -0.57, -1), 7.55, 165, 1.58, 273, -3),
+ 'crossL': ((-0.8, 0, 1.27), (0.32, 0.57, -1), 7.55, 165, 1.58, 273, 3),
+ 'gates':((-1.14,0,1.42),(.014,-.015,-1),4.91,310,2.07,337,.8),
+ 'abdomen':((-.73,.0,1.4),(0,0,-1),7.45,312,2.72,337,0),
+ 'backA':((-4.04,.28,2.512),(.145,1,.405),5.85,236,1.82,337,-4),
+ 'backB':((-4.04,-.28,2.512),(.145,-1,.405),5.85,236,1.82,337,4),
+ 'dorsal':((-3.3,0,2.59),(.883,.32,.351),3.18,140,1.78,337,1),
+ 'keel':((2.967,0,1.404),(.03,-.01,-1),4.92,316,2.42,337,0),
+ 'track':((-.75,0,1.525),(-.004,-.012,-1),14.77,480,1.85,337,1.25),
+ 'poster':((-.1,.27,2.21),(-.25,1,.17),15.36,260,2.18,337,3.4),
+ 'axle':((-1.11,-.86,.97),(.524,-1,.014),2.86,184,1.80,1,-1),
+ 'axleL':((-1.11,.86,.97),(.524,1,.014),2.86,184,1.80,1,1),
+ 'outer':((-1.664,2.45,1.756),(.027,1,-.11),5.31,195,2.4,337,-.3),
+ 'outerR':((-1.664,-2.45,1.756),(.027,-1,-.11),5.31,195,2.4,337,.3),
+ 'seatL':((-1.073,.79,1.2),(.85,.44,-.326),2.65,170,1.5,1,0),
+ 'seatR':((-1.073,-.79,1.2),(.85,-.44,-.326),2.65,170,1.5,1,0),
+ 'ribL':((-4.91,.57,2.29),(-.555,.9,.22),1.37,215,1.6,601,0),
+ 'ribR':((-4.91,-.57,2.29),(-.555,-.9,.22),1.37,215,1.6,601,0),
+}
+def pose(t,eye,distance,roll=0):
+    n=V(eye).normalized()
+    up=V((0,-1,0)) if n.z<-.999 else V((0,1,0)) if n.z>.999 else V((0,0,1))
+    u=up.cross(n).normalized()
+    rot=M((u,n.cross(u),n)).transposed().to_quaternion()@Q((0,0,1),math.radians(roll))
+    return M.Translation(V(t)+n*distance)@rot.to_matrix().to_4x4()
+def new(name,data):
+    o=bpy.data.objects.new(name,data)
+    s.collection.objects.link(o)
+    o.parent=root
+    return o
+r=s.render
+r.engine='CYCLES'
+s.cycles.device='CPU'
+s.cycles.samples=int(ns)
+s.cycles.seed=49
+s.cycles.use_animated_seed=False
+s.cycles.use_denoising=True
+s.cycles.use_adaptive_sampling=True
+s.cycles.adaptive_threshold=.040 if int(ns)<12 else .016
+s.cycles.max_bounces=6
+s.cycles.diffuse_bounces=2
+s.cycles.glossy_bounces=3
+s.cycles.sample_clamp_indirect=5
+r.resolution_percentage=100
+r.image_settings.file_format='PNG'
+r.image_settings.color_mode='RGB'
+r.image_settings.color_depth='8'
+r.film_transparent=r.use_stamp=r.use_motion_blur=False
+r.use_persistent_data=True
+r.pixel_aspect_x=r.pixel_aspect_y=1.
+for o in s.objects:
+    if o.type=='LIGHT':o.hide_render=True
+bpy.data.collections['Review • Horizon and fill'].hide_render=True
+s.objects['Studio • matte sweep'].hide_render=True
+s.world=bpy.data.worlds['Studio • cool horizon']
+w=s.world.node_tree.nodes
+grad=w['Studio falloff'].color_ramp.elements
+grad[0].color,grad[1].color=(.546,.624,.716,1),(.208,.316,.478,1)
+d=bpy.data.cameras.new('Compare')
+cam=new('Compare',d)
+d.sensor_fit='HORIZONTAL'
+d.sensor_width=36
+d.clip_start=.005
+d.clip_end=1000
+s.camera=cam
+sun=new('Review sun',bpy.data.lights.new('Review sun','SUN'))
+bounce=new('Review bounce',bpy.data.lights.new('Review bounce','SUN'))
+sun.data.color=(1.,.911,.798)
+bounce.data.color=(.858,.925,1.)
+bounce.data.angle=math.radians(59)
+extra=layer.layer_collection.children['01  •  Tejas Mk1'].children['10  |  Tank pair']
+def light(eye,shade,grazing,bottom):
+    side=1 if eye[1]>.002 else -1
+    a=(.4,.89*side,-1.25 if bottom else 1.33)
+    if grazing:a=(1,.198*side,-.24 if bottom else .24)
+    sun.matrix_basis=pose((0,0,0),a,9)
+    sun.data.angle=math.radians(4.3 if grazing else 12.7)
+    sun.data.energy=.535 if shade else 3.15
+    bounce.matrix_basis=pose((0,0,0),(-.305,-.365*side,.858 if bottom else -.827),9)
+    bounce.data.energy=.51 if shade else .858
+    w['Background'].inputs[1].default_value=.86 if shade else .627
+# Disposable ground for wheel contact. No ground in the underneath studies.
+groundmesh=bpy.data.meshes.new('Comparison apron')
+groundmesh.from_pydata([(-190,-190,0),(190,-190,0),(190,190,0),(-190,190,0)],[],[(0,1,2,3)])
+ground=new('Comparison apron',groundmesh)
+ground.location.z=.26595
+# Let the low fill reach the gear while retaining its contact shadows on the apron.
+ground.visible_shadow=False
+mat=bpy.data.materials.new('Comparison concrete')
+mat.use_nodes=True
+nodes=mat.node_tree.nodes
+links=mat.node_tree.links
+bs=nodes['Principled BSDF']
+bs.inputs['Roughness'].default_value=.846
+noise=nodes.new('ShaderNodeTexNoise')
+noise.inputs['Scale'].default_value=3.2
+noise.inputs['Detail'].default_value=4.6
+ramp=nodes.new('ShaderNodeValToRGB')
+ramp.color_ramp.elements[0].color=(.137,.141,.142,1.)
+ramp.color_ramp.elements[1].color=(.26,.255,.231,1.)
+links.new(nodes.new('ShaderNodeTexCoord').outputs['Object'],noise.inputs['Vector'])
+links.new(noise.outputs['Fac'],ramp.inputs[0])
+links.new(ramp.outputs[0],bs.inputs['Base Color'])
+groundmesh.materials.append(mat)
+for job in jobs:
+    start=time.time()
+    assert re.fullmatch('[a-zA-Z0-9]+(?:@[0-9]+)?[+~^!]*',job),job
+    name=job.rstrip('+~^!')
+    k=name.split('@')[0]
+    t,eye,span,lens,aspect,frame,roll=shots[k]
+    if '@' in name:frame=int(name.split('@')[1])
+    s.frame_set(frame)
+    extra.exclude='+' not in job
+    for part in ("L","R"):
+        for opened,state in ((True,"Open"),(False,"Closed")):
+            obj=s.objects.get('SM_TJ_V1_Chute'+state+'_'+part)
+            if obj:obj.hide_render=obj.hide_viewport=opened!=('!' in job)
+    ground.hide_render=k not in ("runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
+    light(eye,'~' in job,'^' in job,eye[2]<-.43)
+    if not ground.hide_render:
+        bounce.data.energy=1.16 if '~' in job else 1.64
+    cam.matrix_basis=pose(t,eye,span*lens/36,roll)
+    d.lens=lens
+    r.resolution_x=int(width)
+    r.resolution_y=round(int(width)/aspect)
+    layer.update()
+    stem=job.replace('@','-').replace('+','-pair').replace('~','-shade').replace('^','-rake').replace('!','-empty')
+    p=out/(stem+'.png')
+    data=dict(shot=job,model=source.relative_to(E).as_posix(),source=digest,frame=frame,paired=not extra.exclude,
+              pose=[list(a) for a in cam.matrix_basis],span=span,lens=lens,pixels=[r.resolution_x,r.resolution_y],samples=int(ns),
+              eye=eye,sun=[list(a) for a in sun.matrix_basis],world=w['Background'].inputs[1].default_value,
+              key=sun.data.energy,fill=bounce.data.energy,apron=not ground.hide_render,
+              script=sha(Path(__file__)),blender=bpy.app.version_string)
+    if p.exists() and p.with_suffix('.json').exists():
+        old=json.loads(p.with_suffix('.json').read_text())
+        if all(old.get(k)==v for k,v in json.loads(json.dumps(data)).items()) and sha(p)==old['image']:continue
+        raise FileExistsError(p)
+    r.filepath=str(p)
+    bpy.ops.render.render(write_still=True)
+    data.update(seconds=round(time.time()-start,3),image=sha(p))
+    p.with_suffix('.json').write_text(json.dumps(data,indent=1)+'\n')
+    print('CAPTURED',stem,width,data['seconds'],flush=True)
+assert digest==sha(source)

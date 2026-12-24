@@ -2,7 +2,9 @@
 
 [Accepted exterior](evidence/P5-r04/review.md) · [Mac cockpit study](evidence/mac-cockpit-r04/review.md) · [Mac visual reviews](flight/MAC_TODO.md#review-log) · [Revision history](PROGRESS.md) · [Decision log](DECISIONS.md) · [Acceptance rules](QUALITY_GATES.md) · [Registry](COMPONENT_REGISTRY.json)
 
-**How to read this record.** Reviews describe the evidence available at the time. P4-r08 was reopened after user feedback. P4-r10 superseded it. P5-r02 passed the earlier scope. P5-r04 passed the expanded exterior review. The user selected [H01](../Tejas-Mk1.blend) as the working file. No runtime or [first-flight test](flight/FIRST_FLIGHT.md) has passed.
+**How to read this record.** Reviews describe the evidence available at the time. P4-r08 was reopened after user feedback. P4-r10 superseded it. P5-r02 passed the earlier scope. P5-r04 passed the expanded exterior review. The user selected [H01](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) as the baseline for the [current exterior](evidence/mk1-exterior/README.md). No runtime or [first-flight test](flight/FIRST_FLIGHT.md) has passed.
+
+**24 December 2026 · V2** · [Saved model and review](evidence/mk1-exterior/log/V2.md) · [Matched views](evidence/mk1-exterior/review.html#V2/well/photo) · [Capture and test details](evidence/mk1-exterior/log/V2.json). P6 remains open.
 
 <a id="first-light-extended"></a>
 ## 21 December 2026 · First Light, extended
@@ -34,7 +36,7 @@ The complete MP4 decoded to 1,680 distinct source renders and 70 seconds of ster
 
 An independent reviewer sampled the same file, including the handoff, retraction, bank and extension. The near tyre appears to touch down around frames 1373–1376. The close angle shows the nearer perforated panel opening. Both panels are distinguishable from behind around 1520–1530. The title is legible before the fade. Camera motion makes the precise steering and lamp cues difficult to separate. The wheel close-up changes scale at the cut, and the view from the seat cannot fully establish the canopy angle. These are observations from sampled frames. Exact contact, clearance throughout travel and continuous visual acceptance remain open for review. No shot was redone after the first cut was requested.
 
-The working file still matches the [H01 reopen record](evidence/hardware-h01/reopen.json). These film checks leave the DCS gates unchanged.
+The film source matched the [H01 reopen record](evidence/hardware-h01/reopen.json). These film checks leave the DCS gates unchanged.
 
 <a id="h01-consolidation"></a>
 ## 20 December 2026 · H01 consolidation

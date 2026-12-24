@@ -1,0 +1,35 @@
+# Mk1 exterior edits
+
+Use the [current save](../../../../Tejas-Mk1.blend), [exterior log](../../../evidence/mk1-exterior/README.md) and [visual comparisons](../../../evidence/mk1-exterior/review.html). These scripts work on copies in background Blender 5.1.1. They do not update the live scene. Keep the exact parent for each study.
+
+## Lower skin and doors
+
+The V2 parent is [the reviewed V1c save](https://github.com/gaurav-yadav/tejas-astra/blob/24dc24aaeca729922eccb7c67348fcf2b84ce00f/Tejas-Mk1.blend). Its [SHA-256 and context](../../../evidence/mk1-exterior/BASE.md) are separate from H01.
+
+1. From the repository root, use the local `.research/mk1-exterior` directory with subdirectories `models`, `art`, `proofs` and `tests`. Place a byte-identical copy of the starting revision at `models/v1c.blend` inside it. A different source should fail the parent check.
+2. Run `.venv/bin/python -B production/flight/visual/mk1-exterior/belly_paint.py` in the project environment. It calls `surface_art.py` to create the original non-colour texture. It reads no photography. Red modulates the coating, green the roughness and blue the surface relief.
+3. Start a new background process from the repository root for each operation. Use a fresh lowercase tag for a trial. In the example below substitute the path of the existing Blender executable and the exact V1c digest. A save under the same tag is never replaced.
+
+```sh
+A=production/flight/visual/mk1-exterior
+W=.research/mk1-exterior
+"$BLENDER" -b --disable-autoexec "$W/models/v1c.blend" --python-exit-code 1 \
+  -P "$A/build.py" -- trial "$PARENT_SHA256" cutline belly_rear chin_plate forward_cut underlay
+```
+
+`cutline.py` remaps the two pairs of cover grids in their closed pose and retains the original return seats. `belly_rear.py` and `chin_plate.py` fit fixed details. `forward_cut.py` adjusts the forward joins and relocates the small blade. `underlay.py` refits the lower marks and uses `coating.py` to attach the packed layer in the closed pose. Each moving face carries its own coordinates.
+
+## Review a trial
+
+Reopen the saved trial for every check. Use the same background flags, with `"$W/models/trial.blend"` as input. The following are the arguments after `-P`.
+
+| Check | Script and arguments |
+|---|---|
+| Reopen state, UVs, geometry, materials and actions | `"$A/audit.py" -- trial` |
+| Sample moving groups near the lower skin | `"$A/motion_test.py" -- clean full trial` and `"$A/motion_test.py" -- pair full trial` |
+| Inspect nominated surface contacts and support seats | `"$A/interfaces.py" -- trial` |
+| Example comparison captures | `"$A/photos.py" -- trial 1400 13 well 'well^' gates front returnL returnR keel studL studR chinRim 'belly+'` |
+
+Run the same audit, motion and image captures on the starting copy with its own tag. Keep V1c audit and motion results for the inherited controls. Run `.venv/bin/python -B "$A/verify.py" trial v1c` on the reports. The local comparison packer `gallery.py` takes a shot list and verifies camera, lighting, frame, configuration and source hashes before making review copies. The [published records](../../../evidence/mk1-exterior/log/) identify the exact captures used. A new Blender save can have a different file hash even with the same visible changes.
+
+Inspect both sides and the contacts in the actual renders. Sampling cannot test every instant. The gear sweep treats parts of the same support as a group. The separate interface check covers only the nominated pairs. Thin surface accents include open edges. No export or simulator validation is implied.
