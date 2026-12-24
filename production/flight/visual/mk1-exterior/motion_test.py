@@ -58,7 +58,9 @@ def arguments():
 
 
 def schedule(mode):
-    frames = {266,267,267.5,268.5,272,273,275.5,277,295,307,528.5,533,538.5,540,1, 145, 157, 169, 181, 193, 205, 217, 306, 319, 324, 500,
+    # The moving secondary cover passes the V4 shoulder between
+    # earlier spot checks. Keep these times in the quicker screen too.
+    frames = {308.5,310.5,312.5,493.5,495.5,496,497.5,266,267,267.5,268.5,272,273,275.5,277,295,307,528.5,533,538.5,540,1, 145, 157, 169, 181, 193, 205, 217, 306, 319, 324, 500,
               577, 589, 601, 657, 673}
     for start in (241, 469):
         frames.update(range(start, start + 97, 24))

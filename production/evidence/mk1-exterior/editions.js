@@ -1,5 +1,1020 @@
 const BOOK=[
  {
+  "id": "V4",
+  "from": "V3",
+  "title": "Main legs, wheel faces and lower joints",
+  "short": "Main wheels",
+  "sha": "4008ab1d7e494eef83d565907974880a037110df452dc6ff4221b25cdbff4447",
+  "shots": [
+   {
+    "id": "stanceRear",
+    "title": "Two wheel faces",
+    "note": "Compare the near wheel’s flat face with the stepped cap and parallel short bars on the far wheel. Follow the glint on each exposed shaft.",
+    "limit": "The parked camera was aligned to both wheel centres by eye. Captions obscure the lower tyre, and this setting gives deeper shade.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0295.jpg",
+     "crop": [
+      1900,
+      1280,
+      1460,
+      747
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:55.003",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=295s"
+    },
+    "old": "frames/V3/stanceRear.webp",
+    "now": "frames/V4/stanceRear.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     688
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "returnR",
+    "title": "Starboard joint",
+    "note": "Look for a broad rounded cheek under the outside corner of the numbered door, a thinner inner diagonal and a loop below the join.",
+    "limit": "The lower trim remains more spaced out than in the filmed turn. The simulated identity ends in 97.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1181,
+      1450,
+      685,
+      582
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.020",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V3/returnR.webp",
+    "now": "frames/V4/returnR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     881
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bogieL",
+    "title": "Port casing",
+    "note": "Shorter casing, dark patch and yellow band above a longer metallic section. The new wheel detail is part of the rolling face.",
+    "limit": "The yellow band is clearer on SP18 than here. The shot supports the dark patch, bright stem and face grouping.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0294.jpg",
+     "crop": [
+      2290,
+      1387,
+      667,
+      638
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:54.002",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=294s"
+    },
+    "old": "frames/V3/bogieL.webp",
+    "now": "frames/V4/bogieL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1157
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bogieR",
+    "title": "Starboard casing",
+    "note": "Check the matching rim, band and the bowed outer line in the opposite light.",
+    "limit": "A mirrored interpretation of the much clearer near wheel. No equivalent starboard rear close-up was identified.",
+    "ref": null,
+    "old": "frames/V3/bogieR.webp",
+    "now": "frames/V4/bogieR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1157
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "profileL",
+    "title": "Wheel and post · L",
+    "note": "Read the two layers of the post against the dark rear of the door and the near wheel.",
+    "limit": "HAL shows a different aircraft. Chocks, the seven dark spots, the pale rim and the yellow stripe vary in contrast. The camera is only a rough profile match.",
+    "ref": {
+     "path": "../../../References/Finish-19/HAL-LA5018.jpg",
+     "crop": [
+      1330,
+      942,
+      225,
+      238
+     ],
+     "full": [
+      2304,
+      1536
+     ],
+     "label": "HAL · SP18",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_SP18_fresh_off_the_production_line.jpg"
+    },
+    "old": "frames/V3/profileL.webp",
+    "now": "frames/V4/profileL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     940
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "profileR",
+    "title": "Wheel and post · R",
+    "note": "A second profile to check the casing, rim and skin above the well.",
+    "limit": "Opposite side consistency check. The original tyre dimensions and wheel path are retained.",
+    "ref": null,
+    "old": "frames/V3/profileR.webp",
+    "now": "frames/V4/profileR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     940
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "trackwidth",
+    "title": "Head on",
+    "note": "Follow the short return under each plate and the light between the two lower members. The number on each door remains 97.",
+    "limit": "The model still reads wide relative to tyre diameter. Pitch, heading, roll, lens and leg compression are unresolved.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      805,
+      1290,
+      1447,
+      708
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V3/trackwidth.webp",
+    "now": "frames/V4/trackwidth.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     715
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turnstance",
+    "title": "Shallow turn",
+    "note": "Compare both wheel shapes and the angle of the legs as the nose gear overlaps the far door.",
+    "limit": "The overlaid figures in this part of the video are for Mk1A. They do not establish the type of the aircraft in shot or its dimensions.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0268.jpg",
+     "crop": [
+      796,
+      1305,
+      1520,
+      790
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:28.018",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=268s"
+    },
+    "old": "frames/V3/turnstance.webp",
+    "now": "frames/V4/turnstance.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     709
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "runstance",
+    "title": "Taxi angle",
+    "note": "Compare the starboard leg in the wider crop with the nose wheel as a second landmark.",
+    "limit": "The film is a turn. The model keeps its existing straight-ahead pose. Camera angle and stance differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1050,
+      1160,
+      1880,
+      941
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.020",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V3/runstance.webp",
+    "now": "frames/V4/runstance.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     665
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "apron",
+    "title": "Front quarter",
+    "note": "Look for the band and the short metallic stretch above the nearest wheel.",
+    "limit": "The HAL photograph shows different wheels in different light. A broad finish cue only.",
+    "ref": {
+     "path": "../../../References/Finish-19/HAL-LA5018.jpg",
+     "crop": [
+      1233,
+      925,
+      388,
+      250
+     ],
+     "full": [
+      2304,
+      1536
+     ],
+     "label": "HAL · SP18",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_SP18_fresh_off_the_production_line.jpg"
+    },
+    "old": "frames/V3/apron.webp",
+    "now": "frames/V4/apron.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     684
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pavement",
+    "title": "Low rear quarter",
+    "note": "The two hubs have distinct outer and inner surfaces. The rear of the cover still hides part of the leg.",
+    "limit": "The loop path behind each wheel is an artistic interpretation of an intermittent dark line.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0295.jpg",
+     "crop": [
+      1900,
+      1280,
+      1460,
+      747
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:55.003",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=295s"
+    },
+    "old": "frames/V3/pavement.webp",
+    "now": "frames/V4/pavement.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     675
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "discL",
+    "title": "Outer disc · L",
+    "note": "Seven shadowed pockets, a shallow centre plug and a narrower lip replace the old nested rings.",
+    "limit": "SP18 is useful for the broad count and colour. The depth, lip profile and finish are estimates.",
+    "ref": {
+     "path": "../../../References/Finish-19/HAL-LA5018.jpg",
+     "crop": [
+      1396,
+      1040,
+      129,
+      119
+     ],
+     "full": [
+      2304,
+      1536
+     ],
+     "label": "HAL · SP18",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_SP18_fresh_off_the_production_line.jpg"
+    },
+    "old": "frames/V3/discL.webp",
+    "now": "frames/V4/discL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1239
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "discR",
+    "title": "Outer disc · R",
+    "note": "The disc in the opposite light has a different starting rotation.",
+    "limit": "The rim shape and counting pattern are inferred for this side.",
+    "ref": null,
+    "old": "frames/V3/discR.webp",
+    "now": "frames/V4/discR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1239
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clampR",
+    "title": "Front knee · R",
+    "note": "Look under the bottom edge of the cover for the small circular face above the short lower link.",
+    "limit": "This is an art approximation. The gap behind the diagonal varies a great deal with angle.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1181,
+      1450,
+      685,
+      582
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.020",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V3/clampR.webp",
+    "now": "frames/V4/clampR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1029
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clampL",
+    "title": "Front knee · L",
+    "note": "Check that the joint and lower painted return remain visible on the other side.",
+    "limit": "The near-frontal source has fewer pixels on this side.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1615,
+      1390,
+      503,
+      550
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V3/clampL.webp",
+    "now": "frames/V4/clampL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1029
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "returnL",
+    "title": "Port joint",
+    "note": "Check the edge of the numbered door, thin line silhouette and small opening beneath the main link.",
+    "limit": "The opposite corner of the same taxi view is partly obscured. This check tests the reflection of the design.",
+    "ref": null,
+    "old": "frames/V3/returnL.webp",
+    "now": "frames/V4/returnL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     881
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "padL",
+    "title": "Low view · L",
+    "note": "Follow the revised section of the casing to the face and lip of the hub.",
+    "limit": "The old light through the well has a strong effect at this angle.",
+    "ref": null,
+    "old": "frames/V3/padL.webp",
+    "now": "frames/V4/padL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1220
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "padR",
+    "title": "Low view · R",
+    "note": "The diagonal layers are clearer beside the stepped, cast outer joint.",
+    "limit": "The text in the film hides part of the lower wheel. This is a nearer angle.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1181,
+      1450,
+      685,
+      582
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.020",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V3/padR.webp",
+    "now": "frames/V4/padR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1220
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innerR",
+    "title": "Inner disc · R",
+    "note": "The dark centre, compact bars and small heads pick up highlights on the far side of the wheel.",
+    "limit": "Backlit and heavily occluded. The fine surface relief and line paths are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0295.jpg",
+     "crop": [
+      2710,
+      1310,
+      704,
+      664
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:55.003",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=295s"
+    },
+    "old": "frames/V3/innerR.webp",
+    "now": "frames/V4/innerR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1029
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innerL",
+    "title": "Inner disc · L",
+    "note": "Check how the inner cover and stepped diagonal meet the rear of the post.",
+    "limit": "The visible inner face of the opposite wheel is the stronger reference.",
+    "ref": null,
+    "old": "frames/V3/innerL.webp",
+    "now": "frames/V4/innerL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1029
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "linkbackR",
+    "title": "Under the cap · R",
+    "note": "Four small heads on the fixed inner cap and a round connecting section under the main post.",
+    "limit": "The original film gives the brightness pattern more reliably than the number and depth of the individual pieces.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0295.jpg",
+     "crop": [
+      2954,
+      1542,
+      359,
+      365
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:55.003",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=295s"
+    },
+    "old": "frames/V3/linkbackR.webp",
+    "now": "frames/V4/linkbackR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     952
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "linkbackL",
+    "title": "Under the cap · L",
+    "note": "Inspect the opposite cap, dark centre and short metallic edge.",
+    "limit": "Rear close crop for seating. No equivalent filmed macro view.",
+    "ref": null,
+    "old": "frames/V3/linkbackL.webp",
+    "now": "frames/V4/linkbackL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     952
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "linkbackR-rake",
+    "title": "Oblique light",
+    "note": "Check the cast edge and the way light catches the two thin bars.",
+    "limit": "The grazing light only exists in the comparison capture.",
+    "ref": null,
+    "old": "frames/V3/linkbackR-rake.webp",
+    "now": "frames/V4/linkbackR-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     952
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "backLeg",
+    "title": "Rear diagonal",
+    "note": "Look beneath the casing for the angled return and where its edge meets the dark cable.",
+    "limit": "Small brackets and wear colours are provisional.",
+    "ref": null,
+    "old": "frames/V3/backLeg.webp",
+    "now": "frames/V4/backLeg.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1045
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowerpair",
+    "title": "Straight aft",
+    "note": "Check the two sides for comparable height and detailing.",
+    "limit": "No calibrated rear source. The front wheels are visible under the centreline.",
+    "ref": null,
+    "old": "frames/V3/lowerpair.webp",
+    "now": "frames/V4/lowerpair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     569
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "front",
+    "title": "Full wheel group",
+    "note": "Use the nose gear for scale. Each main sleeve is slimmer and ends higher above its tyre.",
+    "limit": "The nose assembly, plate outlines and wheel spacing are unchanged from V3.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      805,
+      1290,
+      1447,
+      708
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V4/before-front.webp",
+    "now": "frames/V4/front.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     576
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fullstance",
+    "title": "Aircraft context",
+    "note": "Check how little of the close relief carries to a full-aircraft framing.",
+    "limit": "The source clips the wing tips. Compare only the centre section and the stance.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      0,
+      70,
+      3592,
+      2036
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V3/fullstance.webp",
+    "now": "frames/V4/fullstance.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     783
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sidewell",
+    "title": "Looking up into the bay",
+    "note": "Check the upper post against the cut in the skin and the back of the cover.",
+    "limit": "The camera looks up from below at the parked pose. The wheel is partly out of frame.",
+    "ref": null,
+    "old": "frames/V3/sidewell.webp",
+    "now": "frames/V4/sidewell.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     838
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "swingL-267",
+    "title": "Enter · L · 267",
+    "note": "Track the post and wheel as the door moves away from the original pose.",
+    "limit": "Animation clearance check at a sampled frame. Parts behind solid surfaces cannot be judged from this view.",
+    "ref": null,
+    "old": "frames/V3/swingL-267.webp",
+    "now": "frames/V4/swingL-267.webp",
+    "frame": 267,
+    "pixels": [
+     1400,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "swingR-267",
+    "title": "Enter · R · 267",
+    "note": "Track the post and wheel as the door moves away from the original pose.",
+    "limit": "Animation clearance check at a sampled frame. Parts behind solid surfaces cannot be judged from this view.",
+    "ref": null,
+    "old": "frames/V3/swingR-267.webp",
+    "now": "frames/V4/swingR-267.webp",
+    "frame": 267,
+    "pixels": [
+     1400,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "swingL-282",
+    "title": "At the cut · L · 282",
+    "note": "Follow the wheel into the shadow of the opening and check the position of the new short cap.",
+    "limit": "Animation clearance check at a sampled frame. Parts behind solid surfaces cannot be judged from this view.",
+    "ref": null,
+    "old": "frames/V3/swingL-282.webp",
+    "now": "frames/V4/swingL-282.webp",
+    "frame": 282,
+    "pixels": [
+     1400,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "swingR-282",
+    "title": "At the cut · R · 282",
+    "note": "Follow the wheel into the shadow of the opening and check the position of the new short cap.",
+    "limit": "Animation clearance check at a sampled frame. Parts behind solid surfaces cannot be judged from this view.",
+    "ref": null,
+    "old": "frames/V3/swingR-282.webp",
+    "now": "frames/V4/swingR-282.webp",
+    "frame": 282,
+    "pixels": [
+     1400,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "swingL-307",
+    "title": "Close · L · 307",
+    "note": "Check the passing edges and any visible shaft or rim behind the door.",
+    "limit": "Animation clearance check at a sampled frame. Parts behind solid surfaces cannot be judged from this view.",
+    "ref": null,
+    "old": "frames/V3/swingL-307.webp",
+    "now": "frames/V4/swingL-307.webp",
+    "frame": 307,
+    "pixels": [
+     1400,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "swingR-307",
+    "title": "Close · R · 307",
+    "note": "Check the passing edges and any visible shaft or rim behind the door.",
+    "limit": "Animation clearance check at a sampled frame. Parts behind solid surfaces cannot be judged from this view.",
+    "ref": null,
+    "old": "frames/V3/swingR-307.webp",
+    "now": "frames/V4/swingR-307.webp",
+    "frame": 307,
+    "pixels": [
+     1400,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "swingL-337",
+    "title": "Stowed · L · 337",
+    "note": "Inspect the closed surface for a stray detail. The outside of the door should look unchanged.",
+    "limit": "Animation clearance check at a sampled frame. Parts behind solid surfaces cannot be judged from this view.",
+    "ref": null,
+    "old": "frames/V3/swingL-337.webp",
+    "now": "frames/V4/swingL-337.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "swingR-337",
+    "title": "Stowed · R · 337",
+    "note": "Inspect the closed surface for a stray detail. The outside of the door should look unchanged.",
+    "limit": "Animation clearance check at a sampled frame. Parts behind solid surfaces cannot be judged from this view.",
+    "ref": null,
+    "old": "frames/V3/swingR-337.webp",
+    "now": "frames/V4/swingR-337.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sectionL310hw",
+    "title": "Door detail · L · 310.5",
+    "note": "Inside the second door. Blue marks the earlier bar, turquoise the revised cheek, white the arc. The moving door is amber.",
+    "limit": "An isolated view of the parts in question. Other components are hidden to show the relationship.",
+    "ref": null,
+    "old": "frames/V3/sectionL310hw.webp",
+    "now": "frames/V4/sectionL310hw.webp",
+    "frame": 310.5,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   },
+   {
+    "id": "sectionR310hw",
+    "title": "Door detail · R · 310.5",
+    "note": "Inside the second door. Blue marks the earlier bar, turquoise the revised cheek, white the arc. The moving door is amber.",
+    "limit": "An isolated view of the parts in question. Other components are hidden to show the relationship.",
+    "ref": null,
+    "old": "frames/V3/sectionR310hw.webp",
+    "now": "frames/V4/sectionR310hw.webp",
+    "frame": 310.5,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   },
+   {
+    "id": "sectionL310h",
+    "title": "Through the rim · L · 310.5",
+    "note": "Look at the gap between the turquoise corner and the orange lip. The gold inset sits underneath. The blue part came from V1.",
+    "limit": "An orthographic slice through the former contact area. Clip planes expose some back faces and cut through the links. This diagnostic uses temporary colours.",
+    "ref": null,
+    "old": "frames/V3/sectionL310h.webp",
+    "now": "frames/V4/sectionL310h.webp",
+    "frame": 310.5,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   },
+   {
+    "id": "sectionR310h",
+    "title": "Through the rim · R · 310.5",
+    "note": "Look at the gap between the turquoise corner and the orange lip. The gold inset sits underneath. The blue part came from V1.",
+    "limit": "An orthographic slice through the former contact area. Clip planes expose some back faces and cut through the links. This diagnostic uses temporary colours.",
+    "ref": null,
+    "old": "frames/V3/sectionR310h.webp",
+    "now": "frames/V4/sectionR310h.webp",
+    "frame": 310.5,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   },
+   {
+    "id": "sectionL495h",
+    "title": "Through the rim · L · 495.5",
+    "note": "Look at the gap between the turquoise corner and the orange lip. The gold inset sits underneath. The blue part came from V1.",
+    "limit": "An orthographic slice through the former contact area. Clip planes expose some back faces and cut through the links. This diagnostic uses temporary colours.",
+    "ref": null,
+    "old": "frames/V3/sectionL495h.webp",
+    "now": "frames/V4/sectionL495h.webp",
+    "frame": 495.5,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   },
+   {
+    "id": "sectionR495h",
+    "title": "Through the rim · R · 495.5",
+    "note": "Look at the gap between the turquoise corner and the orange lip. The gold inset sits underneath. The blue part came from V1.",
+    "limit": "An orthographic slice through the former contact area. Clip planes expose some back faces and cut through the links. This diagnostic uses temporary colours.",
+    "ref": null,
+    "old": "frames/V3/sectionR495h.webp",
+    "now": "frames/V4/sectionR495h.webp",
+    "frame": 495.5,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   },
+   {
+    "id": "sectionL495hw",
+    "title": "Door detail · L · 495.5",
+    "note": "Inside the second door. Blue marks the earlier bar, turquoise the revised cheek, white the arc. The moving door is amber.",
+    "limit": "An isolated view of the parts in question. Other components are hidden to show the relationship.",
+    "ref": null,
+    "old": "frames/V3/sectionL495hw.webp",
+    "now": "frames/V4/sectionL495hw.webp",
+    "frame": 495.5,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   },
+   {
+    "id": "sectionR495hw",
+    "title": "Door detail · R · 495.5",
+    "note": "Inside the second door. Blue marks the earlier bar, turquoise the revised cheek, white the arc. The moving door is amber.",
+    "limit": "An isolated view of the parts in question. Other components are hidden to show the relationship.",
+    "ref": null,
+    "old": "frames/V3/sectionR495hw.webp",
+    "now": "frames/V4/sectionR495hw.webp",
+    "frame": 495.5,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   },
+   {
+    "id": "sectionL294w",
+    "title": "Door detail · L · 294",
+    "note": "Inside the second door. Blue marks the earlier bar, turquoise the revised cheek, white the arc. The moving door is amber.",
+    "limit": "An isolated view of the parts in question. Other components are hidden to show the relationship.",
+    "ref": null,
+    "old": "frames/V3/sectionL294w.webp",
+    "now": "frames/V4/sectionL294w.webp",
+    "frame": 294,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   },
+   {
+    "id": "sectionR294w",
+    "title": "Door detail · R · 294",
+    "note": "Inside the second door. Blue marks the earlier bar, turquoise the revised cheek, white the arc. The moving door is amber.",
+    "limit": "An isolated view of the parts in question. Other components are hidden to show the relationship.",
+    "ref": null,
+    "old": "frames/V3/sectionR294w.webp",
+    "now": "frames/V4/sectionR294w.webp",
+    "frame": 294,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   },
+   {
+    "id": "sectionL512w",
+    "title": "Door detail · L · 512",
+    "note": "Inside the second door. Blue marks the earlier bar, turquoise the revised cheek, white the arc. The moving door is amber.",
+    "limit": "An isolated view of the parts in question. Other components are hidden to show the relationship.",
+    "ref": null,
+    "old": "frames/V3/sectionL512w.webp",
+    "now": "frames/V4/sectionL512w.webp",
+    "frame": 512,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   },
+   {
+    "id": "sectionR512w",
+    "title": "Door detail · R · 512",
+    "note": "Inside the second door. Blue marks the earlier bar, turquoise the revised cheek, white the arc. The moving door is amber.",
+    "limit": "An isolated view of the parts in question. Other components are hidden to show the relationship.",
+    "ref": null,
+    "old": "frames/V3/sectionR512w.webp",
+    "now": "frames/V4/sectionR512w.webp",
+    "frame": 512,
+    "pixels": [
+     840,
+     532
+    ],
+    "paired": false,
+    "light": "Section"
+   }
+  ]
+ },
+ {
   "id": "V3",
   "from": "V2",
   "title": "Nose gear, light housings and wheel faces",

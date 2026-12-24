@@ -314,6 +314,12 @@ def gear(pose, reference):
         joint = "SM_TJ_V1_Joint" + suffix
         joint_seats(pose, joint, side, reference)
         pose.pair(joint, "SM_TJ_MainDoor" + suffix)
+        if "SM_TJ_V4_MainFace" + suffix in pose.visible:
+            for part in ("Tie", "Line"):
+                name = "SM_TJ_V4_Main" + part + suffix
+                # The fork cheek and the routed line both return onto the existing joint.
+                assert pose.scene.objects[name].parent == pose.scene.objects[joint].parent
+                pose.pair(joint, name, "seat")
 
         # Include moving subgroups nested under the same support.
         for control, targets in (("FrontSupport", lamps), ("MainSupport" + suffix, {joint})):
@@ -355,6 +361,10 @@ def gear(pose, reference):
             pose.pair(name,"SM_TJ_Front_"+side+"Tyre")
             pose.pair(name,"SM_TJ_Front_"+side+"Hub")
 
+    if "SM_TJ_V4_MainFace_L" in pose.visible:
+        for side in "LR":
+            mains(pose,side)
+
 
 def seated_islands(pose, ornaments, anchors):
     """Each rigid shell should touch a host directly or via another attached shell."""
@@ -389,6 +399,31 @@ def seated_islands(pose, ornaments, anchors):
     for k,i in sorted(graphs.keys() - reached):
         pose.review.append(dict(frame=pose.frame,a=k,island=i,reason="no chain of contacts to support"))
     pose.rows.append(dict(kind="rigid islands",objects=ornaments,count=len(graphs),attached=len(reached)))
+
+
+def mains(pose,side):
+    # Fixed returns should not catch on the rolling disc or the hinged cover.
+    s = pose.scene.objects
+    support = s["CTRL_TJ_MainSupport_"+side]
+    wheel = s["CTRL_TJ_MainWheel_"+side]
+    door = s["CTRL_TJ_MainDoor_"+side]
+    def objects(parent,children=False):
+        return {o.name for o in (parent.children_recursive if children else parent.children)
+                if o.name in pose.visible}
+    def names(parts):
+        return {"SM_TJ_"+key+"_"+side for key in parts.split()}
+    arm = names("V4_MainTie V4_MainLine V4_MainReturn V4_MainArm V4_MainCast")
+    changed = names("Leg Cuff BrightCore MainBand0 MainBand1 MainBand2 MainCuffCatch0 MainCuffCatch1 MainCuffCatch2 Strut")
+    rim = names("V4_MainFace")
+    fixed, rolling, covers = objects(support), objects(wheel), objects(door,True)
+    assert arm | changed <= fixed and rim <= rolling and len(covers) >= 5
+    for name in sorted(arm | changed):
+        pose.neighbours(name,rolling | covers,set())
+    for name in rim:
+        pose.neighbours(name,fixed | covers | {f"SM_TJ_Main_{side}Tyre"},arm|changed)
+    if pose.frame == 1:
+        seated_islands(pose, sorted(arm|changed), sorted(fixed-arm-changed))
+        seated_islands(pose, sorted(rim), sorted(rolling-rim))
 
 
 def nose(pose):

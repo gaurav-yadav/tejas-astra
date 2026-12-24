@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**24 December 2026 · V4 · Main wheels.** V4 reshapes the main gear sleeves and lower links, adds distinct inner and outer wheel faces, and corrects a brief overlap with the secondary covers. [Review](evidence/mk1-exterior/review.html#V4/stanceRear/photo) · [Checks and limits](evidence/mk1-exterior/log/V4.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **24 December 2026 · V3 · Nose gear and lamps.** Reworked the nose gear around a central bright stroke, narrowed and separated the light housings, and added shaped supports, stepped wheel faces and local wear. [Review](evidence/mk1-exterior/review.html#V3/closeL/photo) · [Checks and limits](evidence/mk1-exterior/log/V3.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **24 December 2026 · V2 · Lower skin.** Reshaped the main covers and forward underside, fitted two blade details and added packed surface wear around the slots and access panels. [Review](evidence/mk1-exterior/review.html#V2/well/photo) · [Checks and limits](evidence/mk1-exterior/log/V2.md) · [Build history](evidence/mk1-exterior/README.md).

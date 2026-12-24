@@ -22,16 +22,21 @@ def encode(path,source):
 
 def ref(spec):
     if not spec:return None
-    key,ts,x,y,w,h=spec
+    key,ts,x,y,w,h,*links=spec
     name=('detail' if key.startswith('f') else 'frames')+'/'+key+'.jpg'
     if '/' in key:name=key
     src=(R/name).resolve()
     assert src.is_relative_to(ROOT/'References')
     with Image.open(src) as im:W0,H0=im.size
     assert 0<=x<x+w<=W0 and 0<=y<y+h<=H0,(x,y,w,h,W0,H0)
-    m,t=ts.split(':')
+    if links:
+        url,=links
+        assert url.startswith("https://") and '/' in key
+    else:
+        m,t=ts.split(':')
+        url='https://www.youtube.com/watch?v=fZs1dI_lHNo&t='+str(60*int(m)+int(float(t)))+'s'
     return dict(path='../../../'+str(src.relative_to(ROOT)),crop=[x,y,w,h],full=[W0,H0],label=ts,
-                url='https://www.youtube.com/watch?v=fZs1dI_lHNo&t='+str(60*int(m)+int(float(t)))+'s')
+                url=url)
 
 def capture(series,key,sha256):
     src=F/series
@@ -76,7 +81,7 @@ def build(config):
                          files=dict(zip(paths,[encode(o,p),encode(n,q)])))
         group['shots'].append(dict(id=name,title=title,note=note,limit=limit,ref=ref(spec),old=paths[0],now=paths[1],
                 frame=a['frame'],pixels=a['pixels'],paired=a['paired'],
-                light='Grazing light'if '-rake' in name else 'Soft light'if '-shade' in name else 'Daylight'))
+                light='Section' if name.startswith('section') else 'Grazing light'if '-rake' in name else 'Soft light'if '-shade' in name else 'Daylight'))
     editions=[group]+[b for b in editions if b['id']!=ver]
     log['shots']=views
     log['modules']=read(W/'models'/(c['model']+'.json'))['hashes']

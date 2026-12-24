@@ -2,16 +2,17 @@
 
 [Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
-**Current file · V3** · Nose gear, light housings and wheel faces
+**Current file · V4** · Main legs, wheel faces and lower joints
 
 ```text
-cfb1a8ade956e6f8f7185d80d98e2998c2db93dcd69f3d5a009f6740f5eefcd7
+4008ab1d7e494eef83d565907974880a037110df452dc6ff4221b25cdbff4447
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V4](log/V4.md) | Main legs, wheel faces and lower joints | [48 matched pairs](review.html#V4/stanceRear/photo) · [First still](frames/V4/stanceRear.webp) | [File and checks](log/V4.json) |
 | [V3](log/V3.md) | Nose gear, light housings and wheel faces | [55 matched pairs](review.html#V3/closeL/photo) · [First still](frames/V3/closeL.webp) | [File and checks](log/V3.json) |
 | [V2](log/V2.md) | Covers, belly and forward underside | [23 matched pairs](review.html#V2/well/photo) · [First still](frames/V2/well.webp) | [File and checks](log/V2.json) |
 
