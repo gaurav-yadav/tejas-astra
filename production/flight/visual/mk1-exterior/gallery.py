@@ -61,6 +61,15 @@ def build(config):
         version=lambda lab:D/'frames'/lab/(name+'.webp')
         o,n=version(c['from']),version(ver)
         assert not n.exists(),n
+        if o.exists():
+            # A later capture may reuse a view name with different settings,
+            # PNG metadata or samples. Use this exact take for the new pair.
+            prior=read(D/'log'/(c['from']+'.json'))
+            raw=prior.get('shots',{}).get(name,{})
+            if (prior['saved']!=old or raw.get('raw',[None,None])[1]!=a['image']
+                    or raw.get('files',{}).get(str(o.relative_to(D)))!=sha(o)):
+                o=D/'frames'/ver/('before-'+name+'.webp')
+                assert not o.exists(),o
         paths=[str(x.relative_to(D)) for x in (o,n)]
         views[name]=dict(camera=setup,raw=[a['image'],b['image']],
                          capture_scripts=[a['script'],b['script']],

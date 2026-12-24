@@ -23,6 +23,20 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'travelL': ((3.021,.02,.982),(.226,1,-.677),3.29,232,1.421,241,0),
+ 'travelR': ((3.021,-.02,.982),(.226,-1,-.677),3.29,232,1.421,241,0),
+ 'clearL': ((3.033,.0,.992),(-.071,1,-.131),2.987,225,1.29,241,0),
+ 'clearR': ((3.033,.0,.992),(-.071,-1,-.131),2.987,225,1.29,241,0),
+ 'yokeL':((2.507,.044,1.088),(-.04,1,-.073),1.154,326,1.512,1,-1.4),
+ 'yokeR':((2.507,-.044,1.088),(-.04,-1,-.073),1.154,326,1.512,1,1.4),
+ 'lift':((2.549,.046,.676),(.174,1,.078),1.65,345,1.32,241,3.5),
+ 'shine':((2.648,.061,.952),(.86,.451,-.103),.939,285,1.4,1,-2),
+ 'noseAft':((2.591,0,.89),(-.78,.56,-.12),1.942,248,1.513,1,-1.4),
+ 'tightL':((2.62,.071,.709),(-.125,.972,-.113),.674,135,1.508,1,-1.4),
+ 'tightR':((2.62,-.071,.709),(-.125,-.972,-.113),.674,135,1.508,1,1.4),
+ 'foretyre':((2.688,.127,.449),(.122,1,.006),.782,175,1.355,1,-2.1),
+ 'tuck':((2.985,.069,1.296),(.03,1,-.658),2.48,252,1.626,282,1.9),
+ 'tuckR':((2.985,-.069,1.296),(.03,-1,-.658),2.48,252,1.626,282,-1.9),
  'studL':((1.878,0,1.396),(.102,.9,-.486),1.319,167,1.794,337,0),
  'studR':((1.878,0,1.396),(.102,-.9,-.486),1.319,167,1.794,337,0),
  'chinRim':((4.475,0,1.467),(.167,.967,-.552),.896,128,1.86,337,0),
@@ -54,6 +68,9 @@ shots={
  'belly': ((.24,0,1.588),(0,0,-1),15.09,433,1.50,337,1.6),
  'under': ((-.05,0,1.84),(.19,-.529,-1),15.13,125,1.81,337,0),
  'lamps': ((2.638,-.055,.937),(.721,-.692,-.352),2.66,395,1.46,565,-7.3),
+ 'stems': ((2.713,0,.680),(1,.01,.011),.66,256,.656,1,0),
+ 'stemsQ': ((2.713,0,.708),(1,.54,.011),.895,256,1.17,1,0),
+ 'stemBack': ((2.692,.0,.706),(-1,-.255,-.04),.796,184,1.11,1,0),
  'lamphead': ((2.724,0,.974),(1,-.115,.011),.92,170,1.5,1,0),
  'lampface': ((2.724,0,1.0),(1,.41,-.006),.78,139,1.52,565,0),
  'leg': ((2.524,-.025,.966),(.058,1,-.024),2.007,302,1.305,1,0),
@@ -198,6 +215,47 @@ links.new(nodes.new('ShaderNodeTexCoord').outputs['Object'],noise.inputs['Vector
 links.new(noise.outputs['Fac'],ramp.inputs[0])
 links.new(ramp.outputs[0],bs.inputs['Base Color'])
 groundmesh.materials.append(mat)
+def cutaway():
+    # Diagnostic only. Render the actual position of the support within
+    # a translucent version of the existing animated well and door skins.
+    assert all(k.startswith('clear') for k in jobs)
+    s.cycles.transparent_max_bounces=32
+    def shell(name,colour):
+        material=bpy.data.materials.new(name)
+        material.use_nodes=True
+        n=material.node_tree.nodes
+        link=material.node_tree.links.new
+        transparent=n.new('ShaderNodeBsdfTransparent')
+        shape=n.new('ShaderNodeBsdfDiffuse')
+        shape.inputs[0].default_value=(*colour,1)
+        amount=n.new('ShaderNodeMath')
+        amount.operation='MULTIPLY_ADD'
+        amount.inputs[1].default_value=.545
+        amount.inputs[2].default_value=.058
+        layer=n.new('ShaderNodeLayerWeight')
+        link(layer.outputs['Facing'],amount.inputs[0])
+        mix=n.new('ShaderNodeMixShader')
+        link(amount.outputs[0],mix.inputs[0])
+        link(transparent.outputs[0],mix.inputs[1])
+        link(shape.outputs[0],mix.inputs[2])
+        link(mix.outputs[0],n['Material Output'].inputs[0])
+        return material
+    well=shell('Clear • well',(.057,.224,.361))
+    doors=shell('Clear • covers',(.67,.276,.046))
+    visible={o.name for o in s.objects['CTRL_TJ_FrontSupport'].children_recursive}
+    for ob in s.objects:
+        if ob.type not in ('MESH','CURVE','FONT','SURFACE') or ob.name in visible:continue
+        if ob.name in ('SM_TJ_FrontWell','SM_TJ_FrontSill','SM_TJ_FrontShoulder_L','SM_TJ_FrontShoulder_R'):
+            mat=well
+        elif ob.name.startswith(('SM_TJ_FrontDoor_','SM_TJ_FrontLeaf_','SM_TJ_FrontReturn_','SM_TJ_FrontStep_')):
+            mat=doors
+        else:
+            ob.hide_render=True
+            continue
+        for slot in ob.material_slots:
+            slot.link='OBJECT'
+            slot.material=mat
+if any(k.startswith('clear') for k in jobs):cutaway()
 for job in jobs:
     start=time.time()
     assert re.fullmatch('[a-zA-Z0-9]+(?:@[0-9]+)?[+~^!]*',job),job
@@ -227,6 +285,7 @@ for job in jobs:
               eye=eye,sun=[list(a) for a in sun.matrix_basis],world=w['Background'].inputs[1].default_value,
               key=sun.data.energy,fill=bounce.data.energy,apron=not ground.hide_render,
               script=sha(Path(__file__)),blender=bpy.app.version_string)
+    if k.startswith("clear"):data["diagnostic"]="Well and covers translucent. Other aircraft surfaces omitted."
     if p.exists() and p.with_suffix('.json').exists():
         old=json.loads(p.with_suffix('.json').read_text())
         if all(old.get(k)==v for k,v in json.loads(json.dumps(data)).items()) and sha(p)==old['image']:continue

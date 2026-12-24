@@ -47,7 +47,7 @@ def schedule():
     for start in (25, 97):
         sill.update(range(start, start + 49))
         sill.update((start + .5, start + 47.5))
-    gear = {1, 145, 169, 193, 217, 337, 565, 577, 589, 601, 657, 673}
+    gear = {1, 145, 157, 169, 181, 193, 205, 217, 337, 565, 577, 589, 601, 657, 673}
     for start in (241, 469):
         gear.update(range(start, start + 97, 12))
     return {"brakes": brakes, "sill": sill, "gear": gear, "rear": {1}}
@@ -301,6 +301,10 @@ def gear(pose, reference):
         lamps = {frame, mask, face, glass, cover, tabs}
         seats = [(tabs, "SM_TJ_FrontLeg"), (tabs, frame), (frame, mask),
                  (mask, face), (glass, face), (cover, face)]
+        case = "SM_TJ_V3_NoseCase" + suffix
+        if case in pose.visible:
+            assert pose.scene.objects[case].parent == pose.scene.objects[frame].parent
+            result = pose.pair(case, frame, "overlay")
         for a, b in seats:
             result = pose.pair(a, b, "seat")
             if result["behind_0015"]:
@@ -330,6 +334,13 @@ def gear(pose, reference):
         "SM_TJ_V1_BraceTrim": {"SM_TJ_FrontBrace"},
         "SM_TJ_V1_ForkTrim": {"SM_TJ_"+p+"_"+side for p in ("UpperFork","ForkStay") for side in "LR"},
     }
+    ears = "SM_TJ_V3_NoseLeg_Ears"
+    if ears in group:
+        # Recess and bright return on the existing carrier. This is a fixed
+        # fit on the old fork trim, never a contact with the moving brace.
+        assert pose.scene.objects[ears].parent == pose.scene.objects['SM_TJ_V1_ForkTrim'].parent
+        hosts["SM_TJ_V1_ForkTrim"].add(ears)
+        nose(pose)
     for name, seats in hosts.items():
         if name not in pose.scene.objects:
             continue  # A partial artist trial may not include this feature.
@@ -343,6 +354,69 @@ def gear(pose, reference):
             # On the same carrier, keep the reshaped diagonals off the tyre.
             pose.pair(name,"SM_TJ_Front_"+side+"Tyre")
             pose.pair(name,"SM_TJ_Front_"+side+"Hub")
+
+
+def seated_islands(pose, ornaments, anchors):
+    """Each rigid shell should touch a host directly or via another attached shell."""
+    import itertools
+    graphs = {}
+    labels = {}
+    for key in ornaments:
+        shape = pose.surface(key)
+        labels[key] = {v: (key,i) for i,group in enumerate(shape.islands) for v in group}
+        graphs.update({g:set() for g in set(labels[key].values())})
+    reached = set()
+    for k in ornaments:
+        a = pose.surface(k)
+        for h in anchors:
+            b = pose.surface(h)
+            if nearby(a.box,b.box,.001):
+                reached.update(labels[k][a.faces[i][0]] for i,j in a.tree.overlap(b.tree))
+    for k,h in itertools.combinations_with_replacement(ornaments,2):
+        a = pose.surface(k)
+        b = pose.surface(h)
+        if nearby(a.box,b.box,.001):
+            for i,j in a.tree.overlap(b.tree):
+                x,y=labels[k][a.faces[i][0]],labels[h][b.faces[j][0]]
+                if x!=y:
+                    graphs[x].add(y)
+                    graphs[y].add(x)
+    stack=list(reached)
+    while stack:
+        for n in graphs[stack.pop()] - reached:
+            reached.add(n)
+            stack.append(n)
+    for k,i in sorted(graphs.keys() - reached):
+        pose.review.append(dict(frame=pose.frame,a=k,island=i,reason="no chain of contacts to support"))
+    pose.rows.append(dict(kind="rigid islands",objects=ornaments,count=len(graphs),attached=len(reached)))
+
+
+def nose(pose):
+    # Screen the revised central prongs against the rolling wheels, the trim
+    # against the moving diagonal, and the post against the steered collar.
+    names=lambda keys: ["SM_TJ_"+k for k in keys.split()]
+    upper=names("V3_NoseLeg_Cheeks V3_Yoke_Lines V3_Yoke_Crown V3_Yoke_Seats V3_NoseCollar")
+    lower=names("V3_NoseLeg_Ears V3_NoseStroke Fork_L Fork_R ForkEdge_L ForkEdge_R")
+    for item in upper:
+        pose.pair(item,"SM_TJ_FrontBrace")
+    for item in lower + names("UpperFork_L UpperFork_R"):
+        pose.pair(item,"SM_TJ_V3_NoseCollar")
+    pose.pair("SM_TJ_V3_NoseStroke","SM_TJ_NoseBand0")
+    pose.pair("SM_TJ_V3_NoseStroke","SM_TJ_FrontLeg","seat")
+    for side in "LR":
+        roller=names(f"Front_{side}Tyre Front_{side}Hub Front_{side}Centre FrontCentreCap_{side}")
+        for item in lower:
+            for wheel in roller:
+                if nearby(pose.surface(item).box,pose.surface(wheel).box):
+                    pose.pair(item,wheel)
+        rim=f"SM_TJ_V3_NoseLeg_Lip_{side}"
+        pose.pair(rim,roller[0])
+        pose.pair(f"SM_TJ_Fork_{side}","SM_TJ_FrontAxle","seat")
+        if pose.frame==1:
+            seated_islands(pose,[rim],names(f"FrontRim_{side} Front_{side}Centre FrontBoss_{side}"))
+    if pose.frame==1:
+        seated_islands(pose,upper,names("FrontPost FrontLeg NoseBand0 NoseBand1 NoseBand2"))
+        seated_islands(pose,lower,names("ForkStay_L ForkStay_R UpperFork_L UpperFork_R FrontAxle"))
 
 
 def rear(pose):

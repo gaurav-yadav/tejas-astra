@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**24 December 2026 · V3 · Nose gear and lamps.** Reworked the nose gear around a central bright stroke, narrowed and separated the light housings, and added shaped supports, stepped wheel faces and local wear. [Review](evidence/mk1-exterior/review.html#V3/closeL/photo) · [Checks and limits](evidence/mk1-exterior/log/V3.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **24 December 2026 · V2 · Lower skin.** Reshaped the main covers and forward underside, fitted two blade details and added packed surface wear around the slots and access panels. [Review](evidence/mk1-exterior/review.html#V2/well/photo) · [Checks and limits](evidence/mk1-exterior/log/V2.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **21 December 2026 · [First Light, extended](evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4).** Three CPU-rendered shots add 20 seconds of air-to-air footage to the original film. The [two cuts](evidence/tejas-film/README.md) share the same 15-second cockpit opening. The second aircraft is local to the film. [Picture and sound review](QA_REPORT.md#first-light-extended).
