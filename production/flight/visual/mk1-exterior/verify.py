@@ -78,6 +78,14 @@ FRONT_POSE={
     "SM_TJ_V1_ChinDots_R": "92fe8fe9ac0a69035a30cbe078418b6ce68eea34acdd6f2f1a043864fb39b572"
 }
 
+# V19 moves only the six display objects in the optional collection.
+# Each side shares one transform across the shell, graphic and wall.
+TANK_POSE={'SM_TJ_'+stem+'_'+side:digest for stem in ('TankShell','TankGraphic','TankBlend')
+           for side,digest in (
+               ('L','c84508104fe4d006ed961d305ee76980ac06920d9997fe8015af27ff04020766'),
+               ('R','1a387da0dff216d70c00f057db8b0fbc1da355b60f2663abfa979a7f19c8212a'))}
+
+
 def wing_checks(name,original,parent,candidate,rec):
     changes=delta(original['transforms'],candidate['transforms'])
     def registered(side):
@@ -88,11 +96,18 @@ def wing_checks(name,original,parent,candidate,rec):
         assert not changes,changes
         return None
     refit='TJ • V14 • Nose lining' in candidate['packed']
-    expected=WING_POSE | (FRONT_POSE if refit else {})
+    closer='pair_profile' in rec['modules'] or all(parent['transforms'].get(k)==v for k,v in TANK_POSE.items())
+    expected=WING_POSE | (FRONT_POSE if refit else {}) | (TANK_POSE if closer else {})
     assert changes==sorted(expected)
     assert all(candidate['transforms'][k]==v for k,v in expected.items())
     if 'planform' in rec['modules']:
         assert set(delta(parent['transforms'],candidate['transforms']))==set(WING_POSE)
+    elif 'pair_profile' in rec['modules']:
+        assert rec['modules']==['pair_profile'] and not rec['added']
+        assert set(delta(parent['transforms'],candidate['transforms']))==set(TANK_POSE)
+        assert set(delta(parent['geometry'],candidate['geometry']))=={'SM_TJ_TankBlend_'+s for s in 'LR'}
+        for key in ('materials','face_slots','uv','material_digests','images','packed'):
+            assert candidate[key]==parent[key],key
     elif 'return_frame' in rec['modules']:
         assert refit and set(delta(parent['transforms'],candidate['transforms']))==set(FRONT_POSE)
     else:
@@ -133,6 +148,7 @@ def wing_checks(name,original,parent,candidate,rec):
     assert all(g['low']>0. for g in w['grille_span_gaps'].values())
     return dict(frames=w['poses'],groups=w['groups'],tests=w['counts'],crossings=0,
                 compared=before['sha256'],scope=w['scope'],script=w['source'],transforms=sorted(WING_POSE),
+                tank_transforms=sorted(TANK_POSE) if closer else [],
                 grille_span_gaps=w['grille_span_gaps'],cover_seats=seats,tank_seats=tank_seats)
 def check_images(name,original,parent,b,rec):
     # Preserve every prior map, including its bytes, type and path.

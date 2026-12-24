@@ -127,3 +127,9 @@ After the usual saved-file tests, confirm a single changed material and no chang
 Start from [V17](../../../evidence/mk1-exterior/log/V17.md). Generate the packed plate with `.venv/bin/python -B "$A/cover_marks.py"`. Branch the saved V17 file with `build.py` using `cover_shape cover_satin` in that order. The eight pieces reuse the underlying fixed and moving parents. Four forward parts reuse the V8 map coordinates for staggered patches. Keep the plate out of the fuselage scheme.
 
 After the standard checks, compare `roll18a`, `roll18b`, `roll18L/R`, `cloud18`, `cloudJoin`, `dubWingL/R` and `glintL/R`. Compare both `inn` close-ups at frames 373 and 421, then the tanked views such as `'pairGapL@373+~'` and `'spanGapR@421+'` on both sides at both poses. Check that the outer joint is visible as well. See the [source readings and limits](../../../evidence/mk1-exterior/log/V18.md).
+
+## V19 · Tank spacing and rear return
+
+Use `build.py` with the [V18](../../../evidence/mk1-exterior/log/V18.md) file and digest, module `pair_profile`. This reuses the V9 shared wall and shell. The six optional objects move together. Use the new paired centres in the saved-file checks. The original shell and end graphic must still match the earlier mesh.
+
+Run the usual audits, interface and wing checks and both full sweeps. Inspect `'run182+'`, `'run184+'`, `'flat19+'`, `'return841+'`, `'broadside+'`, `'dusk25+'`, `'sgpFront+'` and both sides of `aftGap`, `lipGap`, `nearTyre` and `pastTank` with the pair enabled. Compare the [projected readings and caveats](../../../evidence/mk1-exterior/log/V19.md). Verify the clean configuration separately.

@@ -1,5 +1,1146 @@
 const BOOK=[
  {
+  "id": "V19",
+  "from": "V18",
+  "title": "Closer tank pair with a lower rear return",
+  "short": "Tank spacing",
+  "sha": "6157727d583565da8c9c26120f5522ece2301e08f667ab1e56422d04be42ed13",
+  "shots": [
+   {
+    "id": "run182-pair",
+    "title": "03:02 · Rear view",
+    "note": "Use both wingtips and the nozzle as anchors. Compare the distance across the pair and how far each rounded end sits outside its wheel.",
+    "limit": "The photo is oblique through hot air. The model’s main wheels still appear too far apart. The outside display fit differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      30,
+      528,
+      2220,
+      1266
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V18/run182-pair.webp",
+    "now": "frames/V19/run182-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     798
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "run184-pair",
+    "title": "03:04 · Farther down the runway",
+    "note": "Check the pair again as the camera angle changes. Each tank now sits closer to the fuselage.",
+    "limit": "Same landing, two seconds later. A separate camera fit does not make this an independent source.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0184.jpg",
+     "crop": [
+      790,
+      695,
+      1850,
+      1058
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:04.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=184s"
+    },
+    "old": "frames/V18/run184-pair.webp",
+    "now": "frames/V19/run184-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     801
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear54-pair",
+    "title": "54 · Original rear comparison",
+    "note": "With the earlier view held fixed, compare each tank to the rim of the exhaust.",
+    "limit": "The older crop omits the wheel bottoms. See the full rear views to evaluate the gear.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      28,
+      695,
+      2290,
+      955
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.015",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V18/rear54-pair.webp",
+    "now": "frames/V19/rear54-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     584
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flat19-pair",
+    "title": "14:16 · Both shells",
+    "note": "Compare the forward caps relative to the intakes. The inner covers behind the tanks now line up closer to their axes.",
+    "limit": "The frame clips part of the wing. Both wings carry additional fittings in the footage.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.356",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/flat19-pair.webp",
+    "now": "frames/V19/flat19-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip25-pair",
+    "title": "Before the roll",
+    "note": "The left and right tanks project to different lengths as the aircraft turns. Compare their tapers and the dark caps.",
+    "limit": "Part of the nozzle lies outside this frame. One side is in deep shadow.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20525.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.064",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/tip25-pair.webp",
+    "now": "frames/V19/tip25-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip35-pair",
+    "title": "After the roll",
+    "note": "The opposite wing comes nearer. Look for the grey strip visible beyond each tank end.",
+    "limit": "Only a fraction of a second separates the views. Residual tilt creates a small apparent offset.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/tip35-pair.webp",
+    "now": "frames/V19/tip35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "last19-pair",
+    "title": "Through the turn",
+    "note": "Use the red wing root rule, nozzle and nose to judge the camera fit before reading the tank tips.",
+    "limit": "The camera fit is provisional. The far side, captions and cropped tip limit the comparison.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/last19-pair.webp",
+    "now": "frames/V19/last19-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     788
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "end182-pair",
+    "title": "Rear · Wheel and tank gap",
+    "note": "Compare the space around the two main tyres. The inboard shift is easiest to see here.",
+    "limit": "Heat shimmer and yaw distort the ends. A narrow overlap in projection need not be a contact.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      622,
+      1231,
+      1278,
+      482
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V18/end182-pair.webp",
+    "now": "frames/V19/end182-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     528
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dusk25-pair",
+    "title": "LA-5025 · Quarter view",
+    "note": "Compare the dark cap underneath the intake and the other cap behind the front wheels.",
+    "limit": "The near end still projects farther forward than in the photograph. Foreground people, lens and tank variant are uncertainties.",
+    "ref": {
+     "path": "../../../References/Exterior-25/USAF-8634217-LA5025.jpg",
+     "crop": [
+      441,
+      1395,
+      2476,
+      1047
+     ],
+     "full": [
+      4438,
+      2953
+     ],
+     "label": "LA-5025 · SrA Sabrina Fuller-Judd, U.S. Air Force · Jodhpur 2024",
+     "url": "https://www.dvidshub.net/image/8634217/allies-partners-showcase-aircraft-capabilities-india"
+    },
+    "old": "frames/V18/dusk25-pair.webp",
+    "now": "frames/V19/dusk25-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     592
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "panel25-pair",
+    "title": "LA-5025 · Side face",
+    "note": "Trace the long panel from its sloping rear return to the short raised step.",
+    "limit": "The profile is partly hidden by the leading edge and dark paint.",
+    "ref": {
+     "path": "../../../References/Exterior-25/USAF-8634217-LA5025.jpg",
+     "crop": [
+      744,
+      1744,
+      1244,
+      514
+     ],
+     "full": [
+      4438,
+      2953
+     ],
+     "label": "LA-5025 · SrA Sabrina Fuller-Judd, U.S. Air Force · Jodhpur 2024",
+     "url": "https://www.dvidshub.net/image/8634217/allies-partners-showcase-aircraft-capabilities-india"
+    },
+    "old": "frames/V18/panel25-pair.webp",
+    "now": "frames/V19/panel25-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     578
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "nearApron-pair",
+    "title": "LA-5022 · Taxi",
+    "note": "Check the supporting wall and the way the lighter scallop meets the darker tank.",
+    "limit": "Foreground objects hide the rear end. Use the cap and the forward shoulder as landmarks.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      319,
+      861,
+      2589,
+      1027
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V18/nearApron-pair.webp",
+    "now": "frames/V19/nearApron-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     555
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "farApron-pair",
+    "title": "LA-5022 · Overall crop",
+    "note": "Compare the near shell with the side of the aircraft. The nose and far wing are clipped.",
+    "limit": "The photo is a partial view. A small fore or aft movement can come from perspective.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V18/farApron-pair.webp",
+    "now": "frames/V19/farApron-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "return841-pair",
+    "title": "LA-5021 · Broadside",
+    "note": "Look at the break in silhouette between the two rear tips. The foreshortened overlap changes along the pass.",
+    "limit": "The forward aircraft tip lies beyond the frame. Both shells contribute to the outline.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V18/return841-pair.webp",
+    "now": "frames/V19/return841-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "broadside-pair",
+    "title": "LA-5021 · Dark cap",
+    "note": "Compare the cap under the near intake and the length of the shallow side panel.",
+    "limit": "The near edge casts a sharp shadow. Additional objects hide the joint in the reference.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1018,
+      1274,
+      1706,
+      520
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V18/broadside-pair.webp",
+    "now": "frames/V19/broadside-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     427
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "awBank-pair",
+    "title": "LA-5021 · High bank",
+    "note": "Follow the dark cap relative to the cockpit and wing root. The near tip now projects a little farther back.",
+    "limit": "The wing hides the rest of the tank. The cap still appears slightly ahead of the photo.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V18/awBank-pair.webp",
+    "now": "frames/V19/awBank-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sill19-pair",
+    "title": "High bank · Near nose",
+    "note": "Look for how much dark grey shows before the wing hides the shell.",
+    "limit": "The camera pitch and the width of the wing shoulder both affect this silhouette.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      1512,
+      1180,
+      1502,
+      705
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V18/sill19-pair.webp",
+    "now": "frames/V19/sill19-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     657
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sgpFront-pair",
+    "title": "LA-5017 · Earlier aircraft",
+    "note": "Compare the relationship of the visible front end to the fuselage.",
+    "limit": "Earlier aircraft, different optics and surrounding display aircraft. Use as supporting evidence only.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      0,
+      0,
+      4096,
+      2731
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V18/sgpFront-pair.webp",
+    "now": "frames/V19/sgpFront-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rack25-pair",
+    "title": "Angled underside",
+    "note": "Follow the intact shell between the tapered grey end and the short dark nose. The same printed marks move with the hull.",
+    "limit": "Single fly-under. The arrows, reflected sun and breaks in the paint are easier to see on some frames than others.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20525.jpg",
+     "crop": [
+      715,
+      801,
+      1567,
+      349
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.064",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/rack25-pair.webp",
+    "now": "frames/V19/rack25-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     312
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "near19-pair",
+    "title": "Starboard · Length",
+    "note": "Follow the intact shell between the tapered grey end and the short dark nose. The same printed marks move with the hull.",
+    "limit": "Single fly-under. The arrows, reflected sun and breaks in the paint are easier to see on some frames than others.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      625,
+      743,
+      1660,
+      498
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.356",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/near19-pair.webp",
+    "now": "frames/V19/near19-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     420
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "far19-pair",
+    "title": "Port · Length",
+    "note": "Follow the intact shell between the tapered grey end and the short dark nose. The same printed marks move with the hull.",
+    "limit": "Single fly-under. The arrows, reflected sun and breaks in the paint are easier to see on some frames than others.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      620,
+      1658,
+      1633,
+      434
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.356",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/far19-pair.webp",
+    "now": "frames/V19/far19-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     372
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "left19-pair",
+    "title": "Port · One frame later",
+    "note": "Follow the intact shell between the tapered grey end and the short dark nose. The same printed marks move with the hull.",
+    "limit": "Single fly-under. The arrows, reflected sun and breaks in the paint are easier to see on some frames than others.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      651,
+      1649,
+      1664,
+      435
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/left19-pair.webp",
+    "now": "frames/V19/left19-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     366
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bow35-pair",
+    "title": "Starboard · Turning away",
+    "note": "Follow the intact shell between the tapered grey end and the short dark nose. The same printed marks move with the hull.",
+    "limit": "Single fly-under. The arrows, reflected sun and breaks in the paint are easier to see on some frames than others.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      713,
+      885,
+      1457,
+      373
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/bow35-pair.webp",
+    "now": "frames/V19/bow35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     358
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "hangL-pair",
+    "title": "Port · Long side face",
+    "note": "The top of the wall runs into the wing in front of the cover. The aft return drops away below the cover.",
+    "limit": "This low angle exposes the shadow above the aft end. The shape within that shadow is inferred.",
+    "ref": null,
+    "old": "frames/V18/hangL-pair.webp",
+    "now": "frames/V19/hangL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     523
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "hangR-pair",
+    "title": "Starboard · Long side face",
+    "note": "The top of the wall runs into the wing in front of the cover. The aft return drops away below the cover.",
+    "limit": "This low angle exposes the shadow above the aft end. The shape within that shadow is inferred.",
+    "ref": null,
+    "old": "frames/V18/hangR-pair.webp",
+    "now": "frames/V19/hangR-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     523
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "seatWallL-pair",
+    "title": "Port · Joint behind the wall",
+    "note": "Trace the dark gap along the sloping upper edge. It separates the wall from the tapered wing cover.",
+    "limit": "The wing and shell are intentional points of contact. The hidden profile is provisional.",
+    "ref": null,
+    "old": "frames/V18/seatWallL-pair.webp",
+    "now": "frames/V19/seatWallL-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     702
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "seatWallR-pair",
+    "title": "Starboard · Joint behind the wall",
+    "note": "Trace the dark gap along the sloping upper edge. It separates the wall from the tapered wing cover.",
+    "limit": "The wing and shell are intentional points of contact. The hidden profile is provisional.",
+    "ref": null,
+    "old": "frames/V18/seatWallR-pair.webp",
+    "now": "frames/V19/seatWallR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     702
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aftGapL-pair",
+    "title": "Port · Rear of the side panel",
+    "note": "Look along the side to where the wall contacts the wing. The upward taper leaves a dark strip beneath the rounded cover.",
+    "limit": "The two upper surfaces are deliberately separated here. Direct sun reveals the shadow. The precise profile is inferred.",
+    "ref": null,
+    "old": "frames/V18/aftGapL-pair.webp",
+    "now": "frames/V19/aftGapL-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     563
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lipGapL-pair",
+    "title": "Port · Under the wing cover",
+    "note": "Look along the side to where the wall contacts the wing. The upward taper leaves a dark strip beneath the rounded cover.",
+    "limit": "The two upper surfaces are deliberately separated here. Direct sun reveals the shadow. The precise profile is inferred.",
+    "ref": null,
+    "old": "frames/V18/lipGapL-pair.webp",
+    "now": "frames/V19/lipGapL-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     586
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aftGapR-pair",
+    "title": "Starboard · Rear of the side panel",
+    "note": "Look along the side to where the wall contacts the wing. The upward taper leaves a dark strip beneath the rounded cover.",
+    "limit": "The two upper surfaces are deliberately separated here. Direct sun reveals the shadow. The precise profile is inferred.",
+    "ref": null,
+    "old": "frames/V18/aftGapR-pair.webp",
+    "now": "frames/V19/aftGapR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     563
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lipGapR-pair",
+    "title": "Starboard · Under the wing cover",
+    "note": "Look along the side to where the wall contacts the wing. The upward taper leaves a dark strip beneath the rounded cover.",
+    "limit": "The two upper surfaces are deliberately separated here. Direct sun reveals the shadow. The precise profile is inferred.",
+    "ref": null,
+    "old": "frames/V18/lipGapR-pair.webp",
+    "now": "frames/V19/lipGapR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     586
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "nearTyreL-pair",
+    "title": "Port · Along the gap",
+    "note": "The level camera looks along the length of the aircraft. Find the thin strip of background between the rubber and the tank.",
+    "limit": "The apparent width changes with less than a degree of camera tilt. This is the existing wheel pose.",
+    "ref": null,
+    "old": "frames/V18/nearTyreL-pair.webp",
+    "now": "frames/V19/nearTyreL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     817
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "nearTyreR-pair",
+    "title": "Starboard · Along the gap",
+    "note": "The level camera looks along the length of the aircraft. Find the thin strip of background between the rubber and the tank.",
+    "limit": "The apparent width changes with less than a degree of camera tilt. This is the existing wheel pose.",
+    "ref": null,
+    "old": "frames/V18/nearTyreR-pair.webp",
+    "now": "frames/V19/nearTyreR-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     817
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fall19L-pair",
+    "title": "Port · After lift-off",
+    "note": "The extended gear shows more background between the tank and wheel.",
+    "limit": "Illustrative frame of an animation. Only compare like poses.",
+    "ref": null,
+    "old": "frames/V18/fall19L-pair.webp",
+    "now": "frames/V19/fall19L-pair.webp",
+    "frame": 253,
+    "pixels": [
+     1400,
+     739
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fall19R-pair",
+    "title": "Starboard · After lift-off",
+    "note": "The extended gear shows more background between the tank and wheel.",
+    "limit": "Illustrative frame of an animation. Only compare like poses.",
+    "ref": null,
+    "old": "frames/V18/fall19R-pair.webp",
+    "now": "frames/V19/fall19R-pair.webp",
+    "frame": 253,
+    "pixels": [
+     1400,
+     739
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wheelArcL-pair",
+    "title": "Port · Wheel beneath the tank",
+    "note": "Check the narrowest visible interval between the tyre and paint.",
+    "limit": "The main wheels still use the earlier stance. A second rear inspection is needed for the gear.",
+    "ref": null,
+    "old": "frames/V18/wheelArcL-pair.webp",
+    "now": "frames/V19/wheelArcL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1010
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wheelArcR-pair",
+    "title": "Starboard · Wheel beneath the tank",
+    "note": "Check the narrowest visible interval between the tyre and paint.",
+    "limit": "The main wheels still use the earlier stance. A second rear inspection is needed for the gear.",
+    "ref": null,
+    "old": "frames/V18/wheelArcR-pair.webp",
+    "now": "frames/V19/wheelArcR-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1010
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "baseTankL-pair",
+    "title": "Port · Front of the fairing",
+    "note": "Follow the fairing under the wing and compare the depth of the shadow on the tank.",
+    "limit": "The source views show only portions of this attachment.",
+    "ref": null,
+    "old": "frames/V18/baseTankL-pair.webp",
+    "now": "frames/V19/baseTankL-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     692
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "baseTankR-pair",
+    "title": "Starboard · Front of the fairing",
+    "note": "Follow the fairing under the wing and compare the depth of the shadow on the tank.",
+    "limit": "The source views show only portions of this attachment.",
+    "ref": null,
+    "old": "frames/V18/baseTankR-pair.webp",
+    "now": "frames/V19/baseTankR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     692
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastTankL-421-pair",
+    "title": "Port · Along the trailing edge",
+    "note": "Read the tank end in relation to the leading part of the cover with the rear panel lifted.",
+    "limit": "The outer cover enters the foreground in this shallow view.",
+    "ref": null,
+    "old": "frames/V19/before-pastTankL-421-pair.webp",
+    "now": "frames/V19/pastTankL-421-pair.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     517
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastTankR-421-pair",
+    "title": "Starboard · Along the trailing edge",
+    "note": "Read the tank end in relation to the leading part of the cover with the rear panel lifted.",
+    "limit": "The outer cover enters the foreground in this shallow view.",
+    "ref": null,
+    "old": "frames/V19/before-pastTankR-421-pair.webp",
+    "now": "frames/V19/pastTankR-421-pair.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     517
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spanGapL-373-pair",
+    "title": "Port · Both moving ends",
+    "note": "Compare both cover joins and the tank tip in one shot. The tank end now sits closer to the inner join.",
+    "limit": "The inboard fairing is partly obscured by the shell.",
+    "ref": null,
+    "old": "frames/V19/before-spanGapL-373-pair.webp",
+    "now": "frames/V19/spanGapL-373-pair.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     888
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spanGapR-373-pair",
+    "title": "Starboard · Both moving ends",
+    "note": "Compare both cover joins and the tank tip in one shot. The tank end now sits closer to the inner join.",
+    "limit": "The inboard fairing is partly obscured by the shell.",
+    "ref": null,
+    "old": "frames/V19/before-spanGapR-373-pair.webp",
+    "now": "frames/V19/spanGapR-373-pair.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     888
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "floorTankL-pair",
+    "title": "Port · Underneath",
+    "note": "Compare the position of the painted cap and alignment of the round pale spot.",
+    "limit": "The camera looks straight down the shell in the model. The aircraft in the photo is turning.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      787,
+      1677,
+      1368,
+      381
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/floorTankL-pair.webp",
+    "now": "frames/V19/floorTankL-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     391
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "floorTankR-pair",
+    "title": "Starboard · Underneath",
+    "note": "Compare the position of the painted cap and alignment of the round pale spot.",
+    "limit": "The camera looks straight down the shell in the model. The aircraft in the photo is turning.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      787,
+      807,
+      1368,
+      381
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/floorTankR-pair.webp",
+    "now": "frames/V19/floorTankR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     391
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "levelpair-pair",
+    "title": "Level with the pair",
+    "note": "Both tank ends should sit slightly inboard of their previous positions.",
+    "limit": "A neutral studio camera. The landing configuration includes the two raised brakes.",
+    "ref": null,
+    "old": "frames/V18/levelpair-pair.webp",
+    "now": "frames/V19/levelpair-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     524
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly-pair",
+    "title": "Whole aircraft · Below",
+    "note": "Check the lateral and fore-and-aft shift on both sides.",
+    "limit": "The view straight underneath is for symmetry. Use the rolling views to compare with photographs.",
+    "ref": null,
+    "old": "frames/V18/belly-pair.webp",
+    "now": "frames/V19/belly-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "run04",
+    "title": "Front · Without tanks",
+    "note": "Compare the wingtips and main wheels on the unchanged clean model.",
+    "limit": "The older aircraft in the image has chocks and different equipment. This also records the open wheel-spacing question.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V18/run04.webp",
+    "now": "frames/V19/run04.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "run182",
+    "title": "Rear · Without tanks",
+    "note": "Repeat the rear view with the tanks hidden to isolate the main wheels. The underlying airframe stays the same.",
+    "limit": "The filmed aircraft carries tanks. This is a control view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      30,
+      528,
+      2220,
+      1266
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V18/run182.webp",
+    "now": "frames/V19/run182.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     798
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V18",
   "from": "V17",
   "title": "Reshaped underwing covers and staggered metal highlights",
