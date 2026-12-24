@@ -1,5 +1,930 @@
 const BOOK=[
  {
+  "id": "V5",
+  "from": "V4",
+  "title": "Air brakes, pocket relief and closed edges",
+  "short": "Air brakes",
+  "sha": "69d0319068b9c20661ccfc4c235f19cefe901bf877bc8894a88f73350678dba9",
+  "shots": [
+   {
+    "id": "silverR",
+    "title": "Silver under the plate",
+    "note": "Follow the stepped glint over the small dark and silver curves. The lighter wall has a round recess mark and close-spaced dots.",
+    "limit": "The lower edge is hidden by the wing in the photo. The exposed portion in the model is a visual reconstruction.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05350.jpg",
+     "crop": [
+      537,
+      0,
+      2310,
+      1476
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.140",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V4/silverR.webp",
+    "now": "frames/V5/silverR.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "troughR",
+    "title": "Right recess",
+    "note": "Look below the cylindrical highlight for a thin broken reflection, two darker strokes, collars and short colour changes.",
+    "limit": "Higher view to see into the bay. Depth, route and the concealed ends are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05350.jpg",
+     "crop": [
+      900,
+      663,
+      1220,
+      728
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.140",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V4/troughR.webp",
+    "now": "frames/V5/troughR.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     834
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "holeR",
+    "title": "Wall and housing",
+    "note": "Check separation between the dark round opening and the bright diagonal. Trace the different bands on the lower lines.",
+    "limit": "The photograph shows a smaller part of the recess. The dot count and local shapes are inferred.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05350.jpg",
+     "crop": [
+      900,
+      663,
+      1220,
+      728
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.140",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V4/holeR.webp",
+    "now": "frames/V5/holeR.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     1073
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "returnface",
+    "title": "Inside the raised panel",
+    "note": "Two folded bands run between the slots. Look for their short shadows and the thin curved return at the free edge.",
+    "limit": "The inside is in deep shade in the footage. Relief placement follows the model’s perforations.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0180.jpg",
+     "crop": [
+      595,
+      650,
+      1050,
+      712
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:00.013",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=180s"
+    },
+    "old": "frames/V4/returnface.webp",
+    "now": "frames/V5/returnface.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     1129
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coverL",
+    "title": "Closed near side",
+    "note": "Two short tabs carry the body paint across the leading seam. Check the eight openings in their four pairs.",
+    "limit": "Aligned mainly to the holes, lower edge and tabs. The surrounding spine and lower strip do not register exactly.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2850,
+      470,
+      983,
+      788
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V4/coverL.webp",
+    "now": "frames/V5/coverL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1123
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coverR",
+    "title": "Opposite side closed",
+    "note": "Track the front steps, changing slot occlusion and curved edge against the fixed skin.",
+    "limit": "Different airframe and viewing height. The source is much more nearly side-on than this view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      326,
+      1066,
+      707,
+      424
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V4/coverR.webp",
+    "now": "frames/V5/coverR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1123
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slotmid",
+    "title": "Plate and recess together",
+    "note": "Compare the row spacing, lower free corner and the two short extensions. The circular wall detail is a second cue.",
+    "limit": "The camera balances fixed and moving landmarks. The outer face projects more steeply than the photo.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05347.jpg",
+     "crop": [
+      427,
+      0,
+      1950,
+      1434
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.014",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V4/slotmid.webp",
+    "now": "frames/V5/slotmid.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     1030
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slotonly",
+    "title": "Fit to the openings",
+    "note": "Same plate and pose, with more weight on the openings than on the recess when fitting this camera.",
+    "limit": "See the change in the exposed housing. This cannot establish a travel angle.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05347.jpg",
+     "crop": [
+      427,
+      0,
+      1950,
+      1434
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.014",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V4/slotonly.webp",
+    "now": "frames/V5/slotonly.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     1030
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rimplate",
+    "title": "Paired outline",
+    "note": "Compare the silhouette of both raised panels against the fin and the nozzle. The centre strip tapers toward the rim.",
+    "limit": "The photographed aircraft has tanks, different pitch and some bank. The model is cleaner and the right brake appears more upright.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0180.jpg",
+     "crop": [
+      595,
+      650,
+      1050,
+      712
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:00.013",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=180s"
+    },
+    "old": "frames/V4/rimplate.webp",
+    "now": "frames/V5/rimplate.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     747
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "taxiplate-empty",
+    "title": "Runway side view",
+    "note": "Check the panel height above the cut and how much of the bed it conceals beside the open cap.",
+    "limit": "A close approximation to LA-5019 in profile. The photographed plate exposes a narrower face. Fabric omitted for this diagnostic.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0668.jpg",
+     "crop": [
+      1200,
+      740,
+      1430,
+      798
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "11:08.001",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=668s"
+    },
+    "old": "frames/V4/taxiplate-empty.webp",
+    "now": "frames/V5/taxiplate-empty.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     781
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "doorplate-empty",
+    "title": "Runway rear quarter",
+    "note": "Moving aft reveals more of the inner face and the ground-side shadow. The previous and new files retain the same pose.",
+    "limit": "The footage exposes more of the bed and inner face. Pitch, viewpoint, geometry and extension all matter. Chute fabric omitted.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0674.jpg",
+     "crop": [
+      885,
+      472,
+      1510,
+      892
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "11:14.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=674s"
+    },
+    "old": "frames/V4/doorplate-empty.webp",
+    "now": "frames/V5/doorplate-empty.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     827
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear",
+    "title": "Both brakes",
+    "note": "Read both raised outlines, the two pairs of light slots on each side of the centre bands, and the contrast with the tail.",
+    "limit": "This centred view checks symmetry. The source aircraft is pitched and seen from above.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0242.jpg",
+     "crop": [
+      1299,
+      591,
+      853,
+      534
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:01.992",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=241s"
+    },
+    "old": "frames/V4/rear.webp",
+    "now": "frames/V5/rear.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     714
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "closedmark",
+    "title": "Right profile",
+    "note": "Closed plate at the pass-by frame with the existing stencil, lower triangle and pale strip.",
+    "limit": "Strip length and nearby details need a closer view before sizing.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      326,
+      1066,
+      707,
+      424
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V4/closedmark.webp",
+    "now": "frames/V5/closedmark.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     854
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "afttake",
+    "title": "Left upper skin",
+    "note": "Follow the closed edge into the tabs and compare with the open panel.",
+    "limit": "Elevated view of the same assembly. Finish and livery work remains.",
+    "ref": null,
+    "old": "frames/V4/afttake.webp",
+    "now": "frames/V5/afttake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     854
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aftlanding",
+    "title": "Rollout scale",
+    "note": "Read the raised panel at an intermediate viewing distance.",
+    "limit": "This is an approximate rear-quarter sightline, with a different chute state.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0674.jpg",
+     "crop": [
+      885,
+      472,
+      1510,
+      892
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "11:14.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=674s"
+    },
+    "old": "frames/V4/aftlanding.webp",
+    "now": "frames/V5/aftlanding.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     778
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "silverL",
+    "title": "Left diagonal",
+    "note": "Inspect its near rim, shaft and the narrow glints underneath.",
+    "limit": "Mirrored detail from the right-side close-up. The left routing is unresolved.",
+    "ref": null,
+    "old": "frames/V4/silverL.webp",
+    "now": "frames/V5/silverL.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "troughL",
+    "title": "Left recess",
+    "note": "Check that shadows still separate the three finer strokes.",
+    "limit": "Mirror check. The photographic evidence is stronger on the other side.",
+    "ref": null,
+    "old": "frames/V4/troughL.webp",
+    "now": "frames/V5/troughL.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     834
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slotL",
+    "title": "Left outer face",
+    "note": "Check the port margin, the thin slot lips and the two front tabs.",
+    "limit": "Mirrored comparison to the other side. Light is held fixed between versions.",
+    "ref": null,
+    "old": "frames/V4/slotL.webp",
+    "now": "frames/V5/slotL.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     1030
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeR",
+    "title": "Raised · right",
+    "note": "Look for the diagonal through the gap and the lighter recess around it.",
+    "limit": "The single art pose is unchanged.",
+    "ref": null,
+    "old": "frames/V4/brakeR.webp",
+    "now": "frames/V5/brakeR.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     888
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeL",
+    "title": "Raised · left",
+    "note": "Look for the diagonal through the gap and the lighter recess around it.",
+    "limit": "The single art pose is unchanged.",
+    "ref": null,
+    "old": "frames/V4/brakeL.webp",
+    "now": "frames/V5/brakeL.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     888
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ribR",
+    "title": "Low sightline · right",
+    "note": "From here the edges overlap. Check whether the bright stroke reads continuously behind the panel.",
+    "limit": "The hidden side of the housing is estimated.",
+    "ref": null,
+    "old": "frames/V4/ribR.webp",
+    "now": "frames/V5/ribR.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     875
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ribL",
+    "title": "Low sightline · left",
+    "note": "From here the edges overlap. Check whether the bright stroke reads continuously behind the panel.",
+    "limit": "The hidden side of the housing is estimated.",
+    "ref": null,
+    "old": "frames/V4/ribL.webp",
+    "now": "frames/V5/ribL.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     875
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rimR",
+    "title": "Forward quarter · right",
+    "note": "Follow the narrow, rolled perimeter and the silhouette of the tabs.",
+    "limit": "Occlusion through the slots varies with viewing angle.",
+    "ref": null,
+    "old": "frames/V4/rimR.webp",
+    "now": "frames/V5/rimR.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     988
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rimL",
+    "title": "Forward quarter · left",
+    "note": "Follow the narrow, rolled perimeter and the silhouette of the tabs.",
+    "limit": "Occlusion through the slots varies with viewing angle.",
+    "ref": null,
+    "old": "frames/V4/rimL.webp",
+    "now": "frames/V5/rimL.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     988
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edgeonR",
+    "title": "Rear quarter · right",
+    "note": "Check the thin forward edge against the opening, especially near the tabs.",
+    "limit": "This diagnostic camera is higher than the ground footage.",
+    "ref": null,
+    "old": "frames/V4/edgeonR.webp",
+    "now": "frames/V5/edgeonR.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     993
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edgeonL",
+    "title": "Rear quarter · left",
+    "note": "Check the thin forward edge against the opening, especially near the tabs.",
+    "limit": "This diagnostic camera is higher than the ground footage.",
+    "ref": null,
+    "old": "frames/V4/edgeonL.webp",
+    "now": "frames/V5/edgeonL.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     993
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rimR-589",
+    "title": "Midway · right",
+    "note": "The panel lifts over the lining. Compare the gap near the two narrow tabs.",
+    "limit": "A single intermediate frame does not show the entire movement.",
+    "ref": null,
+    "old": "frames/V4/rimR-589.webp",
+    "now": "frames/V5/rimR-589.webp",
+    "frame": 589,
+    "pixels": [
+     1400,
+     988
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rimL-589",
+    "title": "Midway · left",
+    "note": "The panel lifts over the lining. Compare the gap near the two narrow tabs.",
+    "limit": "A single intermediate frame does not show the entire movement.",
+    "ref": null,
+    "old": "frames/V4/rimL-589.webp",
+    "now": "frames/V5/rimL-589.webp",
+    "frame": 589,
+    "pixels": [
+     1400,
+     988
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coverR-rake",
+    "title": "Grazing light · right",
+    "note": "Look for changes across the tab finish and any uneven shadows on the slot rims.",
+    "limit": "Severe test light, independent of the film.",
+    "ref": null,
+    "old": "frames/V4/coverR-rake.webp",
+    "now": "frames/V5/coverR-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1123
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "coverL-rake",
+    "title": "Grazing light · left",
+    "note": "Look for changes across the tab finish and any uneven shadows on the slot rims.",
+    "limit": "Severe test light, independent of the film.",
+    "ref": null,
+    "old": "frames/V4/coverL-rake.webp",
+    "now": "frames/V5/coverL-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1123
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "troughR-rake",
+    "title": "Recess in grazing light",
+    "note": "Look into the wall shadow and along the sleeve. Check whether the small coloured bands still separate from the darker lines.",
+    "limit": "A deliberate lighting test of the art finishes.",
+    "ref": null,
+    "old": "frames/V4/troughR-rake.webp",
+    "now": "frames/V5/troughR-rake.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     834
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "brakeR-577",
+    "title": "Opening · right 577",
+    "note": "Inspect the free edge as it leaves or returns to the fuselage.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeR-577.webp",
+    "now": "frames/V5/brakeR-577.webp",
+    "frame": 577,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeL-577",
+    "title": "Opening · left 577",
+    "note": "Inspect the free edge as it leaves or returns to the fuselage.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeL-577.webp",
+    "now": "frames/V5/brakeL-577.webp",
+    "frame": 577,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeR-583",
+    "title": "Opening · right 583",
+    "note": "Inspect the free edge as it leaves or returns to the fuselage.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeR-583.webp",
+    "now": "frames/V5/brakeR-583.webp",
+    "frame": 583,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeL-583",
+    "title": "Opening · left 583",
+    "note": "Inspect the free edge as it leaves or returns to the fuselage.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeL-583.webp",
+    "now": "frames/V5/brakeL-583.webp",
+    "frame": 583,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeR-589",
+    "title": "Opening · right 589",
+    "note": "Follow the diagonal, inside face and shadows across the fixed lining.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeR-589.webp",
+    "now": "frames/V5/brakeR-589.webp",
+    "frame": 589,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeL-589",
+    "title": "Opening · left 589",
+    "note": "Follow the diagonal, inside face and shadows across the fixed lining.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeL-589.webp",
+    "now": "frames/V5/brakeL-589.webp",
+    "frame": 589,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeR-595",
+    "title": "Opening · right 595",
+    "note": "Follow the diagonal, inside face and shadows across the fixed lining.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeR-595.webp",
+    "now": "frames/V5/brakeR-595.webp",
+    "frame": 595,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeL-595",
+    "title": "Opening · left 595",
+    "note": "Follow the diagonal, inside face and shadows across the fixed lining.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeL-595.webp",
+    "now": "frames/V5/brakeL-595.webp",
+    "frame": 595,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeR-637",
+    "title": "Closing · right 637",
+    "note": "Follow the diagonal, inside face and shadows across the fixed lining.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeR-637.webp",
+    "now": "frames/V5/brakeR-637.webp",
+    "frame": 637,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeL-637",
+    "title": "Closing · left 637",
+    "note": "Follow the diagonal, inside face and shadows across the fixed lining.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeL-637.webp",
+    "now": "frames/V5/brakeL-637.webp",
+    "frame": 637,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeR-645",
+    "title": "Closing · right 645",
+    "note": "Follow the diagonal, inside face and shadows across the fixed lining.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeR-645.webp",
+    "now": "frames/V5/brakeR-645.webp",
+    "frame": 645,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeL-645",
+    "title": "Closing · left 645",
+    "note": "Follow the diagonal, inside face and shadows across the fixed lining.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeL-645.webp",
+    "now": "frames/V5/brakeL-645.webp",
+    "frame": 645,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeR-657",
+    "title": "Closing · right 657",
+    "note": "Inspect the free edge as it leaves or returns to the fuselage.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeR-657.webp",
+    "now": "frames/V5/brakeR-657.webp",
+    "frame": 657,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeL-657",
+    "title": "Closing · left 657",
+    "note": "Inspect the free edge as it leaves or returns to the fuselage.",
+    "limit": "Sample from the inherited visual motion. Real travel and timing remain unresolved.",
+    "ref": null,
+    "old": "frames/V4/brakeL-657.webp",
+    "now": "frames/V5/brakeL-657.webp",
+    "frame": 657,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V4",
   "from": "V3",
   "title": "Main legs, wheel faces and lower joints",

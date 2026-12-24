@@ -212,6 +212,57 @@ def brakes(pose):
                 pose.pair(art, "SM_TJ_AirBrakeLining_" + side,
                           "seat" if part == "Line" else "clearance")
                 pose.pair(art, "SM_TJ_Body", "seat" if part == "Side" else "clearance")
+        if "SM_TJ_V5_BrakePlate_" + side in pose.visible:
+            brake_finish(pose,side,plate,lip)
+
+
+def brake_finish(pose,side,plate,lip):
+    """Assembly contacts for the V5 details. The rod connects at its two ends."""
+    name=lambda k:f"SM_TJ_{k}_{side}"
+    well,bed,detail,rod,rail=[name(n) for n in
+          ('V5_BrakeWell','AirBrakeLining','V5_BrakePlate','AirBrakeDiagonal','V5_Recess')]
+    s=pose.scene.objects
+    assert s[detail].parent==s[plate] and s[rail].parent==s[well].parent==s[bed].parent
+    if pose.frame==1:
+        seated_islands(pose,[detail],[plate])
+        seated_islands(pose,[well,rail],[bed,name('V1_BrakeSide'),name('V1_BrakeLine')])
+        if len(pose.surface(rod).islands)!=1:
+            pose.review.append(dict(frame=1,a=rod,reason='shaft is discontinuous'))
+    # A BVH pair reports triangle contact, including coincident boundaries.
+    # Avoid slow nearest-point loops over the entire body on every frame.
+    def overlap(a,b):
+        x,y=pose.surface(a),pose.surface(b)
+        return x.tree.overlap(y.tree) if nearby(x.box,y.box,.001) else []
+    def clear(a,b):
+        hits=overlap(a,b)
+        pose.rows.append(dict(kind="moving trim",a=a,b=b,triangle_pairs=len(hits)))
+        if hits:
+            pose.review.append(dict(frame=pose.frame,a=a,b=b,reason='unexpected surface overlap'))
+    for k in [plate,detail,rod,lip]:
+        for h in [well,rail]:clear(k,h)
+    for k in (bed,name("V1_BrakeSide"),name("V1_BrakeLine"),lip,rod):clear(detail,k)
+    for k in (plate,detail,rod):clear(k,"SM_TJ_Body")
+    clear(rod,plate)
+    clear(plate,bed)
+    if pose.frame==1:
+        clear(well,"SM_TJ_Body")
+        clear(rail,"SM_TJ_Body")
+
+    # Only the existing foot and cap are allowed to meet this stroke.
+    # For long triangles, screen the partner faces at the ends of the
+    # edited surface. The nominal limits refer to its own mesh space.
+    shaft=pose.surface(rod)
+    for anchor,foot in [(bed,True),(lip,False)]:
+        hits=overlap(rod,anchor)
+        if not hits:
+            pose.review.append(dict(frame=pose.frame,a=rod,b=anchor,reason="detached sleeve end"))
+            continue
+        matrix=(pose.inverse@s[rod].evaluated_get(pose.graph).matrix_world).inverted()
+        local=[(matrix@shaft.points[k]).y for t,u in hits for k in shaft.faces[t]]
+        pose.rows.append(dict(kind='shaft seat',a=rod,b=anchor,triangle_pairs=len(hits),
+                              span=[min(local),max(local)]))
+        if (foot and max(local)>.172)or(not foot and min(local)<.528):
+            pose.review.append(dict(frame=pose.frame,a=rod,b=anchor,reason="check contact near sleeve"))
 
 
 def sill(pose):
@@ -329,8 +380,8 @@ def gear(pose, reference):
                 raise ValueError(f"Outside {control}: {sorted(targets - group)}")
             for name in sorted(targets):
                 # Unordered internal lamp pairs only once. Keep every other neighbour.
-                done = {row["b"] for row in pose.rows if row["a"] == name}
-                done.update(row["a"] for row in pose.rows if row["b"] == name)
+                done = {row["b"] for row in pose.rows if row.get("a") == name}
+                done.update(row["a"] for row in pose.rows if row.get("b") == name)
                 pose.neighbours(name, group, done)
     # Decorative details on the nose support and moving lower carrier.
     group = {o.name for o in pose.scene.objects["CTRL_TJ_FrontSupport"].children_recursive
