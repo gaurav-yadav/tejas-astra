@@ -23,6 +23,32 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'dubDotR': ((-3.3216, -3.13942, 2.14587), (-0.13235, -0.00561, -0.99119), 3.489064, 8661.261, 1.620438, 337, 92.9445),
+
+ 'dubBelly': ((-1.0629, -0.89762, 1.83159), (-0.13235, -0.00561, -0.99119), 17.170280, 1760.000, 1.562947, 337, 92.9445),
+ 'dubWingL': ((-1.53731, 2.36812, 1.87645), (-0.13235, -0.00561, -0.99119), 7.449623, 4056.540, 1.888446, 337, 92.9445),
+ 'dubWingR': ((-1.57846, -2.42905, 1.9091), (-0.13235, -0.00561, -0.99119), 7.449623, 4056.540, 1.884692, 337, 92.9445),
+ 'dubDotL': ((-3.26822, 3.08394, 2.10352), (-0.13235, -0.00561, -0.99119), 3.489064, 8661.261, 1.620438, 337, 92.9445),
+ 'dubRoot': ((-1.24944, 0.96659, 1.84595), (-0.13235, -0.00561, -0.99119), 6.420192, 4706.977, 3.552174, 337, 92.9445),
+ 'turn20': ((-2.10895, -0.74994, 2.5196), (0.91539, -0.32715, -0.23458), 9.045930, 1540.000, 1.498127, 337, -0.7882),
+ 'turnLow': ((-2.8444, -2.51671, 2.11369), (0.91539, -0.32715, -0.23458), 4.703884, 2961.538, 2.074813, 337, -0.7882),
+ 'turnFar': ((-1.39369, 1.73731, 1.84197), (0.91539, -0.32715, -0.23458), 3.103885, 4488.160, 1.542135, 337, -0.7882),
+ 'cross21': ((-2.42221, -2.80732, 1.38861), (0.12023, 0.01738, -0.99259), 4.972848, 2532.564, 1.645862, 337, 99.6312),
+ 'dot21': ((-2.93445, -3.03807, 1.32252), (0.12023, 0.01738, -0.99259), 2.623762, 4800.000, 1.461187, 337, 99.6312),
+ 'rule21': ((-0.99815, -1.01126, 1.59255), (0.12023, 0.01738, -0.99259), 6.551205, 1922.403, 3.020794, 337, 99.6312),
+ 'lip21': ((-3.25605, -1.63984, 1.30805), (0.12023, 0.01738, -0.99259), 2.090810, 6023.529, 1.256158, 337, 99.6312),
+ 'dustL':((-2.723,2.388,1.851),(.153,.523,-.98),3.542,161,1.646,337,5.),
+ 'dustR':((-2.723,-2.388,1.851),(.153,-.523,-.98),3.542,161,1.646,337,-5.),
+ 'redL':((-.969,1.254,1.934),(.202,.734,-1.),6.02,183,2.96,337,-8.),
+ 'redR':((-.969,-1.254,1.934),(.202,-.734,-1.),6.02,183,2.96,337,8.),
+ 'seamDotL':((-3.974,2.16,1.892),(.983,.199,-1.),1.476,159,1.93,337,14.),
+ 'seamDotR':((-3.974,-2.16,1.892),(.983,-.199,-1.),1.476,159,1.93,337,-14.),
+ 'bendL':((-2.814,3.255,1.902),(-.233,.399,-.954),1.795,158,1.762,337,1.68),
+ 'bendR':((-2.814,-3.255,1.902),(-.233,-.399,-.954),1.795,158,1.762,337,-1.68),
+ 'edgeDownL':((-3.55,3.495,1.841),(.471,.168,-.791),1.845,154,1.931,337,7.),
+ 'edgeDownR':((-3.55,-3.495,1.841),(.471,-.168,-.791),1.845,154,1.931,337,-7.),
+ 'halfLowL':((-1.82,2.019,1.818),(.012,.407,-1),7.183,265,1.743,337,1.5),
+ 'halfLowR':((-1.82,-2.019,1.818),(.012,-.407,-1),7.183,265,1.743,337,-1.5),
  'beamFront': ((-1.22,0.,2.313),(1.,0.,0.),9.482,460,2.45,337,0),
  'slantCutL': ((.555,1.635,2.123),(.583,.902,.553),1.486,170,1.986,337,6.5),
  'slantCutR': ((.555,-1.635,2.123),(.583,-.902,.553),1.486,170,1.986,337,-6.5),
@@ -599,6 +625,13 @@ def light(eye,shade,grazing,bottom):
         a=(-.124,.195,1.142)
     if k in ('mist','mistL','mistR','mistPanel','mistTip'):
         a=(.32,.399,1.24)
+    # The oblique sunlight and rim light are inferred, then held for both saves.
+    dubai=k in ('dubBelly','dubDotR','dubWingL','dubWingR','dubDotL','dubRoot')
+    bank21=k in ('cross21','dot21','rule21','lip21')
+    glint20=k in ('turn20','turnLow','turnFar')
+    if dubai:a=(.274,1.,-.52)
+    if bank21:a=(-.312,-1.,-.546)
+    if glint20:a=(.811,-.627,.416)
     sun.matrix_basis=pose((0,0,0),a,9)
     sun.data.angle=math.radians(4.3 if grazing else 12.7)
     if k in ('flatRoll','dasRoll','webSun','sunDetail','tankSun','flashL','flashR','afpFin','afpCrown','base21','glint21','portCrown','portFin','row15','box15','left15','right15','slits15','turn15','bankAll','cut15','mcIntosh','mcDetail','bank36','nose36','field36','leaf36','dot36','back36','tip36','air36','cross36','apron36','mark36'):sun.data.angle=math.radians(2.5)
@@ -606,6 +639,12 @@ def light(eye,shade,grazing,bottom):
     bounce.matrix_basis=pose((0,0,0),(-.305,-.365*side,.858 if bottom else -.827),9)
     bounce.data.energy=.51 if shade else .858
     w['Background'].inputs[1].default_value=.86 if shade else .627
+    if dubai or bank21 or glint20:
+        sun.data.angle=math.radians(2.15)
+        sun.data.energy=4.23
+        if glint20:
+            w['Background'].inputs[1].default_value=1.04
+            bounce.data.energy=1.09
     if k in ('revealL','revealR','insideL','insideR','inSet','inOpen','studUp','studOut'):
         sun.data.angle=math.radians(25)
         sun.data.energy=4.08
@@ -702,6 +741,7 @@ for job in jobs:
         d.type='PERSP'
         cam.matrix_basis=pose(t,eye,span*lens/36,roll)
         d.lens=lens
+        assert abs(d.lens-lens)<.02 and span*lens/36.+12.<d.clip_end,k
     r.resolution_x=int(width)
     r.resolution_y=round(int(width)/aspect)
     layer.update()

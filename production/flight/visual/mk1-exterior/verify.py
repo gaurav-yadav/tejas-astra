@@ -250,6 +250,15 @@ def check_images(name,original,parent,b,rec):
                 'SM_TJ_'+obj+'_'+s for s in 'LR' for obj in (
                     'Wing','LeadingJoint1','LeadingJoint15','LeadingBreak16','LeadingBreak24')}
             assert delta(parent['material_digests'],b['material_digests'])==[slot('Wing_L')]
+    if 'TJ • V17 • Lower wash' in b['packed']:
+        coats=('Lower wash','Lower markings','Lower details')
+        for coat in coats:links('V17 • '+coat,[slot('Wing_L')])
+        if 'under_finish' in rec['modules']:
+            assert rec['modules']==['under_finish'] and not rec['added']
+            assert set(b['packed'])-set(parent['packed'])=={'TJ • V17 • '+v for v in coats}
+            assert delta(parent['material_digests'],b['material_digests'])==[slot('Wing_L')]
+            for key in ('geometry','uv','materials','transforms'):
+                assert not delta(parent[key],b[key]),key
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

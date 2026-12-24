@@ -115,3 +115,9 @@ Reopen for the normal audit, both motion sweeps, wing test and interface checks.
 Generate the original wear and recess map with `strip_paint.py` in the project environment. Use `build.py` on the saved V15 file and its digest with modules `swept strip_ink`. This is a fixed three-panel treatment. Keep the original upper and lower UV fields on the new faces. The last UV slot on each main wing belongs to the wrap around the rolled edge. The new shader masks the earlier line, sheen and relief inside it.
 
 Run the audit, interface checks, wing test and both full sweeps. Compare `'awStrip+'`, `'awTooth+'`, `aeroL`, `aeroR`, `modStrip`, `modNotch`, `sunSlot`, `'edge15tip+'`, `aroundTipL`, `aroundTipR` and both `cornerUnder` views against [V15 and the source photographs](../../../evidence/mk1-exterior/log/V16.md). Check the two turns under a low light with `'lapFirstL^'`, `'lapFirstR^'` and both `lapLast` views. Inspect for faceting at the light housings as well as proper seating of each curve.
+
+## V17 · Lower wing paint
+
+Start at [V16](../../../evidence/mk1-exterior/log/V16.md). Run `under_wash.py` and `under_detail.py` from the project root in the project environment. Then run `build.py` on the saved file and its digest with `under_finish`. The shader uses `UV_V7_Registration` for all three plates and shifts only the lower mark in the original artwork. The ink and relief borders keep the return separate from the eighth UV channel used for the V16 edge.
+
+After the usual saved-file tests, confirm a single changed material and no changes to mesh geometry or UVs. Compare `dubWingL`, `dubWingR`, both `dubDot` views, `turn20`, `turnLow`, `'cross21+'`, `'dot21+'`, `'rule21+'`, `rule21`, `'lip21+'`, `'dustL^'`, `'dustR^'`, `cornerUnderL`, `cornerUnderR`, `top` and `aeroL/R` to [the photographic evidence and V16](../../../evidence/mk1-exterior/log/V17.md). Check the restored three-line print and single angular lamp seam on both sides.

@@ -1,5 +1,926 @@
 const BOOK=[
  {
+  "id": "V17",
+  "from": "V16",
+  "title": "Lower wing paint, roundels and shoulder line",
+  "short": "Underwing paint",
+  "sha": "73b97ad46d909f7a54c22128b060cfea2727a26f9273d09ca6fa3d69d5b164bb",
+  "shots": [
+   {
+    "id": "dubBelly",
+    "title": "Seen from below",
+    "note": "Compare the roundels with the long raised covers. The red boundary is clearest on the wing at the top of the picture.",
+    "limit": "The AP photo is a long-lens view. The serial is unresolved. The model has no smoke apparatus.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      835,
+      962,
+      2185,
+      1398
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V16/dubBelly.webp",
+    "now": "frames/V17/dubBelly.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dubWingL",
+    "title": "Port · Full lower wing",
+    "note": "Check the long red line behind the short inner corner, the small amber patches and the space between roundel and cover.",
+    "limit": "The shoulder is broader in the model, putting the red line farther from the centre. Strong shadows change the apparent width of the covers.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      1518,
+      995,
+      948,
+      502
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V16/dubWingL.webp",
+    "now": "frames/V17/dubWingL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     741
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dubWingR",
+    "title": "Starboard · Full lower wing",
+    "note": "Locate the second disc by the raised cover. The faint outer plate only catches light at a few angles.",
+    "limit": "This side is more affected by shadow. The surrounding equipment differs.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      1518,
+      1605,
+      948,
+      503
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V16/dubWingR.webp",
+    "now": "frames/V17/dubWingR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dubDotL",
+    "title": "Roundel and outer cover",
+    "note": "Look at the open strip of grey between the circular print and the fairing. Compare the old and new gap.",
+    "limit": "The sharp print survives better than in the distant photo. Mark placement is an estimate for the generic aircraft.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      1993,
+      1020,
+      444,
+      274
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V16/dubDotL.webp",
+    "now": "frames/V17/dubDotL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     864
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dubDotR",
+    "title": "Roundel and cover · Other side",
+    "note": "Check where the print lies in relation to the light, fairing and hinge line on the shadow side.",
+    "limit": "Shadow makes the lower edge difficult to read. The photo is less sharp than the studio capture.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      1993,
+      1812,
+      444,
+      274
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V16/dubDotR.webp",
+    "now": "frames/V17/dubDotR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     864
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dubRoot",
+    "title": "Port · Wing to fuselage",
+    "note": "Follow the thin red rule outside the grey shoulder and the small patches near the rear division.",
+    "limit": "The fitted body is fuller and the line bows more than in the source. This paint pass keeps the existing shape.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      1545,
+      1309,
+      817,
+      230
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V16/dubRoot.webp",
+    "now": "frames/V17/dubRoot.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     394
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn20",
+    "title": "LA-5020 · Oblique view",
+    "note": "Read the dark broken grey in the two broad areas of the near wing. The nose, probe and near wing corner anchor this camera.",
+    "limit": "Oblique photograph with uncertain date and optics. LA-5020 is legible. The far wing and carried items differ.",
+    "ref": {
+     "path": "../../../References/Exterior-25/GoodReturns-LA5020.jpg",
+     "crop": [
+      0,
+      0,
+      1600,
+      1068
+     ],
+     "full": [
+      1600,
+      1068
+     ],
+     "label": "LA-5020 · Goodreturns",
+     "url": "https://www.goodreturns.in/news/hindustan-aeronautics-will-tejas-aircraft-crash-in-dubai-airshow-impact-hal-share-price-next-week-1471531.html"
+    },
+    "old": "frames/V16/turn20.webp",
+    "now": "frames/V17/turn20.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     935
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turnLow",
+    "title": "LA-5020 · Near side",
+    "note": "Check surface variation as it passes behind the raised covers. Search for the small bright pair at the rear join.",
+    "limit": "Hard shadow and local reflections hide the limits of the details in this photograph. The game model is in studio light.",
+    "ref": {
+     "path": "../../../References/Exterior-25/GoodReturns-LA5020.jpg",
+     "crop": [
+      47,
+      412,
+      832,
+      401
+     ],
+     "full": [
+      1600,
+      1068
+     ],
+     "label": "LA-5020 · Goodreturns",
+     "url": "https://www.goodreturns.in/news/hindustan-aeronautics-will-tejas-aircraft-crash-in-dubai-airshow-impact-hal-share-price-next-week-1471531.html"
+    },
+    "old": "frames/V16/turnLow.webp",
+    "now": "frames/V17/turnLow.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     675
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turnFar",
+    "title": "LA-5020 · Far side",
+    "note": "Check for reflected patches and the small interrupted prints on the far lower skin.",
+    "limit": "Overlap and foreshortening are strong. The outer end on this side falls farther to the right in the matched render.",
+    "ref": {
+     "path": "../../../References/Exterior-25/GoodReturns-LA5020.jpg",
+     "crop": [
+      984,
+      473,
+      549,
+      356
+     ],
+     "full": [
+      1600,
+      1068
+     ],
+     "label": "LA-5020 · Goodreturns",
+     "url": "https://www.goodreturns.in/news/hindustan-aeronautics-will-tejas-aircraft-crash-in-dubai-airshow-impact-hal-share-price-next-week-1471531.html"
+    },
+    "old": "frames/V16/turnFar.webp",
+    "now": "frames/V17/turnFar.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     908
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cross21-pair",
+    "title": "LA-5021 · Right wing",
+    "note": "Use the corner, dark trailing division and tank to locate the smaller diagonal lid and newly registered roundel.",
+    "limit": "The filmed jet has more external equipment. The exposed contours and light patterns differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      451,
+      392,
+      1213,
+      737
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V16/cross21-pair.webp",
+    "now": "frames/V17/cross21-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     851
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dot21-pair",
+    "title": "LA-5021 · Mark and lid",
+    "note": "Start at the outer cover. Compare the distance to the red edge of the roundel and the oblique lid beyond it.",
+    "limit": "The lid in the frame is crossed by a dark moving shadow. Its width and the small fastener positions are illustrative.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      613,
+      482,
+      640,
+      438
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V16/dot21-pair.webp",
+    "now": "frames/V17/dot21-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     958
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rule21-pair",
+    "title": "LA-5021 · Root and tank",
+    "note": "Trace the thin red line at the wing and body transition. Follow the tapered division into the brighter nose area.",
+    "limit": "The tank hides much of the wing. Compare with the untanked study to see the shape of the paint.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      598,
+      943,
+      1598,
+      529
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V16/rule21-pair.webp",
+    "now": "frames/V17/rule21-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     463
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lip21-pair",
+    "title": "LA-5021 · Short break",
+    "note": "Two points pick up light beside the yellow spot. Check the short panel split between the two covers.",
+    "limit": "The shape of the highlights changes as the aircraft rolls. Number and relief of the heads are inferred.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      591,
+      837,
+      510,
+      406
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V16/lip21-pair.webp",
+    "now": "frames/V17/lip21-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1115
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cross21",
+    "title": "Right wing without tanks",
+    "note": "Use the same lens and camera centre to check the exposed rear field and the registration of the disc.",
+    "limit": "Diagnostic configuration. The original frame includes the tank.",
+    "ref": null,
+    "old": "frames/V16/cross21.webp",
+    "now": "frames/V17/cross21.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     851
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rule21",
+    "title": "Root without tanks",
+    "note": "Compare the boundary in flat light and the empty space around it. The line stays on the visible lower wing skin.",
+    "limit": "This view omits the tanks and leaves the model’s existing shoulder visible.",
+    "ref": null,
+    "old": "frames/V16/rule21.webp",
+    "now": "frames/V17/rule21.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     463
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cornerUnderL",
+    "title": "Port · Light and returned seam",
+    "note": "Check how the single line turns toward the light. The earlier crossing strokes must be gone.",
+    "limit": "The curved stop is a visual treatment. There is still a slight crease where the strip meets the cap.",
+    "ref": null,
+    "old": "frames/V17/before-cornerUnderL.webp",
+    "now": "frames/V17/cornerUnderL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     753
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cornerUnderR",
+    "title": "Starboard · Light and returned seam",
+    "note": "Check how the single line turns toward the light. The earlier crossing strokes must be gone.",
+    "limit": "The curved stop is a visual treatment. There is still a slight crease where the strip meets the cap.",
+    "ref": null,
+    "old": "frames/V17/before-cornerUnderR.webp",
+    "now": "frames/V17/cornerUnderR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     753
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edgeDownL",
+    "title": "Port · Roundel close-up",
+    "note": "Look for traces of the old disc, a cut edge or a second line crossing the small printed mark.",
+    "limit": "The registration of the upper emblem stays as in V16.",
+    "ref": null,
+    "old": "frames/V16/edgeDownL.webp",
+    "now": "frames/V17/edgeDownL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     725
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edgeDownR",
+    "title": "Starboard · Roundel close-up",
+    "note": "Look for traces of the old disc, a cut edge or a second line crossing the small printed mark.",
+    "limit": "The registration of the upper emblem stays as in V16.",
+    "ref": null,
+    "old": "frames/V16/edgeDownR.webp",
+    "now": "frames/V17/edgeDownR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     725
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dustL",
+    "title": "Port · Broad field",
+    "note": "Follow subtle changes of paint tone across the bays between the amber prints and the tapered covers.",
+    "limit": "Wear is an original interpretation shared on the two wings.",
+    "ref": null,
+    "old": "frames/V16/dustL.webp",
+    "now": "frames/V17/dustL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     851
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dustR",
+    "title": "Starboard · Broad field",
+    "note": "Follow subtle changes of paint tone across the bays between the amber prints and the tapered covers.",
+    "limit": "Wear is an original interpretation shared on the two wings.",
+    "ref": null,
+    "old": "frames/V16/dustR.webp",
+    "now": "frames/V17/dustR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     851
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "redL",
+    "title": "Port · Shoulder in side light",
+    "note": "Check that the line follows the edge and stays on the lower skin past the shoulder.",
+    "limit": "The exact ends and spacing from the fuselage are uncertain.",
+    "ref": null,
+    "old": "frames/V16/redL.webp",
+    "now": "frames/V17/redL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     473
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "redR",
+    "title": "Starboard · Shoulder in side light",
+    "note": "Check that the line follows the edge and stays on the lower skin past the shoulder.",
+    "limit": "The exact ends and spacing from the fuselage are uncertain.",
+    "ref": null,
+    "old": "frames/V16/redR.webp",
+    "now": "frames/V17/redR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     473
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "seamDotL",
+    "title": "Port · Bright pair",
+    "note": "Find the two small accents beside the split between the rear panels.",
+    "limit": "These are shallow texture details. Stage the controls only to inspect the gap.",
+    "ref": null,
+    "old": "frames/V16/seamDotL.webp",
+    "now": "frames/V17/seamDotL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     725
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "seamDotR",
+    "title": "Starboard · Bright pair",
+    "note": "Find the two small accents beside the split between the rear panels.",
+    "limit": "These are shallow texture details. Stage the controls only to inspect the gap.",
+    "ref": null,
+    "old": "frames/V16/seamDotR.webp",
+    "now": "frames/V17/seamDotR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     725
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bendL",
+    "title": "Port · Diagonal plate",
+    "note": "Trace the outer cover near the leading lip, where the lettering used to be the strongest feature.",
+    "limit": "The plate position comes from one clear wing. Mirrored placement on the far side is provisional.",
+    "ref": null,
+    "old": "frames/V16/bendL.webp",
+    "now": "frames/V17/bendL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     795
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bendR",
+    "title": "Starboard · Diagonal plate",
+    "note": "Trace the outer cover near the leading lip, where the lettering used to be the strongest feature.",
+    "limit": "The plate position comes from one clear wing. Mirrored placement on the far side is provisional.",
+    "ref": null,
+    "old": "frames/V16/bendR.webp",
+    "now": "frames/V17/bendR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     795
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "halfLowL",
+    "title": "Port · Whole wing",
+    "note": "Check the overall read from the intake to the tip.",
+    "limit": "This light lets the small printed marks read more clearly than in the bank.",
+    "ref": null,
+    "old": "frames/V16/halfLowL.webp",
+    "now": "frames/V17/halfLowL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     803
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "halfLowR",
+    "title": "Starboard · Whole wing",
+    "note": "Check the overall read from the intake to the tip.",
+    "limit": "This light lets the small printed marks read more clearly than in the bank.",
+    "ref": null,
+    "old": "frames/V16/halfLowR.webp",
+    "now": "frames/V17/halfLowR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     803
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dustL-rake",
+    "title": "Port · Grazing light",
+    "note": "Look at the mottled coating rather than the edges of the shadows.",
+    "limit": "Warmth and roughness vary locally. They are visual estimates.",
+    "ref": null,
+    "old": "frames/V16/dustL-rake.webp",
+    "now": "frames/V17/dustL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     851
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "dustR-rake",
+    "title": "Starboard · Grazing light",
+    "note": "Look at the mottled coating rather than the edges of the shadows.",
+    "limit": "Warmth and roughness vary locally. They are visual estimates.",
+    "ref": null,
+    "old": "frames/V16/dustR-rake.webp",
+    "now": "frames/V17/dustR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     851
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cornerUnderL-rake",
+    "title": "Port · Light in glancing sun",
+    "note": "Check the rim and panel stop for a duplicated edge under stronger contrast.",
+    "limit": "The physical lip and the light are retained from V16.",
+    "ref": null,
+    "old": "frames/V16/cornerUnderL-rake.webp",
+    "now": "frames/V17/cornerUnderL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     753
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cornerUnderR-rake",
+    "title": "Starboard · Light in glancing sun",
+    "note": "Check the rim and panel stop for a duplicated edge under stronger contrast.",
+    "limit": "The physical lip and the light are retained from V16.",
+    "ref": null,
+    "old": "frames/V16/cornerUnderR-rake.webp",
+    "now": "frames/V17/cornerUnderR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     753
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "halfLowL-421",
+    "title": "Port · Panel raised",
+    "note": "The new small glints should stay on the fixed skin as the older moving ends separate.",
+    "limit": "Only the former animation pose is shown.",
+    "ref": null,
+    "old": "frames/V16/halfLowL-421.webp",
+    "now": "frames/V17/halfLowL-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     803
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "halfLowR-421",
+    "title": "Starboard · Panel raised",
+    "note": "The new small glints should stay on the fixed skin as the older moving ends separate.",
+    "limit": "Only the former animation pose is shown.",
+    "ref": null,
+    "old": "frames/V16/halfLowR-421.webp",
+    "now": "frames/V17/halfLowR-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     803
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "underSweptL",
+    "title": "Port · Lower strip and body",
+    "note": "Check the overlap with the V16 swept band under a shallower light.",
+    "limit": "The photo does not specify the exact width of the band.",
+    "ref": null,
+    "old": "frames/V17/before-underSweptL.webp",
+    "now": "frames/V17/underSweptL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     648
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "underSweptR",
+    "title": "Starboard · Lower strip and body",
+    "note": "Check the overlap with the V16 swept band under a shallower light.",
+    "limit": "The photo does not specify the exact width of the band.",
+    "ref": null,
+    "old": "frames/V17/before-underSweptR.webp",
+    "now": "frames/V17/underSweptR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     648
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly",
+    "title": "All four lower covers",
+    "note": "Compare both outer marks and the two red boundaries on the complete aircraft.",
+    "limit": "Configuration without tanks. This is an underside diagnostic.",
+    "ref": null,
+    "old": "frames/V17/before-belly.webp",
+    "now": "frames/V17/belly.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank-pair",
+    "title": "Flying with tanks",
+    "note": "Check that the upper view still reads correctly with both tanks present.",
+    "limit": "The V17 additions are on the underside.",
+    "ref": null,
+    "old": "frames/V17/before-bank-pair.webp",
+    "now": "frames/V17/bank-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     766
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge15-pair",
+    "title": "14:16 · Lower outline",
+    "note": "Follow the slender return along the bright side of the swept edge, using the roundel and wing corner as anchors.",
+    "limit": "The light and other carried equipment create different shadows on the real wing. The paired strokes are estimated.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      600,
+      398,
+      1117,
+      660
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V17/before-edge15-pair.webp",
+    "now": "frames/V17/edge15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     827
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aeroL",
+    "title": "Port · Upper finish check",
+    "note": "Look for any colour leaking through to the upper face or a change in the position of the roundel.",
+    "limit": "V16 and V17 should look the same from this angle.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      271,
+      76,
+      588,
+      329
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V17/before-aeroL.webp",
+    "now": "frames/V17/aeroL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     783
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aeroR",
+    "title": "Starboard · Upper finish check",
+    "note": "Look for any colour leaking through to the upper face or a change in the position of the roundel.",
+    "limit": "V16 and V17 should look the same from this angle.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      261,
+      551,
+      599,
+      327
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V17/before-aeroR.webp",
+    "now": "frames/V17/aeroR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     764
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "top",
+    "title": "Upper plan check",
+    "note": "Look for any colour leaking through to the upper face or a change in the position of the roundel.",
+    "limit": "V16 and V17 should look the same from this angle.",
+    "ref": null,
+    "old": "frames/V17/before-top.webp",
+    "now": "frames/V17/top.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V16",
   "from": "V15",
   "title": "Three shallow leading panels from root notch to tip",
