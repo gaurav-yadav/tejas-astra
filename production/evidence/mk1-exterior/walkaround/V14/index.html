@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tejas Mk1 · V14 walkaround</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui;background:#0e1418;color:#e8edea;--ink:#9ce1d4;--line:#344148}
+body{max-width:1820px;margin:auto;padding:0 clamp(12px,3vw,58px) 1.5rem}
+header,nav,.status{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;padding:1rem 0;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(1.1rem,2vw,1.65rem);letter-spacing:-.03em;margin:0}
+span,small{font-size:.8rem;color:#aebfc7}
+header span,.status strong{font:600 .83rem ui-monospace,monospace;color:var(--ink);letter-spacing:.04em}
+a,button{color:var(--ink);font:inherit;text-underline-offset:4px}
+nav a{font-size:.85rem}button{background:transparent;border:1px solid #516069;border-radius:6px;padding:.4rem .88rem;cursor:pointer}button:hover,button:focus-visible{background:#243a40}
+#big{height:min(60svh,890px);display:flex;background:#111b20;align-items:center;justify-content:center;margin:1rem 0;cursor:zoom-in}
+#big img{width:100%;height:100%;object-fit:contain}
+.status{flex-wrap:wrap}h2{margin:0 auto 0 0;font-size:1.09rem}#list{margin:1rem 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(126px,1fr));gap:10px}
+#list a{border-radius:5px;border:2px solid transparent;overflow:hidden;text-decoration:none;color:#b3c3ca;line-height:1.15;background:#1b262d;display:block}#list img{width:100%;height:74px;object-fit:cover;display:block}
+#list small{display:block;font-weight:500;padding:7px 5px}#list a:hover{border-color:#718991}#list a[aria-current=true]{border-color:var(--ink)}#list a[aria-current=true] small{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding-top:1rem;color:#b6c2cb;font-size:.8rem}
+@media(max-width:700px){#big{height:min(43svh,80vw)}#list{grid-template-columns:repeat(3,minmax(0,1fr))}#list img{height:55px}#list small{font-size:.7rem}#detail{display:none}button{padding:.4rem .65rem}h2{font-size:.95rem}}
+</style>
+<header><div><span>LA-5097 &nbsp; / &nbsp; EXTERIOR V14</span><h1>Tejas Mk1 walkaround</h1></div>
+<nav><a href="../../review.html#V14/portLink-pair/photo" target="_blank" rel="noopener">Compare with V13</a><a id="open" href="tarmac-pair.webp" target="_blank" rel="noopener">Full size ↗</a></nav></header>
+<main>
+<a id="big" href="tarmac-pair.webp" target="_blank" rel="noopener"><img id="main" src="tarmac-pair.webp" alt="Tejas Mk1 on the apron"></a>
+<div class="status"><strong id="number"></strong><h2 id="title" aria-live="polite">On the apron</h2><span id="detail"></span><button id="prev" aria-label="Previous view">←</button><button id="next" aria-label="Next view">→</button></div>
+<div id="list" aria-label="Select an angle"></div>
+</main>
+<footer>Blender 5.1.1 · V14 · 20f22831 · Fictional IAF markings · Use the arrow keys to change views or open an image at full size. The lighting and ground are temporary. These are Blender stills from one saved file. DCS remains untested.</footer>
+<script>
+const views=[
+ [
+  "tarmac-pair",
+  "tarmac-pair.webp",
+  "On the apron",
+  "Tanks fitted · Frame 1 · 1830 × 859"
+ ],
+ [
+  "runL",
+  "runL.webp",
+  "Port quarter",
+  "Clean · Frame 1 · 1830 × 813"
+ ],
+ [
+  "bank",
+  "bank.webp",
+  "Clean bank",
+  "Clean · Frame 337 · 1830 × 1002"
+ ],
+ [
+  "rearGlide-601-pair",
+  "rearGlide-601-pair.webp",
+  "Rear quarter",
+  "Tanks fitted · Frame 601 · 1830 × 917"
+ ],
+ [
+  "planpair-pair",
+  "planpair-pair.webp",
+  "Tanks fitted",
+  "Tanks fitted · Frame 337 · 1830 × 1181"
+ ],
+ [
+  "belly",
+  "belly.webp",
+  "Clean underside",
+  "Clean · Frame 337 · 1830 × 1220"
+ ],
+ [
+  "top",
+  "top.webp",
+  "Upper surface",
+  "Clean · Frame 337 · 1830 × 1220"
+ ],
+ [
+  "fullstance-pair",
+  "fullstance-pair.webp",
+  "Head on",
+  "Tanks fitted · Frame 1 · 1830 × 1023"
+ ],
+ [
+  "sideR-pair",
+  "sideR-pair.webp",
+  "Starboard",
+  "Tanks fitted · Frame 1 · 1830 × 648"
+ ],
+ [
+  "sideL",
+  "sideL.webp",
+  "Port",
+  "Clean · Frame 1 · 1830 × 648"
+ ],
+ [
+  "taxi-pair",
+  "taxi-pair.webp",
+  "Forward view",
+  "Tanks fitted · Frame 145 · 1792 × 883"
+ ],
+ [
+  "rear54-pair",
+  "rear54-pair.webp",
+  "From behind",
+  "Tanks fitted · Frame 601 · 1792 × 747"
+ ],
+ [
+  "tailR",
+  "tailR.webp",
+  "Fin and exhaust",
+  "Clean · Frame 601 · 1830 × 1228"
+ ],
+ [
+  "brakeL",
+  "brakeL.webp",
+  "Raised brake",
+  "Clean · Frame 601 · 1792 × 1137"
+ ],
+ [
+  "profileL",
+  "profileL.webp",
+  "Main leg",
+  "Clean · Frame 1 · 1792 × 1203"
+ ],
+ [
+  "profileL-pair",
+  "profileL-pair.webp",
+  "Wheel under tank",
+  "Tanks fitted · Frame 1 · 1830 × 1228"
+ ],
+ [
+  "sidewell",
+  "sidewell.webp",
+  "Inside the bay",
+  "Clean · Frame 1 · 1792 × 1073"
+ ],
+ [
+  "well",
+  "well.webp",
+  "Closed covers",
+  "Clean · Frame 337 · 1792 × 1422"
+ ],
+ [
+  "afpWheel",
+  "../../frames/V14/afpWheel.webp",
+  "Nose gear",
+  "Clean · Frame 1 · 1400 × 1434"
+ ],
+ [
+  "starLink-pair",
+  "../../frames/V14/starLink-pair.webp",
+  "Door lining",
+  "Tanks fitted · Frame 1 · 1400 × 510"
+ ],
+ [
+  "studL-1",
+  "../../frames/V14/studL-1.webp",
+  "Brace and blade",
+  "Clean · Frame 1 · 1400 × 780"
+ ],
+ [
+  "leaf36-pair",
+  "../../frames/V14/leaf36-pair.webp",
+  "Closed nose",
+  "Tanks fitted · Frame 337 · 1400 × 598"
+ ],
+ [
+  "bank-pair",
+  "bank-pair.webp",
+  "Loaded bank",
+  "Tanks fitted · Frame 337 · 1792 × 981"
+ ]
+]
+const by=id=>document.getElementById(id)
+const items=views.map(([key,src,label])=>{
+ const a=document.createElement("a"),i=document.createElement("img"),s=document.createElement("small")
+ a.href="#"+key;i.src=src;i.alt="";s.textContent=label;a.append(i,s);by("list").append(a);return a
+})
+function index(){return Math.max(0,views.findIndex(v=>v[0]===location.hash.slice(1)))}
+function display(){
+ const n=index(),[key,src,label,caption]=views[n]
+ by("main").src=by("open").href=by("big").href=src;by("main").alt=label+" · Tejas Mk1"
+ by("number").textContent=String(n+1).padStart(2,'0')+" / "+views.length
+ by("title").textContent=label;by("detail").textContent=caption
+ items.forEach((a,i)=>a.setAttribute("aria-current",i===n?"true":"false"))
+}
+function step(d){location.hash=views[(index()+d+views.length)%views.length][0]}
+by("prev").onclick=()=>step(-1);by("next").onclick=()=>step(1)
+window.addEventListener("keydown",e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return
+ if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();step(e.key==="ArrowLeft"?-1:1)}})
+window.addEventListener("hashchange",display)
+display()
+</script>
+</html>
