@@ -138,6 +138,21 @@ def check_images(name,original,parent,b,rec):
             links('V11 • End paint',[slot('FinBase'),slot('V1_ChuteClosed_L')])
             if 'fin_coat' in rec['modules']:
                 assert set(b['packed'])-set(parent['packed'])=={'TJ • V11 • Fin coat','TJ • V11 • End paint'}
+            if 'TJ • V12 • Closed belly' in b['packed']:
+                links('V12 • Closed belly',[slot('V1_CentreSkin')])
+                links('V2 • Lower covers',[slot('MainDoor_L'),slot('MainLeaf_L')])
+                links('Covers • LA-5097',[slot('MainDoor_L')])
+                links('V05 Cover relief',[slot('MainDoor_L')])
+                for side in 'LR':
+                    assert slot('MainDoor_'+side)==slot('MainDoor_L')
+                    assert slot('V05_DoorFairing_'+side)==slot('V1_CentreSkin')
+                for key in ('V1_CentreSkin','V05_DoorFairing_L','V05_DoorFairing_R'):
+                    assert any(q[0]=='UV_V12Web' for q in b['uv']['SM_TJ_'+key]['layers'])
+                if 'door_profile' in rec['modules']:
+                    assert set(b['packed'])-set(parent['packed'])=={'TJ • V12 • Closed belly'}
+                    assert rec['added']==['SM_TJ_V12_CentreHeads']
+                    heads=b['topology'][rec['added'][0]]
+                    assert heads['islands']==8 and heads['nonmanifold_edges']==0 and heads['signed_volume']>0
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

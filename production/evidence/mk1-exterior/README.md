@@ -2,16 +2,17 @@
 
 [Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
-**Current file · V11** · Fin tip, rudder edges and tail-cover finish
+**Current file · V12** · Closed gear doors and center strip
 
 ```text
-0f66bb562af5640509e643c204d1acbc55163a0eda51d5669aad66e2812eaf62
+0b01fa65494da0994c3230102b9106687294f5ad5f8af2362cd932058d454b33
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V12](log/V12.md) | Closed gear doors and center strip | [40 matched pairs](review.html#V12/row15-pair/photo) · [First still](frames/V12/row15-pair.webp) | [File and checks](log/V12.json) |
 | [V11](log/V11.md) | Fin tip, rudder edges and tail-cover finish | [51 matched pairs](review.html#V11/afpFin/photo) · [First still](frames/V11/afpFin.webp) | [File and checks](log/V11.json) |
 | [V10](log/V10.md) | Aft skin, brake surrounds and fin-base wear | [43 matched pairs](review.html#V10/flashL-pair/photo) · [First still](frames/V10/flashL-pair.webp) | [File and checks](log/V10.json) |
 | [V9](log/V9.md) | Longer tank fairings and painted shells | [46 matched pairs](review.html#V9/nearApron-pair/photo) · [First still](frames/V9/nearApron-pair.webp) | [File and checks](log/V9.json) |

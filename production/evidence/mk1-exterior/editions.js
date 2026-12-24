@@ -1,5 +1,892 @@
 const BOOK=[
  {
+  "id": "V12",
+  "from": "V11",
+  "title": "Closed gear doors and center strip",
+  "short": "Main covers",
+  "sha": "0b01fa65494da0994c3230102b9106687294f5ad5f8af2362cd932058d454b33",
+  "shots": [
+   {
+    "id": "row15-pair",
+    "title": "15 · Closed covers",
+    "note": "Start at the four narrow slots. Compare the two dark rectangles behind them, the curve behind the digits and the uneven lengths of the raised strips. Our livery still ends in 97.",
+    "limit": "Local crop translated 45 source pixels right and 17 up after matching the full aircraft. Lens and bank are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V11/row15-pair.webp",
+    "now": "frames/V12/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     959
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut15-pair",
+    "title": "15 · Body registration",
+    "note": "The unshifted aircraft fit shows where the cover group sits on the entire underside. Use the rear triangles and front of the tank for context.",
+    "limit": "The group sits aft and slightly lower in this comparison. The shape forward of the starboard door is absent in this configuration.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      832,
+      1120,
+      1270,
+      877
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V11/cut15-pair.webp",
+    "now": "frames/V12/cut15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     967
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bankAll-pair",
+    "title": "Whole bank",
+    "note": "Compare the spread of the tanks, the wing corners, the nozzle, the nose and both intake lips before comparing the little fittings.",
+    "limit": "The footage cuts off a wing. The lens, pose and distance are estimated. The repeated views use this same frame.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V11/bankAll-pair.webp",
+    "now": "frames/V12/bankAll-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "box15-pair",
+    "title": "Aft triangles to yellow mark",
+    "note": "The smaller numbers clear both raised strips. The center strip now ends at the small amber mark. The yellow aft brackets are unchanged.",
+    "limit": "Local crop translated 45 source pixels right and 17 up after matching the full aircraft. Lens and bank are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      878,
+      1080,
+      947,
+      731
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V11/box15-pair.webp",
+    "now": "frames/V12/box15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1081
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "shade15",
+    "title": "Clean underside",
+    "note": "Same local crop with the tanks off. Trace the seam along the fuselage and the dark gap ahead of the triangle.",
+    "limit": "No tank shadow. The long outer boundary still reads more clearly than in the footage.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V11/shade15.webp",
+    "now": "frames/V12/shade15.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     959
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn15-pair",
+    "title": "Two curved joins",
+    "note": "The cover edge swells behind each number. In low light the curved joint is clearer than the small changes of relief.",
+    "limit": "Local crop. A larger shift of the split caught the moving cover in a test. Hinge ownership remains uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1101,
+      1205,
+      483,
+      447
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V11/turn15-pair.webp",
+    "now": "frames/V12/turn15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1296
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "right15-pair",
+    "title": "Starboard in flight",
+    "note": "The outer strip is shorter and thinner. Both have narrowed ends. On this side the upper contour of the jet fades into shadow.",
+    "limit": "The aircraft in the video carries another visible shape farther forward. That area is outside this comparison.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1122,
+      1218,
+      482,
+      235
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V11/right15-pair.webp",
+    "now": "frames/V12/right15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     683
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "left15-pair",
+    "title": "Port in flight",
+    "note": "Read the small dark arcs across the strip tips against the joint ahead of the number. The curved end behind the digits lies a little farther aft in our view.",
+    "limit": "Local crop translated 45 source pixels right and 17 up after matching the full aircraft. Lens and bank are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1122,
+      1458,
+      482,
+      235
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V11/left15-pair.webp",
+    "now": "frames/V12/left15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     683
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "slits15-pair",
+    "title": "Four slots and divided dark panel",
+    "note": "The slimmer marks sit closer together. The bridge between the two darker rectangles and the small oval beside them catch separate highlights.",
+    "limit": "The photo resolves spacing and contrast. Depth, exact outlines and identity of the small points are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1065,
+      1288,
+      448,
+      285
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V11/slits15-pair.webp",
+    "now": "frames/V12/slits15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     891
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "throat15",
+    "title": "Close range · web",
+    "note": "A low oblong, dissimilar pressed heads and isolated scuffs surround the divided patch. Compare the long dark strokes against the quieter forward catch.",
+    "limit": "A diagnostic view. The real finish and depth are estimates.",
+    "ref": null,
+    "old": "frames/V11/throat15.webp",
+    "now": "frames/V12/throat15.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     644
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mcIntosh",
+    "title": "Second angle · Dubai",
+    "note": "Follow the stripe between the paired fairings in a separate airborne photograph, taken without the visible underwing tanks.",
+    "limit": "Approximate pose from the outline. The aircraft serial and equipment fit have not been confirmed.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AIN-Dubai-Tejas.jpg",
+     "crop": [
+      632,
+      790,
+      995,
+      1080
+     ],
+     "full": [
+      3000,
+      2132
+     ],
+     "label": "Dubai 2025 · David McIntosh, AIN",
+     "url": "https://www.ainonline.com/aviation-news/defense/2025-11-21/indian-fighter-jet-crashes-dubai-airshow"
+    },
+    "old": "frames/V11/mcIntosh.webp",
+    "now": "frames/V12/mcIntosh.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1520
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mcDetail",
+    "title": "Dubai · crop",
+    "note": "Use the paired covers, offset dark patch and four short marks to judge their relative scale at an angle.",
+    "limit": "Same unshifted Dubai camera. Only a few source pixels cover each small fleck.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AIN-Dubai-Tejas.jpg",
+     "crop": [
+      1102,
+      1134,
+      338,
+      290
+     ],
+     "full": [
+      3000,
+      2132
+     ],
+     "label": "Dubai 2025 · David McIntosh, AIN",
+     "url": "https://www.ainonline.com/aviation-news/defense/2025-11-21/indian-fighter-jet-crashes-dubai-airshow"
+    },
+    "old": "frames/V11/mcDetail.webp",
+    "now": "frames/V12/mcDetail.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1201
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "open15",
+    "title": "Both covers down",
+    "note": "Two differently sized tapered forms ride on each numbered panel. The small central group stays with the fuselage.",
+    "limit": "Diagnostic perspective. The available closed photos cannot resolve every edge when open.",
+    "ref": null,
+    "old": "frames/V11/open15.webp",
+    "now": "frames/V12/open15.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     869
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "closing15",
+    "title": "Returning · 313",
+    "note": "Check both long tips and the notch at the front of the moving panels.",
+    "limit": "Existing pose. The transition is a visual approximation.",
+    "ref": null,
+    "old": "frames/V11/closing15.webp",
+    "now": "frames/V12/closing15.webp",
+    "frame": 313,
+    "pixels": [
+     1400,
+     854
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "trackwidth",
+    "title": "Turn · head on",
+    "note": "The smaller 97 still clears the raised forms under the inlets. Compare the air between each door and tyre.",
+    "limit": "The filmed doors read 19. Track, camera height and leg stance differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      805,
+      1290,
+      1447,
+      708
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V11/trackwidth.webp",
+    "now": "frames/V12/trackwidth.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     715
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turnstance",
+    "title": "Turn · oblique",
+    "note": "Use both main plates and their overlap with the nose leg for a medium-range read.",
+    "limit": "The variant label in the overlay does not identify the visible serial or establish measurements.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0268.jpg",
+     "crop": [
+      796,
+      1305,
+      1520,
+      790
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:28.018",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=268s"
+    },
+    "old": "frames/V11/turnstance.webp",
+    "now": "frames/V12/turnstance.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     709
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "front",
+    "title": "All three wheels",
+    "note": "The number follows the same moving plate on each side. The pose and wheel spacing are held fixed between the renders.",
+    "limit": "Different heading and load. The gear-down angle does not measure the closed cuts.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      805,
+      1290,
+      1447,
+      708
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V11/front.webp",
+    "now": "frames/V12/front.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     576
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "returnR",
+    "title": "Starboard return",
+    "note": "Look for the separation of the plate from the narrow line and the darker lower return.",
+    "limit": "The apparent angle and depth of the lower edge change with camera position.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1181,
+      1450,
+      685,
+      582
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.020",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V11/returnR.webp",
+    "now": "frames/V12/returnR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     881
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "returnL",
+    "title": "Port return",
+    "note": "Check the opposite side of the lower lip with the gear down.",
+    "limit": "Mirrored model view. Only the opposite quarter is clear in the turning shot.",
+    "ref": null,
+    "old": "frames/V11/returnL.webp",
+    "now": "frames/V12/returnL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     881
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "well",
+    "title": "Below · no tanks",
+    "note": "The thin diagonal runs from the yellow brackets to the central field. The physical outer gap remains.",
+    "limit": "Square-on model view. The long diagonal is relief following the aft leaf.",
+    "ref": null,
+    "old": "frames/V11/well.webp",
+    "now": "frames/V12/well.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1111
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "well-rake",
+    "title": "Below · grazing",
+    "note": "Look for a restrained bulge behind the numbers and a separately shaded edge along the moving cover.",
+    "limit": "Oblique illumination exaggerates small changes in height.",
+    "ref": null,
+    "old": "frames/V11/well-rake.webp",
+    "now": "frames/V12/well-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1111
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "under-pair",
+    "title": "Across the full underside",
+    "note": "Check what survives at aircraft scale under both tanks. The four slots should read together.",
+    "limit": "Model-only perspective. No change to the optional tanks in this pass.",
+    "ref": null,
+    "old": "frames/V11/under-pair.webp",
+    "now": "frames/V12/under-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     773
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "meet15L",
+    "title": "Port · closed detail",
+    "note": "Both raised strips taper. The older foot accents stay under them, with one small arc near each end. The cross joint shows between them.",
+    "limit": "Close inspection. Tip contour and material response are provisional.",
+    "ref": null,
+    "old": "frames/V11/meet15L.webp",
+    "now": "frames/V12/meet15L.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     843
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "flush15L",
+    "title": "Port · low angle",
+    "note": "Follow the crown, long boundary and strip shadows along the fuselage.",
+    "limit": "The tight angle exaggerates the remaining long gap.",
+    "ref": null,
+    "old": "frames/V11/flush15L.webp",
+    "now": "frames/V12/flush15L.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     618
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowL-rake",
+    "title": "Port · grazing",
+    "note": "A change of light reveals the aft diagonal, the curved split and the quiet face between them.",
+    "limit": "No matching photograph with this illumination.",
+    "ref": null,
+    "old": "frames/V11/lowL-rake.webp",
+    "now": "frames/V12/lowL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     854
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "plate15L",
+    "title": "Port · number",
+    "note": "Smaller, more isolated characters remain readable with the gear extended. The difference between the two strip profiles is clearer at an angle.",
+    "limit": "Reference door reads 19. Crop chosen for the visible markings, with a different camera roll and perspective.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1577,
+      1372,
+      438,
+      331
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V11/plate15L.webp",
+    "now": "frames/V12/plate15L.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1060
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clips15L",
+    "title": "Port · strip ends",
+    "note": "Check for doubled shadows or strokes at the ends now that the digits no longer run into the raised strip.",
+    "limit": "Tip depth unresolved in the footage. This high magnification is a model check.",
+    "ref": null,
+    "old": "frames/V11/clips15L.webp",
+    "now": "frames/V12/clips15L.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     903
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "meet15R",
+    "title": "Starboard · closed detail",
+    "note": "Both raised strips taper. The older foot accents stay under them, with one small arc near each end. The cross joint shows between them.",
+    "limit": "Close inspection. Tip contour and material response are provisional.",
+    "ref": null,
+    "old": "frames/V11/meet15R.webp",
+    "now": "frames/V12/meet15R.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     843
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "flush15R",
+    "title": "Starboard · low angle",
+    "note": "Follow the crown, long boundary and strip shadows along the fuselage.",
+    "limit": "The tight angle exaggerates the remaining long gap.",
+    "ref": null,
+    "old": "frames/V11/flush15R.webp",
+    "now": "frames/V12/flush15R.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     618
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowR-rake",
+    "title": "Starboard · grazing",
+    "note": "A change of light reveals the aft diagonal, the curved split and the quiet face between them.",
+    "limit": "No matching photograph with this illumination.",
+    "ref": null,
+    "old": "frames/V11/lowR-rake.webp",
+    "now": "frames/V12/lowR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     854
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "plate15R",
+    "title": "Starboard · number",
+    "note": "Smaller, more isolated characters remain readable with the gear extended. The difference between the two strip profiles is clearer at an angle.",
+    "limit": "Reference door reads 19. Crop chosen for the visible markings, with a different camera roll and perspective.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1021,
+      1372,
+      438,
+      331
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V11/plate15R.webp",
+    "now": "frames/V12/plate15R.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1060
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clips15R",
+    "title": "Starboard · strip ends",
+    "note": "Check for doubled shadows or strokes at the ends now that the digits no longer run into the raised strip.",
+    "limit": "Tip depth unresolved in the footage. This high magnification is a model check.",
+    "ref": null,
+    "old": "frames/V11/clips15R.webp",
+    "now": "frames/V12/clips15R.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     903
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "insideL",
+    "title": "Port · end detail up",
+    "note": "The curved band includes one small round mark. Check the area behind it for traces of the older angular strokes.",
+    "limit": "Diagnostic light. Precise end design is estimated.",
+    "ref": null,
+    "old": "frames/V11/insideL.webp",
+    "now": "frames/V12/insideL.webp",
+    "frame": 337,
+    "pixels": [
+     1100,
+     815
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "revealL",
+    "title": "Port · end detail down",
+    "note": "The bright fill reaches under the fuselage, exposing the same accents at the tops of both raised strips.",
+    "limit": "The aircraft in flight only resolves a small dark spot. This brighter view inspects the model.",
+    "ref": null,
+    "old": "frames/V11/revealL.webp",
+    "now": "frames/V12/revealL.webp",
+    "frame": 1,
+    "pixels": [
+     1100,
+     655
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "insideR",
+    "title": "Starboard · end detail up",
+    "note": "The curved band includes one small round mark. Check the area behind it for traces of the older angular strokes.",
+    "limit": "Diagnostic light. Precise end design is estimated.",
+    "ref": null,
+    "old": "frames/V11/insideR.webp",
+    "now": "frames/V12/insideR.webp",
+    "frame": 337,
+    "pixels": [
+     1100,
+     815
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "revealR",
+    "title": "Starboard · end detail down",
+    "note": "The bright fill reaches under the fuselage, exposing the same accents at the tops of both raised strips.",
+    "limit": "The aircraft in flight only resolves a small dark spot. This brighter view inspects the model.",
+    "ref": null,
+    "old": "frames/V11/revealR.webp",
+    "now": "frames/V12/revealR.webp",
+    "frame": 1,
+    "pixels": [
+     1100,
+     655
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "inSet",
+    "title": "Rear inset · closed",
+    "note": "Check the square inset to the right of the small oval. The raised center now sits within the older surround.",
+    "limit": "Shape and depth at this scale are artistic estimates.",
+    "ref": null,
+    "old": "frames/V11/inSet.webp",
+    "now": "frames/V12/inSet.webp",
+    "frame": 337,
+    "pixels": [
+     1100,
+     873
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "inOpen",
+    "title": "Rear inset · deployed",
+    "note": "Follow the same oval and nearby bright center against the wider fixed panel as the two leg covers swing away.",
+    "limit": "The small neighboring strokes and dots are illustrative. The footage does not resolve their count.",
+    "ref": null,
+    "old": "frames/V11/inOpen.webp",
+    "now": "frames/V12/inOpen.webp",
+    "frame": 1,
+    "pixels": [
+     1100,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "studUp",
+    "title": "Forward strip · closed",
+    "note": "The photograph shows a small off-center dark fleck with a paler stroke nearby, a softer round point and a smaller dark mark opposite.",
+    "limit": "This view is rotated. Use the forward strip in the full comparison to orient the detail.",
+    "ref": null,
+    "old": "frames/V11/studUp.webp",
+    "now": "frames/V12/studUp.webp",
+    "frame": 337,
+    "pixels": [
+     1100,
+     769
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "studOut",
+    "title": "Forward strip · deployed",
+    "note": "The fixed strip stays under the belly with the gear down. The side light shows the height of the three marks.",
+    "limit": "The upper catch silhouette and small bright strokes remain provisional.",
+    "ref": null,
+    "old": "frames/V11/studOut.webp",
+    "now": "frames/V12/studOut.webp",
+    "frame": 1,
+    "pixels": [
+     1100,
+     632
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V11",
   "from": "V10",
   "title": "Fin tip, rudder edges and tail-cover finish",

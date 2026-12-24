@@ -85,3 +85,9 @@ Compare `'flashL+'`, `'flashR+'`, `'fortyEight+'`, `'buttonsR^'`, `rubL`, `'upLe
 Draw the two sheets offline with `fin_coat.py` and `end_ink.py`. Run `build.py` on the V10 save and digest with modules `crown_detail fin_coat end_ink`. The rear cap takes the existing fin through the new shell and retains a tapered lip. The movable bright returns are parented to the existing rudder control. No new action is required.
 
 Run `fin_test.py` in background Blender on the reopened copy in addition to the V10 checks. It writes the named parts, fixed contacts, moving samples, strip and return checks to the local tests directory. Inspect `afpCrown`, `portCrown`, `sgCap`, `usCap`, `lowFinL`, `'lowFinR@409'`, `endOn`, `postR`, `chuteSkinL` and `'chuteSkinL!'` beside the [photo notes](../../../evidence/mk1-exterior/log/V11.md).
+
+## V12 · Main covers in the fly-under
+
+Use V11 as input. Draw the center sheet offline with `keel_detail.py`. In a new background Blender process run `build.py` with a fresh tag, V11 digest and modules `door_profile keel_detail`. The first module fits the moving parts at frame 337, the second seats the new relief and paints each cheek in that same pose. Retain the inner lining and action tracks. The original V2 artwork still carries the markings on the plates. See [V12](../../../evidence/mk1-exterior/log/V12.md) for the section boundaries, held trials and camera offset.
+
+Reopen for the regular saved-file, contact and both motion checks. Pay particular attention to 259, 309, 496.5, 498.5 and 547. Inspect `'cut15+'` against the unshifted reference first, then `'row15+'`, `shade15`, `mcDetail`, `meet15L`, `meet15R`, `insideL`, `insideR`, `revealL`, `revealR`, `inSet`, `inOpen`, `studUp`, `studOut` and `trackwidth`. Keep the single tip accent visible in both poses. The edge treatment cannot demonstrate the real moving boundary.
