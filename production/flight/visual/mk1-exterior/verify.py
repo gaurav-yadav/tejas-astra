@@ -259,6 +259,20 @@ def check_images(name,original,parent,b,rec):
             assert delta(parent['material_digests'],b['material_digests'])==[slot('Wing_L')]
             for key in ('geometry','uv','materials','transforms'):
                 assert not delta(parent[key],b[key]),key
+    if 'TJ • V18 • Fairing finish' in b['packed']:
+        links('V18 • Fairing finish',[slot('V8_CoverInner_L')])
+        assert b['images']['TJ • V18 • Fairing finish'][2:]==['Non-Color','CHANNEL_PACKED',1]
+        if 'cover_shape' in rec['modules']:
+            assert rec['modules']==['cover_shape','cover_satin'] and not rec['added']
+            assert set(b['packed'])-set(parent['packed'])=={'TJ • V18 • Fairing finish'}
+            covers={p:{'SM_TJ_V8_'+p+part+'_'+s for part in ('Inner','Outer') for s in 'LR'}
+                    for p in ('Cover','End')}
+            assert set(delta(parent['geometry'],b['geometry']))==covers['Cover']|covers['End']
+            assert set(delta(parent['uv'],b['uv']))==covers['Cover']
+            assert set(delta(parent['material_digests'],b['material_digests']))=={
+                'M_TJ_V8_InsideBand',slot('V8_CoverInner_L'),slot('V8_EndInner_L')}
+            for k in ('materials','face_slots','transforms'):
+                assert not delta(parent[k],b[k]),k
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

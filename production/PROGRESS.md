@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V18 · Underwing covers.** The four underwing covers now sit farther inboard with longer tapers, shorter highlights and distinct moving ends. The optional tanks keep their previous positions. Both sides and both rear panel poses have matching clean and tanked views. [Review](evidence/mk1-exterior/review.html#V18/roll18b/photo) · [Checks and limits](evidence/mk1-exterior/log/V18.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V17 · Underwing paint.** Moves the underside roundels inboard, adds a subdued red boundary and a worn lower finish, and clears the crossed seams at the tip lights. [Review](evidence/mk1-exterior/review.html#V17/dubBelly/photo) · [Checks and limits](evidence/mk1-exterior/log/V17.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V16 · Wing leading edges.** Replaces the narrow front rim with three rounded fixed panels, including the inboard notch, short lower returns and repositioned lettering on both wings. [Review](evidence/mk1-exterior/review.html#V16/awStrip-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V16.md) · [Build history](evidence/mk1-exterior/README.md).

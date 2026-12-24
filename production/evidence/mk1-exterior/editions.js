@@ -1,5 +1,1162 @@
 const BOOK=[
  {
+  "id": "V18",
+  "from": "V17",
+  "title": "Reshaped underwing covers and staggered metal highlights",
+  "short": "Underwing covers",
+  "sha": "00a5e81300fb0e976a63212e511eef93724c3ef1e641b3557844e0d79cb1b88d",
+  "shots": [
+   {
+    "id": "roll18b",
+    "title": "08:42 · Both wings",
+    "note": "Check the four noses, especially the pair closer to the centre. The gaps to the roundels have opened up.",
+    "limit": "The wing and nozzle set the scale. The roll, shadows and rolling highlights make individual ends imprecise.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0522.jpg",
+     "crop": [
+      1427,
+      799,
+      1394,
+      922
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "08:41.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=521s"
+    },
+    "old": "frames/V17/roll18b.webp",
+    "now": "frames/V18/roll18b.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     926
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cloud18",
+    "title": "Four streaks under the wings",
+    "note": "Follow the inside and outside pairs to the rear edge. Each dark break lines up with the long division across the wing.",
+    "limit": "The photograph is published in 2023. Capture date, aircraft identity and optics are uncertain. The display fit differs.",
+    "ref": {
+     "path": "../../../References/Exterior-25/Prokerala-bank.jpg",
+     "crop": [
+      125,
+      16,
+      807,
+      791
+     ],
+     "full": [
+      1008,
+      1024
+     ],
+     "label": "Prokerala · published 13 Feb 2023",
+     "url": "https://www.prokerala.com/news/photos/lca-tejas-at-the-centre-stage-of-india-pavilion-at-aero-india-2023-3385585.html"
+    },
+    "old": "frames/V17/cloud18.webp",
+    "now": "frames/V18/cloud18.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1372
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dubBelly",
+    "title": "Dubai · Full silhouette",
+    "note": "Compare the distance across each pair of covers to the full span. Use both sides to judge the centre.",
+    "limit": "Strong sun and outboard display equipment affect the visible silhouette. The photo does not establish the serial.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      835,
+      962,
+      2185,
+      1398
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V18/before-dubBelly.webp",
+    "now": "frames/V18/dubBelly.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "roll18L",
+    "title": "Port · Front ends",
+    "note": "Compare the inner and outer noses. Both have moved toward the body and start farther forward, most visibly on the longer one.",
+    "limit": "The black wedges are mostly shadow. The height and width of the tapered ends are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0522.jpg",
+     "crop": [
+      2192,
+      903,
+      362,
+      267
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "08:41.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=521s"
+    },
+    "old": "frames/V17/roll18L.webp",
+    "now": "frames/V18/roll18L.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1033
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "roll18R",
+    "title": "Starboard · Front ends",
+    "note": "Compare the inner and outer noses. Both have moved toward the body and start farther forward, most visibly on the longer one.",
+    "limit": "The black wedges are mostly shadow. The height and width of the tapered ends are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0522.jpg",
+     "crop": [
+      2192,
+      1312,
+      367,
+      236
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "08:41.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=521s"
+    },
+    "old": "frames/V17/roll18R.webp",
+    "now": "frames/V18/roll18R.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     900
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cloudL",
+    "title": "Port · Reflections",
+    "note": "The two small marks sit different distances ahead of the dark break. The ends return to the wing with a softer taper.",
+    "limit": "The source resolves a light and dark impression. The shape of the rim and small marks are inferred.",
+    "ref": {
+     "path": "../../../References/Exterior-25/Prokerala-bank.jpg",
+     "crop": [
+      517,
+      361,
+      383,
+      277
+     ],
+     "full": [
+      1008,
+      1024
+     ],
+     "label": "Prokerala · published 13 Feb 2023",
+     "url": "https://www.prokerala.com/news/photos/lca-tejas-at-the-centre-stage-of-india-pavilion-at-aero-india-2023-3385585.html"
+    },
+    "old": "frames/V17/cloudL.webp",
+    "now": "frames/V18/cloudL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1013
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cloudR",
+    "title": "Starboard · Reflections",
+    "note": "The two small marks sit different distances ahead of the dark break. The ends return to the wing with a softer taper.",
+    "limit": "The source resolves a light and dark impression. The shape of the rim and small marks are inferred.",
+    "ref": {
+     "path": "../../../References/Exterior-25/Prokerala-bank.jpg",
+     "crop": [
+      166,
+      224,
+      369,
+      286
+     ],
+     "full": [
+      1008,
+      1024
+     ],
+     "label": "Prokerala · published 13 Feb 2023",
+     "url": "https://www.prokerala.com/news/photos/lca-tejas-at-the-centre-stage-of-india-pavilion-at-aero-india-2023-3385585.html"
+    },
+    "old": "frames/V17/cloudR.webp",
+    "now": "frames/V18/cloudR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1085
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cloudJoin",
+    "title": "Bright squares · Close view",
+    "note": "Find the darker dot, then the strip of pale metal beside it. Compare the narrow grey band on the short section.",
+    "limit": "This is a tight crop of a small source. Use this for position and contrast only.",
+    "ref": {
+     "path": "../../../References/Exterior-25/Prokerala-bank.jpg",
+     "crop": [
+      245,
+      280,
+      199,
+      155
+     ],
+     "full": [
+      1008,
+      1024
+     ],
+     "label": "Prokerala · published 13 Feb 2023",
+     "url": "https://www.prokerala.com/news/photos/lca-tejas-at-the-centre-stage-of-india-pavilion-at-aero-india-2023-3385585.html"
+    },
+    "old": "frames/V17/cloudJoin.webp",
+    "now": "frames/V18/cloudJoin.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1090
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dubWingL",
+    "title": "Port · Lower wing",
+    "note": "Read the fairings relative to the roundel and the little yellow marks alongside the seam.",
+    "limit": "The glint and shadow change the apparent width. One wing is in less direct light.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      1518,
+      995,
+      948,
+      502
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V18/before-dubWingL.webp",
+    "now": "frames/V18/dubWingL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     741
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dubWingR",
+    "title": "Starboard · Lower wing",
+    "note": "Read the fairings relative to the roundel and the little yellow marks alongside the seam.",
+    "limit": "The glint and shadow change the apparent width. One wing is in less direct light.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      1518,
+      1605,
+      948,
+      503
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V18/before-dubWingR.webp",
+    "now": "frames/V18/dubWingR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "roll18a",
+    "title": "08:41 · One second earlier",
+    "note": "Track the same four points through the turn. The long pair starts farther forward.",
+    "limit": "Both frames show one aircraft in one pass. Camera tilt is estimated.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0521.jpg",
+     "crop": [
+      1411,
+      842,
+      1279,
+      840
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "08:41.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=521s"
+    },
+    "old": "frames/V17/roll18a.webp",
+    "now": "frames/V18/roll18a.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     919
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dasRoll",
+    "title": "Aero India · 2015",
+    "note": "The leading taper and rounded stubs are visible in silhouette even in shade.",
+    "limit": "An earlier configuration with different gear under the wing. Roundel and reflection placement differ.",
+    "ref": {
+     "path": "../../../References/Exterior-25/Das-Aero-India-2015.jpg",
+     "crop": [
+      0,
+      0,
+      1399,
+      838
+     ],
+     "full": [
+      1399,
+      838
+     ],
+     "label": "Bikash Das · Aero India 2015",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_MK1.jpg"
+    },
+    "old": "frames/V17/dasRoll.webp",
+    "now": "frames/V18/dasRoll.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     839
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "oldL",
+    "title": "Port · Earlier finish",
+    "note": "Look for the two broad shadows and their dark ends where they meet the moving panels.",
+    "limit": "Oblique, shaded and grainy. The apparent bright spots on this airframe are less consistent with the recent photos.",
+    "ref": {
+     "path": "../../../References/Exterior-25/Das-Aero-India-2015.jpg",
+     "crop": [
+      242,
+      486,
+      407,
+      261
+     ],
+     "full": [
+      1399,
+      838
+     ],
+     "label": "Bikash Das · Aero India 2015",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_MK1.jpg"
+    },
+    "old": "frames/V17/oldL.webp",
+    "now": "frames/V18/oldL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     898
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "oldR",
+    "title": "Starboard · Earlier finish",
+    "note": "Look for the two broad shadows and their dark ends where they meet the moving panels.",
+    "limit": "Oblique, shaded and grainy. The apparent bright spots on this airframe are less consistent with the recent photos.",
+    "ref": {
+     "path": "../../../References/Exterior-25/Das-Aero-India-2015.jpg",
+     "crop": [
+      244,
+      146,
+      375,
+      215
+     ],
+     "full": [
+      1399,
+      838
+     ],
+     "label": "Bikash Das · Aero India 2015",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_MK1.jpg"
+    },
+    "old": "frames/V17/oldR.webp",
+    "now": "frames/V18/oldR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     803
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn20",
+    "title": "LA-5020 · Seen from ahead",
+    "note": "Use the near wing to read the taper and the shadow below the forward end.",
+    "limit": "This is a foreshortened angle. Check the roll for lateral spacing.",
+    "ref": {
+     "path": "../../../References/Exterior-25/GoodReturns-LA5020.jpg",
+     "crop": [
+      0,
+      0,
+      1600,
+      1068
+     ],
+     "full": [
+      1600,
+      1068
+     ],
+     "label": "LA-5020 · Goodreturns",
+     "url": "https://www.goodreturns.in/news/hindustan-aeronautics-will-tejas-aircraft-crash-in-dubai-airshow-impact-hal-share-price-next-week-1471531.html"
+    },
+    "old": "frames/V18/before-turn20.webp",
+    "now": "frames/V18/turn20.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     935
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turnLow",
+    "title": "LA-5020 · Near wing",
+    "note": "Compare the highlight at the rear division with the lighter patch farther up each shape.",
+    "limit": "Light direction, aperture and outboard equipment differ. The glint positions are approximate.",
+    "ref": {
+     "path": "../../../References/Exterior-25/GoodReturns-LA5020.jpg",
+     "crop": [
+      47,
+      412,
+      832,
+      401
+     ],
+     "full": [
+      1600,
+      1068
+     ],
+     "label": "LA-5020 · Goodreturns",
+     "url": "https://www.goodreturns.in/news/hindustan-aeronautics-will-tejas-aircraft-crash-in-dubai-airshow-impact-hal-share-price-next-week-1471531.html"
+    },
+    "old": "frames/V18/before-turnLow.webp",
+    "now": "frames/V18/turnLow.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     675
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cross21-pair",
+    "title": "LA-5021 · With tanks",
+    "note": "Follow the fairings out of the tank shadow. The inner one is partly hidden.",
+    "limit": "Perspective and extra outboard items make exact alignment ambiguous.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      451,
+      392,
+      1213,
+      737
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/before-cross21-pair.webp",
+    "now": "frames/V18/cross21-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     851
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lip21-pair",
+    "title": "LA-5021 · Across the corner",
+    "note": "Look past the curved tip toward the yellow spots beside the rear join.",
+    "limit": "The tank masks part of the relief. Its spacing is unchanged here.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      591,
+      837,
+      510,
+      406
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V18/before-lip21-pair.webp",
+    "now": "frames/V18/lip21-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1115
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "capsLeft",
+    "title": "Port · Both covers",
+    "note": "Check the length, width and taper at this oblique angle.",
+    "limit": "The depth is inferred. The two sides share the same construction.",
+    "ref": null,
+    "old": "frames/V17/capsLeft.webp",
+    "now": "frames/V18/capsLeft.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     721
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "capsRight",
+    "title": "Starboard · Both covers",
+    "note": "Check the length, width and taper at this oblique angle.",
+    "limit": "The depth is inferred. The two sides share the same construction.",
+    "ref": null,
+    "old": "frames/V17/capsRight.webp",
+    "now": "frames/V18/capsRight.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     721
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "capRowL",
+    "title": "Port · Sight along the underside",
+    "note": "Follow the contact along the painted wing and the short break.",
+    "limit": "Studio view from behind. The camera makes the forward ends look thinner.",
+    "ref": null,
+    "old": "frames/V17/capRowL.webp",
+    "now": "frames/V18/capRowL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     861
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "capRowR",
+    "title": "Starboard · Sight along the underside",
+    "note": "Follow the contact along the painted wing and the short break.",
+    "limit": "Studio view from behind. The camera makes the forward ends look thinner.",
+    "ref": null,
+    "old": "frames/V17/capRowR.webp",
+    "now": "frames/V18/capRowR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     861
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "capRowL-pair",
+    "title": "Port · Sight along the underside with tank",
+    "note": "Follow the contact along the painted wing and the short break.",
+    "limit": "Studio view from behind. The camera makes the forward ends look thinner.",
+    "ref": null,
+    "old": "frames/V17/capRowL-pair.webp",
+    "now": "frames/V18/capRowL-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     861
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "capRowR-pair",
+    "title": "Starboard · Sight along the underside with tank",
+    "note": "Follow the contact along the painted wing and the short break.",
+    "limit": "Studio view from behind. The camera makes the forward ends look thinner.",
+    "ref": null,
+    "old": "frames/V17/capRowR-pair.webp",
+    "now": "frames/V18/capRowR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     861
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "capStartL",
+    "title": "Port · Inner profile",
+    "note": "Look at the rounded nose and the slope up to the join.",
+    "limit": "The belly shadow can darken the far shoulder.",
+    "ref": null,
+    "old": "frames/V17/capStartL.webp",
+    "now": "frames/V18/capStartL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     487
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "capStartR",
+    "title": "Starboard · Inner profile",
+    "note": "Look at the rounded nose and the slope up to the join.",
+    "limit": "The belly shadow can darken the far shoulder.",
+    "ref": null,
+    "old": "frames/V17/capStartR.webp",
+    "now": "frames/V18/capStartR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     487
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "capThirdL",
+    "title": "Port · Outer profile",
+    "note": "Use the long reflection to read the curvature around the small patch.",
+    "limit": "Width and height vary gradually. The exact section is an estimate.",
+    "ref": null,
+    "old": "frames/V17/capThirdL.webp",
+    "now": "frames/V18/capThirdL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     545
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "capThirdR",
+    "title": "Starboard · Outer profile",
+    "note": "Use the long reflection to read the curvature around the small patch.",
+    "limit": "Width and height vary gradually. The exact section is an estimate.",
+    "ref": null,
+    "old": "frames/V17/capThirdR.webp",
+    "now": "frames/V18/capThirdR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     545
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "glintL",
+    "title": "Port · Edge of the patch",
+    "note": "The relief breaks the highlight along one edge. The centre stays darker.",
+    "limit": "Illustrative painted relief. Tiny marks are invented for the game view.",
+    "ref": null,
+    "old": "frames/V17/glintL.webp",
+    "now": "frames/V18/glintL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     651
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "glintR",
+    "title": "Starboard · Edge of the patch",
+    "note": "The relief breaks the highlight along one edge. The centre stays darker.",
+    "limit": "Illustrative painted relief. Tiny marks are invented for the game view.",
+    "ref": null,
+    "old": "frames/V17/glintR.webp",
+    "now": "frames/V18/glintR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     651
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tailSlotsL",
+    "title": "Port · Two short ends",
+    "note": "The dark join is set into the surface. Look for the narrow tonal change just behind it.",
+    "limit": "The game poses represent visible motion only.",
+    "ref": null,
+    "old": "frames/V17/tailSlotsL.webp",
+    "now": "frames/V18/tailSlotsL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     684
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tailSlotsR",
+    "title": "Starboard · Two short ends",
+    "note": "The dark join is set into the surface. Look for the narrow tonal change just behind it.",
+    "limit": "The game poses represent visible motion only.",
+    "ref": null,
+    "old": "frames/V17/tailSlotsR.webp",
+    "now": "frames/V18/tailSlotsR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     684
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tailSlotsL-421",
+    "title": "Port · Two short ends · 421",
+    "note": "The dark join is set into the surface. Look for the narrow tonal change just behind it.",
+    "limit": "The game poses represent visible motion only.",
+    "ref": null,
+    "old": "frames/V17/tailSlotsL-421.webp",
+    "now": "frames/V18/tailSlotsL-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     684
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tailSlotsR-421",
+    "title": "Starboard · Two short ends · 421",
+    "note": "The dark join is set into the surface. Look for the narrow tonal change just behind it.",
+    "limit": "The game poses represent visible motion only.",
+    "ref": null,
+    "old": "frames/V17/tailSlotsR-421.webp",
+    "now": "frames/V18/tailSlotsR-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     684
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coatSideL",
+    "title": "Port · Low over the surface",
+    "note": "Judge the height of the taper where it returns to the skin.",
+    "limit": "Extreme low angle. Shadows hide parts of the joint.",
+    "ref": null,
+    "old": "frames/V17/coatSideL.webp",
+    "now": "frames/V18/coatSideL.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     405
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coatSideR",
+    "title": "Starboard · Low over the surface",
+    "note": "Judge the height of the taper where it returns to the skin.",
+    "limit": "Extreme low angle. Shadows hide parts of the joint.",
+    "ref": null,
+    "old": "frames/V17/coatSideR.webp",
+    "now": "frames/V18/coatSideR.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     405
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dustL-rake",
+    "title": "Port · Grazing light",
+    "note": "Low light shows the rounded profiles and shallow patch treatment.",
+    "limit": "A deliberate lighting test.",
+    "ref": null,
+    "old": "frames/V18/before-dustL-rake.webp",
+    "now": "frames/V18/dustL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     851
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "dustR-rake",
+    "title": "Starboard · Grazing light",
+    "note": "Low light shows the rounded profiles and shallow patch treatment.",
+    "limit": "A deliberate lighting test.",
+    "ref": null,
+    "old": "frames/V18/before-dustR-rake.webp",
+    "now": "frames/V18/dustR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     851
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "innL-373",
+    "title": "Port · Inner end in motion · 373",
+    "note": "Check that the short end moves with the existing panel.",
+    "limit": "The narrow joint opens under deflection. The inner recess is simplified.",
+    "ref": null,
+    "old": "frames/V17/innL-373.webp",
+    "now": "frames/V18/innL-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innR-373",
+    "title": "Starboard · Inner end in motion · 373",
+    "note": "Check that the short end moves with the existing panel.",
+    "limit": "The narrow joint opens under deflection. The inner recess is simplified.",
+    "ref": null,
+    "old": "frames/V17/innR-373.webp",
+    "now": "frames/V18/innR-373.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innL-421",
+    "title": "Port · Inner end in motion · 421",
+    "note": "Check that the short end moves with the existing panel.",
+    "limit": "The narrow joint opens under deflection. The inner recess is simplified.",
+    "ref": null,
+    "old": "frames/V17/innL-421.webp",
+    "now": "frames/V18/innL-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innR-421",
+    "title": "Starboard · Inner end in motion · 421",
+    "note": "Check that the short end moves with the existing panel.",
+    "limit": "The narrow joint opens under deflection. The inner recess is simplified.",
+    "ref": null,
+    "old": "frames/V17/innR-421.webp",
+    "now": "frames/V18/innR-421.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastTankL-421-pair",
+    "title": "Port · Beyond the tank · 421",
+    "note": "Follow the inner end where it emerges from behind the optional tank.",
+    "limit": "Occlusion is intentional in this low view.",
+    "ref": null,
+    "old": "frames/V17/pastTankL-421-pair.webp",
+    "now": "frames/V18/pastTankL-421-pair.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     517
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pastTankR-421-pair",
+    "title": "Starboard · Beyond the tank · 421",
+    "note": "Follow the inner end where it emerges from behind the optional tank.",
+    "limit": "Occlusion is intentional in this low view.",
+    "ref": null,
+    "old": "frames/V17/pastTankR-421-pair.webp",
+    "now": "frames/V18/pastTankR-421-pair.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     517
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pairGapL-373-pair-shade",
+    "title": "Port · Tank and inner cover · 373",
+    "note": "Track the upper edge of the tank past the curved fairing. Read the moving end against the distant skin.",
+    "limit": "Soft fill helps separate the shapes in shadow. Only the displayed frame is shown.",
+    "ref": null,
+    "old": "frames/V17/pairGapL-373-pair-shade.webp",
+    "now": "frames/V18/pairGapL-373-pair-shade.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     727
+    ],
+    "paired": true,
+    "light": "Soft light"
+   },
+   {
+    "id": "pairGapR-373-pair-shade",
+    "title": "Starboard · Tank and inner cover · 373",
+    "note": "Track the upper edge of the tank past the curved fairing. Read the moving end against the distant skin.",
+    "limit": "Soft fill helps separate the shapes in shadow. Only the displayed frame is shown.",
+    "ref": null,
+    "old": "frames/V17/pairGapR-373-pair-shade.webp",
+    "now": "frames/V18/pairGapR-373-pair-shade.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     727
+    ],
+    "paired": true,
+    "light": "Soft light"
+   },
+   {
+    "id": "pairGapL-421-pair-shade",
+    "title": "Port · Tank and inner cover · 421",
+    "note": "Track the upper edge of the tank past the curved fairing. Read the moving end against the distant skin.",
+    "limit": "Soft fill helps separate the shapes in shadow. Only the displayed frame is shown.",
+    "ref": null,
+    "old": "frames/V17/pairGapL-421-pair-shade.webp",
+    "now": "frames/V18/pairGapL-421-pair-shade.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     727
+    ],
+    "paired": true,
+    "light": "Soft light"
+   },
+   {
+    "id": "pairGapR-421-pair-shade",
+    "title": "Starboard · Tank and inner cover · 421",
+    "note": "Track the upper edge of the tank past the curved fairing. Read the moving end against the distant skin.",
+    "limit": "Soft fill helps separate the shapes in shadow. Only the displayed frame is shown.",
+    "ref": null,
+    "old": "frames/V17/pairGapR-421-pair-shade.webp",
+    "now": "frames/V18/pairGapR-421-pair-shade.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     727
+    ],
+    "paired": true,
+    "light": "Soft light"
+   },
+   {
+    "id": "spanGapL-373-pair",
+    "title": "Port · Both ends · 373",
+    "note": "Take in both breaks and the tank end at once. Follow the narrow strip of wing between the two covers.",
+    "limit": "The tank obscures part of the inner cover from below. The oblique camera separates its rear end from the moving joints.",
+    "ref": null,
+    "old": "frames/V17/spanGapL-373-pair.webp",
+    "now": "frames/V18/spanGapL-373-pair.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     888
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spanGapR-373-pair",
+    "title": "Starboard · Both ends · 373",
+    "note": "Take in both breaks and the tank end at once. Follow the narrow strip of wing between the two covers.",
+    "limit": "The tank obscures part of the inner cover from below. The oblique camera separates its rear end from the moving joints.",
+    "ref": null,
+    "old": "frames/V17/spanGapR-373-pair.webp",
+    "now": "frames/V18/spanGapR-373-pair.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     888
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spanGapL-421-pair",
+    "title": "Port · Both ends · 421",
+    "note": "Take in both breaks and the tank end at once. Follow the narrow strip of wing between the two covers.",
+    "limit": "The tank obscures part of the inner cover from below. The oblique camera separates its rear end from the moving joints.",
+    "ref": null,
+    "old": "frames/V17/spanGapL-421-pair.webp",
+    "now": "frames/V18/spanGapL-421-pair.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     888
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spanGapR-421-pair",
+    "title": "Starboard · Both ends · 421",
+    "note": "Take in both breaks and the tank end at once. Follow the narrow strip of wing between the two covers.",
+    "limit": "The tank obscures part of the inner cover from below. The oblique camera separates its rear end from the moving joints.",
+    "ref": null,
+    "old": "frames/V17/spanGapR-421-pair.webp",
+    "now": "frames/V18/spanGapR-421-pair.webp",
+    "frame": 421,
+    "pixels": [
+     1400,
+     888
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "seeLower-373-pair",
+    "title": "From behind · Tanks fitted",
+    "note": "Compare the exposed ends with the width of the tank pair as the rear panels move.",
+    "limit": "The ends move with the inherited poses. The tank shells are unchanged.",
+    "ref": null,
+    "old": "frames/V17/seeLower-373-pair.webp",
+    "now": "frames/V18/seeLower-373-pair.webp",
+    "frame": 373,
+    "pixels": [
+     1400,
+     500
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowTail",
+    "title": "Low rear view",
+    "note": "Look for four rounded drops under the thin wing.",
+    "limit": "The body and trailing edges obscure the forward portion.",
+    "ref": null,
+    "old": "frames/V17/lowTail.webp",
+    "now": "frames/V18/lowTail.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     455
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly",
+    "title": "Plan from below",
+    "note": "Check both wings for symmetry. The small colour breaks should remain quiet at this scale.",
+    "limit": "Clean game configuration in neutral light.",
+    "ref": null,
+    "old": "frames/V18/before-belly.webp",
+    "now": "frames/V18/belly.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "top",
+    "title": "Plan from above",
+    "note": "Check that the new forms stay hidden from overhead.",
+    "limit": "This is a control view.",
+    "ref": null,
+    "old": "frames/V18/before-top.webp",
+    "now": "frames/V18/top.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V17",
   "from": "V16",
   "title": "Lower wing paint, roundels and shoulder line",

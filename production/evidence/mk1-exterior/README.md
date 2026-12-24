@@ -2,16 +2,17 @@
 
 [Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
-**Current file · V17** · Lower wing paint, roundels and shoulder line
+**Current file · V18** · Reshaped underwing covers and staggered metal highlights
 
 ```text
-73b97ad46d909f7a54c22128b060cfea2727a26f9273d09ca6fa3d69d5b164bb
+00a5e81300fb0e976a63212e511eef93724c3ef1e641b3557844e0d79cb1b88d
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V18](log/V18.md) | Reshaped underwing covers and staggered metal highlights | [56 matched pairs](review.html#V18/roll18b/photo) · [First still](frames/V18/roll18b.webp) | [File and checks](log/V18.json) |
 | [V17](log/V17.md) | Lower wing paint, roundels and shoulder line | [43 matched pairs](review.html#V17/dubBelly/photo) · [First still](frames/V17/dubBelly.webp) | [File and checks](log/V17.json) |
 | [V16](log/V16.md) | Three shallow leading panels from root notch to tip | [58 matched pairs](review.html#V16/awStrip-pair/photo) · [First still](frames/V16/awStrip-pair.webp) | [File and checks](log/V16.json) |
 | [V15](log/V15.md) | Softening the wing crest and restoring the upper paint | [43 matched pairs](review.html#V15/upperML/photo) · [First still](frames/V15/upperML.webp) | [File and checks](log/V15.json) |
