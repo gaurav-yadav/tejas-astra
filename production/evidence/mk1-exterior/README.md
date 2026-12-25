@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V52** · Nose leg · extension and return
+**Current file · V53** · The free edge behind the nose leg
 
 ```text
-4326f87e0dbf1e9434cbad446fec99f8c8dc53c4197475b38f16ebd8f057ac7e
+2c74699afbe21839157f28397c25c865a4c09142e23442d0e42dd4dcc952ff9b
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V53](log/V53.md) | The free edge behind the nose leg | [28 matched pairs](review.html#V53/portSpur-pair/photo) · [First still](frames/V53/portSpur-pair.webp) | [File and checks](log/V53.json) |
 | [V52](log/V52.md) | Nose leg · extension and return | [44 matched pairs](review.html#V52/side52AJ/photo) · [First still](frames/V52/side52AJ.webp) | [File and checks](log/V52.json) |
 | [V51](log/V51.md) | Nose lights · silver and warm glass | [23 matched pairs](review.html#V51/lamp51A04/photo) · [First still](frames/V51/lamp51A04.webp) | [File and checks](log/V51.json) |
 | [V50](log/V50.md) | The wheel edge from straight ahead | [27 matched pairs](review.html#V50/cut49A04/photo) · [First still](frames/V50/cut49A04.webp) | [File and checks](log/V50.json) |

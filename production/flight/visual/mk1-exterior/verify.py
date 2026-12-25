@@ -370,7 +370,9 @@ def check_images(name,original,parent,b,rec):
         assert left[0]==right[0]==right[1]==['DATA','M_TJ_Lining']
         assert left[1]==['DATA','M_TJ_V14Lining_Lining']
         links('V14 • Nose lining',[left[1][1]])
-        assert b['topology']['SM_TJ_FrontBrace']['islands']==12
+        tab='SM_TJ_FrontBrace'
+        detailed='brace_clip' in rec['modules'] or parent['topology'][tab]['islands']==14
+        assert b['topology'][tab]['islands']==(14 if detailed else 12)
         if 'nose_lining' in rec['modules']:
             assert set(b['packed'])-set(parent['packed'])=={'TJ • V14 • Nose lining'}
             assert not rec['added'] and 'return_frame' in rec['modules']
@@ -1237,7 +1239,8 @@ def review(name,parent):
     if refit:
         arm=['SM_TJ_FrontBrace']
         seats=[q for s in joints['samples'] for q in s['pairs'] if q.get('objects')==arm]
-        assert len(seats)==len(joints['frames']['gear']) and all(q['attached']==q['count']==12 for q in seats)
+        arm_count=b['topology'][arm[0]]['islands']
+        assert len(seats)==len(joints['frames']['gear']) and all(q['attached']==q['count']==arm_count for q in seats)
     if 'TJ • V15 • Wing wash' in b['packed']:
         for side in 'LR':
             marks=[q for s in joints['samples'] for q in s['pairs']
@@ -1379,6 +1382,22 @@ def review(name,parent):
                     assert abs(left['floor']-right['floor'])<1e-6
                     assert max(abs(u-v) for x,y in zip(left['bounds'],right['bounds'])
                                for u,v in zip(x,y))<1e-6
+    if 'brace_clip' in rec['modules']:
+        n='SM_TJ_FrontBrace'
+        assert changed==[n] and rec['modules']==['brace_clip'] and not added
+        for k in ('face_slots','topology','uv'):
+            assert delta(p[k],b[k])==changed,k
+        for k in ('actions','materials','material_digests','transforms','objects','images','visibility',
+                  'owners','trees','packed','emission'):
+            assert b[k]==p[k],k
+        tab=rec['changes']['brace_clip']
+        assert tab['unchanged_points']==1000 and tab['strip']==[1000,1096]
+        assert p['topology'][n]['islands']==12
+        t=b['topology'][n]
+        assert t['vertices']==tab['vertices']==1640 and t['triangles']==tab['triangles']
+        assert t['signed_volume']>0 and t['islands']==14 and t['nonmanifold_edges']==0
+        assert t['inconsistent_winding']==t['zero_area_faces']==0
+        assert b['uv'][n]['active']=='UV_Base'
     motions={k:motion(name,k,refit,bool(stance),new_tread,slide) for k in ('clean','pair')}
     turn=None
     if set(rec['modules']) & {'nose_rim','nose_rubber','nose_tread','wheel_seat'}:

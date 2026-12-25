@@ -1,5 +1,518 @@
 const BOOK=[
  {
+  "id": "V53",
+  "from": "V52",
+  "title": "The free edge behind the nose leg",
+  "short": "Nose brace",
+  "sha": "2c74699afbe21839157f28397c25c865a4c09142e23442d0e42dd4dcc952ff9b",
+  "shots": [
+   {
+    "id": "portSpur-pair",
+    "title": "Port · Lower attachment",
+    "note": "Follow the strip from the dark rolled end to the small pale tab. Check the gap above the strip against the photograph.",
+    "limit": "Different camera, sun angle and nose stance. The hidden profile and far side are estimated.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      1137,
+      1184,
+      803,
+      436
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V52/portSpur-pair.webp",
+    "now": "frames/V53/portSpur-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     592
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "portLink-pair",
+    "title": "Port · Lower strip",
+    "note": "Follow the strip from the dark rolled end to the small pale tab. Check the gap above the strip against the photograph.",
+    "limit": "Different camera, sun angle and nose stance. The hidden profile and far side are estimated.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      935,
+      866,
+      1400,
+      815
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V52/portLink-pair.webp",
+    "now": "frames/V53/portLink-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     635
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "starLink-pair",
+    "title": "Starboard · Lower strip",
+    "note": "Follow the strip from the dark rolled end to the small pale tab. Check the gap above the strip against the photograph.",
+    "limit": "Different camera, sun angle and nose stance. The hidden profile and far side are estimated.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-30.jpg",
+     "crop": [
+      650,
+      1724,
+      1196,
+      436
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Guide 07 · 00:30",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=30s"
+    },
+    "old": "frames/V52/starLink-pair.webp",
+    "now": "frames/V53/starLink-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     397
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "starMark-pair",
+    "title": "Starboard · Lower attachment",
+    "note": "Follow the strip from the dark rolled end to the small pale tab. Check the gap above the strip against the photograph.",
+    "limit": "Different camera, sun angle and nose stance. The hidden profile and far side are estimated.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-30.jpg",
+     "crop": [
+      1102,
+      1738,
+      790,
+      422
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Guide 07 · 00:30",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=30s"
+    },
+    "old": "frames/V52/starMark-pair.webp",
+    "now": "frames/V53/starMark-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     582
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52L",
+    "title": "Port · Strip · 1",
+    "note": "Check the two heads, light catching the outer edge and the short rear support.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V52/clip52L.webp",
+    "now": "frames/V53/clip52L.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52L-205",
+    "title": "Port · Strip · 205",
+    "note": "Check the two heads, light catching the outer edge and the short rear support.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V52/clip52L-205.webp",
+    "now": "frames/V53/clip52L-205.webp",
+    "frame": 205,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52L-217",
+    "title": "Port · Strip · 217",
+    "note": "Check the two heads, light catching the outer edge and the short rear support.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V52/clip52L-217.webp",
+    "now": "frames/V53/clip52L-217.webp",
+    "frame": 217,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bar52L",
+    "title": "Port · Below the strip · 1",
+    "note": "Compare the space between the pale sleeve and the narrow lip as the upper post lifts.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V52/bar52L.webp",
+    "now": "frames/V53/bar52L.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     649
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "end52L",
+    "title": "Port · Folded diagonal · 281",
+    "note": "Check the two heads, light catching the outer edge and the short rear support.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V52/end52L.webp",
+    "now": "frames/V53/end52L.webp",
+    "frame": 281,
+    "pixels": [
+     1090,
+     584
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52R",
+    "title": "Starboard · Strip · 1",
+    "note": "Check the two heads, light catching the outer edge and the short rear support.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V52/clip52R.webp",
+    "now": "frames/V53/clip52R.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52R-205",
+    "title": "Starboard · Strip · 205",
+    "note": "Check the two heads, light catching the outer edge and the short rear support.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V52/clip52R-205.webp",
+    "now": "frames/V53/clip52R-205.webp",
+    "frame": 205,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52R-217",
+    "title": "Starboard · Strip · 217",
+    "note": "Check the two heads, light catching the outer edge and the short rear support.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V52/clip52R-217.webp",
+    "now": "frames/V53/clip52R-217.webp",
+    "frame": 217,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bar52R",
+    "title": "Starboard · Below the strip · 1",
+    "note": "Compare the space between the pale sleeve and the narrow lip as the upper post lifts.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V52/bar52R.webp",
+    "now": "frames/V53/bar52R.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     649
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "end52R",
+    "title": "Starboard · Folded diagonal · 281",
+    "note": "Check the two heads, light catching the outer edge and the short rear support.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V52/end52R.webp",
+    "now": "frames/V53/end52R.webp",
+    "frame": 281,
+    "pixels": [
+     1090,
+     584
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-193",
+    "title": "Before extension · 193",
+    "note": "Check whether the narrow strip still reads as part of the assembly in this wider view.",
+    "limit": "Same V52 motion. The timing of extension and folding is illustrative.",
+    "ref": null,
+    "old": "frames/V52/leg52-193.webp",
+    "now": "frames/V53/leg52-193.webp",
+    "frame": 193,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-205",
+    "title": "Partway out · 205",
+    "note": "Check whether the narrow strip still reads as part of the assembly in this wider view.",
+    "limit": "Same V52 motion. The timing of extension and folding is illustrative.",
+    "ref": null,
+    "old": "frames/V52/leg52-205.webp",
+    "now": "frames/V53/leg52-205.webp",
+    "frame": 205,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-217",
+    "title": "Full extension · 217",
+    "note": "Check whether the narrow strip still reads as part of the assembly in this wider view.",
+    "limit": "Same V52 motion. The timing of extension and folding is illustrative.",
+    "ref": null,
+    "old": "frames/V52/leg52-217.webp",
+    "now": "frames/V53/leg52-217.webp",
+    "frame": 217,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-275",
+    "title": "Folding · 275",
+    "note": "Check whether the narrow strip still reads as part of the assembly in this wider view.",
+    "limit": "Same V52 motion. The timing of extension and folding is illustrative.",
+    "ref": null,
+    "old": "frames/V52/leg52-275.webp",
+    "now": "frames/V53/leg52-275.webp",
+    "frame": 275,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-281",
+    "title": "Half raised · 281",
+    "note": "Check whether the narrow strip still reads as part of the assembly in this wider view.",
+    "limit": "Same V52 motion. The timing of extension and folding is illustrative.",
+    "ref": null,
+    "old": "frames/V52/leg52-281.webp",
+    "now": "frames/V53/leg52-281.webp",
+    "frame": 281,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-286",
+    "title": "Blend complete · 286",
+    "note": "Check whether the narrow strip still reads as part of the assembly in this wider view.",
+    "limit": "Same V52 motion. The timing of extension and folding is illustrative.",
+    "ref": null,
+    "old": "frames/V52/leg52-286.webp",
+    "now": "frames/V53/leg52-286.webp",
+    "frame": 286,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52L-529",
+    "title": "Returning · 529",
+    "note": "Check whether the narrow strip still reads as part of the assembly in this wider view.",
+    "limit": "Same V52 motion. The timing of extension and folding is illustrative.",
+    "ref": null,
+    "old": "frames/V52/leg52L-529.webp",
+    "now": "frames/V53/leg52L-529.webp",
+    "frame": 529,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52L-542",
+    "title": "Down again · 542",
+    "note": "Check whether the narrow strip still reads as part of the assembly in this wider view.",
+    "limit": "Same V52 motion. The timing of extension and folding is illustrative.",
+    "ref": null,
+    "old": "frames/V52/leg52L-542.webp",
+    "now": "frames/V53/leg52L-542.webp",
+    "frame": 542,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52L-601",
+    "title": "Parked height · 601",
+    "note": "Check whether the narrow strip still reads as part of the assembly in this wider view.",
+    "limit": "Same V52 motion. The timing of extension and folding is illustrative.",
+    "ref": null,
+    "old": "frames/V52/leg52L-601.webp",
+    "now": "frames/V53/leg52L-601.webp",
+    "frame": 601,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bar52L-217",
+    "title": "Port from below · 217",
+    "note": "The side view projects the strip against a nearby bracket. Follow its dark end in the lower and oblique views.",
+    "limit": "A tight diagnostic crop. The apparent overlap changes with direction.",
+    "ref": null,
+    "old": "frames/V52/bar52L-217.webp",
+    "now": "frames/V53/bar52L-217.webp",
+    "frame": 217,
+    "pixels": [
+     1090,
+     649
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bar52R-217",
+    "title": "Starboard from below · 217",
+    "note": "The side view projects the strip against a nearby bracket. Follow its dark end in the lower and oblique views.",
+    "limit": "A tight diagnostic crop. The apparent overlap changes with direction.",
+    "ref": null,
+    "old": "frames/V52/bar52R-217.webp",
+    "now": "frames/V53/bar52R-217.webp",
+    "frame": 217,
+    "pixels": [
+     1090,
+     649
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "post53L",
+    "title": "Port under the bracket · 217",
+    "note": "The side view projects the strip against a nearby bracket. Follow its dark end in the lower and oblique views.",
+    "limit": "A tight diagnostic crop. The apparent overlap changes with direction.",
+    "ref": null,
+    "old": "frames/V52/post53L.webp",
+    "now": "frames/V53/post53L.webp",
+    "frame": 217,
+    "pixels": [
+     1090,
+     752
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "post53R",
+    "title": "Starboard under the bracket · 217",
+    "note": "The side view projects the strip against a nearby bracket. Follow its dark end in the lower and oblique views.",
+    "limit": "A tight diagnostic crop. The apparent overlap changes with direction.",
+    "ref": null,
+    "old": "frames/V52/post53R.webp",
+    "now": "frames/V53/post53R.webp",
+    "frame": 217,
+    "pixels": [
+     1090,
+     752
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "post53B",
+    "title": "Between the cheeks · 217",
+    "note": "The side view projects the strip against a nearby bracket. Follow its dark end in the lower and oblique views.",
+    "limit": "A tight diagnostic crop. The apparent overlap changes with direction.",
+    "ref": null,
+    "old": "frames/V52/post53B.webp",
+    "now": "frames/V53/post53B.webp",
+    "frame": 217,
+    "pixels": [
+     1090,
+     849
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V52",
   "from": "V51",
   "title": "Nose leg · extension and return",

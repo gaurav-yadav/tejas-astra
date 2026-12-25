@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V53 · Nose brace.** V53 forms the narrow lip behind the nose leg and adds the pale sleeve tab, with a free dark tip and 28 matched comparisons. [Review](evidence/mk1-exterior/review.html#V53/portSpur-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V53.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V52 · The lights sit closer to the door in flight and more silver shows below them. Check the two diagonals and the earlier wheel path..** The lights sit closer to the short door in flight. The silver shaft extends below them and both dark links follow the upper leg. The sampled tyre positions match the earlier path to within 0.000001 model units. [Review](evidence/mk1-exterior/review.html#V52/side52AJ/photo) · [Checks and limits](evidence/mk1-exterior/log/V52.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V51 · One continuous, stepped reflector behind each window, with a central band when lit. The keyed brightness and housing positions are unchanged..** Both nose lights now have curved silver reflectors, narrow end strips and a warmer central band when lit. The covers and keyed brightness stay fixed. [Review](evidence/mk1-exterior/review.html#V51/lamp51A04/photo) · [Checks and limits](evidence/mk1-exterior/log/V51.md) · [Build history](evidence/mk1-exterior/README.md).

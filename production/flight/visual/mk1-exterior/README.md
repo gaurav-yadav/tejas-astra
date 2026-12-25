@@ -289,3 +289,7 @@ Apply `reflector` alone to V50. Each edited mesh retains its name and existing t
 ## V52 · Nose leg in flight
 
 Apply `slide` alone on V51. Run `slide_check.py` on the saved result before `verify.py`, in addition to the wing, interface and motion checks. The original upper and steering curves stay, with X and Z offset channels in those same actions. Check the three upper-end hooks when changing any fork or shaft topology. Inspect `side52AJ`, `side52PF`, `air52AW+`, both `link52` views and partial poses 205, 217, 275, 281 and 529. The extra Blender deformation needs explicit review when converting the asset for a game.
+
+## V53 · The small tab behind the nose leg
+
+Apply `brace_clip` once after V52. The retained sleeve and upper line on `FrontBrace` carry the existing paint attribute, UVs and original action. The single rolled lip replaces the earlier four nested shells. Compare the free end against f01134, `portSpur+`, `clip52R@217`, `bar52R@217` and `post53B`. Check the 14 connected pieces in all 31 sampled gear poses before approving the visual change.
