@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V39 · Wing reflections.** V39 lets the upper wing breaks catch and lose light across a bank. Both sides retain the paired interruptions, fixed shape and control motion. [Review](evidence/mk1-exterior/review.html#V39/right39-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V39.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V38 · Belly panels.** The underside gains a stepped panel, split amber point and varied finish around the divided patch and four slots. The photo match still shows a dark joint and a small fore-aft offset. [Review](evidence/mk1-exterior/review.html#V38/field38-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V38.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V37 · Closed cap.** The closed right cap now has a shallow inset. A reflection test and a second study with two openings show why the flight view remains uncertain. [Review](evidence/mk1-exterior/review.html#V37/right37/photo) · [Checks and limits](evidence/mk1-exterior/log/V37.md) · [Build history](evidence/mk1-exterior/README.md).

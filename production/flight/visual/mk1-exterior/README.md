@@ -233,3 +233,7 @@ Run `cup_mark` on V36 and reopen for `sill_check.py` alongside the normal checks
 ## V38 · Stepped underside panels
 
 Run `ventral_field_art.py` and then `ventral_panel_art.py` after the V12 web art. The first reproduces the old texture in memory and changes the centre. The second packs only the difference plus the new stepped-panel art. Apply `ventral_panels ventral_finish` on V37 and reopen for `ventral_check.py` before verification. The two welded halves of the amber mark use one shell. The plate and backing share boundary samples. The door-tip bands are neutral in the difference map. Compare `field38+`, `taper38+`, `cut38+`, `join38^` and `park38@303`. See the [review and trials](../../../evidence/mk1-exterior/log/V38.md).
+
+## V39 · Upper wing reflection
+
+Run `rim_light_art.py` with project Python, then apply `rim_light` to V38. It reads the existing wing registration on both sides. Check `'right39+'`, `'left39+'` and `'early39+'` against the [reference notes and trial](../../../evidence/mk1-exterior/log/V39.md). Compare the fixed bank in `'sun39+'` and `'not39+'`, `'dim39~'` and both `bay39` views at 373 and 421. The thin line is a reflection and should fade in shade.

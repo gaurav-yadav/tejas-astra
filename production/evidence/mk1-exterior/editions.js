@@ -1,5 +1,828 @@
 const BOOK=[
  {
+  "id": "V39",
+  "from": "V38",
+  "title": "Interrupted highlights along both upper wing breaks",
+  "short": "Wing reflections",
+  "sha": "81d4c47c36724f5c3b9d393dfcb2d8ba12fc4516c3c13bdacc604a80431a2f8d",
+  "shots": [
+   {
+    "id": "right39-pair",
+    "title": "12:51 · Starboard",
+    "note": "Follow the narrow light along the fixed lip just ahead of the two NO STEP markings. Watch for two wider and five smaller dark interruptions.",
+    "limit": "Local camera fit. The aft corners of the model lie a little farther back in projection. The sun direction is estimated.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      2890,
+      428,
+      619,
+      749
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/right39-pair.webp",
+    "now": "frames/V39/right39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1573
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "left39-pair",
+    "title": "12:51 · Port",
+    "note": "The fixed edge catches the same light on this side. Compare the shorter dark intervals around the division with the longer ones on either side.",
+    "limit": "The fin shadow crosses the inner end and its position is approximate. The crop clips the tip.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      3126,
+      1369,
+      625,
+      791
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/left39-pair.webp",
+    "now": "frames/V39/left39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1645
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "close39-pair",
+    "title": "Half a second later",
+    "note": "The darker patches have a few short bright companions on either side of the join. Look for stronger glints near the roundel.",
+    "limit": "The same aircraft and pass. The lightest points change considerably over a few frames.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18498.jpg",
+     "crop": [
+      2942,
+      128,
+      709,
+      942
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.52",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/close39-pair.webp",
+    "now": "frames/V39/close39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1727
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "early39-pair",
+    "title": "12:50 · Scattered points",
+    "note": "Check the much fainter division before the long glint appears. Several light marks remain.",
+    "limit": "Separate camera fit and a different estimated sun direction. The footage changes exposure and scale as well.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0770.jpg",
+     "crop": [
+      2230,
+      827,
+      620,
+      612
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:50.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=770s"
+    },
+    "old": "frames/V38/early39-pair.webp",
+    "now": "frames/V39/early39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1283
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "both39-pair",
+    "title": "Together · one camera",
+    "note": "Follow the two edges across the frame. Check the inner ends against the fin shadow.",
+    "limit": "Both sides seen from the same whole-aircraft fit. The corners and lettering will drift relative to the local fits.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      2635,
+      312,
+      1198,
+      1848
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/both39-pair.webp",
+    "now": "frames/V39/both39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     2005
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sun39-pair",
+    "title": "Bank · whole aircraft",
+    "note": "Check how much of the line survives with the full aircraft in view. The light at the join depends on the direction of the sun.",
+    "limit": "One estimated light and the existing wide bank camera. Sky colour, exposure and markings differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/sun39-pair.webp",
+    "now": "frames/V39/sun39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     731
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft39-pair",
+    "title": "Across the fin",
+    "note": "Compare the near and far returns against the brightness of the two upper roundels.",
+    "limit": "The shadow on the fin side is approximate. The light line comes from surface reflection.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      2083,
+      388,
+      1757,
+      1651
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/aft39-pair.webp",
+    "now": "frames/V39/aft39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1222
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "not39-pair",
+    "title": "Whole aircraft · second light",
+    "note": "The camera and bank are unchanged from the preceding wide sun view. Only the direction of light changes.",
+    "limit": "Studio control for a reflection. Actual illumination and any footage grading are unknown.",
+    "ref": null,
+    "old": "frames/V38/not39-pair.webp",
+    "now": "frames/V39/not39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     731
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank23",
+    "title": "Port · Aero India",
+    "note": "Use this other wing to compare the long break and the shorter line at the panel split.",
+    "limit": "The 2023 aircraft has other circular marks. The exact layout and brightness are specific to this view.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      177,
+      87,
+      464,
+      371
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V38/bank23.webp",
+    "now": "frames/V39/bank23.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1038
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aeroPlan",
+    "title": "Aero India · whole view",
+    "note": "A light band runs across this photograph. Check whether the trailing edge still reads as a seam.",
+    "limit": "Independent reference. The pose and lighting differ from LA-5021.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      0,
+      0,
+      1440,
+      960
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V38/aeroPlan.webp",
+    "now": "frames/V39/aeroPlan.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     867
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "blue84-pair",
+    "title": "Same pass · original fit",
+    "note": "Return to the earlier camera and diffuse studio light. The full bright line should fade.",
+    "limit": "The reference photograph lies close in time to the brighter frames. The old lighting differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18484.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:50.937",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=770s"
+    },
+    "old": "frames/V38/blue84-pair.webp",
+    "now": "frames/V39/blue84-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     731
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "split39-pair",
+    "title": "The short cross seam",
+    "note": "The bright run breaks just ahead of the short seam. The pale dots sit toward the fixed skin.",
+    "limit": "A closer crop of the right fit. Individual marks occupy just a few source pixels.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      3041,
+      748,
+      285,
+      258
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/split39-pair.webp",
+    "now": "frames/V39/split39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1177
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pair39-pair",
+    "title": "Darker double mark",
+    "note": "There is a little contrast across the lip where the longer paired strokes already existed.",
+    "limit": "The photograph supports the interruption. The inner edges are artwork.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      3048,
+      860,
+      178,
+      167
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/pair39-pair.webp",
+    "now": "frames/V39/pair39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1220
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dot39-pair",
+    "title": "Outer dot",
+    "note": "Look for an isolated pale point just ahead of a short gap in the reflection.",
+    "limit": "The point is less distinct on the lighter studio wing.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18498.jpg",
+     "crop": [
+      3056,
+      330,
+      211,
+      199
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.52",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/dot39-pair.webp",
+    "now": "frames/V39/dot39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1226
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "print39-pair",
+    "title": "Upper lettering",
+    "note": "The existing lettering stays on the moving portion behind the reflection.",
+    "limit": "This tighter view magnifies small differences in the split and the tip.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18498.jpg",
+     "crop": [
+      3025,
+      234,
+      534,
+      477
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.52",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/print39-pair.webp",
+    "now": "frames/V39/print39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1161
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "root39-pair",
+    "title": "Under the fin",
+    "note": "Watch where the edge leaves the shadow. The pale field ends before the wing meets the body.",
+    "limit": "The shadow position depends on the uncalibrated key light.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      3187,
+      1466,
+      367,
+      291
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/root39-pair.webp",
+    "now": "frames/V39/root39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1031
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim39-pair",
+    "title": "Port · outer end",
+    "note": "Follow the broken reflection toward the wingtip. It narrows before the clear lens.",
+    "limit": "The actual tip projects outside the lower edge of the photograph.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      3248,
+      1749,
+      332,
+      391
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V38/rim39-pair.webp",
+    "now": "frames/V39/rim39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1531
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "none39-pair",
+    "title": "12:50 · Small gaps",
+    "note": "Check the pale points around the short transverse division in a darker phase of the flight.",
+    "limit": "Highlights on the real airframe are stronger at a few isolated points.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0770.jpg",
+     "crop": [
+      2362,
+      900,
+      311,
+      356
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:50.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=770s"
+    },
+    "old": "frames/V38/none39-pair.webp",
+    "now": "frames/V39/none39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1488
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dim39-shade",
+    "title": "Starboard · overcast",
+    "note": "Return to the right camera under broad, dim light. Check the painted lip and small strokes with the glint gone.",
+    "limit": "Studio inspection. The reference gives little detail about these small marks.",
+    "ref": null,
+    "old": "frames/V38/dim39-shade.webp",
+    "now": "frames/V39/dim39-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1573
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "blue39-shade",
+    "title": "Port · overcast",
+    "note": "Repeat the port camera with the same soft light. The interrupted edge is still visible.",
+    "limit": "Studio inspection. The reference gives little detail about these small marks.",
+    "ref": null,
+    "old": "frames/V38/blue39-shade.webp",
+    "now": "frames/V39/blue39-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1645
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "avert39-pair",
+    "title": "Starboard · second light",
+    "note": "Repeat the right crop with the light used on the earlier bank. The fixed seam remains darker than the adjoining panels.",
+    "limit": "The earlier photo uses a different camera. This isolates the light direction with the model held still.",
+    "ref": null,
+    "old": "frames/V38/avert39-pair.webp",
+    "now": "frames/V39/avert39-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     1573
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge39",
+    "title": "Viewed from above",
+    "note": "Inspect the tip, roundel and short split from a less oblique angle.",
+    "limit": "Studio inspection. The reference gives little detail about these small marks.",
+    "ref": null,
+    "old": "frames/V38/edge39.webp",
+    "now": "frames/V39/edge39.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     844
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge39-rake",
+    "title": "Top · low light",
+    "note": "Compare with the previous view for coarse banding and false white marks.",
+    "limit": "Studio inspection. The reference gives little detail about these small marks.",
+    "ref": null,
+    "old": "frames/V38/edge39-rake.webp",
+    "now": "frames/V39/edge39-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     844
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "edge39L",
+    "title": "Port outer detail",
+    "note": "At the paired dark marks, compare the fixed end and the moving surface.",
+    "limit": "Studio inspection. The reference gives little detail about these small marks.",
+    "ref": null,
+    "old": "frames/V38/edge39L.webp",
+    "now": "frames/V39/edge39L.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     897
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge39R",
+    "title": "Starboard outer detail",
+    "note": "The same treatment on the right. The tips of the smaller pale marks sit near the edge.",
+    "limit": "Studio inspection. The reference gives little detail about these small marks.",
+    "ref": null,
+    "old": "frames/V38/edge39R.webp",
+    "now": "frames/V39/edge39R.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     897
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lead39L",
+    "title": "Port inner detail",
+    "note": "Check the change across the wider inner interruption.",
+    "limit": "Studio inspection. The reference gives little detail about these small marks.",
+    "ref": null,
+    "old": "frames/V38/lead39L.webp",
+    "now": "frames/V39/lead39L.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     714
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lead39R",
+    "title": "Starboard inner detail",
+    "note": "The dark line still reads across the adjoining fields.",
+    "limit": "Studio inspection. The reference gives little detail about these small marks.",
+    "ref": null,
+    "old": "frames/V38/lead39R.webp",
+    "now": "frames/V39/lead39R.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     714
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bay39L-373",
+    "title": "Port · first pose",
+    "note": "Follow the lip as the rear panels move away from the upper surface.",
+    "limit": "Visual pose test. Real excursions and timing are outside this comparison.",
+    "ref": null,
+    "old": "frames/V38/bay39L-373.webp",
+    "now": "frames/V39/bay39L-373.webp",
+    "frame": 373,
+    "pixels": [
+     1300,
+     665
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bay39R-373",
+    "title": "Starboard · first pose",
+    "note": "Check the rear edge and the short dark gaps through the change of angle.",
+    "limit": "Visual pose test. Real excursions and timing are outside this comparison.",
+    "ref": null,
+    "old": "frames/V38/bay39R-373.webp",
+    "now": "frames/V39/bay39R-373.webp",
+    "frame": 373,
+    "pixels": [
+     1300,
+     665
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bay39L-421",
+    "title": "Port · opposite pose",
+    "note": "The new finish stays on the fixed wing. The printed panel pivots independently.",
+    "limit": "Visual pose test. Real excursions and timing are outside this comparison.",
+    "ref": null,
+    "old": "frames/V38/bay39L-421.webp",
+    "now": "frames/V39/bay39L-421.webp",
+    "frame": 421,
+    "pixels": [
+     1300,
+     665
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bay39R-421",
+    "title": "Starboard · opposite pose",
+    "note": "Look for a stray highlight on the moving end.",
+    "limit": "Visual pose test. Real excursions and timing are outside this comparison.",
+    "ref": null,
+    "old": "frames/V38/bay39R-421.webp",
+    "now": "frames/V39/bay39R-421.webp",
+    "frame": 421,
+    "pixels": [
+     1300,
+     665
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "far39",
+    "title": "Rear quarter",
+    "note": "Check the breadth of the dark line as the two wings recede.",
+    "limit": "Studio inspection. The reference gives little detail about these small marks.",
+    "ref": null,
+    "old": "frames/V38/far39.webp",
+    "now": "frames/V39/far39.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     680
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "far39-421",
+    "title": "Rear quarter · deflected",
+    "note": "Compare both edges in the opposite pose.",
+    "limit": "Visual pose test. Real excursions and timing are outside this comparison.",
+    "ref": null,
+    "old": "frames/V38/far39-421.webp",
+    "now": "frames/V39/far39-421.webp",
+    "frame": 421,
+    "pixels": [
+     1300,
+     680
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pan39-373",
+    "title": "Across both wings",
+    "note": "A shallow angle exposes the lower ends of the panels.",
+    "limit": "Visual pose test. Real excursions and timing are outside this comparison.",
+    "ref": null,
+    "old": "frames/V38/pan39-373.webp",
+    "now": "frames/V39/pan39-373.webp",
+    "frame": 373,
+    "pixels": [
+     1300,
+     586
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowerpair-pair",
+    "title": "Between the tanks",
+    "note": "Control from below the aircraft. The changes should be out of sight.",
+    "limit": "No new underside finish in this pass.",
+    "ref": null,
+    "old": "frames/V39/before-lowerpair-pair.webp",
+    "now": "frames/V39/lowerpair-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1300,
+     528
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "planpair-pair",
+    "title": "Full underside",
+    "note": "Check the lower face, the tank pair and the earlier centre work.",
+    "limit": "The lower returns sample the neutral part of the image.",
+    "ref": null,
+    "old": "frames/V39/before-planpair-pair.webp",
+    "now": "frames/V39/planpair-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1300,
+     839
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V38",
   "from": "V37",
   "title": "Stepped belly panels and varied paint around the slots",

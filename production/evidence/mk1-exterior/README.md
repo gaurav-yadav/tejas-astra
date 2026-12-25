@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V38** · Stepped belly panels and varied paint around the slots
+**Current file · V39** · Interrupted highlights along both upper wing breaks
 
 ```text
-35fa12e1b50cff05c0a7f426ff1c232aacfc2faf81e9ac6abbf664216c16d85c
+81d4c47c36724f5c3b9d393dfcb2d8ba12fc4516c3c13bdacc604a80431a2f8d
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V39](log/V39.md) | Interrupted highlights along both upper wing breaks | [36 matched pairs](review.html#V39/right39-pair/photo) · [First still](frames/V39/right39-pair.webp) | [File and checks](log/V39.json) |
 | [V38](log/V38.md) | Stepped belly panels and varied paint around the slots | [41 matched pairs](review.html#V38/field38-pair/photo) · [First still](frames/V38/field38-pair.webp) | [File and checks](log/V38.json) |
 | [V37](log/V37.md) | A shallow inset on the closed right cap | [25 matched pairs](review.html#V37/right37/photo) · [First still](frames/V37/right37.webp) | [File and checks](log/V37.json) |
 | [V36](log/V36.md) | A notched opening and layered lower frame behind the rear cap | [29 matched pairs](review.html#V36/mouth36-empty/photo) · [First still](frames/V36/mouth36-empty.webp) | [File and checks](log/V36.json) |

@@ -588,6 +588,24 @@ def check_images(name,original,parent,b,rec):
     if 'TJ • V38 • Satin' in b['packed']:
         links('V38 • Satin',[slot('V1_CentreSkin')])
         links('V38 • Pressed panels',[b['materials']['SM_TJ_V2_Belly_Rear'][i][1] for i in (0,3,4)])
+    if 'TJ • V39 • Wing lip' in b['packed']:
+        lip='M_TJ_V8_PaintedReturn'
+        links('V39 • Wing lip',[lip])
+        for side in 'LR':
+            key='SM_TJ_Wing_'+side
+            assert any(row[0]=='UV_V7_Registration' for row in b['uv'][key]['layers'])
+            assert b['materials'][key][3]==['DATA',lip]
+        if 'rim_light' in rec['modules']:
+            assert rec['modules']==['rim_light'] and not rec['added']
+            assert set(b['packed'])-set(parent['packed'])=={'TJ • V39 • Wing lip'}
+            assert b['packed']['TJ • V39 • Wing lip']==sha(W/'art/V39-lip.png')
+            assert b['images']['TJ • V39 • Wing lip'][2:]==['Non-Color','STRAIGHT',1]
+            assert set(b['material_digests'])==set(parent['material_digests'])
+            assert delta(parent['material_digests'],b['material_digests'])==[lip]
+            assert rec['changes']['rim_light']['faces']==[[22,22],[22,22]]
+            for k in ('geometry','uv','materials','face_slots','objects','transforms',
+                      'visibility','topology','actions','owners','emission'):
+                assert parent[k]==b[k],k
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
