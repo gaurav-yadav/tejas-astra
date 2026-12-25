@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V51 · One continuous, stepped reflector behind each window, with a central band when lit. The keyed brightness and housing positions are unchanged..** Both nose lights now have curved silver reflectors, narrow end strips and a warmer central band when lit. The covers and keyed brightness stay fixed. [Review](evidence/mk1-exterior/review.html#V51/lamp51A04/photo) · [Checks and limits](evidence/mk1-exterior/log/V51.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V50 · Nose wheels · face depth and centre shadow.** The nose wheel faces sit closer to the tyres and a rounded dark upright continues across the axle. Wheel positions, tread and motion stay fixed. [Review](evidence/mk1-exterior/review.html#V50/cut49A04/photo) · [Checks and limits](evidence/mk1-exterior/log/V50.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V49 · Nose tyres · tread profile.** Recut both front tyre crowns with five shallow channels based on the narrow tracks in two frontal views. Compared parked, rolling, turned and airborne poses across 29 matched pairs. [Review](evidence/mk1-exterior/review.html#V49/tyres49A04/photo) · [Checks and limits](evidence/mk1-exterior/log/V49.md) · [Build history](evidence/mk1-exterior/README.md).

@@ -281,3 +281,7 @@ Apply `nose_tread` on V48. Reopen the saved result for the standard checks. Capt
 ## V50 · Front wheel seating
 
 Apply `wheel_seat` alone after V49. The axle and both hub sets change in mesh or curve data at frame one. Keep the V49 rubber, controllers and paint. As in V47–49, run `nose_turn.py` against the final paired light and camera set including hub47L and hub47R at 1, 599 and 602 before `verify.py`. The saved interface report must include the rim and tyre comparison for each side at all 31 poses.
+
+## V51 · Paired nose reflectors
+
+Apply `reflector` alone to V50. Each edited mesh retains its name and existing thin window. The keyed lens tree still reads `V1_LampFalloff` on each vertex for the lit pattern. `V51_Silver` feeds the angle-dependent base colour. Inspect both attributes when converting materials. `verify.py` requires a single closed reflector per side, the same brightness keys, a seat on each plate and 31 checks against each existing window.

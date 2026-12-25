@@ -1,5 +1,494 @@
 const BOOK=[
  {
+  "id": "V51",
+  "from": "V50",
+  "title": "Nose lights · silver and warm glass",
+  "short": "One continuous, stepped reflector behind each window, with a central band when lit. The keyed brightness and housing positions are unchanged.",
+  "sha": "fa506ef52b289bac154a1790581b6f5516376de3357b208dcccfb6eb3e80c6c8",
+  "shots": [
+   {
+    "id": "lamp51A04",
+    "title": "04 · Lights off",
+    "note": "Compare the curved reflections above the cooler lower field and the four small marks in the end strips of each housing.",
+    "limit": "These are highlights in reflective glass. Exposure, surroundings and angle can change their colour and shape.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      1988,
+      1600,
+      238,
+      178
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V50/lamp51A04.webp",
+    "now": "frames/V51/lamp51A04.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     785
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lamp51A02",
+    "title": "Warm centre in flight",
+    "note": "A bright central band and softer glints toward opposite ends replace the two separate pools of light in each housing.",
+    "limit": "The camera fits the two lamp faces locally. Glare and motion blur obscure the reflector inside. The wider leg view exposes the fit error.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01502.jpg",
+     "crop": [
+      1332,
+      665,
+      562,
+      368
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:02.646",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=62s"
+    },
+    "old": "frames/V50/lamp51A02.webp",
+    "now": "frames/V51/lamp51A02.webp",
+    "frame": 565,
+    "pixels": [
+     1050,
+     688
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lamp51A19",
+    "title": "19 · Taxi",
+    "note": "Watch the changing reflections in the stepped upper part and the dark return in the lower half. The two stacks stay separate.",
+    "limit": "These are highlights in reflective glass. Exposure, surroundings and angle can change their colour and shape.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1391,
+      1537,
+      262,
+      215
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V50/lamp51A19.webp",
+    "now": "frames/V51/lamp51A19.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     862
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lamp51A47",
+    "title": "Second illuminated view",
+    "note": "Look for a short, bright centre on each side of the post. The corners are softer and warmer.",
+    "limit": "The camera fits the two lamp faces locally. Glare and motion blur obscure the reflector inside. The wider leg view exposes the fit error. The two shots may share footage.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f03747.jpg",
+     "crop": [
+      1375,
+      1304,
+      444,
+      288
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "02:36.281",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=156s"
+    },
+    "old": "frames/V50/lamp51A47.webp",
+    "now": "frames/V51/lamp51A47.webp",
+    "frame": 565,
+    "pixels": [
+     1050,
+     681
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose51A02",
+    "title": "Longer view · takeoff",
+    "note": "Check the lit band against the apparent length of the leg and the exposed front faces of the boxes.",
+    "limit": "Same local camera as the lamp enlargement. The gap above the lights is visibly larger on the unweighted model. The doors and wheels were left in place.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01502.jpg",
+     "crop": [
+      1064,
+      320,
+      1080,
+      1090
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:02.646",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=62s"
+    },
+    "old": "frames/V50/nose51A02.webp",
+    "now": "frames/V51/nose51A02.webp",
+    "frame": 565,
+    "pixels": [
+     1050,
+     1060
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose51A47",
+    "title": "Longer view · second crop",
+    "note": "Check the gap above and below the lights. The lower metal glint is clear in the frame.",
+    "limit": "Same local camera as the lamp enlargement. The gap above the lights is visibly larger on the unweighted model. The doors and wheels were left in place.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f03747.jpg",
+     "crop": [
+      1082,
+      929,
+      980,
+      1012
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "02:36.281",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=156s"
+    },
+    "old": "frames/V50/nose51A47.webp",
+    "now": "frames/V51/nose51A47.webp",
+    "frame": 565,
+    "pixels": [
+     1050,
+     1084
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose49A04",
+    "title": "04 · Wider leg",
+    "note": "Compare the height and separation of the two lights with the central post. Both models use the original wider camera.",
+    "limit": "The model’s lighter axle and amount of visible rim still differ. This view keeps the earlier projection.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      1860,
+      1360,
+      510,
+      635
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V51/before-nose49A04.webp",
+    "now": "frames/V51/nose49A04.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     1307
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose49A19",
+    "title": "19 · Wider leg",
+    "note": "Compare the height and separation of the two lights with the central post. Both models use the original wider camera.",
+    "limit": "The apparent height of the fork and the size of the centre gap remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1296,
+      1287,
+      476,
+      635
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V51/before-nose49A19.webp",
+    "now": "frames/V51/nose49A19.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     1401
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stack51L",
+    "title": "Port · Glass",
+    "note": "The end straps sit under one thin outer cover. Check the upper arcs and the soft lower reflection.",
+    "limit": "Studio enlargement. The relief is an interpretation of the reflected bands.",
+    "ref": null,
+    "old": "frames/V50/stack51L.webp",
+    "now": "frames/V51/stack51L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     1026
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stack51L-145",
+    "title": "Port · Lights on",
+    "note": "Same camera with the original light animation on. The ends glow less than the core.",
+    "limit": "Frame 145. The illumination pattern is painted into the moving mesh as a colour attribute.",
+    "ref": null,
+    "old": "frames/V50/stack51L-145.webp",
+    "now": "frames/V51/stack51L-145.webp",
+    "frame": 145,
+    "pixels": [
+     1050,
+     1026
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "box51L-rake",
+    "title": "Port · Oblique",
+    "note": "The cool tint fades as the surrounding light fills the glass. Check the fasteners against the surround.",
+    "limit": "Grazing light. The posts, mounts and casings have the same shape as V50.",
+    "ref": null,
+    "old": "frames/V50/box51L-rake.webp",
+    "now": "frames/V51/box51L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     671
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "arrive51",
+    "title": "Port · Approach",
+    "note": "Read both lights at a wider angle against the wheel spacing.",
+    "limit": "Unweighted leg at frame 565. Studio lighting.",
+    "ref": null,
+    "old": "frames/V50/arrive51.webp",
+    "now": "frames/V51/arrive51.webp",
+    "frame": 565,
+    "pixels": [
+     1050,
+     549
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stack51R",
+    "title": "Starboard · Glass",
+    "note": "The end straps sit under one thin outer cover. Check the upper arcs and the soft lower reflection.",
+    "limit": "Studio enlargement. The relief is an interpretation of the reflected bands.",
+    "ref": null,
+    "old": "frames/V50/stack51R.webp",
+    "now": "frames/V51/stack51R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     1026
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stack51R-145",
+    "title": "Starboard · Lights on",
+    "note": "Same camera with the original light animation on. The ends glow less than the core.",
+    "limit": "Frame 145. The illumination pattern is painted into the moving mesh as a colour attribute.",
+    "ref": null,
+    "old": "frames/V50/stack51R-145.webp",
+    "now": "frames/V51/stack51R-145.webp",
+    "frame": 145,
+    "pixels": [
+     1050,
+     1026
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "box51R-rake",
+    "title": "Starboard · Oblique",
+    "note": "The cool tint fades as the surrounding light fills the glass. Check the fasteners against the surround.",
+    "limit": "Grazing light. The posts, mounts and casings have the same shape as V50.",
+    "ref": null,
+    "old": "frames/V50/box51R-rake.webp",
+    "now": "frames/V51/box51R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     671
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "arrive51R",
+    "title": "Starboard · Approach",
+    "note": "Read both lights at a wider angle against the wheel spacing.",
+    "limit": "Unweighted leg at frame 565. Studio lighting.",
+    "ref": null,
+    "old": "frames/V50/arrive51R.webp",
+    "now": "frames/V51/arrive51R.webp",
+    "frame": 565,
+    "pixels": [
+     1050,
+     549
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lamphead",
+    "title": "Both sides · Parked",
+    "note": "Read both the curved upper fields and the darker centres low in the glass.",
+    "limit": "Unlit studio check. The dark areas are a reflection treatment.",
+    "ref": null,
+    "old": "frames/V50/lamphead.webp",
+    "now": "frames/V51/lamphead.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     700
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lamphead-rake",
+    "title": "Both sides · Raking light",
+    "note": "Compare the small changes in the reflected light across the two windows.",
+    "limit": "The camera is fixed. Exterior lighting changes.",
+    "ref": null,
+    "old": "frames/V50/lamphead-rake.webp",
+    "now": "frames/V51/lamphead-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     700
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "lamphead-145",
+    "title": "Both sides · Lit",
+    "note": "Follow the light from top corner to central band to lower return.",
+    "limit": "Frame 145 with the same camera as the parked shot.",
+    "ref": null,
+    "old": "frames/V50/lamphead-145.webp",
+    "now": "frames/V51/lamphead-145.webp",
+    "frame": 145,
+    "pixels": [
+     1050,
+     700
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lampface-145",
+    "title": "From the left",
+    "note": "Compare the upright bezels and the changes in projected width of each illuminated field.",
+    "limit": "Frame 145. The appearance indicates a light state only.",
+    "ref": null,
+    "old": "frames/V50/lampface-145.webp",
+    "now": "frames/V51/lampface-145.webp",
+    "frame": 145,
+    "pixels": [
+     1050,
+     691
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "on51",
+    "title": "From ahead in flight",
+    "note": "The front-facing glints sit at the same height across the leg.",
+    "limit": "Wide core and return pattern estimated from two moving shots.",
+    "ref": null,
+    "old": "frames/V50/on51.webp",
+    "now": "frames/V51/on51.webp",
+    "frame": 565,
+    "pixels": [
+     1050,
+     701
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "on51-shade",
+    "title": "Lower light",
+    "note": "Check the strength of the warm band against darker surroundings.",
+    "limit": "Illustrative studio exposure. The output has no photometric calibration.",
+    "ref": null,
+    "old": "frames/V50/on51-shade.webp",
+    "now": "frames/V51/on51-shade.webp",
+    "frame": 565,
+    "pixels": [
+     1050,
+     701
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "lamps",
+    "title": "Full leg · Oblique",
+    "note": "Assess the two lamps against the wheel and door faces at an oblique angle.",
+    "limit": "Earlier studio camera at frame 565. No changes to the moving supports.",
+    "ref": null,
+    "old": "frames/V50/lamps.webp",
+    "now": "frames/V51/lamps.webp",
+    "frame": 565,
+    "pixels": [
+     1050,
+     719
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V50",
   "from": "V49",
   "title": "The wheel edge from straight ahead",

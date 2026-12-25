@@ -1288,6 +1288,36 @@ def review(name,parent):
         assert len([1 for sample in joints['samples'] for r in sample['pairs']
                     if r.get('a') in lips and r.get('b') in tyres and
                     not r['triangle_pairs'] and min(r['a_to_b'],r['b_to_a'])>.0005])==62
+    if 'reflector' in rec['modules']:
+        assert rec['modules']==['reflector'] and not rec['added']
+        assert changed==['SM_TJ_LightGlass_L','SM_TJ_LightGlass_R']
+        for k in ('uv','topology','materials','face_slots'):
+            assert delta(p[k],b[k])==changed,k
+        assert delta(p['material_digests'],b['material_digests'])==['M_TJ_Lens']
+        assert delta(p['trees'],b['trees'])==['materials/M_TJ_Lens/node_tree']
+        for k in ('actions','objects','visibility','transforms','owners','packed','images','emission'):
+            assert p[k]==b[k],k
+        for n in changed:
+            sd=n[-1]
+            model=rec['changes']['reflector'][sd]
+            assert model['name']==n
+            t=b['topology'][n]
+            assert t['triangles']==model['triangles'] and t['vertices']==model['vertices']
+            assert t['islands']==1 and t['signed_volume']>0 and not t['nonmanifold_edges']
+            assert not t['inconsistent_winding'] and not t['zero_area_faces']
+            assert b['objects'][n]['parent']=='CTRL_TJ_Light_'+sd
+            assert b['materials'][n]==p['materials'][n]+[['DATA','M_TJ_V3_NoseLeg_YokeCast']]
+            assert b['uv'][n]['active']=='UV_Base'
+            gear=[x for x in joints['samples'] if x['frame'] in joints['frames']['gear']]
+            assert [x['frame'] for x in gear]==joints['frames']['gear'] and len(gear)==31
+            for sample in gear:
+                def lamp_pair(item):
+                    return next(row for row in sample['pairs'] if {row.get('a'),row.get('b')}=={n,'SM_TJ_'+item+'_'+sd})
+                seat=lamp_pair('LightFace')
+                assert len(seat['island_gaps'])==1 and seat['island_gaps'][0]<.0001
+                assert not seat['behind_0015']
+                cover=lamp_pair('V1_LampCover')
+                assert not cover['triangle_pairs'] and min(cover['a_to_b'],cover['b_to_a'])>.0005
     motions={k:motion(name,k,refit,bool(stance),new_tread) for k in ('clean','pair')}
     turn=None
     if set(rec['modules']) & {'nose_rim','nose_rubber','nose_tread','wheel_seat'}:
