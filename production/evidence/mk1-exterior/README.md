@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V44** · Broken rows and wear on the wing roots
+**Current file · V45** · Two inboard markings and a worn seam
 
 ```text
-ecdf463f65d8266d837cbe98d06c9395b88fda4211205ed8cb53b211be213284
+e7450700900303e1bfa5fbe1c133426912752eda3f9b1104d96595c06582cd7a
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V45](log/V45.md) | Two inboard markings and a worn seam | [27 matched pairs](review.html#V45/bank45/photo) · [First still](frames/V45/bank45.webp) | [File and checks](log/V45.json) |
 | [V44](log/V44.md) | Broken rows and wear on the wing roots | [27 matched pairs](review.html#V44/near44-pair/photo) · [First still](frames/V44/near44-pair.webp) | [File and checks](log/V44.json) |
 | [V43](log/V43.md) | Tapered shoulders above both wing roots | [30 matched pairs](review.html#V43/bar43R/photo) · [First still](frames/V43/bar43R.webp) | [File and checks](log/V43.json) |
 | [V42](log/V42.md) | The left shoulder circle and two small marks | [23 matched pairs](review.html#V42/profile42L/photo) · [First still](frames/V42/profile42L.webp) | [File and checks](log/V42.json) |

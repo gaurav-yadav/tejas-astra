@@ -689,6 +689,31 @@ def check_images(name,original,parent,b,rec):
                 assert a['active']==z['active'] and a['layers']==z['layers'][:-1]
                 assert z['layers'][-1][0]=='UV_V44_Root'
                 assert paint['layers'][n]>0
+    if 'TJ • V45 • Inboard finish' in b['packed']:
+        names=[slot(n)for n in ('Cheek_L','ShoulderRamp_L','Wing_L','Body')]
+        links('V45 • Inboard finish',names)
+        if 'inboard' in rec['modules']:
+            assert rec['modules']==['inboard'] and not rec['added']
+            edits=rec['changes']['inboard']
+            key='TJ • V45 • Inboard finish'
+            assert set(b['packed'])-set(parent['packed'])=={key}
+            assert edits['map']==key and b['packed'][key]==sha(W/'art/V45-inboard.png')
+            assert b['images'][key][2:]==['Non-Color','CHANNEL_PACKED',4]
+            assert sorted(edits['materials'])==sorted(names)
+            assert set(b['material_digests'])==set(parent['material_digests'])
+            assert delta(parent['material_digests'],b['material_digests'])==sorted(names)
+            for k in ('geometry','objects','materials','topology','face_slots','actions',
+                      'transforms','owners','emission','visibility'):
+                assert b[k]==parent[k],k
+            parts=['SM_TJ_Body','SM_TJ_Cheek_L','SM_TJ_ShoulderRamp_L']
+            assert delta(parent['uv'],b['uv'])==parts==sorted(edits['charts'])
+            for part,chart in zip(parts,['UV_V6_Shoulder','UV_V44_Root','UV_V44_Root']):
+                a,c=parent['uv'][part],b['uv'][part]
+                assert a['active']==c['active']
+                assert [x[:2]for x in a['layers']]==[x[:2]for x in c['layers']]
+                assert [p[0]for p,q in zip(a['layers'],c['layers'])if p!=q]==[chart]
+            assert len(edits['charts'][parts[0]]['points'])==4
+            assert [edits['charts'][n]['added']for n in parts[1:]]==[8,30]
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
@@ -816,6 +841,16 @@ def review(name,parent):
             assert all(q['overlaps'].values()) and not q['other'] and not q['crossings']
             assert min(q['crown'])>.0001 and min(q['uv'])>0
             assert len(q['edge'])==4 and all(v['heights'][1]<-.00001 for v in q['edge'].values())
+    if 'inboard' in rec['modules']:
+        reg=read(W/f'tests/{name}-inboard.json')
+        assert reg['source']==b['source'] and reg['check']==sha(Path(__file__).with_name('inboard_check.py'))
+        areas=reg['areas']
+        assert areas['pale']['owners']=={'Cheek_L':256} and areas['red']['owners']=={'Body':256}
+        assert areas['step']['owners']=={'Cheek_L':33,'Wing_L':103,'ShoulderRamp_L':11}
+        assert max(r['worst']for r in areas.values())<.0001
+        prior=read(W/f'tests/{name}-root.json')
+        assert prior['source']==b['source'] and prior['check']==sha(Path(__file__).with_name('root_check.py'))
+        assert all(q['worst']<.0001 and not q['missing']for q in prior['sides'].values())
     grille=None
     if 'shoulder_grille' in rec['modules']:
         assert rec['modules']==['shoulder_grille'] and not added

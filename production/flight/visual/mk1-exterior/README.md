@@ -257,3 +257,7 @@ Apply `shoulder_ledge` to the V42 save. Reopen with `ledge_check.py` as well as 
 ## V44 · Wing-root impressions
 
 Run `root_patch_art.py` with project Python. Apply `root_shade root_patch` in that order on V43. Reopen the save for `ledge_check.py`, `root_check.py` and the standard checks. Compare `near44+`, `edge44+`, `root44R`, `plan44L`, `close44R`, `aft43R`, `tip43R` and `shade43L^`. The earlier wing row stays continuous through the field. [V44 notes](../../../evidence/mk1-exterior/log/V44.md) cover the photographic limits and the revision after review.
+
+## V45 · Inboard circle and panel
+
+Generate the packed sheet with `inboard_art.py`, then apply `inboard` on V44. Run `inboard_check.py` and `root_check.py` on the saved model with the standard checks. Compare `bank45`, `near45+`, `turn45C+`, `line45`, `pin45L`, `wine45`, `tarnish45` and the matching starboard checks. Both diagonals should meet the panel at its perimeter. [V45 notes](../../../evidence/mk1-exterior/log/V45.md) explain the left-side choice and the remaining brightness and wear estimates.

@@ -1,5 +1,586 @@
 const BOOK=[
  {
+  "id": "V45",
+  "from": "V44",
+  "title": "Two inboard markings and a worn seam",
+  "short": "Left shoulder",
+  "sha": "e7450700900303e1bfa5fbe1c133426912752eda3f9b1104d96595c06582cd7a",
+  "shots": [
+   {
+    "id": "bank45",
+    "title": "LA-5018 · Two inboard marks",
+    "note": "Follow the red spot on the body and the light ring on the cheek. Both lie inside the red rule, behind the shoulder strip.",
+    "limit": "The camera fits the grille and strip. The rule and farther marks still show greater drift.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1616,
+      1229,
+      840,
+      536
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V44/bank45.webp",
+    "now": "frames/V45/bank45.webp",
+    "frame": 337,
+    "pixels": [
+     1140,
+     727
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "near45-pair",
+    "title": "12:51.85 · Second aircraft",
+    "note": "Compare the spot, pale rim, scattered marks and the dark patch beneath the red.",
+    "limit": "An estimated long lens from the roll. The shot is attributed to LA-5021.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18506.jpg",
+     "crop": [
+      1542,
+      910,
+      602,
+      432
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.85",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V44/near45-pair.webp",
+    "now": "frames/V45/near45-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1140,
+     818
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank45C",
+    "title": "Ministry photo · Detail",
+    "note": "The rim has dark impressions around a quieter centre. A short vertical mark appears inside the red circle.",
+    "limit": "A close enlargement of the first picture. Exact subdivisions and highlight positions are estimated.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1965,
+      1253,
+      415,
+      351
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V44/bank45C.webp",
+    "now": "frames/V45/bank45C.webp",
+    "frame": 337,
+    "pixels": [
+     1140,
+     964
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank45W",
+    "title": "Ministry photo · Panel edges",
+    "note": "Trace the rectangle by the strip tip and the local change in colour where two edges cross.",
+    "limit": "Foreshortening and shadow limit where its corners should land on the painted root.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1842,
+      1319,
+      500,
+      299
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V44/bank45W.webp",
+    "now": "frames/V45/bank45W.webp",
+    "frame": 337,
+    "pixels": [
+     1140,
+     682
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn45-pair",
+    "title": "12:51 · In the roll",
+    "note": "Check the placement of the pale dot between the other marks and the wing boundary.",
+    "limit": "The camera is a local estimate from the grille and dark strip. Rotation makes the fuselage much darker in the video.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      2015,
+      1211,
+      471,
+      301
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V44/turn45-pair.webp",
+    "now": "frames/V45/turn45-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1140,
+     729
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "near45C-pair",
+    "title": "12:51.85 · Separation",
+    "note": "The new red mark clears the earlier generic hatch and stencil. Look for the smaller dark centre.",
+    "limit": "The two bank frames share the same sequence. The small dark patch is interpreted as a change in tone.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18506.jpg",
+     "crop": [
+      1668,
+      957,
+      396,
+      290
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.85",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V44/near45C-pair.webp",
+    "now": "frames/V45/near45C-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1140,
+     835
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn45C-pair",
+    "title": "12:51 · Close",
+    "note": "Check the two new marks against the aft end of the strip.",
+    "limit": "The coarse video pixels soften edges and merge individual points.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      2122,
+      1232,
+      305,
+      206
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V44/turn45C-pair.webp",
+    "now": "frames/V45/turn45C-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1140,
+     770
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn45W-pair",
+    "title": "12:51 · Wider view",
+    "note": "Compare the upper and lower circles and their distance from the body.",
+    "limit": "The red circles farther out on the wing retain the earlier registration from a wider fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      1856,
+      1225,
+      714,
+      386
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V44/turn45W-pair.webp",
+    "now": "frames/V45/turn45W-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1140,
+     616
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "outer45",
+    "title": "LA-5018 · Wider view",
+    "note": "Compare the inboard group with the existing larger wing artwork.",
+    "limit": "The previous whole-aircraft bank estimate has more drift around the fuselage. The camera is orthographic.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1382,
+      1080,
+      1664,
+      1060
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V44/outer45.webp",
+    "now": "frames/V45/outer45.webp",
+    "frame": 337,
+    "pixels": [
+     1140,
+     726
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperMR",
+    "title": "LA-5018 · Other side",
+    "note": "Check the far shoulder at its original angle. The new paint is confined to the near side.",
+    "limit": "The opposite root is compressed behind the body and partly hidden. The presence of equivalent markings there is open.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1362,
+      130,
+      1458,
+      1095
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V44/upperMR.webp",
+    "now": "frames/V45/upperMR.webp",
+    "frame": 337,
+    "pixels": [
+     1140,
+     856
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pin45L",
+    "title": "Left · Field",
+    "note": "Check the pale edge against the dividing line in the grey.",
+    "limit": "Inspection light. Local colour, shape, wear and depth are visual estimates.",
+    "ref": null,
+    "old": "frames/V44/pin45L.webp",
+    "now": "frames/V45/pin45L.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     713
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wine45",
+    "title": "Body spot",
+    "note": "Check the red circle and the dark centre. The old hatch outline should be gone.",
+    "limit": "Inspection light. Local colour, shape, wear and depth are visual estimates.",
+    "ref": null,
+    "old": "frames/V44/wine45.webp",
+    "now": "frames/V45/wine45.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     727
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tarnish45",
+    "title": "Pale rim",
+    "note": "Look for the dark impressions, light edge wear and the satin centre.",
+    "limit": "Inspection light. Local colour, shape, wear and depth are visual estimates.",
+    "ref": null,
+    "old": "frames/V44/tarnish45.webp",
+    "now": "frames/V45/tarnish45.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     727
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line45",
+    "title": "Short panel",
+    "note": "Check where each diagonal meets the two panel sides. The narrow streak is strongest at the aft edge.",
+    "limit": "Inspection light. Local colour, shape, wear and depth are visual estimates.",
+    "ref": null,
+    "old": "frames/V44/line45.webp",
+    "now": "frames/V45/line45.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     727
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "peer45",
+    "title": "Left · Fuselage",
+    "note": "The old label is suppressed locally and the adjacent marking remains visible.",
+    "limit": "Inspection light. Local colour, shape, wear and depth are visual estimates.",
+    "ref": null,
+    "old": "frames/V44/peer45.webp",
+    "now": "frames/V45/peer45.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     727
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "heads45L",
+    "title": "Left · Upper edge",
+    "note": "Compare the red and pale points against the small new panel.",
+    "limit": "Inspection light. Local colour, shape, wear and depth are visual estimates.",
+    "ref": null,
+    "old": "frames/V44/heads45L.webp",
+    "now": "frames/V45/heads45L.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     637
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "side45L",
+    "title": "Left · Broadside",
+    "note": "The older stencil and hatch below the red spot have been cleared.",
+    "limit": "Inspection light. Local colour, shape, wear and depth are visual estimates.",
+    "ref": null,
+    "old": "frames/V44/side45L.webp",
+    "now": "frames/V45/side45L.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     587
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "group45L",
+    "title": "Left · Whole group",
+    "note": "Look from the forward red circle, past the grille to the new pair.",
+    "limit": "Inspection light. Local colour, shape, wear and depth are visual estimates.",
+    "ref": null,
+    "old": "frames/V44/group45L.webp",
+    "now": "frames/V45/group45L.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     597
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "back45L",
+    "title": "Left · From behind",
+    "note": "Check that the ring remains circular from behind the wing.",
+    "limit": "Inspection light. Local colour, shape, wear and depth are visual estimates.",
+    "ref": null,
+    "old": "frames/V44/back45L.webp",
+    "now": "frames/V45/back45L.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     678
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "heads45L-rake",
+    "title": "Left · Grazing view",
+    "note": "Check the light on the rim, panel edges and extended line.",
+    "limit": "Inspection light. Local colour, shape, wear and depth are visual estimates.",
+    "ref": null,
+    "old": "frames/V44/heads45L-rake.webp",
+    "now": "frames/V45/heads45L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     637
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "group45L-rake",
+    "title": "Left · Low sun",
+    "note": "Compare both red marks and the warm specks under a low light.",
+    "limit": "Inspection light. Local colour, shape, wear and depth are visual estimates.",
+    "ref": null,
+    "old": "frames/V44/group45L-rake.webp",
+    "now": "frames/V45/group45L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     597
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "heads45R",
+    "title": "Right · Upper edge",
+    "note": "Check for stray paint or disturbed shading across the right shoulder.",
+    "limit": "The right side is unchanged pending clearer reference.",
+    "ref": null,
+    "old": "frames/V44/heads45R.webp",
+    "now": "frames/V45/heads45R.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     637
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "side45R",
+    "title": "Right · Broadside",
+    "note": "Check for stray paint or disturbed shading across the right shoulder.",
+    "limit": "The right side is unchanged pending clearer reference.",
+    "ref": null,
+    "old": "frames/V44/side45R.webp",
+    "now": "frames/V45/side45R.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     587
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pin45R",
+    "title": "Right · Detail",
+    "note": "Check for stray paint or disturbed shading across the right shoulder.",
+    "limit": "The right side is unchanged pending clearer reference.",
+    "ref": null,
+    "old": "frames/V44/pin45R.webp",
+    "now": "frames/V45/pin45R.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     713
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "back45R",
+    "title": "Right · From behind",
+    "note": "Check for stray paint or disturbed shading across the right shoulder.",
+    "limit": "The right side is unchanged pending clearer reference.",
+    "ref": null,
+    "old": "frames/V44/back45R.webp",
+    "now": "frames/V45/back45R.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     678
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "group45R",
+    "title": "Right · Whole group",
+    "note": "Check for stray paint or disturbed shading across the right shoulder.",
+    "limit": "The right side is unchanged pending clearer reference.",
+    "ref": null,
+    "old": "frames/V44/group45R.webp",
+    "now": "frames/V45/group45R.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     597
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "group45R-rake",
+    "title": "Right · Low sun",
+    "note": "Check for stray paint or disturbed shading across the right shoulder.",
+    "limit": "The right side is unchanged pending clearer reference.",
+    "ref": null,
+    "old": "frames/V44/group45R-rake.webp",
+    "now": "frames/V45/group45R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1140,
+     597
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   }
+  ]
+ },
+ {
   "id": "V44",
   "from": "V43",
   "title": "Broken rows and wear on the wing roots",

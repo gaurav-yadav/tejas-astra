@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V45 · Left shoulder.** The left shoulder now carries the inboard pale ring, red spot and short panel seen on two aircraft. The right shoulder remains unchanged pending a clearer angle. [Review](evidence/mk1-exterior/review.html#V45/bank45/photo) · [Checks and limits](evidence/mk1-exterior/log/V45.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V44 · Root paint.** Both wing roots now carry irregular light-catching rows above the red boundary. The shoulder edges have a softer return and the old seam remains continuous through the impressions. [Review](evidence/mk1-exterior/review.html#V44/near44-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V44.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V43 · Wing roots.** The two tapered wing-root strips now meet the fuselage, wing and cheek under the shoulder grilles. Slightly strong dark tips and the light edge near the aft taper remain under review. [Review](evidence/mk1-exterior/review.html#V43/bar43R/photo) · [Checks and limits](evidence/mk1-exterior/log/V43.md) · [Build history](evidence/mk1-exterior/README.md).
