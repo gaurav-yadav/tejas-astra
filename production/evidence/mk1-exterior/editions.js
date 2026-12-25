@@ -1,5 +1,950 @@
 const BOOK=[
  {
+  "id": "V38",
+  "from": "V37",
+  "title": "Stepped belly panels and varied paint around the slots",
+  "short": "Belly panels",
+  "sha": "35fa12e1b50cff05c0a7f426ff1c232aacfc2faf81e9ac6abbf664216c16d85c",
+  "shots": [
+   {
+    "id": "field38-pair",
+    "title": "14:16 · Lower centre",
+    "note": "Follow the stepped corner of the larger panel, the dark square by the amber point and the narrow brighter dashes around the divided patch.",
+    "limit": "Local fit to nine landmarks. The centre strip still sits a little forward of its position in the video. Our number ends in 97.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      880,
+      1236,
+      590,
+      420
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/field38-pair.webp",
+    "now": "frames/V38/field38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     968
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rise38-pair",
+    "title": "Entering the roll",
+    "note": "The unequal panels share a spacing rhythm with the four dark marks. Look for two ochre brackets just outside their ends.",
+    "limit": "Another instant from the same pass. Roll and highlight positions are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20530.jpg",
+     "crop": [
+      880,
+      1220,
+      650,
+      430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.27",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/rise38-pair.webp",
+    "now": "frames/V38/rise38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     900
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "shadow38-pair",
+    "title": "Rolling into shadow",
+    "note": "The large triangular areas have different values on the two faces. The upper panel has a second small triangle.",
+    "limit": "The far gold mark and shaded door are the weakest parts of this fit. Reflections change rapidly here.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      880,
+      1220,
+      650,
+      430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.48",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/shadow38-pair.webp",
+    "now": "frames/V38/shadow38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     900
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut38-pair",
+    "title": "12:08 · Earlier bank",
+    "note": "Check the short step, two broad tapers and the hint of a square from the more oblique view.",
+    "limit": "The earlier shot supports the grouping. It resolves little about depth or the nature of the dim points.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1900,
+      1200,
+      500,
+      340
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V37/cut38-pair.webp",
+    "now": "frames/V38/cut38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     925
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "step38-pair",
+    "title": "The stepped corner",
+    "note": "The rear corner of the larger panel steps in. The broad end of each taper now has a quieter change of tone.",
+    "limit": "The lower face is much less distinct in shadow. Corners and head sizes are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      933,
+      1294,
+      192,
+      217
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/step38-pair.webp",
+    "now": "frames/V38/step38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     1537
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink38-pair",
+    "title": "Finish around the openings",
+    "note": "The new paint changes locally around the oval, the stepped boundary ahead and the row of four slots. Use the bright strokes beside the divider as anchors.",
+    "limit": "The identity of the small marks and the actual paint scuffs remain unclear.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1099,
+      1322,
+      319,
+      215
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/ink38-pair.webp",
+    "now": "frames/V38/ink38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     917
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "taper38-pair",
+    "title": "Amber point · dark stroke",
+    "note": "A short stroke crosses the amber point. Check the pale strokes near it and both faces of the taper.",
+    "limit": "The dark split persists across several frames. The depth, surface identity and exact stroke count are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      977,
+      1308,
+      119,
+      105
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/taper38-pair.webp",
+    "now": "frames/V38/taper38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     1200
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "four38-pair",
+    "title": "Four dark marks",
+    "note": "The slots stay in place. Uneven bands run along the edges, with brighter and duller areas between them.",
+    "limit": "The photo supports four marks and small surrounding accents. Fine wear and depth are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1249,
+      1351,
+      172,
+      170
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/four38-pair.webp",
+    "now": "frames/V38/four38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     1344
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "split38-pair",
+    "title": "Divider and nearby dashes",
+    "note": "Look beside the divided dark patch for two different pale marks, a worn edge and a less even area around each end.",
+    "limit": "The bright marks are more subdued here than in the sunlit shot. The oval remains a little far forward.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1125,
+      1340,
+      146,
+      193
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/split38-pair.webp",
+    "now": "frames/V38/split38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     1798
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "line38-pair",
+    "title": "Across the width",
+    "note": "Compare both ochre marks with the line behind the number panels and with the corners of the centre strip.",
+    "limit": "A darker shadow persists directly behind the strip. Foreshortening changes the projected offsets of the outer brackets.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1032,
+      1241,
+      240,
+      382
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/line38-pair.webp",
+    "now": "frames/V38/line38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     2165
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "reflect38-pair",
+    "title": "Second angle · panels",
+    "note": "The stepped corner and dark square remain visible as the roll steepens.",
+    "limit": "One pass in changing light. The relative brightness is uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      931,
+      1260,
+      353,
+      230
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.48",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/reflect38-pair.webp",
+    "now": "frames/V38/reflect38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     886
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "glance38-pair",
+    "title": "Earlier bank · close",
+    "note": "Check separation of the tiny upper triangle from the amber point and the divided dark patch.",
+    "limit": "The step is at the limit of legibility in the footage here.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1960,
+      1312,
+      245,
+      164
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V37/glance38-pair.webp",
+    "now": "frames/V38/glance38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     910
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "box15-pair",
+    "title": "15 · Old crop",
+    "note": "Step back to the earlier registration to compare the panel fields with the closed main covers.",
+    "limit": "Local shift in the older whole-aircraft fit. It retains perspective and position errors.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      878,
+      1080,
+      947,
+      731
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/box15-pair.webp",
+    "now": "frames/V38/box15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     1050
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "slits15-pair",
+    "title": "15 · Central paint",
+    "note": "The dark divided patch and the oval remain the strongest accents. The adjoining paint is less uniform.",
+    "limit": "The whole-aircraft fit places the small features differently from the local fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1065,
+      1288,
+      448,
+      285
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/slits15-pair.webp",
+    "now": "frames/V38/slits15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     865
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "level38",
+    "title": "Straight underneath",
+    "note": "Look for a curved, continuous body around the large panels and the soft changes around the darker slots.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/level38.webp",
+    "now": "frames/V38/level38.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     746
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "level38-rake",
+    "title": "Straight underneath · low light",
+    "note": "Follow the small edge shadows. The darker band behind the centre strip predates this work.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/level38-rake.webp",
+    "now": "frames/V38/level38-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     746
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "bend38L",
+    "title": "Port · panel edge",
+    "note": "Check that the taper and tiny square remain separate at a shallow angle.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/bend38L.webp",
+    "now": "frames/V38/bend38L.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     993
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bend38R",
+    "title": "Starboard · panel edge",
+    "note": "Compare the two large folded patches and the step near the corner.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/bend38R.webp",
+    "now": "frames/V38/bend38R.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     993
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slot38L",
+    "title": "Port · paint",
+    "note": "Check how the soft variations follow the four dark marks.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/slot38L.webp",
+    "now": "frames/V38/slot38L.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     723
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slot38R",
+    "title": "Starboard · paint",
+    "note": "Look at the short pale strokes beside the darker stepped line.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/slot38R.webp",
+    "now": "frames/V38/slot38R.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     723
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "seam38L",
+    "title": "Port · bracket",
+    "note": "Compare the small gold U with the adjacent seam. It sits farther outboard.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/seam38L.webp",
+    "now": "frames/V38/seam38L.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     913
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "seam38R",
+    "title": "Starboard · bracket",
+    "note": "Check how the mark turns with the body. Both ends face the centreline.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/seam38R.webp",
+    "now": "frames/V38/seam38R.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     913
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tile38",
+    "title": "Across the panel faces",
+    "note": "Follow the close edge against the curved skin and check the amber stud in profile.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/tile38.webp",
+    "now": "frames/V38/tile38.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     707
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tile38-rake",
+    "title": "Across the faces · low light",
+    "note": "The raised edges should cast only short shadows. Inspect the ends of the triangular folds.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/tile38-rake.webp",
+    "now": "frames/V38/tile38-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     707
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "join38",
+    "title": "Panel field to centre strip",
+    "note": "The texture and shinier strokes meet the existing joint at the centre.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/join38.webp",
+    "now": "frames/V38/join38.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     938
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "join38-rake",
+    "title": "Joint · low light",
+    "note": "Inspect the difference between the lighter edges and the narrow shadow against the strip.",
+    "limit": "Fixed studio angle for surface inspection. The source does not resolve this level of relief.",
+    "ref": null,
+    "old": "frames/V37/join38-rake.webp",
+    "now": "frames/V38/join38-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     938
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "park38",
+    "title": "Parked · main covers open",
+    "note": "The panel shapes stay on the fuselage as the gear stands clear.",
+    "limit": "Blender pose check only. The video does not establish this timing or clearance.",
+    "ref": null,
+    "old": "frames/V37/park38.webp",
+    "now": "frames/V38/park38.webp",
+    "frame": 1,
+    "pixels": [
+     1360,
+     895
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "park38-303",
+    "title": "Closing · frame 303",
+    "note": "The painted fields stay fixed while the numbered surfaces cross the view.",
+    "limit": "Blender pose check only. The video does not establish this timing or clearance.",
+    "ref": null,
+    "old": "frames/V37/park38-303.webp",
+    "now": "frames/V38/park38-303.webp",
+    "frame": 303,
+    "pixels": [
+     1360,
+     895
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "park38-320",
+    "title": "Near closed · frame 320",
+    "note": "Inspect the alignment across the two folding covers, the new gold marks and centre strip.",
+    "limit": "Blender pose check only. The video does not establish this timing or clearance.",
+    "ref": null,
+    "old": "frames/V37/park38-320.webp",
+    "now": "frames/V38/park38-320.webp",
+    "frame": 320,
+    "pixels": [
+     1360,
+     895
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bankAll-pair",
+    "title": "14:16 · Whole aircraft",
+    "note": "Read the pattern against both tanks, the main gear numbers and the tail.",
+    "limit": "Whole-aircraft placement and bank are estimated. LA-5021 is the reference. The model has a fictional number.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/bankAll-pair.webp",
+    "now": "frames/V38/bankAll-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     765
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78-pair",
+    "title": "12:08 · Whole aircraft",
+    "note": "Look for the separate light and dark groups when the centreline turns away from the camera.",
+    "limit": "The narrow folds are lost at this scale. The dark groups still read.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1190,
+      588,
+      2376,
+      1236
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V37/belly78-pair.webp",
+    "now": "frames/V38/belly78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     707
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut15-pair",
+    "title": "15 · Whole fit",
+    "note": "The original whole-aircraft fit leaves a slight offset in the central belt.",
+    "limit": "Use the local match for the spacing of the smaller features.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      832,
+      1120,
+      1270,
+      877
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/cut15-pair.webp",
+    "now": "frames/V38/cut15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     939
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowerpair-pair",
+    "title": "Between the tanks",
+    "note": "View from behind with both tank silhouettes and lowered gear framing the underside.",
+    "limit": "Overall continuity check. Fine differences are hard to resolve here.",
+    "ref": null,
+    "old": "frames/V37/lowerpair-pair.webp",
+    "now": "frames/V38/lowerpair-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1360,
+     553
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly",
+    "title": "Underneath · clean",
+    "note": "Check the centre strip without tank shadows.",
+    "limit": "Overall continuity check. Fine differences are hard to resolve here.",
+    "ref": null,
+    "old": "frames/V37/belly.webp",
+    "now": "frames/V38/belly.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     907
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "row15-pair",
+    "title": "15 · Numbered covers",
+    "note": "Follow the angular line on each side of the centre paint. Both number panels are unchanged.",
+    "limit": "Older local crop from the wider fit. Our 97 stands in for 21.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/row15-pair.webp",
+    "now": "frames/V38/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     932
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "left15-pair",
+    "title": "Port · closed",
+    "note": "Check the small light changes where the fixed centre panel meets the cover.",
+    "limit": "The raised strips on the door are unchanged.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1122,
+      1458,
+      482,
+      235
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/left15-pair.webp",
+    "now": "frames/V38/left15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     663
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "right15-pair",
+    "title": "Starboard · closed",
+    "note": "Check the opposite edge where the stepped line meets the aft field.",
+    "limit": "The two folded ends share the centre material. They use a separate area of its map.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1122,
+      1218,
+      482,
+      235
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V37/right15-pair.webp",
+    "now": "frames/V38/right15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     663
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowL",
+    "title": "Port · gear down",
+    "note": "Check the path from the open gear to the aft panels.",
+    "limit": "Overall continuity check. Fine differences are hard to resolve here.",
+    "ref": null,
+    "old": "frames/V37/lowL.webp",
+    "now": "frames/V38/lowL.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     829
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowR",
+    "title": "Starboard · gear down",
+    "note": "Compare the gold mark beside the recess and the fixed skin.",
+    "limit": "Overall continuity check. Fine differences are hard to resolve here.",
+    "ref": null,
+    "old": "frames/V37/lowR.webp",
+    "now": "frames/V38/lowR.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     829
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "planpair-pair",
+    "title": "Below · tank pair",
+    "note": "Read the markings against the rest of the underside.",
+    "limit": "Overall continuity check. Fine differences are hard to resolve here.",
+    "ref": null,
+    "old": "frames/V37/planpair-pair.webp",
+    "now": "frames/V38/planpair-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1360,
+     877
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cross",
+    "title": "Underway · frame 273",
+    "note": "Look across the gear and the centre field as the wheels move inward.",
+    "limit": "Blender pose check only. The video does not establish this timing or clearance.",
+    "ref": null,
+    "old": "frames/V37/cross.webp",
+    "now": "frames/V38/cross.webp",
+    "frame": 273,
+    "pixels": [
+     1360,
+     861
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V37",
   "from": "V36",
   "title": "A shallow inset on the closed right cap",

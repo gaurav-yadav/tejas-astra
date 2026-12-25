@@ -585,6 +585,9 @@ def check_images(name,original,parent,b,rec):
                     assert topo['islands']==face['islands'] and face['seat']>0
                     assert not face['self_hits'] and not face['loose']
                     assert face['window']==9 and face['above']==0
+    if 'TJ • V38 • Satin' in b['packed']:
+        links('V38 • Satin',[slot('V1_CentreSkin')])
+        links('V38 • Pressed panels',[b['materials']['SM_TJ_V2_Belly_Rear'][i][1] for i in (0,3,4)])
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
@@ -664,6 +667,36 @@ def review(name,parent):
     added=sorted(set(b['objects'])-set(p['objects']))
     assert added==rec['added']
     changed=delta(p['geometry'],b['geometry'])
+    if 'ventral_panels' in rec['modules']:
+        label='SM_TJ_V2_Belly_Rear'
+        assert rec['modules']==['ventral_panels','ventral_finish'] and not added and changed==[label]
+        for k in ('topology','uv','materials','face_slots'):
+            assert delta(p[k],b[k])==changed,k
+        for k in ('actions','objects','visibility','transforms'):
+            assert p[k]==b[k],k
+        assert set(b['packed'])-set(p['packed'])=={'TJ • V38 • Satin','TJ • V38 • Pressed panels'}
+        for key,file in [('Satin','satin'),('Pressed panels','panels')]:
+            image='TJ • V38 • '+key
+            assert b['packed'][image]==sha(W/f'art/V38-{file}.png')
+            assert b['images'][image][2:4]==['Non-Color','STRAIGHT']
+        retired={'M_TJ_V2_Belly_'+k for k in ('Skin','Slate','Return')}
+        previous=p['material_digests']
+        actual=b['material_digests']
+        assert set(previous)-set(actual)==retired
+        assert set(actual)-set(previous)=={'M_TJ_V38_'+k[5:]for k in retired}
+        assert set(delta(previous,actual))==retired|{'M_TJ_V12Web_DoorPaint'}
+        assert b['materials'][label]==[[bind,'M_TJ_V38_'+k[5:] if k in retired else k]
+                                      for bind,k in p['materials'][label]]
+        topo=b['topology'][label]
+        assert topo['islands']==11 and topo['signed_volume']>0 and not topo['nonmanifold_edges']
+        assert not topo['inconsistent_winding'] and not topo['zero_area_faces']
+        assert topo['triangles']==rec['changes']['ventral_panels']['triangles']
+        assert [q[0]for q in b['uv'][label]['layers']]==['UV_Base']
+        sheet=read(W/f'tests/{name}-ventral.json')
+        assert sheet['source']==b['source'] and sheet['script']==sha(Path(__file__).with_name('ventral_check.py'))
+        assert sheet['details']['attached']==sheet['details']['count']==11
+        assert not sheet['review'] and not any(sheet['separate'].values()) and not sheet['self_hits']
+        assert len(sheet['outer'])==4 and all(q['lo']>.0001 and not q['below'] for q in sheet['outer'])
     if 'cup_mark' in rec['modules']:
         label='SM_TJ_V1_ChuteClosed_R'
         assert rec['modules']==['cup_mark'] and not added and changed==[label]

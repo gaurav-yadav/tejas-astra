@@ -229,3 +229,7 @@ Use `cup_centre` on V35. The existing housing retains its outer shape and UV lay
 ## V37 · Right closed cap
 
 Run `cup_mark` on V36 and reopen for `sill_check.py` alongside the normal checks. The narrow return uses the two existing UV layers on the closed right leaf. No new map and no switch in the open state. Compare `right37` and `aft37` with `sky37`. The extra `lit37`, `litAft37` and `litSide37` views use a low reflected light on the whole scene. They are controlled tests. [V37 evidence and the discarded paired opening](../../../evidence/mk1-exterior/log/V37.md) explain the choice.
+
+## V38 · Stepped underside panels
+
+Run `ventral_field_art.py` and then `ventral_panel_art.py` after the V12 web art. The first reproduces the old texture in memory and changes the centre. The second packs only the difference plus the new stepped-panel art. Apply `ventral_panels ventral_finish` on V37 and reopen for `ventral_check.py` before verification. The two welded halves of the amber mark use one shell. The plate and backing share boundary samples. The door-tip bands are neutral in the difference map. Compare `field38+`, `taper38+`, `cut38+`, `join38^` and `park38@303`. See the [review and trials](../../../evidence/mk1-exterior/log/V38.md).
