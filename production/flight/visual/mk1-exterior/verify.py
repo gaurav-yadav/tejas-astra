@@ -573,6 +573,21 @@ def review(name,parent):
     added=sorted(set(b['objects'])-set(p['objects']))
     assert added==rec['added']
     changed=delta(p['geometry'],b['geometry'])
+    if 'aft_grilles' in rec['modules']:
+        assert rec['modules']==['aft_grilles'] and not added
+        assert changed==['SM_TJ_V1_FloorGrille_L','SM_TJ_V1_FloorGrille_R']
+        for k in ('materials','uv','face_slots','topology'):
+            assert delta(p[k],b[k])==changed,k
+        for k in ('objects','material_digests','images','packed','actions','transforms'):
+            assert p[k]==b[k],k
+        for grille,cols in zip(changed,(5,10),strict=True):
+            after=b['topology'][grille]
+            surface=rec['changes']['aft_grilles'][grille[-1]]
+            assert surface['columns']==cols and surface['rows']==3
+            assert surface['face_clearance']>.013 and after['triangles']==surface['triangles']
+            assert after['islands']==1 and after['signed_volume']>0
+            assert not after['nonmanifold_edges'] and not after['inconsistent_winding']
+            assert b['materials'][grille]==p['materials'][grille]+[['DATA','M_TJ_V27_Nickel']]
     if 'shelf' in rec['modules']:
         assert rec['modules']==['shelf'] and not added
         assert changed==['SM_TJ_Wing_L','SM_TJ_Wing_R']

@@ -199,3 +199,9 @@ Check `'wedge22+'`, `wedge19`, `wedge18`, `wedgeOther` and both `low29` views, t
 Build on the [V29](../../../evidence/mk1-exterior/log/V29.md) model and digest with `shelf`. The module expects the same wing section indices and the original eight UV layers on each side. It changes eight vertices per side on the fixed wings only.
 
 Compare `'local27+'` with `'field27+'` and `'other27+'` with `'far27+'` before judging the projection. Use `ledgeI`, `ledgeA`, `ledgeM`, `'ledgeRear^'`, both `ledgeUnder` rakes, `'ledgeL@601'`, `'ledgeR@601'` and `'ledgeRear@601'` for the opposite angles. See the [V30 photos, limits and revised review](../../../evidence/mk1-exterior/log/V30.md).
+
+## V31 · Two lower grilles
+
+Build with `aft_grilles` from the [V30](../../../evidence/mk1-exterior/log/V30.md) save and digest. The new shells replace the geometry inside the two existing grille objects. The six earlier slots are retained and the small frame ends reuse the nickel finish. The individual UV tiles support the current solid finishes only.
+
+Read both `grid33` crops and compare both sides at `grid30`, `grid35` and `grid78` with tanks. Use `'local27+'` to judge spacing. Check `'cell31L^'`, `'cell31R^'`, `cellForeL`, `cellForeR` and both `cellBelow` rakes for the transition beside the rim. See [V31 observations and limitations](../../../evidence/mk1-exterior/log/V31.md).

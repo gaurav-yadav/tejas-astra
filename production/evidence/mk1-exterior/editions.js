@@ -1,5 +1,718 @@
 const BOOK=[
  {
+  "id": "V31",
+  "from": "V30",
+  "title": "Aft grille spacing, curved fairings and rolled metal edges",
+  "short": "Paired grilles",
+  "sha": "14db19b857fa7061cf2385b09310de102bf86cc29f513fc11c779473aff38f58",
+  "shots": [
+   {
+    "id": "local27-pair",
+    "title": "Paired grilles · 14:16",
+    "note": "Compare the pair with the amber point on the centre strip. Their centres now sit a little closer to the collar. Look for the pale rounded nose of each hood.",
+    "limit": "The local camera is fitted to the middle lights. Apparent side spacing and height shift with the bank and the distance between surfaces.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      154,
+      1139,
+      970,
+      552
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/before-local27-pair.webp",
+    "now": "frames/V31/local27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     669
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "grid33R-pair",
+    "title": "Starboard · Closer spacing",
+    "note": "The end trims reflect a narrow band of sunlight. The dark box has close vertical divisions and a rounder extension toward the nose.",
+    "limit": "Recentered detail. The three roll instants are correlated. Surface angle, shadow and compression can hide dividers. The two visible patterns are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      306,
+      1188,
+      352,
+      172
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V30/grid33R-pair.webp",
+    "now": "frames/V31/grid33R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     575
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "grid33L-pair",
+    "title": "Port · Wider spacing",
+    "note": "Compare the wider cells and subtle pale fairing leading into shadow below the wing. The side toward the centreline is darker.",
+    "limit": "Recentered detail. The three roll instants are correlated. Surface angle, shadow and compression can hide dividers. The two visible patterns are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      306,
+      1506,
+      352,
+      174
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V30/grid33L-pair.webp",
+    "now": "frames/V31/grid33L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     581
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "grid30R-pair",
+    "title": "Earlier · Bright side",
+    "note": "Follow the vertical edges against the dark face and compare the shadow below the grille.",
+    "limit": "Recentered detail. The three roll instants are correlated. Surface angle, shadow and compression can hide dividers. The two visible patterns are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20530.jpg",
+     "crop": [
+      294,
+      1186,
+      332,
+      158
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.272",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V30/grid30R-pair.webp",
+    "now": "frames/V31/grid30R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     560
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "grid30L-pair",
+    "title": "Earlier · In shade",
+    "note": "The foot and rounded end are harder to separate in shadow. The coarser vertical rhythm persists.",
+    "limit": "Recentered detail. The three roll instants are correlated. Surface angle, shadow and compression can hide dividers. The two visible patterns are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20530.jpg",
+     "crop": [
+      291,
+      1489,
+      332,
+      168
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.272",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V30/grid30L-pair.webp",
+    "now": "frames/V31/grid30L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     595
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "grid35R-pair",
+    "title": "Later · Far side",
+    "note": "At this angle the face becomes a narrow strip. Check the height of the lip against the rounded nose.",
+    "limit": "Recentered detail. The three roll instants are correlated. Surface angle, shadow and compression can hide dividers. The two visible patterns are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      298,
+      1165,
+      373,
+      180
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V30/grid35R-pair.webp",
+    "now": "frames/V31/grid35R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     568
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "grid35L-pair",
+    "title": "Later · Near side",
+    "note": "Compare the dark step under the frame with the lighter curved surface ahead. The shadow changes quickly at this point.",
+    "limit": "Recentered detail. The three roll instants are correlated. Surface angle, shadow and compression can hide dividers. The two visible patterns are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      308,
+      1449,
+      377,
+      186
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V30/grid35L-pair.webp",
+    "now": "frames/V31/grid35L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     580
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "grid78R-pair",
+    "title": "12:08 · Right rear",
+    "note": "Read the depth of the dark face against the more reflective end. The forward part appears shorter in this view.",
+    "limit": "A second bank. Foreshortening and possible differences in configuration make its exact profile uncertain. The camera is recentered on this detail.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1540,
+      1216,
+      265,
+      147
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.978",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V30/grid78R-pair.webp",
+    "now": "frames/V31/grid78R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     652
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "grid78L-pair",
+    "title": "12:08 · Far edge",
+    "note": "The opposite side is almost edge-on. Look at the height of the step and the long return toward the wing.",
+    "limit": "A second bank. Foreshortening and possible differences in configuration make its exact profile uncertain. The camera is recentered on this detail.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1472,
+      1425,
+      239,
+      123
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.978",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V30/grid78L-pair.webp",
+    "now": "frames/V31/grid78L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     605
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "early27-pair",
+    "title": "14:16 · First bank",
+    "note": "Follow the pair past the centreline accents. Compare the end of each pale fairing with the amber light and the wing corner.",
+    "limit": "The framing changes how closely the grilles appear to align with the light. The smaller forward triangles and panel art remain open.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20530.jpg",
+     "crop": [
+      0,
+      1094,
+      1150,
+      679
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.27",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/before-early27-pair.webp",
+    "now": "frames/V31/early27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     694
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "late27-pair",
+    "title": "14:16 · Later bank",
+    "note": "Follow the pair past the centreline accents. Compare the end of each pale fairing with the amber light and the wing corner.",
+    "limit": "The framing changes how closely the grilles appear to align with the light. The smaller forward triangles and panel art remain open.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      0,
+      1025,
+      1300,
+      680
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.48",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/before-late27-pair.webp",
+    "now": "frames/V31/late27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     615
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "other27-pair",
+    "title": "12:08 · Both sides",
+    "note": "Follow the pair past the centreline accents. Compare the end of each pale fairing with the amber light and the wing corner.",
+    "limit": "The framing changes how closely the grilles appear to align with the light. The smaller forward triangles and panel art remain open.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1417,
+      1221,
+      703,
+      413
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V31/before-other27-pair.webp",
+    "now": "frames/V31/other27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     691
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "field27-pair",
+    "title": "14:16 · Wider fit",
+    "note": "Follow the pair past the centreline accents. Compare the end of each pale fairing with the amber light and the wing corner.",
+    "limit": "The framing changes how closely the grilles appear to align with the light. The smaller forward triangles and panel art remain open.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      154,
+      1139,
+      970,
+      552
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/before-field27-pair.webp",
+    "now": "frames/V31/field27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     669
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "far27-pair",
+    "title": "12:08 · Wider fit",
+    "note": "Follow the pair past the centreline accents. Compare the end of each pale fairing with the amber light and the wing corner.",
+    "limit": "The framing changes how closely the grilles appear to align with the light. The smaller forward triangles and panel art remain open.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1417,
+      1221,
+      703,
+      413
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V31/before-far27-pair.webp",
+    "now": "frames/V31/far27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     691
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dub27",
+    "title": "Dubai · Opposite view",
+    "note": "Follow the pair past the centreline accents. Compare the end of each pale fairing with the amber light and the wing corner.",
+    "limit": "An independent distant photograph. The opening is partly lost in shadow. Individual bars cannot be counted.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      1974,
+      1358,
+      790,
+      417
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V31/before-dub27.webp",
+    "now": "frames/V31/dub27.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bankAll-pair",
+    "title": "Full underside",
+    "note": "Follow the pair past the centreline accents. Compare the end of each pale fairing with the amber light and the wing corner.",
+    "limit": "The framing changes how closely the grilles appear to align with the light. The smaller forward triangles and panel art remain open.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/before-bankAll-pair.webp",
+    "now": "frames/V31/bankAll-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     661
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cell31L",
+    "title": "Left · Face",
+    "note": "Inspect the relative bar widths and the roll of the two silver end pieces.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V30/cell31L.webp",
+    "now": "frames/V31/cell31L.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     594
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cell31L-rake",
+    "title": "Left · Face in grazing light",
+    "note": "Look across the recesses and the small return on the rim.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V30/cell31L-rake.webp",
+    "now": "frames/V31/cell31L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     594
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cellForeL",
+    "title": "Left · Forward edge",
+    "note": "Inspect the curve from the grille onto the skin.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V30/cellForeL.webp",
+    "now": "frames/V31/cellForeL.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     668
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cellBelowL-rake",
+    "title": "Left · Surface join",
+    "note": "Look along the grille for a visible gap under the new edge.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V30/cellBelowL-rake.webp",
+    "now": "frames/V31/cellBelowL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     594
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cellRiseL-rake",
+    "title": "Left · Sidewall",
+    "note": "Read the lighter tip against the dark sidewall in shadow.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V30/cellRiseL-rake.webp",
+    "now": "frames/V31/cellRiseL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     646
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ledgeL-601",
+    "title": "Left · Brakes raised",
+    "note": "Check the protrusion below the lip, under the open panel.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V31/before-ledgeL-601.webp",
+    "now": "frames/V31/ledgeL-601.webp",
+    "frame": 601,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cell31R",
+    "title": "Right · Face",
+    "note": "Inspect the relative bar widths and the roll of the two silver end pieces.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V30/cell31R.webp",
+    "now": "frames/V31/cell31R.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     594
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cell31R-rake",
+    "title": "Right · Face in grazing light",
+    "note": "Look across the recesses and the small return on the rim.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V30/cell31R-rake.webp",
+    "now": "frames/V31/cell31R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     594
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cellForeR",
+    "title": "Right · Forward edge",
+    "note": "Inspect the curve from the grille onto the skin.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V30/cellForeR.webp",
+    "now": "frames/V31/cellForeR.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     668
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cellBelowR-rake",
+    "title": "Right · Surface join",
+    "note": "Look along the grille for a visible gap under the new edge.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V30/cellBelowR-rake.webp",
+    "now": "frames/V31/cellBelowR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     594
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cellRiseR-rake",
+    "title": "Right · Sidewall",
+    "note": "Read the lighter tip against the dark sidewall in shadow.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V30/cellRiseR-rake.webp",
+    "now": "frames/V31/cellRiseR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     646
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ledgeR-601",
+    "title": "Right · Brakes raised",
+    "note": "Check the protrusion below the lip, under the open panel.",
+    "limit": "Inspection camera. The wall height, radius, exact cell pattern and metal finish are visual estimates. The old body graphics remain visible beside the frame.",
+    "ref": null,
+    "old": "frames/V31/before-ledgeR-601.webp",
+    "now": "frames/V31/ledgeR-601.webp",
+    "frame": 601,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeLow-rake",
+    "title": "Rear · Both grilles",
+    "note": "Read the paired shapes below the wing extensions and either side of the centre strip.",
+    "limit": "Artificial grazing light, no direct reference.",
+    "ref": null,
+    "old": "frames/V31/before-ledgeLow-rake.webp",
+    "now": "frames/V31/ledgeLow-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     684
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ledgeDown",
+    "title": "Plan · Both grilles",
+    "note": "Check the fore and aft placement beside the centreline accents.",
+    "limit": "Orthographic check. Photo parallax changes the relationship.",
+    "ref": null,
+    "old": "frames/V31/before-ledgeDown.webp",
+    "now": "frames/V31/ledgeDown.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     741
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V30",
   "from": "V29",
   "title": "Carry the inner wing corners back to the exhaust collar",
