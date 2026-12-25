@@ -1,5 +1,632 @@
 const BOOK=[
  {
+  "id": "V36",
+  "from": "V35",
+  "title": "A notched opening and layered lower frame behind the rear cap",
+  "short": "Fixed surround",
+  "sha": "916e84bc28a72992468eb6e67a2f3734dca5953336321b9ba5ab40e4d00372ba",
+  "shots": [
+   {
+    "id": "mouth36-empty",
+    "title": "Notched lower edge",
+    "note": "Follow the pale curved edge into a short central step. The shape breaks away from the circular opening above the lower frame.",
+    "limit": "This enlarged crop comes from one tracking shot. Position and finish are approximate. The hidden depth remains unknown.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06808.jpg",
+     "crop": [
+      1980,
+      313,
+      364,
+      507
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:43.950",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=283s"
+    },
+    "old": "frames/V35/mouth36-empty.webp",
+    "now": "frames/V36/mouth36-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1560
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "detail36-empty",
+    "title": "Lower frame",
+    "note": "Follow the horizontal bright strip, the dark inset, and the shorter pale marks along the lower and right edges. Check where the silver line ends.",
+    "limit": "This enlarged crop comes from one tracking shot. Position and finish are approximate. The hidden depth remains unknown.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06808.jpg",
+     "crop": [
+      2010,
+      572,
+      320,
+      234
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:43.950",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=283s"
+    },
+    "old": "frames/V35/detail36-empty.webp",
+    "now": "frames/V36/detail36-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     819
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge36-empty",
+    "title": "Oblique cut",
+    "note": "The green return hides part of the lower surround here. Compare the bright edge against the dark lower structure.",
+    "limit": "The near leaf and the fixed housing sit at different depths. The camera fit on the moving leaf carries into this crop.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06769.jpg",
+     "crop": [
+      1270,
+      559,
+      313,
+      271
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:42.324",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=282s"
+    },
+    "old": "frames/V35/edge36-empty.webp",
+    "now": "frames/V36/edge36-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     970
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cup36-empty",
+    "title": "From the rear",
+    "note": "Check whether the impression of a pale, uneven frame and a dark inset survives a straighter view.",
+    "limit": "This enlarged crop comes from one tracking shot. Position and finish are approximate. The hidden depth remains unknown.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06824.jpg",
+     "crop": [
+      2499,
+      600,
+      317,
+      274
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:44.618",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=284s"
+    },
+    "old": "frames/V35/cup36-empty.webp",
+    "now": "frames/V36/cup36-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     968
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wall36-empty",
+    "title": "From the opposite quarter",
+    "note": "Compare the short bright line at the base of the opening with the projected edges of the two side strips.",
+    "limit": "The reference is soft along the upper rim. This camera is angled only slightly to port.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06836.jpg",
+     "crop": [
+      3020,
+      278,
+      320,
+      448
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:45.118",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=285s"
+    },
+    "old": "frames/V35/wall36-empty.webp",
+    "now": "frames/V36/wall36-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1568
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arch35-empty",
+    "title": "Across the apron",
+    "note": "Look past the two narrow side strips towards the small paired rectangles. They take their colour from the view through the cut.",
+    "limit": "The fixed frame is visible in the centre. The fit favours the two leaves and the opening between them.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06808.jpg",
+     "crop": [
+      1720,
+      288,
+      841,
+      578
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:43.950",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=283s"
+    },
+    "old": "frames/V36/before-arch35-empty.webp",
+    "now": "frames/V36/arch35-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     770
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leaf35-empty",
+    "title": "Green inner faces",
+    "note": "Look at how far the dark recess extends above the new sill and how the far return masks one side.",
+    "limit": "The opposite upright and depth are inferred. The source crop is shifted slightly down to compare the local contour.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06769.jpg",
+     "crop": [
+      904,
+      241,
+      781,
+      661
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:42.324",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=282s"
+    },
+    "old": "frames/V36/before-leaf35-empty.webp",
+    "now": "frames/V36/leaf35-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     948
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "door35-empty",
+    "title": "Straight behind",
+    "note": "Compare the lower frame with the dark centre of the earlier version. The two leaves retain their V35 openings.",
+    "limit": "The source is soft. The exact outer chord and the relation of the rectangles to the closed marks are unresolved.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06824.jpg",
+     "crop": [
+      2268,
+      330,
+      810,
+      565
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:44.618",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=284s"
+    },
+    "old": "frames/V36/before-door35-empty.webp",
+    "now": "frames/V36/door35-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     781
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wall35-empty",
+    "title": "From the other quarter",
+    "note": "Watch the background change through the two lower frames. The dark body comes into view behind one opening.",
+    "limit": "The view is nearly axial. The fine detail on this side is carried across from the earlier oblique reference.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06836.jpg",
+     "crop": [
+      2732,
+      216,
+      902,
+      641
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:45.118",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=285s"
+    },
+    "old": "frames/V36/before-wall35-empty.webp",
+    "now": "frames/V36/wall35-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     796
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hatch35-empty",
+    "title": "Upper return",
+    "note": "The lower bar, shadowed frame and edge of the housing overlap in this view.",
+    "limit": "Adjacent frames in one clip. The end profile and match in depth are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06772.jpg",
+     "crop": [
+      1006,
+      184,
+      731,
+      738
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:42.449",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=282s"
+    },
+    "old": "frames/V36/before-hatch35-empty.webp",
+    "now": "frames/V36/hatch35-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1131
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "face33-empty",
+    "title": "Relative to the exhaust",
+    "note": "Check the open width against the metal collar using the wider V33 fit.",
+    "limit": "Fitting the metal opening leaves a visible offset of the upper housing. The close cameras align locally.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06824.jpg",
+     "crop": [
+      1692,
+      270,
+      1920,
+      1710
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:44.618",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=284s"
+    },
+    "old": "frames/V36/before-face33-empty.webp",
+    "now": "frames/V36/face33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     998
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "full35-empty",
+    "title": "Open pair · context",
+    "note": "Check the width of the metal edge on each half.",
+    "limit": "Studio lighting. The open pair is a static option.",
+    "ref": null,
+    "old": "frames/V36/before-full35-empty.webp",
+    "now": "frames/V36/full35-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     663
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low36L-empty",
+    "title": "Port · below",
+    "note": "Inspect how the lower rim hides the bottom of the new frame and where the dark surround meets the vertical sections.",
+    "limit": "The angle is an inspection view. The layout is inferred from the oblique pan at 04:42–04:45.",
+    "ref": null,
+    "old": "frames/V35/low36L-empty.webp",
+    "now": "frames/V36/low36L-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     619
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low36L-empty-rake",
+    "title": "Port · low grazing light",
+    "note": "Inspect the contrast between the shorter uneven pale marks and the uninterrupted strip over the dark field.",
+    "limit": "The angle is an inspection view. The layout is inferred from the oblique pan at 04:42–04:45.",
+    "ref": null,
+    "old": "frames/V35/low36L-empty-rake.webp",
+    "now": "frames/V36/low36L-empty-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     619
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rim36L-empty",
+    "title": "Port · rolled edge",
+    "note": "Trace the shading along the rounded upper edge into the new corners and flattened bottom.",
+    "limit": "The angle is an inspection view. The layout is inferred from the oblique pan at 04:42–04:45.",
+    "ref": null,
+    "old": "frames/V35/rim36L-empty.webp",
+    "now": "frames/V36/rim36L-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     976
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low36R-empty",
+    "title": "Starboard · below",
+    "note": "Inspect how the lower rim hides the bottom of the new frame and where the dark surround meets the vertical sections.",
+    "limit": "The angle is an inspection view. The layout is inferred from the oblique pan at 04:42–04:45.",
+    "ref": null,
+    "old": "frames/V35/low36R-empty.webp",
+    "now": "frames/V36/low36R-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     619
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low36R-empty-rake",
+    "title": "Starboard · low grazing light",
+    "note": "Inspect the contrast between the shorter uneven pale marks and the uninterrupted strip over the dark field.",
+    "limit": "The angle is an inspection view. The layout is inferred from the oblique pan at 04:42–04:45.",
+    "ref": null,
+    "old": "frames/V35/low36R-empty-rake.webp",
+    "now": "frames/V36/low36R-empty-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     619
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rim36R-empty",
+    "title": "Starboard · rolled edge",
+    "note": "Trace the shading along the rounded upper edge into the new corners and flattened bottom.",
+    "limit": "The angle is an inspection view. The layout is inferred from the oblique pan at 04:42–04:45.",
+    "ref": null,
+    "old": "frames/V35/rim36R-empty.webp",
+    "now": "frames/V36/rim36R-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     976
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim36R-empty-rake",
+    "title": "Starboard · raking light",
+    "note": "Inspect the change from the round upper edge to the short facets at the bottom and the reflected line just below.",
+    "limit": "The angle is an inspection view. The layout is inferred from the oblique pan at 04:42–04:45.",
+    "ref": null,
+    "old": "frames/V35/rim36R-empty-rake.webp",
+    "now": "frames/V36/rim36R-empty-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     976
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "side35L-empty",
+    "title": "Port · option from the side",
+    "note": "Check the metal outer contour and the cut through the green lining.",
+    "limit": "No comparable close broadside of the opened pair is available.",
+    "ref": null,
+    "old": "frames/V36/before-side35L-empty.webp",
+    "now": "frames/V36/side35L-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     605
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "side35R-empty",
+    "title": "Starboard · option from the side",
+    "note": "Check the metal outer contour and the cut through the green lining.",
+    "limit": "No comparable close broadside of the opened pair is available.",
+    "ref": null,
+    "old": "frames/V36/before-side35R-empty.webp",
+    "now": "frames/V36/side35R-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     605
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shut35L",
+    "title": "Port · closed",
+    "note": "Check the silhouette and the seam for any sign of the new lower frame behind the two closed leaves.",
+    "limit": "Normal closed state. A short section of fixed rim beneath the cap is now darker. The added frame itself is hidden.",
+    "ref": null,
+    "old": "frames/V36/before-shut35L.webp",
+    "now": "frames/V36/shut35L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     854
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shut35R",
+    "title": "Starboard · closed",
+    "note": "Check the silhouette and the seam for any sign of the new lower frame behind the two closed leaves.",
+    "limit": "Normal closed state. A short section of fixed rim beneath the cap is now darker. The added frame itself is hidden.",
+    "ref": null,
+    "old": "frames/V36/before-shut35R.webp",
+    "now": "frames/V36/shut35R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     854
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cover35",
+    "title": "Closed · direct rear",
+    "note": "Check the silhouette and the seam for any sign of the new lower frame behind the two closed leaves.",
+    "limit": "Normal closed state. A short section of fixed rim beneath the cap is now darker. The added frame itself is hidden.",
+    "ref": null,
+    "old": "frames/V36/before-cover35.webp",
+    "now": "frames/V36/cover35.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     679
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "full35",
+    "title": "Closed · context",
+    "note": "Check the silhouette and the seam for any sign of the new lower frame behind the two closed leaves.",
+    "limit": "Normal closed state. A short section of fixed rim beneath the cap is now darker. The added frame itself is hidden.",
+    "ref": null,
+    "old": "frames/V36/before-full35.webp",
+    "now": "frames/V36/full35.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     663
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shut35L-rake",
+    "title": "Port · closed in grazing light",
+    "note": "Look for a break in the reflection across the end or anything visible through the seam at the foot.",
+    "limit": "The change at the bottom is a narrow band of darker finish on the fixed rim.",
+    "ref": null,
+    "old": "frames/V35/shut35L-rake.webp",
+    "now": "frames/V36/shut35L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     854
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "shut35R-rake",
+    "title": "Starboard · closed in grazing light",
+    "note": "Look for a break in the reflection across the end or anything visible through the seam at the foot.",
+    "limit": "The change at the bottom is a narrow band of darker finish on the fixed rim.",
+    "ref": null,
+    "old": "frames/V35/shut35R-rake.webp",
+    "now": "frames/V36/shut35R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     854
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cover35-rake",
+    "title": "Rear · closed in grazing light",
+    "note": "Look for a break in the reflection across the end or anything visible through the seam at the foot.",
+    "limit": "The change at the bottom is a narrow band of darker finish on the fixed rim.",
+    "ref": null,
+    "old": "frames/V35/cover35-rake.webp",
+    "now": "frames/V36/cover35-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     679
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rim36L-empty-rake",
+    "title": "Port · raking light",
+    "note": "Follow the highlight past the two side transitions into the notch.",
+    "limit": "Inspection light and an oblique camera for the edge. Depth remains provisional.",
+    "ref": null,
+    "old": "frames/V35/rim36L-empty-rake.webp",
+    "now": "frames/V36/rim36L-empty-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     976
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   }
+  ]
+ },
+ {
   "id": "V35",
   "from": "V34",
   "title": "A framed opening and folded edges on the empty rear cap",

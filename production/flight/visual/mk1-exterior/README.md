@@ -221,3 +221,7 @@ Run `petal_inside_art.py` and `petal_edges_art.py` with the project Python, then
 ## V35 · Empty rear cap
 
 Use `leaf_primer_art.py` for the original non-colour data, then `cup_leaves` with the V34 file and digest. Reopen the save with `cup_check.py` in background mode before verification. The hidden alternative uses the authored parent transform. Check both closed doors as well as the temporarily visible open leaves. The [visibility study](../../../evidence/mk1-exterior/log/V35.md) compares the same side cameras with and without the opposite leaf. The lower pads meet the housing. The trim, return thickness, head count and mirror treatment are estimates and the open pair needs separate LOD treatment.
+
+## V36 · Fixed surround
+
+Use `cup_centre` on V35. The existing housing retains its outer shape and UV layers. The lower frame is a child of the housing in the same root space. Run `cup_check.py` and `sill_check.py` with the saved model open in background Blender. These check that the open leaves still meet the rim and the new details have a chain of contacts to the base while clearing both cap options. In `photos.py` compare `'detail36!'` and `'mouth36!'` with the fixed surround in V35. Also check the underside of `cover35` and both `shut35` views. See [V36 evidence](../../../evidence/mk1-exterior/log/V36.md).

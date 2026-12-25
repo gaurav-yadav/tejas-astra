@@ -664,6 +664,34 @@ def review(name,parent):
     added=sorted(set(b['objects'])-set(p['objects']))
     assert added==rec['added']
     changed=delta(p['geometry'],b['geometry'])
+    if 'cup_centre' in rec['modules']:
+        assert rec['modules']==['cup_centre']
+        main='SM_TJ_FinBase'
+        detail='SM_TJ_V36_LowerFrame'
+        assert changed==[main] and added==[detail]
+        for k in ('face_slots','topology'):
+            assert delta(p[k],b[k])==changed,k
+        for k in ('objects','uv','materials','visibility','transforms'):
+            assert not delta(p[k],b[k]),k
+        for k in ('material_digests','actions','images','packed'):
+            assert p[k]==b[k],k
+        assert b['topology'][detail]['triangles']==rec['changes']['cup_centre']['relief']
+        assert all(b['topology'][main][k]==val for k,val in p['topology'][main].items() if k!='signed_volume')
+        for item in (main,detail):
+            topo=b['topology'][item]
+            assert topo['signed_volume']>0 and not topo['nonmanifold_edges']
+            assert not topo['inconsistent_winding'] and not topo['zero_area_faces']
+        sill=read(W/f'tests/{name}-sill.json')
+        caps=read(W/f'tests/{name}-cup.json')
+        for data,file in ((sill,'sill_check.py'),(caps,'cup_check.py')):
+            assert data['source']==b['source'] and data['script']==sha(Path(__file__).with_name(file))
+        assert not sill['review'] and not any(sill['self_hits'].values())
+        assert sill['details']['attached']==sill['details']['count']==b['topology'][detail]['islands']==31
+        assert len(sill['separate'])==6 and not any(sill['separate'].values())
+        assert set(caps['leaves'])==set('LR')
+        for door in caps['leaves'].values():
+            assert not door['self_hits'] and not door['loose'] and door['seat']>0
+            assert door['window']==9 and door['above']==0
     if 'petals' in rec['modules']:
         sheet='H01 • Twenty sheet faces and folded edges'
         rim='SM_TJ_Rim'
