@@ -1249,9 +1249,48 @@ def review(name,parent):
             assert [v[:2] for v in b['uv'][k]['layers']]==[v[:2] for v in p['uv'][k]['layers']]
     else:
         assert caps==[p['geometry'][k] for k in tyres]
+    if 'wheel_seat' in rec['modules']:
+        assert rec['modules']==['wheel_seat'] and not rec['added']
+        info=rec['changes']['wheel_seat']
+        axle=info['axle']
+        assert axle=='SM_TJ_FrontAxle'
+        assert b['objects'][axle]['parent']=='CTRL_TJ_FrontCarrier'
+        t=b['topology'][axle]
+        assert t['islands']==2 and t['signed_volume']>0 and not t['nonmanifold_edges']
+        assert b['materials'][axle]==[['DATA','M_TJ_V3_NoseLeg_'+q] for q in ('YokeCast','YokeGroove')]
+        discs=[]
+        lips=[]
+        all_parts=[axle]
+        for side in 'LR':
+            moved=info['moved'][side]
+            hubs=['SM_TJ_Front_'+side+k for k in ('Hub','Centre')]
+            discs.extend(hubs)
+            lips.append('SM_TJ_V3_NoseLeg_Lip_'+side)
+            curves=['SM_TJ_Front'+q+'_'+side for q in ('Rim','Boss','Inset')]
+            insets=[f'SM_TJ_HubInset1_{i}_{side}' for i in range(8)]
+            assert moved==hubs+[lips[-1]]+curves+insets
+            assert all(b['objects'][n]['parent']=='CTRL_TJ_FrontWheel_'+side for n in moved)
+            assert all(b['materials'][n]==p['materials'][n]+[['DATA','M_TJ_V3_NoseLeg_OilEdge']]
+                       for n in hubs)
+            all_parts.extend(moved)
+        for k in ('actions','objects','visibility','transforms','owners','packed','images',
+                  'material_digests','emission','trees'):
+            assert p[k]==b[k],k
+        assert delta(p['geometry'],b['geometry'])==sorted(all_parts)
+        assert delta(p['uv'],b['uv'])==sorted([axle]+lips)
+        assert delta(p['topology'],b['topology'])==sorted([axle]+lips+discs)
+        for k in ('materials','face_slots'):
+            assert delta(p[k],b[k])==sorted([axle]+discs),k
+        for n in discs+lips:
+            assert p['topology'][n]['islands']==b['topology'][n]['islands']
+            assert p['topology'][n]['vertices']==b['topology'][n]['vertices']
+            assert b['topology'][n]['signed_volume']>0
+        assert len([1 for sample in joints['samples'] for r in sample['pairs']
+                    if r.get('a') in lips and r.get('b') in tyres and
+                    not r['triangle_pairs'] and min(r['a_to_b'],r['b_to_a'])>.0005])==62
     motions={k:motion(name,k,refit,bool(stance),new_tread) for k in ('clean','pair')}
     turn=None
-    if set(rec['modules']) & {'nose_rim','nose_rubber','nose_tread'}:
+    if set(rec['modules']) & {'nose_rim','nose_rubber','nose_tread','wheel_seat'}:
         turn=read(W/f'tests/{name}-roll.json')
         assert turn['source']==b['source'] and turn['samples']==913
         for side in 'LR':

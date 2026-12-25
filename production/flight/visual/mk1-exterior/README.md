@@ -277,3 +277,7 @@ Generate the data plate with `nose_rubber_art.py` in project Python and apply `n
 ## V49 · Nose-wheel crowns
 
 Apply `nose_tread` on V48. Reopen the saved result for the standard checks. Capture `hub47L` and `hub47R` at parked, 599 and 602 and run `nose_turn.py -- <proof series>`. The comparison checks both V49 wheel mesh signatures before using the revised 491 front-tyre bounds. Inspect `tyres49A04`, `tyres49A19`, both `cut49` crops, both `tread49` quarters and the split between the tyres at frame 157. See [the V49 study](../../../evidence/mk1-exterior/log/V49.md) for the source rows and crop offsets.
+
+## V50 · Front wheel seating
+
+Apply `wheel_seat` alone after V49. The axle and both hub sets change in mesh or curve data at frame one. Keep the V49 rubber, controllers and paint. As in V47–49, run `nose_turn.py` against the final paired light and camera set including hub47L and hub47R at 1, 599 and 602 before `verify.py`. The saved interface report must include the rim and tyre comparison for each side at all 31 poses.

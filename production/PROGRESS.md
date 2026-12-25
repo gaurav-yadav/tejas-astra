@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V50 · Nose wheels · face depth and centre shadow.** The nose wheel faces sit closer to the tyres and a rounded dark upright continues across the axle. Wheel positions, tread and motion stay fixed. [Review](evidence/mk1-exterior/review.html#V50/cut49A04/photo) · [Checks and limits](evidence/mk1-exterior/log/V50.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V49 · Nose tyres · tread profile.** Recut both front tyre crowns with five shallow channels based on the narrow tracks in two frontal views. Compared parked, rolling, turned and airborne poses across 29 matched pairs. [Review](evidence/mk1-exterior/review.html#V49/tyres49A04/photo) · [Checks and limits](evidence/mk1-exterior/log/V49.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V48 · Nose tyres · wear and sheen.** Reduced the nose-tyre dots, added separate scuffs and softened the pale rubs beside both rims. Checked 29 matched views with the original wheel shapes and animation. [Review](evidence/mk1-exterior/review.html#V48/roll47-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V48.md) · [Build history](evidence/mk1-exterior/README.md).

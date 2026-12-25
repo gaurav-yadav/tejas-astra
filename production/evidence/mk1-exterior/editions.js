@@ -1,5 +1,558 @@
 const BOOK=[
  {
+  "id": "V50",
+  "from": "V49",
+  "title": "The wheel edge from straight ahead",
+  "short": "Nose wheels · face depth and centre shadow",
+  "sha": "9f921b49b58addddac642b04003de27959ad2058e8ef48254ce82f9d33c42d71",
+  "shots": [
+   {
+    "id": "cut49A04",
+    "title": "04 · Centre and shoulder",
+    "note": "Watch the narrow pale sliver on image left. On the other side the tyre hides most of the outer plate.",
+    "limit": "Detail only. Both models move 9 source pixels right and 2 up. The darker middle shape is a provisional treatment of the shadow.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      2012,
+      1720,
+      206,
+      260
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V49/cut49A04.webp",
+    "now": "frames/V50/cut49A04.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1414
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut49A19",
+    "title": "19 · In the light",
+    "note": "Compare the rim against the outer outline of the rubber. The darker form now runs down between the two wheels.",
+    "limit": "Both model enlargements move 8 pixels left and 30 down. The caption hides part of the gap.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1399,
+      1738,
+      238,
+      175
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V49/cut49A19.webp",
+    "now": "frames/V50/cut49A19.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     824
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tyres49A04",
+    "title": "04 · Parked on the apron",
+    "note": "Compare the amount of daylight between the wheels, the thin outer edge of the metal and the darker form descending from the fork.",
+    "limit": "The wider leg shot preserves the same projection. Steering, yaw and illumination differ.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      1978,
+      1740,
+      270,
+      218
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V49/tyres49A04.webp",
+    "now": "frames/V50/tyres49A04.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     904
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tyres49A19",
+    "title": "19 · Taxi",
+    "note": "Compare the amount of daylight between the wheels, the thin outer edge of the metal and the darker form descending from the fork.",
+    "limit": "The wider leg shot preserves the same projection. Steering, yaw and illumination differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1370,
+      1708,
+      310,
+      227
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V49/tyres49A19.webp",
+    "now": "frames/V50/tyres49A19.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     820
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose49A04",
+    "title": "04 · Wider leg",
+    "note": "Look from the lamp stacks past the dark lower post to the centre between the two wheels. The rim now recedes from the silhouette.",
+    "limit": "The model’s lighter axle and amount of visible rim still differ. This view keeps the earlier projection.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      1860,
+      1360,
+      510,
+      635
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V49/nose49A04.webp",
+    "now": "frames/V50/nose49A04.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1395
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose49A19",
+    "title": "19 · Wider leg",
+    "note": "Look from the lamp stacks past the dark lower post to the centre between the two wheels. The rim now recedes from the silhouette.",
+    "limit": "The apparent height of the fork and the size of the centre gap remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1296,
+      1287,
+      476,
+      635
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V49/nose49A19.webp",
+    "now": "frames/V50/nose49A19.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1494
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sg47-pair",
+    "title": "Parked · Starboard",
+    "note": "The oblique parked shot shows a shallow boundary between pale face and rubber. Check the apparent depth at the outer edge.",
+    "limit": "This local crop is centred 22 source pixels lower on screen to help compare faces. The tyre silhouette, yaw and exposure still differ.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      2472,
+      2135,
+      246,
+      174
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V49/sg47-pair.webp",
+    "now": "frames/V50/sg47-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     792
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "roll47-pair",
+    "title": "Taxi · Port wheel",
+    "note": "The side view still shows a broad pale face. Compare it with the narrower strip seen on the front views.",
+    "limit": "The source wheel is turning. The lower edge is cropped in the film. The warm spot is a visual estimate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      900,
+      1610,
+      790,
+      550
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V49/roll47-pair.webp",
+    "now": "frames/V50/roll47-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     780
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tread49",
+    "title": "Direct front",
+    "note": "Follow the outer lip and the dark turned return between the tyres from this angle.",
+    "limit": "There is no direct source at this camera angle. The dark inner finish and vertical profile are art estimates.",
+    "ref": null,
+    "old": "frames/V49/tread49.webp",
+    "now": "frames/V50/tread49.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     884
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tread49back",
+    "title": "Direct rear",
+    "note": "Follow the outer lip and the dark turned return between the tyres from this angle.",
+    "limit": "There is no direct source at this camera angle. The dark inner finish and vertical profile are art estimates.",
+    "ref": null,
+    "old": "frames/V49/tread49back.webp",
+    "now": "frames/V50/tread49back.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     836
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tread49air",
+    "title": "Lifted · 201",
+    "note": "Follow the outer lip and the dark turned return between the tyres from this angle.",
+    "limit": "There is no direct source at this camera angle. The dark inner finish and vertical profile are art estimates.",
+    "ref": null,
+    "old": "frames/V49/tread49air.webp",
+    "now": "frames/V50/tread49air.webp",
+    "frame": 201,
+    "pixels": [
+     1120,
+     822
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tread49L",
+    "title": "Port · From ahead",
+    "note": "Follow the outer lip and the dark turned return between the tyres from this angle.",
+    "limit": "There is no direct source at this camera angle. The dark inner finish and vertical profile are art estimates.",
+    "ref": null,
+    "old": "frames/V49/tread49L.webp",
+    "now": "frames/V50/tread49L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tread49L-rake",
+    "title": "Port · Raking light",
+    "note": "Check the outer metal lip and the transition from rubber to the recessed wheel centre.",
+    "limit": "The grazing light exaggerates the shallow edge.",
+    "ref": null,
+    "old": "frames/V49/tread49L-rake.webp",
+    "now": "frames/V50/tread49L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "hub47L",
+    "title": "Port · Rim",
+    "note": "Check that the metal band and dark dish still read at the new depth.",
+    "limit": "Rims have the same projected side profile. Differences in perspective remain.",
+    "ref": null,
+    "old": "frames/V49/hub47L.webp",
+    "now": "frames/V50/hub47L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-599",
+    "title": "Port · Rolling · 599",
+    "note": "Check the worn mark and outer sidewall as the shoulder turns.",
+    "limit": "The model has a rigid tyre.",
+    "ref": null,
+    "old": "frames/V49/hub47L-599.webp",
+    "now": "frames/V50/hub47L-599.webp",
+    "frame": 599,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-602",
+    "title": "Port · Rolling · 602",
+    "note": "Follow the two pale edge marks and the inside warm spot.",
+    "limit": "The angular speed is illustrative.",
+    "ref": null,
+    "old": "frames/V49/hub47L-602.webp",
+    "now": "frames/V50/hub47L-602.webp",
+    "frame": 602,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cast47L",
+    "title": "Port · Oblique",
+    "note": "Follow the narrow ring, adjacent rubber and the remaining reflection on the opposite inner wheel face.",
+    "limit": "The plate has the same radius as V49. Only its depth and return changed.",
+    "ref": null,
+    "old": "frames/V49/cast47L.webp",
+    "now": "frames/V50/cast47L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     768
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lift47L",
+    "title": "Port · Folding",
+    "note": "Watch the rim edge at the lower angle as the leg starts to retract.",
+    "limit": "The interior of the door obscures part of the wheel.",
+    "ref": null,
+    "old": "frames/V49/lift47L.webp",
+    "now": "frames/V50/lift47L.webp",
+    "frame": 270,
+    "pixels": [
+     1120,
+     794
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tread49R",
+    "title": "Starboard · From ahead",
+    "note": "Follow the outer lip and the dark turned return between the tyres from this angle.",
+    "limit": "There is no direct source at this camera angle. The dark inner finish and vertical profile are art estimates.",
+    "ref": null,
+    "old": "frames/V49/tread49R.webp",
+    "now": "frames/V50/tread49R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tread49R-rake",
+    "title": "Starboard · Raking light",
+    "note": "Check the outer metal lip and the transition from rubber to the recessed wheel centre.",
+    "limit": "The grazing light exaggerates the shallow edge.",
+    "ref": null,
+    "old": "frames/V49/tread49R-rake.webp",
+    "now": "frames/V50/tread49R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "hub47R",
+    "title": "Starboard · Rim",
+    "note": "Check that the metal band and dark dish still read at the new depth.",
+    "limit": "Rims have the same projected side profile. Differences in perspective remain.",
+    "ref": null,
+    "old": "frames/V49/hub47R.webp",
+    "now": "frames/V50/hub47R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-599",
+    "title": "Starboard · Rolling · 599",
+    "note": "Check the worn mark and outer sidewall as the shoulder turns.",
+    "limit": "The model has a rigid tyre.",
+    "ref": null,
+    "old": "frames/V49/hub47R-599.webp",
+    "now": "frames/V50/hub47R-599.webp",
+    "frame": 599,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-602",
+    "title": "Starboard · Rolling · 602",
+    "note": "Follow the two pale edge marks and the inside warm spot.",
+    "limit": "The angular speed is illustrative.",
+    "ref": null,
+    "old": "frames/V49/hub47R-602.webp",
+    "now": "frames/V50/hub47R-602.webp",
+    "frame": 602,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cast47R",
+    "title": "Starboard · Oblique",
+    "note": "Follow the narrow ring, adjacent rubber and the remaining reflection on the opposite inner wheel face.",
+    "limit": "The plate has the same radius as V49. Only its depth and return changed.",
+    "ref": null,
+    "old": "frames/V49/cast47R.webp",
+    "now": "frames/V50/cast47R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     768
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lift47R",
+    "title": "Starboard · Folding",
+    "note": "Watch the rim edge at the lower angle as the leg starts to retract.",
+    "limit": "The interior of the door obscures part of the wheel.",
+    "ref": null,
+    "old": "frames/V49/lift47R.webp",
+    "now": "frames/V50/lift47R.webp",
+    "frame": 270,
+    "pixels": [
+     1120,
+     794
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tread49-157",
+    "title": "Front · Steering",
+    "note": "Steering check of the darker central section. The backs of the wheels still turn with their respective tyres.",
+    "limit": "The animation is illustrative. The contact shadows vary as the wheels turn.",
+    "ref": null,
+    "old": "frames/V49/tread49-157.webp",
+    "now": "frames/V50/tread49-157.webp",
+    "frame": 157,
+    "pixels": [
+     1120,
+     884
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tread49back-157",
+    "title": "Back · Steering",
+    "note": "Steering check of the darker central section. The backs of the wheels still turn with their respective tyres.",
+    "limit": "The animation is illustrative. The contact shadows vary as the wheels turn.",
+    "ref": null,
+    "old": "frames/V49/tread49back-157.webp",
+    "now": "frames/V50/tread49back-157.webp",
+    "frame": 157,
+    "pixels": [
+     1120,
+     836
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V49",
   "from": "V48",
   "title": "Nose-wheel crowns from the apron",
