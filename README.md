@@ -6,6 +6,8 @@
 
 <!-- Summary --> Four raised shapes beside the main gear door numbers taper sooner and sit slightly lower near their ends. The forward tips and gear travel are unchanged. The fictional IAF aircraft **LA-5097** retains the H01 cockpit and illustrative motion. DCS export and first flight remain open.
 
+[**Compare V1c with V78**](production/evidence/mk1-exterior/comparisons/V78/index.html#row15-pair/three) · [15 matched views](production/evidence/mk1-exterior/comparisons/V78/README.md)
+
 [![H01 pilot view with the illuminated control head and three main displays](production/evidence/hardware-h01/frames/pilot.used.webp)](production/evidence/hardware-h01/frames/pilot.used.webp)
 
 | [Keys in daylight](production/evidence/hardware-h01/frames/keys.used.webp) | [Full panel at night](production/evidence/hardware-h01/frames/panel.dark.webp) |
