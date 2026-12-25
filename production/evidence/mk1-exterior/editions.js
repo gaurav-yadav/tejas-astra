@@ -1,5 +1,576 @@
 const BOOK=[
  {
+  "id": "V48",
+  "from": "V47",
+  "title": "Worn sidewalls and the marks beside the rim",
+  "short": "Nose tyres · wear and sheen",
+  "sha": "929a94298bd2e6b6e72ae98d1e84b34543d895e0c5cbdb8c295f4949e75af2ca",
+  "shots": [
+   {
+    "id": "roll47-pair",
+    "title": "Taxi · Port wheel",
+    "note": "Look for the slight lightening next to the rim. The reference reads darker toward the outer edge.",
+    "limit": "Moving subject. The upper and lower marks are hard to distinguish from reflections and blur.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      900,
+      1610,
+      790,
+      550
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V47/roll47-pair.webp",
+    "now": "frames/V48/roll47-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     780
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sg47-pair",
+    "title": "Parked · Starboard",
+    "note": "Two light patches sit diagonally on the nearer wheel. The farther tyre shows darker tracks.",
+    "limit": "The same 22 source pixel downward framing adjustment as V47. Compare the whole leg too. Exact patch width and colour are provisional.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      2472,
+      2135,
+      246,
+      174
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V47/sg47-pair.webp",
+    "now": "frames/V48/sg47-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     792
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "afp47",
+    "title": "Yelahanka · Port",
+    "note": "Pale marks above and below the rim stand out against very dark rubber. The model shows them at another rotation.",
+    "limit": "The tyre spans about 100 source pixels. The picture cannot establish exact colour, lettering or purpose.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-IAF-Yelahanka-20250213.jpg",
+     "crop": [
+      808,
+      605,
+      246,
+      182
+     ],
+     "full": [
+      1200,
+      799
+     ],
+     "label": "AFP · 13 February 2025",
+     "url": "https://gulfnews.com/world/asia/india/india-signs-7-billion-deal-for-97-domestically-made-fighter-jets-1.500283134"
+    },
+    "old": "frames/V47/afp47.webp",
+    "now": "frames/V48/afp47.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     829
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg47-pair",
+    "title": "From the door down",
+    "note": "Check how quickly the edge marks fade at normal distance. The wheel angle and exposure differ.",
+    "limit": "Keeps the existing V14 fit on the leg. The light housing and bottom of the post still differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      792,
+      950,
+      1120,
+      1210
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V47/leg47-pair.webp",
+    "now": "frames/V48/leg47-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1210
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ramp47-pair",
+    "title": "Parked · Full leg",
+    "note": "Read the ground contact and relative value of the rubber against the polished shaft.",
+    "limit": "Unshifted Singapore crop. The model wheels sit higher. The photo is overexposed in places.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      2316,
+      1815,
+      516,
+      612
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V47/ramp47-pair.webp",
+    "now": "frames/V48/ramp47-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1328
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "afpWheel",
+    "title": "Yelahanka · Post and wheel",
+    "note": "Compare wheel-face contrast and the position of the two marks in the wider shot.",
+    "limit": "The picture caption gives the air show and date. The article headline alone cannot establish the photographed variant.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-IAF-Yelahanka-20250213.jpg",
+     "crop": [
+      792,
+      381,
+      408,
+      418
+     ],
+     "full": [
+      1200,
+      799
+     ],
+     "label": "AFP · 13 February 2025",
+     "url": "https://gulfnews.com/world/asia/india/india-signs-7-billion-deal-for-97-domestically-made-fighter-jets-1.500283134"
+    },
+    "old": "frames/V47/afpWheel.webp",
+    "now": "frames/V48/afpWheel.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1147
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sgpFront-pair",
+    "title": "Singapore · LA-5017",
+    "note": "Use the wider shot to judge the registration before looking at the enlarged wheel.",
+    "limit": "This camera was fit to a parked aircraft in an earlier study. Yaw and load are approximate.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      0,
+      0,
+      4096,
+      2731
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V47/sgpFront-pair.webp",
+    "now": "frames/V48/sgpFront-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     747
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L",
+    "title": "Port · Near profile",
+    "note": "A broken pale stroke meets the outer rim. Two small gold dots and the line of tiny dashes are quieter than in V47.",
+    "limit": "Shape unchanged. Compare the two sides for differences in wear.",
+    "ref": null,
+    "old": "frames/V47/hub47L.webp",
+    "now": "frames/V48/hub47L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R",
+    "title": "Starboard · Near profile",
+    "note": "A broken pale stroke meets the outer rim. Two small gold dots and the line of tiny dashes are quieter than in V47.",
+    "limit": "Shape unchanged. Compare the two sides for differences in wear.",
+    "ref": null,
+    "old": "frames/V47/hub47R.webp",
+    "now": "frames/V48/hub47R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cast47L",
+    "title": "Port · Oblique",
+    "note": "Look for broken satin reflections, differently worn shoulders and lighter running surfaces.",
+    "limit": "The earlier pair of grooves is retained for this material comparison. A head-on study follows.",
+    "ref": null,
+    "old": "frames/V47/cast47L.webp",
+    "now": "frames/V48/cast47L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     768
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cast47R",
+    "title": "Starboard · Oblique",
+    "note": "Look for broken satin reflections, differently worn shoulders and lighter running surfaces.",
+    "limit": "The earlier pair of grooves is retained for this material comparison. A head-on study follows.",
+    "ref": null,
+    "old": "frames/V47/cast47R.webp",
+    "now": "frames/V48/cast47R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     768
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "disc47L",
+    "title": "Port · Rear quarter",
+    "note": "Look for broken satin reflections, differently worn shoulders and lighter running surfaces.",
+    "limit": "The earlier pair of grooves is retained for this material comparison. A head-on study follows.",
+    "ref": null,
+    "old": "frames/V47/disc47L.webp",
+    "now": "frames/V48/disc47L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     769
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "disc47R",
+    "title": "Starboard · Rear quarter",
+    "note": "Look for broken satin reflections, differently worn shoulders and lighter running surfaces.",
+    "limit": "The earlier pair of grooves is retained for this material comparison. A head-on study follows.",
+    "ref": null,
+    "old": "frames/V47/disc47R.webp",
+    "now": "frames/V48/disc47R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     769
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coin47L-rake",
+    "title": "Port · Grazing light",
+    "note": "Raking light on the outer sidewall and the edge of the bead.",
+    "limit": "The broken rubs move with the tyre. The photograph does not establish their shape.",
+    "ref": null,
+    "old": "frames/V47/coin47L-rake.webp",
+    "now": "frames/V48/coin47L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "coin47R-rake",
+    "title": "Starboard · Grazing light",
+    "note": "Raking light on the outer sidewall and the edge of the bead.",
+    "limit": "The broken rubs move with the tyre. The photograph does not establish their shape.",
+    "ref": null,
+    "old": "frames/V47/coin47R-rake.webp",
+    "now": "frames/V48/coin47R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "hub47L-597",
+    "title": "Port · Roll · 597",
+    "note": "Track the pale rub starting at upper left in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47L-597.webp",
+    "now": "frames/V48/hub47L-597.webp",
+    "frame": 597,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-598",
+    "title": "Port · Roll · 598",
+    "note": "Track the pale rub starting at upper left in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47L-598.webp",
+    "now": "frames/V48/hub47L-598.webp",
+    "frame": 598,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-599",
+    "title": "Port · Roll · 599",
+    "note": "Track the pale rub starting at upper left in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47L-599.webp",
+    "now": "frames/V48/hub47L-599.webp",
+    "frame": 599,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-600",
+    "title": "Port · Roll · 600",
+    "note": "Track the pale rub starting at upper left in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47L-600.webp",
+    "now": "frames/V48/hub47L-600.webp",
+    "frame": 600,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-601",
+    "title": "Port · Roll · 601",
+    "note": "Track the pale rub starting at upper left in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47L-601.webp",
+    "now": "frames/V48/hub47L-601.webp",
+    "frame": 601,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-602",
+    "title": "Port · Roll · 602",
+    "note": "Track the pale rub starting at upper left in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47L-602.webp",
+    "now": "frames/V48/hub47L-602.webp",
+    "frame": 602,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-597",
+    "title": "Starboard · Roll · 597",
+    "note": "Track the pale rub starting at upper right in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47R-597.webp",
+    "now": "frames/V48/hub47R-597.webp",
+    "frame": 597,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-598",
+    "title": "Starboard · Roll · 598",
+    "note": "Track the pale rub starting at upper right in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47R-598.webp",
+    "now": "frames/V48/hub47R-598.webp",
+    "frame": 598,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-599",
+    "title": "Starboard · Roll · 599",
+    "note": "Track the pale rub starting at upper right in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47R-599.webp",
+    "now": "frames/V48/hub47R-599.webp",
+    "frame": 599,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-600",
+    "title": "Starboard · Roll · 600",
+    "note": "Track the pale rub starting at upper right in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47R-600.webp",
+    "now": "frames/V48/hub47R-600.webp",
+    "frame": 600,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-601",
+    "title": "Starboard · Roll · 601",
+    "note": "Track the pale rub starting at upper right in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47R-601.webp",
+    "now": "frames/V48/hub47R-601.webp",
+    "frame": 601,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-602",
+    "title": "Starboard · Roll · 602",
+    "note": "Track the pale rub starting at upper right in 597. It turns with the warm spot in the dish.",
+    "limit": "The marks sit nearly opposite one another. Watch the frames in order to avoid swapping them.",
+    "ref": null,
+    "old": "frames/V47/hub47R-602.webp",
+    "now": "frames/V48/hub47R-602.webp",
+    "frame": 602,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lift47L",
+    "title": "Port · Lifting · 270",
+    "note": "Check how the tyre shoulder and flat of the tread respond as the leg folds.",
+    "limit": "The shot has no ground plane. The unloaded height follows the existing animation.",
+    "ref": null,
+    "old": "frames/V47/lift47L.webp",
+    "now": "frames/V48/lift47L.webp",
+    "frame": 270,
+    "pixels": [
+     1120,
+     794
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lift47R",
+    "title": "Starboard · Lifting · 270",
+    "note": "Check how the tyre shoulder and flat of the tread respond as the leg folds.",
+    "limit": "The shot has no ground plane. The unloaded height follows the existing animation.",
+    "ref": null,
+    "old": "frames/V47/lift47R.webp",
+    "now": "frames/V48/lift47R.webp",
+    "frame": 270,
+    "pixels": [
+     1120,
+     794
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V47",
   "from": "V46",
   "title": "A pale rim above the taxiway",

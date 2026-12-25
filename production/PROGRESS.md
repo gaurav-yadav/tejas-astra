@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V48 · Nose tyres · wear and sheen.** Reduced the nose-tyre dots, added separate scuffs and softened the pale rubs beside both rims. Checked 29 matched views with the original wheel shapes and animation. [Review](evidence/mk1-exterior/review.html#V48/roll47-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V48.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V47 · Nose wheels · rolled lip and recessed centre.** Reshaped both nose-wheel faces with a pale rolled edge, recessed metal centres and individual paint wear. Checked tyre and face rotation together through 913 poses and reviewed 37 matched pairs. [Review](evidence/mk1-exterior/review.html#V47/roll47-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V47.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V46 · Main gear · shorter diagonals and banded lower joints.** Both main legs show the short opening and banded casting below the numbered covers. The door contours, wheel positions and animation are unchanged. [Review](evidence/mk1-exterior/review.html#V46/gap46A19/photo) · [Checks and limits](evidence/mk1-exterior/log/V46.md) · [Build history](evidence/mk1-exterior/README.md).

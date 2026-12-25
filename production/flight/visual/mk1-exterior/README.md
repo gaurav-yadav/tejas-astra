@@ -269,3 +269,7 @@ Apply `knee` to V45. Run `stance_check.py` as well as the standard saved-file ch
 ## V47 · Nose-wheel faces
 
 Generate `wheel_paint_art.py` with project Python and apply `nose_rim` on V46. Use `photos.py` on the saved result for `hub47L hub47R` and both at each frame from `@597` through `@602`. Run the standard checks plus `nose_turn.py -- <proof series>` on the saved model before verification. Compare `roll47+`, `leg47+`, `sg47+`, `ramp47+`, `afp47` and the two `coin47` close views in both lights. [V47 notes](../../../evidence/mk1-exterior/log/V47.md) explain the reframing and how to distinguish the two tyre dots.
+
+## V48 · Twin nose tyre finish
+
+Generate the data plate with `nose_rubber_art.py` in project Python and apply `nose_rubber` on V47. Reopen the saved result for the same checks and roll captures as V47. Run `nose_turn.py -- <proof series>` once the wheel captures are present. Compare `roll47+`, `sg47+`, `afp47` and both `cast47` and `disc47` views. The [comparison notes](../../../evidence/mk1-exterior/log/V48.md) distinguish the small marks at the rim from the earlier spots farther out.

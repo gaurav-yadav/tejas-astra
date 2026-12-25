@@ -743,6 +743,34 @@ def check_images(name,original,parent,b,rec):
                 assert t['islands']==changes['sides'][obj[-1]]['parts']==10
                 assert b['materials'][obj]==[['DATA',v]for v in paints]
                 assert b['uv'][obj]['active']==parent['uv'][obj]['active']=='UVMap'
+    if 'TJ • V48 • Nose rubber' in b['packed']:
+        key='TJ • V48 • Nose rubber'
+        paints=['M_TJ_V48_Tyre','M_TJ_V48_ContactBand']
+        links('V48 • Nose rubber',paints)
+        links('Wheels • LA-5097',['M_TJ_Tyre','M_TJ_V01_MainDisc','M_TJ_WheelFace',paints[0]])
+        expected['TJ • Wheels • LA-5097'][-1]=4
+        if 'nose_rubber' in rec['modules']:
+            assert rec['modules']==['nose_rubber'] and not rec['added']
+            changes=rec['changes']['nose_rubber']
+            assert changes['map']==key and changes['materials']==paints
+            assert set(b['packed'])-set(parent['packed'])=={key}
+            assert b['packed'][key]==sha(W/'art/V48-rubber.png')
+            assert b['images'][key][2:]==['Non-Color','CHANNEL_PACKED',2]
+            assert set(b['material_digests'])-set(parent['material_digests'])==set(paints)
+            for k in ('actions','objects','visibility','transforms','owners','geometry','topology','face_slots'):
+                assert b[k]==parent[k],k
+            for k in ('material_digests','emission','trees'):
+                assert not delta(parent[k],b[k]),k
+            tyres=['SM_TJ_Front_'+s+'Tyre' for s in 'LR']
+            assert changes['parts']==tyres
+            for k in ('materials','uv'):
+                assert delta(parent[k],b[k])==tyres,k
+            for obj in tyres:
+                assert b['materials'][obj]==[['DATA',v]for v in paints]
+                v=b['uv'][obj]
+                assert v['active']==parent['uv'][obj]['active']=='UV_Base'
+                assert v['layers'][:-1]==parent['uv'][obj]['layers']
+                assert v['layers'][-1][:2]==['UV_V48_Casing',False]
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
@@ -1184,7 +1212,7 @@ def review(name,parent):
               r['count']==r['attached']==29 for r in pads)
     motions={k:motion(name,k,refit,bool(stance)) for k in ('clean','pair')}
     turn=None
-    if set(rec['modules']) & {'nose_rim'}:
+    if set(rec['modules']) & {'nose_rim','nose_rubber'}:
         turn=read(W/f'tests/{name}-roll.json')
         assert turn['source']==b['source'] and turn['samples']==913
         for side in 'LR':
