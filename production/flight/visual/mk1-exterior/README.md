@@ -181,3 +181,9 @@ Inspect `'ink31+'`, `'ink34+'`, `meena14`, `'arm25+'`, both `inkLow26` and both 
 Generate `V27-lower.png` with `.venv/bin/python -B "$A/lower_paint.py" "$W/art"`. Build from the [V26](../../../evidence/mk1-exterior/log/V26.md) file and digest with `lower_strip lower_finish`. The two underside maps have disjoint footprints. The material uses the V22 lower-body projection for both, with an offset and scale for the new strip.
 
 Compare `'local27+'` with `'field27+'` and `'other27+'` with `'far27+'`. The framing changes in each pair. Check the joins, touches of colour and relief at both ends of the roll, then both `row27` views and the three close rakes. See the [landmarks and camera limits](../../../evidence/mk1-exterior/log/V27.md).
+
+## V28 · Upper contour
+
+Build on the [V27](../../../evidence/mk1-exterior/log/V27.md) file and digest with `spine_row`. This changes original mesh rows and an existing local ink weight. It adds three closed mesh objects with the fittings and their bases. It requires the original V6 lip station order and 40-point sections at the fin join.
+
+Compare `'spine22+'`, `spine19`, `'spine21+'` and `mod28a`. Look at both `sky28Wing` rakes, `sky28Tops`, `sky28Rise`, `sky28Set`, `sky28Plate` and `sky28Rim` before accepting the lower edge of the spine and the seating of the small parts. See the [V28 reference limits and follow-up review](../../../evidence/mk1-exterior/log/V28.md).

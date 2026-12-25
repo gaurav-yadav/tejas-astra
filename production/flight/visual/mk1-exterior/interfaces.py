@@ -608,6 +608,11 @@ def rear(pose):
         top_marks(pose)
     base = "SM_TJ_FinBase"
     brow="SM_TJ_V6_Scoop_Brow"
+    if "SM_TJ_V28_Dome" in pose.visible:
+        dorsal=["SM_TJ_"+k for k in
+                ("Blade","BladeFoot","WhiteBreak","AmberBreak","V28_Pale","V28_Dome","V28_Pads")]
+        seated_islands(pose,dorsal,["SM_TJ_Spine"])
+        crossings(pose,dorsal+["SM_TJ_Spine","SM_TJ_Body"])
     if brow in pose.visible:
         seated_islands(pose,[brow],[base,"SM_TJ_Spine"])
         crossings(pose,[base,brow])

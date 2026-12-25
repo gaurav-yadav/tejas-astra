@@ -537,6 +537,17 @@ def review(name,parent):
     added=sorted(set(b['objects'])-set(p['objects']))
     assert added==rec['added']
     changed=delta(p['geometry'],b['geometry'])
+    if 'spine_row' in rec['modules']:
+        assert rec['modules']==['spine_row']
+        labels=lambda seq:sorted('SM_TJ_'+k for k in seq.split())
+        assert added==labels('V28_Dome V28_Pads V28_Pale')
+        assert sorted(changed)==labels('Body Spine FinBase V6_Scoop_Brow Blade BladeFoot '
+                    'WhiteBreak AmberBreak AftJoin AftGlint_L AftGlint_R AftGlintLens_L '
+                    'AftGlintLens_R BackInlet_L BackInlet_R')
+        assert delta(p['materials'],b['materials'])==labels('Blade WhiteBreak')
+        for key in ('uv','face_slots','material_digests','transforms','actions'):
+            assert not delta(p[key],b[key]),key
+        assert b['packed']==p['packed']
     inlet=None
     if 'inlet_shape' in rec['modules']:
         assert rec['modules']==['inlet_shape'] and not added
@@ -613,6 +624,11 @@ def review(name,parent):
             assert all(r['count']==2184 and not r['flagged'] for r in faces)
             assert sorted(r['count'] for r in edges)==sorted([41,41,73,73]*len(faces))
             assert all(r['hits'] and r['high']<.00002 for r in edges)
+    if 'SM_TJ_V28_Dome' in b['objects']:
+        pads=[r for sample in joints['samples'] for r in sample['pairs']
+              if 'SM_TJ_V28_Pads' in r.get('objects',[])]
+        assert len(pads)==len(joints['frames']['rear']) and all(
+              r['count']==r['attached']==29 for r in pads)
     motions={k:motion(name,k,refit,bool(stance)) for k in ('clean','pair')}
     return dict(saved=b['source'],parent=p['source'],blender=b['blender'],objects=len(b['objects']),
                 shared_airframe_maps=bindings,explicit_returns=rolled,packed=len(b['packed']),new_maps={k:v for k,v in b['packed'].items()if p['packed'].get(k)!=v},

@@ -1,5 +1,660 @@
 const BOOK=[
  {
+  "id": "V28",
+  "from": "V27",
+  "title": "A continuous spine and the raised row behind the canopy",
+  "short": "Spine and shoulder",
+  "sha": "8c73fd1ea3c133b92cc4dd10cd2e1089bf0d71250731741d1e934190b16b455c",
+  "shots": [
+   {
+    "id": "spine22-pair",
+    "title": "LA-5022 · Above the shoulder",
+    "note": "Follow the uninterrupted shoulder under the pale tip, black blade and low dome. Check the rise into the forward-facing dark mouth and the fin behind it.",
+    "limit": "The camera favours the skyline. The shoulder vent sits lower in projection and the pale metal opening still needs surface variation. The dark side wedge and small fasteners are pending.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      22,
+      179,
+      2415,
+      878
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V27/spine22-pair.webp",
+    "now": "frames/V28/spine22-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     433
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spine19",
+    "title": "LA-5019 · From aft",
+    "note": "Trace the bright arc over the scoop, continuing into the fin. Look for the blade, low glint and pale slope against the sky.",
+    "limit": "The photograph has a stronger rim light. The rise and exposed sidewall still read differently in this view. Shadow, wing angle and ground attitude complicate the match.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      1380,
+      376,
+      2290,
+      758
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V27/spine19.webp",
+    "now": "frames/V28/spine19.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     395
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "spine21-pair",
+    "title": "LA-5021 · Opposite profile",
+    "note": "Read from the fin toward the canopy. The rise, dome and blade come first. A second small pale tip appears between the larger one and the amber tip.",
+    "limit": "The camera favours the upper silhouette and crops the wing. Configuration, lettering, perspective and light differ. The small sliver above the rise is unresolved.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20180.jpg",
+     "crop": [
+      0,
+      900,
+      2760,
+      660
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.674",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V27/spine21-pair.webp",
+    "now": "frames/V28/spine21-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     285
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "mod28a",
+    "title": "LA-5018 · From above",
+    "note": "Compare the dark-edged backing plates and the dot of reflected sky on the low dome. Look for the narrow dark wedge below the white fitting in the photograph.",
+    "limit": "This crop centres the fittings in an orthographic approximation. The small extra pale tip is not established on LA-5018. The side wedge and runs of fasteners still need work.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1872,
+      1080,
+      972,
+      241
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V27/mod28a.webp",
+    "now": "frames/V28/mod28a.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     296
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mod28",
+    "title": "LA-5018 · Shoulders",
+    "note": "Trace the sides of the spine above both shoulders. The blade has a wider, separate foot and small heads. The broad inward squeeze behind the blade has eased.",
+    "limit": "The enlarged crop is translated to the fittings. Use the whole-aircraft view to check the limits of that alignment.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1685,
+      950,
+      1436,
+      474
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V27/mod28.webp",
+    "now": "frames/V28/mod28.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     393
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sun28",
+    "title": "Warm rear quarter",
+    "note": "Find the small reflection above the shadowed sidewall, then the forward-facing dark lip. Check the shoulder below the blade.",
+    "limit": "The serial is obscured. The surrounding sky and sun differ considerably. The bright metal face on the model is too even.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      2975,
+      1173,
+      2221,
+      971
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V27/sun28.webp",
+    "now": "frames/V28/sun28.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     521
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mist28",
+    "title": "High oblique",
+    "note": "The spine now keeps its width where it passes between the two shoulder openings.",
+    "limit": "A steep oblique projection compresses the aft rise. The AFP image identifies a Tejas but the serial is uncertain.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-Dubai-20251120.jpg",
+     "crop": [
+      758,
+      481,
+      872,
+      262
+     ],
+     "full": [
+      2157,
+      1438
+     ],
+     "label": "AFP · 20 November 2025",
+     "url": "https://www.livemint.com/news/india/caught-on-camera-hal-tejas-aircrafts-last-manoeuvre-at-dubai-air-show-before-crash-11763800919597.html"
+    },
+    "old": "frames/V27/mist28.webp",
+    "now": "frames/V28/mist28.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     358
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "spine22a-pair",
+    "title": "LA-5022 · Crown",
+    "note": "The dark mouth sits on the rising contour. Check the glint and the blade against the steepness of the rise.",
+    "limit": "The local fit follows the line between the top landmarks. It cannot independently establish their spacing or precise height.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      770,
+      319,
+      1080,
+      468
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V27/spine22a-pair.webp",
+    "now": "frames/V28/spine22a-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     517
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spine19a",
+    "title": "LA-5019 · Lip and shoulder",
+    "note": "Watch where the short roof merges back into the hump. The side opening below is a separate form.",
+    "limit": "The rising shoulder and distant wing overlap more in the photograph. The full highlights differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      1976,
+      376,
+      1193,
+      470
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V27/spine19a.webp",
+    "now": "frames/V28/spine19a.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     470
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "spine21a-pair",
+    "title": "LA-5021 · Skyline",
+    "note": "The large pale slope interrupts the skyline between the black blade and a much smaller pale triangle.",
+    "limit": "The tiny triangle recurs in adjacent moments of this same flight. Other aircraft may lack it. The exact profile is provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20180.jpg",
+     "crop": [
+      1080,
+      1015,
+      1511,
+      259
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.674",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V27/spine21a-pair.webp",
+    "now": "frames/V28/spine21a-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     204
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fortyEight-pair",
+    "title": "48 · Left fin and skin",
+    "note": "Revisit the wider view from V6. Compare the shoulder and the step at the foot of the fin in context.",
+    "limit": "The centre and side openings are distinct. The metal return and unmarked stretch of skin still need a finish pass.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      112,
+      0,
+      3550,
+      1430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V27/fortyEight-pair.webp",
+    "now": "frames/V28/fortyEight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     480
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "finFly-pair",
+    "title": "Right fin · Flight",
+    "note": "Check the rise against the foot of the fin in a wider view from the other side.",
+    "limit": "Another frame of the same pass as the right-side close-up. The lettering and upper sliver differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      173,
+      1108,
+      1410,
+      364
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V27/finFly-pair.webp",
+    "now": "frames/V28/finFly-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     307
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperM",
+    "title": "LA-5018 · Full bank",
+    "note": "Check how much of the profile survives a wide angle and the distance of the full aircraft view.",
+    "limit": "This uses the previous whole-wing fit, without recentering on the blade. The orthographic camera, wing and configuration differ.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      0,
+      0,
+      4096,
+      2731
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V27/upperM.webp",
+    "now": "frames/V28/upperM.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     795
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Ahead",
+    "title": "Looking aft",
+    "note": "Check for a pinch in the sidewall where the blade and dome meet the shoulder.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28Ahead.webp",
+    "now": "frames/V28/sky28Ahead.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     687
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28All",
+    "title": "Overhead",
+    "note": "Follow both sides across the broadest part of the fuselage. The duplicate yellow markings have been removed from this strip.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28All.webp",
+    "now": "frames/V28/sky28All.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     385
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28WingL-rake",
+    "title": "Left shoulder · Low light",
+    "note": "Trace the lower edge past the blade. Watch where the narrower spine meets the broader deck.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28WingL-rake.webp",
+    "now": "frames/V28/sky28WingL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     497
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "sky28WingR-rake",
+    "title": "Right shoulder · Low light",
+    "note": "Compare the opposite shoulder with the same narrow light. The two sides share the silhouette.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28WingR-rake.webp",
+    "now": "frames/V28/sky28WingR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     497
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "sky28Rise",
+    "title": "Left side of the rise",
+    "note": "Follow the upward curve into the dark opening. Check the surface transition behind it.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28Rise.webp",
+    "now": "frames/V28/sky28Rise.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     615
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Set",
+    "title": "Right side of the rise",
+    "note": "Read the same part of the spine from the opposite side.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28Set.webp",
+    "now": "frames/V28/sky28Set.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     615
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Arc",
+    "title": "Around the lip",
+    "note": "The return curves back to meet the rise. Look for an abrupt crossing through the highlight.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28Arc.webp",
+    "now": "frames/V28/sky28Arc.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     637
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Tops",
+    "title": "Top of the lip",
+    "note": "Check the back edge disappearing into the new contour.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28Tops.webp",
+    "now": "frames/V28/sky28Tops.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     764
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Plate",
+    "title": "Two low plates",
+    "note": "The dark foot, small points and low cap all pick up different amounts of light.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28Plate.webp",
+    "now": "frames/V28/sky28Plate.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     637
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Blade",
+    "title": "Blade silhouette",
+    "note": "The visible blade above its base is shorter and farther aft.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28Blade.webp",
+    "now": "frames/V28/sky28Blade.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     685
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28White",
+    "title": "Pale pair",
+    "note": "The larger pale slope has its own plate. The smaller pale tip is retained on this airframe.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28White.webp",
+    "now": "frames/V28/sky28White.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     584
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Tip",
+    "title": "Pale tip · Close",
+    "note": "The base has a thin dark margin, pale surface, small collar and four visible corner points.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28Tip.webp",
+    "now": "frames/V28/sky28Tip.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     642
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Rim",
+    "title": "Pale tip · Reverse",
+    "note": "Follow the plate and foot from the other side.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28Rim.webp",
+    "now": "frames/V28/sky28Rim.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     638
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Perf",
+    "title": "Amber tip",
+    "note": "A small grey plate now sits under the amber shape.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28Perf.webp",
+    "now": "frames/V28/sky28Perf.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     659
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28L",
+    "title": "Dome · Left",
+    "note": "The low curved cap catches a small moving highlight.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28L.webp",
+    "now": "frames/V28/sky28L.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     538
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28R",
+    "title": "Dome · Right",
+    "note": "The glint varies with viewpoint. Its colour and curvature are estimates.",
+    "limit": "Diagnostic camera. The shape and scale of the finer features are visual estimates. The fresh skin is awaiting its own marks.",
+    "ref": null,
+    "old": "frames/V27/sky28R.webp",
+    "now": "frames/V28/sky28R.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     538
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V27",
   "from": "V26",
   "title": "Lower strip between the exhaust and paired panels",

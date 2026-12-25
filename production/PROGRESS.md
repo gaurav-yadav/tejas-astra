@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V28 · Spine and shoulder.** The upper fuselage now carries a continuous raised spine, a rounded rise into the fin scoop and the row of backed fittings visible behind the canopy. [Review](evidence/mk1-exterior/review.html#V28/spine22-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V28.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V27 · Aft underside.** The aft underside now shows the pale, amber and dark features seen in two rolls, with the local and whole-aircraft fits side by side in the review. [Review](evidence/mk1-exterior/review.html#V27/local27-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V27.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V26 · Intake markings.** Both intake warnings now cross a recessed face with a narrow dark rear edge. The 32 matched pairs cover both cheeks and the grazing-light correction. [Review](evidence/mk1-exterior/review.html#V26/ink31-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V26.md) · [Build history](evidence/mk1-exterior/README.md).

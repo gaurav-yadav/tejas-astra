@@ -2,16 +2,17 @@
 
 [Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
-**Current file · V27** · Lower strip between the exhaust and paired panels
+**Current file · V28** · A continuous spine and the raised row behind the canopy
 
 ```text
-fad85741f2aa49ed0ac8e659cf4ceeb862da2eb8f2897ec602425b74794f476f
+8c73fd1ea3c133b92cc4dd10cd2e1089bf0d71250731741d1e934190b16b455c
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V28](log/V28.md) | A continuous spine and the raised row behind the canopy | [29 matched pairs](review.html#V28/spine22-pair/photo) · [First still](frames/V28/spine22-pair.webp) | [File and checks](log/V28.json) |
 | [V27](log/V27.md) | Lower strip between the exhaust and paired panels | [26 matched pairs](review.html#V27/local27-pair/photo) · [First still](frames/V27/local27-pair.webp) | [File and checks](log/V27.json) |
 | [V26](log/V26.md) | Stepped panels across the two intake warnings | [32 matched pairs](review.html#V26/ink31-pair/photo) · [First still](frames/V26/ink31-pair.webp) | [File and checks](log/V26.json) |
 | [V25](log/V25.md) | Pale cone, unequal traces and collar markings | [27 matched pairs](review.html#V25/line273/photo) · [First still](frames/V25/line273.webp) | [File and checks](log/V25.json) |
