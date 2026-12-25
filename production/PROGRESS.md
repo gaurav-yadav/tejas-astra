@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V24 · Intake shoulders.** Moved the two intakes inward, reshaped their shoulders and lower returns and refitted the divider accents. Reviewed both sides in 41 matched pairs. [Review](evidence/mk1-exterior/review.html#V24/taxiCut/photo) · [Checks and limits](evidence/mk1-exterior/log/V24.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V23 · Nose contour.** Deepened the pale nose, eased the transition under the windscreen and refitted the side projections and both chin markings. [Review](evidence/mk1-exterior/review.html#V23/taxiCut/photo) · [Checks and limits](evidence/mk1-exterior/log/V23.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V22 · Fixed belly finish.** Replaced repeated hatch graphics between the main bays with smaller marks, rubbed edges and local relief matched to two underside passes. [Review](evidence/mk1-exterior/review.html#V22/strip22-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V22.md) · [Build history](evidence/mk1-exterior/README.md).

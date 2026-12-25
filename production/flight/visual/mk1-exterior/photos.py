@@ -23,6 +23,37 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'cove24L': ((1.275,.478,1.429),(.307,.412,-.883),1.902,102.,1.63,337,75.),
+ 'cove24R': ((1.275,-.478,1.429),(.307,-.412,-.883),1.902,102.,1.63,337,-75.),
+ 'bay24L': ((1.506,.67,1.64),(.513,.742,-.506),2.53,102.,1.61,337,0.),
+ 'bay24R': ((1.506,-.67,1.64),(.513,-.742,-.506),2.53,102.,1.61,337,0.),
+ 'heel24': ((1.233,0.,1.562),(.083,.002,-.999),2.92,105.,1.43,337,90.),
+ 'door24L': ((-.271,.847,1.651),(.417,.932,-.186),2.59,106.,1.56,337,1.),
+ 'door24R': ((-.271,-.847,1.651),(.417,-.932,-.186),2.59,106.,1.56,337,-1.),
+ 'in24L': ((1.891,.699,1.744),(.948,.338,.047),1.782,92.,1.24,1,1.),
+ 'in24R': ((1.891,-.699,1.744),(.948,-.338,.047),1.782,92.,1.24,1,-1.),
+ 'tongue24L': ((2.025,.613,1.742),(.948,.338,-.213),1.104,85.,1.09,1,-2.),
+ 'tongue24R': ((2.025,-.613,1.742),(.948,-.338,-.213),1.104,85.,1.09,1,2.),
+ 'sweep24L': ((1.071,.827,1.735),(.022,.979,-.161),3.437,110.,1.97,1,1.),
+ 'sweep24R': ((1.071,-.827,1.735),(.022,-.979,-.161),3.437,110.,1.97,1,-1.),
+ 'port24': ((1.611,.719,1.935),(.053,.922,.17),3.643,98.,1.8,1,0.),
+ 'star24': ((1.611,-.719,1.935),(.053,-.922,.17),3.643,98.,1.8,1,0.),
+ 'neck24': ((1.851,0.,1.747),(.683,.067,-.779),3.92,106.,1.55,337,3.),
+ 'inside24': ((2.184,0.,1.915),(.999,.001,-.114),3.337,114.,1.62,1,0.),
+ 'both24': ((2.254,0.,1.917),(.923,.088,.119),3.221,94.,1.549,1,0.),
+ 'crest24': ((1.413,0.,2.203),(.555,.067,.843),3.97,105.,1.6,1,0.),
+ 'meena14': ((2.5,0.,2.), (0.97135199, 0.23761154, -0.00400819), 1.51314678, 719.385158, 0.9629630, 1, -0.178840),
+ 'meena14all': ((2.5,0.,2.), (0.97135199, 0.23761154, -0.00400819), 4.65583625, 233.800176, 1.7777778, 1, -0.178840),
+ 'pib14': ((2.5,0.,2.), (0.91488937, 0.40368272, -0.00420794), 2.14466025, 162.481914, 0.9629630, 1, -1.287741),
+ 'pib14all': ((2.5,0.,2.), (0.91488937, 0.40368272, -0.00420794), 10.55832738, 33.004139, 1.4992679, 1, -1.287741),
+ 'arm14': ((2.5,0.,2.), (0.99668649, -0.0807772, 0.00954376), 1.12981391, 3500.243432, 0.9629630, 1, 0.125618),
+ 'arm14all': ((2.5,0.,2.), (0.99668649, -0.0807772, 0.00954376), 5.56216077, 710.986947, 1.7777778, 1, 0.125618),
+ 'arm25': ((2.5,0.,2.), (0.97278231, -0.23129792, -0.01399469), 1.11846147, 2110.585794, 0.9629630, 1, 1.044932),
+ 'arm25all': ((2.5,0.,2.), (0.97278231, -0.23129792, -0.01399469), 5.50627184, 428.712739, 1.7777778, 1, 1.044932),
+ 'slot04': ((2.5,0.,2.), (0.99101701, -0.0800901, 0.10710211), 1.16049974, 1507.399794, 0.9629630, 1, -0.047838),
+ 'slot04all': ((2.5,0.,2.), (0.99101701, -0.0800901, 0.10710211), 9.02088867, 193.920703, 1.7777778, 1, -0.047838),
+ 'ramp22': ((2.5,0.,2.), (0.91647568, -0.38881976, -0.09429486), 1.45096882, 176.157727, 0.9644670, 73, -3.253516),
+ 'ramp22all': ((2.5,0.,2.), (0.91647568, -0.38881976, -0.09429486), 9.77494786, 26.148413, 1.5058824, 73, -3.253516),
  'hal08': ((-1.81834, -0.02759, 2.45691), (0.99999, 0.00336, -0.00374), 8.61237, 800, 1.42229, 1, -0.4497),
  'hal08cut': ((-1.82044, -0.01386, 1.90814), (0.99999, 0.00336, -0.00374), 3.306342, 2083.843, 1.429017, 1, -0.4497),
  'taxiCut': ((1.13761, -0.05394, 1.93372), (0.99999, -0.00349, -0.00398), 2.344433, 1360.164, 1.242347, 1, -2.2693),
@@ -867,7 +898,7 @@ for job in jobs:
         for opened,state in ((True,"Open"),(False,"Closed")):
             obj=s.objects.get('SM_TJ_V1_Chute'+state+'_'+part)
             if obj:obj.hide_render=obj.hide_viewport=opened!=('!' in job)
-    ground.hide_render=k not in ('hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
+    ground.hide_render=k not in ('in24L','in24R','port24','star24','inside24','both24','crest24','meena14','meena14all','pib14','pib14all','arm14','arm14all','arm25','arm25all','slot04','slot04all','ramp22','ramp22all','hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
     light(eye,'~' in job,'^' in job,eye[2]<-.43)
     if not ground.hide_render:
         bounce.data.energy=1.16 if '~' in job else 1.64
@@ -885,11 +916,27 @@ for job in jobs:
     # Keep the full-frame camera centre when inspecting the gear.
     # Off-axis fields use fractions of the cropped horizontal width.
     windows={'digits19':(930,1356,1200,539),'pass19':(1140,1292,1470,765)}
+    # Reuse the earlier two-sided intake comparison, including the optical centre.
+    windows.update({
+        'meena14': (677,216,416,432,606.447213,380.293440),
+        'meena14all': (0,0,1280,720,606.447213,380.293440),
+        'pib14': (485,287,208,216,526.932491,371.671575),
+        'pib14all': (0,0,1024,683,526.932491,371.671575),
+        'arm14': (1300,660,780,810,2114.044105,921.041968),
+        'arm14all': (0,0,3840,2160,2114.044105,921.041968),
+        'arm25': (1570,680,780,810,2543.988765,959.010260),
+        'arm25all': (0,0,3840,2160,2543.988765,959.010260),
+        'slot04': (1500,1050,494,513,2098.330143,1204.927159),
+        'slot04all': (0,0,3840,2160,2098.330143,1204.927159),
+        'ramp22': (513,380,190,197,714.379104,438.487633),
+        'ramp22all': (0,0,1280,850,714.379104,438.487633),
+    })
     d.shift_x=d.shift_y=0.
     if k in windows:
-        x0,y0,w0,h0=windows[k]
-        d.shift_x=(x0+w0/2-1920)/w0
-        d.shift_y=(1080-y0-h0/2)/w0
+        x0,y0,w0,h0,*centre=windows[k]
+        cx,cy=centre or (1920,1080)
+        d.shift_x=(x0+w0/2-cx)/w0
+        d.shift_y=(cy-y0-h0/2)/w0
     r.resolution_x=int(width)
     r.resolution_y=round(int(width)/aspect)
     layer.update()

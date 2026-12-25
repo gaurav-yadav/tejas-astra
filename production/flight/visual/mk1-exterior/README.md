@@ -157,3 +157,9 @@ Compare `'strip22+'`, `'fore22+'`, `'bridge22+'` and `'ridge22+'` with the three
 Run `build.py` on the [V22](../../../evidence/mk1-exterior/log/V22.md) file and digest with `nose_round`. The section adjustment keeps the tip, length and width. Only the small pale patches need new edges. Check their clearance and the coincident 40-point nose join during the build.
 
 Compare `hal08cut`, `taxiCut`, `runCut`, `bendCut`, `yardCut` and `roadCut` with their wider views. Use `nose23top`, `glance23L/R`, `chine23` and `'nose23low+'` to confirm the screen footprint and both lower squares. Check the seam in both rakes, then `tip23` and `horizon23`. Run the standard checks and sweeps. See [pixel readings and limitations](../../../evidence/mk1-exterior/log/V23.md).
+
+## V24 · Intake shoulders
+
+Use `build.py` with the [V23](../../../evidence/mk1-exterior/log/V23.md) file and digest and the single module `inlet_shape`. It adjusts the unanimated sides, rolls the edge of the inner coating back into shadow, resamples the two lower returns and seats the four existing small marks on each side. Run `intake_check.py` once in background Blender on the reopened save in addition to the usual checks. The verifier needs the resulting `-joins.json` beside the audit.
+
+Compare `taxiCut`, `hal08cut`, `runCut` and their wider views. Use `'arm14+'`, `'arm25+'`, `meena14` and `ramp22` for the shoulder. Check the return in `'bridge22+'`, `'belly78match+'`, `heel24` and both sides of `sweep24`, `cove24`, `tongue24` and `door24`. The [V24 review](../../../evidence/mk1-exterior/log/V24.md) records the limits of the comparison.

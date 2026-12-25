@@ -496,6 +496,25 @@ def review(name,parent):
     added=sorted(set(b['objects'])-set(p['objects']))
     assert added==rec['added']
     changed=delta(p['geometry'],b['geometry'])
+    inlet=None
+    if 'inlet_shape' in rec['modules']:
+        assert rec['modules']==['inlet_shape'] and not added
+        assert set(changed)=={'SM_TJ_'+k for k in rec['changes']['inlet_shape']['vertices']}
+        heels={'SM_TJ_DividerHeel_'+s for s in 'LR'}
+        for key in ('uv','face_slots','materials'):
+            assert set(delta(p[key],b[key]))==heels,key
+        assert delta(p['material_digests'],b['material_digests'])==['M_TJ_Opening']
+        for key in ('packed','images','transforms','actions'):
+            assert p[key]==b[key],key
+        inlet=read(W/f'tests/{name}-joins.json')
+        assert inlet['source']==b['source'] and inlet['parent']==p['source']
+        assert inlet['script']==sha(Path(__file__).with_name('intake_check.py'))
+        assert set(inlet['attachments'])=={'L','R'}
+        for side,side_data in inlet['attachments'].items():
+            assert max(side_data['ring_mismatch'].values())<1.e-5
+            assert not any(side_data['mouth_intersections'].values())
+            assert len(side_data['spans'])==4 and min(side_data['joins'].values())>0
+        assert max(v['max_nearest_delta']for v in inlet['mirror'].values())<.00008
     keys=('zero_area_faces','zero_length_edges','inconsistent_winding','isolated_vertices','wire_edges','multi_face_edges')
     for n in changed+added:
         if n not in b['topology']:continue
@@ -536,7 +555,7 @@ def review(name,parent):
                 mesh_triangle_delta=count(b)-count(p),changed_existing_materials=delta(p['material_digests'],b['material_digests']),
                 preserved=dict(actions=len(a['actions']),cabin_objects=len(cabin),cabin_materials=len(finishes),
                                original_packed_images=len(a['packed']),camera=b['scene']['camera']),
-                sampled_motion=motions,stance=stance,wing=wing,fin=tail_check(name,b,rec),interfaces={key:len(q) for key,q in joints['frames'].items()},
+                sampled_motion=motions,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,interfaces={key:len(q) for key,q in joints['frames'].items()},
                 local_flags=0,open='Image review required. Sampled poses and nominated contacts only. DCS, LOD and export untested.')
 if __name__=='__main__':
     name,parent=sys.argv[1:]

@@ -1,5 +1,964 @@
 const BOOK=[
  {
+  "id": "V24",
+  "from": "V23",
+  "title": "Intake spacing, side contours and lower returns",
+  "short": "Intake shoulders",
+  "sha": "0215fab2f18056ed249b6b717b091270f87edbdbec750f9fbdd02d879b93c08c",
+  "shots": [
+   {
+    "id": "taxiCut",
+    "title": "19 · Near head-on",
+    "note": "Compare the outer wall against the pale cone. The dark openings sit closer to the fuselage and curve in under the shoulders.",
+    "limit": "One wingtip is clipped. The covers appear to show 19. A Mk1A caption leaves the variant open.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1008,
+      814,
+      974,
+      784
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V24/before-taxiCut.webp",
+    "now": "frames/V24/taxiCut.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     927
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bridge22-pair",
+    "title": "15 · Underneath",
+    "note": "The pointed ends give way to a diagonal sweep either side of the central dots. Check the dark return and tiny foot near the rim.",
+    "limit": "The model projection is shifted 45 pixels right and 17 up in the 4K source. Additional equipment hides the opposite contour in the recording.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1290,
+      1060,
+      1020,
+      692
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V23/bridge22-pair.webp",
+    "now": "frames/V24/bridge22-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     782
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "meena14",
+    "title": "Port · On the line",
+    "note": "Follow the dark slot under the wing into the bright lower rim and compare the gap around the curved mouth.",
+    "limit": "The Meena sequence includes LA-5014. Cuts, focal length and the apparent lower taper vary. The model keeps its angled probe.",
+    "ref": {
+     "path": "../../../References/Intakes-20/Meena-450.png",
+     "crop": [
+      677,
+      216,
+      416,
+      432
+     ],
+     "full": [
+      1280,
+      720
+     ],
+     "label": "Ankit Meena · 07:30",
+     "url": "https://www.youtube.com/watch?v=DehzNw_W7CA&t=450s"
+    },
+    "old": "frames/V23/meena14.webp",
+    "now": "frames/V24/meena14.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1196
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arm25-pair",
+    "title": "Starboard · Turn",
+    "note": "The side warning recedes around the curve. Follow the inside edge of the lip down and forward to the small foot.",
+    "limit": "Aviation Wall 05 and 06 are from one recording. The precise lip radius, the dark upright and the shadow behind it remain open.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-25.jpg",
+     "crop": [
+      1570,
+      680,
+      780,
+      810
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "06 · Aviation Wall · 00:25",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=25s"
+    },
+    "old": "frames/V23/arm25-pair.webp",
+    "now": "frames/V24/arm25-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1196
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "hal08cut",
+    "title": "08 · Long approach",
+    "note": "Follow the outer line down from the wing on each side of the nose. The lip is closer to the widest point of the curved side.",
+    "limit": "The primer and external equipment on limited-series 08 differ. The long-lens fit is estimated.",
+    "ref": {
+     "path": "../../../References/Exterior-25/HAL-2013-LSP08.png",
+     "crop": [
+      740,
+      670,
+      916,
+      641
+     ],
+     "full": [
+      2386,
+      1677
+     ],
+     "label": "HAL · LSP-08 · Annual Report 2012–13 · page 123",
+     "url": "https://hal-india.co.in/backend/wp-content/uploads/2023/02/AnnualReport-2012-13-English.pdf#page=123"
+    },
+    "old": "frames/V24/before-hal08cut.webp",
+    "now": "frames/V24/hal08cut.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     806
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "runCut",
+    "title": "04 · Looking down",
+    "note": "Inspect the setback under the wing, the curved lip and the angle at the bottom of the divider.",
+    "limit": "Chocks, lighting and the absence of the angled probe in the picture distinguish this older jet.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      1506,
+      846,
+      1113,
+      888
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V24/before-runCut.webp",
+    "now": "frames/V24/runCut.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     919
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arm14-pair",
+    "title": "Starboard · Low front",
+    "note": "Use the opening where the cheek meets the wing, the thin divider and the short pale interruptions to compare the fit.",
+    "limit": "Apparently aircraft 21. Light, shallow focus and shadow make the rear contour less certain than the outer lip.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-14.jpg",
+     "crop": [
+      1300,
+      660,
+      780,
+      810
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "05 · Aviation Wall · 00:14",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=14s"
+    },
+    "old": "frames/V23/arm14-pair.webp",
+    "now": "frames/V24/arm14-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1196
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "slot04",
+    "title": "04 · Raised viewpoint",
+    "note": "Look for the rounded lip and short angle at the foot of the divider. The metal strip is slightly more upright on the model.",
+    "limit": "Different fit on the parked aircraft. The real opening appears brighter and the warning is partly hidden by the turn.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      1500,
+      1050,
+      494,
+      513
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V23/slot04.webp",
+    "now": "frames/V24/slot04.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1196
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pib14-pair",
+    "title": "Port · In shade",
+    "note": "Compare the shaded side of the nose and the illuminated return under the lip. The gap should stay visible.",
+    "limit": "Strong foreshortening, a very small opening in the original and a different underside fit. The model shows the optional tank pair. Judge the opening alone.",
+    "ref": {
+     "path": "../../../References/Intakes-20/PIB-Singapore.jpg",
+     "crop": [
+      485,
+      287,
+      208,
+      216
+     ],
+     "full": [
+      1024,
+      683
+     ],
+     "label": "Ministry of Defence · Singapore · 2022",
+     "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1797867&lang=2&reg=48"
+    },
+    "old": "frames/V23/pib14-pair.webp",
+    "now": "frames/V24/pib14-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1196
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ramp22",
+    "title": "Starboard · On the apron",
+    "note": "Compare the wide dark entry to the thin return under the wing and the two spots on the lower edge.",
+    "limit": "The raised canopy, observer and different ground pose obscure some landmarks. The face occupies few pixels in this view.",
+    "ref": {
+     "path": "../../../References/IAF_2024_LA5022_open.jpg",
+     "crop": [
+      513,
+      380,
+      190,
+      197
+     ],
+     "full": [
+      1280,
+      850
+     ],
+     "label": "Indian Air Force · LA-5022 · September 2024",
+     "url": "https://commons.wikimedia.org/wiki/File:Air_Marshal_AP_SIngh_posing_with_HAL_Tejas_%28LA5022%29_of_18_squadron_during_Ex_Tarangshakti_2024.jpg"
+    },
+    "old": "frames/V23/ramp22.webp",
+    "now": "frames/V24/ramp22.webp",
+    "frame": 73,
+    "pixels": [
+     1152,
+     1194
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ridge22-pair",
+    "title": "15 · Wider frame",
+    "note": "Follow the side of each opening rearward to the wheel covers. Check the outline in the unshifted view.",
+    "limit": "The same 14:16 pass. The local offset around the nose is visible in this wider comparison.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1103,
+      1040,
+      1709,
+      777
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V23/ridge22-pair.webp",
+    "now": "frames/V24/ridge22-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     524
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78match-pair",
+    "title": "12:08 · Second underside",
+    "note": "Watch the shadow follow the bend from under the lip aft to the rivets between the bays.",
+    "limit": "A second view of what appears to be the same aircraft. The crop is translated left 31 source pixels and down 14.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      2170,
+      1106,
+      728,
+      474
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V23/belly78match-pair.webp",
+    "now": "frames/V24/belly78match-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     750
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bendCut",
+    "title": "19 · Near quarter",
+    "note": "Check the short return between the lip and body beside the forward skin.",
+    "limit": "The whole near opening is outside this crop. Compare the open region beside the nose only.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1945,
+      492,
+      1268,
+      1006
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V24/before-bendCut.webp",
+    "now": "frames/V24/bendCut.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     914
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hal08",
+    "title": "08 · Across the span",
+    "note": "Check the narrowing on both sides against the whole wingspan and wheel spacing.",
+    "limit": "The camera uses the wings, fin, canopy and wheels. Nose colour and the outer fit on the development aircraft differ.",
+    "ref": {
+     "path": "../../../References/Exterior-25/HAL-2013-LSP08.png",
+     "crop": [
+      0,
+      0,
+      2386,
+      1677
+     ],
+     "full": [
+      2386,
+      1677
+     ],
+     "label": "HAL · LSP-08 · Annual Report 2012–13 · page 123",
+     "url": "https://hal-india.co.in/backend/wp-content/uploads/2023/02/AnnualReport-2012-13-English.pdf#page=123"
+    },
+    "old": "frames/V24/before-hal08.webp",
+    "now": "frames/V24/hal08.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     810
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "taxi19",
+    "title": "19 · Taxi distance",
+    "note": "The grey shoulders are less visible outside the openings. Check the proportions beside the leg and canopy.",
+    "limit": "The closest mouth is slightly clearer than the other. The caption does not independently establish the variant.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V24/before-taxi19.webp",
+    "now": "frames/V24/taxi19.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "meena14all",
+    "title": "Port · On the line · Full frame",
+    "note": "Use the wing, canopy and markings around the inlet to judge the local fit in context. The close-up keeps this projection.",
+    "limit": "The Meena sequence includes LA-5014. Cuts, focal length and the apparent lower taper vary. The model keeps its angled probe.",
+    "ref": {
+     "path": "../../../References/Intakes-20/Meena-450.png",
+     "crop": [
+      0,
+      0,
+      1280,
+      720
+     ],
+     "full": [
+      1280,
+      720
+     ],
+     "label": "Ankit Meena · 07:30",
+     "url": "https://www.youtube.com/watch?v=DehzNw_W7CA&t=450s"
+    },
+    "old": "frames/V23/meena14all.webp",
+    "now": "frames/V24/meena14all.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arm25all-pair",
+    "title": "Starboard · Turn · Full frame",
+    "note": "Use the wing, canopy and markings around the inlet to judge the local fit in context. The close-up keeps this projection.",
+    "limit": "Aviation Wall 05 and 06 are from one recording. The precise lip radius, the dark upright and the shadow behind it remain open.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-25.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "06 · Aviation Wall · 00:25",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=25s"
+    },
+    "old": "frames/V23/arm25all-pair.webp",
+    "now": "frames/V24/arm25all-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "arm14all-pair",
+    "title": "Starboard · Low front · Full frame",
+    "note": "Use the wing, canopy and markings around the inlet to judge the local fit in context. The close-up keeps this projection.",
+    "limit": "Apparently aircraft 21. Light, shallow focus and shadow make the rear contour less certain than the outer lip.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-14.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "05 · Aviation Wall · 00:14",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=14s"
+    },
+    "old": "frames/V23/arm14all-pair.webp",
+    "now": "frames/V24/arm14all-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "slot04all",
+    "title": "04 · Raised viewpoint · Full frame",
+    "note": "Use the wing, canopy and markings around the inlet to judge the local fit in context. The close-up keeps this projection.",
+    "limit": "Different fit on the parked aircraft. The real opening appears brighter and the warning is partly hidden by the turn.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V23/slot04all.webp",
+    "now": "frames/V24/slot04all.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pib14all-pair",
+    "title": "Port · In shade · Full frame",
+    "note": "Use the wing, canopy and markings around the inlet to judge the local fit in context. The close-up keeps this projection.",
+    "limit": "Strong foreshortening, a very small opening in the original and a different underside fit. The model shows the optional tank pair. Judge the opening alone.",
+    "ref": {
+     "path": "../../../References/Intakes-20/PIB-Singapore.jpg",
+     "crop": [
+      0,
+      0,
+      1024,
+      683
+     ],
+     "full": [
+      1024,
+      683
+     ],
+     "label": "Ministry of Defence · Singapore · 2022",
+     "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1797867&lang=2&reg=48"
+    },
+    "old": "frames/V23/pib14all-pair.webp",
+    "now": "frames/V24/pib14all-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     768
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ramp22all",
+    "title": "Starboard · On the apron · Full frame",
+    "note": "Use the wing, canopy and markings around the inlet to judge the local fit in context. The close-up keeps this projection.",
+    "limit": "The raised canopy, observer and different ground pose obscure some landmarks. The face occupies few pixels in this view.",
+    "ref": {
+     "path": "../../../References/IAF_2024_LA5022_open.jpg",
+     "crop": [
+      0,
+      0,
+      1280,
+      850
+     ],
+     "full": [
+      1280,
+      850
+     ],
+     "label": "Indian Air Force · LA-5022 · September 2024",
+     "url": "https://commons.wikimedia.org/wiki/File:Air_Marshal_AP_SIngh_posing_with_HAL_Tejas_%28LA5022%29_of_18_squadron_during_Ex_Tarangshakti_2024.jpg"
+    },
+    "old": "frames/V23/ramp22all.webp",
+    "now": "frames/V24/ramp22all.webp",
+    "frame": 73,
+    "pixels": [
+     1152,
+     765
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "front",
+    "title": "Ground · Lower line",
+    "note": "Inspect the openings above the numbered plates in the parked view.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V24/before-front.webp",
+    "now": "frames/V24/front.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     474
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "heel24",
+    "title": "Lower edge · Both sides",
+    "note": "Trace the angle into the forebody and the small lower foot on the divider.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/heel24.webp",
+    "now": "frames/V24/heel24.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     806
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "neck24",
+    "title": "Low front",
+    "note": "Compare the soft crease and the darker slot on each side of the forward bay.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/neck24.webp",
+    "now": "frames/V24/neck24.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "inside24",
+    "title": "Low angle",
+    "note": "Inspect the depth of the inner walls beside the curved nose.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/inside24.webp",
+    "now": "frames/V24/inside24.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "both24",
+    "title": "Upper shoulders",
+    "note": "Check the continuity from the raised lip under the wing.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/both24.webp",
+    "now": "frames/V24/both24.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     744
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "crest24",
+    "title": "Above",
+    "note": "Check the wing roots, side vents and cockpit area in context.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/crest24.webp",
+    "now": "frames/V24/crest24.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     720
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cove24L-rake",
+    "title": "Port · Belly return",
+    "note": "Look for an extra edge or hard dark spot where the short angled edge blends into the skin.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/cove24L-rake.webp",
+    "now": "frames/V24/cove24L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     707
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "bay24L",
+    "title": "Port · From below",
+    "note": "Follow the divider foot past the pale rim and into the underside.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/bay24L.webp",
+    "now": "frames/V24/bay24L.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     716
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "in24L",
+    "title": "Port · Front shoulder",
+    "note": "Check the curved wall and the spacing between the wing edge and opening.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/in24L.webp",
+    "now": "frames/V24/in24L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     929
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tongue24L",
+    "title": "Port · Divider",
+    "note": "Check for loose lugs and light leaking through the dark gap.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/tongue24L.webp",
+    "now": "frames/V24/tongue24L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1057
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sweep24L",
+    "title": "Port · Profile",
+    "note": "Look along the whole fairing into the shadow below the wing.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/sweep24L.webp",
+    "now": "frames/V24/sweep24L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     585
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "door24L-rake",
+    "title": "Port · Folded covers",
+    "note": "View the side wall and the thin joint where the skin meets the retracted main gear.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/door24L-rake.webp",
+    "now": "frames/V24/door24L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     738
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "port24",
+    "title": "Port · Wing root",
+    "note": "Compare the height and sweep under the wing. The warning still needs the dark interruption visible in oblique photos.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/port24.webp",
+    "now": "frames/V24/port24.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     640
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cove24R-rake",
+    "title": "Starboard · Belly return",
+    "note": "Look for an extra edge or hard dark spot where the short angled edge blends into the skin.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/cove24R-rake.webp",
+    "now": "frames/V24/cove24R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     707
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "bay24R",
+    "title": "Starboard · From below",
+    "note": "Follow the divider foot past the pale rim and into the underside.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/bay24R.webp",
+    "now": "frames/V24/bay24R.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     716
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "in24R",
+    "title": "Starboard · Front shoulder",
+    "note": "Check the curved wall and the spacing between the wing edge and opening.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/in24R.webp",
+    "now": "frames/V24/in24R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     929
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tongue24R",
+    "title": "Starboard · Divider",
+    "note": "Check for loose lugs and light leaking through the dark gap.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/tongue24R.webp",
+    "now": "frames/V24/tongue24R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1057
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sweep24R",
+    "title": "Starboard · Profile",
+    "note": "Look along the whole fairing into the shadow below the wing.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/sweep24R.webp",
+    "now": "frames/V24/sweep24R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     585
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "door24R-rake",
+    "title": "Starboard · Folded covers",
+    "note": "View the side wall and the thin joint where the skin meets the retracted main gear.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/door24R-rake.webp",
+    "now": "frames/V24/door24R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     738
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "star24",
+    "title": "Starboard · Wing root",
+    "note": "Compare the height and sweep under the wing. The warning still needs the dark interruption visible in oblique photos.",
+    "limit": "Model comparison with controlled light and pose. Use the photo views to judge shape.",
+    "ref": null,
+    "old": "frames/V23/star24.webp",
+    "now": "frames/V24/star24.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     640
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V23",
   "from": "V22",
   "title": "Rounder radome and blended chin",
