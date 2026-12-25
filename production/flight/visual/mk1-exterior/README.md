@@ -245,3 +245,7 @@ Run `shoulder_grille` on V39, then reopen with `grille_check.py` alongside the u
 ## V41 · Shoulder stencils
 
 Use project Python for `shoulder_stencil_art.py`, then apply `shoulder_stencil` on the V40 save in background Blender. The forward window of `UV_V6_Shoulder` supplies two independent regions on the new sheet. Compare `mark41R`, `red41L`, `spark41R`, `spark41L`, `run41L`, `land41L` and the grazing `face41` views. See [the V41 reference and overlap checks](../../../evidence/mk1-exterior/log/V41.md).
+
+## V42 · Left shoulder circle
+
+Generate `port_stamp_art.py` with project Python. Apply `port_circle port_stamp` together on the V41 save. Reopen with `circle_check.py` and the regular checks. Compare `profile42L`, `circle41L`, `dot41L`, `body41R`, `spark41R`, `tip42L` and `rake42L^`. [The V42 notes](../../../evidence/mk1-exterior/log/V42.md) distinguish the port colour and starboard fitting from the estimated centre, flecks and stencil detail.

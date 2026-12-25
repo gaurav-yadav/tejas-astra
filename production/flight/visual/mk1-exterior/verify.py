@@ -631,6 +631,37 @@ def check_images(name,original,parent,b,rec):
                 assert delta(parent[k],b[k])==signs,k
             for k in ('materials','objects','transforms','visibility','actions','owners','emission'):
                 assert parent[k]==b[k],k
+    if 'TJ • V42 • Port marks' in b['packed']:
+        key='TJ • V42 • Port marks'
+        links('V42 • Port marks',[slot('Body')])
+        if 'port_stamp' in rec['modules']:
+            assert rec['modules']==['port_circle','port_stamp']
+            assert set(b['packed'])-set(parent['packed'])=={key}
+            assert b['packed'][key]==sha(W/'art/V42-stamp.png')
+            assert b['images'][key][2:]==['Non-Color','STRAIGHT',1]
+            assert rec['changes']['port_stamp']==dict(art=key,layer='UV_V6_Shoulder',
+                                                      host=slot('Body'),faces=14)
+            edit=rec['changes']['port_circle']
+            assert set(b['material_digests'])-set(parent['material_digests'])==set(edit['finishes'])
+            assert delta(parent['material_digests'],b['material_digests'])==[slot('Body')]
+            for k in ('geometry','uv','topology','face_slots','materials','objects',
+                      'transforms','visibility','actions','owners','emission','packed'):
+                assert not delta(parent[k],b[k]),k
+            log=read(W/f'tests/{name}-circle.json')
+            assert log['check']==sha(Path(__file__).with_name('circle_check.py'))
+            assert log['source']==b['source']
+            assert sorted(log['marks'])==rec['added']==[
+                'SM_TJ_V42_Fleck_L','SM_TJ_V42_Fleck_R','SM_TJ_V42_PortCircle']
+            for row in [edit['left'],*edit['tips']]:
+                part=row['name']
+                t=b['topology'][part]
+                assert t['triangles']==row['triangles'] and t['islands']==1
+                assert t['nonmanifold_edges']==0 and t['signed_volume']>0
+                assert b['objects'][part]['parent']==b['objects']['SM_TJ_Body']['parent']
+                assert b['uv'][part]['active']=='UV_Base'
+                mark=log['marks'][part]
+                assert mark['face'][0]>.00007 and mark['hidden'][1]<-.00007
+                assert not mark['hits'] and not mark['crossings']
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

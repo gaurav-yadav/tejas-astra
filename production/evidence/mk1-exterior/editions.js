@@ -1,5 +1,592 @@
 const BOOK=[
  {
+  "id": "V42",
+  "from": "V41",
+  "title": "The left shoulder circle and two small marks",
+  "short": "Left circle",
+  "sha": "4b9db5a8ceb1f06b5dd85a9b3338c54c42c45c2d84830b4096b7b7cf6700e9a1",
+  "shots": [
+   {
+    "id": "profile42L",
+    "title": "04:50 · Left shoulder",
+    "note": "Follow the red circle, the pale speck among the three rays and the rounded outline just aft of the circle.",
+    "limit": "Fitted near the shoulder grille and sill. The wing masks a little of the lower paint at this angle. Body slope, light and foreshortening differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0290.jpg",
+     "crop": [
+      1920,
+      536,
+      1045,
+      475
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:50.00",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=290s"
+    },
+    "old": "frames/V41/profile42L.webp",
+    "now": "frames/V42/profile42L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     514
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "run41L",
+    "title": "00:53 · Rear quarter",
+    "note": "Find the new red spot between the canopy symbol and the grille. Compare its size with the dark opening.",
+    "limit": "The aircraft is moving, the rows of dark paint above the circle are blurred and the camera is estimated.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0053.jpg",
+     "crop": [
+      1370,
+      244,
+      1040,
+      447
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:53.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=53s"
+    },
+    "old": "frames/V42/before-run41L.webp",
+    "now": "frames/V42/run41L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     486
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "land41L",
+    "title": "01:38 · Front quarter",
+    "note": "Look at the oval from ahead. Compare the surrounding dark marks to its diameter.",
+    "limit": "The red circle looks narrower at this angle. Exact depth and orientation cannot be read from this frame.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0098.jpg",
+     "crop": [
+      895,
+      718,
+      1324,
+      532
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:38.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=98s"
+    },
+    "old": "frames/V42/before-land41L.webp",
+    "now": "frames/V42/land41L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     454
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "red42L",
+    "title": "04:50 · Between the two symbols",
+    "note": "Check where the red centre falls relative to the bottom of the glazing and the lower corner of the diamond.",
+    "limit": "The nearby tapered relief under the grille still differs. The apparent height of the circle varies with the wing and body surfaces.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0290.jpg",
+     "crop": [
+      2228,
+      586,
+      488,
+      282
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:50.00",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=290s"
+    },
+    "old": "frames/V41/red42L.webp",
+    "now": "frames/V42/red42L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     653
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "oval42L",
+    "title": "04:50 · Outline and flecks",
+    "note": "The faint rounded seam behind the circle catches a sliver of light along the top.",
+    "limit": "Small dots and broken edge colour are artistic estimates. The photographed surface has a strong reflection.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0290.jpg",
+     "crop": [
+      2422,
+      627,
+      441,
+      237
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:50.00",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=290s"
+    },
+    "old": "frames/V41/oval42L.webp",
+    "now": "frames/V42/oval42L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     607
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cap42L",
+    "title": "04:50 · Dark centre",
+    "note": "Compare the broad crimson area, dark centre and tiny glint.",
+    "limit": "The enlarged photograph resolves a few spots of colour. The edge profile, offset and material inside the circle are interpretations.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0290.jpg",
+     "crop": [
+      2339,
+      660,
+      151,
+      169
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:50.00",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=290s"
+    },
+    "old": "frames/V41/cap42L.webp",
+    "now": "frames/V42/cap42L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     1265
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "circle41L",
+    "title": "00:53 · Left in motion",
+    "note": "A narrow red mark and dark ink remain distinct under flatter light.",
+    "limit": "Tiny lettering cannot be read. The game art uses broken impressions.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0053.jpg",
+     "crop": [
+      1671,
+      350,
+      230,
+      218
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:53.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=53s"
+    },
+    "old": "frames/V41/circle41L.webp",
+    "now": "frames/V42/circle41L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     1071
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dot41L",
+    "title": "01:38 · Mark in sunlight",
+    "note": "Inspect the inset and the four small bands above it.",
+    "limit": "The apparent vertical alignment changes across the curved shoulder. Insufficient evidence to read or count letters.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0098.jpg",
+     "crop": [
+      1462,
+      815,
+      253,
+      257
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:38.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=98s"
+    },
+    "old": "frames/V41/dot41L.webp",
+    "now": "frames/V42/dot41L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     1148
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip42L",
+    "title": "04:50 · Left centre speck",
+    "note": "Find the small grey point between the first two red rays at the left of the picture.",
+    "limit": "Rolled local fit. Light catches the top edge in the photo and the edge of the point in the render.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0290.jpg",
+     "crop": [
+      2115,
+      662,
+      243,
+      222
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:50.00",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=290s"
+    },
+    "old": "frames/V41/tip42L.webp",
+    "now": "frames/V42/tip42L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     1032
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "body41R",
+    "title": "V08 · Other side",
+    "note": "Check the existing grey protrusion to the right of the arrows. The left red circle is absent on this side.",
+    "limit": "The two sides come from different photographs. The assignment describes the chosen generic finish.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      1230,
+      572,
+      1746,
+      637
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V42/before-body41R.webp",
+    "now": "frames/V42/body41R.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     412
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "spark41R",
+    "title": "V08 · Right canopy symbol",
+    "note": "Look for the dot between rays close to the centre of the symbol.",
+    "limit": "A faint point is visible. Its exact shape is uncertain.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      2051,
+      768,
+      384,
+      281
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V42/before-spark41R.webp",
+    "now": "frames/V42/spark41R.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     827
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "spark41L",
+    "title": "00:53 · Left canopy symbol",
+    "note": "Compare the new small mark at the base of the rays to the size of the red strokes.",
+    "limit": "Compression and shadow merge tiny features in the footage.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0053.jpg",
+     "crop": [
+      1510,
+      364,
+      270,
+      187
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:53.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=53s"
+    },
+    "old": "frames/V42/before-spark41L.webp",
+    "now": "frames/V42/spark41L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     783
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose41R",
+    "title": "04:37 · Right in shadow",
+    "note": "Follow the original grey shoulder fitting across to the canopy symbol.",
+    "limit": "Camera fit and shadow edge differ. The new speck is easy to lose at this distance.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0277.jpg",
+     "crop": [
+      66,
+      842,
+      1704,
+      684
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:36.99",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=276s"
+    },
+    "old": "frames/V42/before-nose41R.webp",
+    "now": "frames/V42/nose41R.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     454
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "inner42L",
+    "title": "Left · Overhead",
+    "note": "Inspect the edge roll and dark centre of the red piece.",
+    "limit": "An inspection angle. Shape and finish are based on oblique views.",
+    "ref": null,
+    "old": "frames/V41/inner42L.webp",
+    "now": "frames/V42/inner42L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     807
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "front42L",
+    "title": "Left · Forward rake",
+    "note": "Check how little the outer edge projects above the fuselage.",
+    "limit": "Artistic relief and highlights.",
+    "ref": null,
+    "old": "frames/V41/front42L.webp",
+    "now": "frames/V42/front42L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     988
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rake42L-rake",
+    "title": "Left · Grazing light",
+    "note": "Turn the light along the surface to check how the thin edge meets the skin.",
+    "limit": "Inspection lighting exaggerates edge shadows.",
+    "ref": null,
+    "old": "frames/V41/rake42L-rake.webp",
+    "now": "frames/V42/rake42L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     801
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cover42L",
+    "title": "Left · Small markings",
+    "note": "Look across the short stencil impressions and rounded seam.",
+    "limit": "Lettering is indistinct even in the original files.",
+    "ref": null,
+    "old": "frames/V41/cover42L.webp",
+    "now": "frames/V42/cover42L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "speck42L",
+    "title": "Left · Between the strokes",
+    "note": "Inspect the light and dark sides of the little point.",
+    "limit": "Uncalibrated light and material.",
+    "ref": null,
+    "old": "frames/V41/speck42L.webp",
+    "now": "frames/V42/speck42L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     742
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "speck42R",
+    "title": "Right · Between the strokes",
+    "note": "Compare the same point across the two sides.",
+    "limit": "Symmetric mounting is a working choice.",
+    "ref": null,
+    "old": "frames/V41/speck42R.webp",
+    "now": "frames/V42/speck42R.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     742
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wall42L",
+    "title": "Left · Close overview",
+    "note": "Follow the marks from the glazing past the red spot to the blades.",
+    "limit": "This angle tests the relationship between detail scales.",
+    "ref": null,
+    "old": "frames/V41/wall42L.webp",
+    "now": "frames/V42/wall42L.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     558
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wall42R",
+    "title": "Right · Close overview",
+    "note": "Compare the metal point and grey fitting across the two sides.",
+    "limit": "Matched inspection angle on the opposite side.",
+    "ref": null,
+    "old": "frames/V41/wall42R.webp",
+    "now": "frames/V42/wall42R.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     558
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "port40-pair",
+    "title": "01:48 · Grille check",
+    "note": "An adjacent area in a tight crop. The new marks sit farther forward.",
+    "limit": "Continuity check. The circle is outside this crop.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0108.jpg",
+     "crop": [
+      176,
+      275,
+      990,
+      388
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:47.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=107s"
+    },
+    "old": "frames/V42/before-port40-pair.webp",
+    "now": "frames/V42/port40-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     443
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink34all-pair",
+    "title": "V08 · Overall camera",
+    "note": "Check for a distracting glint or a change to the wider intake and wing area.",
+    "limit": "Wide right-side comparison. The new fleck can be smaller than a pixel.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V42/before-ink34all-pair.webp",
+    "now": "frames/V42/ink34all-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1130,
+     636
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V41",
   "from": "V40",
   "title": "Painted warning arrows and canopy outlines on both shoulders",
