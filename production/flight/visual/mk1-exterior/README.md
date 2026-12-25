@@ -225,3 +225,7 @@ Use `leaf_primer_art.py` for the original non-colour data, then `cup_leaves` wit
 ## V36 · Fixed surround
 
 Use `cup_centre` on V35. The existing housing retains its outer shape and UV layers. The lower frame is a child of the housing in the same root space. Run `cup_check.py` and `sill_check.py` with the saved model open in background Blender. These check that the open leaves still meet the rim and the new details have a chain of contacts to the base while clearing both cap options. In `photos.py` compare `'detail36!'` and `'mouth36!'` with the fixed surround in V35. Also check the underside of `cover35` and both `shut35` views. See [V36 evidence](../../../evidence/mk1-exterior/log/V36.md).
+
+## V37 · Right closed cap
+
+Run `cup_mark` on V36 and reopen for `sill_check.py` alongside the normal checks. The narrow return uses the two existing UV layers on the closed right leaf. No new map and no switch in the open state. Compare `right37` and `aft37` with `sky37`. The extra `lit37`, `litAft37` and `litSide37` views use a low reflected light on the whole scene. They are controlled tests. [V37 evidence and the discarded paired opening](../../../evidence/mk1-exterior/log/V37.md) explain the choice.

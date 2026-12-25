@@ -664,6 +664,24 @@ def review(name,parent):
     added=sorted(set(b['objects'])-set(p['objects']))
     assert added==rec['added']
     changed=delta(p['geometry'],b['geometry'])
+    if 'cup_mark' in rec['modules']:
+        label='SM_TJ_V1_ChuteClosed_R'
+        assert rec['modules']==['cup_mark'] and not added and changed==[label]
+        for k in ('topology','uv','materials','face_slots'):
+            assert delta(p[k],b[k])==changed,k
+        for k in ('images','packed','actions','objects','visibility','transforms'):
+            assert p[k]==b[k],k
+        assert not delta(p['material_digests'],b['material_digests'])
+        assert set(b['material_digests'])-set(p['material_digests'])=={'M_TJ_V37_Recess'}
+        assert b['materials'][label]==p['materials'][label]+[
+            ['DATA','M_TJ_V37_Recess'],['DATA','M_TJ_V1_ChuteEdge']]
+        topo=b['topology'][label]
+        assert topo['islands']==1 and topo['signed_volume']>0 and not topo['nonmanifold_edges']
+        assert topo['triangles']==p['topology'][label]['triangles']+72
+        assert [q[0]for q in b['uv'][label]['layers']]==['UV_Base','UV_V11End']
+        sill=read(W/f'tests/{name}-sill.json')
+        assert sill['source']==b['source'] and sill['script']==sha(Path(__file__).with_name('sill_check.py'))
+        assert not sill['review'] and not any(sill['separate'].values()) and label in sill['separate']
     if 'cup_centre' in rec['modules']:
         assert rec['modules']==['cup_centre']
         main='SM_TJ_FinBase'

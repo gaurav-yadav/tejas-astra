@@ -23,6 +23,21 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'litAft37': ((-6.379446, -0.151852, 2.683402), (-0.388419, -0.920423, 0.04418), 0.551131, 940, 1.104061, 1, -4.1),
+ 'lit37': ((-6.364467, -0.151241, 2.695095), (-0.107322, -0.993979, -0.022066), 0.530526, 1208, 1.040462, 337, -1.05),
+ 'litSide37': ((-6.364345, -0.149024, 2.695095), (0.0, -0.999758, -0.021995), 0.530526, 1208, 1.040462, 337, -1.05),
+ 'right37': ((-6.363677, -0.154664, 2.684493), (-0.242396, -0.969584, 0.033935), 0.595593, 940, 1.115556, 1, -3.1),
+ 'aft37': ((-6.379446, -0.151852, 2.683402), (-0.388419, -0.920423, 0.04418), 0.551131, 940, 1.104061, 1, -4.1),
+ 'sky37': ((-6.364467, -0.151241, 2.695095), (-0.107322, -0.993979, -0.022066), 0.530526, 1208, 1.040462, 337, -1.05),
+ 'bank37': ((-6.418467, -0.132284, 2.684473), (-0.456677, -0.888478, 0.045312), 0.558673, 994, 1.079487, 337, -10.06),
+ 'low37': ((-6.313752, 0.069743, 2.715956), (0.745918, 0.66582, -0.017021), 0.576, 940, 1.038462, 1, 5.46),
+ 'low37b': ((-6.312401, 0.07149, 2.701147), (0.73059, 0.682551, -0.019015), 0.58892, 940, 1.059102, 1, 5.03),
+ 'level37': ((-6.364345, -0.149024, 2.695095), (0.0, -0.999758, -0.021995), 0.530526, 1208, 1.040462, 337, -1.05),
+ 'level37L': ((-6.364345, 0.149024, 2.695095), (0.0, 0.999758, -0.021995), 0.530526, 1208, 1.040462, 337, 1.05),
+ 'ahead37': ((-6.364466, -0.146765, 2.695095), (0.109314, -0.993767, -0.021863), 0.530526, 1208, 1.040462, 337, -1.05),
+ 'astern37': ((-6.364807, -0.153345, 2.695095), (-0.209214, -0.977633, -0.021508), 0.530526, 1208, 1.040462, 337, -1.05),
+ 'tight37':((-6.446,-.111,2.633),(-.49,-1,-.166),.143,271,1.53,1,1.05),
+ 'bend37':((-6.436,-.118,2.644),(-.249,-1,.254),.246,217,1.384,1,-2.81),
  'detail36': ((-6.3794, 0.00114, 2.5951), (-0.944054, -0.32967, -0.008991), 0.211558, 1190.541, 1.367521, 1, -0.84),
  'edge36': ((-6.36911, -0.0049, 2.59579), (-0.719179, -0.693519, -0.04257), 0.178857, 598.342, 1.154982, 1, -0.73),
  'cup36': ((-6.38185, 0.00091, 2.5882), (-0.999863, -0.00066, 0.01652), 0.229336, 1382.366, 1.156934, 1, -0.4174),
@@ -953,6 +968,7 @@ bounce.data.color=(.858,.925,1.)
 bounce.data.angle=math.radians(59)
 extra=layer.layer_collection.children['01  •  Tejas Mk1'].children['10  |  Tank pair']
 def light(eye,shade,grazing,bottom):
+    bounce.data.angle=math.radians(59.)
     side=1 if eye[1]>.002 else -1
     a=(.4,.89*side,-1.25 if bottom else 1.33)
     if grazing:a=(1,.198*side,-.24 if bottom else .24)
@@ -1050,6 +1066,11 @@ def light(eye,shade,grazing,bottom):
         bounce.matrix_basis=pose((0,0,0),(-.889,-.395,.04),9)
         bounce.data.energy=1.143
         w['Background'].inputs[1].default_value=.685
+    # Controlled reflection test. Same low broad light on both saves at three angles.
+    if k in ('lit37','litAft37','litSide37'):
+        bounce.matrix_basis=pose((0,0,0),(-.887,.196,-.401),9)
+        bounce.data.angle=math.radians(17.)
+        bounce.data.energy=1.43
     if k in ('lining33L','lining33R'):
         sun.matrix_basis=pose((0,0,0),(-.956,side*.362,.1),9)
         sun.data.energy=3.31
@@ -1135,7 +1156,7 @@ for job in jobs:
         for opened,state in ((True,"Open"),(False,"Closed")):
             obj=s.objects.get('SM_TJ_V1_Chute'+state+'_'+part)
             if obj:obj.hide_render=obj.hide_viewport=opened!=('!' in job)
-    ground.hide_render=k not in ('rear33','ink31','ink31all','ink34','ink34all','ink270','direct26L','direct26R','detail26L','detail26R','inkFar26L','inkFar26R','inkSun26L','inkSun26R','line46','disc46','line273','disc273','low270','low270ink','angle25R','angle25L','rad25R','rad25L','in24L','in24R','port24','star24','inside24','both24','crest24','meena14','meena14all','pib14','pib14all','arm14','arm14all','arm25','arm25all','slot04','slot04all','ramp22','ramp22all','hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
+    ground.hide_render=k not in ('right37','aft37','low37','low37b','rear33','ink31','ink31all','ink34','ink34all','ink270','direct26L','direct26R','detail26L','detail26R','inkFar26L','inkFar26R','inkSun26L','inkSun26R','line46','disc46','line273','disc273','low270','low270ink','angle25R','angle25L','rad25R','rad25L','in24L','in24R','port24','star24','inside24','both24','crest24','meena14','meena14all','pib14','pib14all','arm14','arm14all','arm25','arm25all','slot04','slot04all','ramp22','ramp22all','hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
     light(eye,'~' in job,'^' in job,eye[2]<-.43)
     if not ground.hide_render:
         bounce.data.energy=1.16 if '~' in job else 1.64
@@ -1192,6 +1213,9 @@ for job in jobs:
               eye=eye,sun=[list(a) for a in sun.matrix_basis],world=w['Background'].inputs[1].default_value,
               key=sun.data.energy,fill=bounce.data.energy,apron=not ground.hide_render,
               script=sha(Path(__file__)),blender=bpy.app.version_string)
+    if k in ("lit37","litAft37","litSide37"):
+        data["reflected_light"]=[list(row) for row in bounce.matrix_basis]
+        data["light_angles"]=[sun.data.angle,bounce.data.angle]
     if lens==0:data["projection"]="orthographic"
     if k in windows:data["sensor_shift"]=[d.shift_x,d.shift_y]
     if k.startswith("clear"):data["diagnostic"]="Well and covers translucent. Other aircraft surfaces omitted."

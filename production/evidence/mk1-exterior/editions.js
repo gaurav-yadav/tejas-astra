@@ -1,5 +1,540 @@
 const BOOK=[
  {
+  "id": "V37",
+  "from": "V36",
+  "title": "A shallow inset on the closed right cap",
+  "short": "Closed cap",
+  "sha": "7697974476078a9d455a4291b0c058fe95376c71b654446ef61e0c2a4c11f838",
+  "shots": [
+   {
+    "id": "right37",
+    "title": "Right side · taxi",
+    "note": "Compare the small dark rectangle against the curved end. The two smaller outlines forward of the seam already existed in V36.",
+    "limit": "The tiny mark is on the right half alone. Its depth, finish and relation to the open leaf are uncertain.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-39.jpg",
+     "crop": [
+      670,
+      470,
+      502,
+      450
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:39",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=39s"
+    },
+    "old": "frames/V36/right37.webp",
+    "now": "frames/V37/right37.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     932
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft37",
+    "title": "A few seconds later",
+    "note": "Watch the change in projected width and the small highlight near the top of the split.",
+    "limit": "This is the same taxi sequence. Exposure, local focus and lens length limit the colour match.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-41.jpg",
+     "crop": [
+      192,
+      485,
+      435,
+      394
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:41",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=41s"
+    },
+    "old": "frames/V36/aft37.webp",
+    "now": "frames/V37/aft37.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     942
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank37",
+    "title": "Another aircraft",
+    "note": "The same general dark shape is visible behind the vertical seam on LA-5012.",
+    "limit": "The source is soft, strongly tilted and cropped. This is a local alignment on the cap.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f03780.jpg",
+     "crop": [
+      222,
+      1204,
+      421,
+      390
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "02:37.66",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=157s"
+    },
+    "old": "frames/V36/bank37.webp",
+    "now": "frames/V37/bank37.webp",
+    "frame": 337,
+    "pixels": [
+     1040,
+     963
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lit37",
+    "title": "Flight angle · reflection test",
+    "note": "A low, broad studio light can give the small inset a bright centre at this angle. Compare the next view with the same eye position under ordinary light.",
+    "limit": "The lighting is a deliberate test of reflectance. It cannot identify the material or determine what caused the bright rectangle in flight.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      210,
+      1150,
+      180,
+      173
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V36/lit37.webp",
+    "now": "frames/V37/lit37.webp",
+    "frame": 337,
+    "pixels": [
+     1040,
+     1000
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky37",
+    "title": "Right side · bright in flight",
+    "note": "With the extra studio reflection removed, the inset is darker than the pale mark in the flight source.",
+    "limit": "The shallow insert does not reproduce this appearance. Glazing, reflection and a line of sight through the cap remain possible.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      210,
+      1150,
+      180,
+      173
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V36/sky37.webp",
+    "now": "frames/V37/sky37.webp",
+    "frame": 337,
+    "pixels": [
+     1040,
+     1000
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "return841-pair",
+    "title": "Whole aircraft · right",
+    "note": "Compare the full context of the small mark with the side crop. The two tanks give a clue to the camera direction.",
+    "limit": "This wider fit uses the whole aircraft. The local crop uses a separate alignment on the rear housing.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V36/return841-pair.webp",
+    "now": "frames/V37/return841-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1040,
+     585
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "low37",
+    "title": "Port seam",
+    "note": "Check how much of the curved cap the housing conceals in this direction. The two outlined marks sit forward of the join.",
+    "limit": "The port view is oblique and shows a different aircraft. A corresponding mark on the far side is unresolved.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      2796,
+      537,
+      432,
+      416
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V36/low37.webp",
+    "now": "frames/V37/low37.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     1001
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low37b",
+    "title": "Port return",
+    "note": "The upper highlight and two lower interruptions are easier to separate on approach. The port surface is unchanged.",
+    "limit": "The port view is oblique and shows a different aircraft. A corresponding mark on the far side is unresolved.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0101.jpg",
+     "crop": [
+      2740,
+      477,
+      448,
+      423
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:41",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=101s"
+    },
+    "old": "frames/V36/low37b.webp",
+    "now": "frames/V37/low37b.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     982
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tight37",
+    "title": "Inset · close",
+    "note": "Check the pressed edge, restrained reflectance and whether the depression follows the curved grey shell.",
+    "limit": "The tiny mark is on the right half alone. Its depth, finish and relation to the open leaf are uncertain.",
+    "ref": null,
+    "old": "frames/V36/tight37.webp",
+    "now": "frames/V37/tight37.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     680
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tight37-rake",
+    "title": "Inset · grazing light",
+    "note": "Look for waviness around the narrow edge of the inset. Its border stays on the curved surface.",
+    "limit": "The tiny mark is on the right half alone. Its depth, finish and relation to the open leaf are uncertain.",
+    "ref": null,
+    "old": "frames/V36/tight37-rake.webp",
+    "now": "frames/V37/tight37-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     680
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "bend37-shade",
+    "title": "Inset · overcast",
+    "note": "Inspect the softer shadow inside the rim, including the upper and lower corners.",
+    "limit": "The tiny mark is on the right half alone. Its depth, finish and relation to the open leaf are uncertain.",
+    "ref": null,
+    "old": "frames/V36/bend37-shade.webp",
+    "now": "frames/V37/bend37-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     751
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "ahead37",
+    "title": "Forward of broadside",
+    "note": "Check the changing width as the mark turns away from view.",
+    "limit": "The tiny mark is on the right half alone. Its depth, finish and relation to the open leaf are uncertain.",
+    "ref": null,
+    "old": "frames/V36/ahead37.webp",
+    "now": "frames/V37/ahead37.webp",
+    "frame": 337,
+    "pixels": [
+     1040,
+     1000
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "astern37",
+    "title": "Aft of broadside",
+    "note": "Check the contrast of the small rectangle as the inner split comes into view.",
+    "limit": "The tiny mark is on the right half alone. Its depth, finish and relation to the open leaf are uncertain.",
+    "ref": null,
+    "old": "frames/V36/astern37.webp",
+    "now": "frames/V37/astern37.webp",
+    "frame": 337,
+    "pixels": [
+     1040,
+     1000
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "level37",
+    "title": "Right · direct profile",
+    "note": "View the projection exactly from the side, just below the centreline.",
+    "limit": "The tiny mark is on the right half alone. Its depth, finish and relation to the open leaf are uncertain.",
+    "ref": null,
+    "old": "frames/V36/level37.webp",
+    "now": "frames/V37/level37.webp",
+    "frame": 337,
+    "pixels": [
+     1040,
+     1000
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "level37L",
+    "title": "Left · direct profile",
+    "note": "The left leaf has no additional mark. Compare the paired outlines on the fixed housing.",
+    "limit": "The port view is oblique and shows a different aircraft. A corresponding mark on the far side is unresolved.",
+    "ref": null,
+    "old": "frames/V36/level37L.webp",
+    "now": "frames/V37/level37L.webp",
+    "frame": 337,
+    "pixels": [
+     1040,
+     1000
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shut35R",
+    "title": "Starboard quarter · daylight",
+    "note": "Look for a change in the overall contour, the thin middle join or the fit against the fixed ring.",
+    "limit": "The normal save is closed. The centre seam and fixed rear housing are retained.",
+    "ref": null,
+    "old": "frames/V37/before-shut35R.webp",
+    "now": "frames/V37/shut35R.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     793
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shut35R-rake",
+    "title": "Starboard quarter · grazing",
+    "note": "Look for a change in the overall contour, the thin middle join or the fit against the fixed ring.",
+    "limit": "The normal save is closed. The centre seam and fixed rear housing are retained.",
+    "ref": null,
+    "old": "frames/V37/before-shut35R-rake.webp",
+    "now": "frames/V37/shut35R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     793
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "shut35L",
+    "title": "Port quarter · daylight",
+    "note": "Look for a change in the overall contour, the thin middle join or the fit against the fixed ring.",
+    "limit": "The normal save is closed. The centre seam and fixed rear housing are retained.",
+    "ref": null,
+    "old": "frames/V37/before-shut35L.webp",
+    "now": "frames/V37/shut35L.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     793
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shut35L-rake",
+    "title": "Port quarter · grazing",
+    "note": "Look for a change in the overall contour, the thin middle join or the fit against the fixed ring.",
+    "limit": "The normal save is closed. The centre seam and fixed rear housing are retained.",
+    "ref": null,
+    "old": "frames/V37/before-shut35L-rake.webp",
+    "now": "frames/V37/shut35L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     793
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cover35",
+    "title": "Rear split · daylight",
+    "note": "Look for a change in the overall contour, the thin middle join or the fit against the fixed ring.",
+    "limit": "The normal save is closed. The centre seam and fixed rear housing are retained.",
+    "ref": null,
+    "old": "frames/V37/before-cover35.webp",
+    "now": "frames/V37/cover35.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     630
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cover35-rake",
+    "title": "Rear split · grazing",
+    "note": "Look for a change in the overall contour, the thin middle join or the fit against the fixed ring.",
+    "limit": "The normal save is closed. The centre seam and fixed rear housing are retained.",
+    "ref": null,
+    "old": "frames/V37/before-cover35-rake.webp",
+    "now": "frames/V37/cover35-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     630
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "arch35-empty",
+    "title": "Open · both leaves",
+    "note": "Check the separate open option. The bright or dark rectangles here are actual openings in the model.",
+    "limit": "The open leaves and fixed housing are unchanged. The relationship between the two states remains approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06808.jpg",
+     "crop": [
+      1720,
+      288,
+      841,
+      578
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:43.950",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=283s"
+    },
+    "old": "frames/V37/before-arch35-empty.webp",
+    "now": "frames/V37/arch35-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     715
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "side35R-empty",
+    "title": "Open · right side",
+    "note": "Check the separate open option. The bright or dark rectangles here are actual openings in the model.",
+    "limit": "The open leaves and fixed housing are unchanged. The relationship between the two states remains approximate.",
+    "ref": null,
+    "old": "frames/V37/before-side35R-empty.webp",
+    "now": "frames/V37/side35R-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     562
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "litAft37",
+    "title": "Quarter · same reflected light",
+    "note": "Follow the bright edge as the curved inset turns out of the reflection.",
+    "limit": "This is the same low studio source, with the apron omitted for a lighting check.",
+    "ref": null,
+    "old": "frames/V36/litAft37.webp",
+    "now": "frames/V37/litAft37.webp",
+    "frame": 1,
+    "pixels": [
+     1040,
+     942
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "litSide37",
+    "title": "Profile · same reflected light",
+    "note": "The bright area shifts across the shallow curve. The finish carries no light of its own.",
+    "limit": "This checks a possible reflection. The actual cause is unknown.",
+    "ref": null,
+    "old": "frames/V36/litSide37.webp",
+    "now": "frames/V37/litSide37.webp",
+    "frame": 337,
+    "pixels": [
+     1040,
+     1000
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V36",
   "from": "V35",
   "title": "A notched opening and layered lower frame behind the rear cap",

@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V36** · A notched opening and layered lower frame behind the rear cap
+**Current file · V37** · A shallow inset on the closed right cap
 
 ```text
-916e84bc28a72992468eb6e67a2f3734dca5953336321b9ba5ab40e4d00372ba
+7697974476078a9d455a4291b0c058fe95376c71b654446ef61e0c2a4c11f838
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V37](log/V37.md) | A shallow inset on the closed right cap | [25 matched pairs](review.html#V37/right37/photo) · [First still](frames/V37/right37.webp) | [File and checks](log/V37.json) |
 | [V36](log/V36.md) | A notched opening and layered lower frame behind the rear cap | [29 matched pairs](review.html#V36/mouth36-empty/photo) · [First still](frames/V36/mouth36-empty.webp) | [File and checks](log/V36.json) |
 | [V35](log/V35.md) | A framed opening and folded edges on the empty rear cap | [24 matched pairs](review.html#V35/leaf35-empty/photo) · [First still](frames/V35/leaf35-empty.webp) | [File and checks](log/V35.json) |
 | [V34](log/V34.md) | Wear on the folds, lining and sheet edges | [20 matched pairs](review.html#V34/close33-empty/photo) · [First still](frames/V34/close33-empty.webp) | [File and checks](log/V34.json) |
