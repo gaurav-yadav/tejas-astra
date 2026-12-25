@@ -133,3 +133,9 @@ After the standard checks, compare `roll18a`, `roll18b`, `roll18L/R`, `cloud18`,
 Use `build.py` with the [V18](../../../evidence/mk1-exterior/log/V18.md) file and digest, module `pair_profile`. This reuses the V9 shared wall and shell. The six optional objects move together. Use the new paired centres in the saved-file checks. The original shell and end graphic must still match the earlier mesh.
 
 Run the usual audits, interface and wing checks and both full sweeps. Inspect `'run182+'`, `'run184+'`, `'flat19+'`, `'return841+'`, `'broadside+'`, `'dusk25+'`, `'sgpFront+'` and both sides of `aftGap`, `lipGap`, `nearTyre` and `pastTank` with the pair enabled. Compare the [projected readings and caveats](../../../evidence/mk1-exterior/log/V19.md). Verify the clean configuration separately.
+
+## V20 · Stance and main wheel pose
+
+Use `build.py` with the [V19](../../../evidence/mk1-exterior/log/V19.md) file and digest and module `stance`. Reopen the result for the standard tests. Also run `stance_check.py` with the result tag and the V1c audit available, before `verify.py`. This checks the original curves and the wheel against its own support on both sides. Use the V20 action digests for later saves and rerun the wheel test for any change near the hubs.
+
+Compare `taxi19`, `digits19`, `run04`, `roll04`, `'run182+'`, `'run184+'`, `yard18`, `road09`, `sideL/R` and `'lock20@337+'`. In the fold use both sides of `floatWide20`, `cord20` and `seat20` at 257 and 267, along with both `turn20L/R` close-ups. Keep the ground hidden when the aircraft changes attitude. See the [working pixel estimates and limitations](../../../evidence/mk1-exterior/log/V20.md).

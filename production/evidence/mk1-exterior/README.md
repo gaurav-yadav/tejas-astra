@@ -2,16 +2,17 @@
 
 [Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
-**Current file · V19** · Closer tank pair with a lower rear return
+**Current file · V20** · Main wheels and covers through the fold
 
 ```text
-6157727d583565da8c9c26120f5522ece2301e08f667ab1e56422d04be42ed13
+67d8536d59339b43d0bec607e318b6b1a7160e13b3aefb25c4c1b00ffab83255
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V20](log/V20.md) | Main wheels and covers through the fold | [62 matched pairs](review.html#V20/taxi19/photo) · [First still](frames/V20/taxi19.webp) | [File and checks](log/V20.json) |
 | [V19](log/V19.md) | Closer tank pair with a lower rear return | [48 matched pairs](review.html#V19/run182-pair/photo) · [First still](frames/V19/run182-pair.webp) | [File and checks](log/V19.json) |
 | [V18](log/V18.md) | Reshaped underwing covers and staggered metal highlights | [56 matched pairs](review.html#V18/roll18b/photo) · [First still](frames/V18/roll18b.webp) | [File and checks](log/V18.json) |
 | [V17](log/V17.md) | Lower wing paint, roundels and shoulder line | [43 matched pairs](review.html#V17/dubBelly/photo) · [First still](frames/V17/dubBelly.webp) | [File and checks](log/V17.json) |

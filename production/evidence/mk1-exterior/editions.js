@@ -1,5 +1,1230 @@
 const BOOK=[
  {
+  "id": "V20",
+  "from": "V19",
+  "title": "Main wheels and covers through the fold",
+  "short": "Main-wheel stance",
+  "sha": "67d8536d59339b43d0bec607e318b6b1a7160e13b3aefb25c4c1b00ffab83255",
+  "shots": [
+   {
+    "id": "taxi19",
+    "title": "19 · Low, near head-on",
+    "note": "Compare the wheel centres against the right wingtip, radome and centreline. The wheels sit closer to the fuselage.",
+    "limit": "One wingtip is clipped. The title overlay describes Mk1A while the covers appear to show 19.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V19/taxi19.webp",
+    "now": "frames/V20/taxi19.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "digits19",
+    "title": "19 · Covers and wheels",
+    "note": "Read both tyres and the open space above the lower links. The numbered faces stay paired as the leg angles change.",
+    "limit": "This is a crop of the preceding view. Our outer corners still overlap more of the exposed joint. The photographed digits and lighting differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      930,
+      1356,
+      1200,
+      539
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V19/digits19.webp",
+    "now": "frames/V20/digits19.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     629
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "run04",
+    "title": "04 · Parked front",
+    "note": "Use both wingtips to compare the stance. Ignore the chocks when judging the two exposed tyres.",
+    "limit": "This earlier aircraft has a different fit. The model retains its probe. The viewpoint and the projected nose differ slightly.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V20/before-run04.webp",
+    "now": "frames/V20/run04.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "roll04",
+    "title": "04 · High view of the covers",
+    "note": "Check the visible face below the intake and the shoulder at the outside of the plate.",
+    "limit": "An earlier narrowing trial hid most of the 97. This view recovers much of it. The photographed plate still slopes down more toward the centre.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      1403,
+      1225,
+      1139,
+      743
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V19/roll04.webp",
+    "now": "frames/V20/roll04.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     913
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "run182-pair",
+    "title": "03:02 · Rear stance",
+    "note": "Follow the visible gap under both tanks to the tyres, using the tips as anchors for the span.",
+    "limit": "A long lens through heated air. The wheels still appear slightly farther apart in the model.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      30,
+      528,
+      2220,
+      1266
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V20/before-run182-pair.webp",
+    "now": "frames/V20/run182-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     798
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "run184-pair",
+    "title": "03:04 · Same rollout",
+    "note": "The two tyre centres again move closer to the apparent spacing in the photograph.",
+    "limit": "Same landing and lens family. This checks the result as the angle changes.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0184.jpg",
+     "crop": [
+      790,
+      695,
+      1850,
+      1058
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:04.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=184s"
+    },
+    "old": "frames/V20/before-run184-pair.webp",
+    "now": "frames/V20/run184-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     801
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "end182-pair",
+    "title": "Closer rear view",
+    "note": "Read the strip of daylight beside the tyre and the exposed diagonal on each side.",
+    "limit": "Both shadows and the silhouette shift with camera height. The exact size of the gap is uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      622,
+      1231,
+      1278,
+      482
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V20/before-end182-pair.webp",
+    "now": "frames/V20/end182-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     528
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear54-pair",
+    "title": "54 · Tank relationship",
+    "note": "The optional tanks and walls stay in their V19 positions. Compare the inboard offset of each tyre.",
+    "limit": "The original crop clips the lower part of this comparison. The two full runway views give the wider context.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      28,
+      695,
+      2290,
+      955
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.015",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V20/before-rear54-pair.webp",
+    "now": "frames/V20/rear54-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1400,
+     584
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bend19",
+    "title": "04:30 · Turn",
+    "note": "Compare the angle of the near leg against the nose wheel, intake and fin.",
+    "limit": "Yaw, aircraft roll and focal length are approximate. The far leg coincides with the nose in part of the turn.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V19/bend19.webp",
+    "now": "frames/V20/bend19.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pass19",
+    "title": "04:30 · Near cover",
+    "note": "Follow the outer line, open triangle at the bottom of the plate and tyre.",
+    "limit": "This uses the same camera centre as the preceding view. The far wheel is partially hidden.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1140,
+      1292,
+      1470,
+      765
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V19/pass19.webp",
+    "now": "frames/V20/pass19.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     729
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "yard18",
+    "title": "LA-5018 · Apron profile",
+    "note": "Compare the chocked near wheel to the radome and fin, then find the partly hidden far tyre. The model’s main wheels are slightly farther aft.",
+    "limit": "View estimated from the nose, canopy, tail and wing. Focal length and the unmarked floor are uncertain. This earlier aircraft has a different fit.",
+    "ref": {
+     "path": "../../../References/Finish-19/HAL-LA5018.jpg",
+     "crop": [
+      0,
+      0,
+      2304,
+      1536
+     ],
+     "full": [
+      2304,
+      1536
+     ],
+     "label": "HAL · LA-5018",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_SP18_fresh_off_the_production_line.jpg"
+    },
+    "old": "frames/V19/yard18.webp",
+    "now": "frames/V20/yard18.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "road09",
+    "title": "LA-5009 · Runway profile",
+    "note": "Use the nose wheel and near main hub to compare the stance while the fin and nose stay fixed.",
+    "limit": "The runway photo is blurred. The near leg appears more upright there. Its apparent angle can change with attitude and yaw.",
+    "ref": {
+     "path": "../../../References/Gear-17/NW_0384.jpg",
+     "crop": [
+      0,
+      0,
+      1920,
+      1080
+     ],
+     "full": [
+      1920,
+      1080
+     ],
+     "label": "Nigel Woolley · LIMA 2019 · 00:03.84",
+     "url": "https://www.youtube.com/watch?v=2BkQXDwDsfQ&t=3s"
+    },
+    "old": "frames/V19/road09.webp",
+    "now": "frames/V20/road09.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     787
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sideL",
+    "title": "Port · Complete profile",
+    "note": "Check the fore and aft movement of the main tyre relative to the nose tyre and the exhaust.",
+    "limit": "This level inspection is separate from both camera fits. The earlier profile photos do not resolve the hidden joints.",
+    "ref": null,
+    "old": "frames/V19/sideL.webp",
+    "now": "frames/V20/sideL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     495
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sideR",
+    "title": "Starboard · Complete profile",
+    "note": "Check the same relationship on the probe side and the apparent lean of the upper leg.",
+    "limit": "No equivalent unobstructed side photograph for this particular aircraft.",
+    "ref": null,
+    "old": "frames/V19/sideR.webp",
+    "now": "frames/V20/sideR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     495
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "trackwidth",
+    "title": "Front · Low camera",
+    "note": "Compare the inward cant of the visible posts and the new plate positions beside the wheel centres.",
+    "limit": "A separate diagnostic camera. The next image uses the same rig with both tanks.",
+    "ref": null,
+    "old": "frames/V19/trackwidth.webp",
+    "now": "frames/V20/trackwidth.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     715
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "trackwidth-pair",
+    "title": "Front · Pair on",
+    "note": "Follow the shoulder of each tank beyond the tyre. The hulls and the outer wing covers remain in place.",
+    "limit": "Static ground pose. The tank fit is optional.",
+    "ref": null,
+    "old": "frames/V19/trackwidth-pair.webp",
+    "now": "frames/V20/trackwidth-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     715
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "back20",
+    "title": "Rear · Exposed legs",
+    "note": "Check both inner wheel faces and the angle of the paired legs just above them.",
+    "limit": "A low inspection angle without external tanks.",
+    "ref": null,
+    "old": "frames/V19/back20.webp",
+    "now": "frames/V20/back20.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     637
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stanceRear",
+    "title": "Rear quarter · Near and far",
+    "note": "Look across the two wheels to check the effect of depth and the exposed rear of the covers.",
+    "limit": "Oblique projection. Use the near-frontal and rear views to judge spacing.",
+    "ref": null,
+    "old": "frames/V19/stanceRear.webp",
+    "now": "frames/V20/stanceRear.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     688
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "profileL",
+    "title": "Port · Profile",
+    "note": "Read the fore and aft edges of the wheel against the cover. The tyre mesh, diameter and spin keys remain the same.",
+    "limit": "Different serials and lens angles limit the profile fit.",
+    "ref": {
+     "path": "../../../References/Finish-19/HAL-LA5018.jpg",
+     "crop": [
+      1330,
+      942,
+      225,
+      238
+     ],
+     "full": [
+      2304,
+      1536
+     ],
+     "label": "HAL · SP18",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_SP18_fresh_off_the_production_line.jpg"
+    },
+    "old": "frames/V19/profileL.webp",
+    "now": "frames/V20/profileL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     940
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "profileR",
+    "title": "Starboard · Profile",
+    "note": "Read the fore and aft edges of the wheel against the cover. The tyre mesh, diameter and spin keys remain the same.",
+    "limit": "Different serials and lens angles limit the profile fit.",
+    "ref": null,
+    "old": "frames/V19/profileR.webp",
+    "now": "frames/V20/profileR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     940
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bogieL",
+    "title": "Port · Oblique rear",
+    "note": "Inspect the rim and the two finishes on the strut beside the tyre.",
+    "limit": "The far side is mirrored. The orange band and highlights depend on illumination.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0294.jpg",
+     "crop": [
+      2290,
+      1387,
+      667,
+      638
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:54.002",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=294s"
+    },
+    "old": "frames/V19/bogieL.webp",
+    "now": "frames/V20/bogieL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1157
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bogieR",
+    "title": "Starboard · Oblique rear",
+    "note": "Inspect the rim and the two finishes on the strut beside the tyre.",
+    "limit": "The far side is mirrored. The orange band and highlights depend on illumination.",
+    "ref": null,
+    "old": "frames/V19/bogieR.webp",
+    "now": "frames/V20/bogieR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1157
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nearTyreL-pair",
+    "title": "Port · Beside the tank",
+    "note": "Sight along the separation between the rubber and the tank.",
+    "limit": "This is a model check with the V19 tanks enabled.",
+    "ref": null,
+    "old": "frames/V20/before-nearTyreL-pair.webp",
+    "now": "frames/V20/nearTyreL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     817
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "nearTyreR-pair",
+    "title": "Starboard · Beside the tank",
+    "note": "Sight along the separation between the rubber and the tank.",
+    "limit": "This is a model check with the V19 tanks enabled.",
+    "ref": null,
+    "old": "frames/V20/before-nearTyreR-pair.webp",
+    "now": "frames/V20/nearTyreR-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     817
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "step20L-shade",
+    "title": "Port · Under the cover",
+    "note": "Check the outer arc and the stepped shoulder at its return to the wheel.",
+    "limit": "The double arc is a visual interpretation. Some of it is hidden in this pose.",
+    "ref": null,
+    "old": "frames/V19/step20L-shade.webp",
+    "now": "frames/V20/step20L-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1009
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "step20R-shade",
+    "title": "Starboard · Under the cover",
+    "note": "Check the outer arc and the stepped shoulder at its return to the wheel.",
+    "limit": "The double arc is a visual interpretation. Some of it is hidden in this pose.",
+    "ref": null,
+    "old": "frames/V19/step20R-shade.webp",
+    "now": "frames/V20/step20R-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1009
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "axial20L-shade",
+    "title": "Port · Wheel face",
+    "note": "Verify that the wheel stays upright while the support leans. Compare the rim to the tyre edge.",
+    "limit": "Soft light used to reveal the rim and shadow.",
+    "ref": null,
+    "old": "frames/V19/axial20L-shade.webp",
+    "now": "frames/V20/axial20L-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     935
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "axial20R-shade",
+    "title": "Starboard · Wheel face",
+    "note": "Verify that the wheel stays upright while the support leans. Compare the rim to the tyre edge.",
+    "limit": "Soft light used to reveal the rim and shadow.",
+    "ref": null,
+    "old": "frames/V19/axial20R-shade.webp",
+    "now": "frames/V20/axial20R-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     935
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "joint20L-shade",
+    "title": "Port · Inner sleeve",
+    "note": "Inspect the short exposed arc between the sleeve and the lower link.",
+    "limit": "Part of the small cap correction sits inside the wheel and is hidden.",
+    "ref": null,
+    "old": "frames/V19/joint20L-shade.webp",
+    "now": "frames/V20/joint20L-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     992
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "joint20R-shade",
+    "title": "Starboard · Inner sleeve",
+    "note": "Inspect the short exposed arc between the sleeve and the lower link.",
+    "limit": "Part of the small cap correction sits inside the wheel and is hidden.",
+    "ref": null,
+    "old": "frames/V19/joint20R-shade.webp",
+    "now": "frames/V20/joint20R-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     992
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "innerL",
+    "title": "Port · Inner disc",
+    "note": "Look for the metal rim, curved tubing and a seat at each end of the short rods.",
+    "limit": "The angle behind the inner disc is inferred.",
+    "ref": null,
+    "old": "frames/V19/innerL.webp",
+    "now": "frames/V20/innerL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1029
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "innerR",
+    "title": "Starboard · Inner disc",
+    "note": "Look for the metal rim, curved tubing and a seat at each end of the short rods.",
+    "limit": "The angle behind the inner disc is inferred.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0295.jpg",
+     "crop": [
+      2710,
+      1310,
+      704,
+      664
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:55.003",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=295s"
+    },
+    "old": "frames/V19/innerR.webp",
+    "now": "frames/V20/innerR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1029
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "heelL",
+    "title": "Port · Under the number",
+    "note": "Sight up toward the bottom of the door and its three returns.",
+    "limit": "The near side hides much of the attachment.",
+    "ref": null,
+    "old": "frames/V19/heelL.webp",
+    "now": "frames/V20/heelL.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1167
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "heelR",
+    "title": "Starboard · Under the number",
+    "note": "Sight up toward the bottom of the door and its three returns.",
+    "limit": "The near side hides much of the attachment.",
+    "ref": null,
+    "old": "frames/V19/heelR.webp",
+    "now": "frames/V20/heelR.webp",
+    "frame": 1,
+    "pixels": [
+     1400,
+     1167
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low20-241",
+    "title": "Before the fold · 241",
+    "note": "Follow the wheel and its cover together as the leg moves aft and up.",
+    "limit": "The camera stays fixed. The intermediate poses are illustrative.",
+    "ref": null,
+    "old": "frames/V19/low20-241.webp",
+    "now": "frames/V20/low20-241.webp",
+    "frame": 241,
+    "pixels": [
+     1400,
+     784
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low20-260",
+    "title": "Initial movement · 260",
+    "note": "Follow the wheel and its cover together as the leg moves aft and up.",
+    "limit": "The camera stays fixed. The intermediate poses are illustrative.",
+    "ref": null,
+    "old": "frames/V19/low20-260.webp",
+    "now": "frames/V20/low20-260.webp",
+    "frame": 260,
+    "pixels": [
+     1400,
+     784
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low20-266",
+    "title": "Mid turn · 266",
+    "note": "Follow the wheel and its cover together as the leg moves aft and up.",
+    "limit": "The camera stays fixed. The intermediate poses are illustrative.",
+    "ref": null,
+    "old": "frames/V19/low20-266.webp",
+    "now": "frames/V20/low20-266.webp",
+    "frame": 266,
+    "pixels": [
+     1400,
+     784
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low20-275",
+    "title": "Entering the recess · 275",
+    "note": "Follow the wheel and its cover together as the leg moves aft and up.",
+    "limit": "The camera stays fixed. The intermediate poses are illustrative.",
+    "ref": null,
+    "old": "frames/V19/low20-275.webp",
+    "now": "frames/V20/low20-275.webp",
+    "frame": 275,
+    "pixels": [
+     1400,
+     784
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "floatWide20L-257",
+    "title": "Port · Roll and turn · 257",
+    "note": "Check that the wheel follows the post as the numbered face turns away.",
+    "limit": "The wheel rotation is easier to see on the rim than on the tyre.",
+    "ref": null,
+    "old": "frames/V19/floatWide20L-257.webp",
+    "now": "frames/V20/floatWide20L-257.webp",
+    "frame": 257,
+    "pixels": [
+     1180,
+     760
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "floatWide20R-257",
+    "title": "Starboard · Roll and turn · 257",
+    "note": "Check that the wheel follows the post as the numbered face turns away.",
+    "limit": "The wheel rotation is easier to see on the rim than on the tyre.",
+    "ref": null,
+    "old": "frames/V19/floatWide20R-257.webp",
+    "now": "frames/V20/floatWide20R-257.webp",
+    "frame": 257,
+    "pixels": [
+     1180,
+     760
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "floatWide20L-267",
+    "title": "Port · Roll and turn · 267",
+    "note": "Check that the wheel follows the post as the numbered face turns away.",
+    "limit": "The wheel rotation is easier to see on the rim than on the tyre.",
+    "ref": null,
+    "old": "frames/V19/floatWide20L-267.webp",
+    "now": "frames/V20/floatWide20L-267.webp",
+    "frame": 267,
+    "pixels": [
+     1180,
+     760
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "floatWide20R-267",
+    "title": "Starboard · Roll and turn · 267",
+    "note": "Check that the wheel follows the post as the numbered face turns away.",
+    "limit": "The wheel rotation is easier to see on the rim than on the tyre.",
+    "ref": null,
+    "old": "frames/V19/floatWide20R-267.webp",
+    "now": "frames/V20/floatWide20R-267.webp",
+    "frame": 267,
+    "pixels": [
+     1180,
+     760
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cord20L-257-shade",
+    "title": "Port · Line against post · 257",
+    "note": "Trace the short arc down the leg and the gap behind the rim.",
+    "limit": "The opposing wheel and the nearer sleeve can overlap in projection.",
+    "ref": null,
+    "old": "frames/V19/cord20L-257-shade.webp",
+    "now": "frames/V20/cord20L-257-shade.webp",
+    "frame": 257,
+    "pixels": [
+     1100,
+     742
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "seat20L-257-shade",
+    "title": "Port · Inside return · 257",
+    "note": "Inspect the reverse angle where the line approaches the hub as the post rotates.",
+    "limit": "The opposing wheel and the nearer sleeve can overlap in projection.",
+    "ref": null,
+    "old": "frames/V19/seat20L-257-shade.webp",
+    "now": "frames/V20/seat20L-257-shade.webp",
+    "frame": 257,
+    "pixels": [
+     1100,
+     731
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "cord20L-267-shade",
+    "title": "Port · Line against post · 267",
+    "note": "Trace the short arc down the leg and the gap behind the rim.",
+    "limit": "The opposing wheel and the nearer sleeve can overlap in projection.",
+    "ref": null,
+    "old": "frames/V19/cord20L-267-shade.webp",
+    "now": "frames/V20/cord20L-267-shade.webp",
+    "frame": 267,
+    "pixels": [
+     1100,
+     742
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "seat20L-267-shade",
+    "title": "Port · Inside return · 267",
+    "note": "Inspect the reverse angle where the line approaches the hub as the post rotates.",
+    "limit": "The opposing wheel and the nearer sleeve can overlap in projection.",
+    "ref": null,
+    "old": "frames/V19/seat20L-267-shade.webp",
+    "now": "frames/V20/seat20L-267-shade.webp",
+    "frame": 267,
+    "pixels": [
+     1100,
+     731
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "turn20L-shade",
+    "title": "Port · Mid turn · 262",
+    "note": "Read the rim edge and fittings along the direction of travel.",
+    "limit": "The two side views reveal more of the concealed path.",
+    "ref": null,
+    "old": "frames/V19/turn20L-shade.webp",
+    "now": "frames/V20/turn20L-shade.webp",
+    "frame": 262,
+    "pixels": [
+     1100,
+     779
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "cord20R-257-shade",
+    "title": "Starboard · Line against post · 257",
+    "note": "Trace the short arc down the leg and the gap behind the rim.",
+    "limit": "The opposing wheel and the nearer sleeve can overlap in projection.",
+    "ref": null,
+    "old": "frames/V19/cord20R-257-shade.webp",
+    "now": "frames/V20/cord20R-257-shade.webp",
+    "frame": 257,
+    "pixels": [
+     1100,
+     742
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "seat20R-257-shade",
+    "title": "Starboard · Inside return · 257",
+    "note": "Inspect the reverse angle where the line approaches the hub as the post rotates.",
+    "limit": "The opposing wheel and the nearer sleeve can overlap in projection.",
+    "ref": null,
+    "old": "frames/V19/seat20R-257-shade.webp",
+    "now": "frames/V20/seat20R-257-shade.webp",
+    "frame": 257,
+    "pixels": [
+     1100,
+     731
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "cord20R-267-shade",
+    "title": "Starboard · Line against post · 267",
+    "note": "Trace the short arc down the leg and the gap behind the rim.",
+    "limit": "The opposing wheel and the nearer sleeve can overlap in projection.",
+    "ref": null,
+    "old": "frames/V19/cord20R-267-shade.webp",
+    "now": "frames/V20/cord20R-267-shade.webp",
+    "frame": 267,
+    "pixels": [
+     1100,
+     742
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "seat20R-267-shade",
+    "title": "Starboard · Inside return · 267",
+    "note": "Inspect the reverse angle where the line approaches the hub as the post rotates.",
+    "limit": "The opposing wheel and the nearer sleeve can overlap in projection.",
+    "ref": null,
+    "old": "frames/V19/seat20R-267-shade.webp",
+    "now": "frames/V20/seat20R-267-shade.webp",
+    "frame": 267,
+    "pixels": [
+     1100,
+     731
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "turn20R-shade",
+    "title": "Starboard · Mid turn · 262",
+    "note": "Read the rim edge and fittings along the direction of travel.",
+    "limit": "The two side views reveal more of the concealed path.",
+    "ref": null,
+    "old": "frames/V19/turn20R-shade.webp",
+    "now": "frames/V20/turn20R-shade.webp",
+    "frame": 262,
+    "pixels": [
+     1100,
+     779
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "lock20-255-pair",
+    "title": "Early fold · 255",
+    "note": "Compare both sides to the central panel and the edge of the well. The optional tanks stay enabled.",
+    "limit": "A sampled pose from the existing animation. Some parts are hidden behind the bay.",
+    "ref": null,
+    "old": "frames/V19/lock20-255-pair.webp",
+    "now": "frames/V20/lock20-255-pair.webp",
+    "frame": 255,
+    "pixels": [
+     1400,
+     909
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-263-pair",
+    "title": "Moving inward · 263",
+    "note": "Compare both sides to the central panel and the edge of the well. The optional tanks stay enabled.",
+    "limit": "A sampled pose from the existing animation. Some parts are hidden behind the bay.",
+    "ref": null,
+    "old": "frames/V19/lock20-263-pair.webp",
+    "now": "frames/V20/lock20-263-pair.webp",
+    "frame": 263,
+    "pixels": [
+     1400,
+     909
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-271-pair",
+    "title": "Between covers · 271",
+    "note": "Compare both sides to the central panel and the edge of the well. The optional tanks stay enabled.",
+    "limit": "A sampled pose from the existing animation. Some parts are hidden behind the bay.",
+    "ref": null,
+    "old": "frames/V19/lock20-271-pair.webp",
+    "now": "frames/V20/lock20-271-pair.webp",
+    "frame": 271,
+    "pixels": [
+     1400,
+     909
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-280-pair",
+    "title": "Entering the bay · 280",
+    "note": "Compare both sides to the central panel and the edge of the well. The optional tanks stay enabled.",
+    "limit": "A sampled pose from the existing animation. Some parts are hidden behind the bay.",
+    "ref": null,
+    "old": "frames/V19/lock20-280-pair.webp",
+    "now": "frames/V20/lock20-280-pair.webp",
+    "frame": 280,
+    "pixels": [
+     1400,
+     909
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-337-pair",
+    "title": "Stowed · 337",
+    "note": "Compare both sides to the central panel and the edge of the well. The optional tanks stay enabled.",
+    "limit": "Compare the closed contours for continuity.",
+    "ref": null,
+    "old": "frames/V19/lock20-337-pair.webp",
+    "now": "frames/V20/lock20-337-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     909
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-545-pair",
+    "title": "On the way down · 545",
+    "note": "Compare both sides to the central panel and the edge of the well. The optional tanks stay enabled.",
+    "limit": "A sampled pose from the existing animation. Some parts are hidden behind the bay.",
+    "ref": null,
+    "old": "frames/V19/lock20-545-pair.webp",
+    "now": "frames/V20/lock20-545-pair.webp",
+    "frame": 545,
+    "pixels": [
+     1400,
+     909
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-561-pair",
+    "title": "Returning to full reach · 561",
+    "note": "Compare both sides to the central panel and the edge of the well. The optional tanks stay enabled.",
+    "limit": "A sampled pose from the existing animation. Some parts are hidden behind the bay.",
+    "ref": null,
+    "old": "frames/V19/lock20-561-pair.webp",
+    "now": "frames/V20/lock20-561-pair.webp",
+    "frame": 561,
+    "pixels": [
+     1400,
+     909
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "well-rake",
+    "title": "Closed · Raking light",
+    "note": "Compare the paired doors and centre seam after the correction has faded out.",
+    "limit": "The closed door surfaces are preserved. The light catches small inherited differences between the two parts.",
+    "ref": null,
+    "old": "frames/V19/well-rake.webp",
+    "now": "frames/V20/well-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     1111
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "row15-pair",
+    "title": "15 · Folded comparison",
+    "note": "Check the four slots, both figures and the curved join behind each number against the fly-under.",
+    "limit": "This revision holds the prior cut. The exposed diagonal and exact depth of the step still need work.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V19/row15-pair.webp",
+    "now": "frames/V20/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     959
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly",
+    "title": "Closed · Whole plan",
+    "note": "Compare the complete lower silhouette in the tucked pose.",
+    "limit": "A model control for this change. The image cannot show concealed geometry.",
+    "ref": null,
+    "old": "frames/V19/belly.webp",
+    "now": "frames/V20/belly.webp",
+    "frame": 337,
+    "pixels": [
+     1400,
+     933
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V19",
   "from": "V18",
   "title": "Closer tank pair with a lower rear return",

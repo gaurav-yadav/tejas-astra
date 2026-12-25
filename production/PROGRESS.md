@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V20 · Main-wheel stance.** Moved both main wheels in and slightly aft, adjusted the exposed post angle and tucked the lines closer to the leg while preserving the folded pose and wheel roll. [Review](evidence/mk1-exterior/review.html#V20/taxi19/photo) · [Checks and limits](evidence/mk1-exterior/log/V20.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V19 · Tank spacing.** V19 moves the optional tank pair closer together and farther aft, with a sloping rear return beneath each wing cover. [Review](evidence/mk1-exterior/review.html#V19/run182-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V19.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V18 · Underwing covers.** The four underwing covers now sit farther inboard with longer tapers, shorter highlights and distinct moving ends. The optional tanks keep their previous positions. Both sides and both rear panel poses have matching clean and tanked views. [Review](evidence/mk1-exterior/review.html#V18/roll18b/photo) · [Checks and limits](evidence/mk1-exterior/log/V18.md) · [Build history](evidence/mk1-exterior/README.md).

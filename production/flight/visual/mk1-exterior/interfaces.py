@@ -320,14 +320,22 @@ def joint_seats(pose, joint, side, reference):
             return sum((surface.points[i] for i in face), Vector((0, 0, 0))) / len(face)
 
         if pose.frame == 1:
-            point = mirrored(spec["point"])
+            # Reference points are in the original parked root frame.
+            # From V20 the whole support has a new parked pose. Check
+            # the very same local seats and winding after that turn.
+            from mathutils import Matrix
+            base = Vector((-1.09, .62 if side == "L" else -.62, 1.776))
+            ctrl = pose.scene.objects["CTRL_TJ_MainSupport_"+side]
+            frame = pose.inverse @ ctrl.evaluated_get(pose.graph).matrix_world
+            shift = frame @ Matrix.Translation(-base)
+            point = shift @ mirrored(spec["point"])
             count = 8 if end in ("lower", "upper") else 12
             ring = min((f for f in surface.caps if len(f) == count),
                        key=lambda f: (centre(f) - point).length)
             delta = (centre(ring) - point).length
             a, b, c = (surface.points[i] for i in ring[:3])
             outward = (b - a).cross(c - a).normalized()
-            agreement = outward.dot(-mirrored(spec["direction"]).normalized())
+            agreement = outward.dot(-(shift.to_3x3() @ mirrored(spec["direction"])).normalized())
             spec[side] = dict(ring=ring, centre_error=delta, outward_dot=agreement)
             if delta > .0001 or agreement < .999:
                 pose.review.append(dict(frame=1, a=joint, end=end, reason="check parked centre or winding"))

@@ -23,6 +23,31 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'yard18': ((0.22791, 0.02525, 2.77898), (0.22545, 0.97327, -0.04367), 15.5137, 65, 1.5, 1, 0.414),
+ 'road09': ((1.17774, 0.11014, 2.71969), (0.0048, 0.99968, 0.02473), 19.3505, 275, 1.777778, 1, 1.3802),
+ 'floatWide20L':((-1.652,1.001,.728),(-.273,.863,.048),2.95,194,1.553,257,0),
+ 'floatWide20R':((-1.652,-1.001,.728),(-.273,-.863,.048),2.95,194,1.553,257,0),
+ 'cord20L':((-1.37,1.046,.648),(.81,.58,-.224),.96,137,1.482,257,0),
+ 'cord20R':((-1.37,-1.046,.648),(.81,-.58,-.224),.96,137,1.482,257,0),
+ 'seat20L':((-1.34,.98,.539),(-.492,-.778,-.517),1.114,130,1.504,257,0),
+ 'seat20R':((-1.34,-.98,.539),(-.492,.778,-.517),1.114,130,1.504,257,0),
+ 'turn20L':((-1.365,1.027,.612),(.948,.315,.012),.834,154,1.412,262,0),
+ 'turn20R':((-1.365,-1.027,.612),(.948,-.315,.012),.834,154,1.412,262,0),
+ 'taxi19': ((1.14226, 0.98024, 2.19626), (0.99999, -0.00349, -0.00398), 9.242940, 345.000, 1.777778, 1, -2.2693),
+ 'digits19': ((1.14226, 0.98024, 2.19626), (0.99999, -0.00349, -0.00398), 2.888419, 1104.000, 2.226345, 1, -2.2693),
+ 'bend19': ((0.15309, -0.34146, 2.16113), (0.96935, -0.24517, -0.01574), 7.436400, 350.000, 1.779592, 1, -3.1964),
+ 'pass19': ((0.15309, -0.34146, 2.16113), (0.96935, -0.24517, -0.01574), 2.846747, 914.286, 1.921569, 1, -3.1964),
+ 'axial20L':((-1.391,1.075,.841),(.49,.87,-.201),1.382,220,1.497,1,-1.2),
+ 'axial20R':((-1.391,-1.075,.841),(.49,-.87,-.201),1.382,220,1.497,1,1.2),
+ 'joint20L':((-1.314,1.042,.783),(.44,-.63,-.46),1.09,208,1.412,1,0),
+ 'joint20R':((-1.314,-1.042,.783),(.44,.63,-.46),1.09,208,1.412,1,0),
+ 'step20L':((-1.301,1.024,.898),(.768,.48,-.17),1.379,212,1.388,1,0),
+ 'step20R':((-1.301,-1.024,.898),(.768,-.48,-.17),1.379,212,1.388,1,0),
+ 'tt20L':((-1.652,1.001,.91),(-.273,.863,.048),2.553,202,1.589,257,0),
+ 'tt20R':((-1.652,-1.001,.91),(-.273,-.863,.048),2.553,202,1.589,257,0),
+ 'back20':((-1.34,0.,.803),(-1,-.051,.012),4.02,201,2.197,1,0.),
+ 'lock20':((-1.402,0.,1.32),(.162,-.044,-1.),3.875,242,1.54,241,-88.9),
+ 'low20':((-1.541,0.,1.06),(.881,.08,-.45),3.694,308,1.785,241,.54),
  'aftGapL':((-2.393,1.737,1.769),(-.646,1.024,-.496),2.394,143,2.486,337,2.78),
  'aftGapR':((-2.393,-1.737,1.769),(-.646,-1.024,-.496),2.394,143,2.486,337,-2.78),
  'lipGapL':((-2.246,1.754,1.794),(-.612,.768,-.186),1.945,129,2.388,337,-1.1),
@@ -800,7 +825,7 @@ for job in jobs:
         for opened,state in ((True,"Open"),(False,"Closed")):
             obj=s.objects.get('SM_TJ_V1_Chute'+state+'_'+part)
             if obj:obj.hide_render=obj.hide_viewport=opened!=('!' in job)
-    ground.hide_render=k not in ("run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
+    ground.hide_render=k not in ("yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
     light(eye,'~' in job,'^' in job,eye[2]<-.43)
     if not ground.hide_render:
         bounce.data.energy=1.16 if '~' in job else 1.64
@@ -815,6 +840,14 @@ for job in jobs:
         cam.matrix_basis=pose(t,eye,span*lens/36,roll)
         d.lens=lens
         assert abs(d.lens-lens)<.02 and span*lens/36.+12.<d.clip_end,k
+    # Keep the full-frame camera centre when inspecting the gear.
+    # Off-axis fields use fractions of the cropped horizontal width.
+    windows={'digits19':(930,1356,1200,539),'pass19':(1140,1292,1470,765)}
+    d.shift_x=d.shift_y=0.
+    if k in windows:
+        x0,y0,w0,h0=windows[k]
+        d.shift_x=(x0+w0/2-1920)/w0
+        d.shift_y=(1080-y0-h0/2)/w0
     r.resolution_x=int(width)
     r.resolution_y=round(int(width)/aspect)
     layer.update()
@@ -826,6 +859,7 @@ for job in jobs:
               key=sun.data.energy,fill=bounce.data.energy,apron=not ground.hide_render,
               script=sha(Path(__file__)),blender=bpy.app.version_string)
     if lens==0:data["projection"]="orthographic"
+    if k in windows:data["sensor_shift"]=[d.shift_x,d.shift_y]
     if k.startswith("clear"):data["diagnostic"]="Well and covers translucent. Other aircraft surfaces omitted."
     if p.exists() and p.with_suffix('.json').exists():
         old=json.loads(p.with_suffix('.json').read_text())
