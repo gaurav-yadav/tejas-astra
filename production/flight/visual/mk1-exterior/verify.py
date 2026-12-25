@@ -573,6 +573,24 @@ def review(name,parent):
     added=sorted(set(b['objects'])-set(p['objects']))
     assert added==rec['added']
     changed=delta(p['geometry'],b['geometry'])
+    if 'shelf' in rec['modules']:
+        assert rec['modules']==['shelf'] and not added
+        assert changed==['SM_TJ_Wing_L','SM_TJ_Wing_R']
+        for k in ('objects','materials','uv','face_slots','material_digests',
+                  'transforms','actions','images','packed'):
+            assert p[k]==b[k],k
+        # Taking thickness out of the rim can offset added plan area.
+        # The two wings differ upstream, so compare the signed changes.
+        volumes=[]
+        for wing_name in changed:
+            old,now=(v['topology'][wing_name] for v in (p,b))
+            assert {k:val for k,val in old.items() if k!='signed_volume'}=={
+                k:val for k,val in now.items() if k!='signed_volume'}
+            assert min(old['signed_volume'],now['signed_volume'])>0
+            volumes.append(now['signed_volume']-old['signed_volume'])
+            tested=rec['changes']['shelf'][wing_name[-1]]
+            assert tested['vertices']==8 and tested['triangle_alignment']>.95
+        assert abs(volumes[0]-volumes[1])<1.e-7 and 0<abs(volumes[0])<.001
     if 'spine_row' in rec['modules']:
         assert rec['modules']==['spine_row']
         labels=lambda seq:sorted('SM_TJ_'+k for k in seq.split())

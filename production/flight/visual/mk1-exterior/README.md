@@ -193,3 +193,9 @@ Compare `'spine22+'`, `spine19`, `'spine21+'` and `mod28a`. Look at both `sky28W
 Run `.venv/bin/python -B "$A/spine_paint.py" "$W/art"` and `.venv/bin/python -B "$A/fairing_grain.py" "$W/art"` to produce the two original maps. Use the [V28](../../../evidence/mk1-exterior/log/V28.md) save and digest, then build with `spine_finish spine_wedge` in that order. Run `spine_check.py` in background Blender on the saved copy with the parent still in the models directory. This compares retained faces, UVs and normals and checks the local patch.
 
 Check `'wedge22+'`, `wedge19`, `wedge18`, `wedgeOther` and both `low29` views, then `'join29+'`, `'metal22+'`, `'metal21+'`, `metal19` and the two `glint29` close-ups in the [V29 review](../../../evidence/mk1-exterior/log/V29.md).
+
+## V30 · Rear wing outline
+
+Build on the [V29](../../../evidence/mk1-exterior/log/V29.md) model and digest with `shelf`. The module expects the same wing section indices and the original eight UV layers on each side. It changes eight vertices per side on the fixed wings only.
+
+Compare `'local27+'` with `'field27+'` and `'other27+'` with `'far27+'` before judging the projection. Use `ledgeI`, `ledgeA`, `ledgeM`, `'ledgeRear^'`, both `ledgeUnder` rakes, `'ledgeL@601'`, `'ledgeR@601'` and `'ledgeRear@601'` for the opposite angles. See the [V30 photos, limits and revised review](../../../evidence/mk1-exterior/log/V30.md).

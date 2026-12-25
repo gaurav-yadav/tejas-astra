@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V30 · Aft silhouette.** Both inner wing corners now continue to the exhaust collar with a thin clipped edge, checked from above and below and with the brakes raised. [Review](evidence/mk1-exterior/review.html#V30/local27-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V30.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V29 · Spine finish.** The port spine now has a recessed taper beneath the white tip, panel joins, fastener rows and varied metal highlights on both inserts. [Review](evidence/mk1-exterior/review.html#V29/wedge22-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V29.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V28 · Spine and shoulder.** The upper fuselage now carries a continuous raised spine, a rounded rise into the fin scoop and the row of backed fittings visible behind the canopy. [Review](evidence/mk1-exterior/review.html#V28/spine22-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V28.md) · [Build history](evidence/mk1-exterior/README.md).

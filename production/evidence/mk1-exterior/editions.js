@@ -1,5 +1,736 @@
 const BOOK=[
  {
+  "id": "V30",
+  "from": "V29",
+  "title": "Carry the inner wing corners back to the exhaust collar",
+  "short": "Aft silhouette",
+  "sha": "c28ef234a1ef25effc8ad503f3413aaec010a4951ff2ea72ba17f3006c1a9405",
+  "shots": [
+   {
+    "id": "local27-pair",
+    "title": "Tail in plan · LA-5021",
+    "note": "Follow each short straight edge from beside the nozzle collar to the inner corner of the wing. The previous outline tapered inward early.",
+    "limit": "The camera favours the centreline accents. The visible strip is wider at the top of this crop in the render. Both the bank and the depth of the outer edge are estimated.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      154,
+      1139,
+      970,
+      552
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V29/local27-pair.webp",
+    "now": "frames/V30/local27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     669
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "early27-pair",
+    "title": "First bank · Collar",
+    "note": "Check the distance from the collar to the first change of direction at the inner wing corner.",
+    "limit": "Already turning. This and the next two views come from the same pass. The triangular marks and grilles need a separate pass.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20530.jpg",
+     "crop": [
+      0,
+      1094,
+      1150,
+      679
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.27",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V29/early27-pair.webp",
+    "now": "frames/V30/early27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     694
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "late27-pair",
+    "title": "Later bank · Both corners",
+    "note": "Look behind the lower grille and follow the outline into the shadow under the wing. Check the same reveal above.",
+    "limit": "The near side overlaps the wing. The upper and lower contours do not align exactly across the two images.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      0,
+      1025,
+      1300,
+      680
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.48",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V29/late27-pair.webp",
+    "now": "frames/V30/late27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     615
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "field27-pair",
+    "title": "Wider fit · Same instant",
+    "note": "This fit gives more weight to the rest of the lower surface. Check how much of the corner change persists.",
+    "limit": "The scale and framing change from view 01. This is the same photograph, with no additional evidence.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      154,
+      1139,
+      970,
+      552
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V29/field27-pair.webp",
+    "now": "frames/V30/field27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     669
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "other27-pair",
+    "title": "12:08 · Rear quarter",
+    "note": "The straight lip continues out of the collar shadow toward the wing. Look at the far side below the grille.",
+    "limit": "One corner is partly occluded by the tail. The aircraft is at a different angle and the shoulder appears shorter.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1417,
+      1221,
+      703,
+      413
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V29/other27-pair.webp",
+    "now": "frames/V30/other27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     691
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "far27-pair",
+    "title": "12:08 · Alternate fit",
+    "note": "Follow the fixed edge aft of the inner moving surface and check the small step in profile.",
+    "limit": "Reframed version of the same 12:08 image. The outline of the grilles affects the apparent thickness.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1417,
+      1221,
+      703,
+      413
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V29/far27-pair.webp",
+    "now": "frames/V30/far27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     691
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dub27",
+    "title": "Dubai · Opposite direction",
+    "note": "Read the back corners on either side of the collar. The extra width is visible well before the lip of the nozzle.",
+    "limit": "The aircraft is distant, with a different configuration and unresolved identity. The individual edge radii cannot be assessed.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      1974,
+      1358,
+      790,
+      417
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V29/dub27.webp",
+    "now": "frames/V30/dub27.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeA",
+    "title": "Aero India · Top edge",
+    "note": "The narrow triangular area just behind the inner wing corner now persists almost to the metal band. Compare the two long edges.",
+    "limit": "Top view derived from the full pass, locally recentered. The fin obscures one side. The light in the image hides much of the other side.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      101,
+      306,
+      321,
+      265
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V29/ledgeA.webp",
+    "now": "frames/V30/ledgeA.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     971
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeI",
+    "title": "Practice · Aft plan",
+    "note": "Check the narrow pale strip in relation to the trailing edge and the rear of the fixed shoulder.",
+    "limit": "Small crop from a distant photograph. The pitch, aircraft position and fin overlap are estimated.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Practice-2023.jpg",
+     "crop": [
+      371,
+      352,
+      268,
+      220
+     ],
+     "full": [
+      1600,
+      1066
+     ],
+     "label": "IAF · Practice · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:IAF_Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V29/ledgeI.webp",
+    "now": "frames/V30/ledgeI.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     965
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeM",
+    "title": "LA-5018 · Port extension",
+    "note": "Look for the thin corner below the pale rectangle and the triangular dark mark. The extension is continuous with the fixed wing.",
+    "limit": "Recentered orthographic view. The ledge still looks broader in the model, partly from the angle. The transverse join and surface wear need more work.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      2640,
+      1122,
+      913,
+      595
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V29/ledgeM.webp",
+    "now": "frames/V30/ledgeM.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     766
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bankAll-pair",
+    "title": "14:16 · Full underside",
+    "note": "Step back to judge the aft corner against the span, fin, wing and collar. Look at the remaining proportion differences.",
+    "limit": "The same bank frames are shown at a smaller scale. The attitude, camera and external fit differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V29/bankAll-pair.webp",
+    "now": "frames/V30/bankAll-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     661
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78-pair",
+    "title": "12:08 · Lower bank",
+    "note": "Step back to judge the aft corner against the span, fin, wing and collar. Look at the remaining proportion differences.",
+    "limit": "The same bank frames are shown at a smaller scale. The attitude, camera and external fit differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1190,
+      588,
+      2376,
+      1236
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V29/belly78-pair.webp",
+    "now": "frames/V30/belly78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     612
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aeroPlan",
+    "title": "Upper silhouette · Aero India",
+    "note": "Step back to judge the aft corner against the span, fin, wing and collar. Look at the remaining proportion differences.",
+    "limit": "Long shot. Light, configuration and the control positions are not matched precisely.",
+    "ref": {
+     "path": "../../../References/Exterior-25/PIB-Aero-2023.jpg",
+     "crop": [
+      0,
+      0,
+      1440,
+      960
+     ],
+     "full": [
+      1440,
+      960
+     ],
+     "label": "Government of India · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V29/aeroPlan.webp",
+    "now": "frames/V30/aeroPlan.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     784
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "practice",
+    "title": "Upper silhouette · Practice",
+    "note": "Step back to judge the aft corner against the span, fin, wing and collar. Look at the remaining proportion differences.",
+    "limit": "Long shot. Light, configuration and the control positions are not matched precisely.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Practice-2023.jpg",
+     "crop": [
+      0,
+      0,
+      1600,
+      1066
+     ],
+     "full": [
+      1600,
+      1066
+     ],
+     "label": "IAF · Practice · Aero India 2023",
+     "url": "https://commons.wikimedia.org/wiki/File:IAF_Tejas_Aero_India_2023.jpg"
+    },
+    "old": "frames/V29/practice.webp",
+    "now": "frames/V30/practice.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     783
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperM",
+    "title": "Port bank · LA-5018",
+    "note": "Step back to judge the aft corner against the span, fin, wing and collar. Look at the remaining proportion differences.",
+    "limit": "Long shot. Light, configuration and the control positions are not matched precisely.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      0,
+      0,
+      4096,
+      2731
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V30/before-upperM.webp",
+    "now": "frames/V30/upperM.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     784
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeDown",
+    "title": "Underside plan",
+    "note": "Compare the edges on both sides of the collar and the small step at the moving wing edge.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeDown.webp",
+    "now": "frames/V30/ledgeDown.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     741
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeUp",
+    "title": "Upper plan",
+    "note": "Check the same break in direction from above on both sides.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeUp.webp",
+    "now": "frames/V30/ledgeUp.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     741
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeRear-rake",
+    "title": "Rear · Closed",
+    "note": "Inspect the shoulder height and the thin edge either side of the metal ring.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeRear-rake.webp",
+    "now": "frames/V30/ledgeRear-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     636
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ledgeRear-601",
+    "title": "Rear · Raised",
+    "note": "Read the extended corners while the upper brake panels are open.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeRear-601.webp",
+    "now": "frames/V30/ledgeRear-601.webp",
+    "frame": 601,
+    "pixels": [
+     1176,
+     636
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeLow-rake",
+    "title": "Low rear · Both sides",
+    "note": "Read the corner width against the round centre and the opening above it.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeLow-rake.webp",
+    "now": "frames/V30/ledgeLow-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     684
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ledgeL",
+    "title": "Left · Top return",
+    "note": "Follow the straight length below the pale rectangle and look for a gap beside the collar.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeL.webp",
+    "now": "frames/V30/ledgeL.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeL-rake",
+    "title": "Left · Low light",
+    "note": "Check the thin rim and shadow where the body meets the upper surface.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeL-rake.webp",
+    "now": "frames/V30/ledgeL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ledgeL-601",
+    "title": "Left · Raised brake",
+    "note": "Check the relationship to the raised panel above and the short dark mark on the side.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeL-601.webp",
+    "now": "frames/V30/ledgeL-601.webp",
+    "frame": 601,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeEdgeL",
+    "title": "Left · Edge on",
+    "note": "Read the narrow edge and the outline beside the metal collar in profile.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeEdgeL.webp",
+    "now": "frames/V30/ledgeEdgeL.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     539
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeUnderL-rake",
+    "title": "Left · From below",
+    "note": "Follow the light across the fixed extension from the wing corner to the aft lip.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeUnderL-rake.webp",
+    "now": "frames/V30/ledgeUnderL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     726
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ledgeBowL",
+    "title": "Left · Rear profile",
+    "note": "Sight along the rear edge for distortion in the thin rim.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeBowL.webp",
+    "now": "frames/V30/ledgeBowL.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     618
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeR",
+    "title": "Right · Top return",
+    "note": "Follow the straight length below the pale rectangle and look for a gap beside the collar.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeR.webp",
+    "now": "frames/V30/ledgeR.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeR-rake",
+    "title": "Right · Low light",
+    "note": "Check the thin rim and shadow where the body meets the upper surface.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeR-rake.webp",
+    "now": "frames/V30/ledgeR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ledgeR-601",
+    "title": "Right · Raised brake",
+    "note": "Check the relationship to the raised panel above and the short dark mark on the side.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeR-601.webp",
+    "now": "frames/V30/ledgeR-601.webp",
+    "frame": 601,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeEdgeR",
+    "title": "Right · Edge on",
+    "note": "Read the narrow edge and the outline beside the metal collar in profile.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeEdgeR.webp",
+    "now": "frames/V30/ledgeEdgeR.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     539
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeUnderR-rake",
+    "title": "Right · From below",
+    "note": "Follow the light across the fixed extension from the wing corner to the aft lip.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeUnderR-rake.webp",
+    "now": "frames/V30/ledgeUnderR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     726
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ledgeBowR",
+    "title": "Right · Rear profile",
+    "note": "Sight along the rear edge for distortion in the thin rim.",
+    "limit": "Inspection camera. Thickness, angle, reflections and surface transitions are visual estimates.",
+    "ref": null,
+    "old": "frames/V29/ledgeBowR.webp",
+    "now": "frames/V30/ledgeBowR.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     618
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V29",
   "from": "V28",
   "title": "Dorsal skin, tapered port recess and brushed fin inserts",

@@ -1,10 +1,10 @@
-# Tejas Mk1 · Exterior · V29
+# Tejas Mk1 · Exterior · V30
 
 **[Open the aircraft in Blender](Tejas-Mk1.blend)** · **[First Light · 90 seconds](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4)** · [Original · 70 seconds](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Cockpit comparison](production/evidence/hardware-h01/review.html#panel/used/original) · [Day and night](production/evidence/hardware-h01/review.html#panel/light-test/levels/caps) · [Motion guide](production/flight/MAC_MOTION.md) · [Windows handoff](production/flight/WINDOWS.md)
 
-**Exterior revision** · 25 December 2026 · [View V29](production/evidence/mk1-exterior/review.html#V29/wedge22-pair/photo) · [Evidence and limits](production/evidence/mk1-exterior/log/V29.md) · [Full-size still](production/evidence/mk1-exterior/frames/V29/wedge22-pair.webp)
+**Exterior revision** · 25 December 2026 · [View V30](production/evidence/mk1-exterior/review.html#V30/local27-pair/photo) · [Evidence and limits](production/evidence/mk1-exterior/log/V30.md) · [Full-size still](production/evidence/mk1-exterior/frames/V30/local27-pair.webp)
 
-<!-- Summary --> The port spine now has a recessed taper beneath the white tip, panel joins, fastener rows and varied metal highlights on both inserts. The fictional IAF aircraft **LA-5097** retains the H01 cockpit and illustrative motion. DCS export and first flight remain open.
+<!-- Summary --> Both inner wing corners now continue to the exhaust collar with a thin clipped edge, checked from above and below and with the brakes raised. The fictional IAF aircraft **LA-5097** retains the H01 cockpit and illustrative motion. DCS export and first flight remain open.
 
 [![H01 pilot view with the illuminated control head and three main displays](production/evidence/hardware-h01/frames/pilot.used.webp)](production/evidence/hardware-h01/frames/pilot.used.webp)
 
@@ -66,7 +66,7 @@ The [registry](production/COMPONENT_REGISTRY.json) records P5-r04 as the last ex
 The [exterior log](production/evidence/mk1-exterior/README.md) identifies the current aircraft and the recoverable source revisions. Check the root SHA-256 with `shasum -a 256 Tejas-Mk1.blend` on macOS or `(Get-FileHash -Algorithm SHA256 .\Tejas-Mk1.blend).Hash` in PowerShell. The [reviewed H01](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) is the original cockpit and film baseline.
 
 ```text
-7b898e52007ab4cb97b06d7e34feb833f83130b4fab02dd05365deee791c8c46
+c28ef234a1ef25effc8ad503f3413aaec010a4951ff2ea72ba17f3006c1a9405
 ```
 
 The [previous r45 master](https://github.com/gaurav-yadav/tejas-astra/blob/7c5f028fcdb93625bd0c1e638cced18bea993146/Tejas-Mk1.blend) and [H01 and T01 source files](https://github.com/gaurav-yadav/tejas-astra/tree/ab28925ea51f6b15cdb1405a0b88cf677cc99fc9/production/evidence) are preserved in Git. The [frozen checkpoint tree](https://github.com/gaurav-yadav/tejas-astra/tree/54b56d28126e970ca5aa0c3308176cb81ed074c1) preserves the previous P5-r04 root, four cockpit files and 43 visual files, including the [original r45](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r45/Tejas-Mk1-visual-r45.blend). Earlier Blender links lead to that snapshot. The historical study records describe the filenames and parents used at the time. See [recovery and provenance](production/history/index.html#mac) for earlier builds.
