@@ -217,3 +217,7 @@ Pass `petals` to `build.py` with V32 as the parent. The H01 sheet ID remains for
 ## V34 · Warm lining and worn edges
 
 Run `petal_inside_art.py` and `petal_edges_art.py` with the project Python, then pass `petal_inside` to `build.py` with the V33 save and digest. The lining sheet uses twelve strips. The edge sheet follows the twelve selected tiles in `petals.py`. Both are original non-colour data. Keep the dark ring on the existing inset face. For review, compare `'close33!'`, `'rim33!'`, the two `lining33` and `sheet33` views, and both raking turns. See [V34 finish and source notes](../../../evidence/mk1-exterior/log/V34.md).
+
+## V35 · Empty rear cap
+
+Use `leaf_primer_art.py` for the original non-colour data, then `cup_leaves` with the V34 file and digest. Reopen the save with `cup_check.py` in background mode before verification. The hidden alternative uses the authored parent transform. Check both closed doors as well as the temporarily visible open leaves. The [visibility study](../../../evidence/mk1-exterior/log/V35.md) compares the same side cameras with and without the opposite leaf. The lower pads meet the housing. The trim, return thickness, head count and mirror treatment are estimates and the open pair needs separate LOD treatment.

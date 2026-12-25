@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V34** · Wear on the folds, lining and sheet edges
+**Current file · V35** · A framed opening and folded edges on the empty rear cap
 
 ```text
-93deda7466356301f20f093f4d5af472ebc7397000db9f1f8dce9ef53b5ce93e
+debe361326184683a8a3db56b92a4a09e52fb6323ee76a3bfce8d0399b0e0856
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V35](log/V35.md) | A framed opening and folded edges on the empty rear cap | [24 matched pairs](review.html#V35/leaf35-empty/photo) · [First still](frames/V35/leaf35-empty.webp) | [File and checks](log/V35.json) |
 | [V34](log/V34.md) | Wear on the folds, lining and sheet edges | [20 matched pairs](review.html#V34/close33-empty/photo) · [First still](frames/V34/close33-empty.webp) | [File and checks](log/V34.json) |
 | [V33](log/V33.md) | Stepped sheet edges around the rear opening | [24 matched pairs](review.html#V33/wide33-empty/photo) · [First still](frames/V33/wide33-empty.webp) | [File and checks](log/V33.json) |
 | [V32](log/V32.md) | Recesses and seams along the lower rear fuselage | [36 matched pairs](review.html#V32/local27-pair/photo) · [First still](frames/V32/local27-pair.webp) | [File and checks](log/V32.json) |

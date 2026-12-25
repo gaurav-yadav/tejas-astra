@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V35 · Open cap.** V35 forms bordered openings and folded, worn green faces on the open parachute housing option. The save still opens with the grey cap closed. [Review](evidence/mk1-exterior/review.html#V35/leaf35-empty/photo) · [Checks and limits](evidence/mk1-exterior/log/V35.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V34 · Metal finish.** V34 adds worn sheet edges, warm bands, grouped dots and a faint inner ring to the rear metal without changing the silhouette. [Review](evidence/mk1-exterior/review.html#V34/close33-empty/photo) · [Checks and limits](evidence/mk1-exterior/log/V34.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V33 · Rear metal.** V33 reshapes the rear metal into broad sheets with stepped recesses, narrower seams and folded inner strips. The static opening remains broader than in the roll. [Review](evidence/mk1-exterior/review.html#V33/wide33-empty/photo) · [Checks and limits](evidence/mk1-exterior/log/V33.md) · [Build history](evidence/mk1-exterior/README.md).

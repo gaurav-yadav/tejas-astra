@@ -555,6 +555,36 @@ def check_images(name,original,parent,b,rec):
                 assert set(delta(parent['material_digests'],b['material_digests']))=={
                     *inside,outer,'M_TJ_EndShadow'}
                 assert set(parent['material_digests'])==set(b['material_digests'])
+        if 'TJ • V35 • Primer' in b['packed']:
+            labels=[f'SM_TJ_V1_ChuteOpen_{s}' for s in 'LR']
+            colour='M_TJ_V35_V1_ChuteLiner'
+            links('V35 • Primer',[colour])
+            assert b['images']['TJ • V35 • Primer']==[
+                'FILE','//Textures/Exterior/V35-primer.png','Non-Color','STRAIGHT',1]
+            for ob in labels:
+                assert b['materials'][ob][6]==['DATA',colour]
+                assert [r[0]for r in b['uv'][ob]['layers']]==['UV_Base','UV_V11End','UV_V35']
+            if 'cup_leaves' in rec['modules']:
+                assert rec['modules']==['cup_leaves']
+                assert set(b['packed'])-set(parent['packed'])=={'TJ • V35 • Primer'}
+                assert not delta(parent['material_digests'],b['material_digests'])
+                assert b['materials'][labels[0]]==b['materials'][labels[1]]
+                assert set(b['material_digests'])-set(parent['material_digests'])=={
+                    k for _,k in b['materials'][labels[0]][6:]}
+                for k in ('geometry','topology','materials','face_slots','uv'):
+                    assert delta(parent[k],b[k])==labels,k
+                for k in ('objects','actions','transforms','visibility'):
+                    assert b[k]==parent[k],k
+                result=read(W/f'tests/{name}-cup.json')
+                assert result['source']==b['source']
+                assert result['script']==sha(Path(__file__).with_name('cup_check.py'))
+                for leaf in labels:
+                    topo=b['topology'][leaf]
+                    face=result['leaves'][leaf[-1]]
+                    assert not topo['nonmanifold_edges'] and topo['signed_volume']>0
+                    assert topo['islands']==face['islands'] and face['seat']>0
+                    assert not face['self_hits'] and not face['loose']
+                    assert face['window']==9 and face['above']==0
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
