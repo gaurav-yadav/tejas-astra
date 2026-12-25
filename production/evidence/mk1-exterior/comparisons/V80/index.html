@@ -49,6 +49,23 @@ footer{border-top:1px solid var(--edge);padding-top:1rem;line-height:1.65;max-wi
 select{flex:1;width:0}button,select{font-size:.8rem;padding:.46rem .53rem}.page{width:100%}
 figcaption span{font-size:.73rem}.mode{gap:4px}header{gap:6px;padding:.75rem 0}
 .bar{gap:6px}nav{padding:.58rem 0}.links a{font-size:.78rem}}
+[hidden]{display:none!important}
+.point{position:absolute;width:7px;height:7px;border:1px solid #111;border-radius:50%;background:#ffe094;box-shadow:0 0 0 1px #ffedb9;transform:translate(-50%,-50%);pointer-events:none;z-index:2}
+.point:after{content:"";position:absolute;top:6px;left:2px;width:1px;height:13px;background:#ffde95;box-shadow:1px 0 #142329}
+.point b{position:absolute;top:18px;left:-7px;width:19px;height:19px;text-align:center;border:1px solid #ffd577;background:#101a22;color:#ffe5ae;font:700 12px/17px system-ui;border-radius:5px}
+.point.up:after{top:auto;bottom:6px}.point.up b{top:auto;bottom:18px}
+#keynote{font-size:.87rem;line-height:1.55;color:#ffe1a7;white-space:pre-wrap;max-width:100ch;margin:0 0 1rem}
+#marks{font-size:.8rem;color:#ffe1a7;border-color:#837348;padding:.33rem .62rem}
+#marks[aria-pressed=true]{background:#ffe1a7;color:#142026}
+.crop,.art{container-type:inline-size}
+@container (max-width:450px){
+ .point b{top:12px;width:17px;height:17px;left:-6px;font-size:11px;line-height:15px}
+ .point:after{height:7px}.point.up b{bottom:12px}
+}
+@container (max-width:335px){
+ .point b{top:9px;width:15px;height:15px;left:-5px;font-size:10px;line-height:13px}
+ .point:after{height:4px}.point.up b{bottom:9px}
+}
 </style>
 <header><div><h1>Tejas Mk1 · Exterior comparison</h1><p>LA-5097 &nbsp; / &nbsp; V1c → V80</p></div>
 <div class="links"><a href="../../walkaround/V78/index.html" target="_blank" rel="noopener">V78 walkaround ↗</a><a href="../../review.html#V80/bank37/photo" target="_blank" rel="noopener">V80 cover detail ↗</a><a href="views.json" target="_blank" rel="noopener">Capture record ↗</a></div></header>
@@ -60,10 +77,11 @@ figcaption span{font-size:.73rem}.mode{gap:4px}header{gap:6px;padding:.75rem 0}
 <button data-mode="current">V80</button><button data-mode="before">V1c</button><button data-mode="wipe">Wipe</button><button data-mode="pair">Both</button><button data-mode="photo">Photo + V80</button><button data-mode="three">All three</button></div></nav>
 <div id="stage"></div>
 <div class="bar"><h2 id="title" aria-live="polite"></h2><div class="links">
+<button id="marks" aria-pressed="false" hidden>Landmarks</button>
 <a id="old" target="_blank" rel="noopener">V1c full size ↗</a>
 <a id="new" target="_blank" rel="noopener">V80 full size ↗</a>
 <a id="source" target="_blank" rel="noopener noreferrer">Source ↗</a></div></div>
-<p id="note"></p><div id="rail" aria-label="All views"></div></main>
+<p id="note"></p><p id="keynote" hidden></p><div id="rail" aria-label="All views"></div></main>
 <footer>Use ← and → to change views. Keys 1–6 select the display modes from left to right. Drag the vertical guide to compare the two renders. Open either still to inspect it at full resolution. The camera, lighting and frame match between Blender versions. Reference cameras are approximate. The local photo library supplies the original crops where available. The photos show different aircraft, loads and light. DCS appearance is untested.</footer>
 <script>
 const views=[
@@ -98,7 +116,7 @@ const views=[
  {
   "id": "leaf36-pair",
   "label": "36 · Nose doors",
-  "note": "Compare the two door sections. The long panel reaches the right place at the nose. Its centre seam looks more continuous, and the small square and dark strip appear farther aft than in the footage.",
+  "note": "Compare the two door sections. The long panel reaches a similar forward position in this local fit. Its centre seam looks more continuous, and the small square and dark strip appear farther aft than in the footage.",
   "frame": 337,
   "pair": true,
   "size": [
@@ -319,11 +337,58 @@ function size(box,w,h){
  box.style.setProperty('--small',String((mode==='three'?31:49)*w/h)+'svh')
  box.style.setProperty('--ratio',w+'/'+h)
 }
+// Coordinates are visual picks in local crop space, not dimensions of a Tejas.
+const landmarks={
+ 'fortyEight-pair':{
+  wh:[700,282],
+  photo:[[279,98,1],[299,159],[379,132,1],[488,139]],
+  before:[null,[313,140],[382,139,1],null],
+  after:[[257,96,1],[310,159],[380,132,1],[491,143]],
+  text:'1 · Rise behind the dark lip    2 · Side opening    3 · Metal surround    4 · Shallow crease. V1c lacks a clear match for 1 and 4. The wing masks more of the lower body on the model.'
+ },
+ 'rear54-pair':{
+  wh:[700,292],
+  photo:[[240,204,1],[240,224],[487,206,1],[487,227]],
+  before:[[241,189,1],[241,216],[513,203,1],[513,222]],
+  after:[[247,188,1],[247,218],[500,201,1],[500,226]],
+  text:'1–2 and 3–4 · Wing underside to visible tank shoulder on each side. The left gap still looks taller in V80. Foreshortening and shadow hide parts of the join. Additional fittings in the photo are outside this comparison.'
+ },
+ 'row15-pair':{
+  wh:[670,459],
+  photo:[[387,232],[476,169],[410,132,1],[531,138,1]],
+  before:[[426,232],[511,176],[362,132,1],[509,131,1]],
+  after:[[386,232],[511,176],[418,138,1],[536,139,1]],
+  text:'1 · Last slot    2 · Step in the centre panel    3–4 · Visible ends of the longer raised strip. The slot lines up in V80. The step is farther right. Glare obscures the exact ends.'
+ },
+ 'leaf36-pair':{
+  wh:[766,327],
+  photo:[[630,202],[382,196],[293,194],[156,159]],
+  before:[[626,220],[327,214],[218,194],[96,191]],
+  after:[[627,205],[326,199],[218,194],[97,165]],
+  text:'1 · Forward corner    2 · Rear of the long plate    3 · Rear of the marked pair    4 · Narrow panel. The front corner lines up more closely than the joins behind it. This camera is locally aligned.'
+ }
+}
+function placeMarks(a,v,version){
+ const ref=landmarks[v.id]
+ if(!ref||!marked)return
+ const [w,h]=ref.wh
+ ref[version].forEach((point,i)=>{
+  if(!point)return
+  const [x,y,up]=point
+  const dot=el('span','','point'+(up?' up':''))
+  dot.style.left=(100*x/w)+'%';dot.style.top=(100*y/h)+'%'
+  dot.setAttribute('aria-hidden','true')
+  dot.append(el('b',String(i+1)))
+  a.append(dot)
+ })
+}
+let marked=false
+by('marks').onclick=()=>go(idx,mode,!marked)
 function still(v,version){
  const before=version==='before',caption=before?'V1c · Before':'V80 · Revised'
  const p=tile(version,caption,'F'+v.frame+' · '+(v.pair?'Tanks fitted':'Clean'))
  const a=link(v[version],'art'),im=el('img')
- size(a,...v.size);im.alt=caption+' · '+v.label;im.src=v[version];a.append(im);p.append(a)
+ size(a,...v.size);im.alt=caption+' · '+v.label;im.src=v[version];a.append(im);placeMarks(a,v,version);p.append(a)
 }
 function reference(v){
  const r=v.ref,[x,y,w,h]=r.crop,[W,H]=r.full
@@ -335,7 +400,7 @@ function reference(v){
   const l=link(r.url);l.textContent='View the source at '+r.label+' ↗';l.rel='noopener noreferrer'
   box.append(l);p.replaceChildren(box)
  }
- p.append(a);a.append(im);im.src=r.path
+ p.append(a);a.append(im);placeMarks(a,v,'photo');im.src=r.path
 }
 function wipe(v){
  const p=tile('compare','V1c  /  V80','Drag across the image')
@@ -348,9 +413,15 @@ function wipe(v){
  range.oninput();art.append(a,b,range);p.append(art)
 }
 function show(){
- const [key,selected]=location.hash.slice(1).split('/')
+ const [key,selected,overlay]=location.hash.slice(1).split('/')
  idx=Math.max(0,views.findIndex(v=>v.id===key));mode=modes.includes(selected)?selected:'photo'
  const v=views[idx]
+ const info=landmarks[v.id],showMarks=!!info&&mode!=='wipe'
+ marked=showMarks&&overlay==='marks'
+ by('marks').hidden=!showMarks
+ by('marks').setAttribute('aria-pressed',String(marked))
+ by('keynote').hidden=!marked
+ by('keynote').textContent=marked?info.text+' Approximate image positions only.':''
  by('jump').value=idx
  by('num').textContent=String(idx+1).padStart(2,'0')+' / '+views.length
  by('stage').replaceChildren()
@@ -362,9 +433,12 @@ function show(){
  by('title').textContent=v.label;by('note').textContent=v.note
  by('old').href=v.before;by('new').href=v.after;by('source').href=v.ref.url
  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)))
- cards.forEach((a,i)=>{a.href='#'+views[i].id+'/'+mode;a.setAttribute('aria-current',String(i===idx))})
+ cards.forEach((a,i)=>{a.href='#'+views[i].id+'/'+mode+(marked&&landmarks[views[i].id]?'/marks':'');a.setAttribute('aria-current',String(i===idx))})
 }
-function go(n,m=mode){location.hash=views[(n+views.length)%views.length].id+'/'+m}
+function go(n,m=mode,showGuides=marked){
+ const k=views[(n+views.length)%views.length].id
+ location.hash=k+'/'+m+(showGuides&&landmarks[k]&&m!=='wipe'?'/marks':'')
+}
 by('jump').onchange=e=>go(Number(e.target.value))
 by('prev').onclick=()=>go(idx-1);by('next').onclick=()=>go(idx+1)
 buttons.forEach(b=>b.onclick=()=>go(idx,b.dataset.mode))

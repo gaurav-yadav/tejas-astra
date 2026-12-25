@@ -4,6 +4,17 @@
 
 These are fresh 1,800-pixel renders of the [V80 saved aircraft](https://github.com/gaurav-yadav/tejas-astra/commit/d2e1b0122f4303f43ea0b933fa4a9fc377697616). Compare them with [V1c](https://github.com/gaurav-yadav/tejas-astra/commit/24dc24aaeca729922eccb7c67348fcf2b84ce00f), the model used for the original critique. The viewer shares eight V1c images with the [15-view V78 study](../V78/README.md). Keep both folders together. **Wipe** compares the same camera and pose. **All three** adds the local source crop. Use the arrow keys to switch views and 1–6 to select modes.
 
+## Checking the four original angles
+
+Choose **Landmarks** below the pictures, or open the marked views below. Each dot is a separate visual pick in that picture. Use the same number to follow a feature across the three columns. The overlay is optional and leaves the images unchanged. It stays on while stepping through these four views with the arrow keys. Wipe uses unmarked renders.
+
+* [15 · Main doors](index.html#row15-pair/three/marks) — The rightmost slot lands near x 387 in the photograph and 386 in V80 on a 670-pixel-wide crop. The step at the upper edge of the centre panel is near 476 versus 511. The long raised strip above it runs approximately 410–531 versus 418–536. That strip can look too full in shadow even with similar projected endpoints. Check the step against a second angle before shortening the strip again.
+* [36 · Nose doors](index.html#leaf36-pair/photo/marks) — On the 766-pixel-wide comparison the forward corner is near x 630 in the photograph and 627 in V80. The next two breaks are near 382 and 293 in the photograph versus 326 and 218 in V80. The [V54 local fit](../../log/V54.md) favours the front corner. The difference farther back calls for a separate fit to the whole nose before moving the opening.
+* [48 · Upper surface](index.html#fortyEight-pair/three/marks) — Compare the small dark side opening with the rise, metal insert and crease above it. Two absent matches in V1c are intentionally left blank.
+* [54 · Rear crop](index.html#rear54-pair/three/marks) — Follow the bottom of the wing down to the visible tank shoulder. The gap on the left of the picture still appears taller in V80. Shadows and overlap change which edge is visible.
+
+The pixel readings are approximate in each local comparison. They do not establish physical dimensions, common camera calibration or identical aircraft.
+
 ## What to check
 
 | View | Look here | Still uncertain |
