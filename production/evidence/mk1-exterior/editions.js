@@ -1,5 +1,642 @@
 const BOOK=[
  {
+  "id": "V44",
+  "from": "V43",
+  "title": "Broken rows and wear on the wing roots",
+  "short": "Root paint",
+  "sha": "ecdf463f65d8266d837cbe98d06c9395b88fda4211205ed8cb53b211be213284",
+  "shots": [
+   {
+    "id": "near44-pair",
+    "title": "12:51.85 · Outboard of the strip",
+    "note": "Check the patch of broken bright rows between the long dark strip and the red boundary. The upper line catches more light in the roll.",
+    "limit": "The local fit uses the oval, circle and ends of the strip. Bank angle, shadow and the heights of the wing root differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18506.jpg",
+     "crop": [
+      1130,
+      882,
+      925,
+      640
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.85",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V43/near44-pair.webp",
+    "now": "frames/V44/near44-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1110,
+     768
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "patch44-pair",
+    "title": "Left · Panel group",
+    "note": "Look for the narrow outer rows, short divisions and uneven points within the faded outline.",
+    "limit": "The rectangular field is clear. Individual placements and the material in the centres are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18506.jpg",
+     "crop": [
+      1292,
+      1014,
+      596,
+      366
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.85",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V43/patch44-pair.webp",
+    "now": "frames/V44/patch44-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1110,
+     682
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "hits44-pair",
+    "title": "Left · Bright points",
+    "note": "Look for the existing seam crossing the pale field and the uneven small glints and gaps on each side of the seam.",
+    "limit": "Enlarging these small reflections does not establish a physical fastener count.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18506.jpg",
+     "crop": [
+      1362,
+      1109,
+      454,
+      286
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.85",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V43/hits44-pair.webp",
+    "now": "frames/V44/hits44-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1110,
+     699
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "root44R",
+    "title": "V08 · Right side",
+    "note": "Look immediately below the strip and above the red line. The light-catching field is faint at this shallow angle.",
+    "limit": "The right and left photos support different patterns. The exact number and grouping on the right are uncertain.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      823,
+      849,
+      1060,
+      351
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V43/root44R.webp",
+    "now": "frames/V44/root44R.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     368
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "point44R",
+    "title": "V08 · Local wear",
+    "note": "Check how the scattered points fall between the dark region and the red line.",
+    "limit": "The frame resolves a few bright groups but sunlight limits the panel trace.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      1066,
+      798,
+      688,
+      335
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V43/point44R.webp",
+    "now": "frames/V44/point44R.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     540
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fleck44R",
+    "title": "V08 · Rear transition",
+    "note": "The pale hook behind the dark tip is shorter and the top rolls into the cheek.",
+    "limit": "The small yellowish flecks in the reference remain unresolved.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      994,
+      818,
+      373,
+      234
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V43/fleck44R.webp",
+    "now": "frames/V44/fleck44R.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     696
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge44-pair",
+    "title": "12:51 · Earlier in the bank",
+    "note": "Compare the same field beneath the strip in the preceding roll frame.",
+    "limit": "The two frames are from one sequence. The lighter circle to the rear remains separate work.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      1772,
+      1173,
+      615,
+      343
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V43/edge44-pair.webp",
+    "now": "frames/V44/edge44-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1110,
+     619
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "beam44-pair",
+    "title": "Left · Compressed highlights",
+    "note": "Check the relative width of the faint panel and the footprint of the dark wall.",
+    "limit": "Local fit from V43. Small scale and motion merge neighbouring points.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      1919,
+      1264,
+      345,
+      234
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V43/beam44-pair.webp",
+    "now": "frames/V44/beam44-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1110,
+     753
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wide44-pair",
+    "title": "12:51 · Wider bank",
+    "note": "Check how the small marks sit inside the boundary from a whole-aircraft camera.",
+    "limit": "The earlier wide fit carries more drift over the fuselage.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      1500,
+      1040,
+      1126,
+      733
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V43/wide44-pair.webp",
+    "now": "frames/V44/wide44-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1110,
+     723
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wing44-pair",
+    "title": "12:51.85 · Wider context",
+    "note": "Compare the scale of the new field to the entire shoulder.",
+    "limit": "The camera fits the immediate shoulder. Positions of the more distant markings differ noticeably.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18506.jpg",
+     "crop": [
+      831,
+      635,
+      1800,
+      1052
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.85",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V43/wing44-pair.webp",
+    "now": "frames/V44/wing44-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1110,
+     649
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "root44L",
+    "title": "01:48 · Low shoulder",
+    "note": "The field reads very faintly at a low angle. Check the dark tip and pale edge at the same time.",
+    "limit": "Glare in the footage masks some of the skin texture.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0108.jpg",
+     "crop": [
+      131,
+      280,
+      1143,
+      541
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:47.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=107s"
+    },
+    "old": "frames/V43/root44L.webp",
+    "now": "frames/V44/root44L.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     525
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "flare44L",
+    "title": "01:48 · Aft corner",
+    "note": "Inspect the pale return behind the taper. The small panel extends out to the red boundary.",
+    "limit": "The reflective points on the strip are less clear here. The shape of the metal under the shoulder is uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0108.jpg",
+     "crop": [
+      737,
+      246,
+      566,
+      462
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:47.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=107s"
+    },
+    "old": "frames/V43/flare44L.webp",
+    "now": "frames/V44/flare44L.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     906
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "open44L",
+    "title": "04:50 · Reflected light",
+    "note": "Follow the lower shoulder from the soft dark tip toward the field of pale marks.",
+    "limit": "Direct sunlight and the different wing reflection limit the comparison.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0290.jpg",
+     "crop": [
+      2105,
+      599,
+      1016,
+      440
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:50.00",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=290s"
+    },
+    "old": "frames/V43/open44L.webp",
+    "now": "frames/V44/open44L.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     481
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip43R",
+    "title": "V08 · Front tip",
+    "note": "Look for the triangular corner and softer change of shade at its base.",
+    "limit": "The photograph supports a local shadow. Its exact shape is uncertain.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      1531,
+      770,
+      459,
+      281
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V44/before-tip43R.webp",
+    "now": "frames/V44/tip43R.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     680
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "toe43L",
+    "title": "Left · Tip close-up",
+    "note": "Check the small change in shade across the dark tip.",
+    "limit": "Inspection camera with soft light.",
+    "ref": null,
+    "old": "frames/V44/before-toe43L.webp",
+    "now": "frames/V44/toe43L.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     735
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft43R",
+    "title": "Right · Taper close-up",
+    "note": "The last few rows of the mesh sit closer to the existing cheek.",
+    "limit": "The underlying surfaces meet at slightly different angles.",
+    "ref": null,
+    "old": "frames/V44/before-aft43R.webp",
+    "now": "frames/V44/aft43R.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     704
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tail44L",
+    "title": "Left · Light edge",
+    "note": "Look for any shadow extending past the tapered end.",
+    "limit": "Some pale return remains.",
+    "ref": null,
+    "old": "frames/V43/tail44L.webp",
+    "now": "frames/V44/tail44L.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     668
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "high43R",
+    "title": "Right · From above",
+    "note": "View the transition under the new impressions.",
+    "limit": "The shape still depends on the photographed wing slope.",
+    "ref": null,
+    "old": "frames/V44/before-high43R.webp",
+    "now": "frames/V44/high43R.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     442
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low43L",
+    "title": "Left · From below",
+    "note": "Check whether the pale edge catches the light at a very shallow angle.",
+    "limit": "Some of the detail is hidden by the wing.",
+    "ref": null,
+    "old": "frames/V44/before-low43L.webp",
+    "now": "frames/V44/low43L.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     434
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plan44L",
+    "title": "Left · High view",
+    "note": "Inspect the unequal spacing on the broken rows.",
+    "limit": "Inspection light. Small marks, corner shape and finish remain visual estimates.",
+    "ref": null,
+    "old": "frames/V43/plan44L.webp",
+    "now": "frames/V44/plan44L.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     559
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plan44R",
+    "title": "Right · High view",
+    "note": "Inspect the unequal spacing on the broken rows.",
+    "limit": "Inspection light. Small marks, corner shape and finish remain visual estimates.",
+    "ref": null,
+    "old": "frames/V43/plan44R.webp",
+    "now": "frames/V44/plan44R.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     559
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "close44L",
+    "title": "Left · Close",
+    "note": "Follow the stepped marks across the wing and the small return.",
+    "limit": "Inspection light. Small marks, corner shape and finish remain visual estimates.",
+    "ref": null,
+    "old": "frames/V43/close44L.webp",
+    "now": "frames/V44/close44L.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     613
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "close44R",
+    "title": "Right · Close",
+    "note": "Follow the stepped marks across the wing and the small return.",
+    "limit": "Inspection light. Small marks, corner shape and finish remain visual estimates.",
+    "ref": null,
+    "old": "frames/V43/close44R.webp",
+    "now": "frames/V44/close44R.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     613
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rake44L-rake",
+    "title": "Left · Across the paint",
+    "note": "Watch the pinpoints change from pale to dark against the surrounding paint.",
+    "limit": "Inspection light. Small marks, corner shape and finish remain visual estimates.",
+    "ref": null,
+    "old": "frames/V43/rake44L-rake.webp",
+    "now": "frames/V44/rake44L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     548
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rake44R-rake",
+    "title": "Right · Across the paint",
+    "note": "Watch the pinpoints change from pale to dark against the surrounding paint.",
+    "limit": "Inspection light. Small marks, corner shape and finish remain visual estimates.",
+    "ref": null,
+    "old": "frames/V43/rake44R-rake.webp",
+    "now": "frames/V44/rake44R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     548
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "shade43L-rake",
+    "title": "Left · Across the shoulder",
+    "note": "Check the front tip, the very end of the pale edge and the area just behind it.",
+    "limit": "Inspection light. Small marks, corner shape and finish remain visual estimates.",
+    "ref": null,
+    "old": "frames/V44/before-shade43L-rake.webp",
+    "now": "frames/V44/shade43L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     487
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "shade43R-rake",
+    "title": "Right · Across the shoulder",
+    "note": "Check the front tip, the very end of the pale edge and the area just behind it.",
+    "limit": "Inspection light. Small marks, corner shape and finish remain visual estimates.",
+    "ref": null,
+    "old": "frames/V44/before-shade43R-rake.webp",
+    "now": "frames/V44/shade43R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1110,
+     487
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   }
+  ]
+ },
+ {
   "id": "V43",
   "from": "V42",
   "title": "Tapered shoulders above both wing roots",

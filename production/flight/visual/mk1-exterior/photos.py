@@ -23,6 +23,27 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'near44': ((0.99058, 0.99721, 2.19055), (0.28304, 0.61831, 0.7332), 2.1075, 4090, 1.44531, 337, 6.7519),
+ 'patch44': ((0.99369, 0.9872, 2.19779), (0.28304, 0.61831, 0.7332), 1.357914, 6347.735, 1.628415, 337, 6.7519),
+ 'hits44': ((1.02041, 1.07553, 2.11298), (0.28304, 0.61831, 0.7332), 1.034384, 8333.150, 1.587413, 337, 6.7519),
+ 'wing44': ((0.676, 1.03649, 2.27886), (0.28304, 0.61831, 0.7332), 4.101081, 2101.806, 1.711027, 337, 6.7519),
+ 'edge44': ((1.0724, 0.87813, 2.27761), (0.27643, 0.62437, 0.73059), 2.282478, 4558.049, 1.793003, 337, 14.5769),
+ 'beam44': ((1.03728, 0.98948, 2.19574), (0.27643, 0.62437, 0.73059), 1.280415, 8125.217, 1.474359, 337, 14.5769),
+ 'root44R': ((0.99064, -0.64884, 2.13241), (-0.09527, -0.99466, 0.03963), 1.375996, 1976.604, 3.019943, 1, 1.4561),
+ 'point44R': ((1.06263, -0.65262, 2.21079), (-0.09527, -0.99466, 0.03963), 0.893100, 3045.349, 2.053731, 1, 1.4561),
+ 'fleck44R': ((0.76529, -0.62286, 2.24278), (-0.09527, -0.99466, 0.03963), 0.484195, 5617.159, 1.594017, 1, 1.4561),
+ 'root44L': ((0.95201, 0.72466, 2.25339), (-0.19983, 0.97484, 0.09877), 1.141049, 2165.355, 2.112754, 1, -0.6836),
+ 'flare44L': ((0.64205, 0.6541, 2.32264), (-0.19983, 0.97484, 0.09877), 0.565034, 4372.792, 1.225108, 1, -0.6836),
+ 'open44L': ((1.37455, 0.66378, 2.21798), (-0.55927, 0.82898, 0.00194), 1.583745, 2489.075, 2.309091, 1, -3.722),
+ 'wide44': ((0.41864, 0.01332, 1.33008), (0.26991, 0.62864, 0.72936), 4.200003, 2489.520, 1.536153, 337, 17.6449),
+ 'plan44L': ((1.067,1.057,2.2),(.071,.271,.957),1.067,222.,1.986,1,-3.),
+ 'plan44R': ((1.067,-1.057,2.2),(.071,-.271,.957),1.067,222.,1.986,1,3.),
+ 'close44L': ((1.023,1.106,2.204),(.317,.432,.842),.769,192.,1.811,1,11.),
+ 'close44R': ((1.023,-1.106,2.204),(.317,-.432,.842),.769,192.,1.811,1,-11.),
+ 'tail44L': ((.684,.968,2.237),(-.297,.847,.473),.654,216.,1.661,1,0.),
+ 'tail44R': ((.684,-.968,2.237),(-.297,-.847,.473),.654,216.,1.661,1,0.),
+ 'rake44L': ((1.026,1.034,2.211),(-.411,.715,.502),1.292,166.,2.027,1,0.),
+ 'rake44R': ((1.026,-1.034,2.211),(-.411,-.715,.502),1.292,166.,2.027,1,0.),
  'bank43L': ((1.29863, 0.77876, 2.27694), (0.27643, 0.62437, 0.73059), 2.78351, 3737.6, 2.18023, 337, 14.5769),
  'bar43R': ((1.0801, -0.65073, 2.30011), (-0.09527, -0.99466, 0.03963), 1.181280, 2302.418, 3.033333, 1, 1.4561),
  'end43R': ((0.74966, -0.62115, 2.24822), (-0.09527, -0.99466, 0.03963), 0.502369, 5413.953, 1.605809, 1, 1.4561),
@@ -1226,6 +1247,7 @@ def light(eye,shade,grazing,bottom):
     # One lighting estimate for both sides of the LA-5021 roll. Repeat
     # the camera in different light to separate a reflection from pigment.
     if k in ('right39','left39','close39','split39','pair39','dot39','print39',
+             'edge44','beam44','wide44','near44','patch44','hits44','wing44',
              'bank43L','flat43L','top43L','rim39','root39','sun39','aft39','both39','early39','none39','dim39',
              'blue39','avert39','not39'):
         key=(.056,-.817,1.)
@@ -1234,20 +1256,20 @@ def light(eye,shade,grazing,bottom):
         sun.data.angle=math.radians(2.6 if not shade else 44.)
         sun.data.energy=.52 if shade else 4.44
         w['Background'].inputs[1].default_value=.807
-    if k in ('flight43R','full43L','bend43L','box43L','sun40','hot40','port40','oval40','flight40','angle40','over40','whole40','tilt41R','fan41R','red41L','nose41R','nose41C'):
+    if k in ('flight43R','root44L','flare44L','full43L','bend43L','box43L','sun40','hot40','port40','oval40','flight40','angle40','over40','whole40','tilt41R','fan41R','red41L','nose41R','nose41C'):
         key=(-.27,-.837,.481)
-        if k in ('full43L','bend43L','box43L','port40','oval40','red41L'):key=(.394,.211,.936)
+        if k in ('root44L','flare44L','full43L','bend43L','box43L','port40','oval40','red41L'):key=(.394,.211,.936)
         if k in ('sun40','hot40','tilt41R','nose41R','nose41C'):key=(.447,.092,.719)
         sun.matrix_basis=pose((0,0,0),key,9)
         sun.data.angle=math.radians(4.1)
         sun.data.energy=4.07
         w['Background'].inputs[1].default_value=.901
-    if k in ('bar43R','end43R','tip43R','red41R','mark41R','bar41R','body41R','spark41R','root41R'):
+    if k in ('root44R','point44R','fleck44R','bar43R','end43R','tip43R','red41R','mark41R','bar41R','body41R','spark41R','root41R'):
         sun.matrix_basis=pose((0,0,0),(.229,-.889,1.),9)
         sun.data.angle=math.radians(27.)
         sun.data.energy=2.94
         w['Background'].inputs[1].default_value=1.71
-    if k in ('lace43L','tap43L','profile42L','red42L','oval42L','cap42L','tip42L','ramp42L'):
+    if k in ('open44L','lace43L','tap43L','profile42L','red42L','oval42L','cap42L','tip42L','ramp42L'):
         sun.matrix_basis=pose((0,0,0),(.557,.031,.87),9)
         sun.data.angle=math.radians(10.)
         sun.data.energy=4.62

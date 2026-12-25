@@ -253,3 +253,7 @@ Generate `port_stamp_art.py` with project Python. Apply `port_circle port_stamp`
 ## V43 · Wing-root strips
 
 Apply `shoulder_ledge` to the V42 save. Reopen with `ledge_check.py` as well as the standard checks. The editable surfaces retain their thin return modifiers. Check `bar43R`, `full43L`, `ramp42L`, `bank43L+` and `flight43R+`, then inspect the ends with `high43L`, `high43R`, `shade43L^` and `shade43R^`. See [the comparison notes](../../../evidence/mk1-exterior/log/V43.md) for the residual pale return and the corner contrast.
+
+## V44 · Wing-root impressions
+
+Run `root_patch_art.py` with project Python. Apply `root_shade root_patch` in that order on V43. Reopen the save for `ledge_check.py`, `root_check.py` and the standard checks. Compare `near44+`, `edge44+`, `root44R`, `plan44L`, `close44R`, `aft43R`, `tip43R` and `shade43L^`. The earlier wing row stays continuous through the field. [V44 notes](../../../evidence/mk1-exterior/log/V44.md) cover the photographic limits and the revision after review.

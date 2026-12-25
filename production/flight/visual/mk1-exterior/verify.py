@@ -662,6 +662,33 @@ def check_images(name,original,parent,b,rec):
                 mark=log['marks'][part]
                 assert mark['face'][0]>.00007 and mark['hidden'][1]<-.00007
                 assert not mark['hits'] and not mark['crossings']
+    if 'TJ • V44 • Root marks' in b['packed']:
+        key='TJ • V44 • Root marks'
+        names=[slot(n+'_L')for n in ('Wing','Cheek','ShoulderRamp')]
+        links('V44 • Root marks',names)
+        if 'root_patch' in rec['modules']:
+            assert rec['modules']==['root_shade','root_patch'] and not rec['added']
+            paint=rec['changes']['root_patch']
+            assert names==paint['materials'] and paint['map']==key
+            assert set(b['packed'])-set(parent['packed'])=={key}
+            assert b['packed'][key]==sha(W/'art/V44-root.png')
+            assert b['images'][key][2:]==['Non-Color','STRAIGHT',3]
+            assert set(b['material_digests'])-set(parent['material_digests'])=={names[-1]}
+            assert delta(parent['material_digests'],b['material_digests'])==sorted(
+                names[:2]+['M_TJ_V43_ShoulderTip'])
+            bands=['SM_TJ_ShoulderRamp_'+s for s in 'LR']
+            sheets=['SM_TJ_Cheek_'+s for s in 'LR']+bands
+            for k in ('geometry','materials','face_slots'):
+                assert delta(parent[k],b[k])==bands
+            for k in ('topology','objects','transforms','visibility','actions','owners'):
+                assert parent[k]==b[k],k
+            assert not delta(parent['emission'],b['emission'])
+            assert delta(parent['uv'],b['uv'])==sheets==sorted(paint['layers'])
+            for n in sheets:
+                a,z=parent['uv'][n],b['uv'][n]
+                assert a['active']==z['active'] and a['layers']==z['layers'][:-1]
+                assert z['layers'][-1][0]=='UV_V44_Root'
+                assert paint['layers'][n]>0
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
@@ -774,6 +801,21 @@ def review(name,parent):
             assert min(q['crown'])>.0001 and min(q['uv'])>0
             assert len(q['edge'])==4 and all(v['heights'][1]<-.00001 for v in q['edge'].values())
             assert sum(v['samples'] for v in q['edge'].values())==20*(rows+cols-2)
+    reg=None
+    if 'root_patch' in rec['modules']:
+        reg=read(W/f'tests/{name}-root.json')
+        assert reg['source']==b['source'] and reg['check']==sha(Path(__file__).with_name('root_check.py'))
+        ledge=read(W/f'tests/{name}-ledge.json')
+        assert ledge['source']==b['source'] and ledge['check']==sha(Path(__file__).with_name('ledge_check.py'))
+        for side in 'LR':
+            assert rec['changes']['root_shade'][side]['vertices']==84
+            field=reg['sides'][side]
+            assert field['worst']<.0001 and not field['missing']
+            assert field['counts']=={'Wing':259,'ShoulderRamp':16}
+            q=ledge['sides'][side]
+            assert all(q['overlaps'].values()) and not q['other'] and not q['crossings']
+            assert min(q['crown'])>.0001 and min(q['uv'])>0
+            assert len(q['edge'])==4 and all(v['heights'][1]<-.00001 for v in q['edge'].values())
     grille=None
     if 'shoulder_grille' in rec['modules']:
         assert rec['modules']==['shoulder_grille'] and not added
@@ -1052,7 +1094,7 @@ def review(name,parent):
                 mesh_triangle_delta=count(b)-count(p),changed_existing_materials=delta(p['material_digests'],b['material_digests']),
                 preserved=dict(actions=len(a['actions']),cabin_objects=len(cabin),cabin_materials=len(finishes),
                                original_packed_images=len(a['packed']),camera=b['scene']['camera']),
-                sampled_motion=motions,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,step=step,grille=grille,ledge=ledge,interfaces={key:len(q) for key,q in joints['frames'].items()},
+                sampled_motion=motions,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,step=step,grille=grille,ledge=ledge,registration=reg,interfaces={key:len(q) for key,q in joints['frames'].items()},
                 local_flags=0,open='Image review required. Sampled poses and nominated contacts only. DCS, LOD and export untested.')
 if __name__=='__main__':
     name,parent=sys.argv[1:]

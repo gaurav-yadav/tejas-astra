@@ -59,7 +59,8 @@ w=Path.cwd()/'.research/mk1-exterior'
 assert path.parent==w/'models' and bpy.app.background
 scene=bpy.context.scene
 assert scene.frame_current==1
-log=json.loads(path.with_suffix('.json').read_text())['changes']['shoulder_ledge']
+edits=json.loads(path.with_suffix('.json').read_text())['changes']
+log=edits['shoulder_ledge' if 'shoulder_ledge' in edits else 'root_shade']
 rec=dict(source=sha(path),check=sha(Path(__file__)),sides={})
 for side in 'LR':
     nc,nr=[log[side][k]for k in ('columns','rows')]
