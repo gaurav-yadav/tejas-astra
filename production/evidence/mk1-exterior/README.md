@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V46** · Under the numbered doors
+**Current file · V47** · A pale rim above the taxiway
 
 ```text
-46b25380be67f2b07cdca0e3d7fc251b3370e79f97b1f500cb75fc491ff8da7e
+4fab4443827add10c75e5a28e4b0ec99d7643020997aa3626520666e18267381
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V47](log/V47.md) | A pale rim above the taxiway | [37 matched pairs](review.html#V47/roll47-pair/photo) · [First still](frames/V47/roll47-pair.webp) | [File and checks](log/V47.json) |
 | [V46](log/V46.md) | Under the numbered doors | [41 matched pairs](review.html#V46/gap46A19/photo) · [First still](frames/V46/gap46A19.webp) | [File and checks](log/V46.json) |
 | [V45](log/V45.md) | Two inboard markings and a worn seam | [27 matched pairs](review.html#V45/bank45/photo) · [First still](frames/V45/bank45.webp) | [File and checks](log/V45.json) |
 | [V44](log/V44.md) | Broken rows and wear on the wing roots | [27 matched pairs](review.html#V44/near44-pair/photo) · [First still](frames/V44/near44-pair.webp) | [File and checks](log/V44.json) |

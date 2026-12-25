@@ -265,3 +265,7 @@ Generate the packed sheet with `inboard_art.py`, then apply `inboard` on V44. Ru
 ## V46 · Opening under the main doors
 
 Apply `knee` to V45. Run `stance_check.py` as well as the standard saved-file checks. Inspect `gap46A19`, `gap46A21+` and both `cheek21` views. Check the dark wire in `cable46L` and `cable46R`, then the crosspiece in `fold21R~`, `join46R`, `under46R` and `peg46R` and their left counterparts. The joint looks different end on. Check frame 337 with tanks for closed concealment. Keep the existing V20 stance and V21 cover outline.
+
+## V47 · Nose-wheel faces
+
+Generate `wheel_paint_art.py` with project Python and apply `nose_rim` on V46. Use `photos.py` on the saved result for `hub47L hub47R` and both at each frame from `@597` through `@602`. Run the standard checks plus `nose_turn.py -- <proof series>` on the saved model before verification. Compare `roll47+`, `leg47+`, `sg47+`, `ramp47+`, `afp47` and the two `coin47` close views in both lights. [V47 notes](../../../evidence/mk1-exterior/log/V47.md) explain the reframing and how to distinguish the two tyre dots.

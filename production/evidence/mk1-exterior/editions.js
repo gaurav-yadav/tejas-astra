@@ -1,5 +1,718 @@
 const BOOK=[
  {
+  "id": "V47",
+  "from": "V46",
+  "title": "A pale rim above the taxiway",
+  "short": "Nose wheels · rolled lip and recessed centre",
+  "sha": "4fab4443827add10c75e5a28e4b0ec99d7643020997aa3626520666e18267381",
+  "shots": [
+   {
+    "id": "roll47-pair",
+    "title": "Taxi · Port wheel",
+    "note": "Compare the width of the pale shoulder to the dark centre and the narrow line at the outer lip.",
+    "limit": "The source wheel is turning. The lower edge is cropped in the film. The warm spot is a visual estimate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      900,
+      1610,
+      790,
+      550
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V46/roll47-pair.webp",
+    "now": "frames/V47/roll47-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     780
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sg47-pair",
+    "title": "Parked · Starboard",
+    "note": "The parked jet shows a light band, darker dish and small warm accent. Watch how the hub catches light from one side.",
+    "limit": "This local crop is centred 22 source pixels lower on screen to help compare faces. The tyre silhouette, yaw and exposure still differ.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      2472,
+      2135,
+      246,
+      174
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V46/sg47-pair.webp",
+    "now": "frames/V47/sg47-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     792
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "afp47",
+    "title": "Yelahanka · Port",
+    "note": "Trace the outer ring and compare the value of the centre to the tyre.",
+    "limit": "The rim is small here. The pale patches on the rubber are suggestive but indistinct.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-IAF-Yelahanka-20250213.jpg",
+     "crop": [
+      808,
+      605,
+      246,
+      182
+     ],
+     "full": [
+      1200,
+      799
+     ],
+     "label": "AFP · 13 February 2025",
+     "url": "https://gulfnews.com/world/asia/india/india-signs-7-billion-deal-for-97-domestically-made-fighter-jets-1.500283134"
+    },
+    "old": "frames/V46/afp47.webp",
+    "now": "frames/V47/afp47.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     829
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg47-pair",
+    "title": "From the door down",
+    "note": "Check the apparent size of the rim in relation to the rest of the nose leg.",
+    "limit": "Keeps the existing V14 fit on the leg. The light housing and bottom of the post still differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      792,
+      950,
+      1120,
+      1210
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V46/leg47-pair.webp",
+    "now": "frames/V47/leg47-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1210
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim47-pair",
+    "title": "Detail · Port",
+    "note": "Read the rolled edge and small metallic cap at closer range.",
+    "limit": "Detail only. The crop is shifted 19 source pixels right and half a pixel up from the leg fit. Rotation changes the apparent pattern.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      1010,
+      1720,
+      613,
+      440
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V46/rim47-pair.webp",
+    "now": "frames/V47/rim47-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     804
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ramp47-pair",
+    "title": "Parked · Full leg",
+    "note": "Compare the starboard wheel pair, lamp box and blade above the nearer tyre.",
+    "limit": "Unshifted Singapore crop. The model wheels sit higher. The photo is overexposed in places.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      2316,
+      1815,
+      516,
+      612
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V46/ramp47-pair.webp",
+    "now": "frames/V47/ramp47-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1328
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "afpWheel",
+    "title": "Yelahanka · Post and wheel",
+    "note": "Check the impression of a circular recess below the exposed lower post.",
+    "limit": "The picture caption gives the air show and date. The article headline alone cannot establish the photographed variant.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-IAF-Yelahanka-20250213.jpg",
+     "crop": [
+      792,
+      381,
+      408,
+      418
+     ],
+     "full": [
+      1200,
+      799
+     ],
+     "label": "AFP · 13 February 2025",
+     "url": "https://gulfnews.com/world/asia/india/india-signs-7-billion-deal-for-97-domestically-made-fighter-jets-1.500283134"
+    },
+    "old": "frames/V46/afpWheel.webp",
+    "now": "frames/V47/afpWheel.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1147
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sgpFront-pair",
+    "title": "Singapore · LA-5017",
+    "note": "Use the wider shot to judge the registration before looking at the enlarged wheel.",
+    "limit": "This camera was fit to a parked aircraft in an earlier study. Yaw and load are approximate.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      0,
+      0,
+      4096,
+      2731
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V46/sgpFront-pair.webp",
+    "now": "frames/V47/sgpFront-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     747
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "coin47L",
+    "title": "Port · Face",
+    "note": "A broad paint band drops into the shaded dish. The old graphic behind it should stay hidden.",
+    "limit": "The six small points are a carryover. The exact count and depth are unresolved.",
+    "ref": null,
+    "old": "frames/V46/coin47L.webp",
+    "now": "frames/V47/coin47L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coin47R",
+    "title": "Starboard · Face",
+    "note": "A broad paint band drops into the shaded dish. The old graphic behind it should stay hidden.",
+    "limit": "The six small points are a carryover. The exact count and depth are unresolved.",
+    "ref": null,
+    "old": "frames/V46/coin47R.webp",
+    "now": "frames/V47/coin47R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L",
+    "title": "Port · Near profile",
+    "note": "Check the contrast of the rim against the rubber from normal viewing distance.",
+    "limit": "The tyre geometry and material are unchanged.",
+    "ref": null,
+    "old": "frames/V46/hub47L.webp",
+    "now": "frames/V47/hub47L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R",
+    "title": "Starboard · Near profile",
+    "note": "Check the contrast of the rim against the rubber from normal viewing distance.",
+    "limit": "The tyre geometry and material are unchanged.",
+    "ref": null,
+    "old": "frames/V46/hub47R.webp",
+    "now": "frames/V47/hub47R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cast47L",
+    "title": "Port · Oblique",
+    "note": "Follow the raised metal end at an angle to the paired tyres.",
+    "limit": "The axial profile of the rim is estimated.",
+    "ref": null,
+    "old": "frames/V46/cast47L.webp",
+    "now": "frames/V47/cast47L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     768
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cast47R",
+    "title": "Starboard · Oblique",
+    "note": "Follow the raised metal end at an angle to the paired tyres.",
+    "limit": "The axial profile of the rim is estimated.",
+    "ref": null,
+    "old": "frames/V46/cast47R.webp",
+    "now": "frames/V47/cast47R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     768
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "disc47L",
+    "title": "Port · Rear quarter",
+    "note": "Look for the transition between the metal centre, receding dish and tyre shoulder.",
+    "limit": "Both faces follow one visual design with separate wear.",
+    "ref": null,
+    "old": "frames/V46/disc47L.webp",
+    "now": "frames/V47/disc47L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     769
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "disc47R",
+    "title": "Starboard · Rear quarter",
+    "note": "Look for the transition between the metal centre, receding dish and tyre shoulder.",
+    "limit": "Both faces follow one visual design with separate wear.",
+    "ref": null,
+    "old": "frames/V46/disc47R.webp",
+    "now": "frames/V47/disc47R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     769
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coin47L-rake",
+    "title": "Port · Grazing light",
+    "note": "Follow the narrow lip and the small warm mark.",
+    "limit": "This light deliberately accentuates the relief.",
+    "ref": null,
+    "old": "frames/V46/coin47L-rake.webp",
+    "now": "frames/V47/coin47L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "coin47R-rake",
+    "title": "Starboard · Grazing light",
+    "note": "Follow the narrow lip and the small warm mark.",
+    "limit": "This light deliberately accentuates the relief.",
+    "ref": null,
+    "old": "frames/V46/coin47R-rake.webp",
+    "now": "frames/V47/coin47R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "hub47L-597",
+    "title": "Port · Roll · 597",
+    "note": "Follow the tyre dot starting at upper left in 597. It moves anticlockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47L-597.webp",
+    "now": "frames/V47/hub47L-597.webp",
+    "frame": 597,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-598",
+    "title": "Port · Roll · 598",
+    "note": "Follow the tyre dot starting at upper left in 597. It moves anticlockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47L-598.webp",
+    "now": "frames/V47/hub47L-598.webp",
+    "frame": 598,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-599",
+    "title": "Port · Roll · 599",
+    "note": "Follow the tyre dot starting at upper left in 597. It moves anticlockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47L-599.webp",
+    "now": "frames/V47/hub47L-599.webp",
+    "frame": 599,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-600",
+    "title": "Port · Roll · 600",
+    "note": "Follow the tyre dot starting at upper left in 597. It moves anticlockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47L-600.webp",
+    "now": "frames/V47/hub47L-600.webp",
+    "frame": 600,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-601",
+    "title": "Port · Roll · 601",
+    "note": "Follow the tyre dot starting at upper left in 597. It moves anticlockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47L-601.webp",
+    "now": "frames/V47/hub47L-601.webp",
+    "frame": 601,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47L-602",
+    "title": "Port · Roll · 602",
+    "note": "Follow the tyre dot starting at upper left in 597. It moves anticlockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47L-602.webp",
+    "now": "frames/V47/hub47L-602.webp",
+    "frame": 602,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-597",
+    "title": "Starboard · Roll · 597",
+    "note": "Follow the tyre dot starting at upper right in 597. It moves clockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47R-597.webp",
+    "now": "frames/V47/hub47R-597.webp",
+    "frame": 597,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-598",
+    "title": "Starboard · Roll · 598",
+    "note": "Follow the tyre dot starting at upper right in 597. It moves clockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47R-598.webp",
+    "now": "frames/V47/hub47R-598.webp",
+    "frame": 598,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-599",
+    "title": "Starboard · Roll · 599",
+    "note": "Follow the tyre dot starting at upper right in 597. It moves clockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47R-599.webp",
+    "now": "frames/V47/hub47R-599.webp",
+    "frame": 599,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-600",
+    "title": "Starboard · Roll · 600",
+    "note": "Follow the tyre dot starting at upper right in 597. It moves clockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47R-600.webp",
+    "now": "frames/V47/hub47R-600.webp",
+    "frame": 600,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-601",
+    "title": "Starboard · Roll · 601",
+    "note": "Follow the tyre dot starting at upper right in 597. It moves clockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47R-601.webp",
+    "now": "frames/V47/hub47R-601.webp",
+    "frame": 601,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hub47R-602",
+    "title": "Starboard · Roll · 602",
+    "note": "Follow the tyre dot starting at upper right in 597. It moves clockwise with the small warm spot on the face.",
+    "limit": "The tyre dots sit almost opposite one another. Jumping straight from parked to 602 can make them look swapped.",
+    "ref": null,
+    "old": "frames/V46/hub47R-602.webp",
+    "now": "frames/V47/hub47R-602.webp",
+    "frame": 602,
+    "pixels": [
+     1120,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lift47L",
+    "title": "Port · Lifting · 270",
+    "note": "Look at the face as the post begins to fold.",
+    "limit": "The shot has no ground plane. The unloaded height follows the existing animation.",
+    "ref": null,
+    "old": "frames/V46/lift47L.webp",
+    "now": "frames/V47/lift47L.webp",
+    "frame": 270,
+    "pixels": [
+     1120,
+     794
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lift47R",
+    "title": "Starboard · Lifting · 270",
+    "note": "Look at the face as the post begins to fold.",
+    "limit": "The shot has no ground plane. The unloaded height follows the existing animation.",
+    "ref": null,
+    "old": "frames/V46/lift47R.webp",
+    "now": "frames/V47/lift47R.webp",
+    "frame": 270,
+    "pixels": [
+     1120,
+     794
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stow47L",
+    "title": "Port · Turning · 290",
+    "note": "Read the face at the moving angle as the tyre approaches the door opening.",
+    "limit": "Shadows move with the changing position of the doors.",
+    "ref": null,
+    "old": "frames/V46/stow47L.webp",
+    "now": "frames/V47/stow47L.webp",
+    "frame": 290,
+    "pixels": [
+     1120,
+     749
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stow47R",
+    "title": "Starboard · Turning · 290",
+    "note": "Read the face at the moving angle as the tyre approaches the door opening.",
+    "limit": "Shadows move with the changing position of the doors.",
+    "ref": null,
+    "old": "frames/V46/stow47R.webp",
+    "now": "frames/V47/stow47R.webp",
+    "frame": 290,
+    "pixels": [
+     1120,
+     749
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bay47L",
+    "title": "Port · Near the bay · 304",
+    "note": "Inspect the two rims against the opening in the belly.",
+    "limit": "Most of the wheel face is occluded in this view.",
+    "ref": null,
+    "old": "frames/V46/bay47L.webp",
+    "now": "frames/V47/bay47L.webp",
+    "frame": 304,
+    "pixels": [
+     1120,
+     771
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bay47R",
+    "title": "Starboard · Near the bay · 304",
+    "note": "Inspect the two rims against the opening in the belly.",
+    "limit": "Most of the wheel face is occluded in this view.",
+    "ref": null,
+    "old": "frames/V46/bay47R.webp",
+    "now": "frames/V47/bay47R.webp",
+    "frame": 304,
+    "pixels": [
+     1120,
+     771
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turnRim-pair",
+    "title": "Closing · 330",
+    "note": "Check the closing covers for exposed trim.",
+    "limit": "This checks the outside of the model as the moving parts disappear.",
+    "ref": null,
+    "old": "frames/V46/turnRim-pair.webp",
+    "now": "frames/V47/turnRim-pair.webp",
+    "frame": 330,
+    "pixels": [
+     1120,
+     588
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V46",
   "from": "V45",
   "title": "Under the numbered doors",

@@ -714,6 +714,35 @@ def check_images(name,original,parent,b,rec):
                 assert [p[0]for p,q in zip(a['layers'],c['layers'])if p!=q]==[chart]
             assert len(edits['charts'][parts[0]]['points'])==4
             assert [edits['charts'][n]['added']for n in parts[1:]]==[8,30]
+    if 'TJ • V47 • Nose rim' in b['packed']:
+        key='TJ • V47 • Nose rim'
+        paints=['M_TJ_V47_Shell','M_TJ_V47_Cap']
+        links('V47 • Nose rim',paints)
+        if 'nose_rim' in rec['modules']:
+            assert rec['modules']==['nose_rim'] and not rec['added']
+            changes=rec['changes']['nose_rim']
+            assert changes['map']==key and changes['materials']==paints
+            assert set(b['packed'])-set(parent['packed'])=={key}
+            assert b['packed'][key]==sha(W/'art/V47-nose.png')
+            assert b['images'][key][2:]==['Non-Color','STRAIGHT',2]
+            assert set(b['material_digests'])-set(parent['material_digests'])==set(paints)
+            for k in ('actions','objects','visibility','transforms','owners'):
+                assert b[k]==parent[k],k
+            for k in ('material_digests','emission','trees'):
+                assert not delta(parent[k],b[k]),k
+            faces=['SM_TJ_V3_NoseLeg_Lip_'+s for s in 'LR']
+            curves=['SM_TJ_Front'+part+'_'+s for s in 'LR' for part in ('Boss','Inset')]
+            assert delta(parent['geometry'],b['geometry'])==sorted(faces+curves)
+            for k in ('materials','face_slots','topology','uv'):
+                assert delta(parent[k],b[k])==faces,k
+            for obj in faces+curves:
+                assert b['objects'][obj]['parent']=='CTRL_TJ_FrontWheel_'+obj[-1]
+            for obj in faces:
+                t=b['topology'][obj]
+                assert not t['nonmanifold_edges'] and t['signed_volume']>0
+                assert t['islands']==changes['sides'][obj[-1]]['parts']==10
+                assert b['materials'][obj]==[['DATA',v]for v in paints]
+                assert b['uv'][obj]['active']==parent['uv'][obj]['active']=='UVMap'
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
@@ -1116,6 +1145,11 @@ def review(name,parent):
     joints=read(W/f'tests/{name}-interfaces.json')
     assert joints['sha256']==b['source']
     assert not joints['review'],joints['review'][:2]
+    if 'TJ • V47 • Nose rim' in b['packed']:
+        for sd in 'LR':
+            rows=[row for sample in joints['samples'] for row in sample['pairs']
+                  if 'SM_TJ_V3_NoseLeg_Lip_'+sd in row.get('objects',[])]
+            assert len(rows)==1 and rows[0]['attached']==rows[0]['count']==12
     if 'SM_TJ_V46_Drum_R' in b['objects']:
         for sd in 'LR':
             rows=[row for sample in joints['samples'] for row in sample['pairs']
@@ -1149,13 +1183,23 @@ def review(name,parent):
         assert len(pads)==len(joints['frames']['rear']) and all(
               r['count']==r['attached']==29 for r in pads)
     motions={k:motion(name,k,refit,bool(stance)) for k in ('clean','pair')}
+    turn=None
+    if set(rec['modules']) & {'nose_rim'}:
+        turn=read(W/f'tests/{name}-roll.json')
+        assert turn['source']==b['source'] and turn['samples']==913
+        for side in 'LR':
+            wheel=turn['sides'][side]
+            assert wheel['max_drift_deg']<.002
+            assert {'1',*map(str,range(597,603))}<=wheel['projections'].keys()
+            for xy in wheel['projections'].values():
+                assert set(xy)=={'A','B','spot'}
     return dict(saved=b['source'],parent=p['source'],blender=b['blender'],objects=len(b['objects']),
                 shared_airframe_maps=bindings,explicit_returns=rolled,packed=len(b['packed']),new_maps={k:v for k,v in b['packed'].items()if p['packed'].get(k)!=v},
                 newly_parented=added,changed_geometry=changed,changed_uv=delta(p['uv'],b['uv']),
                 mesh_triangle_delta=count(b)-count(p),changed_existing_materials=delta(p['material_digests'],b['material_digests']),
                 preserved=dict(actions=len(a['actions']),cabin_objects=len(cabin),cabin_materials=len(finishes),
                                original_packed_images=len(a['packed']),camera=b['scene']['camera']),
-                sampled_motion=motions,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,step=step,grille=grille,ledge=ledge,registration=reg,interfaces={key:len(q) for key,q in joints['frames'].items()},
+                sampled_motion=motions,nose_turn=turn,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,step=step,grille=grille,ledge=ledge,registration=reg,interfaces={key:len(q) for key,q in joints['frames'].items()},
                 local_flags=0,open='Image review required. Sampled poses and nominated contacts only. DCS, LOD and export untested.')
 if __name__=='__main__':
     name,parent=sys.argv[1:]

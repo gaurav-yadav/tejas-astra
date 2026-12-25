@@ -514,7 +514,14 @@ def nose(pose):
         pose.pair(rim,roller[0])
         pose.pair(f"SM_TJ_Fork_{side}","SM_TJ_FrontAxle","seat")
         if pose.frame==1:
-            seated_islands(pose,[rim],names(f"FrontRim_{side} Front_{side}Centre FrontBoss_{side}"))
+            if pose.scene.objects[rim].active_material.name=='M_TJ_V47_Shell':
+                # The two circular returns meet the dish of a single outer
+                # wheel face. All details must connect to this rotating wheel.
+                stack=[rim]+names(f"FrontInset_{side} FrontBoss_{side}")
+                assert all(pose.scene.objects[k].parent==pose.scene.objects[roller[0]].parent for k in stack)
+                seated_islands(pose,stack,names(f"Front_{side}Hub Front_{side}Centre FrontRim_{side}"))
+            else:
+                seated_islands(pose,[rim],names(f"FrontRim_{side} Front_{side}Centre FrontBoss_{side}"))
     arm="SM_TJ_FrontBrace"
     if len(pose.scene.objects[arm].material_slots)==8:
         # The V14 stepped brace must remain connected to the post.
