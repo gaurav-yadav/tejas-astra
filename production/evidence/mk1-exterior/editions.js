@@ -1,5 +1,722 @@
 const BOOK=[
  {
+  "id": "V26",
+  "from": "V25",
+  "title": "Stepped panels across the two intake warnings",
+  "short": "Intake markings",
+  "sha": "d43405f9e7e64563eb4af4994469a8b87351bb0b0e5143e5f381127c99360956",
+  "shots": [
+   {
+    "id": "ink31-pair",
+    "title": "21 · Near broadside",
+    "note": "Follow the short dark aft line and the yellow strokes across the grey face. The panel sits just behind the centre word.",
+    "limit": "The camera favours the cone join, the oval vent and the opening. The fore edge of the canopy is offset. Fill and colour are only approximate.",
+    "ref": {
+     "path": "../../../References/Finish-19/AW-00m31s35.jpg",
+     "crop": [
+      110,
+      1214,
+      1130,
+      636
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 00:31.35",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=31s"
+    },
+    "old": "frames/V25/ink31-pair.webp",
+    "now": "frames/V26/ink31-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "meena14",
+    "title": "Port · On the line",
+    "note": "The dark vertical step crosses the painted triangle. The point of the warning still shows beyond it.",
+    "limit": "The Meena sequence includes LA-5014. Cuts, focal length and the apparent lower taper vary. The model keeps its angled probe.",
+    "ref": {
+     "path": "../../../References/Intakes-20/Meena-450.png",
+     "crop": [
+      677,
+      216,
+      416,
+      432
+     ],
+     "full": [
+      1280,
+      720
+     ],
+     "label": "Ankit Meena · 07:30",
+     "url": "https://www.youtube.com/watch?v=DehzNw_W7CA&t=450s"
+    },
+    "old": "frames/V25/meena14.webp",
+    "now": "frames/V26/meena14.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1196
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arm25-pair",
+    "title": "Starboard · Turn",
+    "note": "The aft edge becomes a strong dark bar from this angle. Compare the position against the lettering.",
+    "limit": "This angle supports the interruption. It cannot distinguish a change in pose from the turn towards the camera.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-25.jpg",
+     "crop": [
+      1570,
+      680,
+      780,
+      810
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "06 · Aviation Wall · 00:25",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=25s"
+    },
+    "old": "frames/V25/arm25-pair.webp",
+    "now": "frames/V26/arm25-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1196
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink34-pair",
+    "title": "21 · Aft of broadside",
+    "note": "The panel reads as a grey face with a short dark edge. Check the small steps at top and bottom.",
+    "limit": "The camera shifts aft in the same recording. The model warning sits slightly to the left and above the photo. The panel was left fixed.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      1104,
+      1080,
+      1152,
+      648
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V25/ink34-pair.webp",
+    "now": "frames/V26/ink34-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink100-pair",
+    "title": "22 · Port side",
+    "note": "Find the dark interruption within the part of the warning in sunlight. Compare its height with the yellow edge.",
+    "limit": "The mouth is clipped by the source. The wider 01:40 fit favours the tank and tail. The visible yellow lines pass into shadow.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      0,
+      957,
+      704,
+      543
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V25/ink100-pair.webp",
+    "now": "frames/V26/ink100-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     889
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink270",
+    "title": "19 · Right side",
+    "note": "Look for the vertical interruption behind the letters and narrow opening against the body.",
+    "limit": "The 04:30 fit uses the whole jet. The panel projects right of the reference. Its depth is an estimate and the aircraft caption is ambiguous.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1426,
+      1034,
+      593,
+      530
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V25/ink270.webp",
+    "now": "frames/V26/ink270.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1030
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arm14-pair",
+    "title": "Starboard · Low front",
+    "note": "Look at the sliver of yellow beyond the dark return in the more frontal view.",
+    "limit": "Apparently aircraft 21. Light, shallow focus and shadow make the rear contour less certain than the outer lip.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-14.jpg",
+     "crop": [
+      1300,
+      660,
+      780,
+      810
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "05 · Aviation Wall · 00:14",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=14s"
+    },
+    "old": "frames/V25/arm14-pair.webp",
+    "now": "frames/V26/arm14-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1196
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "slot04",
+    "title": "04 · Raised viewpoint",
+    "note": "Check the narrow edge across the warning. The bright rim obscures part of the paint.",
+    "limit": "Different fit on the parked aircraft. The real opening appears brighter and the warning is partly hidden by the turn.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      1500,
+      1050,
+      494,
+      513
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V25/slot04.webp",
+    "now": "frames/V26/slot04.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1196
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ramp22",
+    "title": "Starboard · On the apron",
+    "note": "Check the shadow below the wing. Only a few pixels of paint are resolved here.",
+    "limit": "The raised canopy, observer and different ground pose obscure some landmarks. The face occupies few pixels in this view.",
+    "ref": {
+     "path": "../../../References/IAF_2024_LA5022_open.jpg",
+     "crop": [
+      513,
+      380,
+      190,
+      197
+     ],
+     "full": [
+      1280,
+      850
+     ],
+     "label": "Indian Air Force · LA-5022 · September 2024",
+     "url": "https://commons.wikimedia.org/wiki/File:Air_Marshal_AP_SIngh_posing_with_HAL_Tejas_%28LA5022%29_of_18_squadron_during_Ex_Tarangshakti_2024.jpg"
+    },
+    "old": "frames/V25/ramp22.webp",
+    "now": "frames/V26/ramp22.webp",
+    "frame": 73,
+    "pixels": [
+     1152,
+     1194
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pib14-pair",
+    "title": "Port · In shade",
+    "note": "This view tests whether the new mark is too conspicuous in the distance. It cannot establish the panel outline.",
+    "limit": "Strong foreshortening, a very small opening in the original and a different underside fit. The model shows the optional tank pair. Judge the opening alone.",
+    "ref": {
+     "path": "../../../References/Intakes-20/PIB-Singapore.jpg",
+     "crop": [
+      485,
+      287,
+      208,
+      216
+     ],
+     "full": [
+      1024,
+      683
+     ],
+     "label": "Ministry of Defence · Singapore · 2022",
+     "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1797867&lang=2&reg=48"
+    },
+    "old": "frames/V25/pib14-pair.webp",
+    "now": "frames/V26/pib14-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1196
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink31all-pair",
+    "title": "21 · Near broadside · Wider",
+    "note": "Follow the dark edge into the wing shadow under the oval vent. The wing root, glazing and tank indicate the camera fit.",
+    "limit": "The camera favours the cone join, the oval vent and the opening. The fore edge of the canopy is offset. Fill and colour are only approximate.",
+    "ref": {
+     "path": "../../../References/Finish-19/AW-00m31s35.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 00:31.35",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=31s"
+    },
+    "old": "frames/V25/ink31all-pair.webp",
+    "now": "frames/V26/ink31all-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink34all-pair",
+    "title": "21 · Aft of broadside · Wider",
+    "note": "Follow the dark edge into the wing shadow under the oval vent. The wing root, glazing and tank indicate the camera fit.",
+    "limit": "The camera shifts aft in the same recording. The model warning sits slightly to the left and above the photo. The panel was left fixed.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V25/ink34all-pair.webp",
+    "now": "frames/V26/ink34all-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "farApron-pair",
+    "title": "LA-5022 · Overall crop",
+    "note": "Find the small interruption at the very left of the image. This angle provides little evidence about depth.",
+    "limit": "The photo is a partial view. A small fore or aft movement can come from perspective.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V25/farApron-pair.webp",
+    "now": "frames/V26/farApron-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bend19",
+    "title": "19 · Turning aircraft",
+    "note": "Use the near opening to judge the visibility of the new shadow.",
+    "limit": "The two turning angles show the same jet. The numbers resemble 19, and the caption mentions Mk1A. Attitude, zoom and the exact variant remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V25/bend19.webp",
+    "now": "frames/V26/bend19.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     647
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "direct26L",
+    "title": "Port · Side",
+    "note": "Check the steps and how the diagonal paint crosses the panel.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/direct26L.webp",
+    "now": "frames/V26/direct26L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     659
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "direct26R",
+    "title": "Starboard · Side",
+    "note": "Check the steps and how the diagonal paint crosses the panel.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/direct26R.webp",
+    "now": "frames/V26/direct26R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     659
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "detail26L",
+    "title": "Port · Edge",
+    "note": "Look for cracks and misregistered lettering near the side of the stepped face.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/detail26L.webp",
+    "now": "frames/V26/detail26L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     795
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "detail26R",
+    "title": "Starboard · Edge",
+    "note": "Look for cracks and misregistered lettering near the side of the stepped face.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/detail26R.webp",
+    "now": "frames/V26/detail26R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     795
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "inkAft26L-rake",
+    "title": "Port · Raking light",
+    "note": "Look along the recessed face from behind. Check the highlight around the aft return.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/inkAft26L-rake.webp",
+    "now": "frames/V26/inkAft26L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     674
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "inkAft26R-rake",
+    "title": "Starboard · Raking light",
+    "note": "Look along the recessed face from behind. Check the highlight around the aft return.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/inkAft26R-rake.webp",
+    "now": "frames/V26/inkAft26R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     674
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "inkLow26L",
+    "title": "Port · Underneath",
+    "note": "Confirm the rear edge stays seated from low down.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/inkLow26L.webp",
+    "now": "frames/V26/inkLow26L.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     692
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "inkLow26R",
+    "title": "Starboard · Underneath",
+    "note": "Confirm the rear edge stays seated from low down.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/inkLow26R.webp",
+    "now": "frames/V26/inkLow26R.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     692
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "inkFar26L",
+    "title": "Port · Looking forward",
+    "note": "Check the skin behind the panel under the wing shadow.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/inkFar26L.webp",
+    "now": "frames/V26/inkFar26L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     659
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "inkFar26R",
+    "title": "Starboard · Looking forward",
+    "note": "Check the skin behind the panel under the wing shadow.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/inkFar26R.webp",
+    "now": "frames/V26/inkFar26R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     659
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "inkSun26L",
+    "title": "Port · Oblique",
+    "note": "Compare the thickness of the dark edge at an angle to the nose.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/inkSun26L.webp",
+    "now": "frames/V26/inkSun26L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     860
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "inkSun26R",
+    "title": "Starboard · Oblique",
+    "note": "Compare the thickness of the dark edge at an angle to the nose.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/inkSun26R.webp",
+    "now": "frames/V26/inkSun26R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     860
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "in24L",
+    "title": "Port · Front quarter",
+    "note": "Look at the appearance of the whole mouth with the new interruption.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/in24L.webp",
+    "now": "frames/V26/in24L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     929
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "in24R",
+    "title": "Starboard · Front quarter",
+    "note": "Look at the appearance of the whole mouth with the new interruption.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/in24R.webp",
+    "now": "frames/V26/in24R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     929
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sweep24L",
+    "title": "Port · Across the cheek",
+    "note": "Compare the warning at approach distance with the lights low.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/sweep24L.webp",
+    "now": "frames/V26/sweep24L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     585
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sweep24R",
+    "title": "Starboard · Across the cheek",
+    "note": "Compare the warning at approach distance with the lights low.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/sweep24R.webp",
+    "now": "frames/V26/sweep24R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     585
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "port24",
+    "title": "Port · Shoulder",
+    "note": "Look at the curve of the lip, the small interruption and the shoulder as one.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/port24.webp",
+    "now": "frames/V26/port24.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     640
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "star24",
+    "title": "Starboard · Shoulder",
+    "note": "Look at the curve of the lip, the small interruption and the shoulder as one.",
+    "limit": "A fixed-panel appearance study. Use the photo views for the shape and paint references.",
+    "ref": null,
+    "old": "frames/V25/star24.webp",
+    "now": "frames/V26/star24.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     640
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V25",
   "from": "V24",
   "title": "Pale cone, unequal traces and collar markings",

@@ -169,3 +169,9 @@ Compare `taxiCut`, `hal08cut`, `runCut` and their wider views. Use `'arm14+'`, `
 Generate the 2048² channel map with `.venv/bin/python -B "$A/cone_paint.py" "$W/art"`. Build on the [V24](../../../evidence/mk1-exterior/log/V24.md) file and digest using `cone_coat`. The added material uses the nose alone. Its angular UV wraps below the cone. Red holds a neutral-centred wash, green the roughness adjustment, blue the fine ink and alpha the discs. `CHANNEL_PACKED` preserves the colour information wherever alpha is zero.
 
 Compare `line273`, `line46`, both `disc` angles, `low270` and `taxiCut` first. Use both sides of `rad25` in grazing light, then `tip23`, `rim25` and `base25`. Check the prior materials and all existing texture hashes with the standard tests. See the [source comparison and fit limits](../../../evidence/mk1-exterior/log/V25.md).
+
+## V26 · Stepped warning faces
+
+Build on the [V25](../../../evidence/mk1-exterior/log/V25.md) file and digest with `warning_step`. Use the same Blender release for the constrained triangulation. Preserve the parent beside the candidate in `$W/models`. Run both `step_check.py` and `intake_check.py` in separate background sessions on the new save before verification. The first loads the parent meshes in memory for comparison. Neither saves the scene.
+
+Inspect `'ink31+'`, `'ink34+'`, `meena14`, `'arm25+'`, both `inkLow26` and both `inkAft26` rakes first. The [V26 comparison](../../../evidence/mk1-exterior/log/V26.md) covers the earlier shading hold and the follow-up review.

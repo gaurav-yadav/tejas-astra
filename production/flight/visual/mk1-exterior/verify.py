@@ -526,6 +526,30 @@ def review(name,parent):
         assert delta(p['material_digests'],b['material_digests'])==['M_TJ_Opening']
         for key in ('packed','images','transforms','actions'):
             assert p[key]==b[key],key
+    step=None
+    if 'warning_step' in rec['modules']:
+        assert rec['modules']==['warning_step'] and not added
+        cheeks=['SM_TJ_Cheek_L','SM_TJ_Cheek_R']
+        for k in ('geometry','uv','materials','face_slots','topology'):
+            assert delta(p[k],b[k])==cheeks,k
+        for k in ('actions','transforms','images','packed','material_digests'):
+            assert p[k]==b[k],k
+        step=read(W/f'tests/{name}-step.json')
+        assert step['source']==b['source'] and step['parent']==p['source']
+        assert step['code']==sha(Path(__file__).with_name('step_check.py'))
+        assert set(step['sides'])=={'L','R'}
+        for obj in cheeks:
+            side=step['sides'][obj[-1]]
+            assert b['materials'][obj]==p['materials'][obj]+[['DATA','M_TJ_Break']]
+            assert side['same_open_edges']==b['topology'][obj]['boundary_edges']
+            assert side['replaced_faces']==44 and side['parent_kept_faces']==681
+            assert side['maximum_normal_difference_on_retained_faces']<.00035
+            assert side['maximum_displacement_on_retained_faces']<.000003
+            assert side['max_base_or_warning_uv_error']<.00001
+            assert side['overlap_old_new'][1]['affected']==0
+            assert p['uv'][obj]['active']==b['uv'][obj]['active']
+            assert [q[:2] for q in p['uv'][obj]['layers']]==[q[:2] for q in b['uv'][obj]['layers']]
+    if 'inlet_shape' in rec['modules'] or step:
         inlet=read(W/f'tests/{name}-joins.json')
         assert inlet['source']==b['source'] and inlet['parent']==p['source']
         assert inlet['script']==sha(Path(__file__).with_name('intake_check.py'))
@@ -575,7 +599,7 @@ def review(name,parent):
                 mesh_triangle_delta=count(b)-count(p),changed_existing_materials=delta(p['material_digests'],b['material_digests']),
                 preserved=dict(actions=len(a['actions']),cabin_objects=len(cabin),cabin_materials=len(finishes),
                                original_packed_images=len(a['packed']),camera=b['scene']['camera']),
-                sampled_motion=motions,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,interfaces={key:len(q) for key,q in joints['frames'].items()},
+                sampled_motion=motions,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,step=step,interfaces={key:len(q) for key,q in joints['frames'].items()},
                 local_flags=0,open='Image review required. Sampled poses and nominated contacts only. DCS, LOD and export untested.')
 if __name__=='__main__':
     name,parent=sys.argv[1:]

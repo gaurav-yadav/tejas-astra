@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V26 · Intake markings.** Both intake warnings now cross a recessed face with a narrow dark rear edge. The 32 matched pairs cover both cheeks and the grazing-light correction. [Review](evidence/mk1-exterior/review.html#V26/ink31-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V26.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V25 · Nose finish.** Painted the unequal nose traces, amber marks and subtle variations in sheen. Compared against taxi and apron close-ups in 27 matched pairs. [Review](evidence/mk1-exterior/review.html#V25/line273/photo) · [Checks and limits](evidence/mk1-exterior/log/V25.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V24 · Intake shoulders.** Moved the two intakes inward, reshaped their shoulders and lower returns and refitted the divider accents. Reviewed both sides in 41 matched pairs. [Review](evidence/mk1-exterior/review.html#V24/taxiCut/photo) · [Checks and limits](evidence/mk1-exterior/log/V24.md) · [Build history](evidence/mk1-exterior/README.md).

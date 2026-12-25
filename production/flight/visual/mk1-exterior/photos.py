@@ -23,6 +23,27 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'ink31': ((1.2891, -0.6739, 1.67564), (0.15741, -0.98747, 0.01139), 1.388058, 1784.071, 1.776730, 1, 0.0536),
+ 'ink31all': ((2.79784, -0.42698, 2.23226), (0.15741, -0.98747, 0.01139), 4.716940, 525.000, 1.777778, 1, 0.0536),
+ 'ink34': ((1.42489, -0.34877, 1.67707), (-0.17725, -0.98416, 0.00365), 1.473213, 2240.000, 1.777778, 1, 0.0213),
+ 'ink34all': ((1.72707, -0.40166, 2.09152), (-0.17725, -0.98416, 0.00365), 4.910710, 672.000, 1.777778, 1, 0.0213),
+ 'ink100': ((-1.37481, -1.33464, 1.81437), (0.75137, 0.65943, -0.02439), 1.117626, 4554.545, 1.296501, 1, 0.4164),
+ 'ink270': ((0.04752, -0.73305, 1.75906), (0.96935, -0.24517, -0.01574), 1.148382, 2266.442, 1.118868, 1, -3.1964),
+
+ 'direct26L': ((1.257,.965,1.707),(0,1,-.015),1.042,164.,1.749,1,0.),
+ 'direct26R': ((1.257,-.965,1.707),(0,-1,-.015),1.042,164.,1.749,1,0.),
+ 'detail26L': ((1.237,.974,1.71),(.19,.98,-.217),.571,160.,1.449,1,2.5),
+ 'detail26R': ((1.237,-.974,1.71),(.19,-.98,-.217),.571,160.,1.449,1,-2.5),
+ 'inkAft26L': ((1.186,.989,1.677),(-.69,.722,-.098),1.212,163.,1.71,337,3.7),
+ 'inkAft26R': ((1.186,-.989,1.677),(-.69,-.722,-.098),1.212,163.,1.71,337,-3.7),
+ 'inkLow26L': ((1.157,.924,1.714),(.077,.64,-.72),1.467,163.,1.664,337,16.),
+ 'inkLow26R': ((1.157,-.924,1.714),(.077,-.64,-.72),1.467,163.,1.664,337,-16.),
+ 'inkFar26L': ((1.229,.947,1.726),(-.803,.568,-.046),3.17,153.,1.749,1,0.),
+ 'inkFar26R': ((1.229,-.947,1.726),(-.803,-.568,-.046),3.17,153.,1.749,1,0.),
+ 'inkSun26L': ((1.229,.947,1.69),(.843,.546,-.066),1.104,152.,1.34,1,0.),
+ 'inkSun26R': ((1.229,-.947,1.69),(.843,-.546,-.066),1.104,152.,1.34,1,0.),
+
+
  'line46': ((5.42806, -0.01497, 1.87105), (0.27636, 0.96105, 0.00408), 1.784103, 1428.571, 1.494662, 1, -0.3487),
  'disc46': ((4.79596, 0.16691, 1.84527), (0.27636, 0.96105, 0.00408), 0.551160, 4624.277, 1.478632, 1, -0.3487),
  'line273': ((5.07635, 0.10368, 1.79493), (0.9188, -0.39462, -0.00932), 1.697488, 1252.807, 1.258835, 1, -0.6987),
@@ -914,10 +935,18 @@ for job in jobs:
         for opened,state in ((True,"Open"),(False,"Closed")):
             obj=s.objects.get('SM_TJ_V1_Chute'+state+'_'+part)
             if obj:obj.hide_render=obj.hide_viewport=opened!=('!' in job)
-    ground.hide_render=k not in ('line46','disc46','line273','disc273','low270','low270ink','angle25R','angle25L','rad25R','rad25L','in24L','in24R','port24','star24','inside24','both24','crest24','meena14','meena14all','pib14','pib14all','arm14','arm14all','arm25','arm25all','slot04','slot04all','ramp22','ramp22all','hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
+    ground.hide_render=k not in ('ink31','ink31all','ink34','ink34all','ink270','direct26L','direct26R','detail26L','detail26R','inkFar26L','inkFar26R','inkSun26L','inkSun26R','line46','disc46','line273','disc273','low270','low270ink','angle25R','angle25L','rad25R','rad25L','in24L','in24R','port24','star24','inside24','both24','crest24','meena14','meena14all','pib14','pib14all','arm14','arm14all','arm25','arm25all','slot04','slot04all','ramp22','ramp22all','hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
     light(eye,'~' in job,'^' in job,eye[2]<-.43)
     if not ground.hide_render:
         bounce.data.energy=1.16 if '~' in job else 1.64
+    # The two broadside frames are brightly filled beneath the wing.
+    # Apply the same estimated diffuse lighting to both saved versions.
+    if k in ('ink31','ink31all','ink34','ink34all'):
+        sun.data.angle=math.radians(23.)
+        sun.data.energy=1.54
+        bounce.matrix_basis=pose((0,0,0),(-.11,-1.,-.34),9)
+        bounce.data.energy=2.29
+        w['Background'].inputs[1].default_value=1.67
     if lens==0:
         # The existing MoD bank fit was orthographic. Use the same
         # projection for the whole view and its local enlargements.
