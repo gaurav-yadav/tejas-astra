@@ -2,16 +2,17 @@
 
 [Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
-**Current file · V22** · Belly markings between the gear bays
+**Current file · V23** · Rounder radome and blended chin
 
 ```text
-7261530bc9f05b651ca76ccef270fd4f812aa186d9365094d522f0885076c5cd
+99cc690a73c4d7856d44693b718ff1d19d83fda537b463c36f0c21b4e6179b8b
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V23](log/V23.md) | Rounder radome and blended chin | [28 matched pairs](review.html#V23/taxiCut/photo) · [First still](frames/V23/taxiCut.webp) | [File and checks](log/V23.json) |
 | [V22](log/V22.md) | Belly markings between the gear bays | [22 matched pairs](review.html#V22/strip22-pair/photo) · [First still](frames/V22/strip22-pair.webp) | [File and checks](log/V22.json) |
 | [V21](log/V21.md) | Main cover cut, markings and cast finish | [25 matched pairs](review.html#V21/digits19/photo) · [First still](frames/V21/digits19.webp) | [File and checks](log/V21.json) |
 | [V20](log/V20.md) | Main wheels and covers through the fold | [62 matched pairs](review.html#V20/taxi19/photo) · [First still](frames/V20/taxi19.webp) | [File and checks](log/V20.json) |

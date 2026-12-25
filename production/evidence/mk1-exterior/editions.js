@@ -1,5 +1,630 @@
 const BOOK=[
  {
+  "id": "V23",
+  "from": "V22",
+  "title": "Rounder radome and blended chin",
+  "short": "Nose contour",
+  "sha": "99cc690a73c4d7856d44693b718ff1d19d83fda537b463c36f0c21b4e6179b8b",
+  "shots": [
+   {
+    "id": "taxiCut",
+    "title": "19 · Low front",
+    "note": "Follow the pale shape around the bottom of the nose. It fills more of the space above the leg. The dark intake gaps are still far apart.",
+    "limit": "The two turning angles show the same jet. The numbers resemble 19, and the caption mentions Mk1A. Attitude, zoom and the exact variant remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1008,
+      814,
+      974,
+      784
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V22/taxiCut.webp",
+    "now": "frames/V23/taxiCut.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     1030
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hal08cut",
+    "title": "08 · Alternative front",
+    "note": "Use the near-circular section and depth below the wing to check the change. The crop keeps the whole-aircraft camera.",
+    "limit": "HAL’s 2012–13 report shows LSP-08 with primer and a different fit. Its nose colour, outer equipment and unprobed side do not govern the model.",
+    "ref": {
+     "path": "../../../References/Exterior-25/HAL-2013-LSP08.png",
+     "crop": [
+      740,
+      670,
+      916,
+      641
+     ],
+     "full": [
+      2386,
+      1677
+     ],
+     "label": "HAL · LSP-08 · Annual Report 2012–13 · page 123",
+     "url": "https://hal-india.co.in/backend/wp-content/uploads/2023/02/AnnualReport-2012-13-English.pdf#page=123"
+    },
+    "old": "frames/V22/hal08cut.webp",
+    "now": "frames/V23/hal08cut.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "runCut",
+    "title": "04 · Elevated front",
+    "note": "Follow the lower contour behind the tip. The model point still sits a little high.",
+    "limit": "The parked jet has no angled probe in this view. Elevation and yaw are approximate. Examine the shape between the glass and the point.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      1506,
+      846,
+      1113,
+      888
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V22/runCut.webp",
+    "now": "frames/V23/runCut.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     1021
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bendCut",
+    "title": "19 · Turning",
+    "note": "The contour has more volume forward of the base. Watch how the two sides of the seam fall away around the lower arc.",
+    "limit": "The two turning angles show the same jet. The numbers resemble 19, and the caption mentions Mk1A. Attitude, zoom and the exact variant remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1945,
+      492,
+      1268,
+      1006
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V22/bendCut.webp",
+    "now": "frames/V23/bendCut.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     1016
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "yardCut",
+    "title": "18 · Apron close-up",
+    "note": "Use the tip and the rear seam to compare the slow turn of the pale lower surface. The model seam is still slightly farther back in this crop.",
+    "limit": "The frame shows LA-5018. The port-side perspective curves the seam. The probe, markings and nose leg cover differ.",
+    "ref": {
+     "path": "../../../References/Finish-19/HAL-LA5018.jpg",
+     "crop": [
+      60,
+      724,
+      628,
+      335
+     ],
+     "full": [
+      2304,
+      1536
+     ],
+     "label": "HAL · LA-5018",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_SP18_fresh_off_the_production_line.jpg"
+    },
+    "old": "frames/V22/yardCut.webp",
+    "now": "frames/V23/yardCut.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     683
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "roadCut",
+    "title": "09 · Profile close-up",
+    "note": "Check the slope at the dark band and the position of the point against the forward edge of the glass.",
+    "limit": "Camera pitch and the soft shadow below the chin make the rear height difficult to place in this runway shot of LA-5009.",
+    "ref": {
+     "path": "../../../References/Gear-17/NW_0384.jpg",
+     "crop": [
+      351,
+      440,
+      455,
+      293
+     ],
+     "full": [
+      1920,
+      1080
+     ],
+     "label": "Nigel Woolley · LIMA 2019 · 00:03.84",
+     "url": "https://www.youtube.com/watch?v=2BkQXDwDsfQ&t=3s"
+    },
+    "old": "frames/V22/roadCut.webp",
+    "now": "frames/V23/roadCut.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     824
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hal08",
+    "title": "08 · Long view",
+    "note": "The wing tips, vertical tail, wheels and canopy constrain this view. The fit did not use the cone.",
+    "limit": "HAL’s 2012–13 report shows LSP-08 with primer and a different fit. Its nose colour, outer equipment and unprobed side do not govern the model.",
+    "ref": {
+     "path": "../../../References/Exterior-25/HAL-2013-LSP08.png",
+     "crop": [
+      0,
+      0,
+      2386,
+      1677
+     ],
+     "full": [
+      2386,
+      1677
+     ],
+     "label": "HAL · LSP-08 · Annual Report 2012–13 · page 123",
+     "url": "https://hal-india.co.in/backend/wp-content/uploads/2023/02/AnnualReport-2012-13-English.pdf#page=123"
+    },
+    "old": "frames/V22/hal08.webp",
+    "now": "frames/V23/hal08.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     900
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "taxi19",
+    "title": "19 · Ground level",
+    "note": "Compare the new outline with the canopy and the wheel. Note the space that remains between the chin and the intakes.",
+    "limit": "The two turning angles show the same jet. The numbers resemble 19, and the caption mentions Mk1A. Attitude, zoom and the exact variant remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V22/taxi19.webp",
+    "now": "frames/V23/taxi19.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     720
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "run04",
+    "title": "04 · Full width",
+    "note": "At the size of the entire airframe, the more rounded base still flows into the existing windshield.",
+    "limit": "The parked jet has no angled probe in this view. Elevation and yaw are approximate. Examine the shape between the glass and the point.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V22/run04.webp",
+    "now": "frames/V23/run04.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     720
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bend19",
+    "title": "19 · Turning aircraft",
+    "note": "At a distance the upper contour reaches the shoulder with less of a step. Ground pose is held across the pair.",
+    "limit": "The two turning angles show the same jet. The numbers resemble 19, and the caption mentions Mk1A. Attitude, zoom and the exact variant remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V22/bend19.webp",
+    "now": "frames/V23/bend19.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     719
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "yard18",
+    "title": "18 · Apron",
+    "note": "Compare the long side taper from the tip to the rise of the windscreen. The length stays fixed.",
+    "limit": "The frame shows LA-5018. The port-side perspective curves the seam. The probe, markings and nose leg cover differ.",
+    "ref": {
+     "path": "../../../References/Finish-19/HAL-LA5018.jpg",
+     "crop": [
+      0,
+      0,
+      2304,
+      1536
+     ],
+     "full": [
+      2304,
+      1536
+     ],
+     "label": "HAL · LA-5018",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_SP18_fresh_off_the_production_line.jpg"
+    },
+    "old": "frames/V22/yard18.webp",
+    "now": "frames/V23/yard18.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     853
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "road09",
+    "title": "09 · Runway",
+    "note": "Check the slight rise to the windscreen at aircraft scale. The length of the nose has been preserved.",
+    "limit": "Camera pitch and the soft shadow below the chin make the rear height difficult to place in this runway shot of LA-5009.",
+    "ref": {
+     "path": "../../../References/Gear-17/NW_0384.jpg",
+     "crop": [
+      0,
+      0,
+      1920,
+      1080
+     ],
+     "full": [
+      1920,
+      1080
+     ],
+     "label": "Nigel Woolley · LIMA 2019 · 00:03.84",
+     "url": "https://www.youtube.com/watch?v=2BkQXDwDsfQ&t=3s"
+    },
+    "old": "frames/V22/road09.webp",
+    "now": "frames/V23/road09.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     720
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "axis23",
+    "title": "Axial section",
+    "note": "The same width and tip with a deeper base. The two small side projections remain paired.",
+    "limit": "Orthographic view of the model only.",
+    "ref": null,
+    "old": "frames/V22/axis23.webp",
+    "now": "frames/V23/axis23.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     1049
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pure23L-rake",
+    "title": "Port · Pure side",
+    "note": "Look for a smooth change in slope on the forward belly before the leg opening.",
+    "limit": "The join is a fine dark line in relief.",
+    "ref": null,
+    "old": "frames/V22/pure23L-rake.webp",
+    "now": "frames/V23/pure23L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     637
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "pure23R-rake",
+    "title": "Starboard · Pure side",
+    "note": "Compare the shadow under the tip and the upper tangent beside the angled probe.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/pure23R-rake.webp",
+    "now": "frames/V23/pure23R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     637
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "glance23L",
+    "title": "Port · High quarter",
+    "note": "Inspect the left side of the collar and the fairing behind it.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/glance23L.webp",
+    "now": "frames/V23/glance23L.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     766
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "glance23R",
+    "title": "Starboard · High quarter",
+    "note": "Look at the seat of the angled tube under oblique light.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/glance23R.webp",
+    "now": "frames/V23/glance23R.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     766
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim23L",
+    "title": "Port · Collar",
+    "note": "The fine join now sits on the fuller edge. The little tab and stem follow the shoulder.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/rim23L.webp",
+    "now": "frames/V23/rim23L.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     955
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim23R",
+    "title": "Starboard · Collar",
+    "note": "Check the seal around the angled post and the narrow line between the two greys.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/rim23R.webp",
+    "now": "frames/V23/rim23R.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     955
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose23top",
+    "title": "From above",
+    "note": "The original width and longitudinal stations are held. Compare the two small projections.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/nose23top.webp",
+    "now": "frames/V23/nose23top.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     871
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chine23",
+    "title": "Aerial · Chin",
+    "note": "Check the short blade and the two cheek details on the new skin.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/chine23.webp",
+    "now": "frames/V23/chine23.webp",
+    "frame": 337,
+    "pixels": [
+     1280,
+     895
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chine23L-rake",
+    "title": "Port · Below",
+    "note": "Look along the underside for an abrupt shadow, gap or floating detail.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/chine23L-rake.webp",
+    "now": "frames/V23/chine23L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1280,
+     727
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "chine23R-rake",
+    "title": "Starboard · Below",
+    "note": "Check the crease ahead of the folded covers from the other direction.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/chine23R-rake.webp",
+    "now": "frames/V23/chine23R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1280,
+     727
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "nose23low-pair",
+    "title": "Below · Closed",
+    "note": "The forebody is fixed at the well rim. The two short inserts remain on either side of the blade.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/nose23low-pair.webp",
+    "now": "frames/V23/nose23low-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1280,
+     815
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip23",
+    "title": "Point",
+    "note": "The fine tip stays in place. The extra fullness tapers to the original last section.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/tip23.webp",
+    "now": "frames/V23/tip23.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     762
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "horizon23",
+    "title": "Raking view from ahead",
+    "note": "Look along the cone towards both side tabs and the glazing.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/horizon23.webp",
+    "now": "frames/V23/horizon23.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     699
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "front",
+    "title": "Ground · Lower arc",
+    "note": "Compare the depth of the chin above the leg and the small gaps each side.",
+    "limit": "The upper nose and glazing are cropped. The dark openings still sit wide.",
+    "ref": null,
+    "old": "frames/V23/before-front.webp",
+    "now": "frames/V23/front.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     527
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sideL",
+    "title": "Profile context",
+    "note": "Check the relative size of the nose against the complete aircraft.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V22/sideL.webp",
+    "now": "frames/V23/sideL.webp",
+    "frame": 1,
+    "pixels": [
+     1280,
+     453
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V22",
   "from": "V21",
   "title": "Belly markings between the gear bays",

@@ -23,6 +23,27 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'hal08': ((-1.81834, -0.02759, 2.45691), (0.99999, 0.00336, -0.00374), 8.61237, 800, 1.42229, 1, -0.4497),
+ 'hal08cut': ((-1.82044, -0.01386, 1.90814), (0.99999, 0.00336, -0.00374), 3.306342, 2083.843, 1.429017, 1, -0.4497),
+ 'taxiCut': ((1.13761, -0.05394, 1.93372), (0.99999, -0.00349, -0.00398), 2.344433, 1360.164, 1.242347, 1, -2.2693),
+ 'runCut': ((-0.42192, 0.11632, 1.53177), (0.99289, -0.0752, 0.09227), 2.820359, 1079.892, 1.253378, 1, -0.129),
+ 'yardCut': ((5.31679, -1.19252, 1.91041), (0.22545, 0.97327, -0.04367), 4.228561, 238.471, 1.874627, 1, 0.414),
+ 'roadCut': ((5.01026, 0.10561, 2.15874), (0.0048, 0.99968, 0.02473), 4.585665, 1160.440, 1.552901, 1, 1.3802),
+ 'bendCut': ((0.4692, 0.90239, 2.25431), (0.96935, -0.24517, -0.01574), 2.455561, 1059.937, 1.260437, 1, -3.1964),
+ 'axis23': ((4.79,0,1.88),(1.,0.,0.),1.55,0.,1.22,1,0.),
+ 'pure23L': ((5.22,0,1.93),(0.,1.,0.),3.56,0.,2.01,1,0.),
+ 'pure23R': ((5.22,0,1.93),(0.,-1.,0.),3.56,0.,2.01,1,0.),
+ 'rim23L': ((4.722,.235,2.108),(.57,.74,.36),1.242,88.,1.34,1,0.),
+ 'rim23R': ((4.722,-.235,2.108),(.57,-.74,.36),1.242,88.,1.34,1,0.),
+ 'chine23': ((4.662,.014,1.539),(.57,.138,-.62),1.421,70.,1.43,337,-3.),
+ 'chine23L': ((4.759,.178,1.559),(.25,.88,-.262),1.92,105.,1.76,337,-3.),
+ 'chine23R': ((4.759,-.178,1.559),(.25,-.88,-.262),1.92,105.,1.76,337,3.),
+ 'glance23L': ((4.873,.152,2.019),(.653,.731,.347),3.88,94.,1.67,1,0.),
+ 'glance23R': ((4.873,-.152,2.019),(.653,-.731,.347),3.88,94.,1.67,1,0.),
+ 'tip23': ((6.46,0.,1.752),(.48,-.869,.179),1.167,69.,1.68,1,-4.),
+ 'nose23top': ((4.73,0,2.137),(.238,.018,.94),1.772,76.,1.47,1,89.),
+ 'nose23low': ((4.73,0,1.699),(.308,.018,-.94),2.73,76.,1.57,337,89.),
+ 'horizon23': ((6.216,0,1.866),(.973,-.229,.101),2.096,52.,1.83,1,-3.),
  'bridge22': ((0.47906, -0.16575, 1.78628), (0.12023, 0.01738, -0.99259), 4.181620, 3011.765, 1.473988, 337, 99.6312),
  'strip22': ((0.53137, -0.01744, 1.79522), (0.12023, 0.01738, -0.99259), 2.566367, 4907.348, 1.857567, 337, 99.6312),
  'ridge22': ((1.30351, -0.16445, 1.88617), (0.12023, 0.01738, -0.99259), 7.006264, 1797.542, 2.199485, 337, 99.6312),
@@ -846,7 +867,7 @@ for job in jobs:
         for opened,state in ((True,"Open"),(False,"Closed")):
             obj=s.objects.get('SM_TJ_V1_Chute'+state+'_'+part)
             if obj:obj.hide_render=obj.hide_viewport=opened!=('!' in job)
-    ground.hide_render=k not in ('cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
+    ground.hide_render=k not in ('hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
     light(eye,'~' in job,'^' in job,eye[2]<-.43)
     if not ground.hide_render:
         bounce.data.energy=1.16 if '~' in job else 1.64

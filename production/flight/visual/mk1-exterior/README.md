@@ -151,3 +151,9 @@ Inspect `step20L`, `step20R` and both `curl21` views for a single clean edge. Ch
 Generate the single map with `.venv/bin/python -B "$A/keel_marks.py"`. Use `build.py` on the [V21](../../../evidence/mk1-exterior/log/V21.md) file and its digest with `keel_coat`. The original images remain packed. Check the `UV_V22_Keel` layer on the body, the packed data channels, the older line mask and the light falloff into the surrounding skin.
 
 Compare `'strip22+'`, `'fore22+'`, `'bridge22+'` and `'ridge22+'` with the three `belly78` views. Use both `tile22` sides in daylight and grazing light, then `ring22` and `diamond22` at close range. See the [two local registrations and open points](../../../evidence/mk1-exterior/log/V22.md).
+
+## V23 · Radome contour
+
+Run `build.py` on the [V22](../../../evidence/mk1-exterior/log/V22.md) file and digest with `nose_round`. The section adjustment keeps the tip, length and width. Only the small pale patches need new edges. Check their clearance and the coincident 40-point nose join during the build.
+
+Compare `hal08cut`, `taxiCut`, `runCut`, `bendCut`, `yardCut` and `roadCut` with their wider views. Use `nose23top`, `glance23L/R`, `chine23` and `'nose23low+'` to confirm the screen footprint and both lower squares. Check the seam in both rakes, then `tip23` and `horizon23`. Run the standard checks and sweeps. See [pixel readings and limitations](../../../evidence/mk1-exterior/log/V23.md).
