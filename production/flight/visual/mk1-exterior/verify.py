@@ -106,7 +106,7 @@ def upper52(a,b):
         assert r[:3]==q[:3]
         assert abs(r[3]+(r[2]-.166*r[0])*dz-q[3])<.000002
 
-def front_controls(a,b,stance=False,slide=False):
+def front_controls(a,b,stance=False,slide=False,narrow=False):
     """Independently predict the two pairs of corrected axes in root space."""
     assert a.keys()==b.keys()
     for name,orig in a.items():
@@ -121,6 +121,9 @@ def front_controls(a,b,stance=False,slide=False):
             # Left multiply by the half-turn and translate its origin.
             signs=(-1,1,-1,1)
             shift=(4.811,-side*.013,2.8113967,0)
+        elif narrow and name in ('FrontLeaf_L','FrontLeaf_R'):
+            signs=(1,1,1,1)
+            shift=(0,-side*.058,-.0233,0)
         elif name in ('FrontDoor_L','FrontDoor_R'):
             signs=(1,1,1,1)
             shift=(0,-side*.0066,.0033,0)
@@ -132,7 +135,7 @@ def front_controls(a,b,stance=False,slide=False):
                 expected=val*signs[i]+(shift[i] if j==3 else 0)
                 assert abs(b[name][i][j]-expected)<1e-6,(name,i,j,expected,b[name][i][j])
 
-def motion(name,mode,refit,stance=False,new_tread=False,slide=False):
+def motion(name,mode,refit,stance=False,new_tread=False,slide=False,narrow=False):
     m=read(W/f'tests/{name}-{mode}-full.json')
     assert m['sha256']==sha(W/f'models/{name}.blend') and m['nposes']==len(m['samples'])==491
     basefile=W/f'tests/v1c-{mode}-full.json'
@@ -162,12 +165,12 @@ def motion(name,mode,refit,stance=False,new_tread=False,slide=False):
             effort.extend(main_pose(a,b,new_tread))
         else:
             for k in ('frame','wheels'):assert a[k]==b[k],(a['frame'],k)
-        if refit:front_controls(a['controls'],b['controls'],stance,slide)
+        if refit:front_controls(a['controls'],b['controls'],stance,slide,narrow)
         else:assert a['controls']==b['controls'],a['frame']
     assert not m['contacts'] and not m['findings'],list(m['contacts'])
     if stance:
         return dict(frames=m['nposes'],checked=m['checked'],contacts=0,
-                    matched=['V14 nose controls','V20 main stance',*(['V52 nose slide'] if slide else []),'all other inherited controls','wheel bounds','tyre floor samples'],
+                    matched=['V14 nose controls','V20 main stance',*(['V52 nose slide'] if slide else []),*(['V54 long doors'] if narrow else []),'all other inherited controls','wheel bounds','tyre floor samples'],
                     front_tyre_delta=dict(tread49=new_tread,bounds=front_bounds,floor=front_floor),
                     max_error=dict(zip(('matrix','centre','bounds','floor'),[max(col) for col in zip(*effort)])))
     return dict(frames=m['nposes'],checked=m['checked'],contacts=0,matched=['V14 front axes and all original controls' if refit else 'controls','wheel bounds','tyre floor samples'])
@@ -214,6 +217,17 @@ TANK_POSE={'SM_TJ_'+stem+'_'+side:digest for stem in ('TankShell','TankGraphic',
                ('R','1a387da0dff216d70c00f057db8b0fbc1da355b60f2663abfa979a7f19c8212a'))}
 
 
+LEAF_POSE={
+    'CTRL_TJ_FrontLeaf_L':'0c55cec711ef37dba0217e3b9e0a0bb70cbed3f2cf7a0b2d102bee9974064f5f',
+    'CTRL_TJ_FrontLeaf_R':'73282804db966b55a7722394024202ccc5a6dd898ed9afa85cdecb01ade34843',
+    **{'SM_TJ_FrontLeaf'+k+'_'+side:h for k in ('','Edge','Inset') for side,h in (
+        ('L','d9530778d0368b161ff326fa3f2a2d0b15fe42d3dec7e0cc589dee6d87576670'),
+        ('R','6266a1a0a48cbb20d481d13c888175dd0c04d5dda280967a85342cf22a82761c'))}}
+
+def narrow_bay(model):
+    return all(model['transforms'].get(k)==v for k,v in LEAF_POSE.items())
+
+
 def wing_checks(name,original,parent,candidate,rec):
     changes=delta(original['transforms'],candidate['transforms'])
     def registered(side):
@@ -226,6 +240,9 @@ def wing_checks(name,original,parent,candidate,rec):
     refit='TJ • V14 • Nose lining' in candidate['packed']
     closer='pair_profile' in rec['modules'] or all(parent['transforms'].get(k)==v for k,v in TANK_POSE.items())
     expected=WING_POSE | (FRONT_POSE if refit else {}) | (TANK_POSE if closer else {})
+    if 'long_bay' in rec['modules'] or narrow_bay(parent):
+        assert narrow_bay(candidate)
+        expected.update(LEAF_POSE)
     if candidate['actions']!=original['actions']:
         assert refit and closer
         inherited={n:candidate['transforms'][n]for n in changes if n not in expected}
@@ -244,6 +261,8 @@ def wing_checks(name,original,parent,candidate,rec):
             assert candidate[key]==parent[key],key
     elif 'stance' in rec['modules']:
         assert len(delta(parent['transforms'],candidate['transforms']))==112
+    elif 'long_bay' in rec['modules']:
+        assert refit and set(delta(parent['transforms'],candidate['transforms']))==set(LEAF_POSE)
     elif 'return_frame' in rec['modules']:
         assert refit and set(delta(parent['transforms'],candidate['transforms']))==set(FRONT_POSE)
     else:
@@ -1398,7 +1417,31 @@ def review(name,parent):
         assert t['signed_volume']>0 and t['islands']==14 and t['nonmanifold_edges']==0
         assert t['inconsistent_winding']==t['zero_area_faces']==0
         assert b['uv'][n]['active']=='UV_Base'
-    motions={k:motion(name,k,refit,bool(stance),new_tread,slide) for k in ('clean','pair')}
+    if 'long_bay' in rec['modules']:
+        assert rec['modules']==['long_bay'] and not added and narrow_bay(b)
+        shell='SM_TJ_Body'
+        cover=['SM_TJ_FrontLeaf_'+side for side in 'LR']
+        edited=[n for n in LEAF_POSE if n.startswith('SM_TJ_')]
+        well=['SM_TJ_FrontWell'+suffix for suffix in ('','Back','Border','Lip')]
+        assert changed==sorted([shell,*edited,*well])
+        assert delta(p['topology'],b['topology'])==sorted([shell,*[n for n in edited if 'Edge' not in n]])
+        assert delta(p['face_slots'],b['face_slots'])==[shell]
+        assert delta(p['uv'],b['uv'])==[shell,*cover]
+        assert delta(p['material_digests'],b['material_digests'])==['M_TJ_V1_ChinPale']
+        assert delta(p['trees'],b['trees'])==['materials/M_TJ_V1_ChinPale/node_tree']
+        for k in ('actions','materials','objects','images','visibility','owners','packed','emission'):
+            assert p[k]==b[k],k
+        for k in ('vertices','polygons','triangles','boundary_edges','nonmanifold_edges'):
+            expected={'vertices':16,'polygons':14,'triangles':36,'boundary_edges':-4,'nonmanifold_edges':-4}
+            assert b['topology'][shell][k]==p['topology'][shell][k]+expected[k]
+        for key in (shell,*edited,*well):
+            if key in b['topology']:
+                t=b['topology'][key]
+                assert not any(t[k] for k in ('zero_area_faces','zero_length_edges',
+                                              'inconsistent_winding','multi_face_edges','isolated_vertices'))
+        assert len(b['uv'][shell]['layers'])==7 and b['topology'][shell]['islands']==1
+        assert b['topology'][shell]['boundary_edges']==122
+    motions={k:motion(name,k,refit,bool(stance),new_tread,slide,narrow_bay(b)) for k in ('clean','pair')}
     turn=None
     if set(rec['modules']) & {'nose_rim','nose_rubber','nose_tread','wheel_seat'}:
         turn=read(W/f'tests/{name}-roll.json')

@@ -293,3 +293,7 @@ Apply `slide` alone on V51. Run `slide_check.py` on the saved result before `ver
 ## V53 · The small tab behind the nose leg
 
 Apply `brace_clip` once after V52. The retained sleeve and upper line on `FrontBrace` carry the existing paint attribute, UVs and original action. The single rolled lip replaces the earlier four nested shells. Compare the free end against f01134, `portSpur+`, `clip52R@217`, `bar52R@217` and `post53B`. Check the 14 connected pieces in all 31 sampled gear poses before approving the visual change.
+
+## V54 · Forward opening
+
+Apply `long_bay` once to V53. Inspect `leaf36+` against `nose36+`, both `twist54` rakes and `plane54` at 303, 316, 324, 329, 483, 494 and 502. The pivot change is in the parent matrices. All action curves must remain unchanged. `verify.py` tests the two translated controls in both full motion reports. Pay particular attention to both raised wheel surrounds near 303–304 and 502–503. The original quick sample skips those short intervals.

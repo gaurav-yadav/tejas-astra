@@ -1,5 +1,642 @@
 const BOOK=[
  {
+  "id": "V54",
+  "from": "V53",
+  "title": "36 · A narrower opening under the nose",
+  "short": "Nose opening",
+  "sha": "a42f7e6706b002013eda377480e8b1a206137134e40475e4caae67a4267240e9",
+  "shots": [
+   {
+    "id": "leaf36-pair",
+    "title": "36 · Closed nose",
+    "note": "Follow the long cover forward from the two marked plates. Its narrow visible edge now follows the actual cut. The pale squares ahead pick up a little more light.",
+    "limit": "Both model images shift 46 pixels right and 4 down at source scale to line up the forward end. See the unshifted nose for the remaining error.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      2054,
+      1318,
+      766,
+      327
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V53/leaf36-pair.webp",
+    "now": "frames/V54/leaf36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     492
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose36-pair",
+    "title": "36 · Unshifted nose",
+    "note": "Compare the dark blade, small stencils, paired white marks and radome break in the fit for the entire aircraft.",
+    "limit": "The marked pair and the blade sit aft in this fit. The door group looks longer. Camera, posture and aircraft identity limit the estimate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      1870,
+      1140,
+      1620,
+      706
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V53/nose36-pair.webp",
+    "now": "frames/V54/nose36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     502
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "field36-pair",
+    "title": "36 · Local alignment",
+    "note": "Compare the width across the short pair with the width across the forward field. The axial line stays lighter than the port seam.",
+    "limit": "Both model images shift 46 pixels right and 4 down at source scale to line up the forward end. See the unshifted nose for the remaining error.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      2030,
+      1140,
+      1420,
+      670
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V53/field36-pair.webp",
+    "now": "frames/V54/field36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     544
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "block36-pair",
+    "title": "47 s · Hanging plate",
+    "note": "Use the lettering and dark disc to locate the fixed end of the revised opening behind the hanging plate. The visible short plate is unchanged.",
+    "limit": "The camera holds the near-side tyre. Lighting, plate shadow and projection differ. The folded return at the forward edge is estimated.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      881,
+      972,
+      887,
+      540
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V53/block36-pair.webp",
+    "now": "frames/V54/block36-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     701
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank36-pair",
+    "title": "14:16 · Aircraft fit",
+    "note": "Start at the radome break and pale wing edges. Check how much of the nose group survives at aircraft scale.",
+    "limit": "Uncalibrated long lens. Overall proportions, roll and framing are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V53/bank36-pair.webp",
+    "now": "frames/V54/bank36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "air36-pair",
+    "title": "14:16 · Change in bank",
+    "note": "See the whole second view before judging the locally aligned crop.",
+    "limit": "Adjacent frames of one aircraft do not establish a fleet-wide configuration.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.48",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V53/air36-pair.webp",
+    "now": "frames/V54/air36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fieldsoft",
+    "title": "Straight underside",
+    "note": "Follow the level of the skin through the narrower corner. Look for the former extra frame around the long field.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/fieldsoft.webp",
+    "now": "frames/V54/fieldsoft.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     376
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fieldsoft-rake",
+    "title": "Raking light",
+    "note": "Follow the level of the skin through the narrower corner. Look for the former extra frame around the long field.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/fieldsoft-rake.webp",
+    "now": "frames/V54/fieldsoft-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     376
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "twinpale",
+    "title": "The two pale marks",
+    "note": "Inspect the brighter paint against the shaded skin. Both squares keep their old positions.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/twinpale.webp",
+    "now": "frames/V54/twinpale.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     582
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tipLow",
+    "title": "Starboard lower nose",
+    "note": "Inspect the brighter paint against the shaded skin. Both squares keep their old positions.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/tipLow.webp",
+    "now": "frames/V54/tipLow.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     523
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "frontedge",
+    "title": "Port edge",
+    "note": "Follow the level of the skin through the narrower corner. Look for the former extra frame around the long field.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/frontedge.webp",
+    "now": "frames/V54/frontedge.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     430
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "longside",
+    "title": "Starboard edge",
+    "note": "Follow the level of the skin through the narrower corner. Look for the former extra frame around the long field.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/longside.webp",
+    "now": "frames/V54/longside.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     430
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "twist54L-rake",
+    "title": "Port from behind",
+    "note": "Follow the level of the skin through the narrower corner. Look for the former extra frame around the long field.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/twist54L-rake.webp",
+    "now": "frames/V54/twist54L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     561
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "twist54R-rake",
+    "title": "Starboard from behind",
+    "note": "Follow the level of the skin through the narrower corner. Look for the former extra frame around the long field.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/twist54R-rake.webp",
+    "now": "frames/V54/twist54R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     561
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "keelL-rake",
+    "title": "Port end joint",
+    "note": "Follow the level of the skin through the narrower corner. Look for the former extra frame around the long field.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/keelL-rake.webp",
+    "now": "frames/V54/keelL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     696
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "keelR-rake",
+    "title": "Starboard end joint",
+    "note": "Follow the level of the skin through the narrower corner. Look for the former extra frame around the long field.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/keelR-rake.webp",
+    "now": "frames/V54/keelR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     696
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "tgroove",
+    "title": "Across the transition",
+    "note": "Follow the level of the skin through the narrower corner. Look for the former extra frame around the long field.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/tgroove.webp",
+    "now": "frames/V54/tgroove.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     640
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plate54",
+    "title": "Across the long cut",
+    "note": "Follow the level of the skin through the narrower corner. Look for the former extra frame around the long field.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/plate54.webp",
+    "now": "frames/V54/plate54.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     539
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plate54-rake",
+    "title": "Upper lip in raking light",
+    "note": "Follow the level of the skin through the narrower corner. Look for the former extra frame around the long field.",
+    "limit": "Diagnostic view. The exact width, seam depth and relative brightness come from visual judgement.",
+    "ref": null,
+    "old": "frames/V53/plate54-rake.webp",
+    "now": "frames/V54/plate54-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     539
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "deckLow",
+    "title": "Nose gear from below · 284",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/deckLow.webp",
+    "now": "frames/V54/deckLow.webp",
+    "frame": 284,
+    "pixels": [
+     1152,
+     621
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fairLow",
+    "title": "Port door open · 276",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/fairLow.webp",
+    "now": "frames/V54/fairLow.webp",
+    "frame": 276,
+    "pixels": [
+     1152,
+     714
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fairOut",
+    "title": "Starboard door open · 276",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/fairOut.webp",
+    "now": "frames/V54/fairOut.webp",
+    "frame": 276,
+    "pixels": [
+     1152,
+     714
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft54",
+    "title": "Into the bay · 306",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/aft54.webp",
+    "now": "frames/V54/aft54.webp",
+    "frame": 306,
+    "pixels": [
+     1152,
+     838
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "front54",
+    "title": "Back out of the bay · 316",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/front54.webp",
+    "now": "frames/V54/front54.webp",
+    "frame": 316,
+    "pixels": [
+     1152,
+     886
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plane54",
+    "title": "Twin wheels passing · 306",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/plane54.webp",
+    "now": "frames/V54/plane54.webp",
+    "frame": 306,
+    "pixels": [
+     1152,
+     757
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plane54-316",
+    "title": "Wheels inside · 316",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/plane54-316.webp",
+    "now": "frames/V54/plane54-316.webp",
+    "frame": 316,
+    "pixels": [
+     1152,
+     757
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plane54-324",
+    "title": "Partway closed · 324",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/plane54-324.webp",
+    "now": "frames/V54/plane54-324.webp",
+    "frame": 324,
+    "pixels": [
+     1152,
+     757
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plane54-329",
+    "title": "Near closure · 329",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/plane54-329.webp",
+    "now": "frames/V54/plane54-329.webp",
+    "frame": 329,
+    "pixels": [
+     1152,
+     757
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plane54-483",
+    "title": "Return · Opening · 483",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/plane54-483.webp",
+    "now": "frames/V54/plane54-483.webp",
+    "frame": 483,
+    "pixels": [
+     1152,
+     757
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plane54-494",
+    "title": "Return · Wheel passage · 494",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/plane54-494.webp",
+    "now": "frames/V54/plane54-494.webp",
+    "frame": 494,
+    "pixels": [
+     1152,
+     757
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft54-303",
+    "title": "Inside from ahead · 303",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/aft54-303.webp",
+    "now": "frames/V54/aft54-303.webp",
+    "frame": 303,
+    "pixels": [
+     1152,
+     838
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plane54-303",
+    "title": "Across the wheels · 303",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/plane54-303.webp",
+    "now": "frames/V54/plane54-303.webp",
+    "frame": 303,
+    "pixels": [
+     1152,
+     757
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "front54-502",
+    "title": "Inside from behind · 502",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/front54-502.webp",
+    "now": "frames/V54/front54-502.webp",
+    "frame": 502,
+    "pixels": [
+     1152,
+     886
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plane54-502",
+    "title": "Wheel return · 502",
+    "note": "Check the slimmer inset, rim, and space around both wheels with the doors turning on their adjusted centres.",
+    "limit": "The interior and timing are provisional. No matching photograph fixes the shape of the inside trim.",
+    "ref": null,
+    "old": "frames/V53/plane54-502.webp",
+    "now": "frames/V54/plane54-502.webp",
+    "frame": 502,
+    "pixels": [
+     1152,
+     757
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V53",
   "from": "V52",
   "title": "The free edge behind the nose leg",
