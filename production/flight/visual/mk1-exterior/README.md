@@ -313,3 +313,7 @@ Generate `recess_art.py` with the private art directory as its argument. Apply `
 ## V58 · Optional tank finish
 
 Use `shell_bands.py` with the private art directory containing `V9-shell.png`. Keep `V9-tank-print.png` for verification. Apply `shell_finish` to V57. Inspect `cap58RV+`, `band58RV+`, `tip58AW+`, both `pin58` rakes and both `upper58` soft views. Recheck `sgpWall+`, `broadside+`, `nearApron+` and both versions of `bank36`. The new art replaces the packed finish of the optional pair in place. All six existing channel bindings still share it. The marking layer must match V9 exactly.
+
+## V59 · Wing undersides
+
+Run `trailing_satin.py` and `fixed_satin.py` with the private art folder as argument. Keep `V8-rear-wing.png` and `V17-lower-wash.png` for input and verification. Apply `wing_satin` to V58. The V8 UVs use absolute span at frame 1. Measure from the saved layer on both moving skins, since the object axes are angled. Compare `field59A33+` and `field59A35+` to both `glint59` views, then check `low59R~`, `low59L~`, `step59` at 373 and 421, `roll18a`, `roll18b` and the two `high59` controls. The illumination in the alternate pair is intentionally different from the local estimate.

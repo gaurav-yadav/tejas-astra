@@ -1,5 +1,690 @@
 const BOOK=[
  {
+  "id": "V59",
+  "from": "V58",
+  "title": "Reflections on the lower wing panels",
+  "short": "Lower wing in the roll",
+  "sha": "b6ec48975c0d6ca22761c4efcc96fe69d9d2011c4176cad3f034bb2bbb1c9a90",
+  "shots": [
+   {
+    "id": "field59A35-pair",
+    "title": "14:16.481 · Lower starboard wing",
+    "note": "Compare the broad, pale strips behind the roundel with the quieter fixed skin beside it. Use the tank tip and its shadow to judge the sun estimate.",
+    "limit": "Sun estimated from the trailing tank tip and shadow. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      380,
+      386,
+      1396,
+      961
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/field59A35-pair.webp",
+    "now": "frames/V59/field59A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     705
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "field59A33-pair",
+    "title": "14:16.397 · Lower starboard wing",
+    "note": "Compare the broad, pale strips behind the roundel with the quieter fixed skin beside it. Use the tank tip and its shadow to judge the sun estimate.",
+    "limit": "Sun estimated from the trailing tank tip and shadow. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      405,
+      303,
+      1396,
+      961
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/field59A33-pair.webp",
+    "now": "frames/V59/field59A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     705
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft59A35-pair",
+    "title": "14:16.481 · Outer trailing panel",
+    "note": "Follow the patches across the moving skin. The bands break and fade before the inner joint.",
+    "limit": "Sun estimated from the trailing tank tip and shadow. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      403,
+      424,
+      656,
+      879
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/aft59A35-pair.webp",
+    "now": "frames/V59/aft59A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     1372
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft59A33-pair",
+    "title": "14:16.397 · Outer trailing panel",
+    "note": "Follow the patches across the moving skin. The bands break and fade before the inner joint.",
+    "limit": "Sun estimated from the trailing tank tip and shadow. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      424,
+      325,
+      656,
+      879
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/aft59A33-pair.webp",
+    "now": "frames/V59/aft59A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     1372
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "seam59A35-pair",
+    "title": "14:16.481 · Either side of the split",
+    "note": "Look at the changes in sheen as the inner and outer panels meet. The moving parts keep their existing separation.",
+    "limit": "Sun estimated from the trailing tank tip and shadow. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      392,
+      818,
+      953,
+      476
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/seam59A35-pair.webp",
+    "now": "frames/V59/seam59A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     511
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "seam59A33-pair",
+    "title": "14:16.397 · Either side of the split",
+    "note": "Look at the changes in sheen as the inner and outer panels meet. The moving parts keep their existing separation.",
+    "limit": "Sun estimated from the trailing tank tip and shadow. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      413,
+      795,
+      953,
+      476
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/seam59A33-pair.webp",
+    "now": "frames/V59/seam59A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     511
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint59A35-pair",
+    "title": "14:16.481 · Alternate sun direction",
+    "note": "See which marks change when the sun moves closer to the viewing axis. The tank shadow shifts too.",
+    "limit": "Diagnostic light. Its placement is deliberate and differs from the photo. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      380,
+      386,
+      1396,
+      961
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/glint59A35-pair.webp",
+    "now": "frames/V59/glint59A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     705
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint59A33-pair",
+    "title": "14:16.397 · Alternate sun direction",
+    "note": "See which marks change when the sun moves closer to the viewing axis. The tank shadow shifts too.",
+    "limit": "Diagnostic light. Its placement is deliberate and differs from the photo. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      405,
+      303,
+      1396,
+      961
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/glint59A33-pair.webp",
+    "now": "frames/V59/glint59A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     705
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "full59A35-pair",
+    "title": "14:16.481 · Full roll",
+    "note": "Check how quiet the changes remain at aircraft scale. Follow the light from the uppermost wing in the picture to the opposite side.",
+    "limit": "Sun estimated from the trailing tank tip and shadow. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/full59A35-pair.webp",
+    "now": "frames/V59/full59A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     576
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "full59A33-pair",
+    "title": "14:16.397 · Full roll",
+    "note": "Check how quiet the changes remain at aircraft scale. Follow the light from the uppermost wing in the picture to the opposite side.",
+    "limit": "Sun estimated from the trailing tank tip and shadow. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/full59A33-pair.webp",
+    "now": "frames/V59/full59A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     576
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "far59A35-pair",
+    "title": "14:16.481 · Far wing",
+    "note": "Use the second wing to inspect the shared paint under a different angle of reflected light.",
+    "limit": "Sun estimated from the trailing tank tip and shadow. The subtitle and crop obscure part of this wing. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      397,
+      1505,
+      1372,
+      652
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/far59A35-pair.webp",
+    "now": "frames/V59/far59A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     487
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "far59A33-pair",
+    "title": "14:16.397 · Far wing",
+    "note": "Use the second wing to inspect the shared paint under a different angle of reflected light.",
+    "limit": "Sun estimated from the trailing tank tip and shadow. The subtitle and crop obscure part of this wing. Two frames of a single roll. Fit, sun and exposure are approximate. The underwing configuration differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      414,
+      1499,
+      1372,
+      651
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V58/far59A33-pair.webp",
+    "now": "frames/V59/far59A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     486
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "roll18a",
+    "title": "08:41.02 · Without tanks",
+    "note": "Check that the wipe marks recede across the whole wing away from the reflection.",
+    "limit": "Different aircraft and fit. The camera favours the overall outline. The fine finish cannot be recovered from this image.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0521.jpg",
+     "crop": [
+      1411,
+      842,
+      1279,
+      840
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "08:41.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=521s"
+    },
+    "old": "frames/V58/roll18a.webp",
+    "now": "frames/V59/roll18a.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     673
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "roll18b",
+    "title": "08:41.98 · Without tanks",
+    "note": "Check that the wipe marks recede across the whole wing away from the reflection.",
+    "limit": "Different aircraft and fit. The camera favours the overall outline. The fine finish cannot be recovered from this image.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0522.jpg",
+     "crop": [
+      1427,
+      799,
+      1394,
+      922
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "08:41.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=521s"
+    },
+    "old": "frames/V58/roll18b.webp",
+    "now": "frames/V59/roll18b.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     677
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "roll59R",
+    "title": "Crossing the joint · Starboard",
+    "note": "Check how the uneven sheen of the moving panels meets the fixed wing.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/roll59R.webp",
+    "now": "frames/V59/roll59R.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     744
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "roll59L",
+    "title": "Crossing the joint · Port",
+    "note": "Check how the uneven sheen of the moving panels meets the fixed wing.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/roll59L.webp",
+    "now": "frames/V59/roll59L.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     744
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low59R",
+    "title": "Direct reflection · Starboard",
+    "note": "Look across the outer panel and the area near the roundel. Broad streaks should stop short of the seam.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/low59R.webp",
+    "now": "frames/V59/low59R.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     839
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low59L",
+    "title": "Direct reflection · Port",
+    "note": "Look across the outer panel and the area near the roundel. Broad streaks should stop short of the seam.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/low59L.webp",
+    "now": "frames/V59/low59L.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     839
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink59R",
+    "title": "Roundel · Starboard",
+    "note": "Judge the relief, the roundel edge and the leading trim. No ink was added.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/ink59R.webp",
+    "now": "frames/V59/ink59R.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     661
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink59L",
+    "title": "Roundel · Port",
+    "note": "Judge the relief, the roundel edge and the leading trim. No ink was added.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/ink59L.webp",
+    "now": "frames/V59/ink59L.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     661
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "step59R",
+    "title": "Deflected · Starboard",
+    "note": "Trace the two moving panels and their split. The gloss changes as the surfaces tilt.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/step59R.webp",
+    "now": "frames/V59/step59R.webp",
+    "frame": 373,
+    "pixels": [
+     1024,
+     586
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "step59L",
+    "title": "Deflected · Port",
+    "note": "Trace the two moving panels and their split. The gloss changes as the surfaces tilt.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/step59L.webp",
+    "now": "frames/V59/step59L.webp",
+    "frame": 373,
+    "pixels": [
+     1024,
+     586
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "step59R-421",
+    "title": "Opposite pose · Starboard",
+    "note": "Follow the panel ends and check the seam through a second deflection.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/step59R-421.webp",
+    "now": "frames/V59/step59R-421.webp",
+    "frame": 421,
+    "pixels": [
+     1024,
+     586
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "step59L-421",
+    "title": "Opposite pose · Port",
+    "note": "Follow the panel ends and check the seam through a second deflection.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/step59L-421.webp",
+    "now": "frames/V59/step59L-421.webp",
+    "frame": 421,
+    "pixels": [
+     1024,
+     586
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low59R-shade",
+    "title": "Shade · Starboard",
+    "note": "Check how much finish remains with the light softened.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/low59R-shade.webp",
+    "now": "frames/V59/low59R-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     839
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "low59L-shade",
+    "title": "Shade · Port",
+    "note": "Check how much finish remains with the light softened.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/low59L-shade.webp",
+    "now": "frames/V59/low59L-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     839
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "roll59R-rake",
+    "title": "Grazing · Starboard",
+    "note": "Watch the change along the trailing edge with the light coming from the side.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/roll59R-rake.webp",
+    "now": "frames/V59/roll59R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     744
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "roll59L-rake",
+    "title": "Grazing · Port",
+    "note": "Watch the change along the trailing edge with the light coming from the side.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/roll59L-rake.webp",
+    "now": "frames/V59/roll59L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     744
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "high59R",
+    "title": "Upper surface control · Starboard",
+    "note": "Check the same wing from above. The lower sheen should stay out of the upper artwork.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/high59R.webp",
+    "now": "frames/V59/high59R.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     757
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "high59L",
+    "title": "Upper surface control · Port",
+    "note": "Check the same wing from above. The lower sheen should stay out of the upper artwork.",
+    "limit": "Studio lighting. Both wings share each of the two surface maps. Wipe positions and strength are estimates.",
+    "ref": null,
+    "old": "frames/V58/high59L.webp",
+    "now": "frames/V59/high59L.webp",
+    "frame": 337,
+    "pixels": [
+     1024,
+     757
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V58",
   "from": "V57",
   "title": "Paint and reflections on the optional tanks",

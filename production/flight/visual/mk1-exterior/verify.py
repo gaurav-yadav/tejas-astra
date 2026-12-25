@@ -329,6 +329,30 @@ def check_images(name,original,parent,b,rec):
         assert delta(parent['material_digests'],b['material_digests'])==finish['changed']==[
             'M_TJ_V9Cylinder_V1_TankShell','M_TJ_V9Wall_V9_TankScallop','M_TJ_V9_TankCap']
         assert b['packed']['TJ • V9 • Tank markings']==sha(W/'art'/'V9-tank-print.png')
+    elif 'wing_satin' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        assert rec['modules']==['wing_satin'] and not rec['added']
+        assert set(parent)==set(b) and set(delta(parent,b))=={'file','source','images','packed'}
+        replacements={'TJ • V8 • Rear wing finish':('V8-rear-wing.png','V59-trailing.png'),
+                      'TJ • V17 • Lower wash':('V17-lower-wash.png','V59-fixed.png')}
+        for piece in ('trailing','fixed'):
+            record=rec['changes']['wing_satin'][piece]
+            key=record['image']
+            assert b['image_materials'][key]==record['hosts']
+            assert b['packed'][key]==record['digest']
+            before,after=[np.asarray(Image.open(W/'art'/x),dtype='i') for x in replacements[key]]
+            assert before.shape==after.shape
+            diff=after-before
+            y,x=np.where((diff!=0).any(axis=2))
+            assert not diff[:,:,2].any()
+            if piece=='trailing':
+                assert x.min()>670 and y.min()>640
+                assert np.abs(diff[:,:,0]).max()<=12 and np.abs(diff[:,:,1]).max()<=47
+                assert np.array_equal(before[:,:,0]>188,after[:,:,0]>188)
+            else:
+                assert x.max()<827 and y.max()<774
+                assert not diff[:,:,0].any() and np.abs(diff[:,:,1]).max()<=29
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])

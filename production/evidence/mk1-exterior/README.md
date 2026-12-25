@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V58** · Paint and reflections on the optional tanks
+**Current file · V59** · Reflections on the lower wing panels
 
 ```text
-e011d3bf83de131883994e15f00b47e7195a2f2ab044e8d31fba8907574708b7
+b6ec48975c0d6ca22761c4efcc96fe69d9d2011c4176cad3f034bb2bbb1c9a90
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V59](log/V59.md) | Reflections on the lower wing panels | [30 matched pairs](review.html#V59/field59A35-pair/photo) · [First still](frames/V59/field59A35-pair.webp) | [File and checks](log/V59.json) |
 | [V58](log/V58.md) | Paint and reflections on the optional tanks | [32 matched pairs](review.html#V58/cap58RV-pair/photo) · [First still](frames/V58/cap58RV-pair.webp) | [File and checks](log/V58.json) |
 | [V57](log/V57.md) | Inside the raised airbrakes | [26 matched pairs](review.html#V57/inner57UV/photo) · [First still](frames/V57/inner57UV.webp) | [File and checks](log/V57.json) |
 | [V56](log/V56.md) | Airbrake tabs and matching cutouts | [36 matched pairs](review.html#V56/edge56AW/photo) · [First still](frames/V56/edge56AW.webp) | [File and checks](log/V56.json) |
