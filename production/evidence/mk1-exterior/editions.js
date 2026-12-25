@@ -1,5 +1,774 @@
 const BOOK=[
  {
+  "id": "V68",
+  "from": "V67",
+  "title": "The slanted scoops beside the spine",
+  "short": "Side scoops",
+  "sha": "ac34765e4baa0cc3e4b5f20c86f92becbe51d463949270743fdef4fb48aad709",
+  "shots": [
+   {
+    "id": "hood68AW-pair",
+    "title": "01:44.021 · left",
+    "note": "Follow the shadow at the foot of the sloping dark opening and the long tapered cheek behind it. Compare the underline and distance to the nearest seam.",
+    "limit": "LA-5022. Framing shifted 132 source pixels left and 32 down to compare the mouth. The wide view retains the original fit. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      946,
+      265,
+      510,
+      396
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V67/hood68AW-pair.webp",
+    "now": "frames/V68/hood68AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     815
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "hood68FW-pair",
+    "title": "01:40.017 · left",
+    "note": "The angle reveals the inside of the lip. Follow the dark line along the bottom and check how much of the trailing cheek remains.",
+    "limit": "LA-5022. Framing shifted 27 source pixels right and 14 down to compare the mouth. The wide view retains the original fit. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1453,
+      657,
+      487,
+      373
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V67/hood68FW-pair.webp",
+    "now": "frames/V68/hood68FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     804
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "hood68BR-pair",
+    "title": "01:45.522 · left",
+    "note": "From nearly abeam, the lip becomes a thin dark bar. Compare the depth of the taper and the short line below it.",
+    "limit": "LA-5022. Framing shifted 26 source pixels left and 18 down to compare the mouth. The wide view retains the original fit. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      1291,
+      231,
+      627,
+      426
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V67/hood68BR-pair.webp",
+    "now": "frames/V68/hood68BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     713
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "hood68RV-pair",
+    "title": "14:01.007 · right",
+    "note": "The yellow number sits below the little opening. The pale circle ahead should have one outline. Compare the darker corner in the photo with the wider side face on the model.",
+    "limit": "LA-5021. Framing shifted 29 source pixels left and 15 up to compare the mouth. The wide view retains the original fit. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1130,
+      1132,
+      398,
+      266
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V67/hood68RV-pair.webp",
+    "now": "frames/V68/hood68RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     702
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wide68AW-pair",
+    "title": "Wider · 01:44.021 · left",
+    "note": "Follow the shadow at the foot of the sloping dark opening and the long tapered cheek behind it. Compare the underline and distance to the nearest seam.",
+    "limit": "LA-5022. Unshifted wider fit. The scoop, spine and painted marks drift against one another. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      582,
+      0,
+      1442,
+      697
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V67/wide68AW-pair.webp",
+    "now": "frames/V68/wide68AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     508
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wide68FW-pair",
+    "title": "Wider · 01:40.017 · left",
+    "note": "The angle reveals the inside of the lip. Follow the dark line along the bottom and check how much of the trailing cheek remains.",
+    "limit": "LA-5022. Unshifted wider fit. The scoop, spine and painted marks drift against one another. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1179,
+      384,
+      933,
+      598
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V67/wide68FW-pair.webp",
+    "now": "frames/V68/wide68FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     673
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wide68BR-pair",
+    "title": "Wider · 01:45.522 · left",
+    "note": "From nearly abeam, the lip becomes a thin dark bar. Compare the depth of the taper and the short line below it.",
+    "limit": "LA-5022. Unshifted wider fit. The scoop, spine and painted marks drift against one another. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      840,
+      0,
+      1260,
+      715
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V67/wide68BR-pair.webp",
+    "now": "frames/V68/wide68BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     596
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wide68RV-pair",
+    "title": "Wider · 14:01.007 · right",
+    "note": "The yellow number sits below the little opening. The pale circle ahead should have one outline. Compare the darker corner in the photo with the wider side face on the model.",
+    "limit": "LA-5021. Unshifted wider fit. The scoop, spine and painted marks drift against one another. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      887,
+      1045,
+      904,
+      405
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V67/wide68RV-pair.webp",
+    "now": "frames/V68/wide68RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     470
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "side55AW-pair",
+    "title": "48 · Left fin base",
+    "note": "Look below the central rise, between the red spot and the small number. The scoop is a dark taper at this distance.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      464,
+      0,
+      3376,
+      1056
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V67/side55AW-pair.webp",
+    "now": "frames/V68/side55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     328
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fortyEight-pair",
+    "title": "48 · Original fit",
+    "note": "Look below the central rise, between the red spot and the small number. The scoop is a dark taper at this distance.",
+    "limit": "Earlier full fit. The undercut, light direction and number of weathered spots are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      112,
+      0,
+      3550,
+      1430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V67/fortyEight-pair.webp",
+    "now": "frames/V68/fortyEight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     423
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "trim68AW-pair",
+    "title": "Edge · 01:44.021 · left",
+    "note": "Follow the shadow at the foot of the sloping dark opening and the long tapered cheek behind it. Compare the underline and distance to the nearest seam.",
+    "limit": "LA-5022. Framing shifted 132 source pixels left and 32 down to compare the mouth. The wide view retains the original fit. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      975,
+      308,
+      377,
+      273
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V67/trim68AW-pair.webp",
+    "now": "frames/V68/trim68AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     760
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "trim68FW-pair",
+    "title": "Edge · 01:40.017 · left",
+    "note": "The angle reveals the inside of the lip. Follow the dark line along the bottom and check how much of the trailing cheek remains.",
+    "limit": "LA-5022. Framing shifted 27 source pixels right and 14 down to compare the mouth. The wide view retains the original fit. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1529,
+      728,
+      313,
+      233
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V67/trim68FW-pair.webp",
+    "now": "frames/V68/trim68FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     782
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "trim68BR-pair",
+    "title": "Edge · 01:45.522 · left",
+    "note": "From nearly abeam, the lip becomes a thin dark bar. Compare the depth of the taper and the short line below it.",
+    "limit": "LA-5022. Framing shifted 26 source pixels left and 18 down to compare the mouth. The wide view retains the original fit. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      1336,
+      274,
+      426,
+      290
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V67/trim68BR-pair.webp",
+    "now": "frames/V68/trim68BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     715
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "trim68RV-pair",
+    "title": "Edge · 14:01.007 · right",
+    "note": "The yellow number sits below the little opening. The pale circle ahead should have one outline. Compare the darker corner in the photo with the wider side face on the model.",
+    "limit": "LA-5021. Framing shifted 29 source pixels left and 15 up to compare the mouth. The wide view retains the original fit. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1248,
+      1186,
+      218,
+      161
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V67/trim68RV-pair.webp",
+    "now": "frames/V68/trim68RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     775
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dark68AW-pair",
+    "title": "Low sun · 01:44.021 · left",
+    "note": "Follow the shadow at the foot of the sloping dark opening and the long tapered cheek behind it. Compare the underline and distance to the nearest seam.",
+    "limit": "LA-5022. Framing shifted 132 source pixels left and 32 down to compare the mouth. The wide view retains the original fit. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      946,
+      265,
+      510,
+      396
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V67/dark68AW-pair.webp",
+    "now": "frames/V68/dark68AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     815
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dark68FW-pair",
+    "title": "Low sun · 01:40.017 · left",
+    "note": "The angle reveals the inside of the lip. Follow the dark line along the bottom and check how much of the trailing cheek remains.",
+    "limit": "LA-5022. Framing shifted 27 source pixels right and 14 down to compare the mouth. The wide view retains the original fit. Light and lens are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1453,
+      657,
+      487,
+      373
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V67/dark68FW-pair.webp",
+    "now": "frames/V68/dark68FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     804
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "light55AW-pair",
+    "title": "48 · Low sun",
+    "note": "Look below the central rise, between the red spot and the small number. The scoop is a dark taper at this distance.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      464,
+      0,
+      3376,
+      1056
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V67/light55AW-pair.webp",
+    "now": "frames/V68/light55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     328
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flashL-pair",
+    "title": "Closer · Full strip",
+    "note": "Look below the central rise, between the red spot and the small number. The scoop is a dark taper at this distance.",
+    "limit": "Earlier fit. The face of the hood is greatly foreshortened. Light and viewing angle remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      3360,
+      900
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V67/flashL-pair.webp",
+    "now": "frames/V68/flashL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     281
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "finFly-pair",
+    "title": "Opposite side · Original fit",
+    "note": "Trace the right upper flank toward the front. The bright disc and the small dark patch are well separated from the silver insert.",
+    "limit": "Earlier full fit. The undercut, light direction and number of weathered spots are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      173,
+      1108,
+      1410,
+      364
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V67/finFly-pair.webp",
+    "now": "frames/V68/finFly-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     271
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "metal19",
+    "title": "Different serial",
+    "note": "Check the shoulder below the hump in the reverse view. Only a partial edge is visible.",
+    "limit": "LA-5019 from behind. Bright reflection, cropped return and a different serial.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2620,
+      380,
+      760,
+      456
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V67/metal19.webp",
+    "now": "frames/V68/metal19.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     630
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shelf68L",
+    "title": "Port · Seated edge",
+    "note": "Check the dark cheek, the sloping lip and the gap to the number below it.",
+    "limit": "Inspection on the saved game mesh. Small folds, depth and finish are provisional. The opposite side has less photo coverage.",
+    "ref": null,
+    "old": "frames/V67/shelf68L.webp",
+    "now": "frames/V68/shelf68L.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     734
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shelf68R",
+    "title": "Starboard · Seated edge",
+    "note": "Check the dark cheek, the sloping lip and the gap to the number below it.",
+    "limit": "Inspection on the saved game mesh. Small folds, depth and finish are provisional. The opposite side has less photo coverage.",
+    "ref": null,
+    "old": "frames/V67/shelf68R.webp",
+    "now": "frames/V68/shelf68R.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     734
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shelf68L-rake",
+    "title": "Port · Seated edge · Rake",
+    "note": "Check the dark cheek, the sloping lip and the gap to the number below it.",
+    "limit": "Inspection on the saved game mesh. Small folds, depth and finish are provisional. The opposite side has less photo coverage.",
+    "ref": null,
+    "old": "frames/V67/shelf68L-rake.webp",
+    "now": "frames/V68/shelf68L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     734
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "shelf68R-rake",
+    "title": "Starboard · Seated edge · Rake",
+    "note": "Check the dark cheek, the sloping lip and the gap to the number below it.",
+    "limit": "Inspection on the saved game mesh. Small folds, depth and finish are provisional. The opposite side has less photo coverage.",
+    "ref": null,
+    "old": "frames/V67/shelf68R-rake.webp",
+    "now": "frames/V68/shelf68R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     734
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cuff68L",
+    "title": "Port · Into the opening",
+    "note": "Watch the lower edge and the shadow inside the mouth.",
+    "limit": "Inspection on the saved game mesh. Small folds, depth and finish are provisional. The opposite side has less photo coverage.",
+    "ref": null,
+    "old": "frames/V67/cuff68L.webp",
+    "now": "frames/V68/cuff68L.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     778
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cuff68R",
+    "title": "Starboard · Into the opening",
+    "note": "Watch the lower edge and the shadow inside the mouth.",
+    "limit": "Inspection on the saved game mesh. Small folds, depth and finish are provisional. The opposite side has less photo coverage.",
+    "ref": null,
+    "old": "frames/V67/cuff68R.webp",
+    "now": "frames/V68/cuff68R.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     778
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "across68L",
+    "title": "Port · From behind",
+    "note": "Check the taper where the small form runs into the outer skin.",
+    "limit": "Inspection on the saved game mesh. Small folds, depth and finish are provisional. The opposite side has less photo coverage.",
+    "ref": null,
+    "old": "frames/V67/across68L.webp",
+    "now": "frames/V68/across68L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "across68R",
+    "title": "Starboard · From behind",
+    "note": "Check the taper where the small form runs into the outer skin.",
+    "limit": "Inspection on the saved game mesh. Small folds, depth and finish are provisional. The opposite side has less photo coverage.",
+    "ref": null,
+    "old": "frames/V67/across68R.webp",
+    "now": "frames/V68/across68R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line68L",
+    "title": "Port · Across the skin",
+    "note": "Check the short panel break against the wing, red or pale disc and small yellow number.",
+    "limit": "Inspection on the saved game mesh. Small folds, depth and finish are provisional. The opposite side has less photo coverage.",
+    "ref": null,
+    "old": "frames/V67/line68L.webp",
+    "now": "frames/V68/line68L.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     677
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line68R",
+    "title": "Starboard · Across the skin",
+    "note": "Check the short panel break against the wing, red or pale disc and small yellow number.",
+    "limit": "Inspection on the saved game mesh. Small folds, depth and finish are provisional. The opposite side has less photo coverage.",
+    "ref": null,
+    "old": "frames/V67/line68R.webp",
+    "now": "frames/V68/line68R.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     677
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V67",
   "from": "V66",
   "title": "Raised details ahead of the main gear",

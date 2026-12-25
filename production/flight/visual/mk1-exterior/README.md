@@ -353,3 +353,7 @@ Inspect `chin66A33+`, `chin66A35+`, the tighter `pins66` and `cone66` views, and
 ## V67 · Small panels below the two flanks
 
 Run `patch_satin.py` with the working art directory after V65 to generate `V67-fields.png`. Apply `panel_lustre` to the verified V66 save. It adds three profile shapes using existing finishes and replaces the V65 image at the existing binding. Run `patch_check.py` against the reopened file alongside the normal interface, pose, wing and audit passes before `verify.py`. [Photo comparisons and review](../../../evidence/mk1-exterior/log/V67.md).
+
+## V68 · The slanted openings in #48
+
+Generate `V68-numbers.png` and `V68-step.png` with `hood_ink.py` on the working art directory containing `V6-shoulder.png` and `V56-tabs.png`. Apply `hood_profile hood_paint` to the checked V67 file. The two `BackInlet` objects reuse the UV strip of each existing shell. Keep the dark opening, tapered side, right circle and numeral in view together. Compare `hood68AW+`, `hood68FW+`, `hood68BR+`, `hood68RV+` against the `wide68` group and `shelf68L/R` in both lights. [Framing and limits](../../../evidence/mk1-exterior/log/V68.md).

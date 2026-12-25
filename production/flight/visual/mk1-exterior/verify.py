@@ -532,6 +532,39 @@ def check_images(name,original,parent,b,rec):
         y,x=np.where((a!=c).any(2))
         assert 680<x.min()<x.max()<1030 and 549<y.min()<y.max()<1800
         assert not ((y>907)&(y<1410)).any() and (a[y,x,3]==255).all()
+    elif 'hood_profile' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        assert rec['modules']==['hood_profile','hood_paint'] and not rec['added']
+        replacements={'TJ • V6 • Shoulder marks':('V6-shoulder.png','V68-numbers.png'),
+                      'TJ • V10 • Brake surround':('V56-tabs.png','V68-step.png')}
+        for key,(old,new) in replacements.items():
+            assert rec['changes']['hood_paint'][key]==b['packed'][key]
+            assert b['image_materials'][key]==['M_TJ_V10Quarter_V6_Airframe']
+            a,c=(np.asarray(Image.open(W/'art'/x)) for x in (old,new))
+            assert a.shape==c.shape
+            y,x=np.where((a!=c).any(2))
+            if key.startswith('TJ • V6'):
+                assert 1525<=x.min()<x.max()<1670 and np.all((260<y%512)&(y%512<425))
+            else:
+                assert 600<x.min()<x.max()<1010 and np.all((304<y%1024)&(y%1024<694))
+                # The light rub may run over the circular mark, but its
+                # outline must not be shifted with the change at the seam.
+                disc=a[1467:1644,520:642].astype(int)-c[1467:1644,520:642]
+                assert np.max(np.abs(disc))<=4
+        assert set(delta(parent,b))=={'face_slots','file','geometry','images','material_digests',
+                                      'packed','source','topology','trees'}
+        assert delta(parent['material_digests'],b['material_digests'])==['M_TJ_V6_HoodLip']
+        assert delta(parent['trees'],b['trees'])==['materials/M_TJ_V6_HoodLip/node_tree']
+        parts=['SM_TJ_BackInlet_'+side for side in 'LR']
+        for field in ('face_slots','geometry','topology'):
+            assert delta(parent[field],b[field])==parts
+        for part in parts:
+            top=b['topology'][part]
+            assert delta(parent['topology'][part],top)==['signed_volume']
+            assert top['islands']==1 and top['signed_volume']>0
+            assert top['vertices']==rec['changes']['hood_profile'][part[-1]]['vertices']==332
+            assert top['triangles']==660 and not top['nonmanifold_edges']
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])
