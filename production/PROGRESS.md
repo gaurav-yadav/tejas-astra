@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V33 · Rear metal.** V33 reshapes the rear metal into broad sheets with stepped recesses, narrower seams and folded inner strips. The static opening remains broader than in the roll. [Review](evidence/mk1-exterior/review.html#V33/wide33-empty/photo) · [Checks and limits](evidence/mk1-exterior/log/V33.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V32 · Lower flanks.** V32 places two shallow pointed recesses ahead of the grilles and carries the wing seams down both sides while preserving the neighboring panel detail. [Review](evidence/mk1-exterior/review.html#V32/local27-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V32.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V31 · Paired grilles.** Both lower grilles sit farther aft and have closed curved fairings, recessed faces, brighter end bars and different visible cell spacing. [Review](evidence/mk1-exterior/review.html#V31/local27-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V31.md) · [Build history](evidence/mk1-exterior/README.md).

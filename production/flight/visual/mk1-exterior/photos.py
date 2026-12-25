@@ -23,6 +23,25 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'apron33': ((-6.09303, -0.30803, 2.33591), (-0.71918, -0.69352, -0.04257), 2.95187, 636, 1.777778, 1, -0.1237),
+ 'wide33': ((-6.32561, -0.04929, 2.0498), (-0.71918, -0.69352, -0.04257), 1.810327, 1037.045, 1.688172, 1, -0.1237),
+ 'close33': ((-6.34299, -0.12286, 2.04775), (-0.79682, -0.60409, 0.0125), 1.47465, 1356, 1.51426, 1, -2.0431),
+ 'face33': ((-6.23401, 0.01157, 2.25134), (-0.99986, -0.00066, 0.01652), 1.913665, 748.198, 1.122807, 1, -0.4174),
+ 'rim33': ((-6.23802, 0.01483, 2.00869), (-0.99986, -0.00066, 0.01652), 1.08142, 1324, 1.0, 1, -0.4174),
+ 'left33': ((-6.22704, 0.15392, 2.04877), (-0.99447, 0.1047, 0.00799), 1.57794, 1467, 0.996078, 1, -0.8403),
+ 'noz33': ((-6.06557, -0.1806, 1.53194), (0.06089, -0.05353, -0.99671), 1.111473, 11995.033, 0.875362, 337, 49.1373),
+ 'later33': ((-5.92423, 0.06455, 1.43374), (0.09203, 0.39185, -0.91541), 1.369378, 11037.736, 0.796137, 337, 169.164),
+ 'turn33L': ((-6.141,.012,2.108),(-.536,.833,.171),1.978,167.,1.721,1,.72),
+ 'turn33R': ((-6.141,-.012,2.108),(-.536,-.833,.171),1.978,167.,1.721,1,-.72),
+ 'sheet33L': ((-6.157,.398,2.149),(-.034,.997,.045),1.17,187.,1.551,337,.0),
+ 'sheet33R': ((-6.157,-.398,2.149),(-.034,-.997,.045),1.17,187.,1.551,337,.0),
+ 'notch33L': ((-6.486,.418,2.029),(-.368,.813,.032),.41,178.,1.588,1,-3.9),
+ 'notch33R': ((-6.486,-.418,2.029),(-.368,-.813,.032),.41,178.,1.588,1,3.9),
+ 'lining33L': ((-6.385,.313,2.033),(-.907,-.409,.103),.89,152.,1.492,1,-6.),
+ 'lining33R': ((-6.385,-.313,2.033),(-.907,.409,.103),.89,152.,1.492,1,6.),
+ 'rear33': ((-4.38,.00,2.449),(-1,.015,.0),9.67,268.,1.9467,1,0.),
+ 'under33': ((-6.051,0,1.97),(-.045,-.007,-.997),2.004,231.,1.421,337,-88.),
+
  'port33R': ((-3.98178, -0.75464, 1.23565), (0.12023, 0.01738, -0.99259), 1.156866, 10886.359, 1.837209, 337, 98.4132),
  'port33L': ((-3.98594, 0.65464, 1.25982), (0.12023, 0.01738, -0.99259), 1.156866, 10886.359, 1.837209, 337, 98.4132),
  'port30R': ((-4.12203, -0.73319, 1.68035), (0.06089, -0.05353, -0.99671), 1.181400, 11285.047, 1.877193, 337, 49.1373),
@@ -993,6 +1012,23 @@ def light(eye,shade,grazing,bottom):
         sun.data.energy=4.08
         bounce.data.energy=1.82
         w['Background'].inputs[1].default_value=1.07
+    # The apron has a bright band near the top and a warmer reflected
+    # light low on the folded lining. The two lights are estimates.
+    if k in ('apron33','wide33','close33','face33','rim33','left33'):
+        sun.matrix_basis=pose((0,0,0),(.512,.705,.551),9)
+        sun.data.angle=math.radians(6.7)
+        sun.data.energy=4.82
+        bounce.matrix_basis=pose((0,0,0),(-.889,-.395,.04),9)
+        bounce.data.energy=1.143
+        w['Background'].inputs[1].default_value=.685
+    if k in ('lining33L','lining33R'):
+        sun.matrix_basis=pose((0,0,0),(-.956,side*.362,.1),9)
+        sun.data.energy=3.31
+    if k in ('noz33','later33'):
+        sun.matrix_basis=pose((0,0,0),(.411,-.99,-.383) if k=='noz33' else (.513,-.89,-.771),9)
+        sun.data.angle=math.radians(3.1)
+        sun.data.energy=5.27
+        w['Background'].inputs[1].default_value=1.022
 # Disposable ground for wheel contact. No ground in the underneath studies.
 groundmesh=bpy.data.meshes.new('Comparison apron')
 groundmesh.from_pydata([(-190,-190,0),(190,-190,0),(190,190,0),(-190,190,0)],[],[(0,1,2,3)])
@@ -1070,7 +1106,7 @@ for job in jobs:
         for opened,state in ((True,"Open"),(False,"Closed")):
             obj=s.objects.get('SM_TJ_V1_Chute'+state+'_'+part)
             if obj:obj.hide_render=obj.hide_viewport=opened!=('!' in job)
-    ground.hide_render=k not in ('ink31','ink31all','ink34','ink34all','ink270','direct26L','direct26R','detail26L','detail26R','inkFar26L','inkFar26R','inkSun26L','inkSun26R','line46','disc46','line273','disc273','low270','low270ink','angle25R','angle25L','rad25R','rad25L','in24L','in24R','port24','star24','inside24','both24','crest24','meena14','meena14all','pib14','pib14all','arm14','arm14all','arm25','arm25all','slot04','slot04all','ramp22','ramp22all','hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
+    ground.hide_render=k not in ('rear33','ink31','ink31all','ink34','ink34all','ink270','direct26L','direct26R','detail26L','detail26R','inkFar26L','inkFar26R','inkSun26L','inkSun26R','line46','disc46','line273','disc273','low270','low270ink','angle25R','angle25L','rad25R','rad25L','in24L','in24R','port24','star24','inside24','both24','crest24','meena14','meena14all','pib14','pib14all','arm14','arm14all','arm25','arm25all','slot04','slot04all','ramp22','ramp22all','hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
     light(eye,'~' in job,'^' in job,eye[2]<-.43)
     if not ground.hide_render:
         bounce.data.energy=1.16 if '~' in job else 1.64

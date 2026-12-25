@@ -1,5 +1,510 @@
 const BOOK=[
  {
+  "id": "V33",
+  "from": "V32",
+  "title": "Stepped sheet edges around the rear opening",
+  "short": "Rear metal",
+  "sha": "311307257314698d2b0570a4c6a873c0f6208a7a028cc518d1c0b3b05124017f",
+  "shots": [
+   {
+    "id": "wide33-empty",
+    "title": "Apron · right rear",
+    "note": "Follow the shallow overlaps at the stepped ends. The long seams stop at each recessed dark interval.",
+    "limit": "The long lens and reflections are estimated. The top housing is shown open to match the picture.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06769.jpg",
+     "crop": [
+      291,
+      756,
+      2355,
+      1395
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:42.324",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=282s"
+    },
+    "old": "frames/V32/wide33-empty.webp",
+    "now": "frames/V33/wide33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     682
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "close33-empty",
+    "title": "Along the rim",
+    "note": "The metal narrows near the aft edge and leaves a short dark opening between neighbouring faces.",
+    "limit": "The four fine dots and stronger mottling inside are still missing. The source caption covers part of the lower edge.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06780.jpg",
+     "crop": [
+      980,
+      881,
+      1752,
+      1157
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:42.782",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=282s"
+    },
+    "old": "frames/V32/close33-empty.webp",
+    "now": "frames/V33/close33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim33-empty",
+    "title": "Twelve intervals · behind",
+    "note": "Start at the top and follow the dark end breaks clockwise. The model now repeats at approximately the same positions.",
+    "limit": "The opening appears a little smaller relative to the collar in this save. A single static pose cannot match all the footage.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06824.jpg",
+     "crop": [
+      2108,
+      826,
+      1085,
+      1085
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:44.618",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=284s"
+    },
+    "old": "frames/V32/rim33-empty.webp",
+    "now": "frames/V33/rim33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1152
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "face33-empty",
+    "title": "Relative to the housing",
+    "note": "The housing, metal lip and shoulders are visible together. Look for the different gap above the upper sheet.",
+    "limit": "The camera fit favours the outlet. Housing silhouette and the height of the lower fuselage still differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06824.jpg",
+     "crop": [
+      1692,
+      270,
+      1920,
+      1710
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:44.618",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=284s"
+    },
+    "old": "frames/V32/face33-empty.webp",
+    "now": "frames/V33/face33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1026
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "left33-empty",
+    "title": "Apron · left rear",
+    "note": "Follow the broader outer panels as the camera crosses the aircraft centreline.",
+    "limit": "The nearly black centre has less variation than the footage. Aircraft identity is not certain for this sequence.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06836.jpg",
+     "crop": [
+      2315,
+      440,
+      1524,
+      1530
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:45.118",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=285s"
+    },
+    "old": "frames/V32/left33-empty.webp",
+    "now": "frames/V33/left33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1157
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "apron33-empty",
+    "title": "Whole source frame",
+    "note": "Check the edge pattern in context with the white strip and warning graphic.",
+    "limit": "Approximate framing. The sky, reflections, variant and lens can all affect the apparent contour.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06769.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:42.324",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=282s"
+    },
+    "old": "frames/V32/apron33-empty.webp",
+    "now": "frames/V33/apron33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "noz33-pair",
+    "title": "Underneath · early roll",
+    "note": "The short recesses interrupt the narrow rim. Long seams continue to the bright collar.",
+    "limit": "The flight reference shows a noticeably stronger taper. This is a translated crop from the underside fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20530.jpg",
+     "crop": [
+      0,
+      1168,
+      302,
+      345
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.272",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V32/noz33-pair.webp",
+    "now": "frames/V33/noz33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     1316
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "later33-pair",
+    "title": "Underneath · later roll",
+    "note": "Check the number of visible panels through the roll and the length of the metal.",
+    "limit": "Same pass. The model is broader at the exit and its band reads darker. Local shift retained.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      0,
+      1099,
+      371,
+      466
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V32/later33-pair.webp",
+    "now": "frames/V33/later33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     1447
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear33",
+    "title": "From the runway",
+    "note": "The edge rhythm should remain unobtrusive in a wide view.",
+    "limit": "Studio angle. The centre of the outlet stays in shadow.",
+    "ref": null,
+    "old": "frames/V32/rear33.webp",
+    "now": "frames/V33/rear33.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     592
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeRear-601",
+    "title": "Raised plates",
+    "note": "Inspect the metal alongside the rear shelf and the deployed brake plates.",
+    "limit": "Posed inspection. The plates and chute were left unchanged.",
+    "ref": null,
+    "old": "frames/V33/before-ledgeRear-601.webp",
+    "now": "frames/V33/ledgeRear-601.webp",
+    "frame": 601,
+    "pixels": [
+     1152,
+     623
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeDown",
+    "title": "Clean underside",
+    "note": "Follow the new longitudinal separation from underneath.",
+    "limit": "Standard lighting, no camera fit.",
+    "ref": null,
+    "old": "frames/V33/before-ledgeDown.webp",
+    "now": "frames/V33/ledgeDown.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     725
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "under33",
+    "title": "Under the collar",
+    "note": "Inspect outer coverage and the contrast of the metal bands.",
+    "limit": "Inspection angle. The outer proportions are inherited.",
+    "ref": null,
+    "old": "frames/V32/under33.webp",
+    "now": "frames/V33/under33.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     811
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn33R",
+    "title": "Starboard · rear quarter",
+    "note": "Compare the broad reflections against the former finer divisions.",
+    "limit": "Same lights in both saves.",
+    "ref": null,
+    "old": "frames/V32/turn33R.webp",
+    "now": "frames/V33/turn33R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     669
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn33R-rake",
+    "title": "Starboard · oblique light",
+    "note": "Look along the curved lip for spikes or broken reflections.",
+    "limit": "Raking light accentuates the joins.",
+    "ref": null,
+    "old": "frames/V32/turn33R-rake.webp",
+    "now": "frames/V33/turn33R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     669
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "sheet33R",
+    "title": "Starboard · broadside",
+    "note": "Check the spacing of the short steps where the long panel seams reach the opening.",
+    "limit": "Studio view. Overlap size is provisional.",
+    "ref": null,
+    "old": "frames/V32/sheet33R.webp",
+    "now": "frames/V33/sheet33R.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "notch33R",
+    "title": "Starboard · one step",
+    "note": "The sheet ends turn around a lower dark piece. The shape of the return is inferred.",
+    "limit": "Extreme magnification. Small dark marks are art estimates.",
+    "ref": null,
+    "old": "frames/V32/notch33R.webp",
+    "now": "frames/V33/notch33R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     725
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "notch33R-rake",
+    "title": "Starboard · one step in low light",
+    "note": "Check the small radius at the change of direction.",
+    "limit": "The thickness and corner radius here are visual choices. No close reference from this light.",
+    "ref": null,
+    "old": "frames/V32/notch33R-rake.webp",
+    "now": "frames/V33/notch33R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     725
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "lining33R",
+    "title": "Starboard · looking inside",
+    "note": "The warm bands meet the existing inner roll. Narrow folds alternate with broad faces.",
+    "limit": "Light is aimed inside to check the surface. No brightness or material calibration.",
+    "ref": null,
+    "old": "frames/V32/lining33R.webp",
+    "now": "frames/V33/lining33R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     772
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn33L",
+    "title": "Port · rear quarter",
+    "note": "Compare the broad reflections against the former finer divisions.",
+    "limit": "Same lights in both saves.",
+    "ref": null,
+    "old": "frames/V32/turn33L.webp",
+    "now": "frames/V33/turn33L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     669
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn33L-rake",
+    "title": "Port · oblique light",
+    "note": "Look along the curved lip for spikes or broken reflections.",
+    "limit": "Raking light accentuates the joins.",
+    "ref": null,
+    "old": "frames/V32/turn33L-rake.webp",
+    "now": "frames/V33/turn33L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     669
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "sheet33L",
+    "title": "Port · broadside",
+    "note": "Check the spacing of the short steps where the long panel seams reach the opening.",
+    "limit": "Studio view. Overlap size is provisional.",
+    "ref": null,
+    "old": "frames/V32/sheet33L.webp",
+    "now": "frames/V33/sheet33L.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "notch33L",
+    "title": "Port · one step",
+    "note": "The sheet ends turn around a lower dark piece. The shape of the return is inferred.",
+    "limit": "Extreme magnification. Small dark marks are art estimates.",
+    "ref": null,
+    "old": "frames/V32/notch33L.webp",
+    "now": "frames/V33/notch33L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     725
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "notch33L-rake",
+    "title": "Port · one step in low light",
+    "note": "Check the small radius at the change of direction.",
+    "limit": "The thickness and corner radius here are visual choices. No close reference from this light.",
+    "ref": null,
+    "old": "frames/V32/notch33L-rake.webp",
+    "now": "frames/V33/notch33L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     725
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "lining33L",
+    "title": "Port · looking inside",
+    "note": "The warm bands meet the existing inner roll. Narrow folds alternate with broad faces.",
+    "limit": "Light is aimed inside to check the surface. No brightness or material calibration.",
+    "ref": null,
+    "old": "frames/V32/lining33L.webp",
+    "now": "frames/V33/lining33L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     772
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V32",
   "from": "V31",
   "title": "Recesses and seams along the lower rear fuselage",

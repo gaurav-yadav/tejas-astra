@@ -615,6 +615,38 @@ def review(name,parent):
     added=sorted(set(b['objects'])-set(p['objects']))
     assert added==rec['added']
     changed=delta(p['geometry'],b['geometry'])
+    if 'petals' in rec['modules']:
+        sheet='H01 • Twenty sheet faces and folded edges'
+        rim='SM_TJ_Rim'
+        assert rec['modules']==['petals'] and not added
+        rebuilt=[sheet,'SM_TJ_RimEdgeReturns','SM_TJ_RimFoldedLining']
+        curves=[f'SM_TJ_RearDivision_{i:02}'for i in range(0,40,2)]
+        assert changed==sorted([rim,*rebuilt,*curves])
+        assert rec['changes']['petals']['divisions']==len(curves)
+        assert delta(p['materials'],b['materials'])==[rim]
+        assert b['materials'][rim]==p['materials'][rim]+[['DATA','H01 • Underlap']]
+        assert delta(p['face_slots'],b['face_slots'])==sorted([rim,*rebuilt])
+        for k in ('uv','topology'):
+            assert delta(p[k],b[k])==rebuilt,k
+        assert delta(p['material_digests'],b['material_digests'])==rec['changes']['petals']['tones']==[
+            'H01 • Returns  /  heat shadow','H01 • Underlap']
+        for k in ('objects','images','packed','actions','transforms','visibility'):
+            assert p[k]==b[k],k
+        assert [q[0]for q in b['uv'][sheet]['layers']]==['UV_H01','UV_Metal']
+        assert rec['changes']['petals']['recessed']==80
+        assert not b['topology'][sheet]['nonmanifold_edges']
+        assert b['topology'][sheet]['signed_volume']>0
+        for item,part in zip(rebuilt,('sheet','returns','lining'),strict=True):
+            assert b['topology'][item]['islands']==rec['changes']['petals'][part]['sectors']==12
+        inspected=read(W/f'tests/{name}-metal.json')
+        previous=read(W/f'tests/{parent}-metal.json')
+        for record,digest in ((inspected,b['source']),(previous,p['source'])):
+            assert record['test']==sha(Path(__file__).with_name('metal_check.py'))
+            assert record['source']==digest
+        assert inspected['islands']==dict(Sheet=12,RimEdgeReturns=12,RimFoldedLining=12)
+        for field in ('boundary_or_winding','self_hits'):
+            assert not any(inspected[field].values())
+        assert set(inspected['hits'])<={'Sheet/FinBase','RimEdgeReturns/Rim'}<=set(previous['hits'])
     if 'aft_grilles' in rec['modules']:
         assert rec['modules']==['aft_grilles'] and not added
         assert changed==['SM_TJ_V1_FloorGrille_L','SM_TJ_V1_FloorGrille_R']
@@ -709,7 +741,8 @@ def review(name,parent):
         assert not issues,(n,issues)
         if n in added:
             assert b['objects'][n]['parent'] and b['uv'][n]['active'],n
-    count=lambda a:sum(q['triangles'] for n,q in a['topology'].items()if n.startswith('SM_TJ_'))
+    # Include the H01 exterior metal where V33 changes the historical sheet ID.
+    count=lambda a:sum(q['triangles'] for q in a['topology'].values())
     joints=read(W/f'tests/{name}-interfaces.json')
     assert joints['sha256']==b['source']
     assert not joints['review'],joints['review'][:2]

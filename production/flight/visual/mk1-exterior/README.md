@@ -209,3 +209,7 @@ Read both `grid33` crops and compare both sides at `grid30`, `grid35` and `grid7
 ## V32 · Lower flanks
 
 Start at the V31 save. Run `aft_flank_art.py` and `aft_rule_art.py` with the project Python for the two original packed sheets. Pass `aft_flank aft_pockets aft_rule` in that order to `build.py`. The body uses a left and right arc chart. The paired shallow cut-ins follow the old triangulation. The wing has eight UV layers already, so four lower corners on each side are reprojected on the existing registration chart. Rerun `flank_check.py` in background Blender on the saved result with its recorded parent beside it before `verify.py`. This compares all retained face assignments, UVs, normals and positions and checks local intersections in the rest pose. See the [reference limits and review](../../../evidence/mk1-exterior/log/V32.md).
+
+## V33 · Stepped rear metal
+
+Pass `petals` to `build.py` with V32 as the parent. The H01 sheet ID remains for compatibility. Its twenty atlas regions now supply twelve separate faces. The twenty old seam curves now form twelve runs behind the joins. Run `metal_check.py` with both the local parent and the new save before verification. The local check compares the evaluated sheet, recessed strips and folded lining to one another and selected neighbouring meshes. Inspect both sets of notch crops, `'close33!'`, `'rim33!'` and `'noz33+'` at full size. The open cup override applies only to the captures. See [V33 evidence and compromises](../../../evidence/mk1-exterior/log/V33.md).
