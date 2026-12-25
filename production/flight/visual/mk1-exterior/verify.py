@@ -259,7 +259,7 @@ def check_images(name,original,parent,b,rec):
                 assert actual[k]==b[k],k
         use=actual['image_materials']
         slot=lambda key:b['materials']['SM_TJ_'+key][0][1]
-        labels=sorted(['M_TJ_Airframe',slot('Body'),slot('AirBrake_L'),slot('FinBase')])
+        labels=sorted([slot('Spine'),slot('Body'),slot('AirBrake_L'),slot('FinBase')])
         assert len(set(labels))==4 and slot('AirBrake_R')==slot('AirBrake_L')
         if 'aft_marks' in rec['modules']:
             assert labels==sorted(['M_TJ_Airframe','M_TJ_V10Base_Airframe',
@@ -458,6 +458,42 @@ def check_images(name,original,parent,b,rec):
                 assert b['objects'][obj]['parent']=='TJ • Root'
             assert not delta(parent['transforms'],b['transforms'])
             assert not delta(parent['visibility'],b['visibility'])
+    if 'TJ • V29 • Dorsal strip' in b['packed']:
+        art='TJ • V29 • Dorsal strip'
+        alloy='TJ • V29 • Fin insert'
+        insert=[k for k in ('Flange','Seat','Shell','Turn')]
+        links('V29 • Dorsal strip',[slot('Spine')])
+        links('V29 • Fin insert',['M_TJ_V29Insert_V6_Scoop_'+k for k in insert])
+        for key,count in ((art,1),(alloy,4)):
+            assert b['images'][key][2:]==['Non-Color','STRAIGHT',count]
+        if 'spine_finish' in rec['modules']:
+            assert rec['modules']==['spine_finish','spine_wedge'] and not rec['added']
+            assert set(b['packed'])-set(parent['packed'])=={art,alloy}
+            assert b['packed'][art]==sha(W/'art/V29-spine.png')
+            assert b['packed'][alloy]==sha(W/'art/V29-grain.png')
+            spine='SM_TJ_Spine'
+            metal={f'SM_TJ_{k}_{side}'for k in ('AftInset','AftLip','CrownReturn')for side in 'LR'}
+            for k in ('geometry','face_slots','topology'):
+                assert delta(parent[k],b[k])==[spine],k
+            for k in ('uv','materials'):
+                assert set(delta(parent[k],b[k]))==metal|{spine},k
+            assert set(delta(parent['material_digests'],b['material_digests']))=={
+                'M_TJ_Airframe',*['M_TJ_V6_Scoop_'+k for k in insert]}
+            for obj in metal:
+                assert b['uv'][obj]['layers'][:-1]==parent['uv'][obj]['layers']
+                assert b['uv'][obj]['layers'][-1][0]=='UV_V29Insert'
+            assert b['uv'][spine]['layers'][-1][0]=='UV_V29Spine'
+            assert b['materials'][spine]==[['DATA','M_TJ_V29Spine_Airframe'],['DATA','M_TJ_V6_Scoop_Inside']]
+            assert b['topology'][spine]['islands']==1 and not b['topology'][spine]['nonmanifold_edges']
+            patch=read(W/f'tests/{name}-spine.json')
+            assert patch['checker']==sha(Path(__file__).with_name('spine_check.py'))
+            assert patch['source']==b['source'] and patch['parent']==parent['source']
+            assert patch['kept']==1196 and patch['removed']==[404,405,406,444,445,446]
+            assert patch['normal_error']<.00035 and not patch['uv_error']
+            assert patch['delta']==patch['body_overlaps']==0
+            assert patch['added']==sum(rec['changes']['spine_wedge']['port'].values())
+            for k in ('actions','transforms','visibility'):
+                assert b[k]==parent[k],k
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

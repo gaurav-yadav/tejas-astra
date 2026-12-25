@@ -187,3 +187,9 @@ Compare `'local27+'` with `'field27+'` and `'other27+'` with `'far27+'`. The fra
 Build on the [V27](../../../evidence/mk1-exterior/log/V27.md) file and digest with `spine_row`. This changes original mesh rows and an existing local ink weight. It adds three closed mesh objects with the fittings and their bases. It requires the original V6 lip station order and 40-point sections at the fin join.
 
 Compare `'spine22+'`, `spine19`, `'spine21+'` and `mod28a`. Look at both `sky28Wing` rakes, `sky28Tops`, `sky28Rise`, `sky28Set`, `sky28Plate` and `sky28Rim` before accepting the lower edge of the spine and the seating of the small parts. See the [V28 reference limits and follow-up review](../../../evidence/mk1-exterior/log/V28.md).
+
+## V29 · Dorsal panels and metal
+
+Run `.venv/bin/python -B "$A/spine_paint.py" "$W/art"` and `.venv/bin/python -B "$A/fairing_grain.py" "$W/art"` to produce the two original maps. Use the [V28](../../../evidence/mk1-exterior/log/V28.md) save and digest, then build with `spine_finish spine_wedge` in that order. Run `spine_check.py` in background Blender on the saved copy with the parent still in the models directory. This compares retained faces, UVs and normals and checks the local patch.
+
+Check `'wedge22+'`, `wedge19`, `wedge18`, `wedgeOther` and both `low29` views, then `'join29+'`, `'metal22+'`, `'metal21+'`, `metal19` and the two `glint29` close-ups in the [V29 review](../../../evidence/mk1-exterior/log/V29.md).

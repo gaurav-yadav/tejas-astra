@@ -1,5 +1,860 @@
 const BOOK=[
  {
+  "id": "V29",
+  "from": "V28",
+  "title": "Dorsal skin, tapered port recess and brushed fin inserts",
+  "short": "Spine finish",
+  "sha": "7b898e52007ab4cb97b06d7e34feb833f83130b4fab02dd05365deee791c8c46",
+  "shots": [
+   {
+    "id": "wedge22-pair",
+    "title": "LA-5022 · Looking aft",
+    "note": "Look for the dark hooked end below and slightly ahead of the larger white fitting, then follow the lower run of fasteners toward the black blade.",
+    "limit": "The local crop is recentered on the wedge. The pale tip has a different projected size and there is an extra small tip on the model. The amount of visible wall is sensitive to the light.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      200,
+      365,
+      760,
+      392
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V28/wedge22-pair.webp",
+    "now": "frames/V29/wedge22-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     615
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wedge19",
+    "title": "LA-5019 · Looking forward",
+    "note": "The small shape is more triangular in this view. The far turn disappears from sight and more of the slope catches the light.",
+    "limit": "The forward join, blade and white tip project differently. The camera is locally recentered on the port mark. Lighting leaves its actual depth unresolved.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      1490,
+      423,
+      804,
+      379
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V28/wedge19.webp",
+    "now": "frames/V29/wedge19.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     562
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wedge18",
+    "title": "LA-5018 · Looking down",
+    "note": "Compare the horizontal target below the tip, the upper seam and the broken run of fasteners alongside it.",
+    "limit": "The view uses a shifted orthographic camera. The location of the small taper relative to the white base differs slightly. The real paint picks up more reflected colour.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      2042,
+      1086,
+      487,
+      228
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V28/wedge18.webp",
+    "now": "frames/V29/wedge18.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     558
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "metalGlint-pair",
+    "title": "LA-5022 · Direct light",
+    "note": "Read the rectangular backing, soft change in sheen and short rows of bright and dark heads. The lower lip turns inward at the aft edge.",
+    "limit": "The direct white band runs across several materials in the photograph. The metal here is less reflective under this light. The precise reflectivity is unknown.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      2120,
+      0,
+      1260,
+      466
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V28/metalGlint-pair.webp",
+    "now": "frames/V29/metalGlint-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     441
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "metal19",
+    "title": "LA-5019 · Backing and return",
+    "note": "Find the small bright pinpoints and the dark edge where the insert turns under itself.",
+    "limit": "The photo has a broader and rounder dark end than the render. The apparent size changes with the angle. The opening geometry is unchanged.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2620,
+      380,
+      760,
+      456
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V28/metal19.webp",
+    "now": "frames/V29/metal19.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     715
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "metal22-pair",
+    "title": "LA-5022 · Port insert",
+    "note": "Compare the narrow highlight with a wider, duller reflection on the plate below. The raised return leaves a dark margin.",
+    "limit": "Wing height, sun position and metal response differ. The image resolves the outline better than the exact number of points on the rim.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1720,
+      420,
+      670,
+      419
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V28/metal22-pair.webp",
+    "now": "frames/V29/metal22-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     745
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "metal21-pair",
+    "title": "LA-5021 · Starboard insert",
+    "note": "The narrow return picks out a line of bright sky as the aircraft banks. The opposite side uses a separate grain pattern.",
+    "limit": "The very bright patch in the photo is partly clipped. The surface, precise outline and differences between the two sides remain provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20180.jpg",
+     "crop": [
+      707,
+      987,
+      617,
+      307
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.674",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V28/metal21-pair.webp",
+    "now": "frames/V29/metal21-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     593
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "join29-pair",
+    "title": "LA-5022 · Rise and join",
+    "note": "Check the transverse join and the short row alongside the rising shoulder. A second transverse join begins behind the dome.",
+    "limit": "The close camera favours the rise. The photo has a strong white reflection along the spine that changes the apparent depth of the small points.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      1260,
+      469
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V28/join29-pair.webp",
+    "now": "frames/V29/join29-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     444
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spine22-pair",
+    "title": "Port skyline · Wider fit",
+    "note": "The wedge sits under the pale tip. Follow the curved line of fasteners down the sidewall and up the rise. The bright opening sits behind the crest.",
+    "limit": "The V28 fit favours the raised row. Some marks are much harder to read at this scale.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      22,
+      179,
+      2415,
+      878
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V29/before-spine22-pair.webp",
+    "now": "frames/V29/spine22-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     433
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spine19",
+    "title": "Port rear quarter · Wider fit",
+    "note": "Check the low row under the dome and the seam across the shoulder of the rise. Read the small insert with the nearby brake and broad shoulder.",
+    "limit": "The photograph has a much warmer light. Wing overlap, the bright rim on the spine and the aircraft identity differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      1380,
+      376,
+      2290,
+      758
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V29/before-spine19.webp",
+    "now": "frames/V29/spine19.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     395
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "spine21-pair",
+    "title": "Right profile",
+    "note": "The starboard surface has transverse joins and the lower row. There is no corresponding dark wedge on this side in the model.",
+    "limit": "The view does not prove absence of a right mark on every airframe. The decision is provisional on LA-5097.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20180.jpg",
+     "crop": [
+      0,
+      900,
+      2760,
+      660
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.674",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V29/before-spine21-pair.webp",
+    "now": "frames/V29/spine21-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     285
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "mod28a",
+    "title": "LA-5018 · Fastener rows",
+    "note": "The horizontal joint follows the curve of the spine. Broken runs pass the blade and dome. The pale plates have a different response from the base coat.",
+    "limit": "Compare the position of the fittings with V28. Exact counts and pitch are estimates. The second pale tip is retained for LA-5097.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1872,
+      1080,
+      972,
+      241
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V29/before-mod28a.webp",
+    "now": "frames/V29/mod28a.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     296
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "flashL-pair",
+    "title": "01:45 · Full shoulder",
+    "note": "Check how the upper row and metal return sit beside the existing punched brake, shoulder hood and lettering.",
+    "limit": "Near the cowl the photo is much brighter. Apparent depth depends on which part reflects the sun.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      3360,
+      900
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V28/flashL-pair.webp",
+    "now": "frames/V29/flashL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     319
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flashR-pair",
+    "title": "14:01 · Opposite side",
+    "note": "Check the new finish from the right in the earlier close flight view.",
+    "limit": "LA-5021. The wing hides a different amount of the lower body. Compare on the fin foot first.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20180.jpg",
+     "crop": [
+      200,
+      920,
+      1240,
+      510
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.674",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V28/flashR-pair.webp",
+    "now": "frames/V29/flashR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     490
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sun28",
+    "title": "Late light",
+    "note": "Read both finishes under the longer shadow beside the large pale fitting.",
+    "limit": "The serial is partly obscured. The warm light is approximate and the degree of surface sheen is uncertain.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      2975,
+      1173,
+      2221,
+      971
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V29/before-sun28.webp",
+    "now": "frames/V29/sun28.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     521
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fortyEight-pair",
+    "title": "48 · Left fin and skin",
+    "note": "Follow the changes in grain and sheen across the junction of the spine and fin base.",
+    "limit": "This older V6 fit retains the projected mismatch at the wing and tank.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      112,
+      0,
+      3550,
+      1430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V29/before-fortyEight-pair.webp",
+    "now": "frames/V29/fortyEight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     480
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperM",
+    "title": "LA-5018 · Full jet",
+    "note": "The dark taper and small metal highlights are subtle once the whole jet is in view.",
+    "limit": "The orthographic camera and different surface angles prevent a precise match.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      0,
+      0,
+      4096,
+      2731
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V29/before-upperM.webp",
+    "now": "frames/V29/upperM.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     795
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wedgeFront",
+    "title": "Port · Forward quarter",
+    "note": "Check the angular dark return on the broad end.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/wedgeFront.webp",
+    "now": "frames/V29/wedgeFront.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     608
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wedgeBack",
+    "title": "Port · Rear quarter",
+    "note": "The visible portion of the return changes with the viewpoint.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/wedgeBack.webp",
+    "now": "frames/V29/wedgeBack.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     622
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wedgeSide",
+    "title": "Port · Side",
+    "note": "Read the shallow sloped face against the dark upper edge.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/wedgeSide.webp",
+    "now": "frames/V29/wedgeSide.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     584
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wedgeFore",
+    "title": "Port · High quarter",
+    "note": "Trace the rim and the surrounding surface under the larger tip.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/wedgeFore.webp",
+    "now": "frames/V29/wedgeFore.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     629
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wedgeFront-rake",
+    "title": "Port · Low sun",
+    "note": "Look for a broken highlight or an unwanted line crossing the rest of the skin.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/wedgeFront-rake.webp",
+    "now": "frames/V29/wedgeFront-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     608
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "wedgeSide-rake",
+    "title": "Port · Across the light",
+    "note": "Check how much of the dark mark comes from the turned face.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/wedgeSide-rake.webp",
+    "now": "frames/V29/wedgeSide-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     584
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "wedgeOther",
+    "title": "Starboard · Same area",
+    "note": "The opposite skin stays continuous.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/wedgeOther.webp",
+    "now": "frames/V29/wedgeOther.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     584
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint29L",
+    "title": "Left insert · From behind",
+    "note": "Follow the lines of small heads around the rolled face.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/glint29L.webp",
+    "now": "frames/V29/glint29L.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     652
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint29R",
+    "title": "Right insert · From behind",
+    "note": "The two sides share a shape and have different wear.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/glint29R.webp",
+    "now": "frames/V29/glint29R.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     652
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "plate29L-rake",
+    "title": "Left insert · Raking light",
+    "note": "Find the narrow polish on the turn and the duller band behind it.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/plate29L-rake.webp",
+    "now": "frames/V29/plate29L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     577
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "plate29R-rake",
+    "title": "Right insert · Raking light",
+    "note": "Check the opposite end and the heads under the rolled return.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/plate29R-rake.webp",
+    "now": "frames/V29/plate29R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     577
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "low29L",
+    "title": "Low left profile",
+    "note": "Follow the lower row along the curved shoulder.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/low29L.webp",
+    "now": "frames/V29/low29L.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     305
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low29R",
+    "title": "Low right profile",
+    "note": "Compare the broken rhythm of the low row on the other side.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/low29R.webp",
+    "now": "frames/V29/low29R.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     305
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lower29L",
+    "title": "Left foot of the rise",
+    "note": "The painted join follows the changing height of the spine above the broad shoulder.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/lower29L.webp",
+    "now": "frames/V29/lower29L.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     516
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lower29R",
+    "title": "Right foot of the rise",
+    "note": "Check the same transition on the opposite side.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V28/lower29R.webp",
+    "now": "frames/V29/lower29R.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     516
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Plate",
+    "title": "Around the blade",
+    "note": "Look for interruptions in the seam and small bright points beside the blade and the cap.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V29/before-sky28Plate.webp",
+    "now": "frames/V29/sky28Plate.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     637
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Arc",
+    "title": "At the upper lip",
+    "note": "Check how the transverse seam crosses the rounded shoulder below the fixed opening.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V29/before-sky28Arc.webp",
+    "now": "frames/V29/sky28Arc.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     637
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Rise",
+    "title": "Left crest",
+    "note": "Follow the two transverse lines and the lower row around the crest.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V29/before-sky28Rise.webp",
+    "now": "frames/V29/sky28Rise.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     615
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28Set",
+    "title": "Right crest",
+    "note": "Read the same rising contour from the other side.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V29/before-sky28Set.webp",
+    "now": "frames/V29/sky28Set.webp",
+    "frame": 1,
+    "pixels": [
+     1192,
+     615
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky28WingL-rake",
+    "title": "Across the left wing",
+    "note": "Read the changes as the light crosses the shoulder.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V29/before-sky28WingL-rake.webp",
+    "now": "frames/V29/sky28WingL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     497
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "sky28WingR-rake",
+    "title": "Across the right wing",
+    "note": "Check the lower line and the boundary at the fin.",
+    "limit": "Inspection camera. The relief, exact spacing and material response are art decisions.",
+    "ref": null,
+    "old": "frames/V29/before-sky28WingR-rake.webp",
+    "now": "frames/V29/sky28WingR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1192,
+     497
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   }
+  ]
+ },
+ {
   "id": "V28",
   "from": "V27",
   "title": "A continuous spine and the raised row behind the canopy",

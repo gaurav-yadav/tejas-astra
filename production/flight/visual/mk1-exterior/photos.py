@@ -23,6 +23,27 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'wedge22': ((-1.26105, -0.87555, 2.65507), (0.70537, 0.70764, 0.04128), 1.304528, 1223.388, 1.938776, 1, 6.9006),
+ 'wedge19': ((-0.65342, 0.79492, 2.91245), (-0.62489, 0.7643, 0.15926), 1.858230, 1167.786, 2.121372, 1, -7.8822),
+ 'wedge18': ((-0.45298, 0.08074, 2.65454), (0.772502913, 0.38890912, 0.501985006), 1.391456, 0.000, 2.135965, 337, 43.8967257),
+ 'metal22': ((-3.06847, 0.91974, 2.76359), (0.70537, 0.70764, 0.04128), 1.150045, 1387.724, 1.599045, 1, 6.9006),
+ 'metal19': ((-2.63596, -0.73998, 2.49963), (-0.62489, 0.7643, 0.15926), 1.756536, 1235.395, 1.666667, 1, -7.8822),
+ 'metal21': ((-3.4275, -0.19542, 2.84005), (0.07651, -0.99617, 0.04224), 2.272451, 3444.408, 2.009772, 337, -1.9811),
+ 'metalGlint': ((-3.74139, 0.50882, 2.64475), (0.29422, 0.95543, 0.0242), 1.206015, 1224.000, 2.703863, 1, 4.4521),
+ 'join29': ((-2.2308, 0.0449, 2.59517), (0.29422, 0.95543, 0.0242), 1.206015, 1224.000, 2.686567, 1, 4.4521),
+ 'wedgeFront': ((.069,.242,2.618),(.792,.751,.236),.486,94.,1.96,1,.1),
+ 'wedgeSide': ((.061,.243,2.641),(.104,.977,.456),.557,133.,2.04,1,1.),
+ 'wedgeBack': ((.063,.242,2.608),(-.674,.798,.304),.476,125.,1.916,1,-.45),
+ 'wedgeFore': ((.041,.253,2.616),(.823,.513,.448),.519,85.,1.896,1,3.8),
+ 'wedgeOther': ((.061,-.243,2.641),(.104,-.977,.456),.557,133.,2.04,1,-1.),
+ 'glint29L': ((-3.669,.302,2.665),(-.509,.962,.123),.735,116.,1.827,1,4.2),
+ 'glint29R': ((-3.669,-.302,2.665),(-.509,-.962,.123),.735,116.,1.827,1,-4.2),
+ 'plate29L': ((-3.636,.302,2.665),(.34,.874,.242),.744,83.,2.066,337,-5.9),
+ 'plate29R': ((-3.636,-.302,2.665),(.34,-.874,.242),.744,83.,2.066,337,5.9),
+ 'low29L': ((-1.202,.288,2.59),(.657,.79,-.051),2.894,181.,3.904,1,3.98),
+ 'low29R': ((-1.202,-.288,2.59),(.657,-.79,-.051),2.894,181.,3.904,1,-3.98),
+ 'lower29L': ((-2.36,.321,2.538),(.66,.98,.209),.962,125.,2.31,1,6.2),
+ 'lower29R': ((-2.36,-.321,2.538),(.66,-.98,.209),.962,125.,2.31,1,-6.2),
  'mod28': ((-0.67601, 0.19538, 2.90894), (0.772502913, 0.38890912, 0.501985006), 4.102938, 0.000, 3.029536, 337, 43.8967257),
  'mist28': ((-1.32778, -0.22182, 2.47426), (-0.08767, 0.50786, 0.85697), 7.619623, 1756.273, 3.328244, 337, -15.9387),
  'sun28': ((-2.03821, 0.68274, 3.10957), (-0.41555, 0.82486, 0.3833), 4.623657, 2000.504, 2.287333, 337, -29.1147),
@@ -842,7 +863,7 @@ def light(eye,shade,grazing,bottom):
     if k in ('sunDetail','tankSun'):
         a=(-.253,-1.,-.406)
     # Reflected light along the upper skin is a direction estimate.
-    if k=='flashL':a=(-.335,.721,.593)
+    if k in ('join29','metalGlint','flashL'):a=(-.335,.721,.593)
     if k=='flashR':a=(-.269,-.684,.792)
     # Fin shelf casts a hard slanted shadow in the two LA-5021 crops.
     if k in ('afpCrown','afpFin','base21','glint21'):a=(.519,-.462,1.)
@@ -856,9 +877,9 @@ def light(eye,shade,grazing,bottom):
     if k=='early27':a=(.411,-.99,-.383)
     if k=='late27':a=(.513,-.89,-.771)
     if k in ('far27','other27'):a=(-.43,.775,-.477)
-    if k in ('spine21','spine21a'):a=(-.48,-.91,1.21)
-    if k in ('spine22','spine22a'):a=(.45,1.,.764)
-    if k in ('spine19','spine19a'):a=(-.475,-.32,1.)
+    if k in ('metal21','spine21','spine21a'):a=(-.48,-.91,1.21)
+    if k in ('wedge22','metal22','spine22','spine22a'):a=(.45,1.,.764)
+    if k in ('wedge19','metal19','spine19','spine19a'):a=(-.475,-.32,1.)
     if k in ('mcIntosh','mcDetail'):a=(-.927,-.231,-.568)
     if k in ('revealL','revealR'):
         a=(.35,.323*side,-1.)
@@ -868,7 +889,7 @@ def light(eye,shade,grazing,bottom):
         a=(.14,-.72,-.816)
     if k in ('air36','cross36','apron36','mark36'):
         a=(-.412,-.362,-.821)
-    if k in ('mod28','mod28a','upperM','upperML','upperMR','stepML','stepMR','skinML','skinMR','tipML','tipMR','sweepML','sweepMR'):
+    if k in ('wedge18','mod28','mod28a','upperM','upperML','upperMR','stepML','stepMR','skinML','skinMR','tipML','tipMR','sweepML','sweepMR'):
         a=(.46,-.66,1.616)
     if k in ('sun28','sunMedia','mediaWing','mediaRoot','mediaEnd','mediaLE'):
         a=(-.124,.195,1.142)
@@ -889,7 +910,7 @@ def light(eye,shade,grazing,bottom):
     if k in ('oldL','oldR'):a=(.088,1.,-.375)
     sun.matrix_basis=pose((0,0,0),a,9)
     sun.data.angle=math.radians(4.3 if grazing else 12.7)
-    if k in ('flatRoll','dasRoll','webSun','sunDetail','tankSun','flashL','flashR','afpFin','afpCrown','base21','glint21','portCrown','portFin','row15','box15','left15','right15','slits15','turn15','bankAll','cut15','mcIntosh','mcDetail','bank36','nose36','field36','leaf36','dot36','back36','tip36','air36','cross36','apron36','mark36'):sun.data.angle=math.radians(2.5)
+    if k in ('flatRoll','dasRoll','webSun','sunDetail','tankSun','join29','metalGlint','flashL','flashR','afpFin','afpCrown','base21','glint21','portCrown','portFin','row15','box15','left15','right15','slits15','turn15','bankAll','cut15','mcIntosh','mcDetail','bank36','nose36','field36','leaf36','dot36','back36','tip36','air36','cross36','apron36','mark36'):sun.data.angle=math.radians(2.5)
     sun.data.energy=.535 if shade else 3.15
     bounce.matrix_basis=pose((0,0,0),(-.305,-.365*side,.858 if bottom else -.827),9)
     bounce.data.energy=.51 if shade else .858
@@ -898,7 +919,7 @@ def light(eye,shade,grazing,bottom):
         sun.data.angle=math.radians(2.15)
         sun.data.energy=3.19 if k in ('far27','other27') else 5.27
         w['Background'].inputs[1].default_value=1.022
-    if k in ('spine19','spine19a','spine21','spine21a','spine22','spine22a'):
+    if k in ('wedge19','metal19','spine19','spine19a','metal21','spine21','spine21a','wedge22','metal22','spine22','spine22a'):
         sun.data.angle=math.radians(3.45)
         sun.data.energy=4.193
         w['Background'].inputs[1].default_value=1.038
