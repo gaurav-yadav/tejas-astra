@@ -1,5 +1,566 @@
 const BOOK=[
  {
+  "id": "V64",
+  "from": "V63",
+  "title": "Four recesses between the gear doors",
+  "short": "Set the four strokes into the centre skin, remove eight raised patches and lift the grey between the openings.",
+  "sha": "2f964e93b3c47d278a3ce00497b75a3f68fc1c06ad89ec3594c13966b04328c6",
+  "shots": [
+   {
+    "id": "strip64A33-pair",
+    "title": "14:16.397 · Lower centre",
+    "note": "Check how the narrow blacks sit between the two numbers. The small heads on the left break up in the changing light.",
+    "limit": "The two pictures come from a single roll on the aircraft marked 21. Position, lens, shadow and exposure are estimates. The camera keeps the V60 shift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1098,
+      1266,
+      569,
+      341
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V63/strip64A33-pair.webp",
+    "now": "frames/V64/strip64A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     657
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "slots64A33-pair",
+    "title": "14:16.397 · Slot mouths",
+    "note": "Trace the grey between the dark strokes. The thick border has gone and each end turns under the surface.",
+    "limit": "The two pictures come from a single roll on the aircraft marked 21. Position, lens, shadow and exposure are estimates. The camera keeps the V60 shift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1230,
+      1336,
+      278,
+      198
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V63/slots64A33-pair.webp",
+    "now": "frames/V64/slots64A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     781
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "strip64A35-pair",
+    "title": "14:16.481 · Lower centre",
+    "note": "Check how the narrow blacks sit between the two numbers. The small heads on the left break up in the changing light.",
+    "limit": "The two pictures come from a single roll on the aircraft marked 21. Position, lens, shadow and exposure are estimates. The camera keeps the V60 shift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1098,
+      1266,
+      569,
+      341
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V63/strip64A35-pair.webp",
+    "now": "frames/V64/strip64A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     657
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "slots64A35-pair",
+    "title": "14:16.481 · Slot mouths",
+    "note": "Trace the grey between the dark strokes. The thick border has gone and each end turns under the surface.",
+    "limit": "The two pictures come from a single roll on the aircraft marked 21. Position, lens, shadow and exposure are estimates. The camera keeps the V60 shift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1230,
+      1328,
+      278,
+      198
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V63/slots64A35-pair.webp",
+    "now": "frames/V64/slots64A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     781
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "seam61A78-pair",
+    "title": "12:09 · Second pass",
+    "note": "Compare the narrow row in the shadow beside the raised forms.",
+    "limit": "Projected comparison only. The footage shows four strokes. Their profile and the shape of the return are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1990,
+      1187,
+      521,
+      384
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V64/before-seam61A78-pair.webp",
+    "now": "frames/V64/seam61A78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     808
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut38-pair",
+    "title": "12:09 · Wider pass",
+    "note": "Read the dark marks as a group against the divided rectangle aft.",
+    "limit": "Projected comparison only. The footage shows four strokes. Their profile and the shape of the return are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1900,
+      1200,
+      500,
+      340
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V63/cut38-pair.webp",
+    "now": "frames/V64/cut38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     745
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "four38-pair",
+    "title": "14:16 · Older light",
+    "note": "The earlier V38 crop and key light offer a comparison under a different reflection.",
+    "limit": "Projected comparison only. The footage shows four strokes. Their profile and the shape of the return are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1249,
+      1351,
+      172,
+      170
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V63/four38-pair.webp",
+    "now": "frames/V64/four38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     1083
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink38-pair",
+    "title": "14:16 · Beside the inset",
+    "note": "Check the unchanged divided patch aft and the chipped paint near the slot row.",
+    "limit": "Projected comparison only. The footage shows four strokes. Their profile and the shape of the return are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1099,
+      1322,
+      319,
+      215
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V63/ink38-pair.webp",
+    "now": "frames/V64/ink38-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     739
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "row15-pair",
+    "title": "15 · Numbered doors",
+    "note": "Look from the 97s to the dark centre strokes. The stepped seam on each side is unchanged.",
+    "limit": "Projected comparison only. The footage shows four strokes. Their profile and the shape of the return are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V64/before-row15-pair.webp",
+    "now": "frames/V64/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     751
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut15-pair",
+    "title": "15 · Underside",
+    "note": "Judge the relative size and darkness at the distance of the original comparison.",
+    "limit": "Projected comparison only. The footage shows four strokes. Their profile and the shape of the return are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      832,
+      1120,
+      1270,
+      877
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V63/cut15-pair.webp",
+    "now": "frames/V64/cut15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     757
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fork60A33-pair",
+    "title": "14:16 · Both sides",
+    "note": "Use the number on each moving cover to check how the four strokes fit across the web.",
+    "limit": "Projected comparison only. The footage shows four strokes. Their profile and the shape of the return are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1240,
+      1174,
+      413,
+      538
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V64/before-fork60A33-pair.webp",
+    "now": "frames/V64/fork60A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     1428
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "digits19",
+    "title": "04:27 · Front control",
+    "note": "Most of the change is hidden from this angle. Check the wheel spacing and numbered faces.",
+    "limit": "The taxi aircraft shows 19. The camera is approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      930,
+      1356,
+      1200,
+      539
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V64/before-digits19.webp",
+    "now": "frames/V64/digits19.webp",
+    "frame": 1,
+    "pixels": [
+     1096,
+     492
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "oblique64R",
+    "title": "Starboard · Along the row",
+    "note": "Follow the near edges around the ends. The dark surfaces now sit below the skin.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/oblique64R.webp",
+    "now": "frames/V64/oblique64R.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     653
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "oblique64R-rake",
+    "title": "Starboard · Low light angle",
+    "note": "Follow the near edges around the ends. The dark surfaces now sit below the skin.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/oblique64R-rake.webp",
+    "now": "frames/V64/oblique64R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     653
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "oblique64L",
+    "title": "Port · Along the row",
+    "note": "Follow the near edges around the ends. The dark surfaces now sit below the skin.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/oblique64L.webp",
+    "now": "frames/V64/oblique64L.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     653
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "oblique64L-rake",
+    "title": "Port · Low light angle",
+    "note": "Follow the near edges around the ends. The dark surfaces now sit below the skin.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/oblique64L-rake.webp",
+    "now": "frames/V64/oblique64L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     653
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "shallow64",
+    "title": "Across the belly",
+    "note": "All four marks bend with the central skin. At a low angle the old stacked edges were visible above it.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/shallow64.webp",
+    "now": "frames/V64/shallow64.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     589
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "black64",
+    "title": "Detail · In shadow",
+    "note": "The wide dark rims give way to a thin lip with broken flecks of light.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/black64.webp",
+    "now": "frames/V64/black64.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     815
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "black64-rake",
+    "title": "Detail · Grazing light",
+    "note": "Look along the side of the opening toward the visible turn at the far end.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/black64-rake.webp",
+    "now": "frames/V64/black64-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1096,
+     815
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "inside64",
+    "title": "Close · Extended",
+    "note": "The lines follow the same fixed panel whether the doors are up or down.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/inside64.webp",
+    "now": "frames/V64/inside64.webp",
+    "frame": 1,
+    "pixels": [
+     1096,
+     842
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shelf64",
+    "title": "Between the wheels",
+    "note": "Check the area around the slots and the spacing to the two adjoining groups of small heads.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/shelf64.webp",
+    "now": "frames/V64/shelf64.webp",
+    "frame": 1,
+    "pixels": [
+     1096,
+     570
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shelf64-shade",
+    "title": "Between the wheels · Shade",
+    "note": "Compare the tone between the slots in diffuse light.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/shelf64-shade.webp",
+    "now": "frames/V64/shelf64-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1096,
+     570
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "doors60-shade",
+    "title": "Down · Wider control",
+    "note": "The numbered doors are separate moving objects. Both sides keep their original outline.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/doors60-shade.webp",
+    "now": "frames/V64/doors60-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1096,
+     830
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "lock20-309-pair",
+    "title": "Transit · Frame 309",
+    "note": "Watch the fixed central panel between the moving doors as they approach their closed pose.",
+    "limit": "Studio inspection. The skin curves across all four marks. The real depth and shape are uncertain.",
+    "ref": null,
+    "old": "frames/V63/lock20-309-pair.webp",
+    "now": "frames/V64/lock20-309-pair.webp",
+    "frame": 309,
+    "pixels": [
+     1096,
+     712
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V63",
   "from": "V62",
   "title": "Paint at the numbered door edge",

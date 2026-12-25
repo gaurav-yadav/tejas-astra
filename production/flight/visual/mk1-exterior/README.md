@@ -333,3 +333,9 @@ Run `leaf_sheen.py` with the private artwork directory containing `V60-feet.png`
 ## V63 · Main door edge paint
 
 Run `rim_breaks.py` against the original `V21-main-face.png` in the art directory. Apply `door_fleck` to V62. Inspect both `tip63` views against the sky, both `cut63` views with the gear up, the reverse lights and the wider `mark60R/L`, `angle63R/L` and `line61L/R` views. Compare the real thickness of the exposed side wall at the end of the plate with the short strokes further inboard on its painted face. Keep the 97 in its existing livery layer.
+
+## V64 · Four central insets
+
+Keep `V38-satin.png` in the private art directory. Run `slot_satin.py` with that directory as its argument. Apply `slot_inset` to V63. It follows the existing 16 exterior quads and their diagonals, removes the eight V1 decal islands inside the footprints and sets a matte base inside each return. Run `slot_check.py` on the reopened candidate in a separate background process before `verify.py`. It reads the parent meshes and samples both sides of the centre panel in the model coordinate system.
+
+Compare `strip64A33+`, `strip64A35+` and `seam61A78+` at normal size. Then inspect `slots64A33+`, `slots64A35+`, both `oblique64` angles and their rakes, `black64`, `shallow64`, `shelf64` and `inside64`. Preserve the dip in the host skin unless a better match establishes a different shape.

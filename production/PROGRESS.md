@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V64 · Set the four strokes into the centre skin, remove eight raised patches and lift the grey between the openings..** The four strokes between the closed gear doors now sit in the panel. Their thin rims and depth are visual estimates from the two rolls. [Review](evidence/mk1-exterior/review.html#V64/strip64A33-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V64.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V63 · Lift the first dark mark clear of the side wall, shorten the two behind it and check both tips in shadow..** A lighter break in the paint now separates the ends of the numbered doors from their side walls. The real edge and the strong closed seam are unchanged. [Review](evidence/mk1-exterior/review.html#V63/tip63R/photo) · [Checks and limits](evidence/mk1-exterior/log/V63.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V62 · Rear covers.** The light now spreads across both broad rear covers. A compact reflection in the roll still appears wider and slightly patchy in the model. [Review](evidence/mk1-exterior/review.html#V62/hollow62A35-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V62.md) · [Build history](evidence/mk1-exterior/README.md).

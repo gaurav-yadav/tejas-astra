@@ -425,6 +425,49 @@ def check_images(name,original,parent,b,rec):
         y,x=np.where((i!=j).any(2))
         assert (x.min(),x.max(),y.min(),y.max())==(45,66,82,1114)
         assert 6800<len(y)<7200
+    elif 'slot_inset' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        assert rec['modules']==['slot_inset'] and not rec['added']
+        result=rec['changes']['slot_inset']
+        key='TJ • V38 • Satin'
+        assert result['film']['image']==key and result['film']['digest']==b['packed'][key]
+        assert b['image_materials'][key]==result['film']['hosts']
+        replacements={key:('V38-satin.png','V64-web.png')}
+        a,z=[np.asarray(Image.open(W/'art'/x),int) for x in replacements[key]]
+        y,x=np.where((z!=a).any(2))
+        assert a.shape==z.shape==(1128,2640,3)
+        assert 899<x.min()<x.max()<1884 and 383<y.min()<y.max()<746
+        assert (z[:,:,0]>=a[:,:,0]).all() and (z[:,:,1]<=a[:,:,1]).all()
+        assert set(delta(parent,b))=={'file','source','images','packed','trees','geometry','materials',
+                                     'material_digests','emission','face_slots','topology','uv'}
+        skin,decals=parts=['SM_TJ_V1_CentreSkin','SM_TJ_V1_LowerSlots']
+        for k in ('geometry','topology','uv','face_slots'):
+            assert delta(parent[k],b[k])==parts
+        assert delta(parent['materials'],b['materials'])==[skin]
+        assert b['materials'][skin]==parent['materials'][skin]+[
+            ['DATA','M_TJ_V12_ApertureRim'],['DATA','M_TJ_V64_Inset']]
+        for k in ('trees','emission','material_digests'):
+            label='M_TJ_V64_Inset'
+            if k!='material_digests':label='materials/'+label+'/node_tree'
+            assert not delta(parent[k],b[k]) and set(b[k])-set(parent[k])=={label}
+        sample=read(W/f'tests/{name}-fixed64.json')
+        assert sample['sha256']==b['source'] and sample['predecessor']==parent['source']
+        assert sample['preserved_faces']==502 and sample['replaced']==16
+        assert sample['min_remaining']>.00032 and sample['samples']==2916
+        assert sample['max_unchanged_normal_error']<.00052
+        assert result['bands']==[220,360,360,172]
+        assert result['stations']==[-1.439,-1.3576,-1.2762,-1.1954]
+        panel=b['topology'][skin]
+        assert panel['islands']==1 and not panel['nonmanifold_edges'] and panel['triangles']==2116
+        assert 0<parent['topology'][skin]['signed_volume']-panel['signed_volume']<.00008
+        assert b['topology'][decals]['vertices']==223
+        assert b['topology'][decals]['islands']==parent['topology'][decals]['islands']-8
+        assert b['topology'][decals]['boundary_edges']==188
+        for part in parts:
+            for k in ('zero_length_edges','zero_area_faces','isolated_vertices','multi_face_edges',
+                      'wire_edges','inconsistent_winding'):
+                assert not b['topology'][part][k]
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])
