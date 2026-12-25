@@ -23,6 +23,40 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'join46L': ((-1.402,1.006,0.6),(0.975,-0.36,-0.68),0.643,140,1.386,267,7.2),
+ 'under46L': ((-1.435,1.054,0.567),(-0.23,0.125,-1),0.62,140,1.386,267,7.2),
+ 'peg46L': ((-1.4,1.036,0.628),(0.898,0.39,-0.48),0.588,140,1.386,267,2.7),
+ 'cable46L': ((-1.313,0.988,0.862),(0.465,0.861,-0.29),0.895,140,1.386,1,2.5),
+ 'join46R': ((-1.402,-1.006,0.6),(0.975,0.36,-0.68),0.643,140,1.386,267,-7.2),
+ 'under46R': ((-1.435,-1.054,0.567),(-0.23,-0.125,-1),0.62,140,1.386,267,-7.2),
+ 'peg46R': ((-1.4,-1.036,0.628),(0.898,-0.39,-0.48),0.588,140,1.386,267,-2.7),
+ 'cable46R': ((-1.313,-0.988,0.862),(0.465,-0.861,-0.29),0.895,140,1.386,1,-2.5),
+ 'pose46A19': ((1.5966,-0.64053,2.10367),(0.97112,-0.23827,-0.01225),7.33176,178,1.77778,1,-2.3429),
+ 'feet46A19': ((1.5966,-0.64053,2.10367),(0.97112,-0.23827,-0.01225),3.3260224,392.376579,1.9977064,1,-2.3429),
+ 'knee46A19': ((1.5966,-0.64053,2.10367),(0.97112,-0.23827,-0.01225),1.496901,871.836735,1.1529412,1,-2.3429),
+ 'gap46A19': ((1.5966,-0.64053,2.10367),(0.97112,-0.23827,-0.01225),1.0367567,1258.78453,1.2482759,1,-2.3429),
+ 'far46A19': ((1.5966,-0.64053,2.10367),(0.97112,-0.23827,-0.01225),1.3365187,976.457143,1.1058452,1,-2.3429),
+ 'long46A19': ((1.58077,-0.68335,2.12367),(0.96814,-0.2494,-0.02227),1.6789652,1614.746544,1.1698113,1,-1.2545),
+ 'pose46A21': ((2.24239,-0.84342,1.82473),(0.97804,-0.2083,-0.00683),5.75982,320,1.77778,1,-1.6331),
+ 'feet46A21': ((2.24239,-0.84342,1.82473),(0.97804,-0.2083,-0.00683),2.6129183,705.396096,1.9977064,1,-1.6331),
+ 'knee46A21': ((2.24239,-0.84342,1.82473),(0.97804,-0.2083,-0.00683),1.3619574,1353.303965,1.1113831,1,-1.6331),
+ 'gap46A21': ((2.24239,-0.84342,1.82473),(0.97804,-0.2083,-0.00683),1.0154683,1815.06647,1.354,1,-1.6331),
+ 'far46A21': ((2.24239,-0.84342,1.82473),(0.97804,-0.2083,-0.00683),1.0499672,1755.428571,1.1058452,1,-1.6331),
+ 'long46A21': ((2.23704,-0.86008,1.8257),(0.97729,-0.21122,-0.01716),1.3001103,2402.211982,1.1698113,1,-0.7681),
+ 'link46L': ((-1.38,0.832,0.766),(0.965,0.257,-0.034),0.861,190,1.379,1,2),
+ 'heel46L': ((-1.42,0.905,0.718),(0.988,-0.275,0.107),0.964,190,1.379,1,-1.6),
+ 'lug46L': ((-1.46,0.973,0.844),(0.448,-0.88,0.066),1.18,190,1.379,1,0),
+ 'aft46L': ((-1.455,0.914,0.809),(-0.807,-0.582,0.064),1.31,190,1.379,1,0),
+ 'axle46L': ((-1.37,0.87,0.806),(-0.574,0.839,0.091),1.11,190,1.379,1,0),
+ 'bridge46L': ((-1.39,0.87,0.923),(0.433,0.584,-0.715),1.29,190,1.379,1,0),
+ 'out46L': ((-1.063,0.93,1.07),(0.867,0.25,0.139),1.836,190,1.379,1,1.21),
+ 'link46R': ((-1.38,-0.832,0.766),(0.965,-0.257,-0.034),0.861,190,1.379,1,-2),
+ 'heel46R': ((-1.42,-0.905,0.718),(0.988,0.275,0.107),0.964,190,1.379,1,1.6),
+ 'lug46R': ((-1.46,-0.973,0.844),(0.448,0.88,0.066),1.18,190,1.379,1,0),
+ 'aft46R': ((-1.455,-0.914,0.809),(-0.807,0.582,0.064),1.31,190,1.379,1,0),
+ 'axle46R': ((-1.37,-0.87,0.806),(-0.574,-0.839,0.091),1.11,190,1.379,1,0),
+ 'bridge46R': ((-1.39,-0.87,0.923),(0.433,-0.584,-0.715),1.29,190,1.379,1,0),
+ 'out46R': ((-1.063,-0.93,1.07),(0.867,-0.25,0.139),1.836,190,1.379,1,-1.21),
  'bank45': ((1.00777, 1.12447, 2.23462), (0.77244, 0.36792, 0.51766), 2.431780, 3520.000, 1.567164, 337, 36.9336),
  'bank45C': ((0.73813, 1.21392, 2.5734), (0.77244, 0.36792, 0.51766), 1.201415, 7124.819, 1.182336, 337, 36.9336),
  'bank45W': ((0.89701, 1.16034, 2.37439), (0.77244, 0.36792, 0.51766), 1.447488, 5913.600, 1.672241, 337, 36.9336),
@@ -1376,7 +1410,7 @@ for job in jobs:
         for opened,state in ((True,"Open"),(False,"Closed")):
             obj=s.objects.get('SM_TJ_V1_Chute'+state+'_'+part)
             if obj:obj.hide_render=obj.hide_viewport=opened!=('!' in job)
-    ground.hide_render=k not in ('right37','aft37','low37','low37b','rear33','ink31','ink31all','ink34','ink34all','ink270','direct26L','direct26R','detail26L','detail26R','inkFar26L','inkFar26R','inkSun26L','inkSun26R','line46','disc46','line273','disc273','low270','low270ink','angle25R','angle25L','rad25R','rad25L','in24L','in24R','port24','star24','inside24','both24','crest24','meena14','meena14all','pib14','pib14all','arm14','arm14all','arm25','arm25all','slot04','slot04all','ramp22','ramp22all','hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
+    ground.hide_render=k not in ('pose46A19','feet46A19','knee46A19','gap46A19','far46A19','long46A19','pose46A21','feet46A21','knee46A21','gap46A21','far46A21','long46A21','link46L','heel46L','lug46L','aft46L','axle46L','bridge46L','out46L','link46R','heel46R','lug46R','aft46R','axle46R','bridge46R','out46R','right37','aft37','low37','low37b','rear33','ink31','ink31all','ink34','ink34all','ink270','direct26L','direct26R','detail26L','detail26R','inkFar26L','inkFar26R','inkSun26L','inkSun26R','line46','disc46','line273','disc273','low270','low270ink','angle25R','angle25L','rad25R','rad25L','in24L','in24R','port24','star24','inside24','both24','crest24','meena14','meena14all','pib14','pib14all','arm14','arm14all','arm25','arm25all','slot04','slot04all','ramp22','ramp22all','hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
     light(eye,'~' in job,'^' in job,eye[2]<-.43)
     if not ground.hide_render:
         bounce.data.energy=1.16 if '~' in job else 1.64
@@ -1404,6 +1438,16 @@ for job in jobs:
     windows={'digits19':(930,1356,1200,539),'pass19':(1140,1292,1470,765)}
     # Reuse the earlier two-sided intake comparison, including the optical centre.
     windows.update({
+        'feet46A19': (1074,1280,1742,872),
+        'knee46A19': (1112,1362,784,680),
+        'gap46A19': (1288,1496,543,435),
+        'far46A19': (1986,1312,700,633),
+        'long46A19': (1078,1350,868,742),
+        'feet46A21': (1074,1280,1742,872),
+        'knee46A21': (1014,1304,908,817),
+        'gap46A21': (1194,1526,677,500),
+        'far46A21': (1986,1312,700,633),
+        'long46A21': (1078,1350,868,742),
         'meena14': (677,216,416,432,606.447213,380.293440),
         'meena14all': (0,0,1280,720,606.447213,380.293440),
         'pib14': (485,287,208,216,526.932491,371.671575),

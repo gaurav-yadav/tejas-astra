@@ -261,3 +261,7 @@ Run `root_patch_art.py` with project Python. Apply `root_shade root_patch` in th
 ## V45 · Inboard circle and panel
 
 Generate the packed sheet with `inboard_art.py`, then apply `inboard` on V44. Run `inboard_check.py` and `root_check.py` on the saved model with the standard checks. Compare `bank45`, `near45+`, `turn45C+`, `line45`, `pin45L`, `wine45`, `tarnish45` and the matching starboard checks. Both diagonals should meet the panel at its perimeter. [V45 notes](../../../evidence/mk1-exterior/log/V45.md) explain the left-side choice and the remaining brightness and wear estimates.
+
+## V46 · Opening under the main doors
+
+Apply `knee` to V45. Run `stance_check.py` as well as the standard saved-file checks. Inspect `gap46A19`, `gap46A21+` and both `cheek21` views. Check the dark wire in `cable46L` and `cable46R`, then the crosspiece in `fold21R~`, `join46R`, `under46R` and `peg46R` and their left counterparts. The joint looks different end on. Check frame 337 with tanks for closed concealment. Keep the existing V20 stance and V21 cover outline.

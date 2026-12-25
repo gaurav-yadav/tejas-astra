@@ -25,7 +25,7 @@ def stance_art(tag,base,parent,candidate,rec):
     assert digest20({k:candidate['actions'][k]for k in changes})=='358427640c537195fa6267598df91a3e03a4305331fee04760762cedb49fe83c'
     if 'stance' not in rec['modules']:
         assert parent['actions']==candidate['actions']
-        if 'door_corner' not in rec['modules']:
+        if not set(rec['modules']).intersection(('door_corner','knee')):
             return dict(inherited=changes)
         return wheel_seats(tag,base,candidate)
     assert rec['modules']==['stance'] and not rec['added'] and base['actions']==parent['actions']
@@ -793,6 +793,27 @@ def review(name,parent):
     added=sorted(set(b['objects'])-set(p['objects']))
     assert added==rec['added']
     changed=delta(p['geometry'],b['geometry'])
+    if 'knee' in rec['modules']:
+        parts=sorted('SM_TJ_'+n+'_'+sd for sd in 'LR' for n in
+            ('V1_Joint','V4_MainTie','V4_MainLine','V4_MainArm','BrightCore','MainLink','MainLinkUpper','Leg','Cuff','MainCuffCatch0','MainCuffCatch1'))
+        assert rec['modules']==['knee'] and changed==parts and added==['SM_TJ_V46_Drum_'+sd for sd in 'LR']
+        for k in ('objects','transforms','materials','uv','face_slots','visibility'):
+            assert (set(b[k])-set(p[k]))==set(added) and not delta(p[k],b[k]),k
+        for k in ('actions','material_digests','images','packed','owners'):
+            assert p[k]==b[k],k
+        for obj in parts+added:
+            assert b['objects'][obj]['parent']=='CTRL_TJ_MainSupport_'+obj[-1]
+            if obj.startswith(('SM_TJ_BrightCore_','SM_TJ_MainLink_','SM_TJ_MainLinkUpper_')):
+                assert b['objects'][obj]['type']=='CURVE'
+                continue
+            t=b['topology'][obj]
+            assert not t['nonmanifold_edges'] and t['signed_volume']>0
+            if obj in parts:
+                for k in ('triangles','vertices','edges','islands'):
+                    assert p['topology'][obj][k]==t[k]
+            else:
+                assert t['islands']==2 and t['triangles']==1220
+                assert b['materials'][obj]==p['materials']['SM_TJ_V4_MainTie_'+obj[-1]]
     ledge=None
     if 'shoulder_ledge' in rec['modules']:
         parts=['SM_TJ_ShoulderRamp_'+x for x in 'LR']
@@ -1095,6 +1116,11 @@ def review(name,parent):
     joints=read(W/f'tests/{name}-interfaces.json')
     assert joints['sha256']==b['source']
     assert not joints['review'],joints['review'][:2]
+    if 'SM_TJ_V46_Drum_R' in b['objects']:
+        for sd in 'LR':
+            rows=[row for sample in joints['samples'] for row in sample['pairs']
+                  if 'SM_TJ_V46_Drum_'+sd in row.get('objects',[])]
+            assert len(rows)==1 and rows[0]['attached']==rows[0]['count']
     refit='TJ • V14 • Nose lining' in b['packed']
     if refit:
         arm=['SM_TJ_FrontBrace']

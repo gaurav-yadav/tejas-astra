@@ -1,5 +1,866 @@
 const BOOK=[
  {
+  "id": "V46",
+  "from": "V45",
+  "title": "Under the numbered doors",
+  "short": "Main gear · shorter diagonals and banded lower joints",
+  "sha": "46b25380be67f2b07cdca0e3d7fc251b3370e79f97b1f500cb75fc491ff8da7e",
+  "shots": [
+   {
+    "id": "gap46A19",
+    "title": "Near knee · 19",
+    "note": "Follow the small opening from the lower step to the foot of the link. Look at the bands crossing the rounded section under it.",
+    "limit": "The opening is still narrower at its foot. The tyre edge and underlying hub are more exposed on the model.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1288,
+      1496,
+      543,
+      435
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V45/gap46A19.webp",
+    "now": "frames/V46/gap46A19.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     897
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "gap46A21-pair",
+    "title": "Near knee · 21",
+    "note": "Follow the small opening from the lower step to the foot of the link. Look at the bands crossing the rounded section under it.",
+    "limit": "Compare the parts to the door edge. The whole group sits too high in this projection, and the far end of the casting is softer in the photograph.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW21_0242.jpg",
+     "crop": [
+      1194,
+      1526,
+      677,
+      500
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "21 · 00:24.2",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=24s"
+    },
+    "old": "frames/V45/gap46A21-pair.webp",
+    "now": "frames/V46/gap46A21-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     827
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "digits19",
+    "title": "Both main covers · 19",
+    "note": "Compare the short upper shoulder, small wedge of light and the transverse band at the foot of each diagonal.",
+    "limit": "The number 97 belongs to this model. The clip label alone does not establish the variant.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      930,
+      1356,
+      1200,
+      539
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V45/digits19.webp",
+    "now": "frames/V46/digits19.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     503
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "knee46A19",
+    "title": "Right main · 19",
+    "note": "Read the knee against the full height of the tyre. The numbered cover and the wheel keep their positions from V45.",
+    "limit": "The caption covers part of the ground. Most of the inner hub is dark in the film.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1112,
+      1362,
+      784,
+      680
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V45/knee46A19.webp",
+    "now": "frames/V46/knee46A19.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     971
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "knee46A21-pair",
+    "title": "Right main · 21",
+    "note": "Read the knee against the full height of the tyre. The numbered cover and the wheel keep their positions from V45.",
+    "limit": "The tank obscures the outer side. Colour, attitude and load differ.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW21_0242.jpg",
+     "crop": [
+      1014,
+      1304,
+      908,
+      817
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "21 · 00:24.2",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=24s"
+    },
+    "old": "frames/V45/knee46A21-pair.webp",
+    "now": "frames/V46/knee46A21-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     1008
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "feet46A19",
+    "title": "All wheels · 19",
+    "note": "Use the near tyre, intake edge and paired front wheels to judge framing before comparing the size of the opening.",
+    "limit": "The title covers the lower wheels. This shot supports the visible shape more strongly than the ground height.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1074,
+      1280,
+      1742,
+      872
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V45/feet46A19.webp",
+    "now": "frames/V46/feet46A19.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     561
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "feet46A21-pair",
+    "title": "All wheels · 21",
+    "note": "Use the near tyre, intake edge and paired front wheels to judge framing before comparing the size of the opening.",
+    "limit": "The residual offset of the right main and the nose overlap make a one-to-one tracing unreliable.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW21_0242.jpg",
+     "crop": [
+      1074,
+      1280,
+      1742,
+      872
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "21 · 00:24.2",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=24s"
+    },
+    "old": "frames/V45/feet46A21-pair.webp",
+    "now": "frames/V46/feet46A21-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     561
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cheek21R",
+    "title": "Starboard · Front detail",
+    "note": "Look below the dark digits for the short rounded end where the diagonal meets the narrow bands.",
+    "limit": "Small dark details partly merge with the wheel under the door shadow.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      925,
+      1295,
+      631,
+      508
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V45/cheek21R.webp",
+    "now": "frames/V46/cheek21R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     902
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cheek21L",
+    "title": "Port · Front detail",
+    "note": "Compare the width of the exposed diagonal with the gap beside it.",
+    "limit": "Read both sides together. The upper corner of the photographed door is hard to separate from the intake.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1560,
+      1271,
+      631,
+      508
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V45/cheek21L.webp",
+    "now": "frames/V46/cheek21L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     902
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pose46A19",
+    "title": "Whole frame · 19",
+    "note": "The full composition locates the joint study. The main wheel was held out of the camera fit.",
+    "limit": "Estimated camera with the main cover in deep shadow. Exact fit and aircraft designation remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V45/pose46A19.webp",
+    "now": "frames/V46/pose46A19.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     630
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pose46A21-pair",
+    "title": "Whole frame · 21",
+    "note": "The full composition locates the joint study. The main wheel was held out of the camera fit.",
+    "limit": "Separate camera estimate for this second aircraft with tanks. Allow for clipping at the top of the frame.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW21_0242.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "21 · 00:24.2",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=24s"
+    },
+    "old": "frames/V45/pose46A21-pair.webp",
+    "now": "frames/V46/pose46A21-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     630
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "long46A19",
+    "title": "Longer lens trial · 19",
+    "note": "Check which features remain visible after changing camera distance and refitting the same landmarks.",
+    "limit": "Sensitivity test on the same source frame. Neither view establishes the filming lens.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1078,
+      1350,
+      868,
+      742
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V45/long46A19.webp",
+    "now": "frames/V46/long46A19.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     957
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "long46A21-pair",
+    "title": "Longer lens trial · 21",
+    "note": "Check which features remain visible after changing camera distance and refitting the same landmarks.",
+    "limit": "Sensitivity test on the same source frame. Neither view establishes the filming lens.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW21_0242.jpg",
+     "crop": [
+      1078,
+      1350,
+      868,
+      742
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "21 · 00:24.2",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=24s"
+    },
+    "old": "frames/V45/long46A21-pair.webp",
+    "now": "frames/V46/long46A21-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     957
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "link46R",
+    "title": "Starboard · From ahead",
+    "note": "Look for the small end of the link beside the newly rounded crosspiece.",
+    "limit": "The small hexagonal spot and end profiles are estimates.",
+    "ref": null,
+    "old": "frames/V45/link46R.webp",
+    "now": "frames/V46/link46R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "link46L",
+    "title": "Port · From ahead",
+    "note": "Look for the small end of the link beside the newly rounded crosspiece.",
+    "limit": "The small hexagonal spot and end profiles are estimates.",
+    "ref": null,
+    "old": "frames/V45/link46L.webp",
+    "now": "frames/V46/link46L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "heel46R",
+    "title": "Starboard · Across the foot",
+    "note": "Trace the bare sliver of light behind the rounded joint into the diagonal and the back of the hub.",
+    "limit": "The crosspiece sits on the fixed part of this assembly. The wheel rolls separately.",
+    "ref": null,
+    "old": "frames/V45/heel46R.webp",
+    "now": "frames/V46/heel46R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "heel46L",
+    "title": "Port · Across the foot",
+    "note": "Trace the bare sliver of light behind the rounded joint into the diagonal and the back of the hub.",
+    "limit": "The crosspiece sits on the fixed part of this assembly. The wheel rolls separately.",
+    "ref": null,
+    "old": "frames/V45/heel46L.webp",
+    "now": "frames/V46/heel46L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "step20R",
+    "title": "Starboard · From outboard",
+    "note": "Check the dark line and light gap under the bottom corner of the cover.",
+    "limit": "The opposite view has more direct light.",
+    "ref": null,
+    "old": "frames/V45/step20R.webp",
+    "now": "frames/V46/step20R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     807
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "step20L",
+    "title": "Port · From outboard",
+    "note": "Check the dark line and light gap under the bottom corner of the cover.",
+    "limit": "The opposite view has more direct light.",
+    "ref": null,
+    "old": "frames/V45/step20L.webp",
+    "now": "frames/V46/step20L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     807
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lug46R",
+    "title": "Starboard · From inboard",
+    "note": "Check how much of the silver post and small return remains visible behind the ribbed casting.",
+    "limit": "The photographs do not show this depth clearly.",
+    "ref": null,
+    "old": "frames/V45/lug46R.webp",
+    "now": "frames/V46/lug46R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lug46L",
+    "title": "Port · From inboard",
+    "note": "Check how much of the silver post and small return remains visible behind the ribbed casting.",
+    "limit": "The photographs do not show this depth clearly.",
+    "ref": null,
+    "old": "frames/V45/lug46L.webp",
+    "now": "frames/V46/lug46L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft46R",
+    "title": "Starboard · From behind",
+    "note": "Compare the tucked post, small adjacent bands and dark arm with the rear edge of the cover.",
+    "limit": "The new detail is mostly hidden in this direction.",
+    "ref": null,
+    "old": "frames/V45/aft46R.webp",
+    "now": "frames/V46/aft46R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft46L",
+    "title": "Port · From behind",
+    "note": "Compare the tucked post, small adjacent bands and dark arm with the rear edge of the cover.",
+    "limit": "The new detail is mostly hidden in this direction.",
+    "ref": null,
+    "old": "frames/V45/aft46L.webp",
+    "now": "frames/V46/aft46L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fold21L-266-shade",
+    "title": "Port · Fold 266",
+    "note": "Follow the new casting, short link and panel edge as the main wheel turns into the bay.",
+    "limit": "A sampled pose with the cavity in shade. Edges may overlap in projection.",
+    "ref": null,
+    "old": "frames/V45/fold21L-266-shade.webp",
+    "now": "frames/V46/fold21L-266-shade.webp",
+    "frame": 266,
+    "pixels": [
+     1120,
+     875
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21L-shade",
+    "title": "Port · Fold 267",
+    "note": "Follow the new casting, short link and panel edge as the main wheel turns into the bay.",
+    "limit": "A sampled pose with the cavity in shade. Edges may overlap in projection.",
+    "ref": null,
+    "old": "frames/V45/fold21L-shade.webp",
+    "now": "frames/V46/fold21L-shade.webp",
+    "frame": 267,
+    "pixels": [
+     1120,
+     875
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21R-shade",
+    "title": "Starboard · Fold 267",
+    "note": "Follow the new casting, short link and panel edge as the main wheel turns into the bay.",
+    "limit": "A sampled pose with the cavity in shade. Edges may overlap in projection.",
+    "ref": null,
+    "old": "frames/V45/fold21R-shade.webp",
+    "now": "frames/V46/fold21R-shade.webp",
+    "frame": 267,
+    "pixels": [
+     1120,
+     875
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21R-268-shade",
+    "title": "Starboard · Fold 268",
+    "note": "Follow the new casting, short link and panel edge as the main wheel turns into the bay.",
+    "limit": "A sampled pose with the cavity in shade. Edges may overlap in projection.",
+    "ref": null,
+    "old": "frames/V45/fold21R-268-shade.webp",
+    "now": "frames/V46/fold21R-268-shade.webp",
+    "frame": 268,
+    "pixels": [
+     1120,
+     875
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "lock20-267-pair",
+    "title": "With tanks · 267",
+    "note": "Inspect the exposed or concealed link and the corner of each cover through the fold.",
+    "limit": "Review pose only. A still cannot establish clearance throughout an animation.",
+    "ref": null,
+    "old": "frames/V45/lock20-267-pair.webp",
+    "now": "frames/V46/lock20-267-pair.webp",
+    "frame": 267,
+    "pixels": [
+     1120,
+     727
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-546-pair",
+    "title": "With tanks · 546",
+    "note": "Inspect the exposed or concealed link and the corner of each cover through the fold.",
+    "limit": "Review pose only. A still cannot establish clearance throughout an animation.",
+    "ref": null,
+    "old": "frames/V45/lock20-546-pair.webp",
+    "now": "frames/V46/lock20-546-pair.webp",
+    "frame": 546,
+    "pixels": [
+     1120,
+     727
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "low20-275",
+    "title": "Both wheels · 275",
+    "note": "Inspect the exposed or concealed link and the corner of each cover through the fold.",
+    "limit": "Review pose only. A still cannot establish clearance throughout an animation.",
+    "ref": null,
+    "old": "frames/V45/low20-275.webp",
+    "now": "frames/V46/low20-275.webp",
+    "frame": 275,
+    "pixels": [
+     1120,
+     627
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low20-267",
+    "title": "Both wheels · 267",
+    "note": "Inspect the exposed or concealed link and the corner of each cover through the fold.",
+    "limit": "Review pose only. A still cannot establish clearance throughout an animation.",
+    "ref": null,
+    "old": "frames/V45/low20-267.webp",
+    "now": "frames/V46/low20-267.webp",
+    "frame": 267,
+    "pixels": [
+     1120,
+     627
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "row15-pair",
+    "title": "Closed · 15",
+    "note": "Check for any silhouette change between the folded doors and the central belly strip.",
+    "limit": "The view is a check on concealment. The exterior door surfaces carry over from V45.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V45/row15-pair.webp",
+    "now": "frames/V46/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     767
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "join46L",
+    "title": "Port · Across the joint",
+    "note": "At frame 267, trace the banded casting into the long arm. This angle exposes the contact hidden in the side view.",
+    "limit": "The dark circle is a painted end. Colour, angle and depth are estimated.",
+    "ref": null,
+    "old": "frames/V45/join46L.webp",
+    "now": "frames/V46/join46L.webp",
+    "frame": 267,
+    "pixels": [
+     1120,
+     808
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "join46R",
+    "title": "Starboard · Across the joint",
+    "note": "At frame 267, trace the banded casting into the long arm. This angle exposes the contact hidden in the side view.",
+    "limit": "The dark circle is a painted end. Colour, angle and depth are estimated.",
+    "ref": null,
+    "old": "frames/V45/join46R.webp",
+    "now": "frames/V46/join46R.webp",
+    "frame": 267,
+    "pixels": [
+     1120,
+     808
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "under46L",
+    "title": "Port · Under the link",
+    "note": "Use the bottom of the assembly to check how the cylinder overlaps the pale supporting arm.",
+    "limit": "The end appears more exposed from the outboard direction.",
+    "ref": null,
+    "old": "frames/V45/under46L.webp",
+    "now": "frames/V46/under46L.webp",
+    "frame": 267,
+    "pixels": [
+     1120,
+     808
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "under46R",
+    "title": "Starboard · Under the link",
+    "note": "Use the bottom of the assembly to check how the cylinder overlaps the pale supporting arm.",
+    "limit": "The end appears more exposed from the outboard direction.",
+    "ref": null,
+    "old": "frames/V45/under46R.webp",
+    "now": "frames/V46/under46R.webp",
+    "frame": 267,
+    "pixels": [
+     1120,
+     808
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "peg46L",
+    "title": "Port · From outboard",
+    "note": "Read the short pale neck joining the upper circular shoulder to the bands below. The wheel is beyond.",
+    "limit": "The relief and small hexagonal centre are original, provisional details.",
+    "ref": null,
+    "old": "frames/V45/peg46L.webp",
+    "now": "frames/V46/peg46L.webp",
+    "frame": 267,
+    "pixels": [
+     1120,
+     808
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "peg46R",
+    "title": "Starboard · From outboard",
+    "note": "Read the short pale neck joining the upper circular shoulder to the bands below. The wheel is beyond.",
+    "limit": "The relief and small hexagonal centre are original, provisional details.",
+    "ref": null,
+    "old": "frames/V45/peg46R.webp",
+    "now": "frames/V46/peg46R.webp",
+    "frame": 267,
+    "pixels": [
+     1120,
+     808
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cable46L",
+    "title": "Port · Beside the wire",
+    "note": "Follow the dark line over the outer shoulder and up beside the cuff. Compare the opening between the wire and tyre.",
+    "limit": "The two lines are still angular in close-up. Their hidden route is uncertain.",
+    "ref": null,
+    "old": "frames/V45/cable46L.webp",
+    "now": "frames/V46/cable46L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     808
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cable46R",
+    "title": "Starboard · Beside the wire",
+    "note": "Follow the dark line over the outer shoulder and up beside the cuff. Compare the opening between the wire and tyre.",
+    "limit": "The two lines are still angular in close-up. Their hidden route is uncertain.",
+    "ref": null,
+    "old": "frames/V45/cable46R.webp",
+    "now": "frames/V46/cable46R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     808
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-337-pair",
+    "title": "With tanks · 337",
+    "note": "Inspect the exposed or concealed link and the corner of each cover through the fold.",
+    "limit": "Review pose only. A still cannot establish clearance throughout an animation.",
+    "ref": null,
+    "old": "frames/V45/lock20-337-pair.webp",
+    "now": "frames/V46/lock20-337-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     727
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V45",
   "from": "V44",
   "title": "Two inboard markings and a worn seam",

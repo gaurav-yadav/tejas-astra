@@ -477,6 +477,8 @@ def mains(pose,side):
     def names(parts):
         return {"SM_TJ_"+key+"_"+side for key in parts.split()}
     arm = names("V4_MainTie V4_MainLine V4_MainReturn V4_MainArm V4_MainCast")
+    if names("V46_Drum") <= pose.visible:
+        arm |= names("V46_Drum MainLink MainLinkUpper")
     changed = names("Leg Cuff BrightCore MainBand0 MainBand1 MainBand2 MainCuffCatch0 MainCuffCatch1 MainCuffCatch2 Strut")
     rim = names("V4_MainFace")
     fixed, rolling, covers = objects(support), objects(wheel), objects(door,True)
