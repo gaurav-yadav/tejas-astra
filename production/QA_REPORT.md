@@ -4,6 +4,8 @@
 
 **How to read this record.** Reviews describe the evidence available at the time. P4-r08 was reopened after user feedback. P4-r10 superseded it. P5-r02 passed the earlier scope. P5-r04 passed the expanded exterior review. The user selected [H01](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) as the baseline for the [current exterior](evidence/mk1-exterior/README.md). No runtime or [first-flight test](flight/FIRST_FLIGHT.md) has passed.
 
+**25 December 2026 · V63** · [Saved model and review](evidence/mk1-exterior/log/V63.md) · [Matched views](evidence/mk1-exterior/review.html#V63/tip63R/photo) · [Capture and test details](evidence/mk1-exterior/log/V63.json). P6 remains open.
+
 **25 December 2026 · V62** · [Saved model and review](evidence/mk1-exterior/log/V62.md) · [Matched views](evidence/mk1-exterior/review.html#V62/hollow62A35-pair/photo) · [Capture and test details](evidence/mk1-exterior/log/V62.json). P6 remains open.
 
 **25 December 2026 · V61** · [Saved model and review](evidence/mk1-exterior/log/V61.md) · [Matched views](evidence/mk1-exterior/review.html#V61/fork60A33-pair/photo) · [Capture and test details](evidence/mk1-exterior/log/V61.json). P6 remains open.

@@ -329,3 +329,7 @@ Apply `door_join` to V60. The folded surfaces share row indices and the linear t
 ## V62 · Broader rear cover reflection
 
 Run `leaf_sheen.py` with the private artwork directory containing `V60-feet.png`, then apply `soft_cheeks` to V61. Check `flare61A78+` against `seam61A78+` and `pale61A78+`, then compare both `hollow62` views, `high62A35+`, `low62A35+` and the `rear62` and `edge62` rakes. The centre web and the four slots are fixed. The altered area is inside the loop of the moving rear cover on each side. Use the same frame and load for the before and after views.
+
+## V63 · Main door edge paint
+
+Run `rim_breaks.py` against the original `V21-main-face.png` in the art directory. Apply `door_fleck` to V62. Inspect both `tip63` views against the sky, both `cut63` views with the gear up, the reverse lights and the wider `mark60R/L`, `angle63R/L` and `line61L/R` views. Compare the real thickness of the exposed side wall at the end of the plate with the short strokes further inboard on its painted face. Keep the 97 in its existing livery layer.

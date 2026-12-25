@@ -1,5 +1,450 @@
 const BOOK=[
  {
+  "id": "V63",
+  "from": "V62",
+  "title": "Paint at the numbered door edge",
+  "short": "Lift the first dark mark clear of the side wall, shorten the two behind it and check both tips in shadow.",
+  "sha": "4128f47d4371c4a9806dce2af8a998872a8caa1a20b2a6b6c8c13aef89edd3dc",
+  "shots": [
+   {
+    "id": "tip63R",
+    "title": "Starboard · Open tip",
+    "note": "Follow the silhouette down to the short side wall. The first small dark mark is now set back from that wall.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/tip63R.webp",
+    "now": "frames/V63/tip63R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     946
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip63L",
+    "title": "Port · Open tip",
+    "note": "Follow the silhouette down to the short side wall. The first small dark mark is now set back from that wall.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/tip63L.webp",
+    "now": "frames/V63/tip63L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     946
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip63R-rake",
+    "title": "Starboard · Open tip · Raking light",
+    "note": "Follow the silhouette down to the short side wall. The first small dark mark is now set back from that wall.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/tip63R-rake.webp",
+    "now": "frames/V63/tip63R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     946
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "tip63L-rake",
+    "title": "Port · Open tip · Raking light",
+    "note": "Follow the silhouette down to the short side wall. The first small dark mark is now set back from that wall.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/tip63L-rake.webp",
+    "now": "frames/V63/tip63L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     946
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cut63R",
+    "title": "Starboard · Stowed",
+    "note": "The line of actual shadow continues. The three adjacent strokes have shorter ends and more paint between them.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/cut63R.webp",
+    "now": "frames/V63/cut63R.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     823
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut63L",
+    "title": "Port · Stowed",
+    "note": "The line of actual shadow continues. The three adjacent strokes have shorter ends and more paint between them.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/cut63L.webp",
+    "now": "frames/V63/cut63L.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     823
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut63R-rake",
+    "title": "Starboard · Stowed · Raking light",
+    "note": "The line of actual shadow continues. The three adjacent strokes have shorter ends and more paint between them.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/cut63R-rake.webp",
+    "now": "frames/V63/cut63R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     823
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cut63L-rake",
+    "title": "Port · Stowed · Raking light",
+    "note": "The line of actual shadow continues. The three adjacent strokes have shorter ends and more paint between them.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/cut63L-rake.webp",
+    "now": "frames/V63/cut63L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     823
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "angle63R",
+    "title": "Starboard · Against the sky",
+    "note": "Check the corner as a whole. The outline and the bend of the panel are fixed.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/angle63R.webp",
+    "now": "frames/V63/angle63R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     784
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "angle63L",
+    "title": "Port · Against the sky",
+    "note": "Check the corner as a whole. The outline and the bend of the panel are fixed.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/angle63L.webp",
+    "now": "frames/V63/angle63L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     784
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mark60R",
+    "title": "Starboard · Painted face",
+    "note": "Look beneath 97 toward the end of the plate. The dark bar no longer touches the point.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/mark60R.webp",
+    "now": "frames/V63/mark60R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     867
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mark60L",
+    "title": "Port · Painted face",
+    "note": "Look beneath 97 toward the end of the plate. The dark bar no longer touches the point.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/mark60L.webp",
+    "now": "frames/V63/mark60L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     867
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge61R",
+    "title": "Starboard · Open edge",
+    "note": "A thin dark return still catches the light along the edge. It is part of the plate.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/edge61R.webp",
+    "now": "frames/V63/edge61R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     766
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge61L",
+    "title": "Port · Open edge",
+    "note": "A thin dark return still catches the light along the edge. It is part of the plate.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/edge61L.webp",
+    "now": "frames/V63/edge61L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     766
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line61R",
+    "title": "Starboard · Long join",
+    "note": "Follow the interruptions beside the fold toward the two longer accents. Check for any doubled join.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/line61R.webp",
+    "now": "frames/V63/line61R.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1006
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line61L",
+    "title": "Port · Long join",
+    "note": "Follow the interruptions beside the fold toward the two longer accents. Check for any doubled join.",
+    "limit": "Studio view. The small accents are paint estimates. The airshow footage does not resolve a count or profile this close.",
+    "ref": null,
+    "old": "frames/V62/line61L.webp",
+    "now": "frames/V63/line61L.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1006
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "digits19",
+    "title": "04:27 · Down",
+    "note": "Read the silhouette below the number against the wheel. The finish is a small change at this distance.",
+    "limit": "The turning aircraft shows 19. Plate pose, loading and glare differ. The model keeps the fictional 97.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      930,
+      1356,
+      1200,
+      539
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V62/digits19.webp",
+    "now": "frames/V63/digits19.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     472
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pass19",
+    "title": "04:30 · Turn",
+    "note": "Compare the same corner in a second view of the turn. The deep edge shadow is still visible.",
+    "limit": "The turning aircraft shows 19. Plate pose, loading and glare differ. The model keeps the fictional 97.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1140,
+      1292,
+      1470,
+      765
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V62/pass19.webp",
+    "now": "frames/V63/pass19.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     546
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fork60A33-pair",
+    "title": "14:16.397 · Closed",
+    "note": "Read the short strokes against the dark line beside each number.",
+    "limit": "LA-5021 in a roll. Optical centre and lighting are estimates. The contour can be judged relative to the slot row, with less certainty about the shadowed outer corner.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1240,
+      1174,
+      413,
+      538
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V62/fork60A33-pair.webp",
+    "now": "frames/V63/fork60A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1368
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fork60A35-pair",
+    "title": "14:16.481 · Closed",
+    "note": "Look for a continuous outline across the bend as the angle changes.",
+    "limit": "LA-5021 in a roll. Optical centre and lighting are estimates. The contour can be judged relative to the slot row, with less certainty about the shadowed outer corner.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1217,
+      1173,
+      413,
+      515
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V62/fork60A35-pair.webp",
+    "now": "frames/V63/fork60A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1309
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "seam61A78-pair",
+    "title": "12:09 · Another roll",
+    "note": "Use the four slits to locate the ends of the two plates. Check that they remain distinct at this oblique angle.",
+    "limit": "LA-5021 in a roll. Optical centre and lighting are estimates. The contour can be judged relative to the slot row, with less certainty about the shadowed outer corner.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1990,
+      1187,
+      521,
+      384
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V62/seam61A78-pair.webp",
+    "now": "frames/V63/seam61A78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     774
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "row15-pair",
+    "title": "15 · Cross-check",
+    "note": "Compare the dark joins around the two numbers across the whole underside.",
+    "limit": "LA-5021 in a roll. Optical centre and lighting are estimates. The contour can be judged relative to the slot row, with less certainty about the shadowed outer corner.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V62/row15-pair.webp",
+    "now": "frames/V63/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     719
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V62",
   "from": "V61",
   "title": "A softer sweep behind the numbered plates",

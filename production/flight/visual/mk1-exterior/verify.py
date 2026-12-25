@@ -410,6 +410,21 @@ def check_images(name,original,parent,b,rec):
         assert not diff[:,:,[0,2]].any() and diff.min()>=-84 and diff.max()==0
         y,x=np.where(diff[:,:,1]!=0)
         assert 639<x.min()<x.max()<1181 and 266<np.abs(y-960).min()<np.abs(y-960).max()<640
+    elif 'door_fleck' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        key='TJ • V21 • Door finish'
+        result=rec['changes']['door_fleck']
+        assert rec['modules']==['door_fleck'] and not rec['added']
+        assert result['key']==key and result['digest']==b['packed'][key]
+        assert b['image_materials'][key]==[result['material']]==['M_TJ_V2Lower_DoorDigits']
+        assert set(parent)==set(b) and delta(parent,b)==['file','images','packed','source']
+        replacements={key:('V21-main-face.png','V63-rim.png')}
+        i,j=[np.asarray(Image.open(W/'art'/x)) for x in replacements[key]]
+        assert i.shape==j.shape==(1408,1152,4) and np.array_equal(i[:,:,3],j[:,:,3])
+        y,x=np.where((i!=j).any(2))
+        assert (x.min(),x.max(),y.min(),y.max())==(45,66,82,1114)
+        assert 6800<len(y)<7200
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])
