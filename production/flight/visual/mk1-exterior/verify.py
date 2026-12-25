@@ -1683,6 +1683,22 @@ def review(name,parent):
             assert not delta(p[key],b[key]),key
         assert b['packed']==p['packed']
     inlet=None
+    if 'inner_rim' in rec['modules']:
+        assert rec['modules']==['inner_rim'] and not (changed or added)
+        assert {k for k in b if b[k]!=p[k]}=={'file','source','trees','material_digests','uv'}
+        material='M_TJ_Opening'
+        mouths=['SM_TJ_Mouth_'+sd for sd in 'LR']
+        assert delta(p['material_digests'],b['material_digests'])==[material]
+        assert set(b['material_digests'])==set(p['material_digests'])
+        assert delta(p['uv'],b['uv'])==mouths
+        report=rec['changes']['inner_rim']
+        assert report['material']==material and set(report['sides'])==set(mouths)
+        for key in mouths:
+            old,now=p['uv'][key],b['uv'][key]
+            assert old['active']==now['active']=='UV_Base'
+            assert now['layers'][:-1]==old['layers']
+            assert now['layers'][-1][:2]==['UV_V75_Return',False]
+            assert report['sides'][key]['rim']==40
     if 'inlet_shape' in rec['modules']:
         assert rec['modules']==['inlet_shape'] and not added
         assert set(changed)=={'SM_TJ_'+k for k in rec['changes']['inlet_shape']['vertices']}
@@ -1715,7 +1731,7 @@ def review(name,parent):
             assert side['overlap_old_new'][1]['affected']==0
             assert p['uv'][obj]['active']==b['uv'][obj]['active']
             assert [q[:2] for q in p['uv'][obj]['layers']]==[q[:2] for q in b['uv'][obj]['layers']]
-    if 'inlet_shape' in rec['modules'] or step:
+    if 'inlet_shape' in rec['modules'] or 'inner_rim' in rec['modules'] or step:
         inlet=read(W/f'tests/{name}-joins.json')
         assert inlet['source']==b['source'] and inlet['parent']==p['source']
         assert inlet['script']==sha(Path(__file__).with_name('intake_check.py'))

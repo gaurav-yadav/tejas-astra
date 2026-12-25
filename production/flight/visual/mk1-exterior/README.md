@@ -381,3 +381,7 @@ Run `field_dabs.py <art-directory>` and `wing_pin_art.py <art-directory>` in pro
 ## V74 · Upper shoulder inscriptions
 
 Run `shoulder_source.py` on the saved V73 file in background Blender to recover our packed R04 matte. Run `shoulder_text_art.py <art-directory>` in project Python, then apply `shoulder_text` to V73. Compare both `type74` and `aft74` views, the starboard `row74RV+` and the older whole-wing fit. Use the [camera limitations](../../../evidence/mk1-exterior/log/V74.md) before changing placement.
+
+## V75 · Intake depth under sunlight
+
+Apply `inner_rim` on the checked V74 save. Run `intake_check.py` on the reopened file as well as the standard saved-file comparisons. In each `Mouth` the old base UV stays active. The shared material reads `UV_V75_Return`. Inspect `meena14`, `arm14+`, `arm25+`, `taxiCut` and the paired `in24` cameras in the studio. The [V75 record](../../../evidence/mk1-exterior/log/V75.md) includes six additional views under the temporary First Light outdoor rig and describes the rejected short fade. The key check is the narrow, continuous grey turn under both lips.
