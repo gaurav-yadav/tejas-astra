@@ -1,5 +1,514 @@
 const BOOK=[
  {
+  "id": "V57",
+  "from": "V56",
+  "title": "Inside the raised airbrakes",
+  "short": "Raised brake recesses",
+  "sha": "9ca01a7560827a4cc41e47bf58a6829a58c47319e9b3602f6cd8b8e78770881f",
+  "shots": [
+   {
+    "id": "inner57UV",
+    "title": "03:43 · Inside the raised brake",
+    "note": "Compare the dark patch and the length of the bright sleeve below it. Follow the upper curve between the two supports.",
+    "limit": "A tight fit on the starboard recess at 03:43.140. The plate and foreground wing drift. Low sun and bank affect the dark area. Several crops share a single frame.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05350.jpg",
+     "crop": [
+      840,
+      514,
+      1610,
+      965
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.140",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V56/inner57UV.webp",
+    "now": "frames/V57/inner57UV.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     617
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "band57UV",
+    "title": "03:43 · The silver band",
+    "note": "Check the turned ends and the short cool strip above the broad glint. The rim of the dark patch is more exposed in V57.",
+    "limit": "A tight fit on the starboard recess at 03:43.140. The plate and foreground wing drift. Low sun and bank affect the dark area. Several crops share a single frame.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05350.jpg",
+     "crop": [
+      921,
+      671,
+      978,
+      548
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.140",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V56/band57UV.webp",
+    "now": "frames/V57/band57UV.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     577
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wide57UV",
+    "title": "03:43 · Wider setting",
+    "note": "Use the upper plate and the wing to judge the limits of the match. The rendered floor of the recess remains too exposed.",
+    "limit": "A tight fit on the starboard recess at 03:43.140. The plate and foreground wing drift. Low sun and bank affect the dark area. Several crops share a single frame.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05350.jpg",
+     "crop": [
+      421,
+      0,
+      2420,
+      1520
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.140",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V56/wide57UV.webp",
+    "now": "frames/V57/wide57UV.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     647
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low57UV",
+    "title": "03:43 · The lower edge",
+    "note": "Follow the small bends in front of the wall. The photo hides the deeper lines behind the edge of the wing.",
+    "limit": "A tight fit on the starboard recess at 03:43.140. The plate and foreground wing drift. Low sun and bank affect the dark area. Several crops share a single frame.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05350.jpg",
+     "crop": [
+      780,
+      706,
+      1560,
+      693
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.140",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V56/low57UV.webp",
+    "now": "frames/V57/low57UV.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     458
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "face57UV",
+    "title": "03:43 · Up to the moving face",
+    "note": "Look for the dark border against the bright sleeve and the shadow cast by the panel.",
+    "limit": "A tight fit on the starboard recess at 03:43.140. The plate and foreground wing drift. Low sun and bank affect the dark area. Several crops share a single frame.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05350.jpg",
+     "crop": [
+      853,
+      112,
+      1970,
+      1284
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.140",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V56/face57UV.webp",
+    "now": "frames/V57/face57UV.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     671
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "peak56UP",
+    "title": "03:43 · Raised face",
+    "note": "Follow the crease at the foot of the raised panel, then compare the two projections and the aperture shapes.",
+    "limit": "Fit to the raised face only. The end mark and recess miss by hundreds of source pixels. The bank, lens and degree of opening are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05347.jpg",
+     "crop": [
+      427,
+      0,
+      1950,
+      1434
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.014",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V57/before-peak56UP.webp",
+    "now": "frames/V57/peak56UP.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     757
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "eye57R",
+    "title": "Dark inset · Starboard",
+    "note": "Compare the horizontal shape, the heads around the edge, the two pale marks and the top of the curve.",
+    "limit": "Studio check. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/eye57R.webp",
+    "now": "frames/V57/eye57R.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     673
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "eye57L",
+    "title": "Dark inset · Port",
+    "note": "Compare the horizontal shape, the heads around the edge, the two pale marks and the top of the curve.",
+    "limit": "Studio check. Port interior inferred from the opposite side. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/eye57L.webp",
+    "now": "frames/V57/eye57L.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     673
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "silverR",
+    "title": "Raised face · Starboard",
+    "note": "The brake and its eight apertures keep the earlier pose. Look below the edge for the silver sleeve.",
+    "limit": "Studio check. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/silverR.webp",
+    "now": "frames/V57/silverR.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     687
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "silverL",
+    "title": "Raised face · Port",
+    "note": "The brake and its eight apertures keep the earlier pose. Look below the edge for the silver sleeve.",
+    "limit": "Studio check. Port interior inferred from the opposite side. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/silverL.webp",
+    "now": "frames/V57/silverL.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     687
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arc57R",
+    "title": "Under the lip · Starboard",
+    "note": "Follow the ends of the curve and the two bright cuffs. Study the gaps in the shadow.",
+    "limit": "Studio check. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/arc57R.webp",
+    "now": "frames/V57/arc57R.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     592
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arc57L",
+    "title": "Under the lip · Port",
+    "note": "Follow the ends of the curve and the two bright cuffs. Study the gaps in the shadow.",
+    "limit": "Studio check. Port interior inferred from the opposite side. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/arc57L.webp",
+    "now": "frames/V57/arc57L.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     592
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "thin57R",
+    "title": "Profile · Starboard",
+    "note": "Trace the taper as the silver band meets the thin, cooler return.",
+    "limit": "Studio check. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/thin57R.webp",
+    "now": "frames/V57/thin57R.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     725
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "thin57L",
+    "title": "Profile · Port",
+    "note": "Trace the taper as the silver band meets the thin, cooler return.",
+    "limit": "Studio check. Port interior inferred from the opposite side. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/thin57L.webp",
+    "now": "frames/V57/thin57L.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     725
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line57R",
+    "title": "From aft · Starboard",
+    "note": "Check how much of the dark patch and the other lines remain visible at an oblique angle.",
+    "limit": "Studio check. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/line57R.webp",
+    "now": "frames/V57/line57R.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     659
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line57L",
+    "title": "From aft · Port",
+    "note": "Check how much of the dark patch and the other lines remain visible at an oblique angle.",
+    "limit": "Studio check. Port interior inferred from the opposite side. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/line57L.webp",
+    "now": "frames/V57/line57L.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     659
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "troughR",
+    "title": "The floor · Starboard",
+    "note": "Check the lower details in the shade of the plate and how they meet the diagonal.",
+    "limit": "Studio check. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/troughR.webp",
+    "now": "frames/V57/troughR.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     614
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "troughL",
+    "title": "The floor · Port",
+    "note": "Check the lower details in the shade of the plate and how they meet the diagonal.",
+    "limit": "Studio check. Port interior inferred from the opposite side. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/troughL.webp",
+    "now": "frames/V57/troughL.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     614
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arc57R-rake",
+    "title": "Grazing light · Starboard",
+    "note": "Check for broken glints and raised points on the plate.",
+    "limit": "Studio check. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/arc57R-rake.webp",
+    "now": "frames/V57/arc57R-rake.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     592
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "arc57L-rake",
+    "title": "Grazing light · Port",
+    "note": "Check for broken glints and raised points on the plate.",
+    "limit": "Studio check. Port interior inferred from the opposite side. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/arc57L-rake.webp",
+    "now": "frames/V57/arc57L-rake.webp",
+    "frame": 601,
+    "pixels": [
+     1030,
+     592
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "coverR",
+    "title": "Closed · Starboard",
+    "note": "Look for any protrusions from the recess past the skin.",
+    "limit": "Studio check. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V57/before-coverR.webp",
+    "now": "frames/V57/coverR.webp",
+    "frame": 1,
+    "pixels": [
+     1030,
+     826
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coverL",
+    "title": "Closed · Port",
+    "note": "Look for any protrusions from the recess past the skin.",
+    "limit": "Studio check. Port interior inferred from the opposite side. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V57/before-coverL.webp",
+    "now": "frames/V57/coverL.webp",
+    "frame": 1,
+    "pixels": [
+     1030,
+     826
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeR-589",
+    "title": "Opening · Starboard",
+    "note": "Compare the diagonal under the rising panel.",
+    "limit": "Studio check. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/brakeR-589.webp",
+    "now": "frames/V57/brakeR-589.webp",
+    "frame": 589,
+    "pixels": [
+     1030,
+     654
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeL-589",
+    "title": "Opening · Port",
+    "note": "Compare the diagonal under the rising panel.",
+    "limit": "Studio check. Port interior inferred from the opposite side. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/brakeL-589.webp",
+    "now": "frames/V57/brakeL-589.webp",
+    "frame": 589,
+    "pixels": [
+     1030,
+     654
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeR-645",
+    "title": "Returning · Starboard",
+    "note": "Compare the bright rim under the same moving plate.",
+    "limit": "Studio check. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/brakeR-645.webp",
+    "now": "frames/V57/brakeR-645.webp",
+    "frame": 645,
+    "pixels": [
+     1030,
+     654
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeL-645",
+    "title": "Returning · Port",
+    "note": "Compare the bright rim under the same moving plate.",
+    "limit": "Studio check. Port interior inferred from the opposite side. The pose and hidden contours are artistic estimates.",
+    "ref": null,
+    "old": "frames/V56/brakeL-645.webp",
+    "now": "frames/V57/brakeL-645.webp",
+    "frame": 645,
+    "pixels": [
+     1030,
+     654
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V56",
   "from": "V55",
   "title": "Airbrake tabs and matching cutouts",

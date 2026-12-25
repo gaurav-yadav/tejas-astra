@@ -849,6 +849,45 @@ def check_images(name,original,parent,b,rec):
                 assert v['active']==parent['uv'][obj]['active']=='UV_Base'
                 assert v['layers'][:-1]==parent['uv'][obj]['layers']
                 assert v['layers'][-1][:2]==['UV_V48_Casing',False]
+    if 'TJ • V57 • Recess skin' in b['packed']:
+        key='TJ • V57 • Recess skin'
+        wall='M_TJ_V57_V5_WornSide'
+        links('V57 • Recess skin',[wall])
+        if 'well_face' in rec['modules']:
+            assert rec['modules']==['well_face','bright_arm'] and not rec['added']
+            assert set(b['packed'])-set(parent['packed'])=={key}
+            assert b['images'][key]==['FILE','//Textures/Exterior/V57-inner.png','Non-Color','STRAIGHT',1]
+            assert b['packed'][key]==sha(W/'art/V57-inner.png')
+            bars=['M_TJ_V57_WornSleeve','M_TJ_V57_EdgeMetal']
+            assert rec['changes']['bright_arm']['finishes']==bars
+            assert set(b['material_digests'])-set(parent['material_digests'])=={wall,*bars}
+            for k in ('objects','actions','visibility','owners','transforms'):
+                assert b[k]==parent[k],k
+            for k in ('trees','emission','material_digests','image_materials'):
+                assert not delta(parent[k],b[k]),k
+            def pair57(stem):
+                return ['SM_TJ_'+stem+'_'+sd for sd in 'LR']
+            panels=pair57('V1_BrakeSide')
+            rods=pair57('AirBrakeDiagonal')
+            seats=pair57('V5_BrakeWell')
+            lines=pair57('V5_Recess')
+            assert delta(parent['geometry'],b['geometry'])==sorted(panels+rods+seats+lines)
+            for k in ('materials','face_slots'):
+                assert delta(parent[k],b[k])==sorted(panels+rods),k
+            assert delta(parent['uv'],b['uv'])==panels
+            for n in panels+rods+seats+lines:
+                t=b['topology'][n]
+                assert t['nonmanifold_edges']==t['inconsistent_winding']==0 and t['signed_volume']>0
+                assert t['zero_length_edges']==t['zero_area_faces']==0
+                assert t['islands']==parent['topology'][n]['islands']
+                if n in panels:
+                    assert t['islands']==1 and t['triangles']==1008
+                    assert b['materials'][n][2]==['DATA',wall]
+                    assert b['uv'][n]['active']=='UV_Base'
+                else:
+                    assert all(v==parent['topology'][n][c] for c,v in t.items() if c!='signed_volume')
+                if n in rods:
+                    assert b['materials'][n]==parent['materials'][n]+[['DATA',mat]for mat in bars]
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

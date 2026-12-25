@@ -305,3 +305,7 @@ Generate `rise_art.py` and `base_heads.py` with the private art directory as the
 ## V56 · Airbrake steps
 
 Use `tab_heads.py` on the art directory containing `V10-quarters.png`. The file `V56-tabs.png` must be new. Apply `brake_tabs` once on V55. The new tabs, rim, inner return and forward section share the existing panel basis at frame 1. Check `edge56AW`, `field56PF`, `iron56RV`, both `park56` cameras and the complete `flip56L` and `flip56R` movement on the saved file. The offending lower corner in the first trial began to cross the old rim near 589. Check the V10 paint coordinates and a single seam in front of the tabs in both `touch56` views.
+
+## V57 · Inside the raised airbrake
+
+Generate `recess_art.py` with the private art directory as its argument. Apply `well_face bright_arm` once in that order to V56. Inspect `inner57UV`, `band57UV`, `wide57UV` and `peak56UP` together. Check the two `eye57` views for all ten small heads, both `arc57` rakes for the clearance below the two cuffs and `brakeL` and `brakeR` at 589 and 645. The broad internal wall is an interpretation of a starboard crop. The far side and concealed turns remain uncertain.

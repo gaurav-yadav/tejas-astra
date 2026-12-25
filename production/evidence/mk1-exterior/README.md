@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V56** · Airbrake tabs and matching cutouts
+**Current file · V57** · Inside the raised airbrakes
 
 ```text
-805bea8908218f86551d0a5e3c4ffa48a627e9d45b2253488dd9ad35a7ce4877
+9ca01a7560827a4cc41e47bf58a6829a58c47319e9b3602f6cd8b8e78770881f
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V57](log/V57.md) | Inside the raised airbrakes | [26 matched pairs](review.html#V57/inner57UV/photo) · [First still](frames/V57/inner57UV.webp) | [File and checks](log/V57.json) |
 | [V56](log/V56.md) | Airbrake tabs and matching cutouts | [36 matched pairs](review.html#V56/edge56AW/photo) · [First still](frames/V56/edge56AW.webp) | [File and checks](log/V56.json) |
 | [V55](log/V55.md) | 48 · The fairing below the rudder | [31 matched pairs](review.html#V55/side55AW-pair/photo) · [First still](frames/V55/side55AW-pair.webp) | [File and checks](log/V55.json) |
 | [V54](log/V54.md) | 36 · A narrower opening under the nose | [34 matched pairs](review.html#V54/leaf36-pair/photo) · [First still](frames/V54/leaf36-pair.webp) | [File and checks](log/V54.json) |
