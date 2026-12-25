@@ -711,6 +711,21 @@ def check_images(name,original,parent,b,rec):
             else:
                 assert 165<x.min()<x.max()<1557
                 assert np.all((y%1024>=12)&(y%1024<108))
+    elif 'dorsal_line' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        assert rec['modules']==['dorsal_line'] and not rec['added']
+        assert set(delta(parent,b))=={'file','source','images','packed'}
+        key='TJ • V29 • Dorsal strip'
+        info=rec['changes']['dorsal_line']
+        assert b['packed'][key]==info['digest'] and info['host']=='SM_TJ_Spine'
+        assert b['image_materials'][key]==['M_TJ_V29Spine_Airframe']
+        replacements={key:('V76-edge.png','V78-cross.png')}
+        a,c=(np.asarray(Image.open(W/'art'/k)) for k in replacements[key])
+        assert a.shape==c.shape==(1024,4096,3)
+        y,x=np.where((a!=c).any(2))
+        assert 41000<len(y)<54000 and 52<x.min()<x.max()<686
+        assert sum((x>188)&(x<228))>8500 and sum(x<68)>10000
     if replacements:
         additions={'TJ • V73 • Wing points'} if 'root_wash' in rec['modules'] else set()
         assert set(b['packed'])==set(parent['packed'])|additions

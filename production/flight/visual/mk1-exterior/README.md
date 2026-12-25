@@ -393,3 +393,7 @@ Generate `V76-edge.png` and `V76-shoulder.png` with `dorsal_edge_art.py <art-dir
 ## V77 · Fin-base metal surrounds
 
 Apply `insert_metal` to V76. It samples `FinBase` on both sides using the shared `Surface` helper, adjusts only the lateral fit of each `AftInset` and `AftLip`, assigns the flat centre faces to `Seat` and revises three metals. Check the upper front corner in `foot77L` and `foot77R`, the rear turn in `rear77L` and `rear77R` and the moving reflection in `plate77AW+`, `plate77BR+`, `plate77RV+` and their `satin77` counterparts. See the [port and starboard comparisons](../../../evidence/mk1-exterior/log/V77.md).
+
+## V78 · Transverse line on the spine
+
+Run `dorsal_line_art.py <art-directory>` against `V76-edge.png` to produce `V78-cross.png`, then apply `dorsal_line` to V77. Check `line78AW+`, `line78BR+`, the two `sun78` variants and `line78RV+`. Inspect the previous stripe location on the two `rise78` and overhead `over78` views in both lights. The [frame readings](../../../evidence/mk1-exterior/log/V78.md) document the port-side fit and uncertainty on the other side.

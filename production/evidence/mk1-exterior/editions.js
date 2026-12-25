@@ -1,5 +1,536 @@
 const BOOK=[
  {
+  "id": "V78",
+  "from": "V77",
+  "title": "Bring the faint dorsal break forward on the curved paintwork",
+  "short": "Spine spacing",
+  "sha": "8c995608ee338ba5ad16063e553d7ad439bf4fa24dc8062918da7094fab5ba6f",
+  "shots": [
+   {
+    "id": "line78AW-pair",
+    "title": "01:44.021 · Port",
+    "note": "Start at the dark opening. Look between the first strong transverse join and the pale metal surround for a second, fainter line.",
+    "limit": "LA-5022 · Left. All port images are from one pass.  Original projection. Camera, lens and reflection are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      618,
+      0,
+      1659,
+      506
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V77/line78AW-pair.webp",
+    "now": "frames/V78/line78AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     322
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "line78BR-pair",
+    "title": "01:45.522 · Port",
+    "note": "Start at the dark opening. Look between the first strong transverse join and the pale metal surround for a second, fainter line.",
+    "limit": "LA-5022 · Left. All port images are from one pass.  Original projection. Camera, lens and reflection are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      769,
+      0,
+      2041,
+      467
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V77/line78BR-pair.webp",
+    "now": "frames/V78/line78BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     242
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "line78RV-pair",
+    "title": "14:01.0 · Starboard",
+    "note": "Find the line next to the metal surround. Individual points on this side are hard to read in the frame.",
+    "limit": "LA-5021 · Right. The new line on this side remains provisional. Original projection. Camera, lens and reflection are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      771,
+      990,
+      1050,
+      435
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.0",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V77/line78RV-pair.webp",
+    "now": "frames/V78/line78RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     437
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "line78FW-pair",
+    "title": "01:40.017 · Approach",
+    "note": "Use the dark mouth and the forward corner of the metal insert as limits. The fairing is heavily foreshortened.",
+    "limit": "LA-5022 · Left. All port images are from one pass.  Original projection. Camera, lens and reflection are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      993,
+      300,
+      1325,
+      640
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V77/line78FW-pair.webp",
+    "now": "frames/V78/line78FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     510
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sun78AW-pair",
+    "title": "01:44.021 · Reflection",
+    "note": "Check whether the break stays legible under a second light and whether the previous mark still shows.",
+    "limit": "LA-5022 · Left. All port images are from one pass. Same photograph with a different studio light.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      830,
+      27,
+      1326,
+      405
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V77/sun78AW-pair.webp",
+    "now": "frames/V78/sun78AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     323
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sun78BR-pair",
+    "title": "01:45.522 · Reflection",
+    "note": "Check whether the break stays legible under a second light and whether the previous mark still shows.",
+    "limit": "LA-5022 · Left. All port images are from one pass. Same photograph with a different studio light.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      1253,
+      0,
+      1360,
+      446
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V77/sun78BR-pair.webp",
+    "now": "frames/V78/sun78BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     346
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "run76AW-pair",
+    "title": "Port · LA-5022 · Along the seam",
+    "note": "The small dots are closer together ahead of the wider panel than on the rise itself. Compare the change in spacing across the join.",
+    "limit": "The two times are in the same pass. Exposure affects the visibility of individual dots. Original framing with the V69 camera fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      672,
+      177,
+      1176,
+      297
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V77/run76AW-pair.webp",
+    "now": "frames/V78/run76AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     267
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "run76BR-pair",
+    "title": "Port · LA-5022 · Along the seam",
+    "note": "In the moving light the lower side of the seam catches a second, intermittent line. Some of the small marks reappear in the highlight.",
+    "limit": "The two times are in the same pass. Exposure affects the visibility of individual dots. Original framing with the V69 camera fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      895,
+      159,
+      1434,
+      279
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V77/run76BR-pair.webp",
+    "now": "frames/V78/run76BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     205
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ridge78L",
+    "title": "Port · Spine",
+    "note": "Find the stronger break and the new position of the fainter line. The lower row changes spacing between them.",
+    "limit": "Inspection lighting. The physical boundary at the base of the fin stays in place.",
+    "ref": null,
+    "old": "frames/V77/ridge78L.webp",
+    "now": "frames/V78/ridge78L.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     393
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ridge78R",
+    "title": "Starboard · Spine",
+    "note": "Find the stronger break and the new position of the fainter line. The lower row changes spacing between them.",
+    "limit": "Inspection lighting. The physical boundary at the base of the fin stays in place.",
+    "ref": null,
+    "old": "frames/V77/ridge78R.webp",
+    "now": "frames/V78/ridge78R.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     393
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rise78L",
+    "title": "Port · Join",
+    "note": "Compare the small points beside the faint line. Check for any remaining impressions at the old location.",
+    "limit": "Inspection lighting. The physical boundary at the base of the fin stays in place.",
+    "ref": null,
+    "old": "frames/V77/rise78L.webp",
+    "now": "frames/V78/rise78L.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     569
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rise78R",
+    "title": "Starboard · Join",
+    "note": "Compare the small points beside the faint line. Check for any remaining impressions at the old location.",
+    "limit": "Inspection lighting. The physical boundary at the base of the fin stays in place.",
+    "ref": null,
+    "old": "frames/V77/rise78R.webp",
+    "now": "frames/V78/rise78R.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     569
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "over78",
+    "title": "Above · Spine",
+    "note": "Follow the line across the crown. Check the transition into the existing coating.",
+    "limit": "Inspection lighting. The centreline continuation is inferred.",
+    "ref": null,
+    "old": "frames/V77/over78.webp",
+    "now": "frames/V78/over78.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     578
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rise78L-rake",
+    "title": "Port · Raking light",
+    "note": "Compare the small points beside the faint line. Check for any remaining impressions at the old location.",
+    "limit": "Raking studio light. The physical boundary at the base of the fin stays in place.",
+    "ref": null,
+    "old": "frames/V77/rise78L-rake.webp",
+    "now": "frames/V78/rise78L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     569
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rise78R-rake",
+    "title": "Starboard · Raking light",
+    "note": "Compare the small points beside the faint line. Check for any remaining impressions at the old location.",
+    "limit": "Raking studio light. The physical boundary at the base of the fin stays in place.",
+    "ref": null,
+    "old": "frames/V77/rise78R-rake.webp",
+    "now": "frames/V78/rise78R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     569
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "over78-rake",
+    "title": "Above · Raking light",
+    "note": "Follow the line across the crown. Check the transition into the existing coating.",
+    "limit": "Raking studio light. The centreline continuation is inferred.",
+    "ref": null,
+    "old": "frames/V77/over78-rake.webp",
+    "now": "frames/V78/over78-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     578
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "curve76L",
+    "title": "Port · Lower edge",
+    "note": "Follow the small points along the lower join to where the faint line crosses them.",
+    "limit": "Inspection light. Only the upper painted strip changes.",
+    "ref": null,
+    "old": "frames/V77/curve76L.webp",
+    "now": "frames/V78/curve76L.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     431
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "curve76R",
+    "title": "Starboard · Lower edge",
+    "note": "Follow the small points along the lower join to where the faint line crosses them.",
+    "limit": "Inspection light. Only the upper painted strip changes.",
+    "ref": null,
+    "old": "frames/V77/curve76R.webp",
+    "now": "frames/V78/curve76R.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     431
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "curve76L-rake",
+    "title": "Port · Lower edge · Rake",
+    "note": "Follow the small points along the lower join to where the faint line crosses them.",
+    "limit": "Inspection light. Only the upper painted strip changes.",
+    "ref": null,
+    "old": "frames/V77/curve76L-rake.webp",
+    "now": "frames/V78/curve76L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     431
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "curve76R-rake",
+    "title": "Starboard · Lower edge · Rake",
+    "note": "Follow the small points along the lower join to where the faint line crosses them.",
+    "limit": "Inspection light. Only the upper painted strip changes.",
+    "ref": null,
+    "old": "frames/V77/curve76R-rake.webp",
+    "now": "frames/V78/curve76R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     431
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "skin69AW-pair",
+    "title": "01:44.021 · 48 · Port side",
+    "note": "Compare the row at the foot of the rise to the arc above the shoulder. Judge how much of the texture reads at this scale.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      464,
+      0,
+      3376,
+      1056
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V78/before-skin69AW-pair.webp",
+    "now": "frames/V78/skin69AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     330
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint69BR-pair",
+    "title": "01:45.522 · Long highlight",
+    "note": "Compare the row at the foot of the rise to the arc above the shoulder. Judge how much of the texture reads at this scale.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      3360,
+      900
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V78/before-glint69BR-pair.webp",
+    "now": "frames/V78/glint69BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     283
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78match-pair",
+    "title": "Underside · Control",
+    "note": "Look for any transfer to the lower body or the tank surfaces.",
+    "limit": "The changed strip is on the far side. The camera and registration follow V24.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      2170,
+      1106,
+      728,
+      474
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V78/before-belly78match-pair.webp",
+    "now": "frames/V78/belly78match-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1056,
+     688
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V77",
   "from": "V76",
   "title": "Refit the two metal surrounds below the fin",

@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V77** · Refit the two metal surrounds below the fin
+**Current file · V78** · Bring the faint dorsal break forward on the curved paintwork
 
 ```text
-07ea5381b0a42d445d69f42543040f6c5a3112347cc0b66dd45b1aa903b7a7fe
+8c995608ee338ba5ad16063e553d7ad439bf4fa24dc8062918da7094fab5ba6f
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V78](log/V78.md) | Bring the faint dorsal break forward on the curved paintwork | [23 matched pairs](review.html#V78/line78AW-pair/photo) · [First still](frames/V78/line78AW-pair.webp) | [File and checks](log/V78.json) |
 | [V77](log/V77.md) | Refit the two metal surrounds below the fin | [29 matched pairs](review.html#V77/plate77AW-pair/photo) · [First still](frames/V77/plate77AW-pair.webp) | [File and checks](log/V77.json) |
 | [V76](log/V76.md) | Spacing and worn paint along the spine | [24 matched pairs](review.html#V76/run76AW-pair/photo) · [First still](frames/V76/run76AW-pair.webp) | [File and checks](log/V76.json) |
 | [V75](log/V75.md) | A darker return behind the intake lips | [40 matched pairs](review.html#V75/fieldNose/photo) · [First still](frames/V75/fieldNose.webp) | [File and checks](log/V75.json) |
