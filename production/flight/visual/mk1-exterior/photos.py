@@ -23,6 +23,14 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'seam61A78': ((-1.51952, -0.19091, 0.93198), (-0.58025, -0.42032, -0.6976), 3.122416, 2428.343, 1.356771, 337, -50.9055),
+ 'join61A78': ((-1.44304, -0.26348, 0.91209), (-0.58025, -0.42032, -0.6976), 1.869853, 4055.021, 0.948328, 337, -50.9055),
+ 'line61R': ((-1.274,-.530,1.442),(-.215,-.234,-.853),.829,233,1.044,337,-44.5),
+ 'line61L': ((-1.274, .530,1.442),(-.215, .234,-.853),.829,233,1.044,337,-135.5),
+ 'edge61R': ((-1.188,-.775,.968),(.618,.085,-.784),1.082,222,1.37,1,73.6),
+ 'edge61L': ((-1.188, .775,.968),(.618,-.085,-.784),1.082,222,1.37,1,-73.6),
+ 'flare61A78': ((-1.51952, -0.19091, 0.93198), (-0.58025, -0.42032, -0.6976), 3.122416, 2428.343, 1.356771, 337, -50.9055),
+ 'pale61A78': ((-1.51952, -0.19091, 0.93198), (-0.58025, -0.42032, -0.6976), 3.122416, 2428.343, 1.356771, 337, -50.9055),
  'fork60A33': ((.941,-1.55626,1.20407), (-.23151,.03783,-.9721), 1.6640297, 12830.992736, 0.7676580, 337, -98.3857),
  'inner60A33': ((.941,-1.55626,1.20407), (-.23151,.03783,-.9721), 1.2087383, 17664.000000, 1.5000000, 337, -98.3857),
  'outer60A33': ((.941,-1.55626,1.20407), (-.23151,.03783,-.9721), 1.2329130, 17317.647059, 1.5223881, 337, -98.3857),
@@ -1522,6 +1530,15 @@ def light(eye,shade,grazing,bottom):
         sun.data.angle=math.radians(2.75)
         sun.data.energy=4.69
         w['Background'].inputs[1].default_value=.86
+    # Estimate the shadow position on the two numbered faces independently
+    # of the main door contour. The reverse and soft lights are controls.
+    if k in ('seam61A78','join61A78','flare61A78','pale61A78'):
+        key=(.487,-1.,-.711)
+        if k=='flare61A78':key=(-.43,.775,-.477)
+        sun.matrix_basis=pose((0,0,0),key,9)
+        sun.data.energy=3.75 if k!='pale61A78' else .34
+        sun.data.angle=math.radians(3. if k!='pale61A78' else 36.)
+        w['Background'].inputs[1].default_value=.837
     if k.startswith(('roll59','low59','ink59')) and not grazing and not shade:
         sg=1 if k.endswith('L') else -1
         key=(.374,.354*sg,-.969)

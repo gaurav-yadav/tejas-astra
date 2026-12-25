@@ -1,5 +1,726 @@
 const BOOK=[
  {
+  "id": "V61",
+  "from": "V60",
+  "title": "A closer fit around the main gear numbers",
+  "short": "Door join",
+  "sha": "60ac184351e7c9511e8e5f9eda1356c0b805361422db1d8ea8babf6e72d16ad7",
+  "shots": [
+   {
+    "id": "fork60A33-pair",
+    "title": "14:16.397 · Closed",
+    "note": "Trace each join from the centre strip toward the wing. The new line meets the strip farther forward. The number fits between the two raised forms.",
+    "limit": "LA-5021 in a roll. Optical centre and lighting are estimates. The contour can be judged relative to the slot row, with less certainty about the shadowed outer corner.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1240,
+      1174,
+      413,
+      538
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V60/fork60A33-pair.webp",
+    "now": "frames/V61/fork60A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1368
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fork60A35-pair",
+    "title": "14:16.481 · Closed",
+    "note": "Trace each join from the centre strip toward the wing. The new line meets the strip farther forward. The number fits between the two raised forms.",
+    "limit": "LA-5021 in a roll. Optical centre and lighting are estimates. The contour can be judged relative to the slot row, with less certainty about the shadowed outer corner.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1217,
+      1173,
+      413,
+      515
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V60/fork60A35-pair.webp",
+    "now": "frames/V61/fork60A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1309
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "digits19",
+    "title": "04:27 · Down",
+    "note": "Read the step under the painted face. Check both inner corners against the wheel and its short link.",
+    "limit": "The turning aircraft shows 19. Plate pose, loading and glare differ. The model keeps the fictional 97.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      930,
+      1356,
+      1200,
+      539
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V60/digits19.webp",
+    "now": "frames/V61/digits19.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     472
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pass19",
+    "title": "04:30 · Turn",
+    "note": "Look for the rounded change of level beneath the number. The inward corner is shorter in this revision.",
+    "limit": "The turning aircraft shows 19. Plate pose, loading and glare differ. The model keeps the fictional 97.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1140,
+      1292,
+      1470,
+      765
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V60/pass19.webp",
+    "now": "frames/V61/pass19.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     546
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mark60R",
+    "title": "Starboard · In shadow",
+    "note": "Both the digits and the edge travel with the face. Check the rim below the number.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/mark60R.webp",
+    "now": "frames/V61/mark60R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     867
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mark60L",
+    "title": "Port · In shadow",
+    "note": "Both the digits and the edge travel with the face. Check the rim below the number.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/mark60L.webp",
+    "now": "frames/V61/mark60L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     867
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "both60A33-pair",
+    "title": "14:16 · Wide",
+    "note": "Compare the reach of the two moving surfaces and check the outline among the wing shadows.",
+    "limit": "LA-5021 in a roll. Optical centre and lighting are estimates. The contour can be judged relative to the slot row, with less certainty about the shadowed outer corner.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      835,
+      990,
+      1177,
+      867
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V60/both60A33-pair.webp",
+    "now": "frames/V61/both60A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     773
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "row15-pair",
+    "title": "15 · Cross-check",
+    "note": "An earlier comparison crop. Read the curved join beside each 97 against the four central dark slots.",
+    "limit": "LA-5021 in a roll. Optical centre and lighting are estimates. The contour can be judged relative to the slot row, with less certainty about the shadowed outer corner.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V60/row15-pair.webp",
+    "now": "frames/V61/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     719
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "closed60-rake",
+    "title": "Both sides · Low light angle",
+    "note": "Look for a separate projected rim, an old diagonal or a break in the step under the number.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/closed60-rake.webp",
+    "now": "frames/V61/closed60-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     995
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "doors60-shade",
+    "title": "Both sides · Extended",
+    "note": "Compare the step and how far each number sits from the lower rim in this view from below.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/doors60-shade.webp",
+    "now": "frames/V61/doors60-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     795
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "seam61A78-pair",
+    "title": "12:09 · Another roll",
+    "note": "Find the two joins at the edges of the narrow central strip. Compare their fore and aft position to the four slots.",
+    "limit": "LA-5021 in a roll. Optical centre and lighting are estimates. The contour can be judged relative to the slot row, with less certainty about the shadowed outer corner.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1990,
+      1187,
+      521,
+      384
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V60/seam61A78-pair.webp",
+    "now": "frames/V61/seam61A78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     774
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "join61A78-pair",
+    "title": "12:09 · Closer",
+    "note": "The 97 moves along the face behind the two raised strips. Compare the curved line beside the lower number against the four slots.",
+    "limit": "LA-5021 in a roll. Optical centre and lighting are estimates. The contour can be judged relative to the slot row, with less certainty about the shadowed outer corner.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      2109,
+      1204,
+      312,
+      329
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V60/join61A78-pair.webp",
+    "now": "frames/V61/join61A78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1107
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flare61A78-pair",
+    "title": "Light from the opposite side",
+    "note": "The broad grey patch beside the joint changes under reverse light. Follow the seam, the number and the outline.",
+    "limit": "Diagnostic light from across the aircraft. The broad cheek still turns abruptly under this sun.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1990,
+      1187,
+      521,
+      384
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V60/flare61A78-pair.webp",
+    "now": "frames/V61/flare61A78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     774
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pale61A78-pair",
+    "title": "Diffuse control",
+    "note": "Read both joins without the intense reflection. The two side panels and the centre strip remain separate.",
+    "limit": "Diffuse illumination selected for inspection. The aircraft number and the fit differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1990,
+      1187,
+      521,
+      384
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V60/pale61A78-pair.webp",
+    "now": "frames/V61/pale61A78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     774
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "line61L",
+    "title": "Port · Stowed",
+    "note": "Follow the short interruptions along the fold. The rolled edge and adjacent panel follow a common curve.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/line61L.webp",
+    "now": "frames/V61/line61L.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1006
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line61R",
+    "title": "Starboard · Stowed",
+    "note": "Follow the short interruptions along the fold. The rolled edge and adjacent panel follow a common curve.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/line61R.webp",
+    "now": "frames/V61/line61R.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1006
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line61L-rake",
+    "title": "Port · Raking light",
+    "note": "Follow the short interruptions along the fold. The rolled edge and adjacent panel follow a common curve.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/line61L-rake.webp",
+    "now": "frames/V61/line61L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1006
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "line61R-rake",
+    "title": "Starboard · Raking light",
+    "note": "Follow the short interruptions along the fold. The rolled edge and adjacent panel follow a common curve.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/line61R-rake.webp",
+    "now": "frames/V61/line61R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1006
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "edge61L",
+    "title": "Port · Open edge",
+    "note": "Examine the single lower contour beside the silver link. The wheel and the door swing are unchanged.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/edge61L.webp",
+    "now": "frames/V61/edge61L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     766
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge61R",
+    "title": "Starboard · Open edge",
+    "note": "Examine the single lower contour beside the silver link. The wheel and the door swing are unchanged.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/edge61R.webp",
+    "now": "frames/V61/edge61R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     766
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cheek21R",
+    "title": "Starboard · Turning",
+    "note": "Compare the space between the bottom of the 97 and the rolled corner to 19 on the actual aircraft.",
+    "limit": "The turning aircraft shows 19. Plate pose, loading and glare differ. The model keeps the fictional 97.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      925,
+      1295,
+      631,
+      508
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V60/cheek21R.webp",
+    "now": "frames/V61/cheek21R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     845
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cheek21L",
+    "title": "Port · Turning",
+    "note": "Compare the space between the bottom of the 97 and the rolled corner to 19 on the actual aircraft.",
+    "limit": "The turning aircraft shows 19. Plate pose, loading and glare differ. The model keeps the fictional 97.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1560,
+      1271,
+      631,
+      508
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V60/cheek21L.webp",
+    "now": "frames/V61/cheek21L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     845
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fold21L-266-shade",
+    "title": "Port · Frame 266",
+    "note": "Check the moving edge and the leg in this low oblique view.",
+    "limit": "Existing animation, sampled from the saved asset. The camera cannot see every clearance.",
+    "ref": null,
+    "old": "frames/V60/fold21L-266-shade.webp",
+    "now": "frames/V61/fold21L-266-shade.webp",
+    "frame": 266,
+    "pixels": [
+     1050,
+     820
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21R-266-shade",
+    "title": "Starboard · Frame 266",
+    "note": "Check the moving edge and the leg in this low oblique view.",
+    "limit": "Existing animation, sampled from the saved asset. The camera cannot see every clearance.",
+    "ref": null,
+    "old": "frames/V60/fold21R-266-shade.webp",
+    "now": "frames/V61/fold21R-266-shade.webp",
+    "frame": 266,
+    "pixels": [
+     1050,
+     820
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21L-268-shade",
+    "title": "Port · Frame 268",
+    "note": "Check the moving edge and the leg in this low oblique view.",
+    "limit": "Existing animation, sampled from the saved asset. The camera cannot see every clearance.",
+    "ref": null,
+    "old": "frames/V60/fold21L-268-shade.webp",
+    "now": "frames/V61/fold21L-268-shade.webp",
+    "frame": 268,
+    "pixels": [
+     1050,
+     820
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21R-268-shade",
+    "title": "Starboard · Frame 268",
+    "note": "Check the moving edge and the leg in this low oblique view.",
+    "limit": "Existing animation, sampled from the saved asset. The camera cannot see every clearance.",
+    "ref": null,
+    "old": "frames/V60/fold21R-268-shade.webp",
+    "now": "frames/V61/fold21R-268-shade.webp",
+    "frame": 268,
+    "pixels": [
+     1050,
+     820
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "lock20-309-pair",
+    "title": "With tanks · Frame 309",
+    "note": "Watch for a second projecting edge on both sides of the closing line.",
+    "limit": "Existing animation, sampled from the saved asset. The camera cannot see every clearance.",
+    "ref": null,
+    "old": "frames/V60/lock20-309-pair.webp",
+    "now": "frames/V61/lock20-309-pair.webp",
+    "frame": 309,
+    "pixels": [
+     1050,
+     682
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-496-pair",
+    "title": "With tanks · Frame 496",
+    "note": "Watch for a second projecting edge on both sides of the closing line.",
+    "limit": "Existing animation, sampled from the saved asset. The camera cannot see every clearance.",
+    "ref": null,
+    "old": "frames/V60/lock20-496-pair.webp",
+    "now": "frames/V61/lock20-496-pair.webp",
+    "frame": 496,
+    "pixels": [
+     1050,
+     682
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "low20-267",
+    "title": "In transit · Frame 267",
+    "note": "Look for a protrusion through the lower rim as the leg begins to turn.",
+    "limit": "Existing animation, sampled from the saved asset. The camera cannot see every clearance.",
+    "ref": null,
+    "old": "frames/V60/low20-267.webp",
+    "now": "frames/V61/low20-267.webp",
+    "frame": 267,
+    "pixels": [
+     1050,
+     588
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low20-275",
+    "title": "In transit · Frame 275",
+    "note": "Look for a protrusion through the lower rim as the leg begins to turn.",
+    "limit": "Existing animation, sampled from the saved asset. The camera cannot see every clearance.",
+    "ref": null,
+    "old": "frames/V60/low20-275.webp",
+    "now": "frames/V61/low20-275.webp",
+    "frame": 275,
+    "pixels": [
+     1050,
+     588
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "joint21L",
+    "title": "Port · Joint",
+    "note": "The painted face fits against the longer rear panel. The dark returns sit near the join.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/joint21L.webp",
+    "now": "frames/V61/joint21L.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     682
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "joint21R",
+    "title": "Starboard · Joint",
+    "note": "The painted face fits against the longer rear panel. The dark returns sit near the join.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/joint21R.webp",
+    "now": "frames/V61/joint21R.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     682
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "curl21L",
+    "title": "Port · Around the wheel",
+    "note": "Read the inner corner, its lining and the exposed linkage under the panel.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/curl21L.webp",
+    "now": "frames/V61/curl21L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     745
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "curl21R",
+    "title": "Starboard · Around the wheel",
+    "note": "Read the inner corner, its lining and the exposed linkage under the panel.",
+    "limit": "An inspection view of the game mesh. The hidden edge belongs to the adjoining leaf by artistic choice.",
+    "ref": null,
+    "old": "frames/V60/curl21R.webp",
+    "now": "frames/V61/curl21R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     745
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V60",
   "from": "V59",
   "title": "Four raised forms on the main doors",

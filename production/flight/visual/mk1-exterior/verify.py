@@ -1609,6 +1609,23 @@ def review(name,parent):
             assert all(v==p['topology'][k][c] for c,v in t.items() if c!='signed_volume')
             assert work[k[-1]]['moved']==56
         assert work['L']==work['R']
+    if 'door_join' in rec['modules']:
+        assert rec['modules']==['door_join'] and not added
+        assert set(b)==set(p) and set(delta(p,b))=={
+            'file','source','trees','geometry','material_digests','topology','uv'}
+        result=rec['changes']['door_join']
+        pieces=['Main'+part for part in ('Door','Leaf','DoorInset','LeafInset',
+                                         'DoorEdge','LeafEdge','CoverReturn0')]
+        assert changed==result['changed']==sorted('SM_TJ_'+k+'_'+s for k in pieces for s in 'LR')
+        assert delta(p['uv'],b['uv'])==['SM_TJ_MainDoor_L','SM_TJ_MainDoor_R']
+        assert delta(p['material_digests'],b['material_digests'])==[result['paint']]
+        assert result['paint']=='M_TJ_V2Lower_DoorDigits'
+        faces=[n for n in changed if 'Edge' not in n]
+        assert delta(p['topology'],b['topology'])==faces
+        for n in faces:
+            t=b['topology'][n]
+            assert t['signed_volume']>0 and not t['nonmanifold_edges']
+            assert delta(p['topology'][n],t)==['signed_volume']
     motions={k:motion(name,k,refit,bool(stance),new_tread,slide,narrow_bay(b)) for k in ('clean','pair')}
     turn=None
     if set(rec['modules']) & {'nose_rim','nose_rubber','nose_tread','wheel_seat'}:

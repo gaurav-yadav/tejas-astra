@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V61 · Door join.** The main door join has moved forward relative to the central slot row. Both 97s are smaller and clearer in reflection. The lowered step and the last part of the bend remain estimates. [Review](evidence/mk1-exterior/review.html#V61/fork60A33-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V61.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V60 · Cover tips.** The four raised details on the main covers have revised spacing, softer curved returns and clean paint underneath. The aft cut and reflected numbers still need a separate fit. [Review](evidence/mk1-exterior/review.html#V60/fork60A33-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V60.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V59 · Lower wing in the roll.** V59 gives the underside of the moving panels and adjoining fixed wing a softer variation in reflected light. Both wings retain their earlier markings and upper finish. [Review](evidence/mk1-exterior/review.html#V59/field59A35-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V59.md) · [Build history](evidence/mk1-exterior/README.md).

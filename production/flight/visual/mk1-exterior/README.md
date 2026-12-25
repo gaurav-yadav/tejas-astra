@@ -321,3 +321,7 @@ Run `trailing_satin.py` and `fixed_satin.py` with the private art folder as argu
 ## V60 · Main door fairings
 
 Run `return_ink.py` with the private artwork folder containing `V12-web.png` and `keel.png`. It also calls the V2 generator with the obsolete marks suppressed, leaving the existing seeds in place. Apply `door_tips` on V59. The relief of the plate under the fairings now follows the selected cover marking. Check `fork60A33+`, `fork60A35+`, both `brim60` rakes, the `bead60` and `hump60` close-ups, and both gear-down `mark60` views. A faint crease can still appear beside the main arc at high magnification.
+
+## V61 · Reshape the main door join
+
+Apply `door_join` to V60. The folded surfaces share row indices and the linear travel of each row diminishes toward the outside corner. Preserve the three seat planes on each liner. Check `fork60A33+`, `fork60A35+`, `seam61A78+`, `digits19`, `pass19`, `line61L^`, `line61R^` and `mark60L/R` with the gear down. Check the main door edge and lining against both the joint on their own support and the separate rear panel through the fold. The light from the opposite direction in `flare61A78+` and the diffuse `pale61A78+` are diagnostic controls.
