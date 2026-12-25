@@ -389,3 +389,7 @@ Apply `inner_rim` on the checked V74 save. Run `intake_check.py` on the reopened
 ## V76 · Dorsal join
 
 Generate `V76-edge.png` and `V76-shoulder.png` with `dorsal_edge_art.py <art-directory>` from the V69 and V68 images. Apply `dorsal_edge` to V75. The old V10 chart stays put. The working coordinates for the lower strip come from the existing mapped intersection of the two surfaces. Inspect `run76AW+`, `run76BR+`, `drop76RV+`, the three tight `drop76` views, `flare76AW+`, `flare76BR+` and the left and right `break76` and `curve76` close-ups. See [V76 notes](../../../evidence/mk1-exterior/log/V76.md) for the two interpretations of the photo fit.
+
+## V77 · Fin-base metal surrounds
+
+Apply `insert_metal` to V76. It samples `FinBase` on both sides using the shared `Surface` helper, adjusts only the lateral fit of each `AftInset` and `AftLip`, assigns the flat centre faces to `Seat` and revises three metals. Check the upper front corner in `foot77L` and `foot77R`, the rear turn in `rear77L` and `rear77R` and the moving reflection in `plate77AW+`, `plate77BR+`, `plate77RV+` and their `satin77` counterparts. See the [port and starboard comparisons](../../../evidence/mk1-exterior/log/V77.md).

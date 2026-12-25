@@ -1710,6 +1710,28 @@ def review(name,parent):
             assert not delta(p[key],b[key]),key
         assert b['packed']==p['packed']
     inlet=None
+    if 'insert_metal' in rec['modules']:
+        assert rec['modules']==['insert_metal'] and not added
+        result=rec['changes']['insert_metal']
+        plate=['SM_TJ_AftInset_'+sd for sd in 'LR']
+        points=['SM_TJ_AftLip_'+sd for sd in 'LR']
+        assert set(delta(p,b))=={'file','source','topology','material_digests',
+                               'geometry','trees','face_slots'}
+        assert changed==delta(p['topology'],b['topology'])==plate+points
+        assert delta(p['face_slots'],b['face_slots'])==points
+        mats=['M_TJ_V29Insert_V6_Scoop_'+k for k in ('Flange','Seat','Shell')]
+        assert delta(p['material_digests'],b['material_digests'])==result['metals']==mats
+        assert delta(p['trees'],b['trees'])==['materials/'+k+'/node_tree' for k in mats]
+        for k in plate+points:
+            t=b['topology'][k]
+            assert delta(p['topology'][k],t)==['signed_volume']
+            assert t['signed_volume']>0 and not t['nonmanifold_edges']
+            assert (t['vertices'],t['triangles'],t['islands'])==(
+                (167,330,1) if k in plate else (416,768,16))
+        for sd in 'LR':
+            fit=result['fit'][sd]
+            assert fit['plate']==167 and fit['points']==416 and 0.<fit['peak']<.01
+            assert result['centres'][sd]==128
     if 'inner_rim' in rec['modules']:
         assert rec['modules']==['inner_rim'] and not (changed or added)
         assert {k for k in b if b[k]!=p[k]}=={'file','source','trees','material_digests','uv'}

@@ -1,5 +1,688 @@
 const BOOK=[
  {
+  "id": "V77",
+  "from": "V76",
+  "title": "Refit the two metal surrounds below the fin",
+  "short": "Fin inserts",
+  "sha": "07ea5381b0a42d445d69f42543040f6c5a3112347cc0b66dd45b1aa903b7a7fe",
+  "shots": [
+   {
+    "id": "plate77AW-pair",
+    "title": "01:44.021 · Port",
+    "note": "Look for the pale border below the rolled hood and the small points along both edges. Inspect the front corner in the model.",
+    "limit": "LA-5022 · Left. Frames are from the same pass. Local model shift of 10 source pixels left and 6 up. The sun and viewing angle are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      1785,
+      111,
+      589,
+      357
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V76/plate77AW-pair.webp",
+    "now": "frames/V77/plate77AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     669
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "plate77BR-pair",
+    "title": "01:45.522 · Port",
+    "note": "Follow the curved light on the hood. It brightens at the forward end in the footage and separates from the darker lower edge.",
+    "limit": "LA-5022 · Left. Frames are from the same pass. Local model shift of 13 source pixels left and 15 up. The sun and viewing angle are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      2220,
+      70,
+      697,
+      305
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V76/plate77BR-pair.webp",
+    "now": "frames/V77/plate77BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     483
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "plate77RV-pair",
+    "title": "14:01.0 · Starboard",
+    "note": "Look for the reflective strip above the small yellow numeral. At this distance the darker marks lose definition.",
+    "limit": "LA-5021 · Right. The detail is small. Local model shift of 26 source pixels left and 8 up. The sun and viewing angle are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      846,
+      1008,
+      373,
+      288
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.0",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V76/plate77RV-pair.webp",
+    "now": "frames/V77/plate77RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     852
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "plate77FW-pair",
+    "title": "01:40.017 · Port",
+    "note": "Foreshortening exposes the forward corner, the sloping surround and the visible end of the raised cover.",
+    "limit": "LA-5022 · Left. Frames are from the same pass. Local model shift of 70 source pixels right and 4 up. The sun and viewing angle are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1746,
+      535,
+      466,
+      314
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V76/plate77FW-pair.webp",
+    "now": "frames/V77/plate77FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     744
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "satin77AW-pair",
+    "title": "01:44.021 · Reflection",
+    "note": "The light has moved. Check the lower edge against the raised centre. The image on the left is the same instant as in the first lighting test.",
+    "limit": "LA-5022 · Left. Frames are from the same pass. Local model shift of 10 source pixels left and 6 up. The sun and viewing angle are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      1785,
+      111,
+      589,
+      357
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V76/satin77AW-pair.webp",
+    "now": "frames/V77/satin77AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     669
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "satin77BR-pair",
+    "title": "01:45.522 · Reflection",
+    "note": "The light has moved. Check the lower edge against the raised centre. The image on the left is the same instant as in the first lighting test.",
+    "limit": "LA-5022 · Left. Frames are from the same pass. Local model shift of 13 source pixels left and 15 up. The sun and viewing angle are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      2220,
+      70,
+      697,
+      305
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V76/satin77BR-pair.webp",
+    "now": "frames/V77/satin77BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     483
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "satin77RV-pair",
+    "title": "14:01.0 · Reflection",
+    "note": "The light has moved. Check the lower edge against the raised centre. The image on the left is the same instant as in the first lighting test.",
+    "limit": "LA-5021 · Right. The detail is small. Local model shift of 26 source pixels left and 8 up. The sun and viewing angle are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      846,
+      1008,
+      373,
+      288
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.0",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V76/satin77RV-pair.webp",
+    "now": "frames/V77/satin77RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     852
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "satin77FW-pair",
+    "title": "01:40.017 · Reflection",
+    "note": "The light has moved. Check the lower edge against the raised centre. The image on the left is the same instant as in the first lighting test.",
+    "limit": "LA-5022 · Left. Frames are from the same pass. Local model shift of 70 source pixels right and 4 up. The sun and viewing angle are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1746,
+      535,
+      466,
+      314
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V76/satin77FW-pair.webp",
+    "now": "frames/V77/satin77FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     744
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "metal19",
+    "title": "04:56 · Rear quarter",
+    "note": "The darker aft end is seen within the bright metal. Check the two rows at this oblique angle.",
+    "limit": "The LA-5019 sequence has a different camera height and reflective environment.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2620,
+      380,
+      760,
+      456
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V76/metal19.webp",
+    "now": "frames/V77/metal19.webp",
+    "frame": 1,
+    "pixels": [
+     1104,
+     662
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "metal21-pair",
+    "title": "14:01 · Right rear",
+    "note": "A second starboard angle. Check the return at the lower edge and the dark aft end.",
+    "limit": "The light is saturated in the photo. This is the same right-hand sequence as 0841.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20180.jpg",
+     "crop": [
+      707,
+      987,
+      617,
+      307
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.674",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V76/metal21-pair.webp",
+    "now": "frames/V77/metal21-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     549
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "foot77L",
+    "title": "Port · Broadside",
+    "note": "Look at the upper forward corner, the dark centres and the border below the rounded return.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/foot77L.webp",
+    "now": "frames/V77/foot77L.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     507
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "foot77R",
+    "title": "Starboard · Broadside",
+    "note": "Look at the upper forward corner, the dark centres and the border below the rounded return.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/foot77R.webp",
+    "now": "frames/V77/foot77R.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     507
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rail77L",
+    "title": "Port · Lower rim",
+    "note": "Check that the lower rail separates from the narrow dark band just beneath the raised centre.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/rail77L.webp",
+    "now": "frames/V77/rail77L.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     464
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rail77R",
+    "title": "Starboard · Lower rim",
+    "note": "Check that the lower rail separates from the narrow dark band just beneath the raised centre.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/rail77R.webp",
+    "now": "frames/V77/rail77R.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     464
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear77L",
+    "title": "Port · Rear opening",
+    "note": "Inspect the end from behind. The upper and lower borders meet the skin as the central hood lifts away.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/rear77L.webp",
+    "now": "frames/V77/rear77L.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     558
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear77R",
+    "title": "Starboard · Rear opening",
+    "note": "Inspect the end from behind. The upper and lower borders meet the skin as the central hood lifts away.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/rear77R.webp",
+    "now": "frames/V77/rear77R.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     558
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slant77L",
+    "title": "Port · High quarter",
+    "note": "Inspect the border from above. Watch the contrast between the plate, the hood and the body colour.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/slant77L.webp",
+    "now": "frames/V77/slant77L.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     600
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slant77R",
+    "title": "Starboard · High quarter",
+    "note": "Inspect the border from above. Watch the contrast between the plate, the hood and the body colour.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/slant77R.webp",
+    "now": "frames/V77/slant77R.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     600
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "foot77L-rake",
+    "title": "Port · Broadside · Rake",
+    "note": "Look at the upper forward corner, the dark centres and the border below the rounded return.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/foot77L-rake.webp",
+    "now": "frames/V77/foot77L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     507
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "foot77R-rake",
+    "title": "Starboard · Broadside · Rake",
+    "note": "Look at the upper forward corner, the dark centres and the border below the rounded return.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/foot77R-rake.webp",
+    "now": "frames/V77/foot77R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     507
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "skin69AW-pair",
+    "title": "01:44.021 · 48 · Port side",
+    "note": "Judge the bright border at the scale of the entire shoulder. The small marks may merge at this distance.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      464,
+      0,
+      3376,
+      1056
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V77/before-skin69AW-pair.webp",
+    "now": "frames/V77/skin69AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     345
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint69BR-pair",
+    "title": "01:45.522 · Long highlight",
+    "note": "Judge the bright border at the scale of the entire shoulder. The small marks may merge at this distance.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      3360,
+      900
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V77/before-glint69BR-pair.webp",
+    "now": "frames/V77/glint69BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     296
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "metal22-pair",
+    "title": "01:40 · Earlier camera",
+    "note": "This older camera weights the whole upper profile. Look for a continuous pale border near the front corner.",
+    "limit": "The earlier offset and long lens differ from the local fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1720,
+      420,
+      670,
+      419
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V76/metal22-pair.webp",
+    "now": "frames/V77/metal22-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1104,
+     690
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fortyEight-pair",
+    "title": "48 · Original fit",
+    "note": "Judge the bright border at the scale of the entire shoulder. The small marks may merge at this distance.",
+    "limit": "Earlier full fit. The undercut, light direction and number of weathered spots are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      112,
+      0,
+      3550,
+      1430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V76/fortyEight-pair.webp",
+    "now": "frames/V77/fortyEight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     445
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint29L",
+    "title": "Port · Reflected light",
+    "note": "Compare the darker end, the contrasting points below the hood and the reflection across the curved metal.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/glint29L.webp",
+    "now": "frames/V77/glint29L.webp",
+    "frame": 1,
+    "pixels": [
+     1104,
+     604
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint29R",
+    "title": "Starboard · Reflected light",
+    "note": "Compare the darker end, the contrasting points below the hood and the reflection across the curved metal.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/glint29R.webp",
+    "now": "frames/V77/glint29R.webp",
+    "frame": 1,
+    "pixels": [
+     1104,
+     604
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rail77L-shade",
+    "title": "Port · Lower rim · Soft light",
+    "note": "Check that the lower rail separates from the narrow dark band just beneath the raised centre.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/rail77L-shade.webp",
+    "now": "frames/V77/rail77L-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     464
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "rail77R-shade",
+    "title": "Starboard · Lower rim · Soft light",
+    "note": "Check that the lower rail separates from the narrow dark band just beneath the raised centre.",
+    "limit": "Inspection light in Blender. The photo pairs provide the visual reference.",
+    "ref": null,
+    "old": "frames/V76/rail77R-shade.webp",
+    "now": "frames/V77/rail77R-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     464
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "belly78match-pair",
+    "title": "Underside · Control",
+    "note": "Check the underside for any unrelated changes. The fin inserts are behind the aircraft.",
+    "limit": "Lighting and registration follow V24.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      2170,
+      1106,
+      728,
+      474
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V77/before-belly78match-pair.webp",
+    "now": "frames/V77/belly78match-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     719
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V76",
   "from": "V75",
   "title": "Spacing and worn paint along the spine",
