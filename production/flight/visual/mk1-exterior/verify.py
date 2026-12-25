@@ -606,6 +606,31 @@ def check_images(name,original,parent,b,rec):
             for k in ('geometry','uv','materials','face_slots','objects','transforms',
                       'visibility','topology','actions','owners','emission'):
                 assert parent[k]==b[k],k
+    if 'TJ • V41 • Shoulder stencil' in b['packed']:
+        key='TJ • V41 • Shoulder stencil'
+        links('V41 • Shoulder stencil',[slot('Body')])
+        assert any(row[0]=='UV_V6_Shoulder' for row in b['uv']['SM_TJ_Body']['layers'])
+        if 'shoulder_stencil' in rec['modules']:
+            assert rec['modules']==['shoulder_stencil'] and not rec['added']
+            assert set(b['packed'])-set(parent['packed'])=={key}
+            assert b['packed'][key]==sha(W/'art/V41-shoulder.png')
+            assert b['images'][key][2:]==['Non-Color','STRAIGHT',1]
+            assert set(b['material_digests'])==set(parent['material_digests'])
+            assert delta(parent['material_digests'],b['material_digests'])==[slot('Body')]
+            edits=rec['changes']['shoulder_stencil']
+            assert edits['image']==key and edits['host']==slot('Body')
+            assert edits['layer']=='UV_V6_Shoulder' and edits['faces']==[39,41]
+            signs=['SM_TJ_V1_Service_L','SM_TJ_V1_Service_R']
+            for sign,count in zip(signs,(1339,1330)):
+                t=b['topology'][sign]
+                row=edits['sides'][sign[-1]]
+                assert row['removed']==count
+                assert t['triangles']==row['retained']==parent['topology'][sign]['triangles']-count
+                assert t['islands']==23 and t['boundary_edges']<parent['topology'][sign]['boundary_edges']
+            for k in ('geometry','uv','topology','face_slots'):
+                assert delta(parent[k],b[k])==signs,k
+            for k in ('materials','objects','transforms','visibility','actions','owners','emission'):
+                assert parent[k]==b[k],k
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

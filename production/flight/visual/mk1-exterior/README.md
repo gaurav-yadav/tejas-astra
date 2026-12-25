@@ -241,3 +241,7 @@ Run `rim_light_art.py` with project Python, then apply `rim_light` to V38. It re
 ## V40 · Shoulder grilles
 
 Run `shoulder_grille` on V39, then reopen with `grille_check.py` alongside the usual checks. The script reads the parent mesh locally and checks all retained faces, both ends of each blade, the tips, the surrounding surfaces and three samples through each gap. In `photos.py` compare `'port40+'`, `'flight40+'`, `sun40`, `hot40` and both `aft40` views. See [the V40 notes](../../../evidence/mk1-exterior/log/V40.md) for the photo limits, blade trials and the distinction between the body opening and the low relief below it.
+
+## V41 · Shoulder stencils
+
+Use project Python for `shoulder_stencil_art.py`, then apply `shoulder_stencil` on the V40 save in background Blender. The forward window of `UV_V6_Shoulder` supplies two independent regions on the new sheet. Compare `mark41R`, `red41L`, `spark41R`, `spark41L`, `run41L`, `land41L` and the grazing `face41` views. See [the V41 reference and overlap checks](../../../evidence/mk1-exterior/log/V41.md).

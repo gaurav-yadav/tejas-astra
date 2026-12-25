@@ -1,5 +1,772 @@
 const BOOK=[
  {
+  "id": "V41",
+  "from": "V40",
+  "title": "Painted warning arrows and canopy outlines on both shoulders",
+  "short": "Shoulder paint",
+  "sha": "ed3dffb3f08a0ff13fe61ba958e155bfdab27854f07a3cb1ce4b2946feaffc2d",
+  "shots": [
+   {
+    "id": "mark41R",
+    "title": "V08 · Shoulder arrows",
+    "note": "Check the unbroken arrows, the gaps between the red marks and the two dark strokes beyond the opening.",
+    "limit": "The small raised fitting is unchanged. The paint is a new drawing, with approximate spacing and colour.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      1288,
+      728,
+      492,
+      276
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V40/mark41R.webp",
+    "now": "frames/V41/mark41R.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     645
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "red41L",
+    "title": "01:48 · Left diamond",
+    "note": "Check the three arrows near the grille, the one opposite and the fine pair between them.",
+    "limit": "The camera was fitted to the grille and nearby skin. Foreshortening changes the apparent lengths.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0108.jpg",
+     "crop": [
+      199,
+      311,
+      337,
+      229
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:47.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=107s"
+    },
+    "old": "frames/V40/red41L.webp",
+    "now": "frames/V41/red41L.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     781
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "body41R",
+    "title": "V08 · Two symbols",
+    "note": "The small canopy symbol moves forward and lower, closer to the rear of the glazing and just above the wing.",
+    "limit": "Local fit across the grille and bottom rear corner of the canopy. Sill, light and wing-root shape differ.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      1230,
+      572,
+      1746,
+      637
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V40/body41R.webp",
+    "now": "frames/V41/body41R.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     420
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "spark41R",
+    "title": "V08 · Right canopy symbol",
+    "note": "Compare the three tips, the crossed arch and the airframe surface below. The marks follow the skin without thick edges.",
+    "limit": "The dot between the rays is still absent. The photographed wing masks a little of the arch in some views.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      2051,
+      768,
+      384,
+      281
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V40/spark41R.webp",
+    "now": "frames/V41/spark41R.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     842
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "spark41L",
+    "title": "00:53 · Left canopy symbol",
+    "note": "The narrower end of the arch points aft. The three strokes follow the turn in the skin.",
+    "limit": "The silhouette is clear but the individual dots and colours are soft. The nearby red circle is separate work.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0053.jpg",
+     "crop": [
+      1510,
+      364,
+      270,
+      187
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:53.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=53s"
+    },
+    "old": "frames/V40/spark41L.webp",
+    "now": "frames/V41/spark41L.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     796
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "land41L",
+    "title": "01:38 · Left front quarter",
+    "note": "Compare both red symbols against the grille and wing edge.",
+    "limit": "The canopy and wing do not line up exactly in this oblique view. The red circle between symbols remains absent.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0098.jpg",
+     "crop": [
+      895,
+      718,
+      1324,
+      532
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:38.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=98s"
+    },
+    "old": "frames/V40/land41L.webp",
+    "now": "frames/V41/land41L.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     462
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "run41L",
+    "title": "00:53 · Left rear quarter",
+    "note": "Compare the symbols from behind the port wing.",
+    "limit": "Perspective carries the upper paint corner aft in the photograph. The low relief and the red circle are separate work.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0053.jpg",
+     "crop": [
+      1370,
+      244,
+      1040,
+      447
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:53.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=53s"
+    },
+    "old": "frames/V40/run41L.webp",
+    "now": "frames/V41/run41L.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     494
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose41R",
+    "title": "04:37 · Right front quarter",
+    "note": "The red outline and three strokes run beneath the aft sill. Check the stencil forward of the oval at the same time.",
+    "limit": "Foreshortening and the deep canopy shadow affect apparent spacing.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0277.jpg",
+     "crop": [
+      66,
+      842,
+      1704,
+      684
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:36.99",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=276s"
+    },
+    "old": "frames/V40/nose41R.webp",
+    "now": "frames/V41/nose41R.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     462
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "root41R-pair",
+    "title": "V08 · Wing to canopy",
+    "note": "See how much attention each small symbol draws at this distance.",
+    "limit": "Expanded local camera fit. The lower contour, paint value and seat differ.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      988,
+      344,
+      2540,
+      1180
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V40/root41R-pair.webp",
+    "now": "frames/V41/root41R-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     534
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fan41R",
+    "title": "14:01 · Flyby",
+    "note": "Follow the rearward direction of the four arrows across the right shoulder.",
+    "limit": "The footage is only 184 pixels wide in this crop. Compression merges several lines.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      2282,
+      1202,
+      184,
+      126
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V40/fan41R.webp",
+    "now": "frames/V41/fan41R.webp",
+    "frame": 337,
+    "pixels": [
+     1150,
+     788
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fan41L",
+    "title": "00:53 · Looking forward",
+    "note": "Inspect how the dark strokes fit between the arrows at a shallow angle.",
+    "limit": "The upper half of the diamond is offset in projection. The airframe curvature is approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0053.jpg",
+     "crop": [
+      1873,
+      331,
+      322,
+      229
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:53.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=53s"
+    },
+    "old": "frames/V40/fan41L.webp",
+    "now": "frames/V41/fan41L.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     818
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tilt41R",
+    "title": "04:37 · Oblique stencil",
+    "note": "The forward corner wraps around the shoulder. Watch for any shadow or tear at the tips.",
+    "limit": "Backlighting and perspective alter the visible gaps.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0277.jpg",
+     "crop": [
+      573,
+      1135,
+      365,
+      326
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:36.99",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=276s"
+    },
+    "old": "frames/V40/tilt41R.webp",
+    "now": "frames/V41/tilt41R.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     1027
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose41C",
+    "title": "04:37 · Arch at an angle",
+    "note": "The wing passes immediately below the small divided curve.",
+    "limit": "The leading stroke comes closer to the sill in the model. A patch of reflected light differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0277.jpg",
+     "crop": [
+      1004,
+      1186,
+      461,
+      335
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:36.99",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=276s"
+    },
+    "old": "frames/V40/nose41C.webp",
+    "now": "frames/V41/nose41C.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     836
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "air41L",
+    "title": "01:38 · Left arch",
+    "note": "Look at the tilt of all three marks above the curve and the narrow space above the wing.",
+    "limit": "Placement still differs, especially at this scale. This is a local enlargement of the wider fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0098.jpg",
+     "crop": [
+      1345,
+      867,
+      279,
+      172
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:38.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=98s"
+    },
+    "old": "frames/V40/air41L.webp",
+    "now": "frames/V41/air41L.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     709
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sign41L",
+    "title": "01:38 · Left arrows",
+    "note": "Follow the outline around the curved skin above the wing.",
+    "limit": "A different airframe and angle. The light grille and darker bank can change relative emphasis.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0098.jpg",
+     "crop": [
+      1595,
+      796,
+      335,
+      225
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:38.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=98s"
+    },
+    "old": "frames/V40/sign41L.webp",
+    "now": "frames/V41/sign41L.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     772
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "red41R",
+    "title": "V08 · Fine lines",
+    "note": "Look at the separate arrow tips and the finer dark lines between the red ones.",
+    "limit": "The reference is soft at this enlargement. Stroke widths are estimates.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      1438,
+      737,
+      293,
+      222
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V40/red41R.webp",
+    "now": "frames/V41/red41R.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     871
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bar41R",
+    "title": "V08 · Across the grille",
+    "note": "The outline should sit just forward of the grille. The small terminal point below the marking belongs to the lower shape.",
+    "limit": "The overall span of the lower shape and the red placement are approximate.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      1132,
+      652,
+      839,
+      419
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V40/bar41R.webp",
+    "now": "frames/V41/bar41R.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     574
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shoulder",
+    "title": "Right shoulder · Context",
+    "note": "Read both markings at the rear of the canopy.",
+    "limit": "The sill, glass and seat stay as in V40.",
+    "ref": null,
+    "old": "frames/V41/before-shoulder.webp",
+    "now": "frames/V41/shoulder.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     622
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shoulder-rake",
+    "title": "Right shoulder · Grazing",
+    "note": "Inspect the paint in grazing light on the shoulder.",
+    "limit": "A steep light catches edges on the previous signs.",
+    "ref": null,
+    "old": "frames/V41/before-shoulder-rake.webp",
+    "now": "frames/V41/shoulder-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     622
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "sheet41L",
+    "title": "Left · Surface check",
+    "note": "Compare the stroke endings against the previous geometry.",
+    "limit": "Inspection camera. No exact photo match.",
+    "ref": null,
+    "old": "frames/V40/sheet41L.webp",
+    "now": "frames/V41/sheet41L.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     846
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sheet41R",
+    "title": "Right · Surface check",
+    "note": "Compare the stroke endings against the previous geometry.",
+    "limit": "Inspection camera. No exact photo match.",
+    "ref": null,
+    "old": "frames/V40/sheet41R.webp",
+    "now": "frames/V41/sheet41R.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     846
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "face41L-rake",
+    "title": "Left · Across the light",
+    "note": "Check the arrow corners and perimeter breaks under a low light.",
+    "limit": "Inspection camera. No exact photo match.",
+    "ref": null,
+    "old": "frames/V40/face41L-rake.webp",
+    "now": "frames/V41/face41L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     911
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "face41R-rake",
+    "title": "Right · Across the light",
+    "note": "Check the arrow corners and perimeter breaks under a low light.",
+    "limit": "Inspection camera. No exact photo match.",
+    "ref": null,
+    "old": "frames/V40/face41R-rake.webp",
+    "now": "frames/V41/face41R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     911
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ink41L",
+    "title": "Left · Low angle",
+    "note": "Check the paint from just above the grille.",
+    "limit": "Inspection camera. No exact photo match.",
+    "ref": null,
+    "old": "frames/V40/ink41L.webp",
+    "now": "frames/V41/ink41L.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     797
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink41R",
+    "title": "Right · Low angle",
+    "note": "Check the paint from just above the grille.",
+    "limit": "Inspection camera. No exact photo match.",
+    "ref": null,
+    "old": "frames/V40/ink41R.webp",
+    "now": "frames/V41/ink41R.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     797
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "port40-pair",
+    "title": "01:48 · Left grille",
+    "note": "Use the previous grille camera to compare the stencil and opening together.",
+    "limit": "Same lighting and camera as the V40 setup.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0108.jpg",
+     "crop": [
+      176,
+      275,
+      990,
+      388
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:47.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=107s"
+    },
+    "old": "frames/V41/before-port40-pair.webp",
+    "now": "frames/V41/port40-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     451
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flight40-pair",
+    "title": "14:01 · Right grille",
+    "note": "Check the new dashed corners next to the blade edges.",
+    "limit": "The photographed paint merges at this scale.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      2090,
+      1192,
+      441,
+      191
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V41/before-flight40-pair.webp",
+    "now": "frames/V41/flight40-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1150,
+     498
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "return841-pair",
+    "title": "14:01 · Whole aircraft",
+    "note": "Compare the two red accents at flyby distance.",
+    "limit": "The marks may be smaller than a few pixels at this resolution.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V41/before-return841-pair.webp",
+    "now": "frames/V41/return841-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1150,
+     647
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ink34all-pair",
+    "title": "V08 · Overall camera",
+    "note": "View the two marks in the context of the intake, wing and canopy.",
+    "limit": "This keeps the older, wider fit. Its targets include the intake, so the shoulder carries more offset.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V40/ink34all-pair.webp",
+    "now": "frames/V41/ink34all-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1150,
+     647
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V40",
   "from": "V39",
   "title": "Two recessed shoulder grilles above the wing roots",

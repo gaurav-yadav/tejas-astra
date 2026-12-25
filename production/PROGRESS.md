@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V41 · Shoulder paint.** Four shoulder stencils now follow the fuselage paint, with finer dark strokes at the grilles and a lower arch beneath the canopy. The left tip shapes remain provisional. [Review](evidence/mk1-exterior/review.html#V41/mark41R/photo) · [Checks and limits](evidence/mk1-exterior/log/V41.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V40 · Shoulder grilles.** Recessed slatted grilles now sit in the fuselage above both wing roots. The oblique reflection remains strong and the paint and lower relief are up next. [Review](evidence/mk1-exterior/review.html#V40/port40-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V40.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V39 · Wing reflections.** V39 lets the upper wing breaks catch and lose light across a bank. Both sides retain the paired interruptions, fixed shape and control motion. [Review](evidence/mk1-exterior/review.html#V39/right39-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V39.md) · [Build history](evidence/mk1-exterior/README.md).
