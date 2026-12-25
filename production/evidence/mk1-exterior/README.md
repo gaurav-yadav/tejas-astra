@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V54** · 36 · A narrower opening under the nose
+**Current file · V55** · 48 · The fairing below the rudder
 
 ```text
-a42f7e6706b002013eda377480e8b1a206137134e40475e4caae67a4267240e9
+b235a87b835a9a279495ec84be55097caeaf352e0a97fef4e2ae711a09ec841b
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V55](log/V55.md) | 48 · The fairing below the rudder | [31 matched pairs](review.html#V55/side55AW-pair/photo) · [First still](frames/V55/side55AW-pair.webp) | [File and checks](log/V55.json) |
 | [V54](log/V54.md) | 36 · A narrower opening under the nose | [34 matched pairs](review.html#V54/leaf36-pair/photo) · [First still](frames/V54/leaf36-pair.webp) | [File and checks](log/V54.json) |
 | [V53](log/V53.md) | The free edge behind the nose leg | [28 matched pairs](review.html#V53/portSpur-pair/photo) · [First still](frames/V53/portSpur-pair.webp) | [File and checks](log/V53.json) |
 | [V52](log/V52.md) | Nose leg · extension and return | [44 matched pairs](review.html#V52/side52AJ/photo) · [First still](frames/V52/side52AJ.webp) | [File and checks](log/V52.json) |

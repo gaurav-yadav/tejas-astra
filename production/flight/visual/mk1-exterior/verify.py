@@ -306,11 +306,21 @@ def wing_checks(name,original,parent,candidate,rec):
                 tank_transforms=sorted(TANK_POSE) if closer else [],
                 grille_span_gaps=w['grille_span_gaps'],cover_seats=seats,tank_seats=tank_seats)
 def check_images(name,original,parent,b,rec):
-    # Preserve every prior map, including its bytes, type and path.
-    # Only the six airframe inputs are shared by two extra materials
-    # after V10 separated the moving plate and the fixed fin base.
-    for base in (original,parent):
-        assert not delta(base['packed'],b['packed'])
+    # V55 reuses two generated maps in place. Preserve the previous
+    # files and bindings, permitting new bytes only on these two names.
+    assert not delta(original['packed'],b['packed'])
+    replacements={}
+    if 'aft_ridge' in rec['modules']:
+        assert rec['modules']==['aft_ridge'] and not rec['added']
+        replacements={'TJ • V10 • Fin base':('V10-base.png','V55-fairing.png'),
+                      'TJ • V29 • Dorsal strip':('V29-spine.png','V55-rise.png')}
+        assert set(b['packed'])==set(parent['packed'])
+        assert sorted(replacements)==delta(parent['images'],b['images'])
+        for key,(source,revised) in replacements.items():
+            assert parent['packed'][key]==sha(W/'art'/source)
+            assert b['packed'][key]==sha(W/'art'/revised)
+            assert parent['images'][key][1]=='//Textures/Exterior/'+source
+    assert delta(parent['packed'],b['packed'])==sorted(replacements)
     expected={k:list(v) for k,v in original['images'].items()}
     bindings={}
     if 'TJ • V10 • Brake skins' in b['packed']:
@@ -839,13 +849,14 @@ def check_images(name,original,parent,b,rec):
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
+        if image in replacements:check[1]='//Textures/Exterior/'+replacements[image][1]
         if image in bindings:check[-1]=len(bindings[image])
         assert check==b['images'][image],image
     return bindings
 
 
 def tail_check(name,b,rec):
-    if 'crown_detail' not in rec['modules']:return None
+    if not set(rec['modules']).intersection(('crown_detail','aft_ridge')):return None
     f=read(W/f'tests/{name}-fin.json')
     assert f['sha256']==b['source'] and f['source']==sha(Path(__file__).with_name('fin_test.py'))
     assert f['poses']==385 and f['span']==[349,445,.25] and not f['contacts']
@@ -1441,6 +1452,33 @@ def review(name,parent):
                                               'inconsistent_winding','multi_face_edges','isolated_vertices'))
         assert len(b['uv'][shell]['layers'])==7 and b['topology'][shell]['islands']==1
         assert b['topology'][shell]['boundary_edges']==122
+    if 'aft_ridge' in rec['modules']:
+        foot='SM_TJ_FinBase'
+        ink=['SM_TJ_V1_HousingInk_'+sd for sd in 'LR']
+        assert changed==[foot,*ink] and not added
+        for k in ('face_slots','materials','uv'):
+            assert delta(p[k],b[k])==ink,k
+        for k in ('objects','actions','visibility','owners','transforms','image_materials'):
+            assert b[k]==p[k],k
+        for k in ('trees','emission','material_digests'):
+            assert not delta(p[k],b[k]),k
+        assert set(b['material_digests'])-set(p['material_digests'])=={'M_TJ_V55_GreyHead','M_TJ_V55_Ring'}
+        edits=rec['changes']['aft_ridge']
+        bounds=edits['crest']['range']
+        assert bounds[0][1]>.095 and bounds[0][0]>-5.78 and bounds[1][0]<-4.30
+        t=b['topology'][foot]
+        assert t['nonmanifold_edges']==0 and t['islands']==1 and t['signed_volume']>0
+        for key in ('vertices','edges','triangles','polygons'):
+            assert p['topology'][foot][key]==t[key]
+        for n in ink:
+            t=b['topology'][n]
+            assert b['materials'][n][:2]==p['materials'][n]
+            # Single surface for the painted U. Ten heads and the seat
+            # are closed, each with its own return into the casing.
+            assert t['islands']==12 and t['nonmanifold_edges']==t['boundary_edges']==38
+            assert t['zero_area_faces']==t['inconsistent_winding']==t['zero_length_edges']==0
+            assert t['triangles']==edits['sides'][n[-1]]['triangles']==1206
+            assert b['uv'][n]['active']=='UV_Base'
     motions={k:motion(name,k,refit,bool(stance),new_tread,slide,narrow_bay(b)) for k in ('clean','pair')}
     turn=None
     if set(rec['modules']) & {'nose_rim','nose_rubber','nose_tread','wheel_seat'}:

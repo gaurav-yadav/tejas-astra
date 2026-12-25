@@ -297,3 +297,7 @@ Apply `brace_clip` once after V52. The retained sleeve and upper line on `FrontB
 ## V54 · Forward opening
 
 Apply `long_bay` once to V53. Inspect `leaf36+` against `nose36+`, both `twist54` rakes and `plane54` at 303, 316, 324, 329, 483, 494 and 502. The pivot change is in the parent matrices. All action curves must remain unchanged. `verify.py` tests the two translated controls in both full motion reports. Pay particular attention to both raised wheel surrounds near 303–304 and 502–503. The original quick sample skips those short intervals.
+
+## V55 · Fin base and spine
+
+Generate `rise_art.py` and `base_heads.py` with the private art directory as the argument. Keep `V29-spine.png` and `V10-base.png` there for the packed byte checks. Apply `aft_ridge` once to V54. Inspect `line55AW+`, `edge55AW+`, `bend55`, both `cap55` angles and `tip55RV+` in addition to the complete `side55AW+` fit. Run `fin_test.py` on the reopened file. Keep the contact with the stationary fin unchanged and inspect the stroke against the seat rim from both ends.

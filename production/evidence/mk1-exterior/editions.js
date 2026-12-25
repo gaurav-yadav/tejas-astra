@@ -1,5 +1,748 @@
 const BOOK=[
  {
+  "id": "V55",
+  "from": "V54",
+  "title": "48 · The fairing below the rudder",
+  "short": "Fin base and spine",
+  "sha": "b235a87b835a9a279495ec84be55097caeaf352e0a97fef4e2ae711a09ec841b",
+  "shots": [
+   {
+    "id": "side55AW-pair",
+    "title": "48 · Left fin base",
+    "note": "Look from the black opening over the spine rise and along the rear casing. The narrow highlight and the darker underside change with the light.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      464,
+      0,
+      3376,
+      1056
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V54/side55AW-pair.webp",
+    "now": "frames/V55/side55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     341
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rise55AW-pair",
+    "title": "Rise below the scoop",
+    "note": "Follow the curved join from the dark scoop to the short groups along the lower edge. Look at the spacing and sheen near the bend.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      813,
+      0,
+      936,
+      457
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V54/rise55AW-pair.webp",
+    "now": "frames/V55/rise55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     532
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "line55AW-pair",
+    "title": "Port ridge and lower join",
+    "note": "Follow the forward point, taper and fine line below the crest. The bright band should change with angle.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      2401,
+      108,
+      1390,
+      503
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V54/line55AW-pair.webp",
+    "now": "frames/V55/line55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     394
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip55AW-pair",
+    "title": "Port · Ten heads",
+    "note": "Compare the round seat, the U and the two, two, two, four pattern of small heads. V54 had six flat dots.",
+    "limit": "A closer crop from the 01:44 fit shifted 16 source pixels left and 6 down for the U. No scale change.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      3445,
+      283,
+      363,
+      336
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V54/tip55AW-pair.webp",
+    "now": "frames/V55/tip55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     1009
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spread55AW-pair",
+    "title": "Upper skin and flank opening",
+    "note": "Follow the curved join from the dark scoop to the short groups along the lower edge. Look at the spacing and sheen near the bend.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      549,
+      0,
+      1644,
+      675
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V54/spread55AW-pair.webp",
+    "now": "frames/V55/spread55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     448
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bar55FW-pair",
+    "title": "Port · Earlier pass",
+    "note": "Follow the forward point, taper and fine line below the crest. The bright band should change with angle.",
+    "limit": "Earlier 01:40 camera. Shifted 54 source pixels left to compare the cluster and the aft edge.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      2020,
+      523,
+      1043,
+      492
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V54/bar55FW-pair.webp",
+    "now": "frames/V55/bar55FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     514
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip55FW-pair",
+    "title": "Port · Earlier end view",
+    "note": "Compare the round seat, the U and the two, two, two, four pattern of small heads. V54 had six flat dots.",
+    "limit": "Earlier 01:40 camera. Shifted 54 source pixels left to compare the cluster and the aft edge.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      2591,
+      623,
+      478,
+      371
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V54/tip55FW-pair.webp",
+    "now": "frames/V55/tip55FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     846
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip55RV-pair",
+    "title": "Starboard · End mark",
+    "note": "Compare the round seat, the U and the two, two, two, four pattern of small heads. V54 had six flat dots.",
+    "limit": "Earlier 14:01 camera shifted 48 source pixels right and one up. Airframe, angle and light differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      237,
+      1111,
+      456,
+      269
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V54/tip55RV-pair.webp",
+    "now": "frames/V55/tip55RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     643
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "line55RV-pair",
+    "title": "Starboard · Opposite side",
+    "note": "Compare the opposite side. The upper surface remains smooth here. Only the small mark is repeated.",
+    "limit": "Unshifted LA-5021 comparison. The information on relief here is weaker than in the port views.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      145,
+      1086,
+      1008,
+      340
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V54/line55RV-pair.webp",
+    "now": "frames/V55/line55RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     368
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "light55AW-pair",
+    "title": "48 · Low sun",
+    "note": "Look from the black opening over the spine rise and along the rear casing. The narrow highlight and the darker underside change with the light.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      464,
+      0,
+      3376,
+      1056
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V54/light55AW-pair.webp",
+    "now": "frames/V55/light55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     341
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge55AW-pair",
+    "title": "Ridge in low sun",
+    "note": "Follow the forward point, taper and fine line below the crest. The bright band should change with angle.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      2401,
+      108,
+      1390,
+      503
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V54/edge55AW-pair.webp",
+    "now": "frames/V55/edge55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     394
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "gleam55AW-pair",
+    "title": "Scoop in low sun",
+    "note": "Follow the curved join from the dark scoop to the short groups along the lower edge. Look at the spacing and sheen near the bend.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      813,
+      0,
+      936,
+      457
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V54/gleam55AW-pair.webp",
+    "now": "frames/V55/gleam55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     532
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cap55L",
+    "title": "Port mark",
+    "note": "Compare the round seat, the U and the two, two, two, four pattern of small heads. V54 had six flat dots.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/cap55L.webp",
+    "now": "frames/V55/cap55L.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     800
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cap55L-rake",
+    "title": "Port · Raking light",
+    "note": "Compare the round seat, the U and the two, two, two, four pattern of small heads. V54 had six flat dots.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/cap55L-rake.webp",
+    "now": "frames/V55/cap55L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     800
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cap55R",
+    "title": "Starboard mark",
+    "note": "Compare the round seat, the U and the two, two, two, four pattern of small heads. V54 had six flat dots.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/cap55R.webp",
+    "now": "frames/V55/cap55R.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     800
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cap55R-rake",
+    "title": "Starboard · Raking light",
+    "note": "Compare the round seat, the U and the two, two, two, four pattern of small heads. V54 had six flat dots.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/cap55R-rake.webp",
+    "now": "frames/V55/cap55R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     800
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "crown55L",
+    "title": "Port ridge",
+    "note": "Follow the forward point, taper and fine line below the crest. The bright band should change with angle.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/crown55L.webp",
+    "now": "frames/V55/crown55L.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     370
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "crown55R",
+    "title": "Starboard case",
+    "note": "Compare the opposite side. The upper surface remains smooth here. Only the small mark is repeated.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/crown55R.webp",
+    "now": "frames/V55/crown55R.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     370
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "crown55L-rake",
+    "title": "Port · Grazing light",
+    "note": "Follow the forward point, taper and fine line below the crest. The bright band should change with angle.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/crown55L-rake.webp",
+    "now": "frames/V55/crown55L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     370
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "along55",
+    "title": "Looking forward",
+    "note": "Follow the forward point, taper and fine line below the crest. The bright band should change with angle.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/along55.webp",
+    "now": "frames/V55/along55.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     564
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "toward55",
+    "title": "Looking aft",
+    "note": "Follow the forward point, taper and fine line below the crest. The bright band should change with angle.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/toward55.webp",
+    "now": "frames/V55/toward55.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     587
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "under55",
+    "title": "From below",
+    "note": "Follow the forward point, taper and fine line below the crest. The bright band should change with angle.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/under55.webp",
+    "now": "frames/V55/under55.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     382
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bend55",
+    "title": "Spine joint",
+    "note": "Follow the curved join from the dark scoop to the short groups along the lower edge. Look at the spacing and sheen near the bend.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/bend55.webp",
+    "now": "frames/V55/bend55.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     806
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bend55-rake",
+    "title": "Joint in raking light",
+    "note": "Follow the curved join from the dark scoop to the short groups along the lower edge. Look at the spacing and sheen near the bend.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/bend55-rake.webp",
+    "now": "frames/V55/bend55-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     806
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "right55",
+    "title": "Starboard joint",
+    "note": "Follow the curved join from the dark scoop to the short groups along the lower edge. Look at the spacing and sheen near the bend.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/right55.webp",
+    "now": "frames/V55/right55.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     806
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "roll55",
+    "title": "Looking along the joint",
+    "note": "Follow the curved join from the dark scoop to the short groups along the lower edge. Look at the spacing and sheen near the bend.",
+    "limit": "Inspection angle. The amount of relief and the material response are art estimates.",
+    "ref": null,
+    "old": "frames/V54/roll55.webp",
+    "now": "frames/V55/roll55.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     637
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "join29-pair",
+    "title": "Closer · Upper break",
+    "note": "Follow the curved join from the dark scoop to the short groups along the lower edge. Look at the spacing and sheen near the bend.",
+    "limit": "Earlier full fit. The undercut, light direction and number of weathered spots are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      1260,
+      469
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V54/join29-pair.webp",
+    "now": "frames/V55/join29-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     406
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flashL-pair",
+    "title": "Closer · Full strip",
+    "note": "Follow the curved join from the dark scoop to the short groups along the lower edge. Look at the spacing and sheen near the bend.",
+    "limit": "Earlier full fit. The undercut, light direction and number of weathered spots are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      3360,
+      900
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V54/flashL-pair.webp",
+    "now": "frames/V55/flashL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     292
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fortyEight-pair",
+    "title": "48 · Original fit",
+    "note": "Look from the black opening over the spine rise and along the rear casing. The narrow highlight and the darker underside change with the light.",
+    "limit": "Earlier full fit. The undercut, light direction and number of weathered spots are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      112,
+      0,
+      3550,
+      1430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V54/fortyEight-pair.webp",
+    "now": "frames/V55/fortyEight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     439
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "finFly-pair",
+    "title": "Opposite side · Original fit",
+    "note": "Compare the opposite side. The upper surface remains smooth here. Only the small mark is repeated.",
+    "limit": "Earlier full fit. The undercut, light direction and number of weathered spots are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      173,
+      1108,
+      1410,
+      364
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V54/finFly-pair.webp",
+    "now": "frames/V55/finFly-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1090,
+     281
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "metal19",
+    "title": "Different serial",
+    "note": "Follow the forward point, taper and fine line below the crest. The bright band should change with angle.",
+    "limit": "LA-5019 from behind. Bright reflection, cropped return and a different serial.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2620,
+      380,
+      760,
+      456
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V54/metal19.webp",
+    "now": "frames/V55/metal19.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     654
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V54",
   "from": "V53",
   "title": "36 · A narrower opening under the nose",
