@@ -23,6 +23,22 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'early27': ((-4.45059, 0.0554, 1.61793), (0.06089, -0.05353, -0.99671), 4.23243, 3150., 1.69367, 337, 49.1373),
+ 'late27': ((-4.235145, -0.154395, 1.509834), (0.09203, 0.39185, -0.91541), 4.79836, 3150., 1.91176, 337, 169.164),
+ 'local27': ((-4.223643, -0.010524, 1.219378), (0.12023, 0.01738, -0.99259), 3.551139, 3546.484, 1.757246, 337, 98.4132),
+ 'other27': ((-3.143939, 0.882445, 2.853677), (-0.57588, -0.41549, -0.70408), 3.458180, 2530.333, 1.702179, 337, -50.5341),
+ 'dub27': ((-4.4953, -0.12244, 2.28552), (-0.13235, -0.00561, -0.99119), 6.208019, 4867.848, 1.894484, 337, 92.9445),
+ 'field27': ((-4.06245, -0.08151, 1.23766), (0.12023, 0.01738, -0.99259), 3.976639, 3167.010, 1.757246, 337, 99.6312),
+ 'far27': ((-3.27583, 1.02249, 2.87891), (-0.57588, -0.41549, -0.70408), 3.698588, 2365.861, 1.702179, 337, -51.1541),
+ 'floor27': ((-4.07,0,1.42),(0,0,-1),3.311,0.,1.79,337,0.),
+ 'edit27': ((-4.786,0,1.432),(.485,.288,-.946),1.169,105.,1.92,337,113.),
+ 'row27L': ((-4.046,.04,1.410),(.37,.667,-.654),3.101,150.,1.91,337,168.),
+ 'row27R': ((-4.046,-.04,1.410),(.37,-.667,-.654),3.101,150.,1.91,337,12.),
+ 'lowsun27': ((-3.546,.02,1.385),(-.715,.613,-.433),1.972,215.,1.67,337,208.),
+ 'spine27': ((-3.84,.01,1.458),(-.938,-.118,-.326),2.503,87.,1.34,337,1.),
+ 'shelf27': ((-4.246,0,1.43),(.08,-.714,-.533),3.10,153.,1.92,337,4.),
+ 'circle27': ((-3.886,0,1.39),(.14,-.218,-.881),1.098,178.,1.81,337,23.),
+ 'out27': ((-4.17,.04,1.47),(.91,.107,-.435),2.241,93.,1.59,337,1.),
  'ink31': ((1.2891, -0.6739, 1.67564), (0.15741, -0.98747, 0.01139), 1.388058, 1784.071, 1.776730, 1, 0.0536),
  'ink31all': ((2.79784, -0.42698, 2.23226), (0.15741, -0.98747, 0.01139), 4.716940, 525.000, 1.777778, 1, 0.0536),
  'ink34': ((1.42489, -0.34877, 1.67707), (-0.17725, -0.98416, 0.00365), 1.473213, 2240.000, 1.777778, 1, 0.0213),
@@ -806,6 +822,12 @@ def light(eye,shade,grazing,bottom):
     # The fly-under catches a narrow band on the right side.
     if k in ('row15','box15','left15','right15','slits15','turn15','bankAll','cut15'):
         a=(.835,-.792,-.905)
+    # Compare the row under each roll. The local versions change the
+    # estimate of scale and translation while retaining the same light.
+    if k in ('field27','local27'):a=(.431,-.96,-.591)
+    if k=='early27':a=(.411,-.99,-.383)
+    if k=='late27':a=(.513,-.89,-.771)
+    if k in ('far27','other27'):a=(-.43,.775,-.477)
     if k in ('mcIntosh','mcDetail'):a=(-.927,-.231,-.568)
     if k in ('revealL','revealR'):
         a=(.35,.323*side,-1.)
@@ -822,7 +844,7 @@ def light(eye,shade,grazing,bottom):
     if k in ('mist','mistL','mistR','mistPanel','mistTip'):
         a=(.32,.399,1.24)
     # The oblique sunlight and rim light are inferred, then held for both saves.
-    dubai=k in ('dubBelly','dubDotR','dubWingL','dubWingR','dubDotL','dubRoot')
+    dubai=k in ('dub27','dubBelly','dubDotR','dubWingL','dubWingR','dubDotL','dubRoot')
     bank21=k in ('cross21','dot21','rule21','lip21')
     glint20=k in ('turn20','turnLow','turnFar')
     if dubai:a=(.274,1.,-.52)
@@ -841,6 +863,10 @@ def light(eye,shade,grazing,bottom):
     bounce.matrix_basis=pose((0,0,0),(-.305,-.365*side,.858 if bottom else -.827),9)
     bounce.data.energy=.51 if shade else .858
     w['Background'].inputs[1].default_value=.86 if shade else .627
+    if k in ('field27','local27','early27','late27','far27','other27'):
+        sun.data.angle=math.radians(2.15)
+        sun.data.energy=3.19 if k in ('far27','other27') else 5.27
+        w['Background'].inputs[1].default_value=1.022
     if cloud:
         sun.data.angle=math.radians(14.)
         sun.data.energy=3.07

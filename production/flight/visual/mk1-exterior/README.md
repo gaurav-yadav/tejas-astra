@@ -175,3 +175,9 @@ Compare `line273`, `line46`, both `disc` angles, `low270` and `taxiCut` first. U
 Build on the [V25](../../../evidence/mk1-exterior/log/V25.md) file and digest with `warning_step`. Use the same Blender release for the constrained triangulation. Preserve the parent beside the candidate in `$W/models`. Run both `step_check.py` and `intake_check.py` in separate background sessions on the new save before verification. The first loads the parent meshes in memory for comparison. Neither saves the scene.
 
 Inspect `'ink31+'`, `'ink34+'`, `meena14`, `'arm25+'`, both `inkLow26` and both `inkAft26` rakes first. The [V26 comparison](../../../evidence/mk1-exterior/log/V26.md) covers the earlier shading hold and the follow-up review.
+
+## V27 · Rear underside
+
+Generate `V27-lower.png` with `.venv/bin/python -B "$A/lower_paint.py" "$W/art"`. Build from the [V26](../../../evidence/mk1-exterior/log/V26.md) file and digest with `lower_strip lower_finish`. The two underside maps have disjoint footprints. The material uses the V22 lower-body projection for both, with an offset and scale for the new strip.
+
+Compare `'local27+'` with `'field27+'` and `'other27+'` with `'far27+'`. The framing changes in each pair. Check the joins, touches of colour and relief at both ends of the roll, then both `row27` views and the three close rakes. See the [landmarks and camera limits](../../../evidence/mk1-exterior/log/V27.md).

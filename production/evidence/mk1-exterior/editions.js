@@ -1,5 +1,598 @@
 const BOOK=[
  {
+  "id": "V27",
+  "from": "V26",
+  "title": "Lower strip between the exhaust and paired panels",
+  "short": "Aft underside",
+  "sha": "fad85741f2aa49ed0ac8e659cf4ceeb862da2eb8f2897ec602425b74794f476f",
+  "shots": [
+   {
+    "id": "local27-pair",
+    "title": "15 · Aft underside",
+    "note": "Start at the pale tab just to the right of the collar. Follow the amber and silver forms, the second pale group and both dark points. The faint broken oval sits between them.",
+    "limit": "Local crop rescaled and recentered to match the collar and the paired panels. The grilles sit farther forward and the shadow reaches farther across the skin in the render. The whole aircraft fit is also available.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      154,
+      1139,
+      970,
+      552
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V26/local27-pair.webp",
+    "now": "frames/V27/local27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     674
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "early27-pair",
+    "title": "15 · Earlier in the roll",
+    "note": "The shadows beneath the pale strip and amber form help show their relief. The strong reflection running down the skin belongs to the light.",
+    "limit": "This camera favours the collar and the triangular panels. The end of the exhaust is clipped and the model is wider at the collar. Apparent projection is sensitive to the sun angle.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20530.jpg",
+     "crop": [
+      0,
+      1094,
+      1150,
+      679
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.27",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V26/early27-pair.webp",
+    "now": "frames/V27/early27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     699
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "late27-pair",
+    "title": "15 · Later in the roll",
+    "note": "Compare the pale return alongside the second group and the shallow outline of the oval. The rear raised covers show up against the sky.",
+    "limit": "Same aircraft and sequence. The local fit favours the centre strip. Apparent width and outline of the aft body, especially near the grilles, still differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      0,
+      1025,
+      1300,
+      680
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.48",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V26/late27-pair.webp",
+    "now": "frames/V27/late27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     619
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "other27-pair",
+    "title": "12:08 · Second roll",
+    "note": "The amber, pale and dark forms repeat in this more oblique view. Check the distance from the collar to the first tab.",
+    "limit": "A separate roll apparently showing the same aircraft. The visible side of the strip is foreshortened. Contrast of the pale wings depends on the angle.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1417,
+      1221,
+      703,
+      413
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V26/other27-pair.webp",
+    "now": "frames/V27/other27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     696
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "field27-pair",
+    "title": "15 · Wider fit, cropped",
+    "note": "Check the strip against the same photograph with the whole-aircraft camera retained.",
+    "limit": "The model features shift aft towards the oval and the paired triangle panels. A local fit reduces these offsets but cannot validate positions independently.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      154,
+      1139,
+      970,
+      552
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V26/field27-pair.webp",
+    "now": "frames/V27/field27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     674
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "far27-pair",
+    "title": "12:08 · Wider fit, cropped",
+    "note": "Compare the spacing between the amber piece and the first dark point in the whole-aircraft fit.",
+    "limit": "This crop keeps the earlier fit. The collar and points are displaced. The nearer grille is mostly hidden on the real aircraft.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1417,
+      1221,
+      703,
+      413
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V26/far27-pair.webp",
+    "now": "frames/V27/far27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     696
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dub27",
+    "title": "Dubai · Looking aft",
+    "note": "The small amber mark and pale groups also appear in the opposite direction in this photograph.",
+    "limit": "Smaller image, unresolved identity and different configuration. The darker points are difficult to distinguish and the exhaust opening may differ.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      1974,
+      1358,
+      790,
+      417
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V26/dub27.webp",
+    "now": "frames/V27/dub27.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     625
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "floor27",
+    "title": "Directly below",
+    "note": "Look for the two worn transverse seams, small heads and strokes at the outline of the oval.",
+    "limit": "Inspection view. The heights, finish and precise shapes are art estimates. No purpose or motion is inferred.",
+    "ref": null,
+    "old": "frames/V26/floor27.webp",
+    "now": "frames/V27/floor27.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     661
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edit27",
+    "title": "Silver inset",
+    "note": "Follow the amber edge, dull surround and two small reflected areas on the inset.",
+    "limit": "Inspection view. The heights, finish and precise shapes are art estimates. No purpose or motion is inferred.",
+    "ref": null,
+    "old": "frames/V26/edit27.webp",
+    "now": "frames/V27/edit27.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     617
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edit27-rake",
+    "title": "Silver inset · Grazing light",
+    "note": "Check the short contact shadows and sheen at the edges.",
+    "limit": "Deliberately steep light. The footage does not establish the thickness or precise finish.",
+    "ref": null,
+    "old": "frames/V26/edit27-rake.webp",
+    "now": "frames/V27/edit27-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     617
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "circle27",
+    "title": "Pale group",
+    "note": "The outer pale accents have unequal lengths. The small dark point sits ahead of the bright face.",
+    "limit": "Inspection view. The heights, finish and precise shapes are art estimates. No purpose or motion is inferred.",
+    "ref": null,
+    "old": "frames/V26/circle27.webp",
+    "now": "frames/V27/circle27.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     654
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "circle27-rake",
+    "title": "Pale group · Grazing light",
+    "note": "Check the short contact shadows and sheen at the edges.",
+    "limit": "Deliberately steep light. The footage does not establish the thickness or precise finish.",
+    "ref": null,
+    "old": "frames/V26/circle27-rake.webp",
+    "now": "frames/V27/circle27-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     654
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "shelf27",
+    "title": "Low right side",
+    "note": "Inspect the contact of all four groups with the curved underside.",
+    "limit": "Inspection view. The heights, finish and precise shapes are art estimates. No purpose or motion is inferred.",
+    "ref": null,
+    "old": "frames/V26/shelf27.webp",
+    "now": "frames/V27/shelf27.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     617
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shelf27-rake",
+    "title": "Low right side · Grazing light",
+    "note": "Check the short contact shadows and sheen at the edges.",
+    "limit": "Deliberately steep light. The footage does not establish the thickness or precise finish.",
+    "ref": null,
+    "old": "frames/V26/shelf27-rake.webp",
+    "now": "frames/V27/shelf27-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     617
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "row27L",
+    "title": "From the left",
+    "note": "Check the colour transitions around the centre group and lower edge.",
+    "limit": "Inspection view. The heights, finish and precise shapes are art estimates. No purpose or motion is inferred.",
+    "ref": null,
+    "old": "frames/V26/row27L.webp",
+    "now": "frames/V27/row27L.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "row27R",
+    "title": "From the right",
+    "note": "The main groups stay close to the centreline. The oval lies just off it.",
+    "limit": "Inspection view. The heights, finish and precise shapes are art estimates. No purpose or motion is inferred.",
+    "ref": null,
+    "old": "frames/V26/row27R.webp",
+    "now": "frames/V27/row27R.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lowsun27-rake",
+    "title": "Skimming the surface",
+    "note": "Follow the dark points past the end of the interrupted oval and into the paired panels.",
+    "limit": "Inspection view. The heights, finish and precise shapes are art estimates. No purpose or motion is inferred.",
+    "ref": null,
+    "old": "frames/V26/lowsun27-rake.webp",
+    "now": "frames/V27/lowsun27-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     709
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "spine27",
+    "title": "From the exhaust",
+    "note": "See how far the tabs appear to rise off the belly.",
+    "limit": "Inspection view. The heights, finish and precise shapes are art estimates. No purpose or motion is inferred.",
+    "ref": null,
+    "old": "frames/V26/spine27.webp",
+    "now": "frames/V27/spine27.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     884
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "out27",
+    "title": "Looking back",
+    "note": "Look under the paired triangular panels to the pale strip and contact shadows.",
+    "limit": "Inspection view. The heights, finish and precise shapes are art estimates. No purpose or motion is inferred.",
+    "ref": null,
+    "old": "frames/V26/out27.webp",
+    "now": "frames/V27/out27.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     745
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bankAll-pair",
+    "title": "15 · Whole jet",
+    "note": "The new strip sits between the paired grilles and triangular marks. Compare the position of the entire aft body.",
+    "limit": "The frame crops a wingtip. The near and far collar edges do not both match.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V26/bankAll-pair.webp",
+    "now": "frames/V27/bankAll-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     666
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78-pair",
+    "title": "12:08 · Whole jet",
+    "note": "Check the size and brightness of the pale accents when the aircraft fills the frame.",
+    "limit": "Earlier whole-plane fit. Motion blur, shadow and apparent differences between aircraft limit interpretation.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1190,
+      588,
+      2376,
+      1236
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V26/belly78-pair.webp",
+    "now": "frames/V27/belly78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     616
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dubBelly",
+    "title": "Dubai · Whole jet",
+    "note": "Inspect the aft strip with the tank pair hidden.",
+    "limit": "The original camera is estimated from a long-lens photo. The model carries no display smoke apparatus.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AP-Dubai-20251121.jpg",
+     "crop": [
+      835,
+      962,
+      2185,
+      1398
+     ],
+     "full": [
+      8640,
+      5760
+     ],
+     "label": "AP · Jon Gambrell · 21 Nov 2025",
+     "url": "https://www.thenationalnews.com/news/uae/2025/11/21/fighter-plane-crashes-at-dubai-airshow/"
+    },
+    "old": "frames/V26/dubBelly.webp",
+    "now": "frames/V27/dubBelly.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     758
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly",
+    "title": "Overall shape",
+    "note": "The earlier round outline at centre rear has been removed.",
+    "limit": "Orthographic inspection. The model retains its earlier envelope.",
+    "ref": null,
+    "old": "frames/V26/belly.webp",
+    "now": "frames/V27/belly.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     789
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "strip22-pair",
+    "title": "15 · Between the two bays",
+    "note": "Unchanged area for comparison. The forward and rear finishes now share the underside projection.",
+    "limit": "The group is hand-registered to the picture. The tapered spots may be almost flush. Their actual depth is unknown.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1499,
+      1274,
+      626,
+      337
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V26/strip22-pair.webp",
+    "now": "frames/V27/strip22-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     637
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "row15-pair",
+    "title": "Closed boundary",
+    "note": "Unchanged area for comparison. The forward and rear finishes now share the underside projection.",
+    "limit": "Local crop shifted at source scale. No changes to the moving pieces in this pass.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V26/row15-pair.webp",
+    "now": "frames/V27/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     811
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "web22-shade",
+    "title": "Fixed web · Open shade",
+    "note": "Unchanged area for comparison. The forward and rear finishes now share the underside projection.",
+    "limit": "The visibility of these marks depends on the light. The aircraft does not carry fixed painted shadows.",
+    "ref": null,
+    "old": "frames/V26/web22-shade.webp",
+    "now": "frames/V27/web22-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1184,
+     729
+    ],
+    "paired": false,
+    "light": "Soft light"
+   }
+  ]
+ },
+ {
   "id": "V26",
   "from": "V25",
   "title": "Stepped panels across the two intake warnings",

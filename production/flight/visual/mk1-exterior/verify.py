@@ -437,6 +437,27 @@ def check_images(name,original,parent,b,rec):
             assert set(b['material_digests'])-set(parent['material_digests'])=={slot('Nose')}
             for k in ('geometry','face_slots','transforms','actions','topology'):
                 assert parent[k]==b[k],k
+    if 'TJ • V27 • Ventral strip' in b['packed']:
+        note='TJ • V27 • Ventral strip'
+        links('V27 • Ventral strip',[slot('Body')])
+        assert b['images'][note][2:]==['Non-Color','CHANNEL_PACKED',1]
+        if 'lower_strip' in rec['modules']:
+            assert rec['modules']==['lower_strip','lower_finish']
+            assert rec['added']==['SM_TJ_V27_FloorMarks']
+            assert set(b['packed'])-set(parent['packed'])=={note}
+            assert b['packed'][note]==sha(W/'art/V27-lower.png')
+            assert delta(parent['material_digests'],b['material_digests'])==[slot('Body')]
+            assert rec['changes']['lower_finish']['channel']=='UV_V22_Keel'
+            base=['SM_TJ_Lower'+k for k in ('Amber','Bezel','Glass')]
+            for k in ('materials','geometry','face_slots','uv','topology'):
+                assert delta(parent[k],b[k])==base,k
+            for obj,parts in zip(base+rec['added'],(1,1,3,6),strict=True):
+                shape=b['topology'][obj]
+                assert not shape['nonmanifold_edges'] and shape['islands']==parts
+                assert shape['signed_volume']>0. and b['uv'][obj]['active']=='UV_Base'
+                assert b['objects'][obj]['parent']=='TJ • Root'
+            assert not delta(parent['transforms'],b['transforms'])
+            assert not delta(parent['visibility'],b['visibility'])
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)
