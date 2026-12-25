@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V78** · Bring the faint dorsal break forward on the curved paintwork
+**Current file · V79** · Taper the raised forms beside the main door numbers
 
 ```text
-8c995608ee338ba5ad16063e553d7ad439bf4fa24dc8062918da7094fab5ba6f
+bb9454a2b1b782c2f6744f4aa6adac05ca8916cd1510ddf1755adf9265e0039b
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V79](log/V79.md) | Taper the raised forms beside the main door numbers | [18 matched pairs](review.html#V79/fork60A33-pair/photo) · [First still](frames/V79/fork60A33-pair.webp) | [File and checks](log/V79.json) |
 | [V78](log/V78.md) | Bring the faint dorsal break forward on the curved paintwork | [23 matched pairs](review.html#V78/line78AW-pair/photo) · [First still](frames/V78/line78AW-pair.webp) | [File and checks](log/V78.json) |
 | [V77](log/V77.md) | Refit the two metal surrounds below the fin | [29 matched pairs](review.html#V77/plate77AW-pair/photo) · [First still](frames/V77/plate77AW-pair.webp) | [File and checks](log/V77.json) |
 | [V76](log/V76.md) | Spacing and worn paint along the spine | [24 matched pairs](review.html#V76/run76AW-pair/photo) · [First still](frames/V76/run76AW-pair.webp) | [File and checks](log/V76.json) |

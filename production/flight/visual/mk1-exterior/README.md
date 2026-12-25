@@ -397,3 +397,7 @@ Apply `insert_metal` to V76. It samples `FinBase` on both sides using the shared
 ## V78 · Transverse line on the spine
 
 Run `dorsal_line_art.py <art-directory>` against `V76-edge.png` to produce `V78-cross.png`, then apply `dorsal_line` to V77. Check `line78AW+`, `line78BR+`, the two `sun78` variants and `line78RV+`. Inspect the previous stripe location on the two `rise78` and overhead `over78` views in both lights. The [frame readings](../../../evidence/mk1-exterior/log/V78.md) document the port-side fit and uncertainty on the other side.
+
+## V79 · Shape of the raised strips on 97
+
+Apply `door_crowns` to V78. The module brings the two existing fairings on each door into the folded pose, samples the same skin triangles as `door_tips` and reduces height and width toward both ends. Use `row15+`, both `fork60` frames, `brim60L/R` in both lights, `mark60L/R` and the two `fold21` shade views. The [V79 notes](../../../evidence/mk1-exterior/log/V79.md) describe the extra fill lighting on the two frame 1 close-ups. The marks at the forward ends are still the painted V60 arcs.

@@ -726,6 +726,19 @@ def check_images(name,original,parent,b,rec):
         y,x=np.where((a!=c).any(2))
         assert 41000<len(y)<54000 and 52<x.min()<x.max()<686
         assert sum((x>188)&(x<228))>8500 and sum(x<68)>10000
+    elif 'door_crowns' in rec['modules']:
+        assert rec['modules']==['door_crowns'] and not rec['added']
+        assert set(b)==set(parent) and set(delta(parent,b))=={'file','source','geometry','topology'}
+        parts=['SM_TJ_V05_DoorFairing_'+side for side in 'LR']
+        assert delta(parent['geometry'],b['geometry'])==delta(parent['topology'],b['topology'])==parts
+        for key in parts:
+            q=b['topology'][key]
+            assert q['islands']==2 and not q['nonmanifold_edges']
+            assert delta(parent['topology'][key],q)==['signed_volume']
+            assert 0.<q['signed_volume']<parent['topology'][key]['signed_volume']
+            inner,outer=rec['changes']['door_crowns'][key[-1]]
+            assert inner[0]<outer[0]<outer[1]<inner[1]
+            assert -.6<inner[1]<-.59 and -.66<outer[1]<-.65
     if replacements:
         additions={'TJ • V73 • Wing points'} if 'root_wash' in rec['modules'] else set()
         assert set(b['packed'])==set(parent['packed'])|additions
