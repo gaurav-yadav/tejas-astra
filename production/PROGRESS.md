@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V80 · Closed parachute cover.** Both closed cover halves now have a longer lower edge and a softer turn into the rear split. The lower tab still appears farther forward in the port view. The 16 matched pairs include the unmodified open option. [Review](evidence/mk1-exterior/review.html#V80/low37/photo) · [Checks and limits](evidence/mk1-exterior/log/V80.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V79 · Main door profiles.** Four raised shapes beside the main gear door numbers taper sooner and sit slightly lower near their ends. The forward tips and gear travel are unchanged. [Review](evidence/mk1-exterior/review.html#V79/fork60A33-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V79.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V78 · Spine spacing.** The second paint line across the dorsal rise now sits closer to the first, following the spacing seen in two port frames. [Review](evidence/mk1-exterior/review.html#V78/line78AW-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V78.md) · [Build history](evidence/mk1-exterior/README.md).

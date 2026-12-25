@@ -401,3 +401,7 @@ Run `dorsal_line_art.py <art-directory>` against `V76-edge.png` to produce `V78-
 ## V79 · Shape of the raised strips on 97
 
 Apply `door_crowns` to V78. The module brings the two existing fairings on each door into the folded pose, samples the same skin triangles as `door_tips` and reduces height and width toward both ends. Use `row15+`, both `fork60` frames, `brim60L/R` in both lights, `mark60L/R` and the two `fold21` shade views. The [V79 notes](../../../evidence/mk1-exterior/log/V79.md) describe the extra fill lighting on the two frame 1 close-ups. The marks at the forward ends are still the painted V60 arcs.
+
+## V80 · Closed parachute cover
+
+Start from V79. Apply `cap_profile` and then `cap_turn` in the same isolated build. The first module pushes the lower part of both closed shells aft with the strongest change below the inset. The second inserts four intermediate rings per side between the existing first and fifth rows. Run `sill_check.py` on the reopened candidate alongside the regular tests. Compare `low37`, `bank37`, `sky37`, both `level37` sides and the rear split at `cover35^`. The [study](../../../evidence/mk1-exterior/log/V80.md) includes the discarded sharper outline, projection limits and the open control view.

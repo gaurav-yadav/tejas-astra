@@ -739,6 +739,30 @@ def check_images(name,original,parent,b,rec):
             inner,outer=rec['changes']['door_crowns'][key[-1]]
             assert inner[0]<outer[0]<outer[1]<inner[1]
             assert -.6<inner[1]<-.59 and -.66<outer[1]<-.65
+    elif 'cap_profile' in rec['modules']:
+        assert rec['modules']==['cap_profile','cap_turn'] and not rec['added']
+        assert set(b)==set(parent) and set(delta(parent,b))=={'file','source','geometry','topology','uv','face_slots'}
+        halves=['SM_TJ_V1_ChuteClosed_'+s for s in 'LR']
+        for part in ('geometry','topology','uv','face_slots'):
+            assert delta(parent[part],b[part])==halves
+        changes=rec['changes']['cap_profile']
+        assert changes['L']['profile']==changes['R']['profile']
+        for key in halves:
+            q=b['topology'][key]
+            start=parent['topology'][key]
+            assert q['vertices']==start['vertices']+136 and q['triangles']==start['triangles']+272
+            assert q['polygons']==start['polygons']+136 and not q['inconsistent_winding']
+            assert not q['zero_length_edges'] and not q['zero_area_faces']
+            assert [layer[0] for layer in b['uv'][key]['layers']]==['UV_Base','UV_V11End']
+            assert rec['changes']['cap_turn'][key[-1]]==dict(loops=4,vertices=q['vertices'])
+            assert q['islands']==1 and not q['nonmanifold_edges'] and q['signed_volume']>0
+            v=changes[key[-1]]
+            assert v['fixed_rim_and_top']==362 and .029<v['largest']<.030
+            assert .036<v['profile'][0]<.037 and v['profile'][-1]==.103
+        sill=read(W/'tests'/(rec['tag']+'-sill.json'))
+        assert sill['source']==b['source'] and sill['script']==sha(Path(__file__).with_name('sill_check.py'))
+        assert set(halves)<=set(sill['separate']) and not sill['review']
+        assert not any(sill['separate'].values()) and not any(sill['self_hits'].values())
     if replacements:
         additions={'TJ • V73 • Wing points'} if 'root_wash' in rec['modules'] else set()
         assert set(b['packed'])==set(parent['packed'])|additions

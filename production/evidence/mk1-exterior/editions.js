@@ -1,5 +1,382 @@
 const BOOK=[
  {
+  "id": "V80",
+  "from": "V79",
+  "title": "Carry the underside of the closed parachute cover farther aft",
+  "short": "Closed parachute cover",
+  "sha": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "shots": [
+   {
+    "id": "low37",
+    "title": "Port · LA-5022",
+    "note": "Start at the lower tab. Compare the line from the dark strip underneath to the turn up the back of the cover.",
+    "limit": "Both model versions turn up earlier than the footage. The tab is on the fixed portion.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      2796,
+      537,
+      432,
+      416
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V79/low37.webp",
+    "now": "frames/V80/low37.webp",
+    "frame": 1,
+    "pixels": [
+     944,
+     909
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low37b",
+    "title": "Port · one second later",
+    "note": "The flatter run is clearer below the aft seam in this view. The overall outline still curves away from the bottom sooner than in the photograph.",
+    "limit": "One second later on the same LA-5022 pass. The camera fit cannot establish the width of the lower body.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0101.jpg",
+     "crop": [
+      2740,
+      477,
+      448,
+      423
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:41",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=101s"
+    },
+    "old": "frames/V79/low37b.webp",
+    "now": "frames/V80/low37b.webp",
+    "frame": 1,
+    "pixels": [
+     944,
+     891
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank37",
+    "title": "Right rear · LA-5012",
+    "note": "Follow the underside from the seam toward the dark patch. The rear edge is fuller below it.",
+    "limit": "Camera roll, motion blur and the wing in the lower corner complicate the match.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f03780.jpg",
+     "crop": [
+      222,
+      1204,
+      421,
+      390
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "02:37.66",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=157s"
+    },
+    "old": "frames/V79/bank37.webp",
+    "now": "frames/V80/bank37.webp",
+    "frame": 337,
+    "pixels": [
+     944,
+     874
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky37",
+    "title": "Right side · LA-5021",
+    "note": "Use the sky below the cover to judge the corner. V80 holds more of the full depth near the bottom.",
+    "limit": "The lower edge may now be a little too straight. The mark can also flash white in flight.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      210,
+      1150,
+      180,
+      173
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V79/sky37.webp",
+    "now": "frames/V80/sky37.webp",
+    "frame": 337,
+    "pixels": [
+     944,
+     907
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "right37",
+    "title": "Taxi · right side",
+    "note": "Look for the short turn just below and aft of the small rectangular mark.",
+    "limit": "The lower edge is blurred. The dark patch came from V37 and moves with its host surface.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-39.jpg",
+     "crop": [
+      670,
+      470,
+      502,
+      450
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:39",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=39s"
+    },
+    "old": "frames/V79/right37.webp",
+    "now": "frames/V80/right37.webp",
+    "frame": 1,
+    "pixels": [
+     944,
+     846
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft37",
+    "title": "Taxi · rear quarter",
+    "note": "Compare the outside silhouette, then the dark split on the far half.",
+    "limit": "This is the same taxi sequence. An exact corner radius cannot be recovered from the shadow.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-41.jpg",
+     "crop": [
+      192,
+      485,
+      435,
+      394
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:41",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=41s"
+    },
+    "old": "frames/V79/aft37.webp",
+    "now": "frames/V80/aft37.webp",
+    "frame": 1,
+    "pixels": [
+     944,
+     855
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "level37",
+    "title": "Right · profile",
+    "note": "Check how much space remains between the underside and the existing rectangular inset.",
+    "limit": "Inspection camera. Check the smoother corner against the slightly faceted top edge.",
+    "ref": null,
+    "old": "frames/V79/level37.webp",
+    "now": "frames/V80/level37.webp",
+    "frame": 337,
+    "pixels": [
+     944,
+     907
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "level37L",
+    "title": "Left · profile",
+    "note": "Compare the same corner without the right-side mark. Both halves follow the same central profile.",
+    "limit": "Left side markings at the tip are poorly resolved in the footage.",
+    "ref": null,
+    "old": "frames/V79/level37L.webp",
+    "now": "frames/V80/level37L.webp",
+    "frame": 337,
+    "pixels": [
+     944,
+     907
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "chuteAft",
+    "title": "Closed · from behind",
+    "note": "Watch the bottom of the central split and the silhouette over the exhaust.",
+    "limit": "The axial view foreshortens the change. It is mainly a check on the seam.",
+    "ref": null,
+    "old": "frames/V79/chuteAft.webp",
+    "now": "frames/V80/chuteAft.webp",
+    "frame": 1,
+    "pixels": [
+     944,
+     516
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shut35L",
+    "title": "Closed · left quarter",
+    "note": "Check the left underside in daylight as it turns around to the centre.",
+    "limit": "Model inspection from farther aft than the port reference.",
+    "ref": null,
+    "old": "frames/V79/shut35L.webp",
+    "now": "frames/V80/shut35L.webp",
+    "frame": 1,
+    "pixels": [
+     944,
+     720
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shut35R",
+    "title": "Closed · right quarter",
+    "note": "Follow the reflection below the small mark and across the seam.",
+    "limit": "The shadow depends on the light. The model makes the join particularly clear.",
+    "ref": null,
+    "old": "frames/V79/shut35R.webp",
+    "now": "frames/V80/shut35R.webp",
+    "frame": 1,
+    "pixels": [
+     944,
+     720
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lit37",
+    "title": "Right · reflected light",
+    "note": "The mark stays within the original side of the cover. Changing the angle of the surface shifts the reflection.",
+    "limit": "A lighting study. The source does not establish depth or translucency.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      210,
+      1150,
+      180,
+      173
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V79/lit37.webp",
+    "now": "frames/V80/lit37.webp",
+    "frame": 337,
+    "pixels": [
+     944,
+     907
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arch35-empty",
+    "title": "Open · empty option",
+    "note": "The alternate leaves and opening keep their earlier shape. Compare the sill and central cutaway.",
+    "limit": "Static alternative only. The photographs do not show an empty assembly in identical light.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06808.jpg",
+     "crop": [
+      1720,
+      288,
+      841,
+      578
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:43.950",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=283s"
+    },
+    "old": "frames/V79/arch35-empty.webp",
+    "now": "frames/V80/arch35-empty.webp",
+    "frame": 1,
+    "pixels": [
+     944,
+     649
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cover35-rake",
+    "title": "Rear seam · grazing light",
+    "note": "Read the lower seam against the harder reflection to either side of it.",
+    "limit": "The high contrast is deliberate. The crop exaggerates the edge.",
+    "ref": null,
+    "old": "frames/V79/cover35-rake.webp",
+    "now": "frames/V80/cover35-rake.webp",
+    "frame": 1,
+    "pixels": [
+     944,
+     572
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "tight37",
+    "title": "Right mark · enlarged",
+    "note": "The recess follows the slightly changed lower surface. Inspect its corners against the curved skin.",
+    "limit": "The dark patch is an interpretation of the image. Its construction remains uncertain.",
+    "ref": null,
+    "old": "frames/V79/tight37.webp",
+    "now": "frames/V80/tight37.webp",
+    "frame": 1,
+    "pixels": [
+     944,
+     617
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bend37-shade",
+    "title": "Right mark · diffuse light",
+    "note": "Check the rim in softer light, then step back to the taxi views to judge the corner.",
+    "limit": "Close inspection only. The footage gives much less detail at this scale.",
+    "ref": null,
+    "old": "frames/V79/bend37-shade.webp",
+    "now": "frames/V80/bend37-shade.webp",
+    "frame": 1,
+    "pixels": [
+     944,
+     682
+    ],
+    "paired": false,
+    "light": "Soft light"
+   }
+  ]
+ },
+ {
   "id": "V79",
   "from": "V78",
   "title": "Taper the raised forms beside the main door numbers",
