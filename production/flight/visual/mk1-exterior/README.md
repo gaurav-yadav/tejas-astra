@@ -361,3 +361,7 @@ Generate `V68-numbers.png` and `V68-step.png` with `hood_ink.py` on the working 
 ## V69 · Opening on the spine
 
 Generate `V69-spine.png` with `rise_satin.py` on the private directory containing `V55-rise.png`. Apply `crown_shape` to V68. Keep the hidden cap and the first two rings of the existing brow. The code changes the normal field across the rise, the width and finish of the upper opening and one packed image. Inspect `peak69AW+`, `peak69FW+` and `peak69RV+` with `level69`, the corresponding `fold69` wider views and `shine69` for the moving highlight. [Comparison notes](../../../evidence/mk1-exterior/log/V69.md).
+
+## V70 · Tank wall profile
+
+Apply `wall_edge` to V69. The two optional sides share `TankBlend`. The local coordinates assume the V19 display transforms. Inspect `side70SG+`, `side70JO+` and `side70AW+` with the `join70` unshifted crops, both `trail70` corners, `flare70SG+` and `rear54+` for overlap. Check the clean `bank36` control and rerun the wing tests with the optional pair. [Evidence and uncertainty](../../../evidence/mk1-exterior/log/V70.md).

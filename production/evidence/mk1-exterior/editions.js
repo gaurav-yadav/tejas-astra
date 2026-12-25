@@ -1,5 +1,884 @@
 const BOOK=[
  {
+  "id": "V70",
+  "from": "V69",
+  "title": "A tighter forward edge and a shallower rear sweep above the tanks",
+  "short": "Tank fairings",
+  "sha": "e8c1fafaca476b05da576ee314aa6f797fadffd15629e625a8f327879e6890da",
+  "shots": [
+   {
+    "id": "side70SG-pair",
+    "title": "LA-5017 · Full contour",
+    "note": "Follow the almost upright nose into the short diagonal at the front. The return on the other end recedes into the wing shadow.",
+    "limit": "Singapore. Light reflected from the apron changes the apparent wall height. A person masks the rear edge. Model shifted 5 px left and 22 down.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      930,
+      1784,
+      703,
+      241
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "Singapore · LA-5017",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V69/side70SG-pair.webp",
+    "now": "frames/V70/side70SG-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     360
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "side70JO-pair",
+    "title": "LA-5025 · Full contour",
+    "note": "Follow the almost upright nose into the short diagonal at the front. The return on the other end recedes into the wing shadow.",
+    "limit": "Jodhpur. Shadow hides the upper join. Model shifted 24 px left and 12 down.",
+    "ref": {
+     "path": "../../../References/Exterior-25/USAF-8634217-LA5025.jpg",
+     "crop": [
+      1042,
+      1887,
+      457,
+      233
+     ],
+     "full": [
+      4438,
+      2953
+     ],
+     "label": "Jodhpur · LA-5025",
+     "url": "https://www.dvidshub.net/image/8634217/allies-partners-showcase-aircraft-capabilities-india"
+    },
+    "old": "frames/V69/side70JO-pair.webp",
+    "now": "frames/V70/side70JO-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     535
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "side70AW-pair",
+    "title": "01:40 · Full contour",
+    "note": "Follow the almost upright nose into the short diagonal at the front. The return on the other end recedes into the wing shadow.",
+    "limit": "Port side of LA-5022. Exposure and wing overlap obscure the top edge. Model shifted 36 px left and 2 up.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1201,
+      968,
+      949,
+      520
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V69/side70AW-pair.webp",
+    "now": "frames/V70/side70AW-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     575
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "side70RV-pair",
+    "title": "14:01 · Full contour",
+    "note": "Follow the almost upright nose into the short diagonal at the front. The return on the other end recedes into the wing shadow.",
+    "limit": "LA-5021. The wing masks part of the face.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1552,
+      1307,
+      590,
+      301
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V69/side70RV-pair.webp",
+    "now": "frames/V70/side70RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     536
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge70SG-pair",
+    "title": "LA-5017 · Corner",
+    "note": "Compare the roll of the forward edge and the thin line of shadow where the two grey surfaces meet.",
+    "limit": "Singapore. Light reflected from the apron changes the apparent wall height. A person masks the rear edge. Model shifted 5 px left and 22 down.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      1218,
+      1811,
+      364,
+      191
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "Singapore · LA-5017",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V69/edge70SG-pair.webp",
+    "now": "frames/V70/edge70SG-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     551
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge70JO-pair",
+    "title": "LA-5025 · Corner",
+    "note": "Compare the roll of the forward edge and the thin line of shadow where the two grey surfaces meet.",
+    "limit": "Jodhpur. Shadow hides the upper join. Model shifted 24 px left and 12 down.",
+    "ref": {
+     "path": "../../../References/Exterior-25/USAF-8634217-LA5025.jpg",
+     "crop": [
+      1160,
+      1890,
+      340,
+      198
+     ],
+     "full": [
+      4438,
+      2953
+     ],
+     "label": "Jodhpur · LA-5025",
+     "url": "https://www.dvidshub.net/image/8634217/allies-partners-showcase-aircraft-capabilities-india"
+    },
+    "old": "frames/V69/edge70JO-pair.webp",
+    "now": "frames/V70/edge70JO-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     611
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge70AW-pair",
+    "title": "01:40 · Corner",
+    "note": "Compare the roll of the forward edge and the thin line of shadow where the two grey surfaces meet.",
+    "limit": "Port side of LA-5022. Exposure and wing overlap obscure the top edge. Model shifted 36 px left and 2 up.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1297,
+      1165,
+      632,
+      303
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V69/edge70AW-pair.webp",
+    "now": "frames/V70/edge70AW-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     503
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "join70SG-pair",
+    "title": "LA-5017 · Original framing",
+    "note": "The original fit favours the whole tank. Keep the residual offset in mind when judging the depth of the face.",
+    "limit": "Singapore. Light reflected from the apron changes the apparent wall height. A person masks the rear edge.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      930,
+      1784,
+      703,
+      241
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "Singapore · LA-5017",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V69/join70SG-pair.webp",
+    "now": "frames/V70/join70SG-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     360
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "join70JO-pair",
+    "title": "LA-5025 · Original framing",
+    "note": "The original fit favours the whole tank. Keep the residual offset in mind when judging the depth of the face.",
+    "limit": "Jodhpur. Shadow hides the upper join.",
+    "ref": {
+     "path": "../../../References/Exterior-25/USAF-8634217-LA5025.jpg",
+     "crop": [
+      1042,
+      1887,
+      457,
+      233
+     ],
+     "full": [
+      4438,
+      2953
+     ],
+     "label": "Jodhpur · LA-5025",
+     "url": "https://www.dvidshub.net/image/8634217/allies-partners-showcase-aircraft-capabilities-india"
+    },
+    "old": "frames/V69/join70JO-pair.webp",
+    "now": "frames/V70/join70JO-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     535
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flare70SG-pair",
+    "title": "LA-5017 · Cross-light",
+    "note": "Sun from the forward quarter brings out the tighter lip. Look for a clean transition into the diagonal.",
+    "limit": "Singapore. Light reflected from the apron changes the apparent wall height. A person masks the rear edge. Model shifted 5 px left and 22 down. Study lighting.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      930,
+      1784,
+      703,
+      241
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "Singapore · LA-5017",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V69/flare70SG-pair.webp",
+    "now": "frames/V70/flare70SG-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     360
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flare70JO-pair",
+    "title": "LA-5025 · Cross-light",
+    "note": "Sun from the forward quarter brings out the tighter lip. Look for a clean transition into the diagonal.",
+    "limit": "Jodhpur. Shadow hides the upper join. Model shifted 24 px left and 12 down. Study lighting.",
+    "ref": {
+     "path": "../../../References/Exterior-25/USAF-8634217-LA5025.jpg",
+     "crop": [
+      1042,
+      1887,
+      457,
+      233
+     ],
+     "full": [
+      4438,
+      2953
+     ],
+     "label": "Jodhpur · LA-5025",
+     "url": "https://www.dvidshub.net/image/8634217/allies-partners-showcase-aircraft-capabilities-india"
+    },
+    "old": "frames/V69/flare70JO-pair.webp",
+    "now": "frames/V70/flare70JO-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     535
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wall58AW-pair",
+    "title": "01:40 · The narrow plate",
+    "note": "The shadow beneath the wing hides much of the trim. Compare the dark interruption and the two pairs above it.",
+    "limit": "LA-5022 port. Local tank fit. Several crops share the same still. Camera and sun are estimates. Other overlapping shapes in the photograph belong to a different display fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1297,
+      1165,
+      632,
+      303
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V69/wall58AW-pair.webp",
+    "now": "frames/V70/wall58AW-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     503
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft70A2-pair",
+    "title": "03:02 · Overlap",
+    "note": "Follow the two shaded returns through the gap above each tank. The rear quarter foreshortens the wall.",
+    "limit": "Heat haze and different aircraft fit. The tips of the raised brakes are outside the window.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      492,
+      1111,
+      1452,
+      541
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V69/aft70A2-pair.webp",
+    "now": "frames/V70/aft70A2-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1050,
+     391
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft70A4-pair",
+    "title": "03:04 · Overlap",
+    "note": "Follow the two shaded returns through the gap above each tank. The rear quarter foreshortens the wall.",
+    "limit": "Two seconds later on the same run. The rise behind the tank is foreshortened.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0184.jpg",
+     "crop": [
+      1138,
+      1166,
+      1120,
+      408
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:04.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=184s"
+    },
+    "old": "frames/V69/aft70A4-pair.webp",
+    "now": "frames/V70/aft70A4-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1050,
+     382
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear54-pair",
+    "title": "54 · Rear view",
+    "note": "Compare the two tank ends with the width of the aircraft. Their position stays as reviewed at V19.",
+    "limit": "Heat haze, roll and different underwing fit. This view has little information on the hidden wall.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      28,
+      695,
+      2290,
+      955
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.015",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V69/rear54-pair.webp",
+    "now": "frames/V70/rear54-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1050,
+     438
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "run182-pair",
+    "title": "03:02 · Both wings",
+    "note": "Compare the shaded returns, with the pair registered to the wingtips and nozzle.",
+    "limit": "Hot air and an oblique view. The pair may still look a little far apart.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      30,
+      528,
+      2220,
+      1266
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.015",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V69/run182-pair.webp",
+    "now": "frames/V70/run182-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1050,
+     598
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "run184-pair",
+    "title": "03:04 · Runway",
+    "note": "The same approach to judging width two seconds later. Look beyond the gear to both tanks.",
+    "limit": "Same aircraft. The overlap of shapes changes as the view shifts.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0184.jpg",
+     "crop": [
+      790,
+      695,
+      1850,
+      1058
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:04.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=184s"
+    },
+    "old": "frames/V69/run184-pair.webp",
+    "now": "frames/V70/run184-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1050,
+     600
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sgpWall-pair",
+    "title": "LA-5017 · Parked",
+    "note": "Check the brighter narrow plate and the little dark interruption. Keep the broad wall in shade.",
+    "limit": "Different aircraft and camera. The lower silhouette belongs to a separate tank.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      185,
+      1660,
+      2285,
+      664
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V69/sgpWall-pair.webp",
+    "now": "frames/V70/sgpWall-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     305
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "panel25-pair",
+    "title": "LA-5025 · Low quarter",
+    "note": "Look across the pale side and rounded cap. The short pale strip remains visible below the shaded wall.",
+    "limit": "Different configuration. This crop cannot establish the precise upper join.",
+    "ref": {
+     "path": "../../../References/Exterior-25/USAF-8634217-LA5025.jpg",
+     "crop": [
+      744,
+      1744,
+      1244,
+      514
+     ],
+     "full": [
+      4438,
+      2953
+     ],
+     "label": "LA-5025 · SrA Sabrina Fuller-Judd, U.S. Air Force · Jodhpur 2024",
+     "url": "https://www.dvidshub.net/image/8634217/allies-partners-showcase-aircraft-capabilities-india"
+    },
+    "old": "frames/V69/panel25-pair.webp",
+    "now": "frames/V70/panel25-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     434
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank36-pair",
+    "title": "36 · Whole aircraft",
+    "note": "Check whether the small spots merge into a fine join at aircraft scale.",
+    "limit": "Same roll as the other underside studies. The span and perspective are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V69/bank36-pair.webp",
+    "now": "frames/V70/bank36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     591
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "return841-pair",
+    "title": "14:01 · Full frame",
+    "note": "Compare what remains visible below the wing in the broadside. The existing hull and printed wrap are unchanged.",
+    "limit": "The nose of the aircraft extends beyond the crop.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V69/return841-pair.webp",
+    "now": "frames/V70/return841-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     591
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim58L-pair",
+    "title": "Below the wing · Port",
+    "note": "Look at the light strip immediately below the two pairs of points.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V69/rim58L-pair.webp",
+    "now": "frames/V70/rim58L-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     377
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim58R-pair",
+    "title": "Below the wing · Starboard",
+    "note": "Look at the light strip immediately below the two pairs of points.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V69/rim58R-pair.webp",
+    "now": "frames/V70/rim58R-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     377
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank36",
+    "title": "36 · Clean underside",
+    "note": "Check the clean wing without the optional pair. Both should retain their previous finish.",
+    "limit": "Studio control without tanks.",
+    "ref": null,
+    "old": "frames/V69/bank36.webp",
+    "now": "frames/V70/bank36.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     591
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "flank70L-pair",
+    "title": "Port · Side",
+    "note": "Check the sweep at the rear, the upper corner at the nose and the rise into the wing.",
+    "limit": "Studio inspection. The far end and the transition into the wing are provisional.",
+    "ref": null,
+    "old": "frames/V69/flank70L-pair.webp",
+    "now": "frames/V70/flank70L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     327
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flank70R-pair",
+    "title": "Starboard · Side",
+    "note": "Check the sweep at the rear, the upper corner at the nose and the rise into the wing.",
+    "limit": "Studio inspection. The far end and the transition into the wing are provisional.",
+    "ref": null,
+    "old": "frames/V69/flank70R-pair.webp",
+    "now": "frames/V70/flank70R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     327
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose70L-pair",
+    "title": "Port · Leading edge",
+    "note": "Look at how the reflection turns over the nose of the wall and how little of the lower edge shows.",
+    "limit": "Studio inspection. The far end and the transition into the wing are provisional.",
+    "ref": null,
+    "old": "frames/V69/nose70L-pair.webp",
+    "now": "frames/V70/nose70L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     662
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose70R-pair",
+    "title": "Starboard · Leading edge",
+    "note": "Look at how the reflection turns over the nose of the wall and how little of the lower edge shows.",
+    "limit": "Studio inspection. The far end and the transition into the wing are provisional.",
+    "ref": null,
+    "old": "frames/V69/nose70R-pair.webp",
+    "now": "frames/V70/nose70R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     662
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "trail70L-pair",
+    "title": "Port · Trailing edge",
+    "note": "The rear wall rises more gradually from the shell before turning up into the wing. Look for a crease at the corner.",
+    "limit": "Studio inspection. The far end and the transition into the wing are provisional.",
+    "ref": null,
+    "old": "frames/V69/trail70L-pair.webp",
+    "now": "frames/V70/trail70L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     541
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "trail70R-pair",
+    "title": "Starboard · Trailing edge",
+    "note": "The rear wall rises more gradually from the shell before turning up into the wing. Look for a crease at the corner.",
+    "limit": "Studio inspection. The far end and the transition into the wing are provisional.",
+    "ref": null,
+    "old": "frames/V69/trail70R-pair.webp",
+    "now": "frames/V70/trail70R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     541
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "shelf70L-pair",
+    "title": "Port · Along the join",
+    "note": "Follow the shadow of the lower edge toward the forward end. The two raised islands remain on the face.",
+    "limit": "Studio inspection. The far end and the transition into the wing are provisional.",
+    "ref": null,
+    "old": "frames/V69/shelf70L-pair.webp",
+    "now": "frames/V70/shelf70L-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1050,
+     702
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "shelf70R-pair",
+    "title": "Starboard · Along the join",
+    "note": "Follow the shadow of the lower edge toward the forward end. The two raised islands remain on the face.",
+    "limit": "Studio inspection. The far end and the transition into the wing are provisional.",
+    "ref": null,
+    "old": "frames/V69/shelf70R-pair.webp",
+    "now": "frames/V70/shelf70R-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1050,
+     702
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim58L-pair-rake",
+    "title": "Strip in grazing light · Port",
+    "note": "Look for the shallow return and six small points along the strip.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V69/rim58L-pair-rake.webp",
+    "now": "frames/V70/rim58L-pair-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     377
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rim58R-pair-rake",
+    "title": "Strip in grazing light · Starboard",
+    "note": "Look for the shallow return and six small points along the strip.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V69/rim58R-pair-rake.webp",
+    "now": "frames/V70/rim58R-pair-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     377
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   },
+   {
+    "id": "flank70L-pair-rake",
+    "title": "Port · Side in grazing light",
+    "note": "Check the sweep at the rear, the upper corner at the nose and the rise into the wing.",
+    "limit": "Studio inspection. The far end and the transition into the wing are provisional.",
+    "ref": null,
+    "old": "frames/V69/flank70L-pair-rake.webp",
+    "now": "frames/V70/flank70L-pair-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     327
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   },
+   {
+    "id": "flank70R-pair-rake",
+    "title": "Starboard · Side in grazing light",
+    "note": "Check the sweep at the rear, the upper corner at the nose and the rise into the wing.",
+    "limit": "Studio inspection. The far end and the transition into the wing are provisional.",
+    "ref": null,
+    "old": "frames/V69/flank70R-pair-rake.webp",
+    "now": "frames/V70/flank70R-pair-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     327
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   }
+  ]
+ },
+ {
   "id": "V69",
   "from": "V68",
   "title": "A narrower upper scoop and broken sheen across the rise",

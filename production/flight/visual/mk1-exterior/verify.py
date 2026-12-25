@@ -592,6 +592,22 @@ def check_images(name,original,parent,b,rec):
         assert delta(parent['trees'],b['trees'])==['materials/'+m+'/node_tree' for m in mats]
         norms=result['normals']
         assert norms['corners']==576 and norms['off_patch']<.0002 and norms['largest']<.074
+    elif 'wall_edge' in rec['modules']:
+        assert rec['modules']==['wall_edge'] and not rec['added']
+        result=rec['changes']['wall_edge']
+        assert result['moved']==316
+        assert set(delta(parent,b))=={'file','source','geometry','topology','material_digests','trees'}
+        parts=['SM_TJ_TankBlend_'+s for s in 'LR']
+        assert delta(parent['geometry'],b['geometry'])==delta(parent['topology'],b['topology'])==parts
+        for k in parts:
+            t=b['topology'][k]
+            assert delta(parent['topology'][k],t)==['signed_volume']
+            assert t['signed_volume']>0 and t['islands']==5 and t['triangles']==2220
+            assert not t['nonmanifold_edges'] and not t['zero_area_faces']
+        mats=sorted(result['tones'])
+        assert set(mats)=={'M_TJ_V9Wall_V9_'+k for k in ('TankWall','TankReturn','BackPatch')}|{'M_TJ_V9_TankShadow'}
+        assert delta(parent['material_digests'],b['material_digests'])==mats
+        assert delta(parent['trees'],b['trees'])==['materials/'+k+'/node_tree' for k in mats]
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])
