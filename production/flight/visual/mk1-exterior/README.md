@@ -285,3 +285,7 @@ Apply `wheel_seat` alone after V49. The axle and both hub sets change in mesh or
 ## V51 · Paired nose reflectors
 
 Apply `reflector` alone to V50. Each edited mesh retains its name and existing thin window. The keyed lens tree still reads `V1_LampFalloff` on each vertex for the lit pattern. `V51_Silver` feeds the angle-dependent base colour. Inspect both attributes when converting materials. `verify.py` requires a single closed reflector per side, the same brightness keys, a seat on each plate and 31 checks against each existing window.
+
+## V52 · Nose leg in flight
+
+Apply `slide` alone on V51. Run `slide_check.py` on the saved result before `verify.py`, in addition to the wing, interface and motion checks. The original upper and steering curves stay, with X and Z offset channels in those same actions. Check the three upper-end hooks when changing any fork or shaft topology. Inspect `side52AJ`, `side52PF`, `air52AW+`, both `link52` views and partial poses 205, 217, 275, 281 and 529. The extra Blender deformation needs explicit review when converting the asset for a game.

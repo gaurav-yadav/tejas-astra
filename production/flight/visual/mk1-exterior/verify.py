@@ -15,16 +15,29 @@ def delta(a,b):return sorted(k for k in a if a[k]!=b.get(k))
 def digest20(data):
     return hashlib.sha256(json.dumps(data,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
 
+POST_ACTIONS=['AN_TJ_GearRetract_FrontSupport','AN_TJ_NoseTurn']
+POST_HOOKS=['SM_TJ_UpperFork_L','SM_TJ_UpperFork_R','SM_TJ_V3_NoseStroke']
+
+def stroke52(mesh):
+    return mesh['objects']['SM_TJ_UpperFork_L']['modifiers']==[['Upper seat','HOOK']]
+
 def stance_art(tag,base,parent,candidate,rec):
     changes=delta(base['actions'],candidate['actions'])
     assert set(candidate['actions'])==set(base['actions'])
+    if stroke52(candidate):
+        assert all(k in changes for k in POST_ACTIONS)
+        assert digest20({k:candidate['actions'][k] for k in POST_ACTIONS})=='8b7fef29b46b0478ca13630c350969bbc7dcec731cd238214bb7e64d09035d15'
+        changes=[k for k in changes if k not in POST_ACTIONS]
     if not changes:
         assert 'stance' not in rec['modules'] and candidate['actions']==parent['actions']
         return None
     assert set(changes)=={'AN_TJ_'+kind+'_'+sd for kind in ('Roll_Main','GearRetract_MainSupport')for sd in 'LR'}
     assert digest20({k:candidate['actions'][k]for k in changes})=='358427640c537195fa6267598df91a3e03a4305331fee04760762cedb49fe83c'
     if 'stance' not in rec['modules']:
-        assert parent['actions']==candidate['actions']
+        if 'slide' in rec['modules']:
+            assert delta(parent['actions'],candidate['actions'])==POST_ACTIONS
+        else:
+            assert parent['actions']==candidate['actions']
         if not set(rec['modules']).intersection(('door_corner','knee')):
             return dict(inherited=changes)
         return wheel_seats(tag,base,candidate)
@@ -82,13 +95,27 @@ def main_pose(old,new,new_tread=False):
         assert max(err,huberr,bounderr)<bound and floor<min(.000032,bound),(side,old['frame'],err,huberr,bounderr,floor)
         yield [float(n) for n in [err,huberr,bounderr,floor]]
 
-def front_controls(a,b,stance=False):
+def upper52(a,b):
+    # Predict the artist's offset from the old sampled matrix, including
+    # its fade into the original fold. Check each translation and axis.
+    from math import sqrt
+    d=max(0.,min(1.,(1.743-a[2][3])/.236))
+    u=max(0.,min(1.,(sqrt(abs(.5-.5*a[0][0]))-.002)/.253))
+    dz=.153*d*(1.-u*u*(3.-2.*u))
+    for r,q in zip(a,b,strict=True):
+        assert r[:3]==q[:3]
+        assert abs(r[3]+(r[2]-.166*r[0])*dz-q[3])<.000002
+
+def front_controls(a,b,stance=False,slide=False):
     """Independently predict the two pairs of corrected axes in root space."""
     assert a.keys()==b.keys()
     for name,orig in a.items():
         side=1 if name.endswith('_L') else -1
         if stance and name in ('MainSupport_L','MainSupport_R'):
             # These two controls are checked by main_pose below.
+            continue
+        if slide and name=='FrontSupport':
+            upper52(orig,b[name])
             continue
         if name in ('FrontReturn_L','FrontReturn_R'):
             # Left multiply by the half-turn and translate its origin.
@@ -105,7 +132,7 @@ def front_controls(a,b,stance=False):
                 expected=val*signs[i]+(shift[i] if j==3 else 0)
                 assert abs(b[name][i][j]-expected)<1e-6,(name,i,j,expected,b[name][i][j])
 
-def motion(name,mode,refit,stance=False,new_tread=False):
+def motion(name,mode,refit,stance=False,new_tread=False,slide=False):
     m=read(W/f'tests/{name}-{mode}-full.json')
     assert m['sha256']==sha(W/f'models/{name}.blend') and m['nposes']==len(m['samples'])==491
     basefile=W/f'tests/v1c-{mode}-full.json'
@@ -118,7 +145,9 @@ def motion(name,mode,refit,stance=False,new_tread=False):
         # Require the exact recorded front contact bounds at all 491
         # poses as well as comparison to the original wheel envelope.
         samples=[[t['wheels']['Front_'+s+'Tyre'] for s in 'LR'] for t in m['samples']]
-        assert digest20(samples)=='624cc9188df00737a408a13cb0ffbc79204fa15ea453b06de79546091f93691c'
+        expected=('0caa7176301f0c56200b5f296044c7d5e13ff3279aa58ce553c5fcd59b8791c0' if slide
+                  else '624cc9188df00737a408a13cb0ffbc79204fa15ea453b06de79546091f93691c')
+        assert digest20(samples)==expected
         for sa,sb in zip(old['samples'],m['samples'],strict=True):
             for side in 'LR':
                 left,right=[s['wheels']['Front_'+side+'Tyre'] for s in (sa,sb)]
@@ -133,12 +162,12 @@ def motion(name,mode,refit,stance=False,new_tread=False):
             effort.extend(main_pose(a,b,new_tread))
         else:
             for k in ('frame','wheels'):assert a[k]==b[k],(a['frame'],k)
-        if refit:front_controls(a['controls'],b['controls'],stance)
+        if refit:front_controls(a['controls'],b['controls'],stance,slide)
         else:assert a['controls']==b['controls'],a['frame']
     assert not m['contacts'] and not m['findings'],list(m['contacts'])
     if stance:
         return dict(frames=m['nposes'],checked=m['checked'],contacts=0,
-                    matched=['V14 nose controls','V20 main stance','all other inherited controls','wheel bounds','tyre floor samples'],
+                    matched=['V14 nose controls','V20 main stance',*(['V52 nose slide'] if slide else []),'all other inherited controls','wheel bounds','tyre floor samples'],
                     front_tyre_delta=dict(tread49=new_tread,bounds=front_bounds,floor=front_floor),
                     max_error=dict(zip(('matrix','centre','bounds','floor'),[max(col) for col in zip(*effort)])))
     return dict(frames=m['nposes'],checked=m['checked'],contacts=0,matched=['V14 front axes and all original controls' if refit else 'controls','wheel bounds','tyre floor samples'])
@@ -845,9 +874,15 @@ def review(name,parent):
                 assert topo['signed_volume']>0 and not topo['inconsistent_winding']
                 rolled.append(n)
         if 'SM_TJ_V6_Scoop_Brow' in p['objects']:
-            assert not delta(p['objects'],b['objects'])
+            assert delta(p['objects'],b['objects'])==(POST_HOOKS if 'slide' in rec['modules'] else [])
         else:
             assert 'scoops' in rec['modules'] and 'shoulder' in rec['modules']
+    slide=stroke52(b)
+    if slide:
+        assert all(b['objects'][n]['modifiers']==[['Upper seat','HOOK']] for n in POST_HOOKS)
+        for n in POST_HOOKS[:2]:
+            assert not objects[n]['modifiers']
+            objects[n]=dict(objects[n],modifiers=[['Upper seat','HOOK']])
     assert not delta(objects,b['objects']),delta(objects,b['objects'])
     wing=wing_checks(name,a,p,b,rec)
     for key in ('visibility','owners'):
@@ -1318,7 +1353,33 @@ def review(name,parent):
                 assert not seat['behind_0015']
                 cover=lamp_pair('V1_LampCover')
                 assert not cover['triangle_pairs'] and min(cover['a_to_b'],cover['b_to_a'])>.0005
-    motions={k:motion(name,k,refit,bool(stance),new_tread) for k in ('clean','pair')}
+    check52=None
+    if 'slide' in rec['modules']:
+        assert rec['modules']==['slide'] and slide and not stroke52(p) and not added
+        assert changed==['SM_TJ_NoseBand4']
+        for k in ('visibility','owners','topology','uv','face_slots','materials','material_digests',
+                  'transforms','images','packed','trees','emission'):
+            assert p[k]==b[k],k
+        for n in POST_HOOKS:
+            assert not p['objects'][n]['modifiers']
+            assert b['objects'][n]==dict(p['objects'][n],modifiers=[['Upper seat','HOOK']])
+        check52=read(W/f'tests/{name}-slide.json')
+        assert check52['sha256']==b['source'] and check52['script']==sha(Path(__file__).with_name('slide_check.py'))
+        assert check52['base']==[p['actions'][k]['digest'] for k in POST_ACTIONS]
+        assert check52['samples']==451 and not check52['loose']
+        assert check52['carrier_drift']<.000005 and check52['shaft_error']<.000002
+        assert abs(check52['max_extension']-.155094)<.000002
+        for view in ('clean','pair'):
+            before=read(W/f'tests/{parent}-{view}-full.json')
+            after=read(W/f'tests/{name}-{view}-full.json')
+            assert before['sha256']==p['source'] and before['frames']==after['frames']
+            for l,r in zip(before['samples'],after['samples'],strict=True):
+                for sd in 'LR':
+                    left,right=[row['wheels']['Front_'+sd+'Tyre'] for row in (l,r)]
+                    assert abs(left['floor']-right['floor'])<1e-6
+                    assert max(abs(u-v) for x,y in zip(left['bounds'],right['bounds'])
+                               for u,v in zip(x,y))<1e-6
+    motions={k:motion(name,k,refit,bool(stance),new_tread,slide) for k in ('clean','pair')}
     turn=None
     if set(rec['modules']) & {'nose_rim','nose_rubber','nose_tread','wheel_seat'}:
         turn=read(W/f'tests/{name}-roll.json')
@@ -1336,7 +1397,7 @@ def review(name,parent):
                 mesh_triangle_delta=count(b)-count(p),changed_existing_materials=delta(p['material_digests'],b['material_digests']),
                 preserved=dict(actions=len(a['actions']),cabin_objects=len(cabin),cabin_materials=len(finishes),
                                original_packed_images=len(a['packed']),camera=b['scene']['camera']),
-                sampled_motion=motions,nose_turn=turn,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,step=step,grille=grille,ledge=ledge,registration=reg,interfaces={key:len(q) for key,q in joints['frames'].items()},
+                sampled_motion=motions,nose_turn=turn,nose_slide=check52,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,step=step,grille=grille,ledge=ledge,registration=reg,interfaces={key:len(q) for key,q in joints['frames'].items()},
                 local_flags=0,open='Image review required. Sampled poses and nominated contacts only. DCS, LOD and export untested.')
 if __name__=='__main__':
     name,parent=sys.argv[1:]

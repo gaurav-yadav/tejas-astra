@@ -1,5 +1,900 @@
 const BOOK=[
  {
+  "id": "V52",
+  "from": "V51",
+  "title": "Nose leg · extension and return",
+  "short": "The lights sit closer to the door in flight and more silver shows below them. Check the two diagonals and the earlier wheel path.",
+  "sha": "4326f87e0dbf1e9434cbad446fec99f8c8dc53c4197475b38f16ebd8f057ac7e",
+  "shots": [
+   {
+    "id": "side52AJ",
+    "title": "Aero India · Unloaded leg",
+    "note": "Look at the two gaps above and below the lights. They move closer to the door as more silver shows below.",
+    "limit": "Door and wheel fit. Glare at the lamp, heat shimmer and camera roll affect the outline. The apparent aircraft may be the one in the profile shot.",
+    "ref": {
+     "path": "../../../References/Gear-17/AJ_052.jpg",
+     "crop": [
+      2699,
+      1035,
+      707,
+      606
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Ajay · 00:05.2",
+     "url": "https://www.youtube.com/watch?v=CczojIIkQW8&t=5s"
+    },
+    "old": "frames/V51/side52AJ.webp",
+    "now": "frames/V52/side52AJ.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     934
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "side52PF",
+    "title": "Profile · Unloaded leg",
+    "note": "Look at the two gaps above and below the lights. They move closer to the door as more silver shows below.",
+    "limit": "A near side view of the same apparent serial as the Ajay shot. The lights are hard to separate. Upper door and stance remain approximate.",
+    "ref": {
+     "path": "../../../References/Gear-17/PF_0417.jpg",
+     "crop": [
+      1170,
+      418,
+      345,
+      290
+     ],
+     "full": [
+      1920,
+      1080
+     ],
+     "label": "Praneeth Franklin · 00:04.17",
+     "url": "https://www.youtube.com/watch?v=4y6Wn_BEPbA&t=4s"
+    },
+    "old": "frames/V51/side52PF.webp",
+    "now": "frames/V52/side52PF.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     916
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "air52AW-pair",
+    "title": "Airborne · Unloaded leg",
+    "note": "Look at the two gaps above and below the lights. They move closer to the door as more silver shows below.",
+    "limit": "Local fit to the door corners and wheels. The far door and tank overlap differ. The lights were excluded from the fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01496.jpg",
+     "crop": [
+      1640,
+      620,
+      893,
+      1123
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:02.396",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=62s"
+    },
+    "old": "frames/V51/air52AW-pair.webp",
+    "now": "frames/V52/air52AW-pair.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     1371
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "near52AJ",
+    "title": "Aero India · Lamp height",
+    "note": "Compare the light housing with the top of the tyre. The sleeve now appears as one longer highlight.",
+    "limit": "Door and wheel fit. Glare at the lamp, heat shimmer and camera roll affect the outline. The apparent aircraft may be the one in the profile shot.",
+    "ref": {
+     "path": "../../../References/Gear-17/AJ_052.jpg",
+     "crop": [
+      2945,
+      1153,
+      365,
+      346
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Ajay · 00:05.2",
+     "url": "https://www.youtube.com/watch?v=CczojIIkQW8&t=5s"
+    },
+    "old": "frames/V51/near52AJ.webp",
+    "now": "frames/V52/near52AJ.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     1033
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "near52PF",
+    "title": "Profile · Lamp height",
+    "note": "Compare the light housing with the top of the tyre. The sleeve now appears as one longer highlight.",
+    "limit": "A near side view of the same apparent serial as the Ajay shot. The lights are hard to separate. Upper door and stance remain approximate.",
+    "ref": {
+     "path": "../../../References/Gear-17/PF_0417.jpg",
+     "crop": [
+      1257,
+      463,
+      210,
+      210
+     ],
+     "full": [
+      1920,
+      1080
+     ],
+     "label": "Praneeth Franklin · 00:04.17",
+     "url": "https://www.youtube.com/watch?v=4y6Wn_BEPbA&t=4s"
+    },
+    "old": "frames/V51/near52PF.webp",
+    "now": "frames/V52/near52PF.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     1090
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "near52AW-pair",
+    "title": "Airborne · Lamp height",
+    "note": "Compare the light housing with the top of the tyre. The sleeve now appears as one longer highlight.",
+    "limit": "Local fit to the door corners and wheels. The far door and tank overlap differ. The lights were excluded from the fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01496.jpg",
+     "crop": [
+      1855,
+      851,
+      570,
+      646
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:02.396",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=62s"
+    },
+    "old": "frames/V51/near52AW-pair.webp",
+    "now": "frames/V52/near52AW-pair.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     1235
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "full52AJ",
+    "title": "Aero India · Wider fit",
+    "note": "Use the tyre and short door as anchors. Check the remainder of the projection at the intake and aft blade.",
+    "limit": "Door and wheel fit. Glare at the lamp, heat shimmer and camera roll affect the outline. The apparent aircraft may be the one in the profile shot.",
+    "ref": {
+     "path": "../../../References/Gear-17/AJ_052.jpg",
+     "crop": [
+      2355,
+      882,
+      1252,
+      775
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Ajay · 00:05.2",
+     "url": "https://www.youtube.com/watch?v=CczojIIkQW8&t=5s"
+    },
+    "old": "frames/V51/full52AJ.webp",
+    "now": "frames/V52/full52AJ.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     675
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "full52PF",
+    "title": "Profile · Wider fit",
+    "note": "Use the tyre and short door as anchors. Check the remainder of the projection at the intake and aft blade.",
+    "limit": "A near side view of the same apparent serial as the Ajay shot. The lights are hard to separate. Upper door and stance remain approximate.",
+    "ref": {
+     "path": "../../../References/Gear-17/PF_0417.jpg",
+     "crop": [
+      1040,
+      224,
+      816,
+      497
+     ],
+     "full": [
+      1920,
+      1080
+     ],
+     "label": "Praneeth Franklin · 00:04.17",
+     "url": "https://www.youtube.com/watch?v=4y6Wn_BEPbA&t=4s"
+    },
+    "old": "frames/V51/full52PF.webp",
+    "now": "frames/V52/full52PF.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     664
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "full52AW-pair",
+    "title": "Airborne · Wider fit",
+    "note": "Use the tyre and short door as anchors. Check the remainder of the projection at the intake and aft blade.",
+    "limit": "Local fit to the door corners and wheels. The far door and tank overlap differ. The lights were excluded from the fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01496.jpg",
+     "crop": [
+      952,
+      104,
+      2060,
+      1642
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:02.396",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=62s"
+    },
+    "old": "frames/V51/full52AW-pair.webp",
+    "now": "frames/V52/full52AW-pair.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     869
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "shine52L",
+    "title": "Port · Exposed metal",
+    "note": "The bright span runs between the upper collar and the dark part above the wheel. The casting keeps its original shape.",
+    "limit": "Frame 565. The visible length is an artistic choice.",
+    "ref": null,
+    "old": "frames/V51/shine52L.webp",
+    "now": "frames/V52/shine52L.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     936
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "link52L",
+    "title": "Port · Rear quarter",
+    "note": "The dark upper diagonals now stay with the upper collar. Follow both lower ends to the existing pale parts.",
+    "limit": "Moving joins are for appearance only. The hardware in this shadow is indistinct.",
+    "ref": null,
+    "old": "frames/V51/link52L.webp",
+    "now": "frames/V52/link52L.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     991
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "down52L",
+    "title": "Port · Unweighted",
+    "note": "Compare the distribution of length above and below the light housing.",
+    "limit": "The studio camera stays fixed. The wheel path is checked separately.",
+    "ref": null,
+    "old": "frames/V51/down52L.webp",
+    "now": "frames/V52/down52L.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     998
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shine52R",
+    "title": "Starboard · Exposed metal",
+    "note": "The bright span runs between the upper collar and the dark part above the wheel. The casting keeps its original shape.",
+    "limit": "Frame 565. The visible length is an artistic choice.",
+    "ref": null,
+    "old": "frames/V51/shine52R.webp",
+    "now": "frames/V52/shine52R.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     936
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "link52R",
+    "title": "Starboard · Rear quarter",
+    "note": "The dark upper diagonals now stay with the upper collar. Follow both lower ends to the existing pale parts.",
+    "limit": "Moving joins are for appearance only. The hardware in this shadow is indistinct.",
+    "ref": null,
+    "old": "frames/V51/link52R.webp",
+    "now": "frames/V52/link52R.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     991
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "down52R",
+    "title": "Starboard · Unweighted",
+    "note": "Compare the distribution of length above and below the light housing.",
+    "limit": "The studio camera stays fixed. The wheel path is checked separately.",
+    "ref": null,
+    "old": "frames/V51/down52R.webp",
+    "now": "frames/V52/down52R.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     998
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stroke52",
+    "title": "Straight ahead",
+    "note": "Check the exposed metal between the bright faces and the top of the two tyres.",
+    "limit": "Frame 565. Wing, door and wheel offsets affect this projection.",
+    "ref": null,
+    "old": "frames/V51/stroke52.webp",
+    "now": "frames/V52/stroke52.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     1185
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fork52",
+    "title": "Looking forward",
+    "note": "Follow the two dark strokes above the fork from behind.",
+    "limit": "The shape inside the bay is unresolved.",
+    "ref": null,
+    "old": "frames/V51/fork52.webp",
+    "now": "frames/V52/fork52.webp",
+    "frame": 565,
+    "pixels": [
+     1090,
+     1221
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-157",
+    "title": "Steering · 157",
+    "note": "Check the top of both diagonal links while the lower leg turns.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52-157.webp",
+    "now": "frames/V52/leg52-157.webp",
+    "frame": 157,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52L-181",
+    "title": "Steering · reverse · 181",
+    "note": "Check the top of both diagonal links while the lower leg turns.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52L-181.webp",
+    "now": "frames/V52/leg52L-181.webp",
+    "frame": 181,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-193",
+    "title": "Before extension · 193",
+    "note": "Compare the short silver band and the visible door gap at the parked height.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52-193.webp",
+    "now": "frames/V52/leg52-193.webp",
+    "frame": 193,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-205",
+    "title": "Partway out · 205",
+    "note": "Watch the lamp housing move relative to the wheel, the silver section and the brace behind it.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52-205.webp",
+    "now": "frames/V52/leg52-205.webp",
+    "frame": 205,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-217",
+    "title": "Full extension · 217",
+    "note": "Watch the lamp housing move relative to the wheel, the silver section and the brace behind it.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52-217.webp",
+    "now": "frames/V52/leg52-217.webp",
+    "frame": 217,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-264",
+    "title": "Before folding · 264",
+    "note": "Watch the lamp housing move relative to the wheel, the silver section and the brace behind it.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52-264.webp",
+    "now": "frames/V52/leg52-264.webp",
+    "frame": 264,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-275",
+    "title": "Folding · 275",
+    "note": "Watch the lamp housing move relative to the wheel, the silver section and the brace behind it.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52-275.webp",
+    "now": "frames/V52/leg52-275.webp",
+    "frame": 275,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-281",
+    "title": "Half raised · 281",
+    "note": "Watch the lamp housing move relative to the wheel, the silver section and the brace behind it.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52-281.webp",
+    "now": "frames/V52/leg52-281.webp",
+    "frame": 281,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52-286",
+    "title": "Blend complete · 286",
+    "note": "The offset is gone. The remaining forward fold uses the earlier motion.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52-286.webp",
+    "now": "frames/V52/leg52-286.webp",
+    "frame": 286,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52L-529",
+    "title": "Returning · 529",
+    "note": "Watch the lamp housing move relative to the wheel, the silver section and the brace behind it.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52L-529.webp",
+    "now": "frames/V52/leg52L-529.webp",
+    "frame": 529,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52L-542",
+    "title": "Down again · 542",
+    "note": "Watch the lamp housing move relative to the wheel, the silver section and the brace behind it.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52L-542.webp",
+    "now": "frames/V52/leg52L-542.webp",
+    "frame": 542,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52L-589",
+    "title": "Settling · 589",
+    "note": "Watch the lamp housing move relative to the wheel, the silver section and the brace behind it.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52L-589.webp",
+    "now": "frames/V52/leg52L-589.webp",
+    "frame": 589,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "leg52L-601",
+    "title": "Parked height · 601",
+    "note": "Compare the short silver band and the visible door gap at the parked height.",
+    "limit": "Illustrative timing. This crop centres on the leg, with limited room beneath the tyre.",
+    "ref": null,
+    "old": "frames/V51/leg52L-601.webp",
+    "now": "frames/V52/leg52L-601.webp",
+    "frame": 601,
+    "pixels": [
+     1090,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "portSpur-pair",
+    "title": "Port · Lower attachment",
+    "note": "Look at the daylight below the brace and the small supports. The lower strip ends before the main post.",
+    "limit": "Older local camera from V14. The projection and fine joint details remain provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      1137,
+      1184,
+      803,
+      436
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V51/portSpur-pair.webp",
+    "now": "frames/V52/portSpur-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     592
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "portLink-pair",
+    "title": "Port · Lower strip",
+    "note": "Look at the daylight below the brace and the small supports. The lower strip ends before the main post.",
+    "limit": "Older local camera from V14. The projection and fine joint details remain provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f01134.jpg",
+     "crop": [
+      935,
+      866,
+      1400,
+      815
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:47.297",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=47s"
+    },
+    "old": "frames/V51/portLink-pair.webp",
+    "now": "frames/V52/portLink-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     635
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "starLink-pair",
+    "title": "Starboard · Lower strip",
+    "note": "Look at the daylight below the brace and the small supports. The lower strip ends before the main post.",
+    "limit": "Older local camera from V14. The projection and fine joint details remain provisional.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-30.jpg",
+     "crop": [
+      650,
+      1724,
+      1196,
+      436
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Guide 07 · 00:30",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=30s"
+    },
+    "old": "frames/V51/starLink-pair.webp",
+    "now": "frames/V52/starLink-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     397
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "starMark-pair",
+    "title": "Starboard · Lower attachment",
+    "note": "Look at the daylight below the brace and the small supports. The lower strip ends before the main post.",
+    "limit": "Older local camera from V14. The projection and fine joint details remain provisional.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-30.jpg",
+     "crop": [
+      1102,
+      1738,
+      790,
+      422
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Guide 07 · 00:30",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=30s"
+    },
+    "old": "frames/V51/starMark-pair.webp",
+    "now": "frames/V52/starMark-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     582
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52L",
+    "title": "Port · Strip · 1",
+    "note": "Check the narrow return and its two seats against the barrel from this angle.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V51/clip52L.webp",
+    "now": "frames/V52/clip52L.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52L-205",
+    "title": "Port · Strip · 205",
+    "note": "Check the narrow return and its two seats against the barrel from this angle.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V51/clip52L-205.webp",
+    "now": "frames/V52/clip52L-205.webp",
+    "frame": 205,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52L-217",
+    "title": "Port · Strip · 217",
+    "note": "Check the narrow return and its two seats against the barrel from this angle.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V51/clip52L-217.webp",
+    "now": "frames/V52/clip52L-217.webp",
+    "frame": 217,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bar52L",
+    "title": "Port · Below the strip · 1",
+    "note": "Check the narrow return and its two seats against the barrel from this angle.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V51/bar52L.webp",
+    "now": "frames/V52/bar52L.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     649
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "end52L",
+    "title": "Port · Folded diagonal · 281",
+    "note": "Check the narrow return and its two seats against the barrel from this angle.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V51/end52L.webp",
+    "now": "frames/V52/end52L.webp",
+    "frame": 281,
+    "pixels": [
+     1090,
+     584
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52R",
+    "title": "Starboard · Strip · 1",
+    "note": "Check the narrow return and its two seats against the barrel from this angle.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V51/clip52R.webp",
+    "now": "frames/V52/clip52R.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52R-205",
+    "title": "Starboard · Strip · 205",
+    "note": "Check the narrow return and its two seats against the barrel from this angle.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V51/clip52R-205.webp",
+    "now": "frames/V52/clip52R-205.webp",
+    "frame": 205,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "clip52R-217",
+    "title": "Starboard · Strip · 217",
+    "note": "Check the narrow return and its two seats against the barrel from this angle.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V51/clip52R-217.webp",
+    "now": "frames/V52/clip52R-217.webp",
+    "frame": 217,
+    "pixels": [
+     1090,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bar52R",
+    "title": "Starboard · Below the strip · 1",
+    "note": "Check the narrow return and its two seats against the barrel from this angle.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V51/bar52R.webp",
+    "now": "frames/V52/bar52R.webp",
+    "frame": 1,
+    "pixels": [
+     1090,
+     649
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "end52R",
+    "title": "Starboard · Folded diagonal · 281",
+    "note": "Check the narrow return and its two seats against the barrel from this angle.",
+    "limit": "The front tip projects beyond the support in several photographs. Its exact length is uncertain.",
+    "ref": null,
+    "old": "frames/V51/end52R.webp",
+    "now": "frames/V52/end52R.webp",
+    "frame": 281,
+    "pixels": [
+     1090,
+     584
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V51",
   "from": "V50",
   "title": "Nose lights · silver and warm glass",
