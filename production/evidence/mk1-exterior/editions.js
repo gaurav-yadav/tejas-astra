@@ -1,5 +1,672 @@
 const BOOK=[
  {
+  "id": "V66",
+  "from": "V65",
+  "title": "Two soft tones below the nose",
+  "short": "Vary colour and gloss under the pale nose and warm the small faces between the white squares. The side markings and upper finish stay in place.",
+  "sha": "16edf8c8bb62e9f4fa548ca85f2085c27fec1fbe7331c1ce4629ac65ed1e93c3",
+  "shots": [
+   {
+    "id": "chin66A33-pair",
+    "title": "14:16.397 · Pale cone",
+    "note": "The first soft grey change sits near the collar. A second crosses a little past halfway to the point. Check their relative strength as the light changes.",
+    "limit": "Same roll. Aligned to the two pale squares with the bank angle held from the door study. The probe is differently exposed in the first view. The light and finish are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      2576,
+      1321,
+      799,
+      387
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V65/chin66A33-pair.webp",
+    "now": "frames/V66/chin66A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     502
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pins66A33-pair",
+    "title": "14:16.397 · Close to the collar",
+    "note": "Locate the tiny warm faces on the lower plate between the two white squares. The diagonal shadow and the little glint move with the light.",
+    "limit": "Same roll. Aligned to the two pale squares with the bank angle held from the door study. The probe is differently exposed in the first view. The light and finish are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      2656,
+      1396,
+      206,
+      161
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V65/pins66A33-pair.webp",
+    "now": "frames/V66/pins66A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     810
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cone66A33-pair",
+    "title": "14:16.397 · Underside",
+    "note": "Follow the pale surface through both washes. Check the wrap along the length of the cone and how the tone fades toward each side.",
+    "limit": "Same roll. Aligned to the two pale squares with the bank angle held from the door study. The probe is differently exposed in the first view. The light and finish are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      2783,
+      1334,
+      495,
+      315
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V65/cone66A33-pair.webp",
+    "now": "frames/V66/cone66A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     659
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "chin66A35-pair",
+    "title": "14:16.481 · Pale cone",
+    "note": "The first soft grey change sits near the collar. A second crosses a little past halfway to the point. Check their relative strength as the light changes.",
+    "limit": "Same roll. Aligned to the two pale squares with the bank angle held from the door study. The probe is differently exposed in the first view. The light and finish are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      2559,
+      1324,
+      794,
+      398
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V65/chin66A35-pair.webp",
+    "now": "frames/V66/chin66A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     519
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pins66A35-pair",
+    "title": "14:16.481 · Close to the collar",
+    "note": "Locate the tiny warm faces on the lower plate between the two white squares. The diagonal shadow and the little glint move with the light.",
+    "limit": "Same roll. Aligned to the two pale squares with the bank angle held from the door study. The probe is differently exposed in the first view. The light and finish are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      2643,
+      1390,
+      204,
+      158
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V65/pins66A35-pair.webp",
+    "now": "frames/V66/pins66A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     802
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cone66A35-pair",
+    "title": "14:16.481 · Underside",
+    "note": "Follow the pale surface through both washes. Check the wrap along the length of the cone and how the tone fades toward each side.",
+    "limit": "Same roll. Aligned to the two pale squares with the bank angle held from the door study. The probe is differently exposed in the first view. The light and finish are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      2770,
+      1348,
+      495,
+      327
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V65/cone66A35-pair.webp",
+    "now": "frames/V66/cone66A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     684
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "field36-pair",
+    "title": "36 · Local alignment",
+    "note": "Judge how far the interrupted washes carry at the original #36 scale.",
+    "limit": "This is the existing comparison angle. The bank, lamp and projection are approximate and the probe overlaps the silhouette differently.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      2030,
+      1140,
+      1420,
+      670
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V65/field36-pair.webp",
+    "now": "frames/V66/field36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     489
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose36-pair",
+    "title": "36 · Unshifted nose",
+    "note": "Compare the whole lower nose to the earlier view, including the door edges and intake corners.",
+    "limit": "This is the existing comparison angle. The bank, lamp and projection are approximate and the probe overlaps the silhouette differently.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      1870,
+      1140,
+      1620,
+      706
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V65/nose36-pair.webp",
+    "now": "frames/V66/nose36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     451
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "line46",
+    "title": "Left side · Close",
+    "note": "Check the subdued line and amber disc on the port side. The new finish dies away before it reaches them.",
+    "limit": "The tip is off-frame. The inclination and the faint end of the line are estimates. The montage cuts between aircraft.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0046.jpg",
+     "crop": [
+      0,
+      391,
+      1680,
+      1124
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:46",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=46s"
+    },
+    "old": "frames/V65/line46.webp",
+    "now": "frames/V66/line46.webp",
+    "frame": 1,
+    "pixels": [
+     1036,
+     693
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line273",
+    "title": "19 · Right side",
+    "note": "The darker starboard line remains intact. Look underneath it into the falling light.",
+    "limit": "04:33 shows 19 on the fin. This local camera favours the cone, tip and collar. The markings, oblique fit and the Mk1A caption preclude a fleet-wide claim.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0273.jpg",
+     "crop": [
+      2393,
+      850,
+      1318,
+      1047
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:33",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=273s"
+    },
+    "old": "frames/V65/line273.webp",
+    "now": "frames/V66/line273.webp",
+    "frame": 1,
+    "pixels": [
+     1036,
+     823
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line841",
+    "title": "21 · At a distance",
+    "note": "Check the broad smooth side. A full pair of encircling lines is uncertain here.",
+    "limit": "LA-5021 is a separate aircraft. A continuous red mark is uncertain here. The broad transverse streaks could include dirt, reflected light or compression.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      3164,
+      1177,
+      676,
+      529
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V65/line841.webp",
+    "now": "frames/V66/line841.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     811
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "disc46",
+    "title": "Port · Mark at the join",
+    "note": "The port disc and the faint edge of the line use the original mask.",
+    "limit": "Glimpses at 00:42 and 00:45 support the amber accent. Photographic softness limits the interior design. No text is legible.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0046.jpg",
+     "crop": [
+      1200,
+      798,
+      519,
+      351
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:46",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=46s"
+    },
+    "old": "frames/V65/disc46.webp",
+    "now": "frames/V66/disc46.webp",
+    "frame": 1,
+    "pixels": [
+     1036,
+     701
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "disc273",
+    "title": "Starboard · Mark at the join",
+    "note": "Check the narrow red line beside the starboard disc.",
+    "limit": "A small film area enlarged for comparison. The mark is foreshortened and its middle is harder to read than on the other side.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0273.jpg",
+     "crop": [
+      2394,
+      1204,
+      643,
+      425
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:33",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=273s"
+    },
+    "old": "frames/V65/disc273.webp",
+    "now": "frames/V66/disc273.webp",
+    "frame": 1,
+    "pixels": [
+     1036,
+     685
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "yardCut",
+    "title": "18 · Daylight",
+    "note": "Compare the join on the port side. No stronger transverse markings are assumed here.",
+    "limit": "The frame shows LA-5018. The port-side perspective curves the seam. The probe, markings and nose leg cover differ.",
+    "ref": {
+     "path": "../../../References/Finish-19/HAL-LA5018.jpg",
+     "crop": [
+      60,
+      724,
+      628,
+      335
+     ],
+     "full": [
+      2304,
+      1536
+     ],
+     "label": "HAL · LA-5018",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_SP18_fresh_off_the_production_line.jpg"
+    },
+    "old": "frames/V65/yardCut.webp",
+    "now": "frames/V66/yardCut.webp",
+    "frame": 1,
+    "pixels": [
+     1036,
+     553
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "taxiCut",
+    "title": "19 · Near head-on",
+    "note": "Judge the pale finish under the point at an angle close to head on.",
+    "limit": "The two turning angles show the same jet. The numbers resemble 19, and the caption mentions Mk1A. Attitude, zoom and the exact variant remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1008,
+      814,
+      974,
+      784
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V65/taxiCut.webp",
+    "now": "frames/V66/taxiCut.webp",
+    "frame": 1,
+    "pixels": [
+     1036,
+     834
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arc66L",
+    "title": "Port · Lower quarter",
+    "note": "Look for a soft end to each rub below the line running forward. The upper side stays quiet.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/arc66L.webp",
+    "now": "frames/V66/arc66L.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     523
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arc66L-rake",
+    "title": "Port · Lower quarter · Rake",
+    "note": "Look for a soft end to each rub below the line running forward. The upper side stays quiet.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/arc66L-rake.webp",
+    "now": "frames/V66/arc66L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     523
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "angle66L",
+    "title": "Port · Warm faces",
+    "note": "Read the three ochre spots around the dark centre. Only these small faces on the plate changed.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/angle66L.webp",
+    "now": "frames/V66/angle66L.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     670
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arc66R",
+    "title": "Starboard · Lower quarter",
+    "note": "Look for a soft end to each rub below the line running forward. The upper side stays quiet.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/arc66R.webp",
+    "now": "frames/V66/arc66R.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     523
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "arc66R-rake",
+    "title": "Starboard · Lower quarter · Rake",
+    "note": "Look for a soft end to each rub below the line running forward. The upper side stays quiet.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/arc66R-rake.webp",
+    "now": "frames/V66/arc66R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     523
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "angle66R",
+    "title": "Starboard · Warm faces",
+    "note": "Read the three ochre spots around the dark centre. Only these small faces on the plate changed.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/angle66R.webp",
+    "now": "frames/V66/angle66R.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     670
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lit66",
+    "title": "Underside · Key",
+    "note": "Trace the wash across the bottom of the nose from side to side.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/lit66.webp",
+    "now": "frames/V66/lit66.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     548
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lit66-rake",
+    "title": "Underside · Grazing",
+    "note": "The lower wash varies in reflected light. The shape of the cone is unchanged.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/lit66-rake.webp",
+    "now": "frames/V66/lit66-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     548
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "lit66-shade",
+    "title": "Underside · Diffuse",
+    "note": "Compare the tone in flat light. The boundary of each wash stays indistinct.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/lit66-shade.webp",
+    "now": "frames/V66/lit66-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     548
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "top66",
+    "title": "Overhead · Control",
+    "note": "The shadow crossing the top of the nose comes from the projection above it. The V25 finish is unchanged across the top.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/top66.webp",
+    "now": "frames/V66/top66.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     561
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim25",
+    "title": "Around the fitting",
+    "note": "The warm points sit close to the grey rim, varying with the light.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/rim25.webp",
+    "now": "frames/V66/rim25.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     676
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "base25",
+    "title": "At the collar",
+    "note": "Check the transition where the pale cone meets the blue-grey paint.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/base25.webp",
+    "now": "frames/V66/base25.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     651
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose23low-pair",
+    "title": "Low and wide",
+    "note": "Read the finished area in the context of the nose silhouette and the two white squares.",
+    "limit": "Studio inspection. Placement and surface response are artistic estimates.",
+    "ref": null,
+    "old": "frames/V65/nose23low-pair.webp",
+    "now": "frames/V66/nose23low-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1036,
+     660
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V65",
   "from": "V64",
   "title": "Worn metal on the forward belly",

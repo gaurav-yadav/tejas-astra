@@ -343,3 +343,9 @@ Compare `strip64A33+`, `strip64A35+` and `seam61A78+` at normal size. Then inspe
 ## V65 · Worn finish forward of the central strip
 
 Generate `V65-patina.png` with `keel_patina.py` on the private art directory with `V22-keel.png`. Apply `keel_replace` to V64. Compare `points65A33+` and `points65A35+`, the wider `keel65` views, `sides65A33+`, `pin65L/R` and the `cross65` and `gloss65` rakes. The earlier `belly78match+` preserves the V22 shift for a different bank. Check the interruptions in the glints, the raised profile of the two tapers, and the subdued corners of the square fields. This revision keeps the side strips in the original paint layer.
+
+## V66 · Broken wash under the pale nose
+
+Run `cone_wash.py` on the private art directory containing `V25-cone.png`. Apply `cone_touch` to V65. It replaces colour and roughness near the wrapped lower edge of `UV_V25_Cone` and adjusts only the three ochre faces around the short lower projection. Leave the side line and amber discs in the separate channels of the same image.
+
+Inspect `chin66A33+`, `chin66A35+`, the tighter `pins66` and `cone66` views, and the wider `field36+` from the earlier fit. Check `arc66L/R`, both rakes, `lit66`, `top66`, `line46`, `line273` and `line841` for excessive coverage, an abrupt centre crease or a change to the side markings.

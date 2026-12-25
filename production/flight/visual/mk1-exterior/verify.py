@@ -485,6 +485,26 @@ def check_images(name,original,parent,b,rec):
         assert (a[y,x,3]==255).all() and 57000<len(y)<60000
         # Leave the raised profile of the two tapered points unchanged.
         assert np.array_equal(a[930:1374,1852:2010,2],c[930:1374,1852:2010,2])
+    elif 'cone_touch' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        assert rec['modules']==['cone_touch'] and not rec['added']
+        result=rec['changes']['cone_touch']
+        key='TJ • V25 • Cone finish'
+        assert result['key']==key and result['digest']==b['packed'][key]
+        assert b['image_materials'][key]==[result['material']]==['M_TJ_V25_PaleNose']
+        assert set(parent)==set(b) and set(delta(parent,b))=={
+            'file','images','packed','source','material_digests','trees'}
+        mat='M_TJ_V2_KeelOchre'
+        assert delta(parent['material_digests'],b['material_digests'])==[mat]==[result['warm']]
+        assert delta(parent['trees'],b['trees'])==['materials/'+mat+'/node_tree']
+        replacements={key:('V25-cone.png','V66-chalk.png')}
+        a,z=[np.asarray(Image.open(W/'art'/x),int) for x in replacements[key]]
+        diff=z-a
+        assert a.shape==z.shape==(2048,2048,4) and not diff[:,:,2:].any()
+        assert not diff[340:1708].any() and not diff[:,1522:].any()
+        assert diff.min()>=-29 and diff.max()<=23
+        assert np.abs(diff[0]-diff[-1]).max()<=1
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])
