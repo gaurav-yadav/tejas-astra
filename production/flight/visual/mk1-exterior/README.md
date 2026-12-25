@@ -377,3 +377,7 @@ Run `inside_fold_art.py <art-directory>` with the existing V10 plate outlines. A
 ## V73 · Upper wing returns
 
 Run `field_dabs.py <art-directory>` and `wing_pin_art.py <art-directory>` in project Python using the V15 master images. Apply `root_wash` to V72 and reopen. Check `stepML`, `stepMR`, the paired `twice73`, `dots73`, `field73` and `end73` views, and the lower control. The [notes](../../../evidence/mk1-exterior/log/V73.md) distinguish the 62 small faces from the V15 painted covers and the V44 root patch.
+
+## V74 · Upper shoulder inscriptions
+
+Run `shoulder_source.py` on the saved V73 file in background Blender to recover our packed R04 matte. Run `shoulder_text_art.py <art-directory>` in project Python, then apply `shoulder_text` to V73. Compare both `type74` and `aft74` views, the starboard `row74RV+` and the older whole-wing fit. Use the [camera limitations](../../../evidence/mk1-exterior/log/V74.md) before changing placement.

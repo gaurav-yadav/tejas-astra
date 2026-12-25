@@ -1,5 +1,868 @@
 const BOOK=[
  {
+  "id": "V74",
+  "from": "V73",
+  "title": "The higher NO STEP inscriptions on both shoulders",
+  "short": "Inboard stencils",
+  "sha": "aa653ac84d79f564abdf205794974dfcd07b7043c2d804d324a08ce939ce026b",
+  "shots": [
+   {
+    "id": "panel74AT-pair",
+    "title": "12:51 · LA-5021",
+    "note": "Follow the two fresh inscriptions from the red circle at left to the scoop at right. Then count down across the red line.",
+    "limit": "Local shoulder fit on LA-5021. Projection, shading and exact spacing remain uncertain. The outer wing marks fall high in this fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      2095,
+      1110,
+      1304,
+      540
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.020",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V73/panel74AT-pair.webp",
+    "now": "frames/V74/panel74AT-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     464
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "row74AT-pair",
+    "title": "12:51 · Inner strip",
+    "note": "Above the two short rows of wing text, check the two additional inscriptions on the body.",
+    "limit": "Local shoulder fit on LA-5021. Projection, shading and exact spacing remain uncertain. The outer wing marks fall high in this fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      2210,
+      1214,
+      855,
+      258
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.020",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V73/row74AT-pair.webp",
+    "now": "frames/V74/row74AT-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     338
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "forward74AT-pair",
+    "title": "12:51 · Forward",
+    "note": "Compare the first word group with the pale ring and the red mark just above it.",
+    "limit": "Local shoulder fit on LA-5021. Projection, shading and exact spacing remain uncertain. The outer wing marks fall high in this fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      2236,
+      1225,
+      292,
+      250
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.020",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V73/forward74AT-pair.webp",
+    "now": "frames/V74/forward74AT-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     959
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "second74AT-pair",
+    "title": "12:51 · Further aft",
+    "note": "Check the second word group ahead of the yellow 2. Watch how it aligns with the lower group.",
+    "limit": "Local shoulder fit on LA-5021. Projection, shading and exact spacing remain uncertain. The outer wing marks fall high in this fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      2590,
+      1216,
+      350,
+      258
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.020",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V73/second74AT-pair.webp",
+    "now": "frames/V74/second74AT-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     826
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "panel74AH-pair",
+    "title": "12:51.85 · Same roll",
+    "note": "The end of the dark strip and upper red mark lead into the two new groups.",
+    "limit": "Later moment of the same pass. Same body landmarks with a new estimated camera. The illumination and red stripe remain different.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18506.jpg",
+     "crop": [
+      1519,
+      788,
+      1587,
+      660
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.854",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V73/panel74AH-pair.webp",
+    "now": "frames/V74/panel74AH-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     466
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "row74AH-pair",
+    "title": "12:51.85 · Two heights",
+    "note": "Follow the small upper words across the shadow. Compare the relative gap to the red line.",
+    "limit": "Later moment of the same pass. Same body landmarks with a new estimated camera. The illumination and red stripe remain different.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f18506.jpg",
+     "crop": [
+      1736,
+      923,
+      1169,
+      404
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.854",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V73/row74AH-pair.webp",
+    "now": "frames/V74/row74AH-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     387
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "panel74AM",
+    "title": "LA-5018 · Shoulder fit",
+    "note": "Compare the labels and the small marks under them. Check the full-wing fit as well.",
+    "limit": "Local fit to the red marks, bright ring, scoop and 2 on the body. The projected wing circle and stripe miss substantially. The other fit uses the whole wing.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1860,
+      1200,
+      1164,
+      594
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · Local shoulder fit",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V73/panel74AM.webp",
+    "now": "frames/V74/panel74AM.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     572
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "row74AM",
+    "title": "LA-5018 · Upper row",
+    "note": "Compare the two new words with the small red marks. The dark shape between them belongs to the lighting.",
+    "limit": "Local fit to the red marks, bright ring, scoop and 2 on the body. The projected wing circle and stripe miss substantially. The other fit uses the whole wing.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      2084,
+      1275,
+      699,
+      293
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · Local shoulder fit",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V73/row74AM.webp",
+    "now": "frames/V74/row74AM.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     469
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "row74RV-pair",
+    "title": "14:01 · Starboard",
+    "note": "On this side the rear word group is to the right of the pale spot in the image. The text reads normally on both sides.",
+    "limit": "LA-5021. The low angle compresses the wing. The upper pair are clearer than the lower marks. Overlap and perspective remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1228,
+      1140,
+      964,
+      313
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.0",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V73/row74RV-pair.webp",
+    "now": "frames/V74/row74RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     364
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "detail74RV-pair",
+    "title": "14:01 · Starboard detail",
+    "note": "Check spacing and direction. The higher pair lie above the earlier two near the wing line.",
+    "limit": "LA-5021. The low angle compresses the wing. The upper pair are clearer than the lower marks. Overlap and perspective remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1421,
+      1210,
+      621,
+      199
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.0",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V73/detail74RV-pair.webp",
+    "now": "frames/V74/detail74RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     359
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "row74AW-pair",
+    "title": "01:44 · Shoulder at speed",
+    "note": "Find the higher text ahead of the small scoop. The red stripe sits much higher on the model in this fit.",
+    "limit": "LA-5022. One higher inscription is visible. Both views are from a single pass and share the same aircraft. The wing masks the lower marks.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      128,
+      233,
+      1420,
+      460
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V73/row74AW-pair.webp",
+    "now": "frames/V74/row74AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     363
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "row74BR-pair",
+    "title": "01:45 · Moving reflection",
+    "note": "The rear group stays legible while a bright reflection crosses the join above.",
+    "limit": "LA-5022. One higher inscription is visible. Both views are from a single pass and share the same aircraft. The wing masks the lower marks.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      251,
+      192,
+      1400,
+      556
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V73/row74BR-pair.webp",
+    "now": "frames/V74/row74BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     445
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "type74L",
+    "title": "Port · Both groups",
+    "note": "Read the upright words on the shoulder, then look down to the earlier printed strip on the wing.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/type74L.webp",
+    "now": "frames/V74/type74L.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     375
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "type74R",
+    "title": "Starboard · Both groups",
+    "note": "Read the upright words on the shoulder, then look down to the earlier printed strip on the wing.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/type74R.webp",
+    "now": "frames/V74/type74R.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     375
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lead74L",
+    "title": "Port · Forward group",
+    "note": "Compare the letters with the small panel points just below.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/lead74L.webp",
+    "now": "frames/V74/lead74L.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     506
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lead74R",
+    "title": "Starboard · Forward group",
+    "note": "Compare the letters with the small panel points just below.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/lead74R.webp",
+    "now": "frames/V74/lead74R.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     506
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft74L",
+    "title": "Port · Aft group",
+    "note": "Check spacing from the red or pale disc and the end of the neighbouring painted line.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/aft74L.webp",
+    "now": "frames/V74/aft74L.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     600
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft74R",
+    "title": "Starboard · Aft group",
+    "note": "Check spacing from the red or pale disc and the end of the neighbouring painted line.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/aft74R.webp",
+    "now": "frames/V74/aft74R.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     600
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "touch74L",
+    "title": "Port · Low quarter",
+    "note": "Read across the overlap between the shoulder and wing. No change to the underlying shape.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/touch74L.webp",
+    "now": "frames/V74/touch74L.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     398
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "touch74R",
+    "title": "Starboard · Low quarter",
+    "note": "Read across the overlap between the shoulder and wing. No change to the underlying shape.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/touch74R.webp",
+    "now": "frames/V74/touch74R.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     398
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "type74L-rake",
+    "title": "Port · Low sun",
+    "note": "Look for a light break under the letters without losing the words in glare.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/type74L-rake.webp",
+    "now": "frames/V74/type74L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     375
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "type74R-rake",
+    "title": "Starboard · Low sun",
+    "note": "Look for a light break under the letters without losing the words in glare.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/type74R-rake.webp",
+    "now": "frames/V74/type74R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     375
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "aft74L-rake",
+    "title": "Port · Aft in raking light",
+    "note": "Check the transition from the new line to the existing skin and the neighbouring dots.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/aft74L-rake.webp",
+    "now": "frames/V74/aft74L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     600
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "aft74R-rake",
+    "title": "Starboard · Aft in raking light",
+    "note": "Check the transition from the new line to the existing skin and the neighbouring dots.",
+    "limit": "Matched studio lighting. Letter size, line weight and wear are art estimates.",
+    "ref": null,
+    "old": "frames/V73/aft74R-rake.webp",
+    "now": "frames/V74/aft74R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     600
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "stepML",
+    "title": "LA-5018 · Port root",
+    "note": "Check the higher words on the body against the pre-existing lower marks and compare this fit with the closer shoulder views.",
+    "limit": "Earlier whole-wing fit on LA-5018. The wing and shoulder move relative to the newer local fit. Exact scale and height are uncertain.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1624,
+      1372,
+      1467,
+      502
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V73/stepML.webp",
+    "now": "frames/V74/stepML.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     383
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stepMR",
+    "title": "LA-5018 · Far root",
+    "note": "Check the higher words on the body against the pre-existing lower marks and compare this fit with the closer shoulder views.",
+    "limit": "Earlier whole-wing fit on LA-5018. The wing and shoulder move relative to the newer local fit. Exact scale and height are uncertain.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1404,
+      836,
+      1326,
+      412
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V73/stepMR.webp",
+    "now": "frames/V74/stepMR.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     348
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperML",
+    "title": "LA-5018 · Near wing",
+    "note": "Check the higher words on the body against the pre-existing lower marks and compare this fit with the closer shoulder views.",
+    "limit": "Earlier whole-wing fit on LA-5018. The wing and shoulder move relative to the newer local fit. Exact scale and height are uncertain.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1572,
+      1368,
+      2064,
+      1196
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V73/upperML.webp",
+    "now": "frames/V74/upperML.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     649
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperMR",
+    "title": "LA-5018 · Opposite wing",
+    "note": "Check the higher words on the body against the pre-existing lower marks and compare this fit with the closer shoulder views.",
+    "limit": "Earlier whole-wing fit on LA-5018. The wing and shoulder move relative to the newer local fit. Exact scale and height are uncertain.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1362,
+      130,
+      1458,
+      1095
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V73/upperMR.webp",
+    "now": "frames/V74/upperMR.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     841
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperM",
+    "title": "LA-5018 · Complete bank",
+    "note": "Check the higher words on the body against the pre-existing lower marks and compare this fit with the closer shoulder views.",
+    "limit": "Earlier whole-wing fit on LA-5018. The wing and shoulder move relative to the newer local fit. Exact scale and height are uncertain.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      0,
+      0,
+      4096,
+      2731
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V73/upperM.webp",
+    "now": "frames/V74/upperM.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     747
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "field73L",
+    "title": "Port · Whole strip",
+    "note": "Check the higher words on the body against the pre-existing lower marks and compare this fit with the closer shoulder views.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V73/field73L.webp",
+    "now": "frames/V74/field73L.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     387
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "field73R",
+    "title": "Starboard · Whole strip",
+    "note": "Check the higher words on the body against the pre-existing lower marks and compare this fit with the closer shoulder views.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V73/field73R.webp",
+    "now": "frames/V74/field73R.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     387
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "walk73AW-pair",
+    "title": "01:44.021 · Port",
+    "note": "Check the higher words on the body against the pre-existing lower marks and compare this fit with the closer shoulder views.",
+    "limit": "Inherited shoulder fit. The model wing looks flatter and hides part of the field. The red stripe and repeated text do not register accurately in this low view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      130,
+      150,
+      2465,
+      740
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V73/walk73AW-pair.webp",
+    "now": "frames/V74/walk73AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     336
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "walk73BR-pair",
+    "title": "01:45.522 · Port",
+    "note": "Check the higher words on the body against the pre-existing lower marks and compare this fit with the closer shoulder views.",
+    "limit": "Inherited shoulder fit. The model wing looks flatter and hides part of the field. The red stripe and repeated text do not register accurately in this low view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      208,
+      140,
+      2774,
+      708
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V73/walk73BR-pair.webp",
+    "now": "frames/V74/walk73BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     286
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "walk73RV-pair",
+    "title": "14:01.0 · Starboard",
+    "note": "Check the higher words on the body against the pre-existing lower marks and compare this fit with the closer shoulder views.",
+    "limit": "Starboard view. Different aircraft and fit. The shoulder registration is strongest near the small intake.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      650,
+      904,
+      2110,
+      602
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.0",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V73/walk73RV-pair.webp",
+    "now": "frames/V74/walk73RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     320
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78match-pair",
+    "title": "12:08 · Underside control",
+    "note": "Use the underside to check for stray text or changes to the lower surface.",
+    "limit": "Another pass of the same aircraft. A control for unintended changes in the lower skin.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      2170,
+      1106,
+      728,
+      474
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V73/belly78match-pair.webp",
+    "now": "frames/V74/belly78match-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     729
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V73",
   "from": "V72",
   "title": "Broken highlights at the wing roots",

@@ -1257,6 +1257,38 @@ def check_images(name,original,parent,b,rec):
                     assert all(v==parent['topology'][n][c] for c,v in t.items() if c!='signed_volume')
                 if n in rods:
                     assert b['materials'][n]==parent['materials'][n]+[['DATA',mat]for mat in bars]
+    if 'TJ • V74 • Inboard row' in b['packed']:
+        key='TJ • V74 • Inboard row'
+        mat='M_TJ_V10Quarter_V6_Airframe'
+        links('V74 • Inboard row',[mat])
+        if 'shoulder_text' in rec['modules']:
+            import numpy as np
+            from PIL import Image
+            assert rec['modules']==['shoulder_text'] and not rec['added']
+            result=rec['changes']['shoulder_text']
+            assert result['uv']=='UV_Deck' and result['region_faces']==96
+            assert set(delta(parent,b))=={'file','image_materials','images','material_digests',
+                                         'packed','source','trees'}
+            assert set(b['packed'])-set(parent['packed'])=={key}
+            assert b['images'][key]==['FILE','//Textures/Exterior/V74-register.png','Non-Color','CHANNEL_PACKED',1]
+            assert b['packed'][key]==result['digest']==sha(W/'art'/'V74-register.png')
+            assert b['packed']['TJ • V04 • No-step']==sha(W/'art'/'V74-source.png')
+            assert not delta(parent['image_materials'],b['image_materials'])
+            assert delta(parent['material_digests'],b['material_digests'])==[mat]
+            assert delta(parent['trees'],b['trees'])==['materials/'+mat+'/node_tree']
+            a=np.asarray(Image.open(W/'art'/'V74-register.png'))
+            assert a.shape==(2048,3072,4)
+            y,x=np.where(np.any(a!=[128,128,128,0],axis=-1))
+            assert min(x)>325 and max(x)<2782
+            assert np.min(abs(y-1023.5))>628 and np.max(abs(y-1023.5))<967
+            y,x=np.nonzero(a[:,:,3])
+            for side in [True,False]:
+                h=y<1024 if side else y>=1024
+                for left,right in [(823,1040),(2155,2450)]:
+                    q=h&(x>left)&(x<right)
+                    assert q.sum()>550
+                    assert 136<=np.ptp(x[q])<=167 and 20<=np.ptp(y[q])<48
+            assert ((x>823)&(x<1040)|(x>2155)&(x<2450)).all()
     if 'TJ • V73 • Wing points' in b['packed']:
         links('V73 • Wing points',['M_TJ_V1_SkinFastener'])
     if 'TJ • V72 • Plate interior' in b['packed']:
