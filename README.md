@@ -6,7 +6,9 @@
 
 <!-- Summary --> Both closed cover halves now have a longer lower edge and a softer turn into the rear split. The lower tab still appears farther forward in the port view. The 16 matched pairs include the unmodified open option. The fictional IAF aircraft **LA-5097** retains the H01 cockpit and illustrative motion. DCS export and first flight remain open.
 
-[**Compare V1c with V78**](production/evidence/mk1-exterior/comparisons/V78/index.html#row15-pair/three) · [15 matched views](production/evidence/mk1-exterior/comparisons/V78/README.md)
+[**Walk around V78**](production/evidence/mk1-exterior/walkaround/V78/index.html) · [52 exterior stills](production/evidence/mk1-exterior/walkaround/V78/README.md) · [**Compare V1c with V78**](production/evidence/mk1-exterior/comparisons/V78/index.html#row15-pair/three) · [15 matched views](production/evidence/mk1-exterior/comparisons/V78/README.md)
+
+[![Tejas LA-5097 with the tank pair on the apron at the fictional First Light airfield](production/evidence/mk1-exterior/walkaround/V78/firstRow-pair.webp)](production/evidence/mk1-exterior/walkaround/V78/firstRow-pair.webp)
 
 [![H01 pilot view with the illuminated control head and three main displays](production/evidence/hardware-h01/frames/pilot.used.webp)](production/evidence/hardware-h01/frames/pilot.used.webp)
 

@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tejas Mk1 · V78 walkaround</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui,sans-serif;background:#10171b;color:#edf3f1;--mint:#9ee5d7;--ink:#acbdc6;--edge:#33434a;--hi:#f5c38e}
+*{box-sizing:border-box}
+body{max-width:2020px;margin:auto;padding:0 clamp(12px,3vw,60px) 1.6rem}
+header,nav,.status,.sections{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;padding:1.15rem 0 .88rem;border-bottom:1px solid var(--edge)}
+header div{display:flex;align-items:baseline;gap:1.3rem;flex-wrap:wrap}
+h1,h2{letter-spacing:-.022em;margin:0;line-height:1.15}
+h1{font-size:clamp(1.25rem,2.1vw,1.9rem)}
+header span,.status strong,.sections b{font:600 .8rem ui-monospace,monospace;letter-spacing:.065em;color:var(--mint)}
+a,button{color:var(--mint);font:inherit;text-underline-offset:4px}
+nav a{font-size:.88rem}
+header nav a:last-child{padding:.42rem .82rem;background:var(--mint);color:#12211f;text-decoration:none;border-radius:6px;font-weight:600}
+.sections{padding:.85rem 0;gap:6px}
+.sections a,button{border:1px solid var(--edge);background:#152025;font-size:.87rem;text-decoration:none;padding:.37rem .89rem;border-radius:5px;cursor:pointer}
+.sections b{color:var(--hi);padding-right:.32rem}
+.sections a{color:#d7e2e6}
+.sections a:hover,button:hover,.sections a[aria-current=true]{background:#233a41;color:var(--mint);border-color:#53817b}
+button:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+#big{height:min(61svh,1060px);display:flex;background:#0a1013;align-items:center;justify-content:center;cursor:zoom-in}
+#big img{display:block;width:100%;height:100%;object-fit:contain}
+.status{padding:1rem 0;border-bottom:1px solid var(--edge)}
+h2{font-size:clamp(1rem,1.28vw,1.2rem);margin-right:auto}
+.status span,small{font-size:.82rem;color:var(--ink)}
+#list{margin:1rem 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(146px,1fr));gap:10px}
+#list a{border-radius:5px;border:2px solid transparent;overflow:hidden;text-decoration:none;color:var(--ink);line-height:1.15;background:#19262d;display:block}
+#list img{width:100%;height:86px;object-fit:contain;background:#0b1317;display:block}
+#list small{display:block;padding:8px 7px;font-weight:520}
+#list a:hover{border-color:#728c98}#list a[aria-current=true]{border-color:var(--mint)}#list a[aria-current=true] small{color:var(--mint)}
+footer{border-top:1px solid var(--edge);padding-top:.95rem;color:var(--ink);font-size:.83rem;line-height:1.62;max-width:103ch}
+@media(max-width:730px){#big{height:min(45svh,78vw)}#list{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#list img{height:64px}#list small{font-size:.72rem;padding:6px}header div{gap:.5rem}nav{gap:14px}
+.status span{order:5;width:100%}.sections a,button{padding:.35rem .5rem}h2{width:calc(100% - 14rem)}
+h1{width:100%}.sections b{display:none}}
+</style>
+<header><div><h1>Tejas Mk1 walkaround</h1><span>LA-5097 &nbsp; / &nbsp; V78</span></div>
+<nav><a id="compare" href="../../comparisons/V78/index.html#row15-pair/three" target="_blank" rel="noopener">Related comparison ↗</a>
+<a id="open" href="firstRow-pair.webp" target="_blank" rel="noopener">Full size ↗</a></nav></header>
+<main>
+<nav class="sections" id="groups" aria-label="Jump to section"><b>VIEWS</b></nav>
+<a id="big" href="firstRow-pair.webp" target="_blank" rel="noopener" aria-label="Open selected still at full resolution"><img id="main" src="firstRow-pair.webp" alt="Starboard view in daylight"></a>
+<div class="status"><strong id="number"></strong><h2 id="title" aria-live="polite"></h2>
+<span id="detail"></span><button id="prev" aria-label="Previous view">← Prev</button><button id="next" aria-label="Next view">Next →</button></div>
+<div id="list" aria-label="All views"></div>
+</main>
+<footer>Use the arrow keys to change views or click a render to see it at full resolution. The outdoor views use the fictional First Light airfield. The studio views isolate the same aircraft against a plain background. Scenery and lighting are temporary. All images show the V78 save with fictional markings. With the local photo folder, see the footage alongside both revisions in the <a href="../../comparisons/V78/index.html#row15-pair/three" target="_blank" rel="noopener">15 matched comparisons</a>. Later changes affect the <a href="../../review.html#V79/fork60A33-pair/photo" target="_blank" rel="noopener">main covers in V79</a> and the <a href="../../review.html#V80/bank37/photo" target="_blank" rel="noopener">closed chute cover in V80</a>. DCS appearance is untested. <a href="views.json" target="_blank" rel="noopener">Capture record</a></footer>
+<script>
+const views=[
+ [
+  "firstRow-pair",
+  "firstRow-pair.webp",
+  "Starboard in daylight",
+  "Daylight · Tanks fitted · Frame 1 · 2304 × 1103",
+  "Ramp"
+ ],
+ [
+  "jetway-pair",
+  "jetway-pair.webp",
+  "Last light on the apron",
+  "Low sun · Tanks fitted · Frame 1 · 2240 × 1039",
+  "Ramp"
+ ],
+ [
+  "lowRow",
+  "lowRow.webp",
+  "Port · clean",
+  "Daylight · Clean · Frame 1 · 2304 × 1015",
+  "Ramp"
+ ],
+ [
+  "headLine-pair",
+  "headLine-pair.webp",
+  "Along the centreline",
+  "Daylight · Tanks fitted · Frame 1 · 2304 × 1201",
+  "Ramp"
+ ],
+ [
+  "highRow-pair",
+  "highRow-pair.webp",
+  "Delta from above",
+  "Daylight · Tanks fitted · Frame 1 · 2304 × 1406",
+  "Ramp"
+ ],
+ [
+  "highRow",
+  "highRow.webp",
+  "Clean at sunset",
+  "Low sun · Clean · Frame 1 · 2240 × 1367",
+  "Ramp"
+ ],
+ [
+  "backRow",
+  "backRow.webp",
+  "Port rear quarter",
+  "Daylight · Clean · Frame 1 · 2304 × 1038",
+  "Ramp"
+ ],
+ [
+  "flatLine-pair",
+  "flatLine-pair.webp",
+  "Front quarter · low sun",
+  "Low sun · Tanks fitted · Frame 1 · 2240 × 1159",
+  "Ramp"
+ ],
+ [
+  "still",
+  "still.webp",
+  "Profile at dusk",
+  "Low sun · Clean · Frame 1 · 2240 × 929",
+  "Ramp"
+ ],
+ [
+  "sentry",
+  "sentry.webp",
+  "Left of the centreline",
+  "Low sun · Clean · Frame 1 · 2240 × 1122",
+  "Ramp"
+ ],
+ [
+  "bank",
+  "bank.webp",
+  "Bank · clean",
+  "Studio · Clean · Frame 337 · 2064 × 1130",
+  "Shape"
+ ],
+ [
+  "bank-pair",
+  "bank-pair.webp",
+  "Bank · tanks fitted",
+  "Studio · Tanks fitted · Frame 337 · 2064 × 1130",
+  "Shape"
+ ],
+ [
+  "belly",
+  "belly.webp",
+  "Lower planform",
+  "Studio · Clean · Frame 337 · 2064 × 1376",
+  "Shape"
+ ],
+ [
+  "planpair-pair",
+  "planpair-pair.webp",
+  "Underside with tanks",
+  "Studio · Tanks fitted · Frame 337 · 2064 × 1332",
+  "Shape"
+ ],
+ [
+  "top",
+  "top.webp",
+  "Upper planform",
+  "Studio · Clean · Frame 337 · 2064 × 1376",
+  "Shape"
+ ],
+ [
+  "sideL",
+  "sideL.webp",
+  "Port profile",
+  "Studio · Clean · Frame 1 · 2064 × 730",
+  "Shape"
+ ],
+ [
+  "sideR-pair",
+  "sideR-pair.webp",
+  "Starboard with tanks",
+  "Studio · Tanks fitted · Frame 1 · 2064 × 730",
+  "Shape"
+ ],
+ [
+  "fullstance-pair",
+  "fullstance-pair.webp",
+  "Gear down · head-on",
+  "Studio · Tanks fitted · Frame 1 · 2064 × 1154",
+  "Shape"
+ ],
+ [
+  "fieldNose",
+  "fieldNose.webp",
+  "Windscreen and intake",
+  "Daylight · Clean · Frame 1 · 2304 × 1194",
+  "Nose & intakes"
+ ],
+ [
+  "fieldNose-pair",
+  "fieldNose-pair.webp",
+  "Warm light on the lip",
+  "Low sun · Tanks fitted · Frame 1 · 2240 × 1161",
+  "Nose & intakes"
+ ],
+ [
+  "cameraR-pair",
+  "cameraR-pair.webp",
+  "Right shoulder",
+  "Daylight · Tanks fitted · Frame 1 · 2304 × 1176",
+  "Nose & intakes"
+ ],
+ [
+  "eyeLine",
+  "eyeLine.webp",
+  "From the left",
+  "Daylight · Clean · Frame 1 · 2304 × 1164",
+  "Nose & intakes"
+ ],
+ [
+  "angle25L",
+  "angle25L.webp",
+  "Nose finish",
+  "Studio · Clean · Frame 1 · 1936 × 1088",
+  "Nose & intakes"
+ ],
+ [
+  "view40L",
+  "view40L.webp",
+  "Recessed grille",
+  "Studio · Clean · Frame 1 · 1936 × 1027",
+  "Nose & intakes"
+ ],
+ [
+  "both24",
+  "both24.webp",
+  "Looking into the intakes",
+  "Studio · Clean · Frame 1 · 1936 × 1250",
+  "Nose & intakes"
+ ],
+ [
+  "sill",
+  "sill.webp",
+  "Main legs in daylight",
+  "Daylight · Clean · Frame 1 · 2304 × 1154",
+  "Landing gear"
+ ],
+ [
+  "tread49L",
+  "tread49L.webp",
+  "Nose wheels",
+  "Studio · Clean · Frame 1 · 1944 × 1409",
+  "Landing gear"
+ ],
+ [
+  "linkRear",
+  "linkRear.webp",
+  "Nose brace",
+  "Studio · Clean · Frame 1 · 1944 × 1057",
+  "Landing gear"
+ ],
+ [
+  "lamp51A02",
+  "lamp51A02.webp",
+  "Lamp windows in flight",
+  "Studio · Clean · Frame 565 · 1944 × 1273",
+  "Landing gear"
+ ],
+ [
+  "step20R",
+  "step20R.webp",
+  "Main wheel and joint",
+  "Studio · Clean · Frame 1 · 1944 × 1401",
+  "Landing gear"
+ ],
+ [
+  "sidewell",
+  "sidewell.webp",
+  "Open main bay",
+  "Studio · Clean · Frame 1 · 1944 × 1164",
+  "Landing gear"
+ ],
+ [
+  "profileR-pair",
+  "profileR-pair.webp",
+  "Tank clearance",
+  "Studio · Tanks fitted · Frame 1 · 1944 × 1305",
+  "Landing gear"
+ ],
+ [
+  "well",
+  "well.webp",
+  "Gear stowed · V78",
+  "Studio · Clean · Frame 337 · 1944 × 1543",
+  "Landing gear"
+ ],
+ [
+  "fieldsoft",
+  "fieldsoft.webp",
+  "Closed nose doors",
+  "Studio · Clean · Frame 337 · 1944 × 635",
+  "Landing gear"
+ ],
+ [
+  "wingFaceR",
+  "wingFaceR.webp",
+  "Right wing skin",
+  "Studio · Clean · Frame 337 · 1968 × 1176",
+  "Wings & belly"
+ ],
+ [
+  "capsLeft",
+  "capsLeft.webp",
+  "Lower wing fairings",
+  "Studio · Clean · Frame 337 · 1968 × 1014",
+  "Wings & belly"
+ ],
+ [
+  "hangL-pair",
+  "hangL-pair.webp",
+  "Port tank fairing",
+  "Studio · Tanks fitted · Frame 1 · 1968 × 735",
+  "Wings & belly"
+ ],
+ [
+  "out71R-pair",
+  "out71R-pair.webp",
+  "Starboard fairing strip",
+  "Studio · Tanks fitted · Frame 337 · 1968 × 780",
+  "Wings & belly"
+ ],
+ [
+  "cross65",
+  "cross65.webp",
+  "Paint on the centre web",
+  "Studio · Clean · Frame 337 · 1968 × 1056",
+  "Wings & belly"
+ ],
+ [
+  "floor27",
+  "floor27.webp",
+  "Lower aft skin",
+  "Studio · Clean · Frame 337 · 1968 × 1099",
+  "Wings & belly"
+ ],
+ [
+  "shelf68R",
+  "shelf68R.webp",
+  "Shoulder scoop",
+  "Studio · Clean · Frame 337 · 1968 × 1376",
+  "Wings & belly"
+ ],
+ [
+  "fieldAft-pair",
+  "fieldAft-pair.webp",
+  "Raised plates in sunlight",
+  "Daylight · Tanks fitted · Frame 601 · 2304 × 1216",
+  "Tail & brakes"
+ ],
+ [
+  "fieldAft",
+  "fieldAft.webp",
+  "Low light behind the wing",
+  "Low sun · Clean · Frame 601 · 2240 × 1182",
+  "Tail & brakes"
+ ],
+ [
+  "edgeLook-pair",
+  "edgeLook-pair.webp",
+  "Right brake at dusk",
+  "Low sun · Tanks fitted · Frame 601 · 2240 × 1271",
+  "Tail & brakes"
+ ],
+ [
+  "rearGlide-601-pair",
+  "rearGlide-601-pair.webp",
+  "Both brakes raised",
+  "Studio · Tanks fitted · Frame 601 · 2016 × 1011",
+  "Tail & brakes"
+ ],
+ [
+  "brakeL",
+  "brakeL.webp",
+  "Port brake",
+  "Studio · Clean · Frame 601 · 2016 × 1279",
+  "Tail & brakes"
+ ],
+ [
+  "core72R",
+  "core72R.webp",
+  "Plate and recess",
+  "Studio · Clean · Frame 601 · 2016 × 1500",
+  "Tail & brakes"
+ ],
+ [
+  "glint29L",
+  "glint29L.webp",
+  "Metal insert on the spine",
+  "Studio · Clean · Frame 1 · 2016 × 1103",
+  "Tail & brakes"
+ ],
+ [
+  "turn33R",
+  "turn33R.webp",
+  "Exhaust segments",
+  "Studio · Clean · Frame 1 · 2016 × 1171",
+  "Tail & brakes"
+ ],
+ [
+  "chuteAft",
+  "chuteAft.webp",
+  "Closed chute cover",
+  "Studio · Clean · Frame 1 · 2016 × 1101",
+  "Tail & brakes"
+ ],
+ [
+  "chuteAft-empty",
+  "chuteAft-empty.webp",
+  "Open cover · empty",
+  "Studio · Clean · Frame 1 · 2016 × 1101",
+  "Tail & brakes"
+ ],
+ [
+  "tailR",
+  "tailR.webp",
+  "Fin and markings",
+  "Studio · Clean · Frame 601 · 2016 × 1353",
+  "Tail & brakes"
+ ]
+]
+const by=id=>document.getElementById(id)
+const groups=new Map()
+const sectionRef={
+ 'Ramp':'rear54-pair','Shape':'flatRoll','Nose & intakes':'meena14','Landing gear':'digits19',
+ 'Wings & belly':'field59A35-pair','Tail & brakes':'rise72AX-pair'
+}
+const directRef={
+  highRow:'fortyEight-pair','highRow-pair':'fortyEight-pair',well:'row15-pair',fieldsoft:'leaf36-pair',tread49L:'closeL',
+  linkRear:'closeL',lamp51A02:'closeL',turn33R:'wide33-empty',glint29L:'skin69AW-pair',shelf68R:'fortyEight-pair',
+  'out71R-pair':'nearApron-pair','hangL-pair':'nearApron-pair','rearGlide-601-pair':'rise72AX-pair',
+  view40L:'port40-pair',capsLeft:'flatRoll',cross65:'both67A33-pair',belly:'flatRoll','planpair-pair':'field59A35-pair'
+}
+const items=views.map(([key,src,label,detail,group])=>{
+ if(!groups.has(group)){
+   const sec=document.createElement('a')
+   sec.href='#'+key;sec.textContent=group;groups.set(group,sec);by('groups').append(sec)
+ }
+ const a=document.createElement('a'),i=document.createElement('img'),s=document.createElement('small')
+ a.href='#'+key;i.loading="lazy";i.src=src;i.alt='';s.textContent=label
+ a.append(i,s);by('list').append(a);return a
+})
+function index(){return Math.max(0,views.findIndex(v=>v[0]===location.hash.slice(1)))}
+function display(){
+ const n=index(),[key,src,label,caption,section]=views[n]
+ by('compare').href='../../comparisons/V78/index.html#'+(directRef[key]||sectionRef[section])+'/three'
+ by('main').src=by('open').href=by('big').href=src;by('main').alt=label+' · Tejas Mk1'
+ by('number').textContent=String(n+1).padStart(2,'0')+' / '+views.length
+ by('title').textContent=label;by('detail').textContent=caption
+ items.forEach((a,i)=>a.setAttribute('aria-current',i===n?'true':'false'))
+ groups.forEach((item,group)=>item.setAttribute('aria-current',group===section?'true':'false'))
+}
+function step(d){location.hash=views[(index()+d+views.length)%views.length][0]}
+by('prev').onclick=()=>step(-1);by('next').onclick=()=>step(1)
+window.addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}})
+by('list').addEventListener('click',()=>by('groups').scrollIntoView({block:'start'}))
+window.addEventListener('hashchange',display)
+display()
+</script>
+</html>
