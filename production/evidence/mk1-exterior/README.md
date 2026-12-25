@@ -2,16 +2,17 @@
 
 [Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
-**Current file · V24** · Intake spacing, side contours and lower returns
+**Current file · V25** · Pale cone, unequal traces and collar markings
 
 ```text
-0215fab2f18056ed249b6b717b091270f87edbdbec750f9fbdd02d879b93c08c
+1c138120bde65c05efa979651e219fc12f4c342964bb507146bd1c455f938af0
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V25](log/V25.md) | Pale cone, unequal traces and collar markings | [27 matched pairs](review.html#V25/line273/photo) · [First still](frames/V25/line273.webp) | [File and checks](log/V25.json) |
 | [V24](log/V24.md) | Intake spacing, side contours and lower returns | [41 matched pairs](review.html#V24/taxiCut/photo) · [First still](frames/V24/taxiCut.webp) | [File and checks](log/V24.json) |
 | [V23](log/V23.md) | Rounder radome and blended chin | [28 matched pairs](review.html#V23/taxiCut/photo) · [First still](frames/V23/taxiCut.webp) | [File and checks](log/V23.json) |
 | [V22](log/V22.md) | Belly markings between the gear bays | [22 matched pairs](review.html#V22/strip22-pair/photo) · [First still](frames/V22/strip22-pair.webp) | [File and checks](log/V22.json) |

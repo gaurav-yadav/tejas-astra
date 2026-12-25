@@ -163,3 +163,9 @@ Compare `hal08cut`, `taxiCut`, `runCut`, `bendCut`, `yardCut` and `roadCut` with
 Use `build.py` with the [V23](../../../evidence/mk1-exterior/log/V23.md) file and digest and the single module `inlet_shape`. It adjusts the unanimated sides, rolls the edge of the inner coating back into shadow, resamples the two lower returns and seats the four existing small marks on each side. Run `intake_check.py` once in background Blender on the reopened save in addition to the usual checks. The verifier needs the resulting `-joins.json` beside the audit.
 
 Compare `taxiCut`, `hal08cut`, `runCut` and their wider views. Use `'arm14+'`, `'arm25+'`, `meena14` and `ramp22` for the shoulder. Check the return in `'bridge22+'`, `'belly78match+'`, `heel24` and both sides of `sweep24`, `cove24`, `tongue24` and `door24`. The [V24 review](../../../evidence/mk1-exterior/log/V24.md) records the limits of the comparison.
+
+## V25 · Pale nose finish
+
+Generate the 2048² channel map with `.venv/bin/python -B "$A/cone_paint.py" "$W/art"`. Build on the [V24](../../../evidence/mk1-exterior/log/V24.md) file and digest using `cone_coat`. The added material uses the nose alone. Its angular UV wraps below the cone. Red holds a neutral-centred wash, green the roughness adjustment, blue the fine ink and alpha the discs. `CHANNEL_PACKED` preserves the colour information wherever alpha is zero.
+
+Compare `line273`, `line46`, both `disc` angles, `low270` and `taxiCut` first. Use both sides of `rad25` in grazing light, then `tip23`, `rim25` and `base25`. Check the prior materials and all existing texture hashes with the standard tests. See the [source comparison and fit limits](../../../evidence/mk1-exterior/log/V25.md).

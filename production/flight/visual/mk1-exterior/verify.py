@@ -417,6 +417,26 @@ def check_images(name,original,parent,b,rec):
             assert delta(parent['material_digests'],b['material_digests'])==[slot('Body')]
             for k in ('geometry','materials','face_slots','transforms','actions'):
                 assert parent[k]==b[k],k
+    if 'TJ • V25 • Cone finish' in b['packed']:
+        note='TJ • V25 • Cone finish'
+        links('V25 • Cone finish',[slot('Nose')])
+        assert b['images'][note][2:]==['Non-Color','CHANNEL_PACKED',1]
+        assert [n for n,mats in b['materials'].items()
+                if slot('Nose') in [pair[1] for pair in mats]]==['SM_TJ_Nose']
+        if 'cone_coat' in rec['modules']:
+            assert rec['modules']==['cone_coat'] and not rec['added']
+            assert set(b['packed'])-set(parent['packed'])=={note}
+            assert b['packed'][note]==sha(W/'art/V25-cone.png')
+            for key in ('uv','materials'):
+                assert delta(parent[key],b[key])==['SM_TJ_Nose']
+            old=parent['uv']['SM_TJ_Nose']
+            new=b['uv']['SM_TJ_Nose']
+            assert new['active']==old['active'] and new['layers'][:-1]==old['layers']
+            assert new['layers'][-1][0]=='UV_V25_Cone'
+            assert not delta(parent['material_digests'],b['material_digests'])
+            assert set(b['material_digests'])-set(parent['material_digests'])=={slot('Nose')}
+            for k in ('geometry','face_slots','transforms','actions','topology'):
+                assert parent[k]==b[k],k
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

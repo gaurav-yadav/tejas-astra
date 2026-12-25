@@ -1,5 +1,614 @@
 const BOOK=[
  {
+  "id": "V25",
+  "from": "V24",
+  "title": "Pale cone, unequal traces and collar markings",
+  "short": "Nose finish",
+  "sha": "1c138120bde65c05efa979651e219fc12f4c342964bb507146bd1c455f938af0",
+  "shots": [
+   {
+    "id": "line273",
+    "title": "19 · Right side",
+    "note": "Follow the fine red-brown trace from the small amber disc to the tip.",
+    "limit": "04:33 shows 19 on the fin. This local camera favours the cone, tip and collar. The markings, oblique fit and the Mk1A caption preclude a fleet-wide claim.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0273.jpg",
+     "crop": [
+      2393,
+      850,
+      1318,
+      1047
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:33",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=273s"
+    },
+    "old": "frames/V24/line273.webp",
+    "now": "frames/V25/line273.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     953
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line46",
+    "title": "Left side · Close",
+    "note": "A much lighter trace dies away partway along the cone. Look for two tiny dots above the disc.",
+    "limit": "The tip is off-frame. The inclination and the faint end of the line are estimates. The montage cuts between aircraft.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0046.jpg",
+     "crop": [
+      0,
+      391,
+      1680,
+      1124
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:46",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=46s"
+    },
+    "old": "frames/V24/line46.webp",
+    "now": "frames/V25/line46.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     803
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "taxiCut",
+    "title": "19 · Near head-on",
+    "note": "Look for runs of different length below the side projections. Both converge towards the point in perspective.",
+    "limit": "The two turning angles show the same jet. The numbers resemble 19, and the caption mentions Mk1A. Attitude, zoom and the exact variant remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1008,
+      814,
+      974,
+      784
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V25/before-taxiCut.webp",
+    "now": "frames/V25/taxiCut.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     966
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low270",
+    "title": "19 · Rolling",
+    "note": "Follow the diminishing width of the long reddish stroke around the cone. Compare the pair of short projections above it.",
+    "limit": "The taxi sequence is strongly foreshortened here. The shape fit is from the wider frame. This view belongs to the same sequence as 04:33.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      2400,
+      780,
+      710,
+      684
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V24/low270.webp",
+    "now": "frames/V25/low270.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     1156
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "disc46",
+    "title": "Port · Mark at the join",
+    "note": "The small amber circle has three short, warmer marks. Compare the apparent gap to the collar.",
+    "limit": "Glimpses at 00:42 and 00:45 support the amber accent. Photographic softness limits the interior design. No text is legible.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0046.jpg",
+     "crop": [
+      1200,
+      798,
+      519,
+      351
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:46",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=46s"
+    },
+    "old": "frames/V24/disc46.webp",
+    "now": "frames/V25/disc46.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     812
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "disc273",
+    "title": "Starboard · Mark at the join",
+    "note": "This angle places the narrow edge of the disc close to the join. The line starts just above it.",
+    "limit": "A small film area enlarged for comparison. The mark is foreshortened and its middle is harder to read than on the other side.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0273.jpg",
+     "crop": [
+      2394,
+      1204,
+      643,
+      425
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:33",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=273s"
+    },
+    "old": "frames/V24/disc273.webp",
+    "now": "frames/V25/disc273.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     793
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low270ink",
+    "title": "Starboard · Trace detail",
+    "note": "The red line stays narrow across most of its run. Check the end near the metallic point.",
+    "limit": "The highlight covers part of the tip. Hue and width vary with light and focus.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      2436,
+      962,
+      700,
+      363
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V24/low270ink.webp",
+    "now": "frames/V25/low270ink.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     622
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "yardCut",
+    "title": "18 · Daylight",
+    "note": "The little warm spot is clearer than the faint line on the pale surface. Compare the dark seam and tab.",
+    "limit": "The frame shows LA-5018. The port-side perspective curves the seam. The probe, markings and nose leg cover differ.",
+    "ref": {
+     "path": "../../../References/Finish-19/HAL-LA5018.jpg",
+     "crop": [
+      60,
+      724,
+      628,
+      335
+     ],
+     "full": [
+      2304,
+      1536
+     ],
+     "label": "HAL · LA-5018",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_SP18_fresh_off_the_production_line.jpg"
+    },
+    "old": "frames/V24/yardCut.webp",
+    "now": "frames/V25/yardCut.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     640
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "line841",
+    "title": "21 · At a distance",
+    "note": "Check the quiet, broken changes in tone across the cone. The model carries the longer starboard line seen on 19.",
+    "limit": "LA-5021 is a separate aircraft. A continuous red mark is uncertain here. The broad transverse streaks could include dirt, reflected light or compression.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      3164,
+      1177,
+      676,
+      529
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V24/line841.webp",
+    "now": "frames/V25/line841.webp",
+    "frame": 337,
+    "pixels": [
+     1200,
+     939
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bendCut",
+    "title": "19 · Turning",
+    "note": "Look at the right stroke and disc from the wider camera as the nose turns.",
+    "limit": "The two turning angles show the same jet. The numbers resemble 19, and the caption mentions Mk1A. Attitude, zoom and the exact variant remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1945,
+      492,
+      1268,
+      1006
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V25/before-bendCut.webp",
+    "now": "frames/V25/bendCut.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     952
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "taxi19",
+    "title": "19 · Whole aircraft",
+    "note": "Check that the line recedes with distance and that the cone still reads as one pale volume.",
+    "limit": "The two turning angles show the same jet. The numbers resemble 19, and the caption mentions Mk1A. Attitude, zoom and the exact variant remain uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V25/before-taxi19.webp",
+    "now": "frames/V25/taxi19.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     675
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "yard18",
+    "title": "18 · Whole aircraft",
+    "note": "Compare the quiet colour contrast at the nose, then the position of the small accent near the join.",
+    "limit": "The frame shows LA-5018. The port-side perspective curves the seam. The probe, markings and nose leg cover differ.",
+    "ref": {
+     "path": "../../../References/Finish-19/HAL-LA5018.jpg",
+     "crop": [
+      0,
+      0,
+      2304,
+      1536
+     ],
+     "full": [
+      2304,
+      1536
+     ],
+     "label": "HAL · LA-5018",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_SP18_fresh_off_the_production_line.jpg"
+    },
+    "old": "frames/V24/yard18.webp",
+    "now": "frames/V25/yard18.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     800
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rad25L-rake",
+    "title": "Port · Grazing light",
+    "note": "Inspect the fine dots and the satin finish across the join.",
+    "limit": "A controlled view of the model. Use the photo comparisons above to judge the markings.",
+    "ref": null,
+    "old": "frames/V24/rad25L-rake.webp",
+    "now": "frames/V25/rad25L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     681
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rad25R-rake",
+    "title": "Starboard · Grazing light",
+    "note": "Look for a continuous, narrow stroke without a raised edge.",
+    "limit": "A controlled view of the model. Use the photo comparisons above to judge the markings.",
+    "ref": null,
+    "old": "frames/V24/rad25R-rake.webp",
+    "now": "frames/V25/rad25R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     681
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "angle25L",
+    "title": "Port · From below",
+    "note": "Compare the shorter trace and soft surface variation under the nose.",
+    "limit": "A controlled view of the model. Use the photo comparisons above to judge the markings.",
+    "ref": null,
+    "old": "frames/V24/angle25L.webp",
+    "now": "frames/V25/angle25L.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     674
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "angle25R",
+    "title": "Starboard · From below",
+    "note": "Check the long stroke as it narrows toward the fine tip.",
+    "limit": "A controlled view of the model. Use the photo comparisons above to judge the markings.",
+    "ref": null,
+    "old": "frames/V24/angle25R.webp",
+    "now": "frames/V25/angle25R.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     674
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "glance23L",
+    "title": "Port · High angle",
+    "note": "Compare the light returned by the cone and the upper grey body.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V24/glance23L.webp",
+    "now": "frames/V25/glance23L.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     719
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "glance23R",
+    "title": "Starboard · High angle",
+    "note": "Look for unwanted seams across the top of the cone.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V24/glance23R.webp",
+    "now": "frames/V25/glance23R.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     719
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pure23L-rake",
+    "title": "Port · Side",
+    "note": "Compare the short fading line with the curve of the pale section.",
+    "limit": "The join is a fine dark line in relief.",
+    "ref": null,
+    "old": "frames/V24/pure23L-rake.webp",
+    "now": "frames/V25/pure23L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     597
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "pure23R-rake",
+    "title": "Starboard · Side",
+    "note": "Check how the narrow reddish line follows the taper.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V24/pure23R-rake.webp",
+    "now": "frames/V25/pure23R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     597
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rim23L",
+    "title": "Port · Collar",
+    "note": "Look for the join and the existing projection across it.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V24/rim23L.webp",
+    "now": "frames/V25/rim23L.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim23R",
+    "title": "Starboard · Collar",
+    "note": "Check the narrow pale band under the tab.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V24/rim23R.webp",
+    "now": "frames/V25/rim23R.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     896
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "base25",
+    "title": "Dorsal arc",
+    "note": "Look across the top for continuous shading.",
+    "limit": "A controlled view of the model. Use the photo comparisons above to judge the markings.",
+    "ref": null,
+    "old": "frames/V24/base25.webp",
+    "now": "frames/V25/base25.webp",
+    "frame": 337,
+    "pixels": [
+     1200,
+     754
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim25",
+    "title": "Underside · Join",
+    "note": "Inspect the lower UV seam and the limits of the small changes in sheen.",
+    "limit": "A controlled view of the model. Use the photo comparisons above to judge the markings.",
+    "ref": null,
+    "old": "frames/V24/rim25.webp",
+    "now": "frames/V25/rim25.webp",
+    "frame": 337,
+    "pixels": [
+     1200,
+     783
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose23low-pair",
+    "title": "Below · Closed",
+    "note": "Check how much of the finish is visible on the chin.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V24/nose23low-pair.webp",
+    "now": "frames/V25/nose23low-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1200,
+     764
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip23",
+    "title": "Point · Close",
+    "note": "Look for the end of the paint trace and any break around the metal tip.",
+    "limit": "A controlled view of the model. Compare to the photo views above for aircraft detail.",
+    "ref": null,
+    "old": "frames/V24/tip23.webp",
+    "now": "frames/V25/tip23.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     714
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "axis23",
+    "title": "Axial view",
+    "note": "Compare the two traces with the tilted lines seen from the taxi camera.",
+    "limit": "Orthographic view of the model only.",
+    "ref": null,
+    "old": "frames/V24/axis23.webp",
+    "now": "frames/V25/axis23.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     984
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V24",
   "from": "V23",
   "title": "Intake spacing, side contours and lower returns",
