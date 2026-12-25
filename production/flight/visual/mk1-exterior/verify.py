@@ -608,6 +608,39 @@ def check_images(name,original,parent,b,rec):
         assert set(mats)=={'M_TJ_V9Wall_V9_'+k for k in ('TankWall','TankReturn','BackPatch')}|{'M_TJ_V9_TankShadow'}
         assert delta(parent['material_digests'],b['material_digests'])==mats
         assert delta(parent['trees'],b['trees'])==['materials/'+k+'/node_tree' for k in mats]
+    elif 'side_trim' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        assert rec['modules']==['side_trim'] and not rec['added']
+        result=rec['changes']['side_trim']
+        assert result['moved']==364 and result['loops']==1560
+        assert set(delta(parent,b))=={'file','source','images','packed','geometry','topology',
+                                     'material_digests','trees','uv'}
+        parts=['SM_TJ_TankBlend_'+s for s in 'LR']
+        assert delta(parent['geometry'],b['geometry'])==delta(parent['topology'],b['topology'])==parts
+        assert delta(parent['uv'],b['uv'])==parts
+        for k in parts:
+            t=b['topology'][k]
+            assert delta(parent['topology'][k],t)==['signed_volume']
+            assert t['signed_volume']>0 and t['islands']==5 and t['triangles']==2220
+            assert not t['nonmanifold_edges'] and not t['zero_area_faces']
+            left,right=parent['uv'][k]['layers'],b['uv'][k]['layers']
+            assert len(left)==len(right)==2 and left[0]==right[0]
+            assert left[1][0]==right[1][0]=='UV_V9Shell'
+        mat='M_TJ_V9Wall_V9_TankScallop'
+        assert delta(parent['material_digests'],b['material_digests'])==[mat]
+        assert delta(parent['trees'],b['trees'])==['materials/'+mat+'/node_tree']
+        key='TJ • V9 • Tank finish'
+        replacements={key:('V58-bands.png','V71-strip.png')}
+        finish=result['finish']
+        assert b['packed'][key]==finish['digest']
+        assert b['image_materials'][key]==finish['hosts'] and len(finish['hosts'])==6
+        assert b['packed']['TJ • V9 • Tank markings']==sha(W/'art'/'V9-tank-print.png')
+        a,c=[np.array(Image.open(W/'art'/f)) for f in replacements[key]]
+        assert a.shape==c.shape==(1664,3072,3)
+        y,x=np.where((a!=c).any(2))
+        assert 1468<y.min()<y.max()<1576 and 888<x.min()<x.max()<2769
+        assert ((x<1422)|(x>2235)).all()
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])

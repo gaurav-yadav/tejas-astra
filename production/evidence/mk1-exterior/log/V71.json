@@ -1,0 +1,3760 @@
+{
+ "saved": "cc5a0be40f38c2397afd90114bebeccc4deceea2a27f961a0e2b1ee8139699e6",
+ "parent": "e8c1fafaca476b05da576ee314aa6f797fadffd15629e625a8f327879e6890da",
+ "blender": "5.1.1",
+ "objects": 775,
+ "shared_airframe_maps": {
+  "TJ • Deck • LA-5097": [
+   "M_TJ_V10Plate_Airframe",
+   "M_TJ_V10Quarter_V6_Airframe",
+   "M_TJ_V11End_V10Base_Airframe",
+   "M_TJ_V29Spine_Airframe"
+  ],
+  "TJ • Fuselage sheen": [
+   "M_TJ_V10Plate_Airframe",
+   "M_TJ_V10Quarter_V6_Airframe",
+   "M_TJ_V11End_V10Base_Airframe",
+   "M_TJ_V29Spine_Airframe"
+  ],
+  "TJ • V04 • Fuselage": [
+   "M_TJ_V10Plate_Airframe",
+   "M_TJ_V10Quarter_V6_Airframe",
+   "M_TJ_V11End_V10Base_Airframe",
+   "M_TJ_V29Spine_Airframe"
+  ],
+  "TJ • V05 • Deck relief": [
+   "M_TJ_V10Plate_Airframe",
+   "M_TJ_V10Quarter_V6_Airframe",
+   "M_TJ_V11End_V10Base_Airframe",
+   "M_TJ_V29Spine_Airframe"
+  ],
+  "TJ • V05 • Fuselage relief": [
+   "M_TJ_V10Plate_Airframe",
+   "M_TJ_V10Quarter_V6_Airframe",
+   "M_TJ_V11End_V10Base_Airframe",
+   "M_TJ_V29Spine_Airframe"
+  ],
+  "TJ • V06 Aft skin": [
+   "M_TJ_V10Plate_Airframe",
+   "M_TJ_V10Quarter_V6_Airframe",
+   "M_TJ_V11End_V10Base_Airframe",
+   "M_TJ_V29Spine_Airframe"
+  ],
+  "TJ • V10 • Brake skins": [
+   "M_TJ_V10Plate_Airframe"
+  ],
+  "TJ • V10 • Brake surround": [
+   "M_TJ_V10Quarter_V6_Airframe"
+  ],
+  "TJ • V10 • Shoulder finish": [
+   "M_TJ_V10Quarter_V6_Airframe"
+  ],
+  "TJ • V10 • Fin base": [
+   "M_TJ_V11End_V10Base_Airframe"
+  ],
+  "TJ • V11 • Fin coat": [
+   "M_TJ_V11Fin_FinPaint",
+   "M_TJ_V11Fin_Rudder"
+  ],
+  "TJ • Fin sheen": [
+   "M_TJ_V11Fin_FinPaint",
+   "M_TJ_V11Fin_Rudder"
+  ],
+  "TJ • V05 • Fin relief": [
+   "M_TJ_V11Fin_FinPaint",
+   "M_TJ_V11Fin_Rudder"
+  ],
+  "TJ • V20 • Fin": [
+   "M_TJ_V11Fin_FinPaint",
+   "M_TJ_V11Fin_Rudder"
+  ],
+  "TJ • V11 • End paint": [
+   "M_TJ_V11End_V10Base_Airframe",
+   "M_TJ_V11End_V1_ChuteSkin"
+  ],
+  "TJ • V12 • Closed belly": [
+   "M_TJ_V12Web_DoorPaint"
+  ],
+  "TJ • V2 • Lower covers": [
+   "M_TJ_V2Lower_DoorDigits",
+   "M_TJ_V2Lower_DoorPaint"
+  ],
+  "TJ • Covers • LA-5097": [
+   "M_TJ_V2Lower_DoorDigits"
+  ],
+  "TJ • V05 Cover relief": [
+   "M_TJ_V2Lower_DoorDigits"
+  ],
+  "TJ • V13 • Chin coat": [
+   "M_TJ_V13Chin_DoorPaint",
+   "M_TJ_V13Chin_V1_NosePanel"
+  ],
+  "TJ • V14 • Nose lining": [
+   "M_TJ_V14Lining_Lining"
+  ],
+  "TJ • V15 • Wing wash": [
+   "M_TJ_V1_SkinWingPrint"
+  ],
+  "TJ • V15 • Wing markings": [
+   "M_TJ_V1_SkinWingPrint"
+  ],
+  "TJ • V15 • Wing covers": [
+   "M_TJ_V1_SkinWingPrint"
+  ],
+  "TJ • V16 • Swept edge": [
+   "M_TJ_V1_SkinWingPrint"
+  ],
+  "TJ • V17 • Lower wash": [
+   "M_TJ_V1_SkinWingPrint"
+  ],
+  "TJ • V17 • Lower markings": [
+   "M_TJ_V1_SkinWingPrint"
+  ],
+  "TJ • V17 • Lower details": [
+   "M_TJ_V1_SkinWingPrint"
+  ],
+  "TJ • V18 • Fairing finish": [
+   "M_TJ_V8_WingSkin_V8_LowerCover"
+  ],
+  "TJ • V21 • Door finish": [
+   "M_TJ_V2Lower_DoorDigits"
+  ],
+  "TJ • V22 • Keel finish": [
+   "M_TJ_V10Quarter_V6_Airframe"
+  ],
+  "TJ • V25 • Cone finish": [
+   "M_TJ_V25_PaleNose"
+  ],
+  "TJ • V27 • Ventral strip": [
+   "M_TJ_V10Quarter_V6_Airframe"
+  ],
+  "TJ • V32 • Lower flanks": [
+   "M_TJ_V10Quarter_V6_Airframe"
+  ],
+  "TJ • V32 • Root boundary": [
+   "M_TJ_V1_SkinWingPrint"
+  ],
+  "TJ • V29 • Dorsal strip": [
+   "M_TJ_V29Spine_Airframe"
+  ],
+  "TJ • V29 • Fin insert": [
+   "M_TJ_V29Insert_V6_Scoop_Flange",
+   "M_TJ_V29Insert_V6_Scoop_Seat",
+   "M_TJ_V29Insert_V6_Scoop_Shell",
+   "M_TJ_V29Insert_V6_Scoop_Turn"
+  ],
+  "TJ • V34 • Inner finish": [
+   "H01 • FoldedLining 0",
+   "H01 • FoldedLining 1",
+   "H01 • FoldedLining 3",
+   "M_TJ_RimRelief"
+  ],
+  "TJ • V34 • Sheet edges": [
+   "H01 • Sheet  /  warm alloy"
+  ],
+  "TJ • V35 • Primer": [
+   "M_TJ_V35_V1_ChuteLiner"
+  ],
+  "TJ • V38 • Satin": [
+   "M_TJ_V12Web_DoorPaint"
+  ],
+  "TJ • V38 • Pressed panels": [
+   "M_TJ_V38_V2_Belly_Return",
+   "M_TJ_V38_V2_Belly_Skin",
+   "M_TJ_V38_V2_Belly_Slate"
+  ],
+  "TJ • V39 • Wing lip": [
+   "M_TJ_V8_PaintedReturn"
+  ],
+  "TJ • V41 • Shoulder stencil": [
+   "M_TJ_V10Quarter_V6_Airframe"
+  ],
+  "TJ • V42 • Port marks": [
+   "M_TJ_V10Quarter_V6_Airframe"
+  ],
+  "TJ • V44 • Root marks": [
+   "M_TJ_Shoulders",
+   "M_TJ_V1_SkinWingPrint",
+   "M_TJ_V44_RootSatin"
+  ],
+  "TJ • V45 • Inboard finish": [
+   "M_TJ_Shoulders",
+   "M_TJ_V10Quarter_V6_Airframe",
+   "M_TJ_V1_SkinWingPrint",
+   "M_TJ_V44_RootSatin"
+  ],
+  "TJ • V47 • Nose rim": [
+   "M_TJ_V47_Cap",
+   "M_TJ_V47_Shell"
+  ],
+  "TJ • V48 • Nose rubber": [
+   "M_TJ_V48_ContactBand",
+   "M_TJ_V48_Tyre"
+  ],
+  "TJ • Wheels • LA-5097": [
+   "M_TJ_Tyre",
+   "M_TJ_V01_MainDisc",
+   "M_TJ_V48_Tyre",
+   "M_TJ_WheelFace"
+  ],
+  "TJ • V57 • Recess skin": [
+   "M_TJ_V57_V5_WornSide"
+  ]
+ },
+ "explicit_returns": [
+  "SM_TJ_BackInlet_L",
+  "SM_TJ_BackInlet_R",
+  "SM_TJ_CrownReturn_L",
+  "SM_TJ_CrownReturn_R"
+ ],
+ "packed": 105,
+ "new_maps": {
+  "TJ • V9 • Tank finish": "3406841c8ee595b4badecc90d999c4ab8924ee873158355d5097d4e02e3d6d26"
+ },
+ "newly_parented": [],
+ "changed_geometry": [
+  "SM_TJ_TankBlend_L",
+  "SM_TJ_TankBlend_R"
+ ],
+ "changed_uv": [
+  "SM_TJ_TankBlend_L",
+  "SM_TJ_TankBlend_R"
+ ],
+ "mesh_triangle_delta": 0,
+ "changed_existing_materials": [
+  "M_TJ_V9Wall_V9_TankScallop"
+ ],
+ "preserved": {
+  "actions": 32,
+  "cabin_objects": 216,
+  "cabin_materials": 176,
+  "original_packed_images": 62,
+  "camera": "Review • Eye"
+ },
+ "sampled_motion": {
+  "clean": {
+   "frames": 491,
+   "checked": 280859,
+   "contacts": 0,
+   "matched": [
+    "V14 nose controls",
+    "V20 main stance",
+    "V52 nose slide",
+    "V54 long doors",
+    "all other inherited controls",
+    "wheel bounds",
+    "tyre floor samples"
+   ],
+   "front_tyre_delta": {
+    "tread49": true,
+    "bounds": 0.0001450000000002838,
+    "floor": 5.000000000005e-07
+   },
+   "max_error": {
+    "matrix": 0.0004459055583262428,
+    "centre": 0.00033388959352009806,
+    "bounds": 0.00033381649999242313,
+    "floor": 1.0999999999997123e-05
+   }
+  },
+  "pair": {
+   "frames": 491,
+   "checked": 280895,
+   "contacts": 0,
+   "matched": [
+    "V14 nose controls",
+    "V20 main stance",
+    "V52 nose slide",
+    "V54 long doors",
+    "all other inherited controls",
+    "wheel bounds",
+    "tyre floor samples"
+   ],
+   "front_tyre_delta": {
+    "tread49": true,
+    "bounds": 0.0001450000000002838,
+    "floor": 5.000000000005e-07
+   },
+   "max_error": {
+    "matrix": 0.0004459055583262428,
+    "centre": 0.00033388959352009806,
+    "bounds": 0.00033381649999242313,
+    "floor": 1.0999999999997123e-05
+   }
+  }
+ },
+ "nose_turn": null,
+ "nose_slide": null,
+ "stance": {
+  "inherited": [
+   "AN_TJ_GearRetract_MainSupport_L",
+   "AN_TJ_GearRetract_MainSupport_R",
+   "AN_TJ_Roll_Main_L",
+   "AN_TJ_Roll_Main_R"
+  ]
+ },
+ "wing": {
+  "frames": 717,
+  "groups": {
+   "InnerEdge_L": [
+    "InnerEdge_L",
+    "V8_EndInner_L"
+   ],
+   "InnerEdge_R": [
+    "InnerEdge_R",
+    "V8_EndInner_R"
+   ],
+   "OuterEdge_L": [
+    "OuterEdge_L",
+    "V8_EndOuter_L"
+   ],
+   "OuterEdge_R": [
+    "OuterEdge_R",
+    "V8_EndOuter_R"
+   ],
+   "FinRear": [
+    "FinBoundary_L",
+    "FinBoundary_R",
+    "FinFootBreak_L",
+    "FinFootBreak_R",
+    "FinRear",
+    "FinTopBreak_L",
+    "FinTopBreak_R",
+    "V11_RudderLip_L",
+    "V11_RudderLip_R"
+   ]
+  },
+  "tests": {
+   "ordered_pairs": 763605,
+   "tri_tests": 31371,
+   "largest_return_error": 0.0,
+   "fixed_matrix_drift": 0.0
+  },
+  "crossings": 0,
+  "compared": "e8c1fafaca476b05da576ee314aa6f797fadffd15629e625a8f327879e6890da",
+  "scope": "Root-relative evaluated mesh intersections of the five trailing groups with one another, both air-brake groups and the listed fixed meshes. Excludes intra-group joins and unrelated pairs. Quarter-frame sweep forward and integer frames backward, half-frame with temporary open brakes, ten isolated tests with split brakes, and 32 combinations of deflection endpoints. No continuous or physical clearance claim. Angles describe the local X visual controls only.",
+  "script": "c4aa42daddef2341bfcd9f30218ca97af8dea6dadcc8c487e857ef6ef1140593",
+  "transforms": [
+   "CTRL_TJ_InnerEdge_L",
+   "CTRL_TJ_InnerEdge_R",
+   "CTRL_TJ_OuterEdge_L",
+   "CTRL_TJ_OuterEdge_R",
+   "FRAME_TJ_InnerEdge_L",
+   "FRAME_TJ_InnerEdge_R",
+   "FRAME_TJ_OuterEdge_L",
+   "FRAME_TJ_OuterEdge_R",
+   "SM_TJ_InnerEdge_L",
+   "SM_TJ_InnerEdge_R",
+   "SM_TJ_OuterEdge_L",
+   "SM_TJ_OuterEdge_R"
+  ],
+  "tank_transforms": [
+   "SM_TJ_TankBlend_L",
+   "SM_TJ_TankBlend_R",
+   "SM_TJ_TankGraphic_L",
+   "SM_TJ_TankGraphic_R",
+   "SM_TJ_TankShell_L",
+   "SM_TJ_TankShell_R"
+  ],
+  "grille_span_gaps": {
+   "L": {
+    "low": 0.275013267993927,
+    "high": 0.2911674380302429,
+    "sample": "373.0",
+    "record": {
+     "349.0": {
+      "panel": [
+       0.9559997916221619,
+       2.1560001373291016
+      ],
+      "grille": [
+       0.512152373790741,
+       0.6649082899093628
+      ],
+      "separation": 0.2910915017127991
+     },
+     "373.0": {
+      "panel": [
+       0.9399215579032898,
+       2.155914306640625
+      ],
+      "grille": [
+       0.512152373790741,
+       0.6649082899093628
+      ],
+      "separation": 0.275013267993927
+     },
+     "421.0": {
+      "panel": [
+       0.9560757279396057,
+       2.164824962615967
+      ],
+      "grille": [
+       0.512152373790741,
+       0.6649082899093628
+      ],
+      "separation": 0.2911674380302429
+     }
+    }
+   },
+   "R": {
+    "low": 0.2749043107032776,
+    "high": 0.2910585403442383,
+    "sample": "373.0",
+    "record": {
+     "349.0": {
+      "panel": [
+       -2.1560001373291016,
+       -0.9559998512268066
+      ],
+      "grille": [
+       -0.6650174260139465,
+       -0.5119925737380981
+      ],
+      "separation": 0.2909824252128601
+     },
+     "373.0": {
+      "panel": [
+       -2.155914545059204,
+       -0.9399217367172241
+      ],
+      "grille": [
+       -0.6650174260139465,
+       -0.5119925737380981
+      ],
+      "separation": 0.2749043107032776
+     },
+     "421.0": {
+      "panel": [
+       -2.164825201034546,
+       -0.95607590675354
+      ],
+      "grille": [
+       -0.6650174260139465,
+       -0.5119925737380981
+      ],
+      "separation": 0.2910584807395935
+     }
+    }
+   }
+  },
+  "cover_seats": {
+   "V8_CoverInner_L × Wing_L": 105,
+   "V8_CoverInner_L × TankBlend_L": 0,
+   "V8_CoverInner_L × TankGraphic_L": 0,
+   "V8_CoverInner_L × TankShell_L": 0,
+   "V8_CoverInner_L × Body": 0,
+   "V8_CoverOuter_L × Wing_L": 106,
+   "V8_CoverOuter_L × TankBlend_L": 0,
+   "V8_CoverOuter_L × TankGraphic_L": 0,
+   "V8_CoverOuter_L × TankShell_L": 0,
+   "V8_CoverOuter_L × Body": 0,
+   "V8_CoverInner_R × Wing_R": 105,
+   "V8_CoverInner_R × TankBlend_R": 0,
+   "V8_CoverInner_R × TankGraphic_R": 0,
+   "V8_CoverInner_R × TankShell_R": 0,
+   "V8_CoverInner_R × Body": 0,
+   "V8_CoverOuter_R × Wing_R": 106,
+   "V8_CoverOuter_R × TankBlend_R": 0,
+   "V8_CoverOuter_R × TankGraphic_R": 0,
+   "V8_CoverOuter_R × TankShell_R": 0,
+   "V8_CoverOuter_R × Body": 0,
+   "V8_EndInner_L × InnerEdge_L": 73,
+   "V8_EndInner_R × InnerEdge_R": 73,
+   "V8_EndOuter_L × OuterEdge_L": 71,
+   "V8_EndOuter_R × OuterEdge_R": 71
+  },
+  "tank_seats": {
+   "TankBlend_L × Wing_L": 74,
+   "TankBlend_L × TankShell_L": 128,
+   "TankGraphic_L × TankShell_L": 62,
+   "TankGraphic_L × TankBlend_L": 0,
+   "TankGraphic_L × Wing_L": 0,
+   "TankShell_L × Wing_L": 0,
+   "TankBlend_L × Body": 0,
+   "TankGraphic_L × Body": 0,
+   "TankShell_L × Body": 0,
+   "TankBlend_L × 572": 82,
+   "TankBlend_L × 754": 64,
+   "TankBlend_L × 846": 80,
+   "TankBlend_L × 1028": 64,
+   "TankBlend_R × Wing_R": 74,
+   "TankBlend_R × TankShell_R": 128,
+   "TankGraphic_R × TankShell_R": 62,
+   "TankGraphic_R × TankBlend_R": 0,
+   "TankGraphic_R × Wing_R": 0,
+   "TankShell_R × Wing_R": 0,
+   "TankBlend_R × Body": 0,
+   "TankGraphic_R × Body": 0,
+   "TankShell_R × Body": 0,
+   "TankBlend_R × 572": 82,
+   "TankBlend_R × 754": 64,
+   "TankBlend_R × 846": 80,
+   "TankBlend_R × 1028": 64
+  }
+ },
+ "fin": null,
+ "inlet": null,
+ "step": null,
+ "grille": null,
+ "ledge": null,
+ "registration": null,
+ "interfaces": {
+  "brakes": 218,
+  "sill": 105,
+  "gear": 31,
+  "rear": 1
+ },
+ "local_flags": 0,
+ "open": "Image review required. Sampled poses and nominated contacts only. DCS, LOD and export untested.",
+ "shots": {
+  "rail71SG-pair": {
+   "camera": {
+    "shot": "rail71SG+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.7787615060806274,
+      0.009282760322093964,
+      0.6272513270378113,
+      10.153091430664062
+     ],
+     [
+      0.6262494325637817,
+      0.04688652604818344,
+      -0.7782114744186401,
+      -16.050098419189453
+     ],
+     [
+      -0.03663358464837074,
+      0.9988570809364319,
+      0.030700096860527992,
+      1.9054254293441772
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.18858144,
+    "lens": 549.94721,
+    "pixels": [
+     1050,
+     313
+    ],
+    "samples": 8,
+    "eye": [
+     0.62725,
+     -0.77821,
+     0.0307
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 1.6399999856948853,
+    "apron": true,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     0.07523510605096817,
+     0.26489028334617615
+    ]
+   },
+   "raw": [
+    "edeae6bdda60a79539b3e472244eb16e20942c43939d45a7241285ab24128110",
+    "80352b6fd2aeef8f41982ef4d14f2903adce34cd506cf29b587b647d5e9afdb7"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/rail71SG-pair.webp": "05d677a3e782470887ccf13a76c7459668e11629c8051f7caa5405bbd8947041",
+    "frames/V71/rail71SG-pair.webp": "58b58087534037ab12026a307225de008ae640a5a4bcf5381f194a8720e90d12"
+   }
+  },
+  "rail71AW-pair": {
+   "camera": {
+    "shot": "rail71AW+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      -0.6620544791221619,
+      0.020640451461076736,
+      0.7491714358329773,
+      105.52029418945312
+     ],
+     [
+      0.7494198083877563,
+      0.008445968851447105,
+      0.6620412468910217,
+      95.78102111816406
+     ],
+     [
+      0.0073373522609472275,
+      0.9997512698173523,
+      -0.021060055121779442,
+      -1.4173144102096558
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 0.80911626,
+    "lens": 6425.726784,
+    "pixels": [
+     1050,
+     440
+    ],
+    "samples": 8,
+    "eye": [
+     0.74917,
+     0.66204,
+     -0.02106
+    ],
+    "sun": [
+     [
+      -0.7323357462882996,
+      0.5284528732299805,
+      -0.42944371700286865,
+      -3.864993095397949
+     ],
+     [
+      -0.6809437274932861,
+      -0.5683361291885376,
+      0.46185457706451416,
+      4.156691074371338
+     ],
+     [
+      -3.286242111766313e-10,
+      0.6306596398353577,
+      0.7760595083236694,
+      6.984536647796631
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.7149999737739563,
+    "key": 4.190000057220459,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     0.2805611193180084,
+     0.06613226234912872
+    ]
+   },
+   "raw": [
+    "f41338a9cb2dbb426bf472fb6f6932ae0ddba4e288b38458e45e356d9f675f0f",
+    "416c86584937d6dc985ed13d8354f978d46f48ebcc8d8081372ef494a1eb9de8"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/rail71AW-pair.webp": "3f32b36dc1b19f040df12030fe243028c955fd858cf70a0514f1f6af1b175a8d",
+    "frames/V71/rail71AW-pair.webp": "53c609d066fc809a13834688639eaccaaabbd80e78b89a308f7cc569a1de6996"
+   }
+  },
+  "rail71JO-pair": {
+   "camera": {
+    "shot": "rail71JO+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.8649434447288513,
+      0.22274547815322876,
+      0.44973015785217285,
+      76.47667694091797
+     ],
+     [
+      0.4822157025337219,
+      -0.12053803354501724,
+      -0.8677203059196472,
+      -150.97860717773438
+     ],
+     [
+      -0.13907119631767273,
+      0.9673959612846375,
+      -0.2116699516773224,
+      -34.81605529785156
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.18664523,
+    "lens": 5244.177066,
+    "pixels": [
+     1050,
+     426
+    ],
+    "samples": 8,
+    "eye": [
+     0.44973,
+     -0.86772,
+     -0.21167
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     -0.15938864648342133,
+     0.06331877410411835
+    ]
+   },
+   "raw": [
+    "f0f187bc771c7873e112dc54148cca09cfd711512f3af3f5ef2d48e916388509",
+    "bf1eb91fc75450ae1a7044bb8a50e599fbbfc1e73088c83ff322905f2a3838eb"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/rail71JO-pair.webp": "4556fd1be54d72f662c6ea138098608f6cf429decf1cb3bf92f940a36c1bc213",
+    "frames/V71/rail71JO-pair.webp": "24214b16c6bbfd7f7c723b20b250a144057fcc460d9aa49f4950b691d8348437"
+   }
+  },
+  "rise71AW-pair": {
+   "camera": {
+    "shot": "rise71AW+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      -0.6620544791221619,
+      0.020640451461076736,
+      0.7491714358329773,
+      105.52029418945312
+     ],
+     [
+      0.7494198083877563,
+      0.008445968851447105,
+      0.6620412468910217,
+      95.78102111816406
+     ],
+     [
+      0.0073373522609472275,
+      0.9997512698173523,
+      -0.021060055121779442,
+      -1.4173144102096558
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 0.70209888,
+    "lens": 7405.167817,
+    "pixels": [
+     1050,
+     272
+    ],
+    "samples": 8,
+    "eye": [
+     0.74917,
+     0.66204,
+     -0.02106
+    ],
+    "sun": [
+     [
+      -0.7323357462882996,
+      0.5284528732299805,
+      -0.42944371700286865,
+      -3.864993095397949
+     ],
+     [
+      -0.6809437274932861,
+      -0.5683361291885376,
+      0.46185457706451416,
+      4.156691074371338
+     ],
+     [
+      -3.286242111766313e-10,
+      0.6306596398353577,
+      0.7760595083236694,
+      6.984536647796631
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.7149999737739563,
+    "key": 4.190000057220459,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     0.3787528872489929,
+     0.03348729759454727
+    ]
+   },
+   "raw": [
+    "f23df113ddd8f2dba2a481d627b1e3f5eb2cd90df622b21a0b64f71873b108da",
+    "412cda3d204959895e6a0f471a7893f382e812c045d3c86b0c4ea4981ef37213"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/rise71AW-pair.webp": "9fc50371d56f980b73c7f83d811235e8da0eabde99849c04e8725f2aaf8516ff",
+    "frames/V71/rise71AW-pair.webp": "9be476fc8f484d92fb7ab27e4421962ddc2c425d12962a291935cb8ab1bed577"
+   }
+  },
+  "rise71SG-pair": {
+   "camera": {
+    "shot": "rise71SG+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.7787615060806274,
+      0.009282760322093964,
+      0.6272513270378113,
+      10.153091430664062
+     ],
+     [
+      0.6262494325637817,
+      0.04688652604818344,
+      -0.7782114744186401,
+      -16.050098419189453
+     ],
+     [
+      -0.03663358464837074,
+      0.9988570809364319,
+      0.030700096860527992,
+      1.9054254293441772
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 0.90913439,
+    "lens": 718.988361,
+    "pixels": [
+     1050,
+     318
+    ],
+    "samples": 8,
+    "eye": [
+     0.62725,
+     -0.77821,
+     0.0307
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 1.6399999856948853,
+    "apron": true,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     0.15368852019309998,
+     0.2745901644229889
+    ]
+   },
+   "raw": [
+    "f638ec15598fddd542a8f4a76d2380e062d9e5412fc9c182c0a1bdcfc9833e80",
+    "624c4860709866b08038223ee29e986012459bbd16356edbf3b17d43bc4b03ca"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/rise71SG-pair.webp": "e5cf14399d1b306c08ab9667764fe780b720ab17528a8de57b82a512d53f521f",
+    "frames/V71/rise71SG-pair.webp": "5317da155150a0c505b8ab4d31cd229faed8876f7160a69670c06595465e1d8e"
+   }
+  },
+  "flash71SG-pair": {
+   "camera": {
+    "shot": "flash71SG+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.7787615060806274,
+      0.009282760322093964,
+      0.6272513270378113,
+      10.153091430664062
+     ],
+     [
+      0.6262494325637817,
+      0.04688652604818344,
+      -0.7782114744186401,
+      -16.050098419189453
+     ],
+     [
+      -0.03663358464837074,
+      0.9988570809364319,
+      0.030700096860527992,
+      1.9054254293441772
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.18858144,
+    "lens": 549.94721,
+    "pixels": [
+     1050,
+     313
+    ],
+    "samples": 8,
+    "eye": [
+     0.62725,
+     -0.77821,
+     0.0307
+    ],
+    "sun": [
+     [
+      0.7043284177780151,
+      -0.11776423454284668,
+      0.7000378370285034,
+      6.3003411293029785
+     ],
+     [
+      0.7098742723464966,
+      0.11684422940015793,
+      -0.6945688128471375,
+      -6.251119613647461
+     ],
+     [
+      -1.92550402289271e-08,
+      0.9861434698104858,
+      0.1658945083618164,
+      1.4930495023727417
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.8560000061988831,
+    "key": 4.739999771118164,
+    "fill": 1.6399999856948853,
+    "apron": true,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     0.07523510605096817,
+     0.26489028334617615
+    ]
+   },
+   "raw": [
+    "355f43ba710c41fcbbeae80acde7e77723b52bb81fd2d7d71ebd85e214011086",
+    "83eb0efd1845ad7c4024dde6072e99722f9d110a18d6486f4520c3ebf593ef84"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/flash71SG-pair.webp": "f485669bfee341e15834ec3edfe0376ae43738b4541d0d71449e763fb3a84611",
+    "frames/V71/flash71SG-pair.webp": "ac43b18715b02da2f2648185199415690e3cdbb864660a18d000d4b19b37e0be"
+   }
+  },
+  "flash71AW-pair": {
+   "camera": {
+    "shot": "flash71AW+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      -0.6620544791221619,
+      0.020640451461076736,
+      0.7491714358329773,
+      105.52029418945312
+     ],
+     [
+      0.7494198083877563,
+      0.008445968851447105,
+      0.6620412468910217,
+      95.78102111816406
+     ],
+     [
+      0.0073373522609472275,
+      0.9997512698173523,
+      -0.021060055121779442,
+      -1.4173144102096558
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 0.80911626,
+    "lens": 6425.726784,
+    "pixels": [
+     1050,
+     440
+    ],
+    "samples": 8,
+    "eye": [
+     0.74917,
+     0.66204,
+     -0.02106
+    ],
+    "sun": [
+     [
+      -0.7043283581733704,
+      -0.11776422709226608,
+      0.7000378370285034,
+      6.3003411293029785
+     ],
+     [
+      0.7098742127418518,
+      -0.11684423685073853,
+      0.6945688724517822,
+      6.251119613647461
+     ],
+     [
+      1.92550402289271e-08,
+      0.9861434698104858,
+      0.1658945083618164,
+      1.4930495023727417
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.8560000061988831,
+    "key": 4.739999771118164,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     0.2805611193180084,
+     0.06613226234912872
+    ]
+   },
+   "raw": [
+    "f5fce372a847257d09221891268d2bb436b2efda40059816041b8e1b522fd722",
+    "6905420795dce5cbd56eda025f039d03ba0f3a9cf113989c2ee076f2657a18d9"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/flash71AW-pair.webp": "2f02f60fdb664856c1f8f9688b6d6651d03c15373df49b3e929748e79e3cd52a",
+    "frames/V71/flash71AW-pair.webp": "2665bdd6f1e8eaf96348513509a277bca3a084020ffb2bafbe6c2d6977692690"
+   }
+  },
+  "flash71JO-pair": {
+   "camera": {
+    "shot": "flash71JO+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.8649434447288513,
+      0.22274547815322876,
+      0.44973015785217285,
+      76.47667694091797
+     ],
+     [
+      0.4822157025337219,
+      -0.12053803354501724,
+      -0.8677203059196472,
+      -150.97860717773438
+     ],
+     [
+      -0.13907119631767273,
+      0.9673959612846375,
+      -0.2116699516773224,
+      -34.81605529785156
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.18664523,
+    "lens": 5244.177066,
+    "pixels": [
+     1050,
+     426
+    ],
+    "samples": 8,
+    "eye": [
+     0.44973,
+     -0.86772,
+     -0.21167
+    ],
+    "sun": [
+     [
+      0.7043284177780151,
+      -0.11776423454284668,
+      0.7000378370285034,
+      6.3003411293029785
+     ],
+     [
+      0.7098742723464966,
+      0.11684422940015793,
+      -0.6945688128471375,
+      -6.251119613647461
+     ],
+     [
+      -1.92550402289271e-08,
+      0.9861434698104858,
+      0.1658945083618164,
+      1.4930495023727417
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.8560000061988831,
+    "key": 4.739999771118164,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     -0.15938864648342133,
+     0.06331877410411835
+    ]
+   },
+   "raw": [
+    "3e080ff391094a99af8df68b4b9f77fcdae413ca8be443605183403d3ac8be1e",
+    "9f7fd34572ebf52b14954d2d939141ae3754de984618619a808e6541a990b741"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/flash71JO-pair.webp": "9b46b2222654b865a159a7096608f8a4a73f2c7e123f4480fdc1132575a16142",
+    "frames/V71/flash71JO-pair.webp": "c35169e4f41c8d2b0f228b0b40efff58b6b335926cfb526ef40e479ef21faf30"
+   }
+  },
+  "side70SG-pair": {
+   "camera": {
+    "shot": "side70SG+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.7787615060806274,
+      0.009282760322093964,
+      0.6272513270378113,
+      10.153091430664062
+     ],
+     [
+      0.6262494325637817,
+      0.04688652604818344,
+      -0.7782114744186401,
+      -16.050098419189453
+     ],
+     [
+      -0.03663358464837074,
+      0.9988570809364319,
+      0.030700096860527992,
+      1.9054254293441772
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 2.61935031,
+    "lens": 249.549303,
+    "pixels": [
+     1050,
+     360
+    ],
+    "samples": 8,
+    "eye": [
+     0.62725,
+     -0.77821,
+     0.0307
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 1.6399999856948853,
+    "apron": true,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     -0.058321479707956314,
+     0.1557610183954239
+    ]
+   },
+   "raw": [
+    "3c672c47a84ba3dc53ef7f3b1133d68bc00dcb1040967c51d3f6e0b0f1be4931",
+    "97e37615d18771854185c0e0371ef280c887a26f892918ba543a93fed2113552"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/side70SG-pair.webp": "04e74c8f6b05cf7b6f0e2ec52f663b52a3f5de0e187fe85393341f4fdb4b599a",
+    "frames/V71/side70SG-pair.webp": "472d08a6e2cc90c819fa518446ff6b2874ed9211542d0b648099fd0ad7492acf"
+   }
+  },
+  "side70JO-pair": {
+   "camera": {
+    "shot": "side70JO+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.8649434447288513,
+      0.22274547815322876,
+      0.44973015785217285,
+      76.47667694091797
+     ],
+     [
+      0.4822157025337219,
+      -0.12053803354501724,
+      -0.8677203059196472,
+      -150.97860717773438
+     ],
+     [
+      -0.13907119631767273,
+      0.9673959612846375,
+      -0.2116699516773224,
+      -34.81605529785156
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 2.36810861,
+    "lens": 2627.826144,
+    "pixels": [
+     1050,
+     535
+    ],
+    "samples": 8,
+    "eye": [
+     0.44973,
+     -0.86772,
+     -0.21167
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     -0.1564551442861557,
+     0.020787745714187622
+    ]
+   },
+   "raw": [
+    "7d7c55ac3d2730c5e329a39004694fa1bd0341f721b27dd0f45372443d39ddd9",
+    "aa94b09beb7ff270ea2b2a57710e0f7e9e725b9b67716070a68b90a72d8c43f8"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/side70JO-pair.webp": "232c92c52bff289dfa93332435096d11ab997d4a39e89e09ffff59d758ee03bc",
+    "frames/V71/side70JO-pair.webp": "f7f50c567dfa758ab1d06b56518bff475244bb71267be568c722f7f2d64e079a"
+   }
+  },
+  "side70AW-pair": {
+   "camera": {
+    "shot": "side70AW+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      -0.6620544791221619,
+      0.020640451461076736,
+      0.7491714358329773,
+      105.52029418945312
+     ],
+     [
+      0.7494198083877563,
+      0.008445968851447105,
+      0.6620412468910217,
+      95.78102111816406
+     ],
+     [
+      0.0073373522609472275,
+      0.9997512698173523,
+      -0.021060055121779442,
+      -1.4173144102096558
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.53878023,
+    "lens": 3378.754125,
+    "pixels": [
+     1050,
+     575
+    ],
+    "samples": 8,
+    "eye": [
+     0.74917,
+     0.66204,
+     -0.02106
+    ],
+    "sun": [
+     [
+      -0.7323357462882996,
+      0.5284528732299805,
+      -0.42944371700286865,
+      -3.864993095397949
+     ],
+     [
+      -0.6809437274932861,
+      -0.5683361291885376,
+      0.46185457706451416,
+      4.156691074371338
+     ],
+     [
+      -3.286242111766313e-10,
+      0.6306596398353577,
+      0.7760595083236694,
+      6.984536647796631
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.7149999737739563,
+    "key": 4.190000057220459,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     0.10326659679412842,
+     0.1522655487060547
+    ]
+   },
+   "raw": [
+    "943ba9f702d5572191103c74090293a2be1abd90c28ff583f93455614316dc91",
+    "3caab9ad14c41768f2bd7eaf489232c5273c179d7776cec5d33bb8babb2c438b"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/side70AW-pair.webp": "747886c2ad01ce6dfd0e864f1ac0c54b7bb1cce51105271f57d478b6d8d8ffc6",
+    "frames/V71/side70AW-pair.webp": "c7ed11cc36d99d178b89a56236f66cb7e659e60ff9bc3f5a8e79c8785e82351b"
+   }
+  },
+  "side70RV-pair": {
+   "camera": {
+    "shot": "side70RV+",
+    "frame": 337,
+    "paired": true,
+    "pose": [
+     [
+      0.9914462566375732,
+      -0.00116778037045151,
+      -0.13051022589206696,
+      -34.21471405029297
+     ],
+     [
+      -0.13051053881645203,
+      -0.017547646537423134,
+      -0.9912916421890259,
+      -254.8874969482422
+     ],
+     [
+      -0.00113253656309098,
+      0.9998452663421631,
+      -0.01754995808005333,
+      -2.9514284133911133
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 2.18569754,
+    "lens": 4230.599523,
+    "pixels": [
+     1050,
+     536
+    ],
+    "samples": 8,
+    "eye": [
+     -0.13051,
+     -0.99129,
+     -0.01755
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     -0.04067796468734741,
+     0.12966102361679077
+    ]
+   },
+   "raw": [
+    "4fb89491f92055f26cbe099c3a47cd58c6bea88b052d8393272cea5e814fb609",
+    "571bfb2351d9e81f8a4b84e68fb20b2b72a16404a9ea93149ede2e7ed884adb6"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/side70RV-pair.webp": "5c1cdc60b7dcc78688e0b25e6d1e22b5ccedad10282b0061c1e39159c2a43391",
+    "frames/V71/side70RV-pair.webp": "80930074e57efe73d37d4672d05041b3ae6423ec586038c3d1d494f34e26978d"
+   }
+  },
+  "inner71L-pair": {
+   "camera": {
+    "shot": "inner71L+",
+    "frame": 337,
+    "paired": true,
+    "pose": [
+     [
+      0.9875910878181458,
+      0.030832776799798012,
+      0.15399031341075897,
+      -1.0021967887878418
+     ],
+     [
+      0.15513822436332703,
+      -0.03913547843694687,
+      -0.9871172904968262,
+      1.0085177421569824
+     ],
+     [
+      -0.02440907619893551,
+      0.9987581968307495,
+      -0.04343319311738014,
+      1.5771068334579468
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.289,
+    "lens": 16.65,
+    "pixels": [
+     1050,
+     445
+    ],
+    "samples": 8,
+    "eye": [
+     0.156,
+     -1.0,
+     -0.044
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 2.869999885559082,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "42c5c64fc0b99cbcd0f68ebd35ca3f43d7df02a6b63a6aa310cd4aa59077e3e9",
+    "f566b3e5f004157b7859365c3187d5cbc2e07dd8e557651d16b8c85600a574fa"
+   ],
+   "capture_scripts": [
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/inner71L-pair.webp": "f01bed296cbe9e330bda3270f8b27fd96e20181e6e7bec29f4d900720c1a08d9",
+    "frames/V71/inner71L-pair.webp": "17a6e5b20c573f0d9ead01bd6086d163bf4ac22ea05c534b8c88082c4b44ca15"
+   }
+  },
+  "inner71R-pair": {
+   "camera": {
+    "shot": "inner71R+",
+    "frame": 337,
+    "paired": true,
+    "pose": [
+     [
+      -0.9875913262367249,
+      0.03083275817334652,
+      0.15399020910263062,
+      -1.0021967887878418
+     ],
+     [
+      0.15513814985752106,
+      0.03913548216223717,
+      0.9871172904968262,
+      -1.0085177421569824
+     ],
+     [
+      0.02440907061100006,
+      0.99875807762146,
+      -0.04343319311738014,
+      1.5771068334579468
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.289,
+    "lens": 16.65,
+    "pixels": [
+     1050,
+     445
+    ],
+    "samples": 8,
+    "eye": [
+     0.156,
+     1.0,
+     -0.044
+    ],
+    "sun": [
+     [
+      -0.9121131896972656,
+      -0.3305262625217438,
+      0.24249103665351868,
+      2.182419538497925
+     ],
+     [
+      0.40993842482566833,
+      -0.7354210615158081,
+      0.5395426750183105,
+      4.855883598327637
+     ],
+     [
+      -2.242668939445025e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 2.869999885559082,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "d490eed61c027c413f2c69e7d26bfca5705674122a5ed51e8d56d211ddff699a",
+    "cc013f1f0a4efde7eac15f188c496957feda0be0e915f5fff74fa8289c9f2c7a"
+   ],
+   "capture_scripts": [
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/inner71R-pair.webp": "ef34e059a912a6455dc977dc9915cf2b0116dcd6b7e7e129f1613958a511ab61",
+    "frames/V71/inner71R-pair.webp": "d8dda08ba040b6e279454a13589e66bd3d3a4fb3f07eb63652d96eba1489ec82"
+   }
+  },
+  "out71L-pair": {
+   "camera": {
+    "shot": "out71L+",
+    "frame": 337,
+    "paired": true,
+    "pose": [
+     [
+      -0.9925937056541443,
+      0.013293484225869179,
+      -0.1207498237490654,
+      -1.6805261373519897
+     ],
+     [
+      -0.11935453116893768,
+      0.07837817072868347,
+      0.9897530674934387,
+      6.5760178565979
+     ],
+     [
+      0.022621415555477142,
+      0.9968349933624268,
+      -0.07621105760335922,
+      1.2418646812438965
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.232,
+    "lens": 140.0,
+    "pixels": [
+     1050,
+     416
+    ],
+    "samples": 8,
+    "eye": [
+     -0.122,
+     1.0,
+     -0.077
+    ],
+    "sun": [
+     [
+      -0.9121131896972656,
+      -0.3305262625217438,
+      0.24249103665351868,
+      2.182419538497925
+     ],
+     [
+      0.40993842482566833,
+      -0.7354210615158081,
+      0.5395426750183105,
+      4.855883598327637
+     ],
+     [
+      -2.242668939445025e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "a83e6054b6631fab95e55df4d699896c0df14532b5a41bf2e1d27dbf491decad",
+    "092bd130068036fcdab6a9e9849a351de92d8425648fe75e3b57ed03c09b7685"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/out71L-pair.webp": "24e6691a456e7863316cd518d743aafa375e6bd59822d98dcd24d89b3f073ca5",
+    "frames/V71/out71L-pair.webp": "df19bd50661e84ed2d70d323ad439dbfbd4afe48e68dc9caf4f60e3e0aaa5a3a"
+   }
+  },
+  "out71R-pair": {
+   "camera": {
+    "shot": "out71R+",
+    "frame": 337,
+    "paired": true,
+    "pose": [
+     [
+      0.9925938844680786,
+      0.013293481431901455,
+      -0.12074988335371017,
+      -1.6805261373519897
+     ],
+     [
+      -0.11935462057590485,
+      -0.07837805151939392,
+      -0.9897530674934387,
+      -6.5760178565979
+     ],
+     [
+      -0.022621408104896545,
+      0.996834933757782,
+      -0.07621093839406967,
+      1.2418646812438965
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.232,
+    "lens": 140.0,
+    "pixels": [
+     1050,
+     416
+    ],
+    "samples": 8,
+    "eye": [
+     -0.122,
+     -1.0,
+     -0.077
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "5470802fd5cdf3627398d621b48538fc84719fdb5d97e740ee7cce676f2163c6",
+    "d7f6b2ed55de1ec7b5ace90f7ed35e92cbc4c5f6b291ce4474d2575d16832e84"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/out71R-pair.webp": "0052fcd6bdd0fb17581bb530fd86615cccae7b131e78d4cf281a53dff37b49b2",
+    "frames/V71/out71R-pair.webp": "65ddcccee13452197d104a1890125d29fc2f052a5aaa3528c668e004fa63e5ce"
+   }
+  },
+  "end71L-pair": {
+   "camera": {
+    "shot": "end71L+",
+    "frame": 337,
+    "paired": true,
+    "pose": [
+     [
+      -0.7338476181030273,
+      0.0653776228427887,
+      0.6761611104011536,
+      1.5831730365753174
+     ],
+     [
+      0.6753561496734619,
+      -0.03708174079656601,
+      0.7365591526031494,
+      4.766650199890137
+     ],
+     [
+      0.07322771847248077,
+      0.9971714615821838,
+      -0.016940828412771225,
+      1.5375490188598633
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 0.943,
+    "lens": 152.0,
+    "pixels": [
+     1050,
+     482
+    ],
+    "samples": 8,
+    "eye": [
+     0.918,
+     1.0,
+     -0.023
+    ],
+    "sun": [
+     [
+      -0.7043283581733704,
+      -0.11776422709226608,
+      0.7000378370285034,
+      6.3003411293029785
+     ],
+     [
+      0.7098742127418518,
+      -0.11684423685073853,
+      0.6945688724517822,
+      6.251119613647461
+     ],
+     [
+      1.92550402289271e-08,
+      0.9861434698104858,
+      0.1658945083618164,
+      1.4930495023727417
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.8560000061988831,
+    "key": 4.739999771118164,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "f3e9751a970f76d18331d6bdc30e885fe362ed68845be81909892832a86a8ecd",
+    "08f9f5e0e65060e9e9e27d4d96d2f1c177ce6b1808334f65ec33443b1865be79"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/end71L-pair.webp": "7e99319c591605ad1b4945051a10fd8f2832ea3f6b0f59f7fc838cc2e6c8c1be",
+    "frames/V71/end71L-pair.webp": "33882787947f36895314b9c1689a0ba636612c67506e78fcee7924929024e4e1"
+   }
+  },
+  "end71R-pair": {
+   "camera": {
+    "shot": "end71R+",
+    "frame": 337,
+    "paired": true,
+    "pose": [
+     [
+      0.7338473200798035,
+      0.06537772715091705,
+      0.6761611700057983,
+      1.5831730365753174
+     ],
+     [
+      0.6753560304641724,
+      0.03708168491721153,
+      -0.7365590929985046,
+      -4.766650199890137
+     ],
+     [
+      -0.07322774082422256,
+      0.9971714615821838,
+      -0.016940947622060776,
+      1.5375490188598633
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 0.943,
+    "lens": 152.0,
+    "pixels": [
+     1050,
+     482
+    ],
+    "samples": 8,
+    "eye": [
+     0.918,
+     -1.0,
+     -0.023
+    ],
+    "sun": [
+     [
+      0.7043284177780151,
+      -0.11776423454284668,
+      0.7000378370285034,
+      6.3003411293029785
+     ],
+     [
+      0.7098742723464966,
+      0.11684422940015793,
+      -0.6945688128471375,
+      -6.251119613647461
+     ],
+     [
+      -1.92550402289271e-08,
+      0.9861434698104858,
+      0.1658945083618164,
+      1.4930495023727417
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.8560000061988831,
+    "key": 4.739999771118164,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "d05bd23c2bed8ba8028157ad286d0511b50fc5b33c0fa7c265744083369f8b86",
+    "4681f813090b5949dd789ff3772820cb3d7d8cade1fba37dd5aa637810279f8c"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/end71R-pair.webp": "8446d4bcf9e1ae9009fbc2ecf24a5a3771ed27eefb8d7b463c46947ad9aed2bb",
+    "frames/V71/end71R-pair.webp": "a9879f0e2a2497e5c482c11ec53e9799c76ddd2ea07fe0dfccdcdc52dfd98e36"
+   }
+  },
+  "out71L-pair-rake": {
+   "camera": {
+    "shot": "out71L+^",
+    "frame": 337,
+    "paired": true,
+    "pose": [
+     [
+      -0.9925937056541443,
+      0.013293484225869179,
+      -0.1207498237490654,
+      -1.6805261373519897
+     ],
+     [
+      -0.11935453116893768,
+      0.07837817072868347,
+      0.9897530674934387,
+      6.5760178565979
+     ],
+     [
+      0.022621415555477142,
+      0.9968349933624268,
+      -0.07621105760335922,
+      1.2418646812438965
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.232,
+    "lens": 140.0,
+    "pixels": [
+     1050,
+     416
+    ],
+    "samples": 8,
+    "eye": [
+     -0.122,
+     1.0,
+     -0.077
+    ],
+    "sun": [
+     [
+      -0.1942293792963028,
+      -0.22479985654354095,
+      0.9548507332801819,
+      8.593656539916992
+     ],
+     [
+      0.9809561371803284,
+      -0.04451039433479309,
+      0.1890605092048645,
+      1.7015440464019775
+     ],
+     [
+      7.94733434617001e-09,
+      0.9733878374099731,
+      0.2291640341281891,
+      2.0624775886535645
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "7919d1dbf5e2f6bcf79399b0dc9e9ca7b1d85d143693372303e1ee026ccde1ca",
+    "cdcd7540f1ec4dd8a0c7730c9b665b14ffa34fef1a8bbfcfa0b5701686b4dc8d"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/out71L-pair-rake.webp": "8537aeb775e27065f0270e96edf0ef5f490d79e9a511a18162e7b894e9410afd",
+    "frames/V71/out71L-pair-rake.webp": "842b80e1c92cce37505fb1361006f903b410b4d2cb4c3e974f920a2f217a863c"
+   }
+  },
+  "out71R-pair-rake": {
+   "camera": {
+    "shot": "out71R+^",
+    "frame": 337,
+    "paired": true,
+    "pose": [
+     [
+      0.9925938844680786,
+      0.013293481431901455,
+      -0.12074988335371017,
+      -1.6805261373519897
+     ],
+     [
+      -0.11935462057590485,
+      -0.07837805151939392,
+      -0.9897530674934387,
+      -6.5760178565979
+     ],
+     [
+      -0.022621408104896545,
+      0.996834933757782,
+      -0.07621093839406967,
+      1.2418646812438965
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.232,
+    "lens": 140.0,
+    "pixels": [
+     1050,
+     416
+    ],
+    "samples": 8,
+    "eye": [
+     -0.122,
+     -1.0,
+     -0.077
+    ],
+    "sun": [
+     [
+      0.19422906637191772,
+      -0.22479978203773499,
+      0.9548508524894714,
+      8.593656539916992
+     ],
+     [
+      0.9809561967849731,
+      0.04451023414731026,
+      -0.18906022608280182,
+      -1.7015440464019775
+     ],
+     [
+      6.117333839483763e-08,
+      0.9733878374099731,
+      0.22916391491889954,
+      2.0624775886535645
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "9f5163a0ae15245934ae441e56354ed2b2628e3cacb00c589bdcb7b86b1f1a33",
+    "c4a89a048a36320bf5b77c7b8f7741ef043a7295e5a5bc1a18021860b862cbd6"
+   ],
+   "capture_scripts": [
+    "8d5e7d97abfd5474b296e723274dad291e40c3a024f158cb20e7b3ad122cfa5c",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/out71R-pair-rake.webp": "2b255d9f2cebd770476d8c607e12bc199e2064c85493ab0e643fef1eba6de820",
+    "frames/V71/out71R-pair-rake.webp": "4d29153aa0ea8c520179d7d5d04beed45b5726fa602a0e0a6a4cdb673ae2ec47"
+   }
+  },
+  "edge70SG-pair": {
+   "camera": {
+    "shot": "edge70SG+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.7787615060806274,
+      0.009282760322093964,
+      0.6272513270378113,
+      10.153091430664062
+     ],
+     [
+      0.6262494325637817,
+      0.04688652604818344,
+      -0.7782114744186401,
+      -16.050098419189453
+     ],
+     [
+      -0.03663358464837074,
+      0.9988570809364319,
+      0.030700096860527992,
+      1.9054254293441772
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.35624966,
+    "lens": 481.959231,
+    "pixels": [
+     1050,
+     551
+    ],
+    "samples": 8,
+    "eye": [
+     0.62725,
+     -0.77821,
+     0.0307
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 1.6399999856948853,
+    "apron": true,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     0.21291208267211914,
+     0.29532966017723083
+    ]
+   },
+   "raw": [
+    "689e7bd9631f8a251a40741c77abc866929e94d0d5fd3c9a8b8cbf9afaec670d",
+    "82490286107153be90bb9b0c9b139b77932e730870602853d4969b66adf75983"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/edge70SG-pair.webp": "4c9645f4c5d3484eb59d955a3ae8bb1812fecc6ed18d770fcb3c32ad35542c5b",
+    "frames/V71/edge70SG-pair.webp": "726b6234c7da48d57a349a4f668892255e079af26834b4f3b3f92ae505f1f12f"
+   }
+  },
+  "edge70AW-pair": {
+   "camera": {
+    "shot": "edge70AW+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      -0.6620544791221619,
+      0.020640451461076736,
+      0.7491714358329773,
+      105.52029418945312
+     ],
+     [
+      0.7494198083877563,
+      0.008445968851447105,
+      0.6620412468910217,
+      95.78102111816406
+     ],
+     [
+      0.0073373522609472275,
+      0.9997512698173523,
+      -0.021060055121779442,
+      -1.4173144102096558
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.0247725,
+    "lens": 5073.477318,
+    "pixels": [
+     1050,
+     503
+    ],
+    "samples": 8,
+    "eye": [
+     0.74917,
+     0.66204,
+     -0.02106
+    ],
+    "sun": [
+     [
+      -0.7323357462882996,
+      0.5284528732299805,
+      -0.42944371700286865,
+      -3.864993095397949
+     ],
+     [
+      -0.6809437274932861,
+      -0.5683361291885376,
+      0.46185457706451416,
+      4.156691074371338
+     ],
+     [
+      -3.286242111766313e-10,
+      0.6306596398353577,
+      0.7760595083236694,
+      6.984536647796631
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.7149999737739563,
+    "key": 4.190000057220459,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     0.056170884519815445,
+     0.08860759437084198
+    ]
+   },
+   "raw": [
+    "9ab0e61440415c122b0ed24f66721a6399dd4d535cf76f79e4d5721cb4d9df21",
+    "e5a5c48465aac1687f4fe4ce616e63083dfacbaafa9d7ba6b3ea7e23a0395338"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/edge70AW-pair.webp": "1f2517f9833fb786d664794efa55504bb0697e7c3d39ec3f2426559cc26634c5",
+    "frames/V71/edge70AW-pair.webp": "f6a36ff9ad23b298c42e202662957878773e61f37af1547696c82b5b8c74a18a"
+   }
+  },
+  "flare70SG-pair": {
+   "camera": {
+    "shot": "flare70SG+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.7787615060806274,
+      0.009282760322093964,
+      0.6272513270378113,
+      10.153091430664062
+     ],
+     [
+      0.6262494325637817,
+      0.04688652604818344,
+      -0.7782114744186401,
+      -16.050098419189453
+     ],
+     [
+      -0.03663358464837074,
+      0.9988570809364319,
+      0.030700096860527992,
+      1.9054254293441772
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 2.61935031,
+    "lens": 249.549303,
+    "pixels": [
+     1050,
+     360
+    ],
+    "samples": 8,
+    "eye": [
+     0.62725,
+     -0.77821,
+     0.0307
+    ],
+    "sun": [
+     [
+      0.5731480121612549,
+      -0.2760263681411743,
+      0.7715638279914856,
+      6.944074630737305
+     ],
+     [
+      0.8194518685340881,
+      0.1930607408285141,
+      -0.5396537184715271,
+      -4.856884002685547
+     ],
+     [
+      -1.8779395816181932e-08,
+      0.9415609240531921,
+      0.3368426561355591,
+      3.0315845012664795
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.8799999952316284,
+    "key": 4.71999979019165,
+    "fill": 1.6399999856948853,
+    "apron": true,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     -0.058321479707956314,
+     0.1557610183954239
+    ]
+   },
+   "raw": [
+    "54119484e7994f80848dbb1c4cad0860af9f41fe518dd8d3538fb254ae82ec6b",
+    "0898b00e72660662b72b97915aaa9ee87f9ab31f19a5a8d39984373d1a0dc579"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/flare70SG-pair.webp": "152530ed97ef2faafdfdeb19b3147eb01b5af5e4c884bca4e01df26f7247820a",
+    "frames/V71/flare70SG-pair.webp": "1976cdcfddc93fd0db145493508810112a44fa90466deab61dd18dc4f102945e"
+   }
+  },
+  "flare70JO-pair": {
+   "camera": {
+    "shot": "flare70JO+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.8649434447288513,
+      0.22274547815322876,
+      0.44973015785217285,
+      76.47667694091797
+     ],
+     [
+      0.4822157025337219,
+      -0.12053803354501724,
+      -0.8677203059196472,
+      -150.97860717773438
+     ],
+     [
+      -0.13907119631767273,
+      0.9673959612846375,
+      -0.2116699516773224,
+      -34.81605529785156
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 2.36810861,
+    "lens": 2627.826144,
+    "pixels": [
+     1050,
+     535
+    ],
+    "samples": 8,
+    "eye": [
+     0.44973,
+     -0.86772,
+     -0.21167
+    ],
+    "sun": [
+     [
+      0.5731480121612549,
+      -0.2760263681411743,
+      0.7715638279914856,
+      6.944074630737305
+     ],
+     [
+      0.8194518685340881,
+      0.1930607408285141,
+      -0.5396537184715271,
+      -4.856884002685547
+     ],
+     [
+      -1.8779395816181932e-08,
+      0.9415609240531921,
+      0.3368426561355591,
+      3.0315845012664795
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.8799999952316284,
+    "key": 4.71999979019165,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1",
+    "sensor_shift": [
+     -0.1564551442861557,
+     0.020787745714187622
+    ]
+   },
+   "raw": [
+    "836454983c62f5bd9da81d31be3a30bf4b9cc1b48ac72bf6e627895a630bdbda",
+    "ce484beac403c2249cc11d4bd55c141746d2a3f37f39b1c288530d97bce7bcd4"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/flare70JO-pair.webp": "19d54cbcb503bf8825dc7670f64aecf7026abaf606fe117f82c41f22d84bef2a",
+    "frames/V71/flare70JO-pair.webp": "310aa851da341cf2a97f23733664e2bb95941679a28653da32b1a6f01744c0bf"
+   }
+  },
+  "rim58L-pair": {
+   "camera": {
+    "shot": "rim58L+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      -0.9727826118469238,
+      0.055925287306308746,
+      0.22487066686153412,
+      0.8685746788978577
+     ],
+     [
+      0.23026414215564728,
+      0.12466556578874588,
+      0.9651098251342773,
+      9.828424453735352
+     ],
+     [
+      0.025940420106053352,
+      0.9906214475631714,
+      -0.13415004312992096,
+      0.48383307456970215
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.643,
+    "lens": 181,
+    "pixels": [
+     1050,
+     377
+    ],
+    "samples": 8,
+    "eye": [
+     0.233,
+     1.0,
+     -0.139
+    ],
+    "sun": [
+     [
+      -0.9121131896972656,
+      -0.3305262625217438,
+      0.24249103665351868,
+      2.182419538497925
+     ],
+     [
+      0.40993842482566833,
+      -0.7354210615158081,
+      0.5395426750183105,
+      4.855883598327637
+     ],
+     [
+      -2.242668939445025e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "4c17c7cea424f589f60f5f6f01881a1866196525e0217638f45097ec6d9668e8",
+    "6704298bf6d2243e289880413f1cba9406f296a1e06db2877cf7927edec1dc63"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/rim58L-pair.webp": "1c3a4a72ad7b2e6226c2872b0cdcb38d0947cb293f645d256b42caace6fbdd43",
+    "frames/V71/rim58L-pair.webp": "23822efa40fa12e5e2f0af4eda8bd505d760b47311c618bc53fa3066293401e7"
+   }
+  },
+  "rim58R-pair": {
+   "camera": {
+    "shot": "rim58R+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.9727823138237,
+      0.055925361812114716,
+      0.22487059235572815,
+      0.8685746788978577
+     ],
+     [
+      0.23026400804519653,
+      -0.12466581165790558,
+      -0.9651098251342773,
+      -9.828424453735352
+     ],
+     [
+      -0.025940436869859695,
+      0.9906215667724609,
+      -0.13415028154850006,
+      0.48383307456970215
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.643,
+    "lens": 181,
+    "pixels": [
+     1050,
+     377
+    ],
+    "samples": 8,
+    "eye": [
+     0.233,
+     -1.0,
+     -0.139
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "f7398e37d8512caefba1ac34277b0d6a38819b2c1d35338c930491c9bcafb426",
+    "af1c97df1eff2d94eae074db3426add6aa76c7a1f2adf8b3a906ed6e7b0ab5e9"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/rim58R-pair.webp": "531aaa63abf0094849731cc5ebd18670d5d89fde7e77faa0474164dab06e5587",
+    "frames/V71/rim58R-pair.webp": "49a38d52db22c7d9785ced34be29978d6a6e9ddc7de3d8b41b2862c7ac33d05f"
+   }
+  },
+  "rim58L-pair-rake": {
+   "camera": {
+    "shot": "rim58L+^",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      -0.9727826118469238,
+      0.055925287306308746,
+      0.22487066686153412,
+      0.8685746788978577
+     ],
+     [
+      0.23026414215564728,
+      0.12466556578874588,
+      0.9651098251342773,
+      9.828424453735352
+     ],
+     [
+      0.025940420106053352,
+      0.9906214475631714,
+      -0.13415004312992096,
+      0.48383307456970215
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.643,
+    "lens": 181,
+    "pixels": [
+     1050,
+     377
+    ],
+    "samples": 8,
+    "eye": [
+     0.233,
+     1.0,
+     -0.139
+    ],
+    "sun": [
+     [
+      -0.1942293792963028,
+      -0.22479985654354095,
+      0.9548507332801819,
+      8.593656539916992
+     ],
+     [
+      0.9809561371803284,
+      -0.04451039433479309,
+      0.1890605092048645,
+      1.7015440464019775
+     ],
+     [
+      7.94733434617001e-09,
+      0.9733878374099731,
+      0.2291640341281891,
+      2.0624775886535645
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "fa0a992afc4852d3332c5b1fdca6a1db91c9602c028420c43ffb63510aa5a0ab",
+    "f0af9b9dd8eb121850e5008d9807faac5c7a8f9c67be7b428994649d3b49291f"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/rim58L-pair-rake.webp": "5cff233dff90ff91e8d4fa8f9189f025fb4d1dc45b47f3cbc9d4478d22c74592",
+    "frames/V71/rim58L-pair-rake.webp": "50bf9315aebbb317802c705331bba361ab7005e56edb066d8fbc0b499ab734d3"
+   }
+  },
+  "rim58R-pair-rake": {
+   "camera": {
+    "shot": "rim58R+^",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.9727823138237,
+      0.055925361812114716,
+      0.22487059235572815,
+      0.8685746788978577
+     ],
+     [
+      0.23026400804519653,
+      -0.12466581165790558,
+      -0.9651098251342773,
+      -9.828424453735352
+     ],
+     [
+      -0.025940436869859695,
+      0.9906215667724609,
+      -0.13415028154850006,
+      0.48383307456970215
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.643,
+    "lens": 181,
+    "pixels": [
+     1050,
+     377
+    ],
+    "samples": 8,
+    "eye": [
+     0.233,
+     -1.0,
+     -0.139
+    ],
+    "sun": [
+     [
+      0.19422906637191772,
+      -0.22479978203773499,
+      0.9548508524894714,
+      8.593656539916992
+     ],
+     [
+      0.9809561967849731,
+      0.04451023414731026,
+      -0.18906022608280182,
+      -1.7015440464019775
+     ],
+     [
+      6.117333839483763e-08,
+      0.9733878374099731,
+      0.22916391491889954,
+      2.0624775886535645
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "9c6d7dc3621a54368e98f956668ad5e777953c2575aa5789a6f9201230f0af35",
+    "86b65b1979e576b1e31628d9b19e175fabfa7c6fc9e36284f7a572462c26f583"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/rim58R-pair-rake.webp": "d7a52a6dc1203c61084554f7dc7c5ff77e50dcc2867214b341c783e93cf7feb6",
+    "frames/V71/rim58R-pair-rake.webp": "dde17f2223f9042da7818c39840fa853a62f59dbca525fc5ff4c2ec570330894"
+   }
+  },
+  "sgpWall-pair": {
+   "camera": {
+    "shot": "sgpWall+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.7787615060806274,
+      0.009282760322093964,
+      0.6272513270378113,
+      10.153091430664062
+     ],
+     [
+      0.6262494325637817,
+      0.04688652604818344,
+      -0.7782114744186401,
+      -16.050098419189453
+     ],
+     [
+      -0.03663358464837074,
+      0.9988570809364319,
+      0.030700096860527992,
+      1.9054254293441772
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 8.51382,
+    "lens": 76.776,
+    "pixels": [
+     1050,
+     305
+    ],
+    "samples": 8,
+    "eye": [
+     0.62725,
+     -0.77821,
+     0.0307
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 1.6399999856948853,
+    "apron": true,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "d8d2a60d52a2d7babbadae7637ae5499ccb91729235bf27a71896e38264e4a31",
+    "9c89d0cbf4fc90063afefa74443fedc52e3bd2dc256e4cdff59421fb838863be"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/sgpWall-pair.webp": "01bf00101b23f237db7980fd5cbbb81954110249fc362335bc9d5f8c5ddb4ce2",
+    "frames/V71/sgpWall-pair.webp": "96602349ef70c7651ac0d3272788fbe3ca4d70bbac0dea30f984e290fa5b04bd"
+   }
+  },
+  "panel25-pair": {
+   "camera": {
+    "shot": "panel25+",
+    "frame": 1,
+    "paired": true,
+    "pose": [
+     [
+      0.8649434447288513,
+      0.22274547815322876,
+      0.44973015785217285,
+      76.47667694091797
+     ],
+     [
+      0.4822157025337219,
+      -0.12053803354501724,
+      -0.8677203059196472,
+      -150.97860717773438
+     ],
+     [
+      -0.13907119631767273,
+      0.9673959612846375,
+      -0.2116699516773224,
+      -34.81605529785156
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 6.44623,
+    "lens": 965.367,
+    "pixels": [
+     1050,
+     434
+    ],
+    "samples": 8,
+    "eye": [
+     0.44973,
+     -0.86772,
+     -0.21167
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "3da1ca041954e3f748b5954706a1177e05baa317279b05574d53facfaa11e853",
+    "b655479ea4344892c8090d6f5ea4ad951350b87cea6fcd586c1ca0191d3c0323"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/panel25-pair.webp": "89c347dc9c3d9d4df9b16a2a00ae45d1a531f48cb6aaa3313906b1dc49c96f9e",
+    "frames/V71/panel25-pair.webp": "092f3e22e4c68ae32415e9d29d013f98f3f9f9e0484666288ad5304497d9e744"
+   }
+  },
+  "shelf70L-pair": {
+   "camera": {
+    "shot": "shelf70L+",
+    "frame": 601,
+    "paired": true,
+    "pose": [
+     [
+      -0.31861013174057007,
+      -0.05884931981563568,
+      -0.9460572600364685,
+      -4.898022174835205
+     ],
+     [
+      -0.9476922750473022,
+      0.03994316980242729,
+      0.31667613983154297,
+      2.9396464824676514
+     ],
+     [
+      0.01915234886109829,
+      0.9974673986434937,
+      -0.06849735230207443,
+      1.3526784181594849
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.38,
+    "lens": 98.0,
+    "pixels": [
+     1050,
+     702
+    ],
+    "samples": 8,
+    "eye": [
+     -0.953,
+     0.319,
+     -0.069
+    ],
+    "sun": [
+     [
+      -0.9121131896972656,
+      -0.3305262625217438,
+      0.24249103665351868,
+      2.182419538497925
+     ],
+     [
+      0.40993842482566833,
+      -0.7354210615158081,
+      0.5395426750183105,
+      4.855883598327637
+     ],
+     [
+      -2.242668939445025e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "9c2ca9cbdb1770f7b19f640f371e9d0c17c63b4cb3c8d6aa6e7fbf52e911ed62",
+    "270102b893b728ff9ab6415526e577cb8357c67b9cbc5eec46b35d7be621b345"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/shelf70L-pair.webp": "fb6caa03d7bc9d2a737683c0f09ebe6116a39c936065d0ace3e0db69803b80dc",
+    "frames/V71/shelf70L-pair.webp": "f38747aa36d04b72f4e67f483c411e6a9e8eddc1458d1da51c9c4bcf91a07662"
+   }
+  },
+  "shelf70R-pair": {
+   "camera": {
+    "shot": "shelf70R+",
+    "frame": 601,
+    "paired": true,
+    "pose": [
+     [
+      0.3186098039150238,
+      -0.05884933099150658,
+      -0.9460573792457581,
+      -4.898022174835205
+     ],
+     [
+      -0.9476923942565918,
+      -0.0399431511759758,
+      -0.3166758418083191,
+      -2.9396464824676514
+     ],
+     [
+      -0.01915235072374344,
+      0.9974673986434937,
+      -0.06849735230207443,
+      1.3526784181594849
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 1.38,
+    "lens": 98.0,
+    "pixels": [
+     1050,
+     702
+    ],
+    "samples": 8,
+    "eye": [
+     -0.953,
+     -0.319,
+     -0.069
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "e9bc2162c62b5ef6c7dff8eaa50f0caaae0781b395a10551c756cc0758808b18",
+    "dcbfb110e7cbdcb9971298c22351df5a80f66483bbe996ea7832893d920f6ee6"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/shelf70R-pair.webp": "1489cdd05e474ce5d7f6444b41abf2dc854b7cde12d083c683c979039b5cdce7",
+    "frames/V71/shelf70R-pair.webp": "8db25fd335f59c6e212ea9a09c665d444bb9b3e53afbd9a5d861aaa4a98f568d"
+   }
+  },
+  "rear54-pair": {
+   "camera": {
+    "shot": "rear54+",
+    "frame": 601,
+    "paired": true,
+    "pose": [
+     [
+      0.1590561866760254,
+      0.021009832620620728,
+      -0.9870458245277405,
+      -90.61299133300781
+     ],
+     [
+      -0.9870269298553467,
+      0.025542695075273514,
+      -0.15850943326950073,
+      -13.95034122467041
+     ],
+     [
+      0.021881558001041412,
+      0.9994528293609619,
+      0.024799995124340057,
+      4.7495622634887695
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 9.41918,
+    "lens": 340,
+    "pixels": [
+     1050,
+     438
+    ],
+    "samples": 8,
+    "eye": [
+     -0.98705,
+     -0.15851,
+     0.0248
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 1.6399999856948853,
+    "apron": true,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "09fd0af1e4c1c9c58feca8d0e78db56d6db3b763dc1aca471b8f1fde6de452a8",
+    "98ac147827f8a84e22c7b38b15f8bb43a93ca4f4467efab0e786cad956de75fd"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/rear54-pair.webp": "b35d6e3b4bfce28f74c4bf0065494a47fa9abc9b4f155ba7c2c331b7e327a30b",
+    "frames/V71/rear54-pair.webp": "6e6c896c1c7ecb26395c76d24aad176f7940498e8041c081c9f8f0c73ef6dc6c"
+   }
+  },
+  "bank36-pair": {
+   "camera": {
+    "shot": "bank36+",
+    "frame": 337,
+    "paired": true,
+    "pose": [
+     [
+      0.9943311810493469,
+      -0.017239103093743324,
+      0.10491973161697388,
+      38.142269134521484
+     ],
+     [
+      -0.03085997886955738,
+      -0.9910836815834045,
+      0.12961968779563904,
+      44.137630462646484
+     ],
+     [
+      0.10174965113401413,
+      -0.1321227252483368,
+      -0.9859974980354309,
+      -345.9724426269531
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 15.66349,
+    "lens": 810.0,
+    "pixels": [
+     1050,
+     591
+    ],
+    "samples": 8,
+    "eye": [
+     0.10492,
+     0.12962,
+     -0.986
+    ],
+    "sun": [
+     [
+      0.9816153645515442,
+      0.14195147156715393,
+      0.12759707868099213,
+      1.1483738422393799
+     ],
+     [
+      0.19086968898773193,
+      -0.7300360202789307,
+      -0.6562135219573975,
+      -5.905922889709473
+     ],
+     [
+      -1.2603288190859985e-08,
+      0.6685037016868591,
+      -0.7437087893486023,
+      -6.693378448486328
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "f301a8159eebe9d62e4722cd87253a64c3d61aa44bc8db7b54eae49d6685193f",
+    "0d819da46ffa379713a759d45c2e9ef7ba77c132483bbd420d3cc8d3002f9c27"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/bank36-pair.webp": "8d2caa86f52d64c2eb752a83b3f4e8857d00c8c2435c6bf63f8b441659e59dbd",
+    "frames/V71/bank36-pair.webp": "1eb92f981d7294f22e0f0e0262fb396616831ec4083ac86cd525c48148d73cb3"
+   }
+  },
+  "bank36": {
+   "camera": {
+    "shot": "bank36",
+    "frame": 337,
+    "paired": false,
+    "pose": [
+     [
+      0.9943311810493469,
+      -0.017239103093743324,
+      0.10491973161697388,
+      38.142269134521484
+     ],
+     [
+      -0.03085997886955738,
+      -0.9910836815834045,
+      0.12961968779563904,
+      44.137630462646484
+     ],
+     [
+      0.10174965113401413,
+      -0.1321227252483368,
+      -0.9859974980354309,
+      -345.9724426269531
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 15.66349,
+    "lens": 810.0,
+    "pixels": [
+     1050,
+     591
+    ],
+    "samples": 8,
+    "eye": [
+     0.10492,
+     0.12962,
+     -0.986
+    ],
+    "sun": [
+     [
+      0.9816153645515442,
+      0.14195147156715393,
+      0.12759707868099213,
+      1.1483738422393799
+     ],
+     [
+      0.19086968898773193,
+      -0.7300360202789307,
+      -0.6562135219573975,
+      -5.905922889709473
+     ],
+     [
+      -1.2603288190859985e-08,
+      0.6685037016868591,
+      -0.7437087893486023,
+      -6.693378448486328
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "2e1ee98a1e3581bfa790a2ab269782b91044e11680ebedf5d02fa29814512929",
+    "5d8f8968c40e0612879ad70718c3687f7c28c68639235cb3b0ee770068352306"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/bank36.webp": "6ccc4ebe03082a8b66b0c8a7488224a0d47cbb9287f6808264c21222e6503fb6",
+    "frames/V71/bank36.webp": "9f17105cbddee656a92fdfa7e8c705c62ad85d32c01477740fef668c66ef24e2"
+   }
+  },
+  "return841-pair": {
+   "camera": {
+    "shot": "return841+",
+    "frame": 337,
+    "paired": true,
+    "pose": [
+     [
+      0.9913538098335266,
+      -0.002027894603088498,
+      -0.1312004029750824,
+      -32.73524475097656
+     ],
+     [
+      -0.1312110722064972,
+      -0.024041932076215744,
+      -0.9910628795623779,
+      -244.89759826660156
+     ],
+     [
+      -0.0011445399140939116,
+      0.9997088313102722,
+      -0.02410014346241951,
+      -2.8019936084747314
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "span": 13.66742,
+    "lens": 650,
+    "pixels": [
+     1050,
+     591
+    ],
+    "samples": 8,
+    "eye": [
+     -0.1312,
+     -0.99106,
+     -0.0241
+    ],
+    "sun": [
+     [
+      0.9121131896972656,
+      -0.33052632212638855,
+      0.24249106645584106,
+      2.182419538497925
+     ],
+     [
+      0.4099384844303131,
+      0.7354210615158081,
+      -0.5395426750183105,
+      -4.855883598327637
+     ],
+     [
+      2.24266916148963e-09,
+      0.5915303826332092,
+      0.8062826991081238,
+      7.256545066833496
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "world": 0.6269999742507935,
+    "key": 3.1500000953674316,
+    "fill": 0.8579999804496765,
+    "apron": false,
+    "blender": "5.1.1"
+   },
+   "raw": [
+    "2e015b3bbe4f1b2e18ff7221e03031f25717d524478a80e7aa36701704451996",
+    "ccbf3ef101aab7bd0aab92e39030a38763c1c7fb94936f89b1d7c65d9883fd51"
+   ],
+   "capture_scripts": [
+    "13c2476ac1254c4cfc66518efbf25bb0c77eafda148763f35ab49f09d1c599e5",
+    "7b2d768ff316f654582aa9ccbe863e435deaa2e7b6d9802bd12ec9e2118b3def"
+   ],
+   "files": {
+    "frames/V70/return841-pair.webp": "d7ccc7f4e9b4b693bf110c958e87d4b8fd71c1ee65a4ea426e33ffc4f321621e",
+    "frames/V71/return841-pair.webp": "846937654401db293a9fbefabb50164cb16aef95449125167abfc28cca7a7059"
+   }
+  }
+ },
+ "modules": {
+  "build.py": "00ff9b236eaff3950dff117b19821441ae198d1dd1caf58f799846dcd556b2d2",
+  "wall_edge.py": "0f6a3234bd4b6f0c32c4706a48681f4e1f72133fdb8112b93cb699e070f00a7f",
+  "weather.py": "9b87939185c068084b768171032e057d0cb0f15765a76eea1fcacd869930fdd8",
+  "tank_wall.py": "411d1121153d6e5016809ed36bbaf008cd5597e532709533d0b97ff2de6ccc58",
+  "tank_paint.py": "0a97512c767856b17487c76314947bb611c99ca3d76f545210e854801529fe67",
+  "coating.py": "297c8c82b3ad8c68cbcb10ed136a5cd73cf612f2768497becc2ca4795b88953d",
+  "shell_finish.py": "f2cc0c586699e7e8f3a907a559037e05378989ea3d2bc4232ece542ae033596c",
+  "side_trim.py": "212ac73f1f4ceb3ecef47c173d14b308efe554e732b16067007091aeba1bbcbb"
+ },
+ "tests": {
+  "audit.py": "54c4bed1f26ae21b81d702ee7e554eb43530cfda3aff345691080f801c29db5d",
+  "verify.py": "6ef24f40ae6b1c0f0b43365eeea6b101aa5b4b512e21dc362ffc533522da5935",
+  "motion_test.py": "9bd89f53c369cffbf5973af401f15b2cb5a14a0c2fc7f9d3b9c30270e1866385",
+  "interfaces.py": "88fd29f04c69357703e8bda89472e9d92248a5b8d45c8d36c2fdb9b05c4a1b1c"
+ }
+}

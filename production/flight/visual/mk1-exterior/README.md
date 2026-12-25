@@ -365,3 +365,7 @@ Generate `V69-spine.png` with `rise_satin.py` on the private directory containin
 ## V70 · Tank wall profile
 
 Apply `wall_edge` to V69. The two optional sides share `TankBlend`. The local coordinates assume the V19 display transforms. Inspect `side70SG+`, `side70JO+` and `side70AW+` with the `join70` unshifted crops, both `trail70` corners, `flare70SG+` and `rear54+` for overlap. Check the clean `bank36` control and rerun the wing tests with the optional pair. [Evidence and uncertainty](../../../evidence/mk1-exterior/log/V70.md).
+
+## V71 · Folded side strips
+
+Generate `V71-strip.png` with `fair_ink.py` on the private art directory containing `V58-bands.png`. Apply `side_trim` on V70. Only the side strips and their dedicated UV corners move. Inspect `rail71SG+`, `rail71JO+` and `rail71AW+` with the corresponding `flash71` views. Check `inner71`, `out71`, `end71` on both sides and `out71L+^` and `out71R+^` for a diagonal on the face or marks resembling flat ink. [Study and review](../../../evidence/mk1-exterior/log/V71.md).

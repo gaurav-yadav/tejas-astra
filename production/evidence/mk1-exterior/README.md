@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V70** · A tighter forward edge and a shallower rear sweep above the tanks
+**Current file · V71** · Folded side strip and broken highlights below the wing
 
 ```text
-e8c1fafaca476b05da576ee314aa6f797fadffd15629e625a8f327879e6890da
+cc5a0be40f38c2397afd90114bebeccc4deceea2a27f961a0e2b1ee8139699e6
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V71](log/V71.md) | Folded side strip and broken highlights below the wing | [36 matched pairs](review.html#V71/rail71SG-pair/photo) · [First still](frames/V71/rail71SG-pair.webp) | [File and checks](log/V71.json) |
 | [V70](log/V70.md) | A tighter forward edge and a shallower rear sweep above the tanks | [36 matched pairs](review.html#V70/side70SG-pair/photo) · [First still](frames/V70/side70SG-pair.webp) | [File and checks](log/V70.json) |
 | [V69](log/V69.md) | A narrower upper scoop and broken sheen across the rise | [31 matched pairs](review.html#V69/peak69AW-pair/photo) · [First still](frames/V69/peak69AW-pair.webp) | [File and checks](log/V69.json) |
 | [V68](log/V68.md) | The slanted scoops beside the spine | [30 matched pairs](review.html#V68/hood68AW-pair/photo) · [First still](frames/V68/hood68AW-pair.webp) | [File and checks](log/V68.json) |
