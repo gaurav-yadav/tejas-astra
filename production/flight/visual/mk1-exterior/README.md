@@ -237,3 +237,7 @@ Run `ventral_field_art.py` and then `ventral_panel_art.py` after the V12 web art
 ## V39 · Upper wing reflection
 
 Run `rim_light_art.py` with project Python, then apply `rim_light` to V38. It reads the existing wing registration on both sides. Check `'right39+'`, `'left39+'` and `'early39+'` against the [reference notes and trial](../../../evidence/mk1-exterior/log/V39.md). Compare the fixed bank in `'sun39+'` and `'not39+'`, `'dim39~'` and both `bay39` views at 373 and 421. The thin line is a reflection and should fade in shade.
+
+## V40 · Shoulder grilles
+
+Run `shoulder_grille` on V39, then reopen with `grille_check.py` alongside the usual checks. The script reads the parent mesh locally and checks all retained faces, both ends of each blade, the tips, the surrounding surfaces and three samples through each gap. In `photos.py` compare `'port40+'`, `'flight40+'`, `sun40`, `hot40` and both `aft40` views. See [the V40 notes](../../../evidence/mk1-exterior/log/V40.md) for the photo limits, blade trials and the distinction between the body opening and the low relief below it.

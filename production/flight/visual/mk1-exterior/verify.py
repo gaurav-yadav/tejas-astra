@@ -685,6 +685,43 @@ def review(name,parent):
     added=sorted(set(b['objects'])-set(p['objects']))
     assert added==rec['added']
     changed=delta(p['geometry'],b['geometry'])
+    grille=None
+    if 'shoulder_grille' in rec['modules']:
+        assert rec['modules']==['shoulder_grille'] and not added
+        stems=['Oval','OvalRim',*('OvalBar'+str(j) for j in range(-2,3))]
+        body='SM_TJ_Body'
+        meshes=[body,'SM_TJ_Oval_L','SM_TJ_Oval_R']
+        assert changed==sorted([body]+['SM_TJ_'+k+'_'+s for s in 'LR'for k in stems])
+        for k in ('topology','face_slots','uv'):
+            assert delta(p[k],b[k])==meshes
+        assert delta(p['materials'],b['materials'])==changed
+        for k in ('images','packed','objects','actions','owners','visibility','transforms'):
+            assert p[k]==b[k],k
+        assert not delta(p['material_digests'],b['material_digests'])
+        assert set(b['material_digests'])-set(p['material_digests'])=={
+            'M_TJ_V40_'+k for k in ('Rim','Side','Shade','Bar')}
+        assert b['topology'][body]['boundary_edges']==p['topology'][body]['boundary_edges']==126
+        assert [q[0]for q in p['uv'][body]['layers']]==[q[0]for q in b['uv'][body]['layers']]
+        grille=read(W/f'tests/{name}-grille.json')
+        assert grille['source']==b['source']
+        assert grille['script']==sha(Path(__file__).with_name('grille_check.py'))
+        patch=grille['body']
+        assert patch['removed']==[696,697,708,709,736,737,748,749]
+        assert patch['parent']==p['source'] and patch['retained']==2042 and patch['added']==1152
+        assert patch['moved']==[737,749] and patch['uv_error']==0 and patch['layers']==7
+        assert patch['normal_error']<.00053
+        for key in meshes[1:]:
+            side=grille['sides'][key[-1]]
+            topo=b['topology'][key]
+            assert topo['islands']==5 and topo['signed_volume']>0 and not topo['nonmanifold_edges']
+            assert side['seats']==list(range(5)) and not side['review']
+            assert side['parts']['count']==side['parts']['attached']
+            assert [r['vanes']for r in side['caps']]==[[j] for j in range(5)]
+            assert all(len(r['seats'])==2 and min(r['seats'])>.0001 for r in side['caps'])
+            assert not any(side['clearances'].values()) and not any(side['self'].values())
+            assert side['smallest_blade_uv']>.0001
+            assert len(side['samples'])==18 and all(
+                r['correct_side'] and not r['others'] for r in side['samples'])
     if 'ventral_panels' in rec['modules']:
         label='SM_TJ_V2_Belly_Rear'
         assert rec['modules']==['ventral_panels','ventral_finish'] and not added and changed==[label]
@@ -926,7 +963,7 @@ def review(name,parent):
                 mesh_triangle_delta=count(b)-count(p),changed_existing_materials=delta(p['material_digests'],b['material_digests']),
                 preserved=dict(actions=len(a['actions']),cabin_objects=len(cabin),cabin_materials=len(finishes),
                                original_packed_images=len(a['packed']),camera=b['scene']['camera']),
-                sampled_motion=motions,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,step=step,interfaces={key:len(q) for key,q in joints['frames'].items()},
+                sampled_motion=motions,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,step=step,grille=grille,interfaces={key:len(q) for key,q in joints['frames'].items()},
                 local_flags=0,open='Image review required. Sampled poses and nominated contacts only. DCS, LOD and export untested.')
 if __name__=='__main__':
     name,parent=sys.argv[1:]

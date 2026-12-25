@@ -1,5 +1,540 @@
 const BOOK=[
  {
+  "id": "V40",
+  "from": "V39",
+  "title": "Two recessed shoulder grilles above the wing roots",
+  "short": "Shoulder grilles",
+  "sha": "b4371166d37efc531729c8c4ab86c659cc5f58697fefa0afd91e40fa0b79f822",
+  "shots": [
+   {
+    "id": "port40-pair",
+    "title": "01:48 · Port grille",
+    "note": "Compare the dark interior and five blade edges behind the broken red stencil. Follow the lower edge against the body.",
+    "limit": "Local fit on the grille and paint. The red outline is distorted by curvature. The top corner remains too high.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0108.jpg",
+     "crop": [
+      176,
+      275,
+      990,
+      388
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:47.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=107s"
+    },
+    "old": "frames/V39/port40-pair.webp",
+    "now": "frames/V40/port40-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     470
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flight40-pair",
+    "title": "14:01 · Right shoulder",
+    "note": "The yellow 2, the grille and the red marking run along the body above the separate tapered relief.",
+    "limit": "The grille drives this local fit. It will agree more closely than the adjoining ramp or red mark.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      2090,
+      1192,
+      441,
+      191
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V39/flight40-pair.webp",
+    "now": "frames/V40/flight40-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1200,
+     520
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sun40",
+    "title": "04:37 · Across the blades",
+    "note": "In hard light, the inner side faces become visible across the bottom of the opening. Look for the bright left corner and shadow at the top.",
+    "limit": "The camera and light are estimates. The aircraft shadow cuts across the real shoulder at a different position.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0277.jpg",
+     "crop": [
+      120,
+      1120,
+      990,
+      384
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:36.99",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=276s"
+    },
+    "old": "frames/V39/sun40.webp",
+    "now": "frames/V40/sun40.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     465
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "oval40-pair",
+    "title": "Port · Rim and gaps",
+    "note": "Look past each blade at the darker floor, especially in the wider openings at either end.",
+    "limit": "Motion blur softens the photographed edges. Exposure and precise spacing are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0108.jpg",
+     "crop": [
+      423,
+      353,
+      411,
+      229
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:47.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=107s"
+    },
+    "old": "frames/V39/oval40-pair.webp",
+    "now": "frames/V40/oval40-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     669
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "angle40-pair",
+    "title": "Starboard · Dark field",
+    "note": "Follow the thin edge from above the yellow mark to the lower tip of the red stencil.",
+    "limit": "The detail crop contains fewer than two hundred source pixels across. Enlarging it adds no new evidence.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      2217,
+      1234,
+      172,
+      97
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V39/angle40-pair.webp",
+    "now": "frames/V40/angle40-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1200,
+     677
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "hot40",
+    "title": "Facing the light",
+    "note": "The five blade faces pick up sunlight. The rounded end on the left changes value as the light moves.",
+    "limit": "View angle and reflectance are coupled. Exact depth and blade angle are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0277.jpg",
+     "crop": [
+      387,
+      1223,
+      319,
+      242
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:36.99",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=276s"
+    },
+    "old": "frames/V39/hot40.webp",
+    "now": "frames/V40/hot40.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     910
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "return841-pair",
+    "title": "14:01 · Whole aircraft",
+    "note": "Locate the small dark opening between the canopy and swept shoulder.",
+    "limit": "Overall aircraft fit from the return pass. The fictional serial and optional stores differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V39/return841-pair.webp",
+    "now": "frames/V40/return841-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1200,
+     675
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "over40-pair",
+    "title": "14:01 · Shoulder relationship",
+    "note": "Keep the wing-root relief, the yellow 2 and the short raised point forward of the stencil in view.",
+    "limit": "Crop of the overall camera. The height of the wing and the outline of the low ramp remain open.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1734,
+      1123,
+      1210,
+      401
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V39/over40-pair.webp",
+    "now": "frames/V40/over40-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1200,
+     398
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "whole40-pair",
+    "title": "14:01 · Across the wing",
+    "note": "Read the oval as one dark accent between the cockpit and the line of upper fittings.",
+    "limit": "The wider view still has a vertical discrepancy. Individual panel positions are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      913,
+      1060,
+      2032,
+      425
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V39/whole40-pair.webp",
+    "now": "frames/V40/whole40-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1200,
+     251
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "view40L",
+    "title": "Port · Wing root",
+    "note": "Inspect the relationship between the opening and the lower contour at the wing root.",
+    "limit": "The low relief and red markings retain the V39 geometry in this comparison.",
+    "ref": null,
+    "old": "frames/V39/view40L.webp",
+    "now": "frames/V40/view40L.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     636
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "view40R",
+    "title": "Starboard · Wing root",
+    "note": "Inspect the relationship between the opening and the lower contour at the wing root.",
+    "limit": "The low relief and red markings retain the V39 geometry in this comparison.",
+    "ref": null,
+    "old": "frames/V39/view40R.webp",
+    "now": "frames/V40/view40R.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     636
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shoulder",
+    "title": "Canopy and shoulder",
+    "note": "Follow the highlight from the grille forward along the upper fuselage.",
+    "limit": "Context camera. The cockpit is unchanged.",
+    "ref": null,
+    "old": "frames/V39/shoulder.webp",
+    "now": "frames/V40/shoulder.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     649
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shoulder-rake",
+    "title": "Shoulder in grazing light",
+    "note": "Check the shoulder shade immediately around the two ends of the opening.",
+    "limit": "Oblique artificial light makes hard transitions easier to see.",
+    "ref": null,
+    "old": "frames/V39/shoulder-rake.webp",
+    "now": "frames/V40/shoulder-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     649
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "sideL-pair",
+    "title": "Left · Parked aircraft",
+    "note": "Check how prominent the small grille looks on the whole aircraft.",
+    "limit": "Fixed side comparison with the optional pair visible.",
+    "ref": null,
+    "old": "frames/V39/sideL-pair.webp",
+    "now": "frames/V40/sideL-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     425
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sideR-pair",
+    "title": "Right · Parked aircraft",
+    "note": "Check how prominent the small grille looks on the whole aircraft.",
+    "limit": "Fixed side comparison with the optional pair visible.",
+    "ref": null,
+    "old": "frames/V39/sideR-pair.webp",
+    "now": "frames/V40/sideR-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     425
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "oval40L",
+    "title": "Port · Across the opening",
+    "note": "Inspect the five blade edges and the curved opening.",
+    "limit": "Detail light. This view enlarges the original painted geometry around the opening.",
+    "ref": null,
+    "old": "frames/V39/oval40L.webp",
+    "now": "frames/V40/oval40L.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     811
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "oval40R",
+    "title": "Starboard · Across the opening",
+    "note": "Inspect the five blade edges and the curved opening.",
+    "limit": "Detail light. This view enlarges the original painted geometry around the opening.",
+    "ref": null,
+    "old": "frames/V39/oval40R.webp",
+    "now": "frames/V40/oval40R.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     811
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lip40L",
+    "title": "Port · Low oblique",
+    "note": "Check that the blade fronts stay inside the visible rim.",
+    "limit": "Artificial inspection angle above the low relief.",
+    "ref": null,
+    "old": "frames/V39/lip40L.webp",
+    "now": "frames/V40/lip40L.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     809
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lip40R",
+    "title": "Starboard · Low oblique",
+    "note": "Check that the blade fronts stay inside the visible rim.",
+    "limit": "Artificial inspection angle above the low relief.",
+    "ref": null,
+    "old": "frames/V39/lip40R.webp",
+    "now": "frames/V40/lip40R.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     809
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft40L",
+    "title": "Port · From behind",
+    "note": "Follow the side wall around the far end of the opening.",
+    "limit": "The amount of visible blade face depends strongly on the viewing angle.",
+    "ref": null,
+    "old": "frames/V39/aft40L.webp",
+    "now": "frames/V40/aft40L.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     767
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft40R",
+    "title": "Starboard · From behind",
+    "note": "Follow the side wall around the far end of the opening.",
+    "limit": "The amount of visible blade face depends strongly on the viewing angle.",
+    "ref": null,
+    "old": "frames/V39/aft40R.webp",
+    "now": "frames/V40/aft40R.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     767
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "oval40L-rake",
+    "title": "Port · Across the light",
+    "note": "Look for creasing or a hard step extending onto the fuselage.",
+    "limit": "Grazing light chosen for shading review only.",
+    "ref": null,
+    "old": "frames/V39/oval40L-rake.webp",
+    "now": "frames/V40/oval40L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     811
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "oval40R-rake",
+    "title": "Starboard · Across the light",
+    "note": "Look for creasing or a hard step extending onto the fuselage.",
+    "limit": "Grazing light chosen for shading review only.",
+    "ref": null,
+    "old": "frames/V39/oval40R-rake.webp",
+    "now": "frames/V40/oval40R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     811
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "glance40L",
+    "title": "Port · Looking aft",
+    "note": "Check where the rim disappears against the shoulder.",
+    "limit": "The right shoulder has a small fitting forward of the stencil. The left and right surrounds differ.",
+    "ref": null,
+    "old": "frames/V39/glance40L.webp",
+    "now": "frames/V40/glance40L.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     698
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "glance40R",
+    "title": "Starboard · Looking aft",
+    "note": "Check where the rim disappears against the shoulder.",
+    "limit": "The right shoulder has a small fitting forward of the stencil. The left and right surrounds differ.",
+    "ref": null,
+    "old": "frames/V39/glance40R.webp",
+    "now": "frames/V40/glance40R.webp",
+    "frame": 1,
+    "pixels": [
+     1200,
+     698
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V39",
   "from": "V38",
   "title": "Interrupted highlights along both upper wing breaks",
