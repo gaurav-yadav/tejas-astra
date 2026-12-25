@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V68** · The slanted scoops beside the spine
+**Current file · V69** · A narrower upper scoop and broken sheen across the rise
 
 ```text
-ac34765e4baa0cc3e4b5f20c86f92becbe51d463949270743fdef4fb48aad709
+378cc57d475a1f03834392ca3cac664d6ff8f7d87650262778a419c85b63d741
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V69](log/V69.md) | A narrower upper scoop and broken sheen across the rise | [31 matched pairs](review.html#V69/peak69AW-pair/photo) · [First still](frames/V69/peak69AW-pair.webp) | [File and checks](log/V69.json) |
 | [V68](log/V68.md) | The slanted scoops beside the spine | [30 matched pairs](review.html#V68/hood68AW-pair/photo) · [First still](frames/V68/hood68AW-pair.webp) | [File and checks](log/V68.json) |
 | [V67](log/V67.md) | Raised details ahead of the main gear | [24 matched pairs](review.html#V67/both67A33-pair/photo) · [First still](frames/V67/both67A33-pair.webp) | [File and checks](log/V67.json) |
 | [V66](log/V66.md) | Two soft tones below the nose | [28 matched pairs](review.html#V66/chin66A33-pair/photo) · [First still](frames/V66/chin66A33-pair.webp) | [File and checks](log/V66.json) |

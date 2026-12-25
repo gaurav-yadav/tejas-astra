@@ -1,5 +1,790 @@
 const BOOK=[
  {
+  "id": "V69",
+  "from": "V68",
+  "title": "A narrower upper scoop and broken sheen across the rise",
+  "short": "Upper scoop",
+  "sha": "378cc57d475a1f03834392ca3cac664d6ff8f7d87650262778a419c85b63d741",
+  "shots": [
+   {
+    "id": "peak69AW-pair",
+    "title": "01:44.021 · Opening",
+    "note": "Follow the dark opening, surface break and the little highlights that interrupt the curve toward the lower line.",
+    "limit": "Left · LA-5022. Framing moved 39 source pixels right and 6 up. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      863,
+      0,
+      438,
+      197
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V68/peak69AW-pair.webp",
+    "now": "frames/V69/peak69AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     455
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "peak69FW-pair",
+    "title": "01:40.017 · Opening",
+    "note": "Look at the opening against the sky and the low slope where its lip blends into the rise. The changing view affects the width.",
+    "limit": "Left · LA-5022. Framing moved 203 source pixels right and 11 down. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1260,
+      356,
+      405,
+      324
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V68/peak69FW-pair.webp",
+    "now": "frames/V69/peak69FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     810
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "peak69RV-pair",
+    "title": "14:01.007 · Opening",
+    "note": "The opposite side gives a thin dark corner in front of the long roof. Compare its depth and the spot at the top of the rise.",
+    "limit": "Right · LA-5021. Framing moved 64 source pixels left. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1070,
+      1075,
+      425,
+      160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V68/peak69RV-pair.webp",
+    "now": "frames/V69/peak69RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     381
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "join69BR-pair",
+    "title": "01:45.522 · Transverse seam",
+    "note": "Trace the narrow reflection up to the seam. At this angle the short diagonal in the photo is sharper and breaks earlier.",
+    "limit": "Left · LA-5022. Framing moved 76 source pixels right and 20 down. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      998,
+      0,
+      771,
+      353
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V68/join69BR-pair.webp",
+    "now": "frames/V69/join69BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     463
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fold69AW-pair",
+    "title": "01:44.021 · Rise",
+    "note": "Follow the dark opening, surface break and the little highlights that interrupt the curve toward the lower line.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      813,
+      0,
+      936,
+      457
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V68/fold69AW-pair.webp",
+    "now": "frames/V69/fold69AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     494
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fold69FW-pair",
+    "title": "01:40.017 · Rise",
+    "note": "Look at the opening against the sky and the low slope where its lip blends into the rise. The changing view affects the width.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1157,
+      302,
+      1030,
+      516
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V68/fold69FW-pair.webp",
+    "now": "frames/V69/fold69FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     507
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fold69RV-pair",
+    "title": "14:01.007 · Rise",
+    "note": "The opposite side gives a thin dark corner in front of the long roof. Compare its depth and the spot at the top of the rise.",
+    "limit": "Right · LA-5021. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      860,
+      975,
+      895,
+      378
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V68/fold69RV-pair.webp",
+    "now": "frames/V69/fold69RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     427
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fold69BR-pair",
+    "title": "01:45.522 · Rise",
+    "note": "Trace the narrow reflection up to the seam. At this angle the short diagonal in the photo is sharper and breaks earlier.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      1260,
+      469
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V68/fold69BR-pair.webp",
+    "now": "frames/V69/fold69BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     377
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "shine69BR-pair",
+    "title": "01:45.522 · Second sun angle",
+    "note": "A second light angle tests whether the surface reads as a curve when the reflection moves away from the reference position.",
+    "limit": "Left · LA-5022. Framing moved 76 source pixels right and 20 down. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      998,
+      0,
+      771,
+      353
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V68/shine69BR-pair.webp",
+    "now": "frames/V69/shine69BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     463
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "shine69AW-pair",
+    "title": "01:44.021 · Second sun angle",
+    "note": "A second light angle tests whether the surface reads as a curve when the reflection moves away from the reference position.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      813,
+      0,
+      936,
+      457
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V68/shine69AW-pair.webp",
+    "now": "frames/V69/shine69AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     494
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "skin69AW-pair",
+    "title": "01:44.021 · 48 · Port side",
+    "note": "Follow the dark opening, surface break and the little highlights that interrupt the curve toward the lower line.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      464,
+      0,
+      3376,
+      1056
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V68/skin69AW-pair.webp",
+    "now": "frames/V69/skin69AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     317
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint69BR-pair",
+    "title": "01:45.522 · Long highlight",
+    "note": "Trace the narrow reflection up to the seam. At this angle the short diagonal in the photo is sharper and breaks earlier.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      3360,
+      900
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V68/glint69BR-pair.webp",
+    "now": "frames/V69/glint69BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     271
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "gleam55AW-pair",
+    "title": "Scoop in low sun",
+    "note": "Earlier camera and lighting. Compare the light on the rise with the end of the brow, and check how much of the rim remains visible.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      813,
+      0,
+      936,
+      457
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V68/gleam55AW-pair.webp",
+    "now": "frames/V69/gleam55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     494
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rise55AW-pair",
+    "title": "Rise below the scoop",
+    "note": "Earlier camera and lighting. Compare the light on the rise with the end of the brow, and check how much of the rim remains visible.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      813,
+      0,
+      936,
+      457
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V68/rise55AW-pair.webp",
+    "now": "frames/V69/rise55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     494
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "join29-pair",
+    "title": "Closer · Upper break",
+    "note": "Earlier camera and lighting. Compare the light on the rise with the end of the brow, and check how much of the rim remains visible.",
+    "limit": "Earlier full fit. The undercut, light direction and number of weathered spots are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      1260,
+      469
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V68/join29-pair.webp",
+    "now": "frames/V69/join29-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1012,
+     377
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bar55FW-pair",
+    "title": "Port · Earlier pass",
+    "note": "The edge and the bright insert are unchanged. This earlier view gives some context behind the new surface.",
+    "limit": "Earlier 01:40 camera. Shifted 54 source pixels left to compare the cluster and the aft edge.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      2020,
+      523,
+      1043,
+      492
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V68/bar55FW-pair.webp",
+    "now": "frames/V69/bar55FW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     477
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "side55AW-pair",
+    "title": "48 · Left fin base",
+    "note": "Earlier camera and lighting. Compare the light on the rise with the end of the brow, and check how much of the rim remains visible.",
+    "limit": "Local fit to the port rise, silver insert and mark, with estimated sun direction. The wing opening and small marks drift.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      464,
+      0,
+      3376,
+      1056
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V69/before-side55AW-pair.webp",
+    "now": "frames/V69/side55AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     317
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "finFly-pair",
+    "title": "Opposite side · Original fit",
+    "note": "Earlier camera and lighting. Compare the light on the rise with the end of the brow, and check how much of the rim remains visible.",
+    "limit": "Earlier full fit. The undercut, light direction and number of weathered spots are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      173,
+      1108,
+      1410,
+      364
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V69/before-finFly-pair.webp",
+    "now": "frames/V69/finFly-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     261
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fortyEight-pair",
+    "title": "48 · Original fit",
+    "note": "Earlier camera and lighting. Compare the light on the rise with the end of the brow, and check how much of the rim remains visible.",
+    "limit": "Earlier full fit. The undercut, light direction and number of weathered spots are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      112,
+      0,
+      3550,
+      1430
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V69/before-fortyEight-pair.webp",
+    "now": "frames/V69/fortyEight-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     408
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "metal19",
+    "title": "Different serial",
+    "note": "Earlier camera and lighting. Compare the light on the rise with the end of the brow, and check how much of the rim remains visible.",
+    "limit": "LA-5019 from behind. Bright reflection, cropped return and a different serial.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0296.jpg",
+     "crop": [
+      2620,
+      380,
+      760,
+      456
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:56.004",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=296s"
+    },
+    "old": "frames/V69/before-metal19.webp",
+    "now": "frames/V69/metal19.webp",
+    "frame": 1,
+    "pixels": [
+     1012,
+     607
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "near69L",
+    "title": "Left · From the front",
+    "note": "Check both corners of the mouth, the low inner return and the transition at the foot.",
+    "limit": "Studio inspection of the saved mesh. Exact mouth dimensions, individual surface marks and finish are uncertain.",
+    "ref": null,
+    "old": "frames/V68/near69L.webp",
+    "now": "frames/V69/near69L.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     600
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "near69R",
+    "title": "Right · From the front",
+    "note": "Check both corners of the mouth, the low inner return and the transition at the foot.",
+    "limit": "Studio inspection of the saved mesh. Exact mouth dimensions, individual surface marks and finish are uncertain.",
+    "ref": null,
+    "old": "frames/V68/near69R.webp",
+    "now": "frames/V69/near69R.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     600
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "near69L-rake",
+    "title": "Left · From the front · Rake",
+    "note": "Check both corners of the mouth, the low inner return and the transition at the foot.",
+    "limit": "Studio inspection of the saved mesh. Exact mouth dimensions, individual surface marks and finish are uncertain.",
+    "ref": null,
+    "old": "frames/V68/near69L-rake.webp",
+    "now": "frames/V69/near69L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     600
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "near69R-rake",
+    "title": "Right · From the front · Rake",
+    "note": "Check both corners of the mouth, the low inner return and the transition at the foot.",
+    "limit": "Studio inspection of the saved mesh. Exact mouth dimensions, individual surface marks and finish are uncertain.",
+    "ref": null,
+    "old": "frames/V68/near69R-rake.webp",
+    "now": "frames/V69/near69R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     600
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "neck69L",
+    "title": "Left · Along the rise",
+    "note": "Check the crest against the adjacent skin, the changing highlight and the taper into the larger fairing.",
+    "limit": "Studio inspection of the saved mesh. Exact mouth dimensions, individual surface marks and finish are uncertain.",
+    "ref": null,
+    "old": "frames/V68/neck69L.webp",
+    "now": "frames/V69/neck69L.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     521
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "neck69R",
+    "title": "Right · Along the rise",
+    "note": "Check the crest against the adjacent skin, the changing highlight and the taper into the larger fairing.",
+    "limit": "Studio inspection of the saved mesh. Exact mouth dimensions, individual surface marks and finish are uncertain.",
+    "ref": null,
+    "old": "frames/V68/neck69R.webp",
+    "now": "frames/V69/neck69R.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     521
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "neck69L-rake",
+    "title": "Left · Along the rise · Rake",
+    "note": "Check the crest against the adjacent skin, the changing highlight and the taper into the larger fairing.",
+    "limit": "Studio inspection of the saved mesh. Exact mouth dimensions, individual surface marks and finish are uncertain.",
+    "ref": null,
+    "old": "frames/V68/neck69L-rake.webp",
+    "now": "frames/V69/neck69L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     521
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "neck69R-rake",
+    "title": "Right · Along the rise · Rake",
+    "note": "Check the crest against the adjacent skin, the changing highlight and the taper into the larger fairing.",
+    "limit": "Studio inspection of the saved mesh. Exact mouth dimensions, individual surface marks and finish are uncertain.",
+    "ref": null,
+    "old": "frames/V68/neck69R-rake.webp",
+    "now": "frames/V69/neck69R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     521
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "level69",
+    "title": "Head-on",
+    "note": "Check both corners of the mouth, the low inner return and the transition at the foot.",
+    "limit": "Studio inspection of the saved mesh. Exact mouth dimensions, individual surface marks and finish are uncertain.",
+    "ref": null,
+    "old": "frames/V68/level69.webp",
+    "now": "frames/V69/level69.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     553
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sky69",
+    "title": "Across the top",
+    "note": "Check the crest against the adjacent skin, the changing highlight and the taper into the larger fairing.",
+    "limit": "Studio inspection of the saved mesh. Exact mouth dimensions, individual surface marks and finish are uncertain.",
+    "ref": null,
+    "old": "frames/V68/sky69.webp",
+    "now": "frames/V69/sky69.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     533
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hump69",
+    "title": "Rear quarter",
+    "note": "Check the crest against the adjacent skin, the changing highlight and the taper into the larger fairing.",
+    "limit": "Studio inspection of the saved mesh. Exact mouth dimensions, individual surface marks and finish are uncertain.",
+    "ref": null,
+    "old": "frames/V68/hump69.webp",
+    "now": "frames/V69/hump69.webp",
+    "frame": 337,
+    "pixels": [
+     1012,
+     555
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V68",
   "from": "V67",
   "title": "The slanted scoops beside the spine",

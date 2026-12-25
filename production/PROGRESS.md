@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V69 · Upper scoop.** Narrowed the upper scoop, toned down its lip and varied the changing reflection over the curved spine in the #48 studies. [Review](evidence/mk1-exterior/review.html#V69/peak69AW-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V69.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V68 · Side scoops.** Reshaped both slanted side scoops and revised the nearby seams, worn finish and yellow numbers in the left and right #48 studies. [Review](evidence/mk1-exterior/review.html#V68/hood68AW-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V68.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V67 · Belly panels.** Two low dark circles and a short pale bar on the right now sit on broader, uneven fields ahead of the main gear doors. [Review](evidence/mk1-exterior/review.html#V67/both67A33-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V67.md) · [Build history](evidence/mk1-exterior/README.md).

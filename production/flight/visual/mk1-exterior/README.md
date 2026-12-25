@@ -357,3 +357,7 @@ Run `patch_satin.py` with the working art directory after V65 to generate `V67-f
 ## V68 · The slanted openings in #48
 
 Generate `V68-numbers.png` and `V68-step.png` with `hood_ink.py` on the working art directory containing `V6-shoulder.png` and `V56-tabs.png`. Apply `hood_profile hood_paint` to the checked V67 file. The two `BackInlet` objects reuse the UV strip of each existing shell. Keep the dark opening, tapered side, right circle and numeral in view together. Compare `hood68AW+`, `hood68FW+`, `hood68BR+`, `hood68RV+` against the `wide68` group and `shelf68L/R` in both lights. [Framing and limits](../../../evidence/mk1-exterior/log/V68.md).
+
+## V69 · Opening on the spine
+
+Generate `V69-spine.png` with `rise_satin.py` on the private directory containing `V55-rise.png`. Apply `crown_shape` to V68. Keep the hidden cap and the first two rings of the existing brow. The code changes the normal field across the rise, the width and finish of the upper opening and one packed image. Inspect `peak69AW+`, `peak69FW+` and `peak69RV+` with `level69`, the corresponding `fold69` wider views and `shine69` for the moving highlight. [Comparison notes](../../../evidence/mk1-exterior/log/V69.md).

@@ -565,6 +565,33 @@ def check_images(name,original,parent,b,rec):
             assert top['islands']==1 and top['signed_volume']>0
             assert top['vertices']==rec['changes']['hood_profile'][part[-1]]['vertices']==332
             assert top['triangles']==660 and not top['nonmanifold_edges']
+    elif 'crown_shape' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        assert rec['modules']==['crown_shape'] and not rec['added']
+        result=rec['changes']['crown_shape']
+        key='TJ • V29 • Dorsal strip'
+        assert b['packed'][key]==result['digest']
+        assert b['image_materials'][key]==['M_TJ_V29Spine_Airframe']
+        replacements={key:('V55-rise.png','V69-spine.png')}
+        a,c=(np.asarray(Image.open(W/'art'/x)) for x in replacements[key])
+        assert a.shape==c.shape==(1024,4096,3)
+        y,x=np.where((a!=c).any(2))
+        assert 60<x.min()<x.max()<1550 and 23<y.min()<y.max()<1000
+        assert set(delta(parent,b))=={'file','source','images','packed','material_digests',
+                                     'geometry','trees','topology'}
+        brow='SM_TJ_V6_Scoop_Brow'
+        assert delta(parent['geometry'],b['geometry'])==['SM_TJ_Spine',brow]
+        assert delta(parent['topology'],b['topology'])==[brow]
+        t=b['topology'][brow]
+        assert delta(parent['topology'][brow],t)==['signed_volume']
+        assert t['signed_volume']>0 and t['triangles']==624 and t['islands']==1
+        assert not t['nonmanifold_edges'] and result['moved']==242
+        mats=['M_TJ_V6_Scoop_'+n for n in ('Brow','Roll')]
+        assert delta(parent['material_digests'],b['material_digests'])==mats
+        assert delta(parent['trees'],b['trees'])==['materials/'+m+'/node_tree' for m in mats]
+        norms=result['normals']
+        assert norms['corners']==576 and norms['off_patch']<.0002 and norms['largest']<.074
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])
