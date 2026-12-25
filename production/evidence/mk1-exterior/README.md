@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V64** · Four recesses between the gear doors
+**Current file · V65** · Worn metal on the forward belly
 
 ```text
-2f964e93b3c47d278a3ce00497b75a3f68fc1c06ad89ec3594c13966b04328c6
+e9bb3c1c29a85d16c0bbbee61f36d73fbfd7ac85070ddeeebebbb6708c171cff
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V65](log/V65.md) | Worn metal on the forward belly | [24 matched pairs](review.html#V65/keel65A33-pair/photo) · [First still](frames/V65/keel65A33-pair.webp) | [File and checks](log/V65.json) |
 | [V64](log/V64.md) | Four recesses between the gear doors | [24 matched pairs](review.html#V64/strip64A33-pair/photo) · [First still](frames/V64/strip64A33-pair.webp) | [File and checks](log/V64.json) |
 | [V63](log/V63.md) | Paint at the numbered door edge | [22 matched pairs](review.html#V63/tip63R/photo) · [First still](frames/V63/tip63R.webp) | [File and checks](log/V63.json) |
 | [V62](log/V62.md) | A softer sweep behind the numbered plates | [30 matched pairs](review.html#V62/hollow62A35-pair/photo) · [First still](frames/V62/hollow62A35-pair.webp) | [File and checks](log/V62.json) |

@@ -468,6 +468,23 @@ def check_images(name,original,parent,b,rec):
             for k in ('zero_length_edges','zero_area_faces','isolated_vertices','multi_face_edges',
                       'wire_edges','inconsistent_winding'):
                 assert not b['topology'][part][k]
+    elif 'keel_replace' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        result=rec['changes']['keel_replace']
+        key='TJ • V22 • Keel finish'
+        assert rec['modules']==['keel_replace'] and not rec['added']
+        assert result['key']==key and result['digest']==b['packed'][key]
+        assert b['image_materials'][key]==[result['material']]==['M_TJ_V10Quarter_V6_Airframe']
+        assert set(parent)==set(b) and delta(parent,b)==['file','images','packed','source']
+        replacements={key:('V22-keel.png','V65-patina.png')}
+        a,c=[np.asarray(Image.open(W/'art'/x)) for x in replacements[key]]
+        assert a.shape==c.shape==(2304,3072,4) and np.array_equal(a[:,:,3],c[:,:,3])
+        y,x=np.where((a!=c).any(2))
+        assert 670<x.min()<x.max()<2245 and 517<y.min()<y.max()<1776
+        assert (a[y,x,3]==255).all() and 57000<len(y)<60000
+        # Leave the raised profile of the two tapered points unchanged.
+        assert np.array_equal(a[930:1374,1852:2010,2],c[930:1374,1852:2010,2])
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])

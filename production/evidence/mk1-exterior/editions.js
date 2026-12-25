@@ -1,5 +1,538 @@
 const BOOK=[
  {
+  "id": "V65",
+  "from": "V64",
+  "title": "Worn metal on the forward belly",
+  "short": "Break up the two ring finishes, soften the short strokes and vary the catches of light around both side plates.",
+  "sha": "e9bb3c1c29a85d16c0bbbee61f36d73fbfd7ac85070ddeeebebbb6708c171cff",
+  "shots": [
+   {
+    "id": "keel65A33-pair",
+    "title": "14:16.397 · Forward web",
+    "note": "Start at the ring just forward of the yellow tab and move toward the four dark points. Isolated pale dabs interrupt the edges of the narrow middle panel.",
+    "limit": "Adjacent frames of the same roll. The light and shift are estimates from the door study. Surface depth and exact marks are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1590,
+      1252,
+      490,
+      380
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V64/keel65A33-pair.webp",
+    "now": "frames/V65/keel65A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     799
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "points65A33-pair",
+    "title": "14:16.397 · Centre detail",
+    "note": "The bright sector now crosses the slotted centre. Compare the broken rim and the four small points beside the paler ring.",
+    "limit": "Adjacent frames of the same roll. The light and shift are estimates from the door study. Surface depth and exact marks are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1662,
+      1354,
+      268,
+      177
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V64/points65A33-pair.webp",
+    "now": "frames/V65/points65A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     680
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sides65A33-pair",
+    "title": "14:16.397 · Side plates",
+    "note": "The two plates are at different heights in the image and show different levels of wear. The starboard strip catches more light.",
+    "limit": "Adjacent frames of the same roll. The light and shift are estimates from the door study. Surface depth and exact marks are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1575,
+      1273,
+      241,
+      312
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V64/sides65A33-pair.webp",
+    "now": "frames/V65/sides65A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     1333
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "keel65A35-pair",
+    "title": "14:16.481 · Forward web",
+    "note": "Start at the ring just forward of the yellow tab and move toward the four dark points. Isolated pale dabs interrupt the edges of the narrow middle panel.",
+    "limit": "Adjacent frames of the same roll. The light and shift are estimates from the door study. Surface depth and exact marks are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1590,
+      1251,
+      490,
+      380
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V64/keel65A35-pair.webp",
+    "now": "frames/V65/keel65A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     799
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "points65A35-pair",
+    "title": "14:16.481 · Centre detail",
+    "note": "The bright sector now crosses the slotted centre. Compare the broken rim and the four small points beside the paler ring.",
+    "limit": "Adjacent frames of the same roll. The light and shift are estimates from the door study. Surface depth and exact marks are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1662,
+      1346,
+      268,
+      177
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V64/points65A35-pair.webp",
+    "now": "frames/V65/points65A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     680
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sides65A35-pair",
+    "title": "14:16.481 · Side plates",
+    "note": "The two plates are at different heights in the image and show different levels of wear. The starboard strip catches more light.",
+    "limit": "Adjacent frames of the same roll. The light and shift are estimates from the door study. Surface depth and exact marks are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1575,
+      1261,
+      241,
+      321
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V64/sides65A35-pair.webp",
+    "now": "frames/V65/sides65A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     1372
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "strip22-pair",
+    "title": "14:16 · Different light",
+    "note": "Trace the slanted line near the small ring. Some of the highlights vanish in this light.",
+    "limit": "The older V22 local camera isolates the fixed strip. Reflection and camera position differ. Details on one side are outside the scope of this study.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1499,
+      1274,
+      626,
+      337
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V64/strip22-pair.webp",
+    "now": "frames/V65/strip22-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     554
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ridge22-pair",
+    "title": "14:16 · Full underside",
+    "note": "Judge how prominent the new finish looks across the entire underside.",
+    "limit": "The older V22 local camera isolates the fixed strip. Reflection and camera position differ. Details on one side are outside the scope of this study.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1103,
+      1040,
+      1709,
+      777
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V64/ridge22-pair.webp",
+    "now": "frames/V65/ridge22-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     468
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fore22-pair",
+    "title": "36 · Farther forward",
+    "note": "Follow the four small dots and the tapers as the nose comes into view.",
+    "limit": "The older V22 local camera isolates the fixed strip. Reflection and camera position differ. Details on one side are outside the scope of this study.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      1466,
+      1084,
+      870,
+      555
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V64/fore22-pair.webp",
+    "now": "frames/V65/fore22-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     657
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78match-pair",
+    "title": "12:09 · Separate roll",
+    "note": "Compare the uneven marks in more oblique light. The small ring and lines resolve poorly in the wider view.",
+    "limit": "The older V22 local camera isolates the fixed strip. Reflection and camera position differ. Details on one side are outside the scope of this study.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      2170,
+      1106,
+      728,
+      474
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V64/belly78match-pair.webp",
+    "now": "frames/V65/belly78match-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     671
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pin65R",
+    "title": "Starboard plate",
+    "note": "Inspect the ends of the short pale bar and the uneven perimeter heads.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/pin65R.webp",
+    "now": "frames/V65/pin65R.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     662
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pin65R-rake",
+    "title": "Starboard plate · Rake",
+    "note": "Inspect the ends of the short pale bar and the uneven perimeter heads.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/pin65R-rake.webp",
+    "now": "frames/V65/pin65R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     662
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "pin65L",
+    "title": "Port plate",
+    "note": "The edge wear around the recess is much quieter on this side.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/pin65L.webp",
+    "now": "frames/V65/pin65L.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     662
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pin65L-rake",
+    "title": "Port plate · Rake",
+    "note": "The edge wear around the recess is much quieter on this side.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/pin65L-rake.webp",
+    "now": "frames/V65/pin65L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     662
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "cross65",
+    "title": "Across the strip",
+    "note": "Read the broken circular impression against the two short bars and chevron.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/cross65.webp",
+    "now": "frames/V65/cross65.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     553
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cross65-rake",
+    "title": "Across the strip · Rake",
+    "note": "Read the broken circular impression against the two short bars and chevron.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/cross65-rake.webp",
+    "now": "frames/V65/cross65-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     553
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "gloss65",
+    "title": "Along the skin",
+    "note": "Look through the moving highlight across the worn spots at the edge of the panel.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/gloss65.webp",
+    "now": "frames/V65/gloss65.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     620
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "gloss65-rake",
+    "title": "Along the skin · Rake",
+    "note": "Look through the moving highlight across the worn spots at the edge of the panel.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/gloss65-rake.webp",
+    "now": "frames/V65/gloss65-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     620
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "diamond22",
+    "title": "The four dots",
+    "note": "Check that the four points stay distinct and the small lower mark remains separate.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/diamond22.webp",
+    "now": "frames/V65/diamond22.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     509
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "diamond22-rake",
+    "title": "The four dots · Rake",
+    "note": "Check that the four points stay distinct and the small lower mark remains separate.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/diamond22-rake.webp",
+    "now": "frames/V65/diamond22-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     509
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ring22-rake",
+    "title": "Ring · Reverse light",
+    "note": "A change in the light reveals the reduced relief at the inner rim.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/ring22-rake.webp",
+    "now": "frames/V65/ring22-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     682
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "web22-shade",
+    "title": "Whole strip · Shade",
+    "note": "Look at the relationship between the diamond, the broken marks and the other plates.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/web22-shade.webp",
+    "now": "frames/V65/web22-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     634
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "tile22L",
+    "title": "Port · Across the cheek",
+    "note": "Check the transition to the curved inner wall beside the intake.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/tile22L.webp",
+    "now": "frames/V65/tile22L.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     557
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tile22R",
+    "title": "Starboard · Across the cheek",
+    "note": "Compare the brightest marks against the remainder of the underside.",
+    "limit": "Inspection on the game asset. The small highlights, chips and tone changes are estimates.",
+    "ref": null,
+    "old": "frames/V64/tile22R.webp",
+    "now": "frames/V65/tile22R.webp",
+    "frame": 337,
+    "pixels": [
+     1030,
+     557
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V64",
   "from": "V63",
   "title": "Four recesses between the gear doors",

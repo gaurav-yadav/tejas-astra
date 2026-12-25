@@ -339,3 +339,7 @@ Run `rim_breaks.py` against the original `V21-main-face.png` in the art director
 Keep `V38-satin.png` in the private art directory. Run `slot_satin.py` with that directory as its argument. Apply `slot_inset` to V63. It follows the existing 16 exterior quads and their diagonals, removes the eight V1 decal islands inside the footprints and sets a matte base inside each return. Run `slot_check.py` on the reopened candidate in a separate background process before `verify.py`. It reads the parent meshes and samples both sides of the centre panel in the model coordinate system.
 
 Compare `strip64A33+`, `strip64A35+` and `seam61A78+` at normal size. Then inspect `slots64A33+`, `slots64A35+`, both `oblique64` angles and their rakes, `black64`, `shallow64`, `shelf64` and `inside64`. Preserve the dip in the host skin unless a better match establishes a different shape.
+
+## V65 · Worn finish forward of the central strip
+
+Generate `V65-patina.png` with `keel_patina.py` on the private art directory with `V22-keel.png`. Apply `keel_replace` to V64. Compare `points65A33+` and `points65A35+`, the wider `keel65` views, `sides65A33+`, `pin65L/R` and the `cross65` and `gloss65` rakes. The earlier `belly78match+` preserves the V22 shift for a different bank. Check the interruptions in the glints, the raised profile of the two tapers, and the subdued corners of the square fields. This revision keeps the side strips in the original paint layer.
