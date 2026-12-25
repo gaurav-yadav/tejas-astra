@@ -349,3 +349,7 @@ Generate `V65-patina.png` with `keel_patina.py` on the private art directory wit
 Run `cone_wash.py` on the private art directory containing `V25-cone.png`. Apply `cone_touch` to V65. It replaces colour and roughness near the wrapped lower edge of `UV_V25_Cone` and adjusts only the three ochre faces around the short lower projection. Leave the side line and amber discs in the separate channels of the same image.
 
 Inspect `chin66A33+`, `chin66A35+`, the tighter `pins66` and `cone66` views, and the wider `field36+` from the earlier fit. Check `arc66L/R`, both rakes, `lit66`, `top66`, `line46`, `line273` and `line841` for excessive coverage, an abrupt centre crease or a change to the side markings.
+
+## V67 · Small panels below the two flanks
+
+Run `patch_satin.py` with the working art directory after V65 to generate `V67-fields.png`. Apply `panel_lustre` to the verified V66 save. It adds three profile shapes using existing finishes and replaces the V65 image at the existing binding. Run `patch_check.py` against the reopened file alongside the normal interface, pose, wing and audit passes before `verify.py`. [Photo comparisons and review](../../../evidence/mk1-exterior/log/V67.md).

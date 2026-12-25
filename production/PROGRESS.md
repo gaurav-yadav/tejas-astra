@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V67 · Belly panels.** Two low dark circles and a short pale bar on the right now sit on broader, uneven fields ahead of the main gear doors. [Review](evidence/mk1-exterior/review.html#V67/both67A33-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V67.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V66 · Vary colour and gloss under the pale nose and warm the small faces between the white squares. The side markings and upper finish stay in place..** Two soft washes now break up the underside of the pale nose. The three small accents between the white squares catch warmer light. The exact wear and probe overlap remain uncertain. [Review](evidence/mk1-exterior/review.html#V66/chin66A33-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V66.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V65 · Break up the two ring finishes, soften the short strokes and vary the catches of light around both side plates..** Uneven wear breaks up the ring, edge glints and side panels forward of the landing gear. The four small spots and the two pale tapers are still provisional. [Review](evidence/mk1-exterior/review.html#V65/keel65A33-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V65.md) · [Build history](evidence/mk1-exterior/README.md).

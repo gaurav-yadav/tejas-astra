@@ -1,5 +1,566 @@
 const BOOK=[
  {
+  "id": "V67",
+  "from": "V66",
+  "title": "Raised details ahead of the main gear",
+  "short": "Belly panels",
+  "sha": "eee991df96d5e0f289710e8d7212f352bc44413e7547f8967f0a9b98040165cd",
+  "shots": [
+   {
+    "id": "both67A33-pair",
+    "title": "14:16.397 · Both panels",
+    "note": "Look either side of the dotted line ahead of the larger yellow mark. On the upper side of the image a bright stroke sits between the dark dot and the centre of the aircraft.",
+    "limit": "Nearby frames of the same roll. Camera, sun, relief and paint are approximate. The width of each dot and the shadow falloff are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1500,
+      1271,
+      364,
+      350
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V66/both67A33-pair.webp",
+    "now": "frames/V67/both67A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     979
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "both67A35-pair",
+    "title": "14:16.481 · Both panels",
+    "note": "Look either side of the dotted line ahead of the larger yellow mark. On the upper side of the image a bright stroke sits between the dark dot and the centre of the aircraft.",
+    "limit": "Nearby frames of the same roll. Camera, sun, relief and paint are approximate. The width of each dot and the shadow falloff are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1509,
+      1251,
+      344,
+      365
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V66/both67A35-pair.webp",
+    "now": "frames/V67/both67A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     1080
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "face67A33-pair",
+    "title": "14:16.397 · Starboard · Bright stroke",
+    "note": "A small dark centre, broken highlight, then a pale bar and its shadow. Watch how the spacing and reflected light change as the jet rolls.",
+    "limit": "Nearby frames of the same roll. Camera, sun, relief and paint are approximate. The width of each dot and the shadow falloff are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1616,
+      1267,
+      200,
+      145
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V66/face67A33-pair.webp",
+    "now": "frames/V67/face67A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     738
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "face67A35-pair",
+    "title": "14:16.481 · Starboard · Bright stroke",
+    "note": "A small dark centre, broken highlight, then a pale bar and its shadow. Watch how the spacing and reflected light change as the jet rolls.",
+    "limit": "Nearby frames of the same roll. Camera, sun, relief and paint are approximate. The width of each dot and the shadow falloff are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1606,
+      1247,
+      200,
+      145
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V66/face67A35-pair.webp",
+    "now": "frames/V67/face67A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     738
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dim67A33-pair",
+    "title": "14:16.397 · Port · Subdued field",
+    "note": "The opening catches less light and sits closer to the shadowed wall. The short pale stroke is only clear on the opposite side.",
+    "limit": "Nearby frames of the same roll. Camera, sun, relief and paint are approximate. The width of each dot and the shadow falloff are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1616,
+      1493,
+      220,
+      147
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V66/dim67A33-pair.webp",
+    "now": "frames/V67/dim67A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     680
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "dim67A35-pair",
+    "title": "14:16.481 · Port · Subdued field",
+    "note": "The opening catches less light and sits closer to the shadowed wall. The short pale stroke is only clear on the opposite side.",
+    "limit": "Nearby frames of the same roll. Camera, sun, relief and paint are approximate. The width of each dot and the shadow falloff are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1614,
+      1468,
+      220,
+      147
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V66/dim67A35-pair.webp",
+    "now": "frames/V67/dim67A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     680
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sides65A33-pair",
+    "title": "14:16.397 · Both panels",
+    "note": "Look either side of the dotted line ahead of the larger yellow mark. On the upper side of the image a bright stroke sits between the dark dot and the centre of the aircraft.",
+    "limit": "Nearby frames of the same roll. Camera, sun, relief and paint are approximate. The width of each dot and the shadow falloff are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1575,
+      1273,
+      241,
+      312
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V66/sides65A33-pair.webp",
+    "now": "frames/V67/sides65A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     1318
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sides65A35-pair",
+    "title": "14:16.481 · Both panels",
+    "note": "Look either side of the dotted line ahead of the larger yellow mark. On the upper side of the image a bright stroke sits between the dark dot and the centre of the aircraft.",
+    "limit": "Nearby frames of the same roll. Camera, sun, relief and paint are approximate. The width of each dot and the shadow falloff are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1575,
+      1261,
+      241,
+      321
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V66/sides65A35-pair.webp",
+    "now": "frames/V67/sides65A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     1356
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "spot67R",
+    "title": "Starboard · Close",
+    "note": "Compare the raised stroke with the dark hollow beside it. Check the slight curve and the return into the skin.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/spot67R.webp",
+    "now": "frames/V67/spot67R.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     749
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "spot67L",
+    "title": "Port · Close",
+    "note": "Check the smaller catch on the dark opening and the way the surround fades into the dirt.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/spot67L.webp",
+    "now": "frames/V67/spot67L.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     749
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "spot67R-rake",
+    "title": "Starboard · Close · Rake",
+    "note": "Compare the raised stroke with the dark hollow beside it. Check the slight curve and the return into the skin.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/spot67R-rake.webp",
+    "now": "frames/V67/spot67R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     749
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "spot67L-rake",
+    "title": "Port · Close · Rake",
+    "note": "Check the smaller catch on the dark opening and the way the surround fades into the dirt.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/spot67L-rake.webp",
+    "now": "frames/V67/spot67L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     749
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "angle67R",
+    "title": "Starboard · Across the paint",
+    "note": "Compare the raised stroke with the dark hollow beside it. Check the slight curve and the return into the skin.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/angle67R.webp",
+    "now": "frames/V67/angle67R.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     707
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "angle67L",
+    "title": "Port · Across the paint",
+    "note": "Check the smaller catch on the dark opening and the way the surround fades into the dirt.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/angle67L.webp",
+    "now": "frames/V67/angle67L.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     707
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "angle67R-rake",
+    "title": "Starboard · Across the paint · Rake",
+    "note": "Compare the raised stroke with the dark hollow beside it. Check the slight curve and the return into the skin.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/angle67R-rake.webp",
+    "now": "frames/V67/angle67R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     707
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "angle67L-rake",
+    "title": "Port · Across the paint · Rake",
+    "note": "Check the smaller catch on the dark opening and the way the surround fades into the dirt.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/angle67L-rake.webp",
+    "now": "frames/V67/angle67L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     707
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "from67",
+    "title": "Along the belly",
+    "note": "Follow the two details against the curved walls in the clean configuration.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/from67.webp",
+    "now": "frames/V67/from67.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     475
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "from67-rake",
+    "title": "Along the belly · Rake",
+    "note": "Follow the two details against the curved walls in the clean configuration.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/from67-rake.webp",
+    "now": "frames/V67/from67-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     475
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "front67",
+    "title": "Across the open gear",
+    "note": "Compare the two sides in the parked pose. Look for an edge lifting off the surface.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/front67.webp",
+    "now": "frames/V67/front67.webp",
+    "frame": 1,
+    "pixels": [
+     1018,
+     532
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "front67-shade",
+    "title": "Across the open gear · Shade",
+    "note": "Compare the two sides in the parked pose. Look for an edge lifting off the surface.",
+    "limit": "Inspection under studio light. Heights, colours, edge radii and individual marks are visual estimates.",
+    "ref": null,
+    "old": "frames/V66/front67-shade.webp",
+    "now": "frames/V67/front67-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1018,
+     532
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "keel65A33-pair",
+    "title": "14:16.397 · Forward strip",
+    "note": "Compare both fields against the paler ring and the four central points.",
+    "limit": "Nearby frames of the same roll. Camera, sun, relief and paint are approximate. The width of each dot and the shadow falloff are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1590,
+      1252,
+      490,
+      380
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V66/keel65A33-pair.webp",
+    "now": "frames/V67/keel65A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     789
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fore22-pair",
+    "title": "14:16.36 · Ahead of the doors",
+    "note": "Compare the contrast of the small dot against the darker marks nearer the doors.",
+    "limit": "Nearby frames of the same roll. Camera, sun, relief and paint are approximate. The width of each dot and the shadow falloff are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      1466,
+      1084,
+      870,
+      555
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V66/fore22-pair.webp",
+    "now": "frames/V67/fore22-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     649
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut15-pair",
+    "title": "14:16.40 · 15 · Closed underside",
+    "note": "Look ahead of the main doors. The two narrow panels are still a minor interruption at this distance.",
+    "limit": "Nearby frames of the same roll. Camera, sun, relief and paint are approximate. The width of each dot and the shadow falloff are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      832,
+      1120,
+      1270,
+      877
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V66/cut15-pair.webp",
+    "now": "frames/V67/cut15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     703
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78match-pair",
+    "title": "12:08.98 · Second pass",
+    "note": "Look for the short bright spot and its small shadow ahead of the dark slots. The port patch is partially hidden.",
+    "limit": "Different bank and view. This pass helps locate the mark. Its depth remains uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      2170,
+      1106,
+      728,
+      474
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V66/belly78match-pair.webp",
+    "now": "frames/V67/belly78match-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1018,
+     663
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V66",
   "from": "V65",
   "title": "Two soft tones below the nose",

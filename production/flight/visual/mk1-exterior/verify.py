@@ -505,6 +505,33 @@ def check_images(name,original,parent,b,rec):
         assert not diff[340:1708].any() and not diff[:,1522:].any()
         assert diff.min()>=-29 and diff.max()<=23
         assert np.abs(diff[0]-diff[-1]).max()<=1
+    elif 'panel_lustre' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        form=rec['changes']['panel_lustre']['form']
+        film=rec['changes']['panel_lustre']['film']
+        key='TJ • V22 • Keel finish'
+        obj='SM_TJ_V67_BellyTrim'
+        assert rec['modules']==['panel_lustre'] and rec['added']==[obj]==[form['name']]
+        assert film['key']==key and film['digest']==b['packed'][key]
+        assert b['image_materials'][key]==[film['material']]==['M_TJ_V10Quarter_V6_Airframe']
+        fields={'face_slots','geometry','materials','objects','topology','transforms','uv','visibility'}
+        assert set(delta(parent,b))==fields|{'file','source','images','packed','scene'}
+        for field in fields:
+            assert set(parent[field])|{obj}==set(b[field]) and not delta(parent[field],b[field])
+        assert form['verts']==b['topology'][obj]['vertices']==528
+        assert b['topology'][obj]['islands']==3 and b['topology'][obj]['triangles']==1044
+        assert b['materials'][obj]==[['DATA',n] for n in form['slots']]
+        assert b['objects'][obj]['parent']==b['objects']['SM_TJ_Body']['parent']=='TJ • Root'
+        seats=read(W/f'tests/{name}-seat67.json')
+        assert seats['sha256']==b['source'] and set(seats['seats'])=={'1','261','337','514'}
+        assert all(len(r)==3 and min(r)>0 for r in seats['seats'].values())
+        replacements={key:('V65-patina.png','V67-fields.png')}
+        a,c=[np.asarray(Image.open(W/'art'/x)) for x in replacements[key]]
+        assert a.shape==c.shape==(2304,3072,4) and np.array_equal(a[:,:,3],c[:,:,3])
+        y,x=np.where((a!=c).any(2))
+        assert 680<x.min()<x.max()<1030 and 549<y.min()<y.max()<1800
+        assert not ((y>907)&(y<1410)).any() and (a[y,x,3]==255).all()
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])
