@@ -7,7 +7,7 @@ from pathlib import Path
 from math import sin,cos,pi
 import sys
 
-def artwork():
+def artwork(foot_marks=True):
     d=Sheet((-2.56,-.96,2.56,1.92),(2560,1920),5097)
     # Aft triangular field and the small row of fasteners along its shoulder.
     d.poly([(-2.405,-.508),(-1.704,-.269),(-1.67,-.244),(-1.67,.244),(-1.704,.269),(-2.405,.508)],
@@ -80,9 +80,12 @@ def artwork():
         d.run((-.744,s*.52),(-.744,s*.726),5,.0037,63,drop=.11)
         d.trace(points([(-1.21,.347),(-1.115,.34),(-.829,.34),(-.777,.349)]),.0015,115,88)
         for x,y,hw,hy in [(-.758,.403,.015,.044),(-.648,.789,.015,.029)]:
-            d.trace(points([(x+.002,y-hy),(x+hw,y-hy*.82),(x+hw,y+hy*.83),(x-.002,y+hy)]),.007,48,37,172)
-            d.line(points([(x+hw-.003,y-hy*.6),(x+hw-.003,y+hy*.57)]),.0046,(85,85,135))
-            d.dot(x+.009,s*(y-.007),.0085,31,'head',.35)
+            if foot_marks:  # V60 carries the marks only on the raised pieces.
+                d.trace(points([(x+.002,y-hy),(x+hw,y-hy*.82),(x+hw,y+hy*.83),(x-.002,y+hy)]),.007,48,37,172)
+                d.line(points([(x+hw-.003,y-hy*.6),(x+hw-.003,y+hy*.57)]),.0046,(85,85,135))
+                d.dot(x+.009,s*(y-.007),.0085,31,'head',.35)
+            else:
+                d.r.random()  # Keep later streaks and heads on the same seed.
             d.streak(x,s*y,-.146,.024,24)
             d.streak(x-.025,s*(y+hy),-.185,.006,19)
         d.trace(points([(-1.901,.688),(-1.545,.688),(-1.45,.717),(-1.443,.807)]),.00185,113,82)

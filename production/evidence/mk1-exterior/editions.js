@@ -1,5 +1,662 @@
 const BOOK=[
  {
+  "id": "V60",
+  "from": "V59",
+  "title": "Four raised forms on the main doors",
+  "short": "Cover tips",
+  "sha": "651aca330fb7ba3b8aae2add0c60e55a81a08df9ab97758d118432416a7411e6",
+  "shots": [
+   {
+    "id": "fork60A33-pair",
+    "title": "14:16.397 · Numbered covers",
+    "note": "Compare each long inner form and shorter outer one to the four slots. Look for a short dark turn at each forward end.",
+    "limit": "Both frames show LA-5021 in one roll. The crop and light are estimates. Aircraft 97 is a fictional identity.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1240,
+      1174,
+      413,
+      538
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V59/fork60A33-pair.webp",
+    "now": "frames/V60/fork60A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1368
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "inner60A33-pair",
+    "title": "14:16.397 · Starboard close-up",
+    "note": "Read both tips against the small adjacent marks. The number can wash out under direct reflection.",
+    "limit": "Both frames show LA-5021 in one roll. The crop and light are estimates. Aircraft 97 is a fictional identity.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1303,
+      1198,
+      300,
+      200
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V59/inner60A33-pair.webp",
+    "now": "frames/V60/inner60A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     700
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "outer60A33-pair",
+    "title": "14:16.397 · Port close-up",
+    "note": "Trace the short outer hump and the wider one closest to the centre. The dark mark sits back from the pointed end.",
+    "limit": "Both frames show LA-5021 in one roll. The crop and light are estimates. Aircraft 97 is a fictional identity.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1318,
+      1470,
+      306,
+      201
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V59/outer60A33-pair.webp",
+    "now": "frames/V60/outer60A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     690
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "both60A33-pair",
+    "title": "14:16.397 · Centre and shoulders",
+    "note": "At a wider scale the pairs frame the digits. The join aft of the digits still meets the slot row too far back.",
+    "limit": "Both frames show LA-5021 in one roll. The crop and light are estimates. Aircraft 97 is a fictional identity.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      835,
+      990,
+      1177,
+      867
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V59/both60A33-pair.webp",
+    "now": "frames/V60/both60A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     773
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fork60A35-pair",
+    "title": "14:16.481 · Numbered covers",
+    "note": "Compare each long inner form and shorter outer one to the four slots. Look for a short dark turn at each forward end.",
+    "limit": "Both frames show LA-5021 in one roll. The crop and light are estimates. Aircraft 97 is a fictional identity.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1217,
+      1173,
+      413,
+      515
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V59/fork60A35-pair.webp",
+    "now": "frames/V60/fork60A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1309
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "inner60A35-pair",
+    "title": "14:16.481 · Starboard close-up",
+    "note": "Read both tips against the small adjacent marks. The number can wash out under direct reflection.",
+    "limit": "Both frames show LA-5021 in one roll. The crop and light are estimates. Aircraft 97 is a fictional identity.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1303,
+      1198,
+      300,
+      200
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V59/inner60A35-pair.webp",
+    "now": "frames/V60/inner60A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     700
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "outer60A35-pair",
+    "title": "14:16.481 · Port close-up",
+    "note": "Trace the short outer hump and the wider one closest to the centre. The dark mark sits back from the pointed end.",
+    "limit": "Both frames show LA-5021 in one roll. The crop and light are estimates. Aircraft 97 is a fictional identity.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1318,
+      1460,
+      306,
+      201
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V59/outer60A35-pair.webp",
+    "now": "frames/V60/outer60A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     690
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "both60A35-pair",
+    "title": "14:16.481 · Centre and shoulders",
+    "note": "At a wider scale the pairs frame the digits. The join aft of the digits still meets the slot row too far back.",
+    "limit": "Both frames show LA-5021 in one roll. The crop and light are estimates. Aircraft 97 is a fictional identity.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      861,
+      993,
+      1177,
+      867
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V59/both60A35-pair.webp",
+    "now": "frames/V60/both60A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     773
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "closed60",
+    "title": "Both doors · Closed",
+    "note": "Compare the four raised forms, central strip and the edge still to be moved behind the 97.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/closed60.webp",
+    "now": "frames/V60/closed60.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     995
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "doors60",
+    "title": "Both doors · Down",
+    "note": "The two covers separate with their paint intact. Look across the lower edge and into the open bays.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/doors60.webp",
+    "now": "frames/V60/doors60.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     795
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brim60R",
+    "title": "Starboard · Two fairings",
+    "note": "Compare the new dark tips with the earlier double marks and angled outlines on the flat door between them.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/brim60R.webp",
+    "now": "frames/V60/brim60R.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     706
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brim60L",
+    "title": "Port · Two fairings",
+    "note": "Compare the new dark tips with the earlier double marks and angled outlines on the flat door between them.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/brim60L.webp",
+    "now": "frames/V60/brim60L.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     706
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bead60R",
+    "title": "Starboard · Outboard",
+    "note": "The shorter form moves inboard. Its single return is painted on the crown.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/bead60R.webp",
+    "now": "frames/V60/bead60R.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     580
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bead60L",
+    "title": "Port · Outboard",
+    "note": "The shorter form moves inboard. Its single return is painted on the crown.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/bead60L.webp",
+    "now": "frames/V60/bead60L.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     580
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hump60L",
+    "title": "Port · Inboard",
+    "note": "Follow the raised surface through to its broader tip. The old diagonal footprint has disappeared from the plate below.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/hump60L.webp",
+    "now": "frames/V60/hump60L.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     603
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "hump60R",
+    "title": "Starboard · Inboard",
+    "note": "Follow the raised surface through to its broader tip. The old diagonal footprint has disappeared from the plate below.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/hump60R.webp",
+    "now": "frames/V60/hump60R.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     603
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brim60L-rake",
+    "title": "Port · Low light angle",
+    "note": "Compare the new dark tips with the earlier double marks and angled outlines on the flat door between them.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/brim60L-rake.webp",
+    "now": "frames/V60/brim60L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     706
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "brim60R-rake",
+    "title": "Starboard · Low light angle",
+    "note": "Compare the new dark tips with the earlier double marks and angled outlines on the flat door between them.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/brim60R-rake.webp",
+    "now": "frames/V60/brim60R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     706
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "row15-pair",
+    "title": "15 · Along the slot row",
+    "note": "Earlier comparison camera. Judge forward reach and compare the dark marks with the near edge of the reference.",
+    "limit": "Both frames show LA-5021 in one roll. The crop and light are estimates. Aircraft 97 is a fictional identity.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V59/row15-pair.webp",
+    "now": "frames/V60/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     719
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut15-pair",
+    "title": "15 · Across the underside",
+    "note": "The finish should recede when the full central skin is visible. Compare the clearance around the four central slots.",
+    "limit": "Both frames show LA-5021 in one roll. The crop and light are estimates. Aircraft 97 is a fictional identity.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      832,
+      1120,
+      1270,
+      877
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V59/cut15-pair.webp",
+    "now": "frames/V60/cut15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     725
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "mark60R",
+    "title": "Starboard · Gear down",
+    "note": "The thin dark ends at the top follow the tapered shapes. The 97 still belongs to the moving cover.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/mark60R.webp",
+    "now": "frames/V60/mark60R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     867
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mark60L",
+    "title": "Port · Gear down",
+    "note": "The thin dark ends at the top follow the tapered shapes. The 97 still belongs to the moving cover.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/mark60L.webp",
+    "now": "frames/V60/mark60L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     867
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "step20L",
+    "title": "Port · Wheel and cover",
+    "note": "Compare the fairings near the small painted number with the adjacent casting and wheel.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/step20L.webp",
+    "now": "frames/V60/step20L.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "step20R",
+    "title": "Starboard · Wheel and cover",
+    "note": "Compare the fairings near the small painted number with the adjacent casting and wheel.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/step20R.webp",
+    "now": "frames/V60/step20R.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     756
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fold21L-shade",
+    "title": "Port · Frame 267",
+    "note": "The plate tilts in shade. Inspect its outside against the leg and the adjoining door.",
+    "limit": "An intermediate frame only. The travel is the existing game animation.",
+    "ref": null,
+    "old": "frames/V59/fold21L-shade.webp",
+    "now": "frames/V60/fold21L-shade.webp",
+    "frame": 267,
+    "pixels": [
+     1050,
+     820
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21R-shade",
+    "title": "Starboard · Frame 267",
+    "note": "The plate tilts in shade. Inspect its outside against the leg and the adjoining door.",
+    "limit": "An intermediate frame only. The travel is the existing game animation.",
+    "ref": null,
+    "old": "frames/V59/fold21R-shade.webp",
+    "now": "frames/V60/fold21R-shade.webp",
+    "frame": 267,
+    "pixels": [
+     1050,
+     820
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "digits19",
+    "title": "04:27 · Head on",
+    "note": "Watch the tips where each pale shape reaches up into shadow. The number is still the existing 97.",
+    "limit": "LA-5019 is turning on the ground. Wear, light and apparent size of the digits vary with the viewing angle.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      930,
+      1356,
+      1200,
+      539
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V59/digits19.webp",
+    "now": "frames/V60/digits19.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     472
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pass19",
+    "title": "04:30 · Turning",
+    "note": "Read the shadow beside the number. The angled taxi view favours the starboard side.",
+    "limit": "LA-5019 is turning on the ground. Wear, light and apparent size of the digits vary with the viewing angle.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1140,
+      1292,
+      1470,
+      765
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V59/pass19.webp",
+    "now": "frames/V60/pass19.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     546
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "closed60-rake",
+    "title": "Both doors · Raking light",
+    "note": "Compare the four raised forms, central strip and the edge still to be moved behind the 97.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/closed60-rake.webp",
+    "now": "frames/V60/closed60-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     995
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "doors60-shade",
+    "title": "Both doors · Sky fill",
+    "note": "The two covers separate with their paint intact. Look across the lower edge and into the open bays.",
+    "limit": "Study light. Small accents and the height of the raised cover are estimates.",
+    "ref": null,
+    "old": "frames/V59/doors60-shade.webp",
+    "now": "frames/V60/doors60-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     795
+    ],
+    "paired": false,
+    "light": "Soft light"
+   }
+  ]
+ },
+ {
   "id": "V59",
   "from": "V58",
   "title": "Reflections on the lower wing panels",

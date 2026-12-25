@@ -353,6 +353,37 @@ def check_images(name,original,parent,b,rec):
             else:
                 assert x.max()<827 and y.max()<774
                 assert not diff[:,:,0].any() and np.abs(diff[:,:,1]).max()<=29
+    elif 'door_tips' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        assert rec['modules']==['door_tips'] and not rec['added']
+        assert set(b)==set(parent) and set(delta(parent,b))=={
+            'file','source','images','packed','trees','material_digests','geometry','topology'}
+        parts=['SM_TJ_V05_DoorFairing_'+side for side in 'LR']
+        assert delta(parent['geometry'],b['geometry'])==delta(parent['topology'],b['topology'])==parts
+        for key in parts:
+            q=b['topology'][key]
+            assert q['islands']==2 and q['signed_volume']>0. and not q['nonmanifold_edges']
+            assert delta(parent['topology'][key],q)==['signed_volume']
+        result=rec['changes']['door_tips']
+        assert delta(parent['material_digests'],b['material_digests'])==[result['base']]
+        replacements={'TJ • V2 • Lower covers':('keel.png','V60-feet.png'),
+                      'TJ • V12 • Closed belly':('V12-web.png','V60-tips.png')}
+        for field in ('feet','ink'):
+            patch=result[field]
+            key=patch['image']
+            assert patch['hosts']==b['image_materials'][key] and patch['digest']==b['packed'][key]
+            i,j=[np.asarray(Image.open(W/'art'/x)) for x in replacements[key]]
+            y,x=np.where((i!=j).any(axis=2))
+            if field=='feet':
+                gap=np.abs(y-960)
+                assert np.all(((1794<x)&(x<1828)&(350<gap)&(gap<457)) |
+                              ((1904<x)&(x<1938)&(750<gap)&(gap<828)))
+            else:
+                assert np.min(np.abs(y-564))>421
+                assert np.all(((1104<x)&(x<1245)) | ((2099<x)&(x<2208)))
+        for side in 'LR':
+            assert all(low<-.001 and .01<high<.04 for low,high in result[side])
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])

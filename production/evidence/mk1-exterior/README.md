@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V59** · Reflections on the lower wing panels
+**Current file · V60** · Four raised forms on the main doors
 
 ```text
-b6ec48975c0d6ca22761c4efcc96fe69d9d2011c4176cad3f034bb2bbb1c9a90
+651aca330fb7ba3b8aae2add0c60e55a81a08df9ab97758d118432416a7411e6
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V60](log/V60.md) | Four raised forms on the main doors | [30 matched pairs](review.html#V60/fork60A33-pair/photo) · [First still](frames/V60/fork60A33-pair.webp) | [File and checks](log/V60.json) |
 | [V59](log/V59.md) | Reflections on the lower wing panels | [30 matched pairs](review.html#V59/field59A35-pair/photo) · [First still](frames/V59/field59A35-pair.webp) | [File and checks](log/V59.json) |
 | [V58](log/V58.md) | Paint and reflections on the optional tanks | [32 matched pairs](review.html#V58/cap58RV-pair/photo) · [First still](frames/V58/cap58RV-pair.webp) | [File and checks](log/V58.json) |
 | [V57](log/V57.md) | Inside the raised airbrakes | [26 matched pairs](review.html#V57/inner57UV/photo) · [First still](frames/V57/inner57UV.webp) | [File and checks](log/V57.json) |

@@ -317,3 +317,7 @@ Use `shell_bands.py` with the private art directory containing `V9-shell.png`. K
 ## V59 · Wing undersides
 
 Run `trailing_satin.py` and `fixed_satin.py` with the private art folder as argument. Keep `V8-rear-wing.png` and `V17-lower-wash.png` for input and verification. Apply `wing_satin` to V58. The V8 UVs use absolute span at frame 1. Measure from the saved layer on both moving skins, since the object axes are angled. Compare `field59A33+` and `field59A35+` to both `glint59` views, then check `low59R~`, `low59L~`, `step59` at 373 and 421, `roll18a`, `roll18b` and the two `high59` controls. The illumination in the alternate pair is intentionally different from the local estimate.
+
+## V60 · Main door fairings
+
+Run `return_ink.py` with the private artwork folder containing `V12-web.png` and `keel.png`. It also calls the V2 generator with the obsolete marks suppressed, leaving the existing seeds in place. Apply `door_tips` on V59. The relief of the plate under the fairings now follows the selected cover marking. Check `fork60A33+`, `fork60A35+`, both `brim60` rakes, the `bead60` and `hump60` close-ups, and both gear-down `mark60` views. A faint crease can still appear beside the main arc at high magnification.
