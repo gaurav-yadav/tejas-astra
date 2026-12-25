@@ -403,6 +403,20 @@ def check_images(name,original,parent,b,rec):
                 assert parent[k]==b[k],k
             assert set(delta(parent['material_digests'],b['material_digests']))=={
                 slot('MainDoor_L'),*['M_TJ_V4_'+n for n in ('Enamel','Nickel','LegCast','Wash')]}
+    if 'TJ • V22 • Keel finish' in b['packed']:
+        note='TJ • V22 • Keel finish'
+        links('V22 • Keel finish',[slot('Body')])
+        assert b['images'][note][2:]==['Non-Color','CHANNEL_PACKED',1]
+        if 'keel_coat' in rec['modules']:
+            assert rec['modules']==['keel_coat'] and not rec['added']
+            assert set(b['packed'])-set(parent['packed'])=={note}
+            assert b['packed'][note]==sha(W/'art/V22-keel.png')
+            assert delta(parent['uv'],b['uv'])==['SM_TJ_Body']
+            assert b['uv']['SM_TJ_Body']['layers'][:-1]==parent['uv']['SM_TJ_Body']['layers']
+            assert b['uv']['SM_TJ_Body']['layers'][-1][0]=='UV_V22_Keel'
+            assert delta(parent['material_digests'],b['material_digests'])==[slot('Body')]
+            for k in ('geometry','materials','face_slots','transforms','actions'):
+                assert parent[k]==b[k],k
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

@@ -1,5 +1,492 @@
 const BOOK=[
  {
+  "id": "V22",
+  "from": "V21",
+  "title": "Belly markings between the gear bays",
+  "short": "Fixed belly finish",
+  "sha": "7261530bc9f05b651ca76ccef270fd4f812aa186d9365094d522f0885076c5cd",
+  "shots": [
+   {
+    "id": "strip22-pair",
+    "title": "15 · Between the two bays",
+    "note": "Start at the amber tab. Look for a small ring, two short strokes, the bent line and a diamond of four dots. Two dark points with pale tapers follow.",
+    "limit": "The group is hand-registered to the picture. The tapered spots may be almost flush. Their actual depth is unknown.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1499,
+      1274,
+      626,
+      337
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V21/strip22-pair.webp",
+    "now": "frames/V22/strip22-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     678
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bridge22-pair",
+    "title": "15 · Complete centre strip",
+    "note": "Use the two numbered faces and the transverse plate to set the scale. Check the off-centre spots on both sides of the fixed web.",
+    "limit": "Local 14:16.40 comparisons shift the model projection 45 pixels right and 17 up at source size. The starboard fit in the footage differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1290,
+      1060,
+      1020,
+      692
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V21/bridge22-pair.webp",
+    "now": "frames/V22/bridge22-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     855
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fore22-pair",
+    "title": "36 · Neighbouring frame",
+    "note": "Trace the pair of dark strokes back from the chin plate to the smaller four-dot group. The marks are clearest on this side of the turn.",
+    "limit": "Same sequence as 15, shifted 46 pixels right and 4 down at source size using the earlier nose fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      1466,
+      1084,
+      870,
+      555
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V21/fore22-pair.webp",
+    "now": "frames/V22/fore22-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     804
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ridge22-pair",
+    "title": "15 · Unshifted fit",
+    "note": "The whole belly at the initial camera fit, before registering the local patch.",
+    "limit": "The joins along both cheeks and the light triangular return beside each intake remain different. There is a small offset along the aircraft.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1103,
+      1040,
+      1709,
+      777
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V21/ridge22-pair.webp",
+    "now": "frames/V22/ridge22-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     573
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78-pair",
+    "title": "12:08 · Second pass",
+    "note": "Use the fin, nose and wing outline to gauge the camera angle. Check the short rows at their size in a wider view.",
+    "limit": "The aircraft again appears to show 21. One tip is obscured by the overlay outside this crop. The light and shadows change markedly.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1190,
+      588,
+      2376,
+      1236
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V21/belly78-pair.webp",
+    "now": "frames/V22/belly78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     655
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78crop-pair",
+    "title": "12:08 · Unshifted crop",
+    "note": "Look at the amber marker, short slots and pale tapers using the whole-plane fit.",
+    "limit": "The aircraft again appears to show 21. One tip is obscured by the overlay outside this crop. The light and shadows change markedly.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      2170,
+      1106,
+      728,
+      474
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V21/belly78crop-pair.webp",
+    "now": "frames/V22/belly78crop-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     820
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78match-pair",
+    "title": "12:08 · Shifted crop",
+    "note": "The same camera is translated by 31 source pixels left and 14 down to compare the tiny dark points and the bent mark.",
+    "limit": "The aircraft again appears to show 21. One tip is obscured by the overlay outside this crop. The light and shadows change markedly.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      2170,
+      1106,
+      728,
+      474
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V21/belly78match-pair.webp",
+    "now": "frames/V22/belly78match-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     820
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "web22-shade",
+    "title": "Fixed web · Open shade",
+    "note": "Follow the surface between the existing joins. The new colour, reflection and shallow relief replace a repeated group of hatch outlines.",
+    "limit": "The visibility of these marks depends on the light. The aircraft does not carry fixed painted shadows.",
+    "ref": null,
+    "old": "frames/V21/web22-shade.webp",
+    "now": "frames/V22/web22-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     775
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "web22-rake",
+    "title": "Fixed web · Low light",
+    "note": "Follow the surface between the existing joins. The new colour, reflection and shallow relief replace a repeated group of hatch outlines.",
+    "limit": "The visibility of these marks depends on the light. The aircraft does not carry fixed painted shadows.",
+    "ref": null,
+    "old": "frames/V21/web22-rake.webp",
+    "now": "frames/V22/web22-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     775
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "diamond22",
+    "title": "Tapers and four dots",
+    "note": "Follow the surface between the existing joins. The new colour, reflection and shallow relief replace a repeated group of hatch outlines.",
+    "limit": "The visibility of these marks depends on the light. The aircraft does not carry fixed painted shadows.",
+    "ref": null,
+    "old": "frames/V21/diamond22.webp",
+    "now": "frames/V22/diamond22.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     622
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "diamond22-rake",
+    "title": "Tapers and four dots · Low light",
+    "note": "Follow the surface between the existing joins. The new colour, reflection and shallow relief replace a repeated group of hatch outlines.",
+    "limit": "The visibility of these marks depends on the light. The aircraft does not carry fixed painted shadows.",
+    "ref": null,
+    "old": "frames/V21/diamond22-rake.webp",
+    "now": "frames/V22/diamond22-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     622
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "ring22",
+    "title": "Ring and bent mark",
+    "note": "Follow the surface between the existing joins. The new colour, reflection and shallow relief replace a repeated group of hatch outlines.",
+    "limit": "The visibility of these marks depends on the light. The aircraft does not carry fixed painted shadows.",
+    "ref": null,
+    "old": "frames/V21/ring22.webp",
+    "now": "frames/V22/ring22.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     834
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ring22-rake",
+    "title": "Ring and bent mark · Low light",
+    "note": "Follow the surface between the existing joins. The new colour, reflection and shallow relief replace a repeated group of hatch outlines.",
+    "limit": "The visibility of these marks depends on the light. The aircraft does not carry fixed painted shadows.",
+    "ref": null,
+    "old": "frames/V21/ring22-rake.webp",
+    "now": "frames/V22/ring22-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     834
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "tile22rear",
+    "title": "From behind",
+    "note": "Follow the surface between the existing joins. The new colour, reflection and shallow relief replace a repeated group of hatch outlines.",
+    "limit": "The visibility of these marks depends on the light. The aircraft does not carry fixed painted shadows.",
+    "ref": null,
+    "old": "frames/V21/tile22rear.webp",
+    "now": "frames/V22/tile22rear.webp",
+    "frame": 1,
+    "pixels": [
+     1260,
+     681
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tile22L",
+    "title": "Port · Across the strip",
+    "note": "Inspect the smaller side accents and the area where the new finish fades into the old paint.",
+    "limit": "Existing intake corners and cheek seams remain. The side details are an approximation.",
+    "ref": null,
+    "old": "frames/V21/tile22L.webp",
+    "now": "frames/V22/tile22L.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     681
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tile22L-rake",
+    "title": "Port · Grazing light",
+    "note": "Inspect the smaller side accents and the area where the new finish fades into the old paint.",
+    "limit": "Existing intake corners and cheek seams remain. The side details are an approximation.",
+    "ref": null,
+    "old": "frames/V21/tile22L-rake.webp",
+    "now": "frames/V22/tile22L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     681
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "tile22R",
+    "title": "Starboard · Across the strip",
+    "note": "Inspect the smaller side accents and the area where the new finish fades into the old paint.",
+    "limit": "Existing intake corners and cheek seams remain. The side details are an approximation.",
+    "ref": null,
+    "old": "frames/V21/tile22R.webp",
+    "now": "frames/V22/tile22R.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     681
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tile22R-rake",
+    "title": "Starboard · Grazing light",
+    "note": "Inspect the smaller side accents and the area where the new finish fades into the old paint.",
+    "limit": "Existing intake corners and cheek seams remain. The side details are an approximation.",
+    "ref": null,
+    "old": "frames/V21/tile22R-rake.webp",
+    "now": "frames/V22/tile22R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     681
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "bankAll-pair",
+    "title": "Entire bank",
+    "note": "The cockpit, doors, tanks and silhouette are unchanged. The new surface work is meant to stay quiet here.",
+    "limit": "Approximate attitude and field of view. The source cuts off part of one wing.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V21/bankAll-pair.webp",
+    "now": "frames/V22/bankAll-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     709
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly",
+    "title": "Full underside",
+    "note": "Check the legibility of the surface at a distance.",
+    "limit": "The dots almost disappear at this size.",
+    "ref": null,
+    "old": "frames/V21/belly.webp",
+    "now": "frames/V22/belly.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     840
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "row15-pair",
+    "title": "Closed boundary",
+    "note": "Check the numbered covers and the join in front of the amber tab.",
+    "limit": "Local crop shifted at source scale. No changes to the moving pieces in this pass.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V22/before-row15-pair.webp",
+    "now": "frames/V22/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1260,
+     863
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "front",
+    "title": "Looking back",
+    "note": "Check the paint limit from beyond the short chin plate.",
+    "limit": "Inspection view. The intake silhouette and radome are carried forward.",
+    "ref": null,
+    "old": "frames/V21/front.webp",
+    "now": "frames/V22/front.webp",
+    "frame": 1,
+    "pixels": [
+     1260,
+     519
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V21",
   "from": "V20",
   "title": "Main cover cut, markings and cast finish",

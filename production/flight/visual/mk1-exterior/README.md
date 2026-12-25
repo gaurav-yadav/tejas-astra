@@ -145,3 +145,9 @@ Compare `taxi19`, `digits19`, `run04`, `roll04`, `'run182+'`, `'run184+'`, `yard
 Start from the [V20](../../../evidence/mk1-exterior/log/V20.md) saved file. Generate the packed data with `.venv/bin/python -B "$A/door_satin.py"`. Run `build.py` on the parent and digest with `door_corner gear_cast door_print`. The rim is measured from the curved boundary. The 97 stays in `UV_Covers`. Its local wear depends on the livery's opacity.
 
 Inspect `step20L`, `step20R` and both `curl21` views for a single clean edge. Check the number in `digits19`, `pass19`, `cheek21L/R` and `'row15+'`. Use both `fold21` close-ups at 266, 267 and 268, then the closed `joint21` views. Repeat the V20 saved wheel test and standard sweeps. See [evidence and rejected trials](../../../evidence/mk1-exterior/log/V21.md).
+
+## V22 · Central underside finish
+
+Generate the single map with `.venv/bin/python -B "$A/keel_marks.py"`. Use `build.py` on the [V21](../../../evidence/mk1-exterior/log/V21.md) file and its digest with `keel_coat`. The original images remain packed. Check the `UV_V22_Keel` layer on the body, the packed data channels, the older line mask and the light falloff into the surrounding skin.
+
+Compare `'strip22+'`, `'fore22+'`, `'bridge22+'` and `'ridge22+'` with the three `belly78` views. Use both `tile22` sides in daylight and grazing light, then `ring22` and `diamond22` at close range. See the [two local registrations and open points](../../../evidence/mk1-exterior/log/V22.md).

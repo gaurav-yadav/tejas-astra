@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V22 · Fixed belly finish.** Replaced repeated hatch graphics between the main bays with smaller marks, rubbed edges and local relief matched to two underside passes. [Review](evidence/mk1-exterior/review.html#V22/strip22-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V22.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V21 · Main cover corners.** Reshaped both numbered main covers and the matching rear edges, recessed the linings and adjusted the 97 markings and cast finishes. [Review](evidence/mk1-exterior/review.html#V21/digits19/photo) · [Checks and limits](evidence/mk1-exterior/log/V21.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V20 · Main-wheel stance.** Moved both main wheels in and slightly aft, adjusted the exposed post angle and tucked the lines closer to the leg while preserving the folded pose and wheel roll. [Review](evidence/mk1-exterior/review.html#V20/taxi19/photo) · [Checks and limits](evidence/mk1-exterior/log/V20.md) · [Build history](evidence/mk1-exterior/README.md).
