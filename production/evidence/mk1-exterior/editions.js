@@ -1,5 +1,446 @@
 const BOOK=[
  {
+  "id": "V34",
+  "from": "V33",
+  "title": "Wear on the folds, lining and sheet edges",
+  "short": "Metal finish",
+  "sha": "93deda7466356301f20f093f4d5af472ebc7397000db9f1f8dce9ef53b5ce93e",
+  "shots": [
+   {
+    "id": "close33-empty",
+    "title": "Inside the rim",
+    "note": "Look for two pairs of dark points on each broad face and mottling on the narrow bands. Check the separate marks below each outside seam.",
+    "limit": "Projected spacing only. Light enters at a different angle and the reference caption overlaps the lower section.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06780.jpg",
+     "crop": [
+      980,
+      881,
+      1752,
+      1157
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:42.782",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=282s"
+    },
+    "old": "frames/V33/close33-empty.webp",
+    "now": "frames/V34/close33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wide33-empty",
+    "title": "Apron · metal finish",
+    "note": "The folds have short pale streaks and darker patches. The two outer marks under each edge differ in length.",
+    "limit": "The visible overlap is still flatter in the model. The colour of the reflection and the age of each surface are unknown.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06769.jpg",
+     "crop": [
+      291,
+      756,
+      2355,
+      1395
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:42.324",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=282s"
+    },
+    "old": "frames/V33/wide33-empty.webp",
+    "now": "frames/V34/wide33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     682
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim33-empty",
+    "title": "Faint inner circle",
+    "note": "Compare the dim circle in the almost black centre. It catches the available studio light.",
+    "limit": "The circle is a tonal change on the existing inset face. Reference contrast depends on exposure.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06824.jpg",
+     "crop": [
+      2108,
+      826,
+      1085,
+      1085
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:44.618",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=284s"
+    },
+    "old": "frames/V33/rim33-empty.webp",
+    "now": "frames/V34/rim33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1152
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "face33-empty",
+    "title": "Opening and housing",
+    "note": "The lighter inner edge falls off towards the middle. The faint circle should stay in shadow.",
+    "limit": "The housing remains the same as V33. Its alternate open appearance is temporary.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06824.jpg",
+     "crop": [
+      1692,
+      270,
+      1920,
+      1710
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:44.618",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=284s"
+    },
+    "old": "frames/V33/face33-empty.webp",
+    "now": "frames/V34/face33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1026
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "left33-empty",
+    "title": "Across the centreline",
+    "note": "Follow the near edge markings as the far lining comes into view.",
+    "limit": "Motion softness obscures individual points on this side. The pattern is carried around as an estimate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06836.jpg",
+     "crop": [
+      2315,
+      440,
+      1524,
+      1530
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:45.118",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=285s"
+    },
+    "old": "frames/V33/left33-empty.webp",
+    "now": "frames/V34/left33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     1157
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "apron33-empty",
+    "title": "Full image",
+    "note": "Judge the balance between the cool outside and the warmer lining at the scale of the photograph.",
+    "limit": "Lighting and wear vary. The camera prioritises the near metal over the surrounding airframe.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06769.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:42.324",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=282s"
+    },
+    "old": "frames/V33/apron33-empty.webp",
+    "now": "frames/V34/apron33-empty.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     648
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "noz33-pair",
+    "title": "Bank · underside",
+    "note": "The small rectangles almost disappear when seen from below under the darker side of a seam.",
+    "limit": "The footage resolves the main panels more clearly than their finish. The taper remains different.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20530.jpg",
+     "crop": [
+      0,
+      1168,
+      302,
+      345
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.272",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V33/noz33-pair.webp",
+    "now": "frames/V34/noz33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     1316
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "later33-pair",
+    "title": "Bank · second crop",
+    "note": "Check how the faint marks and wear read across the bright strip on the underside.",
+    "limit": "Same pass and estimated camera as V33. No change of opening.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      0,
+      1099,
+      371,
+      466
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V33/later33-pair.webp",
+    "now": "frames/V34/later33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     1447
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear33",
+    "title": "Runway distance",
+    "note": "Check how much finish stays visible when the metal takes up a small part of the view.",
+    "limit": "Studio angle. The circle can disappear entirely at this scale.",
+    "ref": null,
+    "old": "frames/V33/rear33.webp",
+    "now": "frames/V34/rear33.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     592
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "under33",
+    "title": "Under the collar",
+    "note": "The small impressions are confined to the long edge of each sheet.",
+    "limit": "Studio inspection. Width and repetition are provisional.",
+    "ref": null,
+    "old": "frames/V33/under33.webp",
+    "now": "frames/V34/under33.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     811
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn33L",
+    "title": "Port · rear quarter",
+    "note": "Look for the change in surface colour just under each overlap and in the curved lining.",
+    "limit": "Inspection lighting. Keep the central dark area in context.",
+    "ref": null,
+    "old": "frames/V33/turn33L.webp",
+    "now": "frames/V34/turn33L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     669
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn33L-rake",
+    "title": "Port · grazing light",
+    "note": "The small marks change contrast in the low light along the sheet.",
+    "limit": "The apparent edge lift on the rectangles is a surface effect.",
+    "ref": null,
+    "old": "frames/V33/turn33L-rake.webp",
+    "now": "frames/V34/turn33L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     669
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "sheet33L",
+    "title": "Port · outer impressions",
+    "note": "Two short marks of unequal length sit beside the seam. The surrounding scuffs change from sheet to sheet.",
+    "limit": "Exact count on unseen surfaces and colour temperature are provisional.",
+    "ref": null,
+    "old": "frames/V33/sheet33L.webp",
+    "now": "frames/V34/sheet33L.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "notch33L",
+    "title": "Port · adjacent to the step",
+    "note": "Inspect the darker border, rubbing and small light return on the first mark.",
+    "limit": "Extreme magnification. The rectangle has no separate geometry.",
+    "ref": null,
+    "old": "frames/V33/notch33L.webp",
+    "now": "frames/V34/notch33L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     725
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lining33L",
+    "title": "Port · inside",
+    "note": "View across the rows of grouped dots and the distressed bands beside the folds.",
+    "limit": "The fill light brings out shadow detail. The concealed side is extrapolated.",
+    "ref": null,
+    "old": "frames/V33/lining33L.webp",
+    "now": "frames/V34/lining33L.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     772
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn33R",
+    "title": "Starboard · rear quarter",
+    "note": "Look for the change in surface colour just under each overlap and in the curved lining.",
+    "limit": "Inspection lighting. Keep the central dark area in context.",
+    "ref": null,
+    "old": "frames/V33/turn33R.webp",
+    "now": "frames/V34/turn33R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     669
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "turn33R-rake",
+    "title": "Starboard · grazing light",
+    "note": "The small marks change contrast in the low light along the sheet.",
+    "limit": "The apparent edge lift on the rectangles is a surface effect.",
+    "ref": null,
+    "old": "frames/V33/turn33R-rake.webp",
+    "now": "frames/V34/turn33R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     669
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "sheet33R",
+    "title": "Starboard · outer impressions",
+    "note": "Two short marks of unequal length sit beside the seam. The surrounding scuffs change from sheet to sheet.",
+    "limit": "Exact count on unseen surfaces and colour temperature are provisional.",
+    "ref": null,
+    "old": "frames/V33/sheet33R.webp",
+    "now": "frames/V34/sheet33R.webp",
+    "frame": 337,
+    "pixels": [
+     1152,
+     743
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "notch33R",
+    "title": "Starboard · adjacent to the step",
+    "note": "Inspect the darker border, rubbing and small light return on the first mark.",
+    "limit": "Extreme magnification. The rectangle has no separate geometry.",
+    "ref": null,
+    "old": "frames/V33/notch33R.webp",
+    "now": "frames/V34/notch33R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     725
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lining33R",
+    "title": "Starboard · inside",
+    "note": "View across the rows of grouped dots and the distressed bands beside the folds.",
+    "limit": "The fill light brings out shadow detail. The concealed side is extrapolated.",
+    "ref": null,
+    "old": "frames/V33/lining33R.webp",
+    "now": "frames/V34/lining33R.webp",
+    "frame": 1,
+    "pixels": [
+     1152,
+     772
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V33",
   "from": "V32",
   "title": "Stepped sheet edges around the rear opening",

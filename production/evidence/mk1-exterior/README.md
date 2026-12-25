@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V33** · Stepped sheet edges around the rear opening
+**Current file · V34** · Wear on the folds, lining and sheet edges
 
 ```text
-311307257314698d2b0570a4c6a873c0f6208a7a028cc518d1c0b3b05124017f
+93deda7466356301f20f093f4d5af472ebc7397000db9f1f8dce9ef53b5ce93e
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V34](log/V34.md) | Wear on the folds, lining and sheet edges | [20 matched pairs](review.html#V34/close33-empty/photo) · [First still](frames/V34/close33-empty.webp) | [File and checks](log/V34.json) |
 | [V33](log/V33.md) | Stepped sheet edges around the rear opening | [24 matched pairs](review.html#V33/wide33-empty/photo) · [First still](frames/V33/wide33-empty.webp) | [File and checks](log/V33.json) |
 | [V32](log/V32.md) | Recesses and seams along the lower rear fuselage | [36 matched pairs](review.html#V32/local27-pair/photo) · [First still](frames/V32/local27-pair.webp) | [File and checks](log/V32.json) |
 | [V31](log/V31.md) | Aft grille spacing, curved fairings and rolled metal edges | [30 matched pairs](review.html#V31/local27-pair/photo) · [First still](frames/V31/local27-pair.webp) | [File and checks](log/V31.json) |

@@ -536,6 +536,25 @@ def check_images(name,original,parent,b,rec):
             assert patch['added']==sum(rec['changes']['spine_wedge']['port'].values())
             for k in ('actions','transforms','visibility'):
                 assert b[k]==parent[k],k
+        if 'TJ • V34 • Inner finish' in b['packed']:
+            outer=b['materials']['H01 • Twenty sheet faces and folded edges'][2][1]
+            inside=[q[1]for q in b['materials']['SM_TJ_RimFoldedLining']]
+            assert len(inside)==4 and outer=='H01 • Sheet  /  warm alloy'
+            links('V34 • Inner finish',inside)
+            links('V34 • Sheet edges',[outer])
+            for key,path,count in [('Inner finish','inner',4),('Sheet edges','edge',1)]:
+                image='TJ • V34 • '+key
+                assert b['images'][image]==['FILE',f'//Textures/Exterior/V34-{path}.png','Non-Color','STRAIGHT',count]
+            if 'petal_inside' in rec['modules']:
+                assert rec['modules']==['petal_inside']
+                assert set(b['packed'])-set(parent['packed'])=={
+                    'TJ • V34 • Inner finish','TJ • V34 • Sheet edges'}
+                for k in ('objects','geometry','topology','materials','face_slots','actions',
+                          'transforms','uv','visibility'):
+                    assert b[k]==parent[k],k
+                assert set(delta(parent['material_digests'],b['material_digests']))=={
+                    *inside,outer,'M_TJ_EndShadow'}
+                assert set(parent['material_digests'])==set(b['material_digests'])
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

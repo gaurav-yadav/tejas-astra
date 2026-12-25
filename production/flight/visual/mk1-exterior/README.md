@@ -213,3 +213,7 @@ Start at the V31 save. Run `aft_flank_art.py` and `aft_rule_art.py` with the pro
 ## V33 · Stepped rear metal
 
 Pass `petals` to `build.py` with V32 as the parent. The H01 sheet ID remains for compatibility. Its twenty atlas regions now supply twelve separate faces. The twenty old seam curves now form twelve runs behind the joins. Run `metal_check.py` with both the local parent and the new save before verification. The local check compares the evaluated sheet, recessed strips and folded lining to one another and selected neighbouring meshes. Inspect both sets of notch crops, `'close33!'`, `'rim33!'` and `'noz33+'` at full size. The open cup override applies only to the captures. See [V33 evidence and compromises](../../../evidence/mk1-exterior/log/V33.md).
+
+## V34 · Warm lining and worn edges
+
+Run `petal_inside_art.py` and `petal_edges_art.py` with the project Python, then pass `petal_inside` to `build.py` with the V33 save and digest. The lining sheet uses twelve strips. The edge sheet follows the twelve selected tiles in `petals.py`. Both are original non-colour data. Keep the dark ring on the existing inset face. For review, compare `'close33!'`, `'rim33!'`, the two `lining33` and `sheet33` views, and both raking turns. See [V34 finish and source notes](../../../evidence/mk1-exterior/log/V34.md).
