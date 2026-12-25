@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V61** · A closer fit around the main gear numbers
+**Current file · V62** · A softer sweep behind the numbered plates
 
 ```text
-60ac184351e7c9511e8e5f9eda1356c0b805361422db1d8ea8babf6e72d16ad7
+6fb233a1cc8dcdfd4fe472e0bc384bab1a281c5d797c2bbd4a29478203f8c11c
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V62](log/V62.md) | A softer sweep behind the numbered plates | [30 matched pairs](review.html#V62/hollow62A35-pair/photo) · [First still](frames/V62/hollow62A35-pair.webp) | [File and checks](log/V62.json) |
 | [V61](log/V61.md) | A closer fit around the main gear numbers | [34 matched pairs](review.html#V61/fork60A33-pair/photo) · [First still](frames/V61/fork60A33-pair.webp) | [File and checks](log/V61.json) |
 | [V60](log/V60.md) | Four raised forms on the main doors | [30 matched pairs](review.html#V60/fork60A33-pair/photo) · [First still](frames/V60/fork60A33-pair.webp) | [File and checks](log/V60.json) |
 | [V59](log/V59.md) | Reflections on the lower wing panels | [30 matched pairs](review.html#V59/field59A35-pair/photo) · [First still](frames/V59/field59A35-pair.webp) | [File and checks](log/V59.json) |

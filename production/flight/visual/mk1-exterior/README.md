@@ -325,3 +325,7 @@ Run `return_ink.py` with the private artwork folder containing `V12-web.png` and
 ## V61 · Reshape the main door join
 
 Apply `door_join` to V60. The folded surfaces share row indices and the linear travel of each row diminishes toward the outside corner. Preserve the three seat planes on each liner. Check `fork60A33+`, `fork60A35+`, `seam61A78+`, `digits19`, `pass19`, `line61L^`, `line61R^` and `mark60L/R` with the gear down. Check the main door edge and lining against both the joint on their own support and the separate rear panel through the fold. The light from the opposite direction in `flare61A78+` and the diffuse `pale61A78+` are diagnostic controls.
+
+## V62 · Broader rear cover reflection
+
+Run `leaf_sheen.py` with the private artwork directory containing `V60-feet.png`, then apply `soft_cheeks` to V61. Check `flare61A78+` against `seam61A78+` and `pale61A78+`, then compare both `hollow62` views, `high62A35+`, `low62A35+` and the `rear62` and `edge62` rakes. The centre web and the four slots are fixed. The altered area is inside the loop of the moving rear cover on each side. Use the same frame and load for the before and after views.

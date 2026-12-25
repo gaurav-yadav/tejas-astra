@@ -18,7 +18,7 @@ py -3 -B .\production\check.py --gate 5
 
 This downloads the current files without the entire checkpoint history. For an existing clean checkout of main, use `git pull --ff-only origin main`. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, download the [current root file](https://github.com/gaurav-yadav/tejas-astra/blob/main/Tejas-Mk1.blend). The [exterior log](../evidence/mk1-exterior/README.md) lists the revisions. The checks below use the full project tree.
 
-The baseline SHA-256 is `60ac184351e7c9511e8e5f9eda1356c0b805361422db1d8ea8babf6e72d16ad7`. PowerShell may show uppercase letters. The checker uses standard Python 3 libraries. If your Python 3 command is `python`, substitute it for `py -3`. The original Mac virtual environment is unnecessary. Expect P5 to pass on record and P6 to have 0 of 21 groups ready. This verifies the saved review records and files.
+The baseline SHA-256 is `6fb233a1cc8dcdfd4fe472e0bc384bab1a281c5d797c2bbd4a29478203f8c11c`. PowerShell may show uppercase letters. The checker uses standard Python 3 libraries. If your Python 3 command is `python`, substitute it for `py -3`. The original Mac virtual environment is unnecessary. Expect P5 to pass on record and P6 to have 0 of 21 groups ready. This verifies the saved review records and files.
 
 ## 2. Establish the Windows control case
 

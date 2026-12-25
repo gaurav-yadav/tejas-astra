@@ -384,6 +384,32 @@ def check_images(name,original,parent,b,rec):
                 assert np.all(((1104<x)&(x<1245)) | ((2099<x)&(x<2208)))
         for side in 'LR':
             assert all(low<-.001 and .01<high<.04 for low,high in result[side])
+    elif 'soft_cheeks' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        assert rec['modules']==['soft_cheeks'] and not rec['added']
+        assert set(b)==set(parent) and set(delta(parent,b))=={
+            'file','source','geometry','topology','images','packed'}
+        result=rec['changes']['soft_cheeks']
+        film=result['film']
+        changed=delta(parent['geometry'],b['geometry'])
+        assert changed==[q['name'] for q in result['patches']]==['SM_TJ_MainLeaf_L','SM_TJ_MainLeaf_R']
+        for key in changed:
+            a=parent['topology'][key]
+            q=b['topology'][key]
+            assert not (set(delta(a,q))-{'signed_volume'})
+            assert q['islands']==1 and not q['nonmanifold_edges']
+            assert abs(q['signed_volume']-a['signed_volume'])<1.e-8
+        assert not (set(delta(parent['topology'],b['topology']))-set(changed))
+        key='TJ • V2 • Lower covers'
+        assert film['image']==key and film['digest']==b['packed'][key]
+        assert film['hosts']==b['image_materials'][key]
+        replacements={key:('V60-feet.png','V62-sweep.png')}
+        i,j=[np.asarray(Image.open(W/'art'/x),int) for x in replacements[key]]
+        diff=j-i
+        assert not diff[:,:,[0,2]].any() and diff.min()>=-84 and diff.max()==0
+        y,x=np.where(diff[:,:,1]!=0)
+        assert 639<x.min()<x.max()<1181 and 266<np.abs(y-960).min()<np.abs(y-960).max()<640
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])

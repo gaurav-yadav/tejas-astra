@@ -1,5 +1,690 @@
 const BOOK=[
  {
+  "id": "V62",
+  "from": "V61",
+  "title": "A softer sweep behind the numbered plates",
+  "short": "Rear covers",
+  "sha": "6fb233a1cc8dcdfd4fe472e0bc384bab1a281c5d797c2bbd4a29478203f8c11c",
+  "shots": [
+   {
+    "id": "hollow62A35-pair",
+    "title": "14:16.481 · Four slots and covers",
+    "note": "Use the four central slots and the two angled lines as anchors. The curved surface blends out behind each 97.",
+    "limit": "Adjacent moments during one roll of the aircraft marked 21. The camera fit and light position are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1104,
+      1165,
+      401,
+      542
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V61/hollow62A35-pair.webp",
+    "now": "frames/V62/hollow62A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     1345
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "high62A35-pair",
+    "title": "14:16.481 · Starboard",
+    "note": "Follow the shine from the angled edge to the cut beside the number. The compact glint in the photograph remains softer and displaced on the model.",
+    "limit": "Adjacent moments during one roll of the aircraft marked 21. The camera fit and light position are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1173,
+      1199,
+      255,
+      211
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V61/high62A35-pair.webp",
+    "now": "frames/V62/high62A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     823
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "low62A35-pair",
+    "title": "14:16.481 · Port",
+    "note": "Follow the shine from the angled edge to the cut beside the number. The compact glint in the photograph remains softer and displaced on the model.",
+    "limit": "Adjacent moments during one roll of the aircraft marked 21. The camera fit and light position are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1152,
+      1448,
+      267,
+      237
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V61/low62A35-pair.webp",
+    "now": "frames/V62/low62A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     883
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "hollow62A33-pair",
+    "title": "14:16.397 · Four slots and covers",
+    "note": "Use the four central slots and the two angled lines as anchors. The curved surface blends out behind each 97.",
+    "limit": "Adjacent moments during one roll of the aircraft marked 21. The camera fit and light position are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1104,
+      1165,
+      401,
+      542
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V61/hollow62A33-pair.webp",
+    "now": "frames/V62/hollow62A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     1345
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "high62A33-pair",
+    "title": "14:16.397 · Starboard",
+    "note": "Follow the shine from the angled edge to the cut beside the number. The compact glint in the photograph remains softer and displaced on the model.",
+    "limit": "Adjacent moments during one roll of the aircraft marked 21. The camera fit and light position are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1176,
+      1191,
+      255,
+      211
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V61/high62A33-pair.webp",
+    "now": "frames/V62/high62A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     823
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "low62A33-pair",
+    "title": "14:16.397 · Port",
+    "note": "Follow the shine from the angled edge to the cut beside the number. The compact glint in the photograph remains softer and displaced on the model.",
+    "limit": "Adjacent moments during one roll of the aircraft marked 21. The camera fit and light position are estimates.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      1158,
+      1456,
+      267,
+      237
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V61/low62A33-pair.webp",
+    "now": "frames/V62/low62A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     883
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear62L",
+    "title": "Port · Crown",
+    "note": "Check the light band nearest the slots. Look for a compact dark spot or a crease along the curved surface.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/rear62L.webp",
+    "now": "frames/V62/rear62L.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear62R",
+    "title": "Starboard · Crown",
+    "note": "Check the light band nearest the slots. Look for a compact dark spot or a crease along the curved surface.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/rear62R.webp",
+    "now": "frames/V62/rear62R.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     634
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear62L-rake",
+    "title": "Port · Crown in rake",
+    "note": "Compare the outline of the light across the same seam with the light moved across to the other side.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/rear62L-rake.webp",
+    "now": "frames/V62/rear62L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     634
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rear62R-rake",
+    "title": "Starboard · Crown in rake",
+    "note": "Compare the outline of the light across the same seam with the light moved across to the other side.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/rear62R-rake.webp",
+    "now": "frames/V62/rear62R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     634
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rear62L-shade",
+    "title": "Port · Crown in shade",
+    "note": "Check the profile against the central web without the hard edge of the sun.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/rear62L-shade.webp",
+    "now": "frames/V62/rear62L-shade.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     634
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "rear62R-shade",
+    "title": "Starboard · Crown in shade",
+    "note": "Check the profile against the central web without the hard edge of the sun.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/rear62R-shade.webp",
+    "now": "frames/V62/rear62R-shade.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     634
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "edge62L",
+    "title": "Port · Shallow angle",
+    "note": "Check the light band nearest the slots. Look for a compact dark spot or a crease along the curved surface.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/edge62L.webp",
+    "now": "frames/V62/edge62L.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     594
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge62R",
+    "title": "Starboard · Shallow angle",
+    "note": "Check the light band nearest the slots. Look for a compact dark spot or a crease along the curved surface.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/edge62R.webp",
+    "now": "frames/V62/edge62R.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     594
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "edge62L-rake",
+    "title": "Port · Shallow angle in rake",
+    "note": "Compare the outline of the light across the same seam with the light moved across to the other side.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/edge62L-rake.webp",
+    "now": "frames/V62/edge62L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     594
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "edge62R-rake",
+    "title": "Starboard · Shallow angle in rake",
+    "note": "Compare the outline of the light across the same seam with the light moved across to the other side.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/edge62R-rake.webp",
+    "now": "frames/V62/edge62R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     594
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "edge62L-shade",
+    "title": "Port · Shallow angle in shade",
+    "note": "Check the profile against the central web without the hard edge of the sun.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/edge62L-shade.webp",
+    "now": "frames/V62/edge62L-shade.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     594
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "edge62R-shade",
+    "title": "Starboard · Shallow angle in shade",
+    "note": "Check the profile against the central web without the hard edge of the sun.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/edge62R-shade.webp",
+    "now": "frames/V62/edge62R-shade.webp",
+    "frame": 337,
+    "pixels": [
+     995,
+     594
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "flare61A78-pair",
+    "title": "Reverse light · 12:09",
+    "note": "A dark oval can form on the upper panel in this light. Compare how it breaks up against the seam.",
+    "limit": "Alternate direction and intensity for inspection. No claim of matching the sun in the source.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1990,
+      1187,
+      521,
+      384
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V61/flare61A78-pair.webp",
+    "now": "frames/V62/flare61A78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     774
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "seam61A78-pair",
+    "title": "12:09 · Bank",
+    "note": "Compare the shape aft of both numbers with the centre strip. The photo shows a much gentler shift in tone than a closed oval.",
+    "limit": "Position and angle fitted to the centre row. The 12:09 view does not resolve exact curvature.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1990,
+      1187,
+      521,
+      384
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V61/seam61A78-pair.webp",
+    "now": "frames/V62/seam61A78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     774
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pale61A78-pair",
+    "title": "Diffuse · 12:09",
+    "note": "Compare the same area in diffuse light. The original paint colour is carried over.",
+    "limit": "Alternate direction and intensity for inspection. No claim of matching the sun in the source.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1990,
+      1187,
+      521,
+      384
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V61/pale61A78-pair.webp",
+    "now": "frames/V62/pale61A78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     774
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "closed60-rake",
+    "title": "Along the paired covers",
+    "note": "Look for a separate bump, a hollow or a jump in the sweep across either rear piece.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/closed60-rake.webp",
+    "now": "frames/V62/closed60-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     995
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "both60A33-pair",
+    "title": "14:16 · Wider",
+    "note": "Use the seam immediately aft of the 97 to judge how the updated cheek catches the light. The edge itself stays in place.",
+    "limit": "The glint moves within the sequence. The sources differ in exposure and compression.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      835,
+      990,
+      1177,
+      867
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V61/both60A33-pair.webp",
+    "now": "frames/V62/both60A33-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     773
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fork60A35-pair",
+    "title": "14:16 · Close",
+    "note": "Use the seam immediately aft of the 97 to judge how the updated cheek catches the light. The edge itself stays in place.",
+    "limit": "The glint moves within the sequence. The sources differ in exposure and compression.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      1217,
+      1173,
+      413,
+      515
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V61/fork60A35-pair.webp",
+    "now": "frames/V62/fork60A35-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     1309
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-309-pair",
+    "title": "Gear motion · Frame 309",
+    "note": "The two rear pieces pass the moving corners. The slots in the middle are fixed.",
+    "limit": "Sampled motion in the existing game rig.",
+    "ref": null,
+    "old": "frames/V61/lock20-309-pair.webp",
+    "now": "frames/V62/lock20-309-pair.webp",
+    "frame": 309,
+    "pixels": [
+     1050,
+     682
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-496-pair",
+    "title": "Gear motion · Frame 496",
+    "note": "The two rear pieces pass the moving corners. The slots in the middle are fixed.",
+    "limit": "Sampled motion in the existing game rig.",
+    "ref": null,
+    "old": "frames/V61/lock20-496-pair.webp",
+    "now": "frames/V62/lock20-496-pair.webp",
+    "frame": 496,
+    "pixels": [
+     1050,
+     682
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "digits19",
+    "title": "04:27 · Ground control",
+    "note": "The numbered face is untouched. The shaped rear panels sit higher in the bays with the gear down.",
+    "limit": "Different aircraft identity and turn. The exact loaded pose is unknown.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      930,
+      1356,
+      1200,
+      539
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V61/digits19.webp",
+    "now": "frames/V62/digits19.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     472
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pass19",
+    "title": "04:30 · Ground control",
+    "note": "The numbered face is untouched. The shaped rear panels sit higher in the bays with the gear down.",
+    "limit": "Different aircraft identity and turn. The exact loaded pose is unknown.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1140,
+      1292,
+      1470,
+      765
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V61/pass19.webp",
+    "now": "frames/V62/pass19.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     546
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "doors60-shade",
+    "title": "Down · Both sides",
+    "note": "Check the separate rear covers in shade, above and behind the numbered doors.",
+    "limit": "A study light on the game surface. The panel curvature and finish are estimated.",
+    "ref": null,
+    "old": "frames/V61/doors60-shade.webp",
+    "now": "frames/V62/doors60-shade.webp",
+    "frame": 1,
+    "pixels": [
+     1050,
+     795
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "row15-pair",
+    "title": "15 · Centre row",
+    "note": "Use the seam immediately aft of the 97 to judge how the updated cheek catches the light. The edge itself stays in place.",
+    "limit": "The glint moves within the sequence. The sources differ in exposure and compression.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V61/row15-pair.webp",
+    "now": "frames/V62/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1050,
+     719
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V61",
   "from": "V60",
   "title": "A closer fit around the main gear numbers",
