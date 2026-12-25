@@ -684,6 +684,33 @@ def check_images(name,original,parent,b,rec):
                 assert (a[:,:,0]>=c[:,:,0]).all()
                 rule=np.interp(u,[-3.72,-2.35,-1.08,.05],[1.054,1.099,1.139,1.183])
                 assert abs(v-rule).max()<.019
+    elif 'dorsal_edge' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        assert rec['modules']==['dorsal_edge'] and not rec['added']
+        assert set(delta(parent,b))=={'file','source','images','packed'}
+        result=rec['changes']['dorsal_edge']
+        pkey='TJ • V29 • Dorsal strip'
+        skey='TJ • V10 • Brake surround'
+        replacements={pkey:('V69-spine.png','V76-edge.png'),
+                      skey:('V68-step.png','V76-shoulder.png')}
+        for key,code,object_name,surface in [
+                 (pkey,'top','Spine','V29Spine_Airframe'),
+                 (skey,'sill','Body','V10Quarter_V6_Airframe')]:
+            record=result[code]
+            assert record['host']=='SM_TJ_'+object_name and record['image']==key
+            assert record['digest']==b['packed'][key]
+            assert b['image_materials'][key]==['M_TJ_'+surface]
+            a,c=(np.asarray(Image.open(W/'art'/k)) for k in replacements[key])
+            assert a.shape==c.shape==(1024 if key==pkey else 2048,4096,3)
+            y,x=np.where((a!=c).any(2))
+            assert len(y)>50000 and y.min()<a.shape[0]//2<y.max()
+            if key==pkey:
+                assert 57<x.min()<x.max()<1193
+                assert np.all(np.minimum(y,1023-y)<132)
+            else:
+                assert 165<x.min()<x.max()<1557
+                assert np.all((y%1024>=12)&(y%1024<108))
     if replacements:
         additions={'TJ • V73 • Wing points'} if 'root_wash' in rec['modules'] else set()
         assert set(b['packed'])==set(parent['packed'])|additions

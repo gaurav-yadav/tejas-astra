@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V75** · A darker return behind the intake lips
+**Current file · V76** · Spacing and worn paint along the spine
 
 ```text
-cf1d573fd5a3d2811fb9dad92467e84e9c898818c0198d2bc960b3d84fa3112e
+fc04e69838c7bb21ae0f4673e1c4506ee0fb69157efcf6d5ea0b8fde3b7d7f5d
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V76](log/V76.md) | Spacing and worn paint along the spine | [24 matched pairs](review.html#V76/run76AW-pair/photo) · [First still](frames/V76/run76AW-pair.webp) | [File and checks](log/V76.json) |
 | [V75](log/V75.md) | A darker return behind the intake lips | [40 matched pairs](review.html#V75/fieldNose/photo) · [First still](frames/V75/fieldNose.webp) | [File and checks](log/V75.json) |
 | [V74](log/V74.md) | The higher NO STEP inscriptions on both shoulders | [35 matched pairs](review.html#V74/panel74AT-pair/photo) · [First still](frames/V74/panel74AT-pair.webp) | [File and checks](log/V74.json) |
 | [V73](log/V73.md) | Broken highlights at the wing roots | [36 matched pairs](review.html#V73/stepML/photo) · [First still](frames/V73/stepML.webp) | [File and checks](log/V73.json) |

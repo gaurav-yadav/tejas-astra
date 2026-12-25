@@ -385,3 +385,7 @@ Run `shoulder_source.py` on the saved V73 file in background Blender to recover 
 ## V75 · Intake depth under sunlight
 
 Apply `inner_rim` on the checked V74 save. Run `intake_check.py` on the reopened file as well as the standard saved-file comparisons. In each `Mouth` the old base UV stays active. The shared material reads `UV_V75_Return`. Inspect `meena14`, `arm14+`, `arm25+`, `taxiCut` and the paired `in24` cameras in the studio. The [V75 record](../../../evidence/mk1-exterior/log/V75.md) includes six additional views under the temporary First Light outdoor rig and describes the rejected short fade. The key check is the narrow, continuous grey turn under both lips.
+
+## V76 · Dorsal join
+
+Generate `V76-edge.png` and `V76-shoulder.png` with `dorsal_edge_art.py <art-directory>` from the V69 and V68 images. Apply `dorsal_edge` to V75. The old V10 chart stays put. The working coordinates for the lower strip come from the existing mapped intersection of the two surfaces. Inspect `run76AW+`, `run76BR+`, `drop76RV+`, the three tight `drop76` views, `flare76AW+`, `flare76BR+` and the left and right `break76` and `curve76` close-ups. See [V76 notes](../../../evidence/mk1-exterior/log/V76.md) for the two interpretations of the photo fit.

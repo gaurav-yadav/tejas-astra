@@ -1,5 +1,594 @@
 const BOOK=[
  {
+  "id": "V76",
+  "from": "V75",
+  "title": "Spacing and worn paint along the spine",
+  "short": "Dorsal join",
+  "sha": "fc04e69838c7bb21ae0f4673e1c4506ee0fb69157efcf6d5ea0b8fde3b7d7f5d",
+  "shots": [
+   {
+    "id": "run76AW-pair",
+    "title": "Port · LA-5022 · Along the seam",
+    "note": "The small dots are closer together ahead of the wider panel than on the rise itself. Compare the change in spacing across the join.",
+    "limit": "The two times are in the same pass. Exposure affects the visibility of individual dots. Original framing with the V69 camera fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      672,
+      177,
+      1176,
+      297
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V75/run76AW-pair.webp",
+    "now": "frames/V76/run76AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     279
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "run76BR-pair",
+    "title": "Port · LA-5022 · Along the seam",
+    "note": "In the moving light the lower side of the seam catches a second, intermittent line. Some of the small marks reappear in the highlight.",
+    "limit": "The two times are in the same pass. Exposure affects the visibility of individual dots. Original framing with the V69 camera fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      895,
+      159,
+      1434,
+      279
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V75/run76BR-pair.webp",
+    "now": "frames/V76/run76BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     215
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "run76RV-pair",
+    "title": "Starboard · LA-5021 · Along the seam",
+    "note": "The starboard join is visible below the light on the spine. Inspect the two pale spots above the scoop.",
+    "limit": "The right side is in shadow. Only part of the pattern is resolved. Original framing with the V69 camera fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      727,
+      1141,
+      1136,
+      269
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.0",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V75/run76RV-pair.webp",
+    "now": "frames/V76/run76RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     261
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "drop76AW-pair",
+    "title": "Port · LA-5022 · Between two breaks",
+    "note": "Follow the line between the transverse breaks. Compare the interval between dark centres to the gap above the lower join.",
+    "limit": "The two times are in the same pass. Exposure affects the visibility of individual dots. The model is offset 47 pixels right and 46 down on the source frame. The spacing between joins still differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      933,
+      171,
+      738,
+      315
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V75/drop76AW-pair.webp",
+    "now": "frames/V76/drop76AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     471
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "drop76BR-pair",
+    "title": "Port · LA-5022 · Between two breaks",
+    "note": "Follow the line between the transverse breaks. Compare the interval between dark centres to the gap above the lower join.",
+    "limit": "The two times are in the same pass. Exposure affects the visibility of individual dots. The model is offset 75 pixels right and 41 down on the source frame. The spacing between joins still differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      1250,
+      158,
+      867,
+      336
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V75/drop76BR-pair.webp",
+    "now": "frames/V76/drop76BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     428
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "drop76RV-pair",
+    "title": "Starboard · LA-5021 · Between two breaks",
+    "note": "The starboard join is visible below the light on the spine. Inspect the two pale spots above the scoop.",
+    "limit": "The right side is in shadow. Only part of the pattern is resolved. The model is offset 38 pixels left and 5 up on the source frame. The spacing between joins still differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      960,
+      1080,
+      758,
+      337
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.0",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V75/drop76RV-pair.webp",
+    "now": "frames/V76/drop76RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     491
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flare76AW-pair",
+    "title": "Port · LA-5022 · Light change",
+    "note": "Only the key light has moved from the other tight view. Watch the marks separate from the specular strip.",
+    "limit": "The two times are in the same pass. Exposure affects the visibility of individual dots. The model is offset 47 pixels right and 46 down on the source frame. The spacing between joins still differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      933,
+      171,
+      738,
+      315
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V75/flare76AW-pair.webp",
+    "now": "frames/V76/flare76AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     471
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flare76BR-pair",
+    "title": "Port · LA-5022 · Light change",
+    "note": "Only the key light has moved from the other tight view. Watch the marks separate from the specular strip.",
+    "limit": "The two times are in the same pass. Exposure affects the visibility of individual dots. The model is offset 75 pixels right and 41 down on the source frame. The spacing between joins still differs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      1250,
+      158,
+      867,
+      336
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V75/flare76BR-pair.webp",
+    "now": "frames/V76/flare76BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     428
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "curve76L",
+    "title": "Port · Lower edge",
+    "note": "Check the space around the two transverse joins, the faint row underneath and the broken reflection at the junction.",
+    "limit": "Blender inspection light. Only the two packed strips change.",
+    "ref": null,
+    "old": "frames/V75/curve76L.webp",
+    "now": "frames/V76/curve76L.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     451
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "curve76R",
+    "title": "Starboard · Lower edge",
+    "note": "Check the space around the two transverse joins, the faint row underneath and the broken reflection at the junction.",
+    "limit": "Blender inspection light. Only the two packed strips change.",
+    "ref": null,
+    "old": "frames/V75/curve76R.webp",
+    "now": "frames/V76/curve76R.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     451
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "break76L",
+    "title": "Port · Crossing",
+    "note": "Look at the small variations of sheen where the horizontal line crosses the vertical one.",
+    "limit": "Blender inspection light. Only the two packed strips change.",
+    "ref": null,
+    "old": "frames/V75/break76L.webp",
+    "now": "frames/V76/break76L.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     572
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "break76R",
+    "title": "Starboard · Crossing",
+    "note": "Look at the small variations of sheen where the horizontal line crosses the vertical one.",
+    "limit": "Blender inspection light. Only the two packed strips change.",
+    "ref": null,
+    "old": "frames/V75/break76R.webp",
+    "now": "frames/V76/break76R.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     572
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledge76L",
+    "title": "Port · Over the shoulder",
+    "note": "Follow the two surfaces around the shoulder. Check that the lower edge softens as it approaches the forward panel.",
+    "limit": "Blender inspection light. Only the two packed strips change.",
+    "ref": null,
+    "old": "frames/V75/ledge76L.webp",
+    "now": "frames/V76/ledge76L.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     509
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledge76R",
+    "title": "Starboard · Over the shoulder",
+    "note": "Follow the two surfaces around the shoulder. Check that the lower edge softens as it approaches the forward panel.",
+    "limit": "Blender inspection light. Only the two packed strips change.",
+    "ref": null,
+    "old": "frames/V75/ledge76R.webp",
+    "now": "frames/V76/ledge76R.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     509
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "curve76L-rake",
+    "title": "Port · Lower edge · Rake",
+    "note": "Check the space around the two transverse joins, the faint row underneath and the broken reflection at the junction.",
+    "limit": "Blender inspection light. Only the two packed strips change.",
+    "ref": null,
+    "old": "frames/V75/curve76L-rake.webp",
+    "now": "frames/V76/curve76L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     451
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "curve76R-rake",
+    "title": "Starboard · Lower edge · Rake",
+    "note": "Check the space around the two transverse joins, the faint row underneath and the broken reflection at the junction.",
+    "limit": "Blender inspection light. Only the two packed strips change.",
+    "ref": null,
+    "old": "frames/V75/curve76R-rake.webp",
+    "now": "frames/V76/curve76R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     451
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "neck69L-rake",
+    "title": "Port · Opening above the join · Rake",
+    "note": "The shape and the upper highlight stay put. Inspect the lower run away from the reflection.",
+    "limit": "Blender inspection light. Only the two packed strips change.",
+    "ref": null,
+    "old": "frames/V75/neck69L-rake.webp",
+    "now": "frames/V76/neck69L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     568
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "neck69R-rake",
+    "title": "Starboard · Opening above the join · Rake",
+    "note": "The shape and the upper highlight stay put. Inspect the lower run away from the reflection.",
+    "limit": "Blender inspection light. Only the two packed strips change.",
+    "ref": null,
+    "old": "frames/V75/neck69R-rake.webp",
+    "now": "frames/V76/neck69R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     568
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "fold69AW-pair",
+    "title": "01:44.021 · Rise",
+    "note": "Compare the row at the foot of the rise to the arc above the shoulder. Judge how much of the texture reads at this scale.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      813,
+      0,
+      936,
+      457
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V75/fold69AW-pair.webp",
+    "now": "frames/V76/fold69AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     539
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fold69BR-pair",
+    "title": "01:45.522 · Rise",
+    "note": "Compare the row at the foot of the rise to the arc above the shoulder. Judge how much of the texture reads at this scale.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      1260,
+      469
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V75/fold69BR-pair.webp",
+    "now": "frames/V76/fold69BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     411
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fold69RV-pair",
+    "title": "14:01.007 · Rise",
+    "note": "The shadow hides most of the small details here. Inspect the relative darkness of the joint.",
+    "limit": "Right · LA-5021. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      860,
+      975,
+      895,
+      378
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V75/fold69RV-pair.webp",
+    "now": "frames/V76/fold69RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     466
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint69BR-pair",
+    "title": "01:45.522 · Long highlight",
+    "note": "Compare the row at the foot of the rise to the arc above the shoulder. Judge how much of the texture reads at this scale.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      480,
+      0,
+      3360,
+      900
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V75/glint69BR-pair.webp",
+    "now": "frames/V76/glint69BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     296
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "skin69AW-pair",
+    "title": "01:44.021 · 48 · Port side",
+    "note": "Compare the row at the foot of the rise to the arc above the shoulder. Judge how much of the texture reads at this scale.",
+    "limit": "Left · LA-5022. Original framing. The lens, sunlight and sheen are estimates. A bright edge changes apparent width.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      464,
+      0,
+      3376,
+      1056
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V75/skin69AW-pair.webp",
+    "now": "frames/V76/skin69AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     345
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78match-pair",
+    "title": "Underside · Control",
+    "note": "Look for any transfer to the lower body or the tank surfaces.",
+    "limit": "The changed strip is on the far side. The camera and registration follow V24.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      2170,
+      1106,
+      728,
+      474
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V76/before-belly78match-pair.webp",
+    "now": "frames/V76/belly78match-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1104,
+     719
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V75",
   "from": "V74",
   "title": "A darker return behind the intake lips",

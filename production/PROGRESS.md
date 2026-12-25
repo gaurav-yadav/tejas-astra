@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V76 · Dorsal join.** The small marks along the raised spine are spaced farther apart. Broken wear and changes in sheen follow the join on both shoulders. [Review](evidence/mk1-exterior/review.html#V76/run76AW-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V76.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V75 · Intake light.** Both intakes keep their pale rolled edges while the inner wall turns darker under daylight. The revised gradient preserves a soft grey return from the front. [Review](evidence/mk1-exterior/review.html#V75/fieldNose/photo) · [Checks and limits](evidence/mk1-exterior/log/V75.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V74 · Inboard stencils.** Four higher NO STEP markings and their panel joins now follow the shoulders. The banked and side views support the extra row, with exact registration still approximate. [Review](evidence/mk1-exterior/review.html#V74/panel74AT-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V74.md) · [Build history](evidence/mk1-exterior/README.md).
