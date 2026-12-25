@@ -1,5 +1,828 @@
 const BOOK=[
  {
+  "id": "V32",
+  "from": "V31",
+  "title": "Recesses and seams along the lower rear fuselage",
+  "short": "Lower flanks",
+  "sha": "3b92cc0a8094f29ff74024490934dbaa391822c096653678859bb620014eec31",
+  "shots": [
+   {
+    "id": "local27-pair",
+    "title": "Lower rear · both sides",
+    "note": "Compare the pointed marks forward of the two grilles. Two older outlines no longer cross the fairing and pointed feature.",
+    "limit": "LA-5021 roll, local alignment. The optional tanks cast a different shadow.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      154,
+      1139,
+      970,
+      552
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V32/before-local27-pair.webp",
+    "now": "frames/V32/local27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     669
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wrap33R-pair",
+    "title": "Starboard · wing to body",
+    "note": "The thin diagonal line starts at the inner wing corner and returns across the fuselage in front of the small recess.",
+    "limit": "The line is visible. A raised lip is uncertain. Local framing adjustment. ",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      203,
+      1081,
+      698,
+      307
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/wrap33R-pair.webp",
+    "now": "frames/V32/wrap33R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     517
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wrap33L-pair",
+    "title": "Port · wing to body",
+    "note": "The thin diagonal line starts at the inner wing corner and returns across the fuselage in front of the small recess.",
+    "limit": "The line is visible. A raised lip is uncertain. Local framing adjustment. Shadow hides detail.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      203,
+      1439,
+      698,
+      307
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/wrap33L-pair.webp",
+    "now": "frames/V32/wrap33L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     517
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "port33R-pair",
+    "title": "Starboard · pointed recess",
+    "note": "Check the short broad rear lip, the narrow forward point and its gap to the transverse join.",
+    "limit": "The lip depth and corner radii are estimates. Local framing adjustment. ",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      547,
+      1149,
+      316,
+      172
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/port33R-pair.webp",
+    "now": "frames/V32/port33R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     640
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "port33L-pair",
+    "title": "Port · pointed recess",
+    "note": "Check the short broad rear lip, the narrow forward point and its gap to the transverse join.",
+    "limit": "The lip depth and corner radii are estimates. Local framing adjustment. Shadow hides detail.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      548,
+      1528,
+      316,
+      172
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/port33L-pair.webp",
+    "now": "frames/V32/port33L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     640
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "port30R-pair",
+    "title": "Starboard · first angle",
+    "note": "A glint picks out several heads below the fairing. The pointed feature sits inside the corner.",
+    "limit": "The lip depth and corner radii are estimates. Local framing adjustment. ",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20530.jpg",
+     "crop": [
+      513,
+      1126,
+      321,
+      171
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.272",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/port30R-pair.webp",
+    "now": "frames/V32/port30R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     626
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "port30L-pair",
+    "title": "Port · first angle",
+    "note": "The darker side retains its own recess and a more subdued run of marks.",
+    "limit": "The lip depth and corner radii are estimates. Local framing adjustment. Shadow hides detail.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20530.jpg",
+     "crop": [
+      519,
+      1507,
+      321,
+      171
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.272",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/port30L-pair.webp",
+    "now": "frames/V32/port30L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     626
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "port35R-pair",
+    "title": "Starboard · later angle",
+    "note": "Follow the recess as it foreshortens. Sun and shade change its apparent width.",
+    "limit": "The lip depth and corner radii are estimates. Local framing adjustment. ",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      546,
+      1156,
+      322,
+      176
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/port35R-pair.webp",
+    "now": "frames/V32/port35R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     643
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "port35L-pair",
+    "title": "Port · later angle",
+    "note": "Follow the recess as it foreshortens. Sun and shade change its apparent width.",
+    "limit": "The lip depth and corner radii are estimates. Local framing adjustment. Shadow hides detail.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      546,
+      1500,
+      322,
+      176
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.481",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V31/port35L-pair.webp",
+    "now": "frames/V32/port35L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     643
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "port78R-pair",
+    "title": "Starboard · second pass",
+    "note": "Locate the triangle just behind the line turning across the flank.",
+    "limit": "Series and state are less certain. Local framing adjustment. ",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1680,
+      1175,
+      271,
+      148
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.978",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V31/port78R-pair.webp",
+    "now": "frames/V32/port78R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     642
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "early27-pair",
+    "title": "Lower rear · early",
+    "note": "A short trail of reflected points is clearest under the sunlit fairing.",
+    "limit": "Same pass as the next frame. Count and spacing are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20530.jpg",
+     "crop": [
+      0,
+      1094,
+      1150,
+      679
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.27",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V32/before-early27-pair.webp",
+    "now": "frames/V32/early27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     694
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "late27-pair",
+    "title": "Lower rear · late",
+    "note": "Watch the join near the corner and the light heel behind the grille.",
+    "limit": "Neighboring frames help read the light. They are a single observation of the airframe.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20535.jpg",
+     "crop": [
+      0,
+      1025,
+      1300,
+      680
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.48",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V32/before-late27-pair.webp",
+    "now": "frames/V32/late27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     615
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "other27-pair",
+    "title": "Lower rear · another pass",
+    "note": "Inspect the flank from farther aft, past the bright collar and the dark grille.",
+    "limit": "Camera fit is local and oblique. The far recess is largely hidden.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1417,
+      1221,
+      703,
+      413
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V32/before-other27-pair.webp",
+    "now": "frames/V32/other27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     691
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "field27-pair",
+    "title": "Keep the full fit · roll",
+    "note": "Judge the offset to the ventral strip and wing when the local fit is removed.",
+    "limit": "Changing the crop alone leaves a residual registration error.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      154,
+      1139,
+      970,
+      552
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V32/before-field27-pair.webp",
+    "now": "frames/V32/field27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     669
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "far27-pair",
+    "title": "Keep the full fit · rear",
+    "note": "Check the relation of the wing return to the central row from another view.",
+    "limit": "Long lens approximation. Poses and finish can vary.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1417,
+      1221,
+      703,
+      413
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V32/before-far27-pair.webp",
+    "now": "frames/V32/far27-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     691
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bankAll-pair",
+    "title": "Roll · complete aircraft",
+    "note": "The new work should disappear naturally into the belly at whole-aircraft size.",
+    "limit": "Little detail is resolved here. Use the close views for the small recesses.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V32/before-bankAll-pair.webp",
+    "now": "frames/V32/bankAll-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     661
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "belly78-pair",
+    "title": "Rear pass · wide",
+    "note": "Read the root and the taper at normal viewing scale.",
+    "limit": "The bright edges depend on sun direction and the photographed aircraft.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      1190,
+      588,
+      2376,
+      1236
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V31/belly78-pair.webp",
+    "now": "frames/V32/belly78-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     612
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeDown",
+    "title": "Underside · axial",
+    "note": "Check both diagonal turns together and the uninterrupted central strip.",
+    "limit": "Inspection camera.",
+    "ref": null,
+    "old": "frames/V32/before-ledgeDown.webp",
+    "now": "frames/V32/ledgeDown.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     741
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeUp",
+    "title": "Above · axial",
+    "note": "The lower paint should stay off the upper wing and leave the brake surroundings alone.",
+    "limit": "Inspection camera.",
+    "ref": null,
+    "old": "frames/V31/ledgeUp.webp",
+    "now": "frames/V32/ledgeUp.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     741
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeRear-601",
+    "title": "Aft · both sides",
+    "note": "Inspect the ledges from behind with the brake plates up.",
+    "limit": "Illustrative pose. No changes to moving parts.",
+    "ref": null,
+    "old": "frames/V31/ledgeRear-601.webp",
+    "now": "frames/V32/ledgeRear-601.webp",
+    "frame": 601,
+    "pixels": [
+     1176,
+     636
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "side32R",
+    "title": "Starboard · flank",
+    "note": "The thin return crosses the wing edge, then turns down ahead of the point.",
+    "limit": "Matched inspection lighting.",
+    "ref": null,
+    "old": "frames/V31/side32R.webp",
+    "now": "frames/V32/side32R.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     592
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "side32R-rake",
+    "title": "Starboard · flank in low light",
+    "note": "Read the soft paint changes below the grille and along the seam.",
+    "limit": "Surface contrast changes with light.",
+    "ref": null,
+    "old": "frames/V31/side32R-rake.webp",
+    "now": "frames/V32/side32R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     592
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "under32R",
+    "title": "Starboard · from behind",
+    "note": "Look for a continuous roll of the fuselage around the recess.",
+    "limit": "Rear inspection camera.",
+    "ref": null,
+    "old": "frames/V31/under32R.webp",
+    "now": "frames/V32/under32R.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     648
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "under32R-rake",
+    "title": "Starboard · oblique reflection",
+    "note": "The narrow joints should stay subordinate to the existing grille.",
+    "limit": "Raking light emphasizes small irregularities.",
+    "ref": null,
+    "old": "frames/V31/under32R-rake.webp",
+    "now": "frames/V32/under32R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     648
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "pocket32R",
+    "title": "Starboard · lip",
+    "note": "A sloping floor meets a short dark wall at the broad end.",
+    "limit": "Extreme close-up of an inferred shape.",
+    "ref": null,
+    "old": "frames/V31/pocket32R.webp",
+    "now": "frames/V32/pocket32R.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     693
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose32R",
+    "title": "Starboard · looking aft",
+    "note": "Inspect the narrow end and the small curve into the outer skin.",
+    "limit": "Depth is a visual interpretation.",
+    "ref": null,
+    "old": "frames/V31/nose32R.webp",
+    "now": "frames/V32/nose32R.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     664
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cell31R",
+    "title": "Starboard · grille surround",
+    "note": "The skin around the grille has a quieter outline. The grille itself is unchanged.",
+    "limit": "Close inspection, no matching photo exposure.",
+    "ref": null,
+    "old": "frames/V32/before-cell31R.webp",
+    "now": "frames/V32/cell31R.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     594
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeR-601",
+    "title": "Starboard · brake up",
+    "note": "Check the outside edge and lower flank with the moving surfaces raised.",
+    "limit": "Posed state, no timing claim.",
+    "ref": null,
+    "old": "frames/V32/before-ledgeR-601.webp",
+    "now": "frames/V32/ledgeR-601.webp",
+    "frame": 601,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "side32L",
+    "title": "Port · flank",
+    "note": "The thin return crosses the wing edge, then turns down ahead of the point.",
+    "limit": "Matched inspection lighting.",
+    "ref": null,
+    "old": "frames/V31/side32L.webp",
+    "now": "frames/V32/side32L.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     592
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "side32L-rake",
+    "title": "Port · flank in low light",
+    "note": "Read the soft paint changes below the grille and along the seam.",
+    "limit": "Surface contrast changes with light.",
+    "ref": null,
+    "old": "frames/V31/side32L-rake.webp",
+    "now": "frames/V32/side32L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     592
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "under32L",
+    "title": "Port · from behind",
+    "note": "Look for a continuous roll of the fuselage around the recess.",
+    "limit": "Rear inspection camera.",
+    "ref": null,
+    "old": "frames/V31/under32L.webp",
+    "now": "frames/V32/under32L.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     648
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "under32L-rake",
+    "title": "Port · oblique reflection",
+    "note": "The narrow joints should stay subordinate to the existing grille.",
+    "limit": "Raking light emphasizes small irregularities.",
+    "ref": null,
+    "old": "frames/V31/under32L-rake.webp",
+    "now": "frames/V32/under32L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     648
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "pocket32L",
+    "title": "Port · lip",
+    "note": "A sloping floor meets a short dark wall at the broad end.",
+    "limit": "Extreme close-up of an inferred shape.",
+    "ref": null,
+    "old": "frames/V31/pocket32L.webp",
+    "now": "frames/V32/pocket32L.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     693
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "nose32L",
+    "title": "Port · looking aft",
+    "note": "Inspect the narrow end and the small curve into the outer skin.",
+    "limit": "Depth is a visual interpretation.",
+    "ref": null,
+    "old": "frames/V31/nose32L.webp",
+    "now": "frames/V32/nose32L.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     664
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cell31L",
+    "title": "Port · grille surround",
+    "note": "The skin around the grille has a quieter outline. The grille itself is unchanged.",
+    "limit": "Close inspection, no matching photo exposure.",
+    "ref": null,
+    "old": "frames/V32/before-cell31L.webp",
+    "now": "frames/V32/cell31L.webp",
+    "frame": 337,
+    "pixels": [
+     1176,
+     594
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ledgeL-601",
+    "title": "Port · brake up",
+    "note": "Check the outside edge and lower flank with the moving surfaces raised.",
+    "limit": "Posed state, no timing claim.",
+    "ref": null,
+    "old": "frames/V32/before-ledgeL-601.webp",
+    "now": "frames/V32/ledgeL-601.webp",
+    "frame": 601,
+    "pixels": [
+     1176,
+     621
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V31",
   "from": "V30",
   "title": "Aft grille spacing, curved fairings and rolled metal edges",

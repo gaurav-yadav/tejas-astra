@@ -2,16 +2,17 @@
 
 [Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
-**Current file · V31** · Aft grille spacing, curved fairings and rolled metal edges
+**Current file · V32** · Recesses and seams along the lower rear fuselage
 
 ```text
-14db19b857fa7061cf2385b09310de102bf86cc29f513fc11c779473aff38f58
+3b92cc0a8094f29ff74024490934dbaa391822c096653678859bb620014eec31
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V32](log/V32.md) | Recesses and seams along the lower rear fuselage | [36 matched pairs](review.html#V32/local27-pair/photo) · [First still](frames/V32/local27-pair.webp) | [File and checks](log/V32.json) |
 | [V31](log/V31.md) | Aft grille spacing, curved fairings and rolled metal edges | [30 matched pairs](review.html#V31/local27-pair/photo) · [First still](frames/V31/local27-pair.webp) | [File and checks](log/V31.json) |
 | [V30](log/V30.md) | Carry the inner wing corners back to the exhaust collar | [32 matched pairs](review.html#V30/local27-pair/photo) · [First still](frames/V30/local27-pair.webp) | [File and checks](log/V30.json) |
 | [V29](log/V29.md) | Dorsal skin, tapered port recess and brushed fin inserts | [38 matched pairs](review.html#V29/wedge22-pair/photo) · [First still](frames/V29/wedge22-pair.webp) | [File and checks](log/V29.json) |

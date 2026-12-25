@@ -458,6 +458,48 @@ def check_images(name,original,parent,b,rec):
                 assert b['objects'][obj]['parent']=='TJ • Root'
             assert not delta(parent['transforms'],b['transforms'])
             assert not delta(parent['visibility'],b['visibility'])
+    if 'TJ • V32 • Lower flanks' in b['packed']:
+        flank='TJ • V32 • Lower flanks'
+        edge='TJ • V32 • Root boundary'
+        assert slot('Wing_L')==slot('Wing_R')
+        links('V32 • Lower flanks',[slot('Body')])
+        links('V32 • Root boundary',[slot('Wing_L')])
+        for key in (flank,edge):
+            assert b['images'][key][2:]==['Non-Color','CHANNEL_PACKED',1]
+        if 'aft_pockets' in rec['modules']:
+            assert rec['modules']==['aft_flank','aft_pockets','aft_rule'] and not rec['added']
+            assert set(b['packed'])-set(parent['packed'])=={flank,edge}
+            assert b['packed'][flank]==sha(W/'art/V32-flank.png')
+            assert b['packed'][edge]==sha(W/'art/V32-return.png')
+            assert set(delta(parent['material_digests'],b['material_digests']))=={slot('Wing_R'),slot('Body')}
+            body='SM_TJ_Body'
+            wings=['SM_TJ_Wing_'+s for s in 'LR']
+            for k in ('geometry','topology','face_slots','materials'):
+                assert delta(parent[k],b[k])==[body],k
+            assert delta(parent['uv'],b['uv'])==[body,*wings]
+            assert b['materials'][body]==parent['materials'][body]+[
+                ['DATA','M_TJ_V6_Scoop_Inside'],['DATA','M_TJ_V1_LowerLiner']]
+            assert b['uv'][body]['layers'][-1][0]=='UV_V32_Flanks'
+            for n in wings:
+                before=parent['uv'][n]['layers']
+                after=b['uv'][n]['layers']
+                assert len(before)==len(after)==8
+                assert [u[0] for u,v in zip(before,after,strict=True) if u!=v]==['UV_V7_Registration']
+                assert rec['changes']['aft_rule']['corners'][n[-1]]==[52,66,81,98]
+            topo=b['topology'][body]
+            assert topo['boundary_edges']==parent['topology'][body]['boundary_edges']==126
+            assert topo['islands']==1 and topo['nonmanifold_edges']==126
+            assert topo['triangles']==parent['topology'][body]['triangles']+168
+            patch=read(W/f'tests/{name}-flank.json')
+            assert patch['script']==sha(Path(__file__).with_name('flank_check.py'))
+            assert patch['saved']==b['source'] and patch['parent']==parent['source']
+            assert patch['kept']==1878 and patch['prior_vertices']==1991
+            assert patch['normal_error']<.0004 and patch['uv_error']==patch['movement']==0
+            assert patch['removed']==[1332,1345] and patch['added']=={'L':86,'R':86}
+            for idx in patch['removed']:
+                assert sum(rec['changes']['aft_pockets']['counts'][str(idx)].values())==86
+            for k in ('objects','transforms','actions','visibility'):
+                assert b[k]==parent[k],k
     if 'TJ • V29 • Dorsal strip' in b['packed']:
         art='TJ • V29 • Dorsal strip'
         alloy='TJ • V29 • Fin insert'

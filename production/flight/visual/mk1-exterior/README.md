@@ -205,3 +205,7 @@ Compare `'local27+'` with `'field27+'` and `'other27+'` with `'far27+'` before j
 Build with `aft_grilles` from the [V30](../../../evidence/mk1-exterior/log/V30.md) save and digest. The new shells replace the geometry inside the two existing grille objects. The six earlier slots are retained and the small frame ends reuse the nickel finish. The individual UV tiles support the current solid finishes only.
 
 Read both `grid33` crops and compare both sides at `grid30`, `grid35` and `grid78` with tanks. Use `'local27+'` to judge spacing. Check `'cell31L^'`, `'cell31R^'`, `cellForeL`, `cellForeR` and both `cellBelow` rakes for the transition beside the rim. See [V31 observations and limitations](../../../evidence/mk1-exterior/log/V31.md).
+
+## V32 · Lower flanks
+
+Start at the V31 save. Run `aft_flank_art.py` and `aft_rule_art.py` with the project Python for the two original packed sheets. Pass `aft_flank aft_pockets aft_rule` in that order to `build.py`. The body uses a left and right arc chart. The paired shallow cut-ins follow the old triangulation. The wing has eight UV layers already, so four lower corners on each side are reprojected on the existing registration chart. Rerun `flank_check.py` in background Blender on the saved result with its recorded parent beside it before `verify.py`. This compares all retained face assignments, UVs, normals and positions and checks local intersections in the rest pose. See the [reference limits and review](../../../evidence/mk1-exterior/log/V32.md).
