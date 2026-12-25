@@ -1,5 +1,764 @@
 const BOOK=[
  {
+  "id": "V58",
+  "from": "V57",
+  "title": "Paint and reflections on the optional tanks",
+  "short": "Tank join and sheen",
+  "sha": "e011d3bf83de131883994e15f00b47e7195a2f2ab044e8d31fba8907574708b7",
+  "shots": [
+   {
+    "id": "cap58RV-pair",
+    "title": "14:01 · The forward join",
+    "note": "Look for the intermittent dark points on the narrow seam. The reflection breaks up on the grey paint but stays distinct on the cap.",
+    "limit": "LA-5021 starboard. Local tank fit. Several crops share the same still. Camera and sun are estimates. Other overlapping shapes in the photograph belong to a different display fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1838,
+      1467,
+      793,
+      319
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V57/cap58RV-pair.webp",
+    "now": "frames/V58/cap58RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     434
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lit58RV-pair",
+    "title": "14:01 · The full profile",
+    "note": "Read the darker region above the arrows, the layer of red marks and the shadow beneath the wing.",
+    "limit": "LA-5021 starboard. Local tank fit. Several crops share the same still. Camera and sun are estimates. Other overlapping shapes in the photograph belong to a different display fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1018,
+      1274,
+      1706,
+      520
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V57/lit58RV-pair.webp",
+    "now": "frames/V58/lit58RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     329
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "band58RV-pair",
+    "title": "14:01 · Small points in the light",
+    "note": "Look for gaps between the dark points. The colour and the size of the glints depend on the sun.",
+    "limit": "LA-5021 starboard. Local tank fit. Several crops share the same still. Camera and sun are estimates. Other overlapping shapes in the photograph belong to a different display fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      2007,
+      1511,
+      480,
+      210
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V57/band58RV-pair.webp",
+    "now": "frames/V58/band58RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     472
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "row58RV-pair",
+    "title": "14:01 · Three arrows and a cap",
+    "note": "Look along the wrap from the closer pair of arrows to the dark cap. The underlying print shapes are unchanged.",
+    "limit": "LA-5021 starboard. Local tank fit. Several crops share the same still. Camera and sun are estimates. Other overlapping shapes in the photograph belong to a different display fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1423,
+      1488,
+      1222,
+      300
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V57/row58RV-pair.webp",
+    "now": "frames/V58/row58RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     265
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lit58AW-pair",
+    "title": "01:40 · Port in sunlight",
+    "note": "Compare the round nose reflection, the subdued join behind the red spot and the smaller points below the wing.",
+    "limit": "LA-5022 port. Local tank fit. Several crops share the same still. Camera and sun are estimates. Other overlapping shapes in the photograph belong to a different display fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      319,
+      861,
+      2589,
+      1027
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V57/lit58AW-pair.webp",
+    "now": "frames/V58/lit58AW-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1080,
+     428
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip58AW-pair",
+    "title": "01:40 · The dark cap",
+    "note": "Look for the light on the cap and the fine breaks in the grey paint.",
+    "limit": "LA-5022 port. Local tank fit. Several crops share the same still. Camera and sun are estimates. Other overlapping shapes in the photograph belong to a different display fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      374,
+      1298,
+      1150,
+      506
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V57/tip58AW-pair.webp",
+    "now": "frames/V58/tip58AW-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1080,
+     475
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "band58AW-pair",
+    "title": "01:40 · Reading the marks",
+    "note": "Look at the join on the opposite side. The red and dark blocks suggest print at a distance. Their words are unresolved.",
+    "limit": "LA-5022 port. Local tank fit. Several crops share the same still. Camera and sun are estimates. Other overlapping shapes in the photograph belong to a different display fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      799,
+      1349,
+      947,
+      371
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V57/band58AW-pair.webp",
+    "now": "frames/V58/band58AW-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1080,
+     423
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "wall58AW-pair",
+    "title": "01:40 · The narrow plate",
+    "note": "The shadow beneath the wing hides much of the trim. Compare the dark interruption and the two pairs above it.",
+    "limit": "LA-5022 port. Local tank fit. Several crops share the same still. Camera and sun are estimates. Other overlapping shapes in the photograph belong to a different display fit.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      1297,
+      1165,
+      632,
+      303
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V57/wall58AW-pair.webp",
+    "now": "frames/V58/wall58AW-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1080,
+     518
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "broadside-pair",
+    "title": "14:01 · Earlier angle",
+    "note": "Return to the earlier camera for an independent check of framing. Inspect the forward join above and below the reflection.",
+    "limit": "Same frame as the local detail, viewed from the V9 camera.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1018,
+      1274,
+      1706,
+      520
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V57/broadside-pair.webp",
+    "now": "frames/V58/broadside-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     329
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "nearApron-pair",
+    "title": "01:40 · Earlier angle",
+    "note": "Compare the pale plate beneath the twin points and the small reflection under another sun direction.",
+    "limit": "Earlier V9 framing. The actual detail is in deep shade.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0100.jpg",
+     "crop": [
+      319,
+      861,
+      2589,
+      1027
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:40.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=100s"
+    },
+    "old": "frames/V57/nearApron-pair.webp",
+    "now": "frames/V58/nearApron-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1080,
+     428
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "sgpWall-pair",
+    "title": "LA-5017 · Parked",
+    "note": "Check the brighter narrow plate and the little dark interruption. Keep the broad wall in shade.",
+    "limit": "Different aircraft and camera. The lower silhouette belongs to a separate tank.",
+    "ref": {
+     "path": "../../../References/Exterior-25/IAF-Singapore-5017.jpg",
+     "crop": [
+      185,
+      1660,
+      2285,
+      664
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "IAF · LA-5017 · Singapore 2022",
+     "url": "https://commons.wikimedia.org/wiki/File:Tejas_Singapore_Air_Show_5.jpg"
+    },
+    "old": "frames/V57/sgpWall-pair.webp",
+    "now": "frames/V58/sgpWall-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1080,
+     314
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "panel25-pair",
+    "title": "LA-5025 · Low quarter",
+    "note": "Look across the pale side and rounded cap. The short pale strip remains visible below the shaded wall.",
+    "limit": "Different configuration. This crop cannot establish the precise upper join.",
+    "ref": {
+     "path": "../../../References/Exterior-25/USAF-8634217-LA5025.jpg",
+     "crop": [
+      744,
+      1744,
+      1244,
+      514
+     ],
+     "full": [
+      4438,
+      2953
+     ],
+     "label": "LA-5025 · SrA Sabrina Fuller-Judd, U.S. Air Force · Jodhpur 2024",
+     "url": "https://www.dvidshub.net/image/8634217/allies-partners-showcase-aircraft-capabilities-india"
+    },
+    "old": "frames/V57/panel25-pair.webp",
+    "now": "frames/V58/panel25-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1080,
+     446
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "floorTankR-pair",
+    "title": "14:16 · Starboard",
+    "note": "Check the small row crossing the underside and the flecks around both circular details.",
+    "limit": "Banked and moving. The local framing cannot establish length.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      787,
+      807,
+      1368,
+      381
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V57/floorTankR-pair.webp",
+    "now": "frames/V58/floorTankR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     302
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "floorTankL-pair",
+    "title": "14:16 · Port",
+    "note": "Inspect the same paint in different light on the second shell.",
+    "limit": "One frame shared with the starboard view. Caption obstructs part of the surface.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      787,
+      1677,
+      1368,
+      381
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V57/floorTankL-pair.webp",
+    "now": "frames/V58/floorTankL-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     302
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "tankSun-pair",
+    "title": "14:16 · Sun across the shell",
+    "note": "Compare the response across the same curvature with the sun shifted.",
+    "limit": "Estimated lighting on the same frame as both local views.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      740,
+      742,
+      1402,
+      533
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.397",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V57/tankSun-pair.webp",
+    "now": "frames/V58/tankSun-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     410
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear54-pair",
+    "title": "54 · Rear view",
+    "note": "Compare the two tank ends with the width of the aircraft. Their position stays as reviewed at V19.",
+    "limit": "Heat haze, roll and different underwing fit. This view has little information on the hidden wall.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      28,
+      695,
+      2290,
+      955
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.015",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V57/rear54-pair.webp",
+    "now": "frames/V58/rear54-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1080,
+     450
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank36-pair",
+    "title": "36 · Whole aircraft",
+    "note": "Check whether the small spots merge into a fine join at aircraft scale.",
+    "limit": "Same roll as the other underside studies. The span and perspective are approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20532.jpg",
+     "crop": [
+      0,
+      0,
+      3840,
+      2160
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.36",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V57/bank36-pair.webp",
+    "now": "frames/V58/bank36-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     607
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank36",
+    "title": "36 · Clean underside",
+    "note": "Check the clean wing without the optional pair. Both should retain their previous finish.",
+    "limit": "Studio control without tanks.",
+    "ref": null,
+    "old": "frames/V57/bank36.webp",
+    "now": "frames/V58/bank36.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     607
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pin58L-pair",
+    "title": "At the join · Port",
+    "note": "Compare the darkest points with the fine line between them.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/pin58L-pair.webp",
+    "now": "frames/V58/pin58L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     670
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pin58R-pair",
+    "title": "At the join · Starboard",
+    "note": "Compare the darkest points with the fine line between them.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/pin58R-pair.webp",
+    "now": "frames/V58/pin58R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     670
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim58L-pair",
+    "title": "Below the wing · Port",
+    "note": "Look at the light strip immediately below the two pairs of points.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/rim58L-pair.webp",
+    "now": "frames/V58/rim58L-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1080,
+     388
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim58R-pair",
+    "title": "Below the wing · Starboard",
+    "note": "Look at the light strip immediately below the two pairs of points.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/rim58R-pair.webp",
+    "now": "frames/V58/rim58R-pair.webp",
+    "frame": 1,
+    "pixels": [
+     1080,
+     388
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "upper58L-pair",
+    "title": "Across the shoulder · Port",
+    "note": "Follow the paint down from the shoulder towards the rounded cap.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/upper58L-pair.webp",
+    "now": "frames/V58/upper58L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     443
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "upper58R-pair",
+    "title": "Across the shoulder · Starboard",
+    "note": "Follow the paint down from the shoulder towards the rounded cap.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/upper58R-pair.webp",
+    "now": "frames/V58/upper58R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     443
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "floor58L-pair",
+    "title": "Underside · Port",
+    "note": "Check the spacing of the spots as the join turns under the tank.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/floor58L-pair.webp",
+    "now": "frames/V58/floor58L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     638
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "floor58R-pair",
+    "title": "Underside · Starboard",
+    "note": "Check the spacing of the spots as the join turns under the tank.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/floor58R-pair.webp",
+    "now": "frames/V58/floor58R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     638
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pin58L-pair-rake",
+    "title": "Join in grazing light · Port",
+    "note": "Inspect the reflections for any hard edge at the end of the variation.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/pin58L-pair-rake.webp",
+    "now": "frames/V58/pin58L-pair-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     670
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   },
+   {
+    "id": "pin58R-pair-rake",
+    "title": "Join in grazing light · Starboard",
+    "note": "Inspect the reflections for any hard edge at the end of the variation.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/pin58R-pair-rake.webp",
+    "now": "frames/V58/pin58R-pair-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     670
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rim58L-pair-rake",
+    "title": "Strip in grazing light · Port",
+    "note": "Look for the shallow return and six small points along the strip.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/rim58L-pair-rake.webp",
+    "now": "frames/V58/rim58L-pair-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1080,
+     388
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   },
+   {
+    "id": "rim58R-pair-rake",
+    "title": "Strip in grazing light · Starboard",
+    "note": "Look for the shallow return and six small points along the strip.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/rim58R-pair-rake.webp",
+    "now": "frames/V58/rim58R-pair-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1080,
+     388
+    ],
+    "paired": true,
+    "light": "Grazing light"
+   },
+   {
+    "id": "upper58L-pair-shade",
+    "title": "Soft light · Port",
+    "note": "The variation should recede in shade while the markings remain legible as groups.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/upper58L-pair-shade.webp",
+    "now": "frames/V58/upper58L-pair-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     443
+    ],
+    "paired": true,
+    "light": "Soft light"
+   },
+   {
+    "id": "upper58R-pair-shade",
+    "title": "Soft light · Starboard",
+    "note": "The variation should recede in shade while the markings remain legible as groups.",
+    "limit": "Studio comparison of the same pair. Both shells share their finish.",
+    "ref": null,
+    "old": "frames/V57/upper58R-pair-shade.webp",
+    "now": "frames/V58/upper58R-pair-shade.webp",
+    "frame": 337,
+    "pixels": [
+     1080,
+     443
+    ],
+    "paired": true,
+    "light": "Soft light"
+   }
+  ]
+ },
+ {
   "id": "V57",
   "from": "V56",
   "title": "Inside the raised airbrakes",

@@ -309,3 +309,7 @@ Use `tab_heads.py` on the art directory containing `V10-quarters.png`. The file 
 ## V57 · Inside the raised airbrake
 
 Generate `recess_art.py` with the private art directory as its argument. Apply `well_face bright_arm` once in that order to V56. Inspect `inner57UV`, `band57UV`, `wide57UV` and `peak56UP` together. Check the two `eye57` views for all ten small heads, both `arc57` rakes for the clearance below the two cuffs and `brakeL` and `brakeR` at 589 and 645. The broad internal wall is an interpretation of a starboard crop. The far side and concealed turns remain uncertain.
+
+## V58 · Optional tank finish
+
+Use `shell_bands.py` with the private art directory containing `V9-shell.png`. Keep `V9-tank-print.png` for verification. Apply `shell_finish` to V57. Inspect `cap58RV+`, `band58RV+`, `tip58AW+`, both `pin58` rakes and both `upper58` soft views. Recheck `sgpWall+`, `broadside+`, `nearApron+` and both versions of `bank36`. The new art replaces the packed finish of the optional pair in place. All six existing channel bindings still share it. The marking layer must match V9 exactly.

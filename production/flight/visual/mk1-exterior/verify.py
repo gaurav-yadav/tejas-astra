@@ -306,7 +306,7 @@ def wing_checks(name,original,parent,candidate,rec):
                 tank_transforms=sorted(TANK_POSE) if closer else [],
                 grille_span_gaps=w['grille_span_gaps'],cover_seats=seats,tank_seats=tank_seats)
 def check_images(name,original,parent,b,rec):
-    # V55 and V56 replace local artwork on existing maps. Check the
+    # Some stages replace local artwork on existing maps. Check the
     # previous bytes, revised bytes and existing channel bindings.
     assert not delta(original['packed'],b['packed'])
     replacements={}
@@ -316,6 +316,19 @@ def check_images(name,original,parent,b,rec):
                       'TJ • V29 • Dorsal strip':('V29-spine.png','V55-rise.png')}
     elif 'brake_tabs' in rec['modules']:
         replacements={'TJ • V10 • Brake surround':('V10-quarters.png','V56-tabs.png')}
+    elif 'shell_finish' in rec['modules']:
+        key='TJ • V9 • Tank finish'
+        replacements={key:('V9-shell.png','V58-bands.png')}
+        assert rec['modules']==['shell_finish'] and not rec['added']
+        assert {k for k in parent if parent[k]!=b[k]}=={
+            'file','source','images','material_digests','packed','trees'}
+        assert set(parent)==set(b)
+        finish=rec['changes']['shell_finish']
+        assert b['packed'][key]==finish['digest']
+        assert b['image_materials'][key]==finish['hosts'] and len(finish['hosts'])==6
+        assert delta(parent['material_digests'],b['material_digests'])==finish['changed']==[
+            'M_TJ_V9Cylinder_V1_TankShell','M_TJ_V9Wall_V9_TankScallop','M_TJ_V9_TankCap']
+        assert b['packed']['TJ • V9 • Tank markings']==sha(W/'art'/'V9-tank-print.png')
     if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])

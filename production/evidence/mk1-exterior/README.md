@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V57** · Inside the raised airbrakes
+**Current file · V58** · Paint and reflections on the optional tanks
 
 ```text
-9ca01a7560827a4cc41e47bf58a6829a58c47319e9b3602f6cd8b8e78770881f
+e011d3bf83de131883994e15f00b47e7195a2f2ab044e8d31fba8907574708b7
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V58](log/V58.md) | Paint and reflections on the optional tanks | [32 matched pairs](review.html#V58/cap58RV-pair/photo) · [First still](frames/V58/cap58RV-pair.webp) | [File and checks](log/V58.json) |
 | [V57](log/V57.md) | Inside the raised airbrakes | [26 matched pairs](review.html#V57/inner57UV/photo) · [First still](frames/V57/inner57UV.webp) | [File and checks](log/V57.json) |
 | [V56](log/V56.md) | Airbrake tabs and matching cutouts | [36 matched pairs](review.html#V56/edge56AW/photo) · [First still](frames/V56/edge56AW.webp) | [File and checks](log/V56.json) |
 | [V55](log/V55.md) | 48 · The fairing below the rudder | [31 matched pairs](review.html#V55/side55AW-pair/photo) · [First still](frames/V55/side55AW-pair.webp) | [File and checks](log/V55.json) |

@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V58 · Tank join and sheen.** V58 brings out the forward joins on both optional tanks and breaks up the reflection across their shoulders. The earlier placement, display choices and separate stencil map remain unchanged. [Review](evidence/mk1-exterior/review.html#V58/cap58RV-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V58.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V57 · Raised brake recesses.** V57 lengthens the bright diagonal inside each raised airbrake, widens the dark inset and seats the curve beneath it. The wing hides less of the recess than in the starboard footage. Port detail is provisional. [Review](evidence/mk1-exterior/review.html#V57/inner57UV/photo) · [Checks and limits](evidence/mk1-exterior/log/V57.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V56 · Airbrake steps.** Lengthened both airbrake tabs per side, corrected their spacing and reshaped the surrounding cutouts with new paint on the intervening strips. Checked the hidden returns through opening and closing. [Review](evidence/mk1-exterior/review.html#V56/edge56AW/photo) · [Checks and limits](evidence/mk1-exterior/log/V56.md) · [Build history](evidence/mk1-exterior/README.md).
