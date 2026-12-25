@@ -2,6 +2,8 @@
 
 [Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
+[V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
+
 **Current file · V32** · Recesses and seams along the lower rear fuselage
 
 ```text
