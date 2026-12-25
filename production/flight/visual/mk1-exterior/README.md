@@ -301,3 +301,7 @@ Apply `long_bay` once to V53. Inspect `leaf36+` against `nose36+`, both `twist54
 ## V55 · Fin base and spine
 
 Generate `rise_art.py` and `base_heads.py` with the private art directory as the argument. Keep `V29-spine.png` and `V10-base.png` there for the packed byte checks. Apply `aft_ridge` once to V54. Inspect `line55AW+`, `edge55AW+`, `bend55`, both `cap55` angles and `tip55RV+` in addition to the complete `side55AW+` fit. Run `fin_test.py` on the reopened file. Keep the contact with the stationary fin unchanged and inspect the stroke against the seat rim from both ends.
+
+## V56 · Airbrake steps
+
+Use `tab_heads.py` on the art directory containing `V10-quarters.png`. The file `V56-tabs.png` must be new. Apply `brake_tabs` once on V55. The new tabs, rim, inner return and forward section share the existing panel basis at frame 1. Check `edge56AW`, `field56PF`, `iron56RV`, both `park56` cameras and the complete `flip56L` and `flip56R` movement on the saved file. The offending lower corner in the first trial began to cross the old rim near 589. Check the V10 paint coordinates and a single seam in front of the tabs in both `touch56` views.

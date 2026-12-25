@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V56 · Airbrake steps.** Lengthened both airbrake tabs per side, corrected their spacing and reshaped the surrounding cutouts with new paint on the intervening strips. Checked the hidden returns through opening and closing. [Review](evidence/mk1-exterior/review.html#V56/edge56AW/photo) · [Checks and limits](evidence/mk1-exterior/log/V56.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V55 · Fin base and spine.** Refined the port ridge under the rudder, the scoop join and the two small groups of end marks. The starboard ridge remains unconfirmed and absent. [Review](evidence/mk1-exterior/review.html#V55/side55AW-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V55.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V54 · Nose opening.** V54 narrows the opening under the nose, carries the moving plates and lining into the new rim and brightens the pale marks in 34 matched views. [Review](evidence/mk1-exterior/review.html#V54/leaf36-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V54.md) · [Build history](evidence/mk1-exterior/README.md).

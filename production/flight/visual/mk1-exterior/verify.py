@@ -306,14 +306,17 @@ def wing_checks(name,original,parent,candidate,rec):
                 tank_transforms=sorted(TANK_POSE) if closer else [],
                 grille_span_gaps=w['grille_span_gaps'],cover_seats=seats,tank_seats=tank_seats)
 def check_images(name,original,parent,b,rec):
-    # V55 reuses two generated maps in place. Preserve the previous
-    # files and bindings, permitting new bytes only on these two names.
+    # V55 and V56 replace local artwork on existing maps. Check the
+    # previous bytes, revised bytes and existing channel bindings.
     assert not delta(original['packed'],b['packed'])
     replacements={}
     if 'aft_ridge' in rec['modules']:
         assert rec['modules']==['aft_ridge'] and not rec['added']
         replacements={'TJ • V10 • Fin base':('V10-base.png','V55-fairing.png'),
                       'TJ • V29 • Dorsal strip':('V29-spine.png','V55-rise.png')}
+    elif 'brake_tabs' in rec['modules']:
+        replacements={'TJ • V10 • Brake surround':('V10-quarters.png','V56-tabs.png')}
+    if replacements:
         assert set(b['packed'])==set(parent['packed'])
         assert sorted(replacements)==delta(parent['images'],b['images'])
         for key,(source,revised) in replacements.items():
@@ -1479,6 +1482,26 @@ def review(name,parent):
             assert t['zero_area_faces']==t['inconsistent_winding']==t['zero_length_edges']==0
             assert t['triangles']==edits['sides'][n[-1]]['triangles']==1206
             assert b['uv'][n]['active']=='UV_Base'
+    if 'brake_tabs' in rec['modules']:
+        plates=['SM_TJ_AirBrake_'+sd for sd in 'LR']
+        skin='SM_TJ_Body'
+        assert rec['modules']==['brake_tabs'] and not added and changed==[*plates,skin]
+        for k in ('face_slots','materials','objects','actions','visibility','owners','transforms',
+                  'trees','emission','material_digests','image_materials'):
+            assert b[k]==p[k],k
+        assert p['topology'][skin]==b['topology'][skin] and delta(p['uv'],b['uv'])==[skin]
+        new,old=b['uv'][skin],p['uv'][skin]
+        assert old['active']==new['active']=='UV_Base'
+        assert [i[0] for i,j in zip(new['layers'],old['layers'],strict=True) if i!=j]==['UV_V10Quarter']
+        work=rec['changes']['brake_tabs']
+        assert work['body']==76 and work['loops']==84
+        assert work['map']['digest']==b['packed']['TJ • V10 • Brake surround']
+        for k in plates:
+            t=b['topology'][k]
+            assert t['nonmanifold_edges']==0 and t['islands']==1 and t['signed_volume']>0
+            assert all(v==p['topology'][k][c] for c,v in t.items() if c!='signed_volume')
+            assert work[k[-1]]['moved']==56
+        assert work['L']==work['R']
     motions={k:motion(name,k,refit,bool(stance),new_tread,slide,narrow_bay(b)) for k in ('clean','pair')}
     turn=None
     if set(rec['modules']) & {'nose_rim','nose_rubber','nose_tread','wheel_seat'}:
