@@ -1213,6 +1213,43 @@ def check_images(name,original,parent,b,rec):
                     assert all(v==parent['topology'][n][c] for c,v in t.items() if c!='signed_volume')
                 if n in rods:
                     assert b['materials'][n]==parent['materials'][n]+[['DATA',mat]for mat in bars]
+    if 'TJ • V72 • Plate interior' in b['packed']:
+        inner='M_TJ_V72Inside_Study_BrakeInner'
+        foot='M_TJ_V72_CoolEnd'
+        links('V72 • Plate interior',[inner])
+        if 'inside_fold' in rec['modules']:
+            assert rec['modules']==['inside_fold'] and not rec['added']
+            key='TJ • V72 • Plate interior'
+            assert set(b['packed'])-set(parent['packed'])=={key}
+            assert b['images'][key]==['FILE','//Textures/Exterior/V72-inside.png','Non-Color','STRAIGHT',1]
+            assert b['packed'][key]==sha(W/'art/V72-inside.png')==rec['changes']['inside_fold']['digest']
+            assert set(b['material_digests'])-set(parent['material_digests'])=={inner,foot}
+            assert set(delta(parent,b))=={'emission','file','geometry','image_materials','images',
+                                         'material_digests','materials','packed','source','topology','trees','uv'}
+            for k in ('images','packed','image_materials','emission'):
+                assert not delta(parent[k],b[k])
+            assert delta(parent['material_digests'],b['material_digests'])==['M_TJ_V5_BrakeFold']
+            assert delta(parent['trees'],b['trees'])==['materials/M_TJ_V5_BrakeFold/node_tree']
+            ribs=['SM_TJ_V5_BrakePlate_'+s for s in 'LR']
+            plates=['SM_TJ_AirBrake_'+s for s in 'LR']
+            ends=['SM_TJ_AirBrakeReturn_'+s for s in 'LR']
+            assert delta(parent['geometry'],b['geometry'])==delta(parent['topology'],b['topology'])==ribs
+            assert delta(parent['uv'],b['uv'])==plates
+            assert delta(parent['materials'],b['materials'])==sorted(plates+ends)
+            for k in ribs:
+                t=b['topology'][k]
+                assert delta(parent['topology'][k],t)==['signed_volume']
+                assert t['signed_volume']>0 and t['islands']==25 and t['triangles']==1084
+                assert not (t['zero_area_faces'] or t['inconsistent_winding'] or t['nonmanifold_edges'])
+            for k in plates+ends:
+                slots=parent['materials'][k][:]
+                slots[1 if k in plates else 2]=['DATA',inner if k in plates else foot]
+                assert slots==b['materials'][k]
+            for k in plates:
+                u=b['uv'][k]
+                assert u['active']==parent['uv'][k]['active']=='UV_Base'
+                assert u['layers'][:-1]==parent['uv'][k]['layers']
+                assert u['layers'][-1][:2]==['UV_V72Inside',False]
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

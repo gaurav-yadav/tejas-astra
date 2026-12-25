@@ -2,6 +2,8 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**25 December 2026 · V72 · Airbrake interiors.** Broader ribs and broken wear inside both raised airbrakes. The rear and side views disagree on lift, so the existing animation stays in place. [Review](evidence/mk1-exterior/review.html#V72/rise72AX-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V72.md) · [Build history](evidence/mk1-exterior/README.md).
+
 **25 December 2026 · V71 · Side strips.** Reshaped the pale side strips and softened the breaks along their upper edges. Independent review covers both sides in shade, direct sun and grazing light. [Review](evidence/mk1-exterior/review.html#V71/rail71SG-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V71.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V70 · Tank fairings.** Tighter forward corners and shallower rear sweeps above both optional tanks with 36 matched comparisons. The hidden rear transition remains provisional. [Review](evidence/mk1-exterior/review.html#V70/side70SG-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V70.md) · [Build history](evidence/mk1-exterior/README.md).

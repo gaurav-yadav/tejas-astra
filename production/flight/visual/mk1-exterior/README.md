@@ -369,3 +369,7 @@ Apply `wall_edge` to V69. The two optional sides share `TankBlend`. The local co
 ## V71 · Folded side strips
 
 Generate `V71-strip.png` with `fair_ink.py` on the private art directory containing `V58-bands.png`. Apply `side_trim` on V70. Only the side strips and their dedicated UV corners move. Inspect `rail71SG+`, `rail71JO+` and `rail71AW+` with the corresponding `flash71` views. Check `inner71`, `out71`, `end71` on both sides and `out71L+^` and `out71R+^` for a diagonal on the face or marks resembling flat ink. [Study and review](../../../evidence/mk1-exterior/log/V71.md).
+
+## V72 · Inside the raised plates
+
+Run `inside_fold_art.py <art-directory>` with the existing V10 plate outlines. Apply `inside_fold` on V71 and reopen the result. Compare both 72AX and 72BX crops against the prior save, then examine `slot72`, `core72`, `ramp72`, both covers and frames 589 and 645. Keep the separate [V71 angle study](../../../evidence/mk1-exterior/log/V71-pose/index.html) outside the animation. The [V72 notes](../../../evidence/mk1-exterior/log/V72.md) record the different camera fits and remaining uncertainties.

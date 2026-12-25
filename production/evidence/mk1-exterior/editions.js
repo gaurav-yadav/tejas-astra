@@ -1,5 +1,856 @@
 const BOOK=[
  {
+  "id": "V72",
+  "from": "V71",
+  "title": "Ribs and surface wear inside the raised brakes",
+  "short": "Airbrake interiors",
+  "sha": "feecbfe4be2894b0f76e5f07749316568e9c95e1916717b797d0619ddf31aae5",
+  "shots": [
+   {
+    "id": "rise72AX-pair",
+    "title": "04:02 · Two raised brakes",
+    "note": "Check how the dark shape breaks around the slots and tapers back to the edge.",
+    "limit": "Fitted to the tail, with uncertain bank. The far wing and fin do not register perfectly. The source lacks detail for individual heads or scuffs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0242.jpg",
+     "crop": [
+      1296,
+      592,
+      1358,
+      654
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:01.992",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=241s"
+    },
+    "old": "frames/V71/rise72AX-pair.webp",
+    "now": "frames/V72/rise72AX-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     510
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "right72AX-pair",
+    "title": "04:02 · Starboard",
+    "note": "Read the two broad ribs across the row of bright openings, then the small block above the silver sleeve.",
+    "limit": "Fitted to the tail, with uncertain bank. The far wing and fin do not register perfectly. The source lacks detail for individual heads or scuffs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0242.jpg",
+     "crop": [
+      1962,
+      685,
+      655,
+      516
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:01.992",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=241s"
+    },
+    "old": "frames/V71/right72AX-pair.webp",
+    "now": "frames/V72/right72AX-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     835
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "left72AX-pair",
+    "title": "04:02 · Port",
+    "note": "The fin masks the inner end. Compare the visible band beside it.",
+    "limit": "Fitted to the tail, with uncertain bank. The far wing and fin do not register perfectly. The source lacks detail for individual heads or scuffs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0242.jpg",
+     "crop": [
+      1316,
+      666,
+      613,
+      477
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:01.992",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=241s"
+    },
+    "old": "frames/V71/left72AX-pair.webp",
+    "now": "frames/V72/left72AX-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     825
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "glint72AX-pair",
+    "title": "04:02 · Starboard in low light",
+    "note": "Watch how the glints along the edge of the holes break up under a second light.",
+    "limit": "Fitted to the tail, with uncertain bank. The far wing and fin do not register perfectly. The source lacks detail for individual heads or scuffs.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0242.jpg",
+     "crop": [
+      1962,
+      685,
+      655,
+      516
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:01.992",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=241s"
+    },
+    "old": "frames/V71/glint72AX-pair.webp",
+    "now": "frames/V72/glint72AX-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     835
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fit72BX-pair",
+    "title": "03:00 · Tail-on",
+    "note": "Compare the two dark plates on opposite sides of the cap. The raised silhouette is unchanged.",
+    "limit": "Very long lens and hot air. The photo separates two darker tones. Slot rims, wear and exact spacing are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0180.jpg",
+     "crop": [
+      595,
+      650,
+      1050,
+      712
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:00.013",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=180s"
+    },
+    "old": "frames/V71/fit72BX-pair.webp",
+    "now": "frames/V72/fit72BX-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     719
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "right72BX-pair",
+    "title": "03:00 · Starboard",
+    "note": "Check the width of the two dark bands. The central highlight sits above the shaft.",
+    "limit": "Very long lens and hot air. The photo separates two darker tones. Slot rims, wear and exact spacing are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0180.jpg",
+     "crop": [
+      1207,
+      717,
+      449,
+      436
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:00.013",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=180s"
+    },
+    "old": "frames/V71/right72BX-pair.webp",
+    "now": "frames/V72/right72BX-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     1029
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "left72BX-pair",
+    "title": "03:00 · Port",
+    "note": "Look along the outer edge, partly hidden in the long rear view.",
+    "limit": "Very long lens and hot air. The photo separates two darker tones. Slot rims, wear and exact spacing are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0180.jpg",
+     "crop": [
+      646,
+      684,
+      438,
+      436
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:00.013",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=180s"
+    },
+    "old": "frames/V71/left72BX-pair.webp",
+    "now": "frames/V72/left72BX-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     1055
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "rim72BX-pair",
+    "title": "03:00 · Edge light",
+    "note": "Use the second light to see whether the raised stripes take over from the holes.",
+    "limit": "Very long lens and hot air. The photo separates two darker tones. Slot rims, wear and exact spacing are provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0180.jpg",
+     "crop": [
+      595,
+      650,
+      1050,
+      712
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:00.013",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=180s"
+    },
+    "old": "frames/V71/rim72BX-pair.webp",
+    "now": "frames/V72/rim72BX-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     719
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pair72A2-pair",
+    "title": "03:02 · Brake pair",
+    "note": "Compare the dark bands and width of both plates in the wider #54 study.",
+    "limit": "Same rear view as the full aircraft, with heat shimmer. The placement of the pair is judged in projection.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      651,
+      924,
+      861,
+      452
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V71/pair72A2-pair.webp",
+    "now": "frames/V72/pair72A2-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     556
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "pair72A4-pair",
+    "title": "03:04 · Two seconds later",
+    "note": "Look for breaks in the silhouette against the tail and the runway.",
+    "limit": "Same rollout in haze. Small details are difficult to separate from highlights.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0184.jpg",
+     "crop": [
+      1325,
+      928,
+      771,
+      451
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:04.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=184s"
+    },
+    "old": "frames/V71/pair72A4-pair.webp",
+    "now": "frames/V72/pair72A4-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     620
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "fit72TX-empty",
+    "title": "11:08 · Side and open cap",
+    "note": "The pale outer face and upper edge use the earlier position. Check the near edge of the frame relative to the aft end.",
+    "limit": "LA-5019. The cap is open without fabric in this check. The side view suggests more lift than the rear frames. The edge does not coincide.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0668.jpg",
+     "crop": [
+      1200,
+      740,
+      1430,
+      798
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "11:08.001",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=668s"
+    },
+    "old": "frames/V71/fit72TX-empty.webp",
+    "now": "frames/V72/fit72TX-empty.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     592
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut72TX-empty",
+    "title": "11:08 · Plate edge",
+    "note": "Use the enlarged side view to judge how much of the inside remains visible.",
+    "limit": "LA-5019. The cap is open without fabric in this check. The side view suggests more lift than the rear frames. The edge does not coincide.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0668.jpg",
+     "crop": [
+      1550,
+      1055,
+      665,
+      415
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "11:08.001",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=668s"
+    },
+    "old": "frames/V71/cut72TX-empty.webp",
+    "now": "frames/V72/cut72TX-empty.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     662
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fit72DX-empty",
+    "title": "11:14 · Rear quarter",
+    "note": "Look at the line of the wing under the raised panel. Its overlap is still too small.",
+    "limit": "LA-5019, open cap. The wing masks more of the recess in the footage. Perspective, attitude and actual opening are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0674.jpg",
+     "crop": [
+      885,
+      472,
+      1510,
+      892
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "11:14.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=674s"
+    },
+    "old": "frames/V71/fit72DX-empty.webp",
+    "now": "frames/V72/fit72DX-empty.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     626
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cut72DX-empty",
+    "title": "11:14 · Edge and sleeve",
+    "note": "The joint is clearer inside the recess. The large pale face still differs in slope and tone.",
+    "limit": "LA-5019, open cap. The wing masks more of the recess in the footage. Perspective, attitude and actual opening are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0674.jpg",
+     "crop": [
+      1287,
+      621,
+      691,
+      506
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "11:14.007",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=674s"
+    },
+    "old": "frames/V71/cut72DX-empty.webp",
+    "now": "frames/V72/cut72DX-empty.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     776
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "peak56UP",
+    "title": "03:43 · Raised face",
+    "note": "Follow the crease at the foot of the raised panel, then compare the two projections and the aperture shapes.",
+    "limit": "Fit to the raised face only. The end mark and recess miss by hundreds of source pixels. The bank, lens and degree of opening are uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05347.jpg",
+     "crop": [
+      427,
+      0,
+      1950,
+      1434
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.014",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V71/peak56UP.webp",
+    "now": "frames/V72/peak56UP.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     780
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "full56AX",
+    "title": "03:43 · Second context",
+    "note": "Compare with the face-only fit. The apparent angle of the holes changes with the camera.",
+    "limit": "Second fit to the same frame. More weight on the surrounding body. The foreground wing still hides too little and the recess is displaced.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05347.jpg",
+     "crop": [
+      60,
+      0,
+      3520,
+      1650
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.014",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V71/full56AX.webp",
+    "now": "frames/V72/full56AX.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     497
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "wide57UV",
+    "title": "03:43 · Wider setting",
+    "note": "Use the upper plate and the wing to judge the limits of the match. The rendered floor of the recess remains too exposed.",
+    "limit": "A tight fit on the starboard recess at 03:43.140. The plate and foreground wing drift. Low sun and bank affect the dark area. Several crops share a single frame.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f05350.jpg",
+     "crop": [
+      421,
+      0,
+      2420,
+      1520
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:43.140",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=223s"
+    },
+    "old": "frames/V71/wide57UV.webp",
+    "now": "frames/V72/wide57UV.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     666
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "run182-pair",
+    "title": "03:02 · Both wings",
+    "note": "Compare the shaded returns, with the pair registered to the wingtips and nozzle.",
+    "limit": "Hot air and an oblique view. The pair may still look a little far apart.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0182.jpg",
+     "crop": [
+      30,
+      528,
+      2220,
+      1266
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:02.015",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=182s"
+    },
+    "old": "frames/V71/run182-pair.webp",
+    "now": "frames/V72/run182-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     604
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "run184-pair",
+    "title": "03:04 · Runway",
+    "note": "The same approach to judging width two seconds later. Look beyond the gear to both tanks.",
+    "limit": "Same aircraft. The overlap of shapes changes as the view shifts.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0184.jpg",
+     "crop": [
+      790,
+      695,
+      1850,
+      1058
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "03:04.017",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=184s"
+    },
+    "old": "frames/V71/run184-pair.webp",
+    "now": "frames/V72/run184-pair.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     606
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "core72L",
+    "title": "Port · Interior",
+    "note": "Follow the nearer raised band from the cropped top down to the inset.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/core72L.webp",
+    "now": "frames/V72/core72L.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     789
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "core72R",
+    "title": "Starboard · Interior",
+    "note": "Follow the nearer raised band from the cropped top down to the inset.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/core72R.webp",
+    "now": "frames/V72/core72R.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     789
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slot72L",
+    "title": "Port · Across the slots",
+    "note": "Inspect the thin rim from below the plate. Look for breaks across the projected openings.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/slot72L.webp",
+    "now": "frames/V72/slot72L.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     764
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "slot72R",
+    "title": "Starboard · Across the slots",
+    "note": "Inspect the thin rim from below the plate. Look for breaks across the projected openings.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/slot72R.webp",
+    "now": "frames/V72/slot72R.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     764
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ramp72L",
+    "title": "Port · Across the well",
+    "note": "Check where the shaft meets the moving pad and how the two hinge flaps pass the fixed edge.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/ramp72L.webp",
+    "now": "frames/V72/ramp72L.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     912
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ramp72R",
+    "title": "Starboard · Across the well",
+    "note": "Check where the shaft meets the moving pad and how the two hinge flaps pass the fixed edge.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/ramp72R.webp",
+    "now": "frames/V72/ramp72R.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     912
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "core72L-rake",
+    "title": "Port · Ribs in raking light",
+    "note": "Check the broken sheen and subdued transition from the band to the darker skin.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/core72L-rake.webp",
+    "now": "frames/V72/core72L-rake.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     789
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "core72R-rake",
+    "title": "Starboard · Ribs in raking light",
+    "note": "Check the broken sheen and subdued transition from the band to the darker skin.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/core72R-rake.webp",
+    "now": "frames/V72/core72R-rake.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     789
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "slot72L-rake",
+    "title": "Port · Rims in raking light",
+    "note": "Use the long light to find small variations round the holes.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/slot72L-rake.webp",
+    "now": "frames/V72/slot72L-rake.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     764
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "slot72R-rake",
+    "title": "Starboard · Rims in raking light",
+    "note": "Use the long light to find small variations round the holes.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/slot72R-rake.webp",
+    "now": "frames/V72/slot72R-rake.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     764
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "brakeL-589",
+    "title": "Port · Opening",
+    "note": "Look for daylight through the new strips at the lower edge.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/brakeL-589.webp",
+    "now": "frames/V72/brakeL-589.webp",
+    "frame": 589,
+    "pixels": [
+     1060,
+     673
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeR-589",
+    "title": "Starboard · Opening",
+    "note": "Look for daylight through the new strips at the lower edge.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/brakeR-589.webp",
+    "now": "frames/V72/brakeR-589.webp",
+    "frame": 589,
+    "pixels": [
+     1060,
+     673
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeL-645",
+    "title": "Port · Returning",
+    "note": "Watch how the ribs disappear into shadow beneath the lip.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/brakeL-645.webp",
+    "now": "frames/V72/brakeL-645.webp",
+    "frame": 645,
+    "pixels": [
+     1060,
+     673
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "brakeR-645",
+    "title": "Starboard · Returning",
+    "note": "Watch how the ribs disappear into shadow beneath the lip.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/brakeR-645.webp",
+    "now": "frames/V72/brakeR-645.webp",
+    "frame": 645,
+    "pixels": [
+     1060,
+     673
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coverL",
+    "title": "Port · Closed",
+    "note": "Compare the shut face with V71. The new finish is confined to the interior.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/coverL.webp",
+    "now": "frames/V72/coverL.webp",
+    "frame": 1,
+    "pixels": [
+     1060,
+     850
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "coverR",
+    "title": "Starboard · Closed",
+    "note": "Compare the shut face with V71. The new finish is confined to the interior.",
+    "limit": "Studio comparison. The internal profiles, paint and pose timing are provisional.",
+    "ref": null,
+    "old": "frames/V71/coverR.webp",
+    "now": "frames/V72/coverR.webp",
+    "frame": 1,
+    "pixels": [
+     1060,
+     850
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rear",
+    "title": "On the centreline",
+    "note": "Look for similar treatment in the two halves while keeping the outline and the silhouette of the fin.",
+    "limit": "Studio comparison from aft. Both sides use mirrored dimensions with separate wear.",
+    "ref": null,
+    "old": "frames/V71/rear.webp",
+    "now": "frames/V72/rear.webp",
+    "frame": 601,
+    "pixels": [
+     1060,
+     541
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V71",
   "from": "V70",
   "title": "Folded side strip and broken highlights below the wing",
