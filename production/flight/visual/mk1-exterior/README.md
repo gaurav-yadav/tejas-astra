@@ -139,3 +139,9 @@ Run the usual audits, interface and wing checks and both full sweeps. Inspect `'
 Use `build.py` with the [V19](../../../evidence/mk1-exterior/log/V19.md) file and digest and module `stance`. Reopen the result for the standard tests. Also run `stance_check.py` with the result tag and the V1c audit available, before `verify.py`. This checks the original curves and the wheel against its own support on both sides. Use the V20 action digests for later saves and rerun the wheel test for any change near the hubs.
 
 Compare `taxi19`, `digits19`, `run04`, `roll04`, `'run182+'`, `'run184+'`, `yard18`, `road09`, `sideL/R` and `'lock20@337+'`. In the fold use both sides of `floatWide20`, `cord20` and `seat20` at 257 and 267, along with both `turn20L/R` close-ups. Keep the ground hidden when the aircraft changes attitude. See the [working pixel estimates and limitations](../../../evidence/mk1-exterior/log/V20.md).
+
+## V21 · Numbered covers and casts
+
+Start from the [V20](../../../evidence/mk1-exterior/log/V20.md) saved file. Generate the packed data with `.venv/bin/python -B "$A/door_satin.py"`. Run `build.py` on the parent and digest with `door_corner gear_cast door_print`. The rim is measured from the curved boundary. The 97 stays in `UV_Covers`. Its local wear depends on the livery's opacity.
+
+Inspect `step20L`, `step20R` and both `curl21` views for a single clean edge. Check the number in `digits19`, `pass19`, `cheek21L/R` and `'row15+'`. Use both `fold21` close-ups at 266, 267 and 268, then the closed `joint21` views. Repeat the V20 saved wheel test and standard sweeps. See [evidence and rejected trials](../../../evidence/mk1-exterior/log/V21.md).

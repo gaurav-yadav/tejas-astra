@@ -25,7 +25,9 @@ def stance_art(tag,base,parent,candidate,rec):
     assert digest20({k:candidate['actions'][k]for k in changes})=='358427640c537195fa6267598df91a3e03a4305331fee04760762cedb49fe83c'
     if 'stance' not in rec['modules']:
         assert parent['actions']==candidate['actions']
-        return dict(inherited=changes)
+        if 'door_corner' not in rec['modules']:
+            return dict(inherited=changes)
+        return wheel_seats(tag,base,candidate)
     assert rec['modules']==['stance'] and not rec['added'] and base['actions']==parent['actions']
     affected=delta(parent['transforms'],candidate['transforms'])
     assert len(affected)==112
@@ -34,6 +36,9 @@ def stance_art(tag,base,parent,candidate,rec):
         'SM_TJ_'+stem+'_'+sd for sd in 'LR' for stem in ('Axle','MainInnerCap','V4_MainLine')}
     for k in ('uv','face_slots','materials','material_digests','packed','images'):
         assert parent[k]==candidate[k],k
+    return wheel_seats(tag,base,candidate)
+
+def wheel_seats(tag,base,candidate):
     record=read(W/f'tests/{tag}-stance.json')
     assert record['sha256']==candidate['source'] and record['script']==sha(Path(__file__).with_name('stance_check.py'))
     assert set(record['sides'])==set('LR')
@@ -376,6 +381,28 @@ def check_images(name,original,parent,b,rec):
                 'M_TJ_V8_InsideBand',slot('V8_CoverInner_L'),slot('V8_EndInner_L')}
             for k in ('materials','face_slots','transforms'):
                 assert not delta(parent[k],b[k]),k
+    if 'TJ • V21 • Door finish' in b['packed']:
+        name21='TJ • V21 • Door finish'
+        links('V21 • Door finish',[slot('MainDoor_L')])
+        assert b['images'][name21][2:]==['Non-Color','CHANNEL_PACKED',1]
+        if 'door_print' in rec['modules']:
+            assert rec['modules']==['door_corner','gear_cast','door_print'] and not rec['added']
+            assert set(b['packed'])-set(parent['packed'])=={name21}
+            assert b['packed'][name21]==sha(W/'art/V21-main-face.png')
+            faces={'SM_TJ_MainDoor_'+s for s in 'LR'}
+            assert set(delta(parent['uv'],b['uv']))==faces
+            for key in faces:
+                old=parent['uv'][key]['layers']
+                new=b['uv'][key]['layers']
+                assert len(new)==4 and old[0]==new[0] and old[2]==new[2]
+                assert old[1][0]==new[1][0]=='UV_Covers' and new[3][0]=='UV_V21_Rim'
+            parts={'SM_TJ_Main'+which+end+'_'+sd
+                   for which in ('Door','Leaf')for end in ('','Inset','Edge')for sd in 'LR'}
+            assert set(delta(parent['geometry'],b['geometry']))==parts
+            for k in ('materials','face_slots','transforms'):
+                assert parent[k]==b[k],k
+            assert set(delta(parent['material_digests'],b['material_digests']))=={
+                slot('MainDoor_L'),*['M_TJ_V4_'+n for n in ('Enamel','Nickel','LegCast','Wash')]}
     assert not delta(expected,b['images']),delta(expected,b['images'])
     for image,row in parent['images'].items():
         check=list(row)

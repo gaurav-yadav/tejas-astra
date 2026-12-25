@@ -1,5 +1,498 @@
 const BOOK=[
  {
+  "id": "V21",
+  "from": "V20",
+  "title": "Main cover cut, markings and cast finish",
+  "short": "Main cover corners",
+  "sha": "718fd8f2f2d9aa61107270f6a35dc6bd4eb9c1582fe39929a7f5392a41c78acc",
+  "shots": [
+   {
+    "id": "digits19",
+    "title": "19 · Both faces",
+    "note": "Trace the rising lower edge from the short inboard break to the exposed link at each wheel. Our aircraft carries 97.",
+    "limit": "The inlet overlaps the upper edge. The footage labels the sequence Mk1A but the exact fit of aircraft 19 is uncertain.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      930,
+      1356,
+      1200,
+      539
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V21/before-digits19.webp",
+    "now": "frames/V21/digits19.webp",
+    "frame": 1,
+    "pixels": [
+     1310,
+     588
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "pass19",
+    "title": "04:30 · Across the near leg",
+    "note": "Read the lower slope of the number, exposed light casting and thin line above the tyre.",
+    "limit": "The turn changes how much of the lower post is visible. The model leg remains more upright in this view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0270.jpg",
+     "crop": [
+      1140,
+      1292,
+      1470,
+      765
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:30.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=270s"
+    },
+    "old": "frames/V21/before-pass19.webp",
+    "now": "frames/V21/pass19.webp",
+    "frame": 1,
+    "pixels": [
+     1310,
+     682
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cheek21R",
+    "title": "Starboard · 04:27 detail",
+    "note": "Compare the raised beads and the dark strokes. The new sheen breaks up the paint while the body of each digit stays dark.",
+    "limit": "Crop of the first view. The stepped upper overlap and dark marks under the intake are still unresolved.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      925,
+      1295,
+      631,
+      508
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V20/cheek21R.webp",
+    "now": "frames/V21/cheek21R.webp",
+    "frame": 1,
+    "pixels": [
+     1310,
+     1055
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "cheek21L",
+    "title": "Port · 04:27 detail",
+    "note": "Compare the raised beads and the dark strokes. The new sheen breaks up the paint while the body of each digit stays dark.",
+    "limit": "Crop of the first view. The stepped upper overlap and dark marks under the intake are still unresolved.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f06408.jpg",
+     "crop": [
+      1560,
+      1271,
+      631,
+      508
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:27.267",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=267s"
+    },
+    "old": "frames/V20/cheek21L.webp",
+    "now": "frames/V21/cheek21L.webp",
+    "frame": 1,
+    "pixels": [
+     1310,
+     1055
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "roll04",
+    "title": "04 · Earlier parked aircraft",
+    "note": "Use the angle of the visible wheel and the space beside the post to check the changed outline.",
+    "limit": "View from higher up. The number and the nose fit differ.",
+    "ref": {
+     "path": "../../../References/Gear-17/AW04_015.jpg",
+     "crop": [
+      1403,
+      1225,
+      1139,
+      743
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "Aviation Wall · 04 · about 00:15",
+     "url": "https://www.youtube.com/watch?v=4ss01xKvDYQ&t=15s"
+    },
+    "old": "frames/V21/before-roll04.webp",
+    "now": "frames/V21/roll04.webp",
+    "frame": 1,
+    "pixels": [
+     1310,
+     855
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "row15-pair",
+    "title": "15 · Closed and marked",
+    "note": "Compare the wave behind each number and the three short dark accents along the thin cut. The curve continues onto the rear cover.",
+    "limit": "A translated local match, 45 pixels right and 17 up at source size. This different aircraft appears to show 21. The forward join and outer margin remain provisional.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f20533.jpg",
+     "crop": [
+      995,
+      1201,
+      670,
+      459
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:16.40",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=856s"
+    },
+    "old": "frames/V21/before-row15-pair.webp",
+    "now": "frames/V21/row15-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1310,
+     897
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "well",
+    "title": "Closed from below",
+    "note": "Follow both sides of the joint. The middle slots and black divided patch are unchanged.",
+    "limit": "Inspection from a different angle to the banked reference. The sloping rear triangles remain shallow impressions.",
+    "ref": null,
+    "old": "frames/V20/well.webp",
+    "now": "frames/V21/well.webp",
+    "frame": 337,
+    "pixels": [
+     1310,
+     1040
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "well-rake",
+    "title": "Closed in raking light",
+    "note": "Follow both sides of the joint. The middle slots and black divided patch are unchanged.",
+    "limit": "Inspection from a different angle to the banked reference. The sloping rear triangles remain shallow impressions.",
+    "ref": null,
+    "old": "frames/V21/before-well-rake.webp",
+    "now": "frames/V21/well-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1310,
+     1040
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "joint21L",
+    "title": "Port · Closed edge",
+    "note": "Follow the dark interruptions along the paired edges behind 97.",
+    "limit": "The skips are painted relief. The photograph does not establish exact recesses.",
+    "ref": null,
+    "old": "frames/V20/joint21L.webp",
+    "now": "frames/V21/joint21L.webp",
+    "frame": 337,
+    "pixels": [
+     1310,
+     851
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "curl21L",
+    "title": "Port · Lower corner",
+    "note": "Compare the surface through the raised returns and the changing curve above the link.",
+    "limit": "The reflected finish changes with sky and light. Fine wear is illustrative.",
+    "ref": null,
+    "old": "frames/V20/curl21L.webp",
+    "now": "frames/V21/curl21L.webp",
+    "frame": 1,
+    "pixels": [
+     1310,
+     929
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "step20L",
+    "title": "Port · Exposed joint",
+    "note": "Separate the light web from the dull post, bright collar and dark loop.",
+    "limit": "The material values are estimates. Tyre, axle pose and lines carry over from V20.",
+    "ref": null,
+    "old": "frames/V20/step20L.webp",
+    "now": "frames/V21/step20L.webp",
+    "frame": 1,
+    "pixels": [
+     1310,
+     944
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "joint21R",
+    "title": "Starboard · Closed edge",
+    "note": "Follow the dark interruptions along the paired edges behind 97.",
+    "limit": "The skips are painted relief. The photograph does not establish exact recesses.",
+    "ref": null,
+    "old": "frames/V20/joint21R.webp",
+    "now": "frames/V21/joint21R.webp",
+    "frame": 337,
+    "pixels": [
+     1310,
+     851
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "curl21R",
+    "title": "Starboard · Lower corner",
+    "note": "Compare the surface through the raised returns and the changing curve above the link.",
+    "limit": "The reflected finish changes with sky and light. Fine wear is illustrative.",
+    "ref": null,
+    "old": "frames/V20/curl21R.webp",
+    "now": "frames/V21/curl21R.webp",
+    "frame": 1,
+    "pixels": [
+     1310,
+     929
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "step20R",
+    "title": "Starboard · Exposed joint",
+    "note": "Separate the light web from the dull post, bright collar and dark loop.",
+    "limit": "The material values are estimates. Tyre, axle pose and lines carry over from V20.",
+    "ref": null,
+    "old": "frames/V20/step20R.webp",
+    "now": "frames/V21/step20R.webp",
+    "frame": 1,
+    "pixels": [
+     1310,
+     944
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low20-267",
+    "title": "Across both legs · 267",
+    "note": "Follow the exposed link and lower corner through the turn.",
+    "limit": "An inspection of a sampled game pose. Light on the two sides differs.",
+    "ref": null,
+    "old": "frames/V20/low20-267.webp",
+    "now": "frames/V21/low20-267.webp",
+    "frame": 267,
+    "pixels": [
+     1310,
+     734
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low20-275",
+    "title": "Across both legs · 275",
+    "note": "Follow the exposed link and lower corner through the turn.",
+    "limit": "An inspection of a sampled game pose. Light on the two sides differs.",
+    "ref": null,
+    "old": "frames/V21/before-low20-275.webp",
+    "now": "frames/V21/low20-275.webp",
+    "frame": 275,
+    "pixels": [
+     1310,
+     734
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "fold21L-266-shade",
+    "title": "Port · Near the join · 266",
+    "note": "Check the number and shadowed lip against the bright cuff in this part of the fold.",
+    "limit": "Some parts overlap in projection. The reopened mesh was also checked through the turn.",
+    "ref": null,
+    "old": "frames/V20/fold21L-266-shade.webp",
+    "now": "frames/V21/fold21L-266-shade.webp",
+    "frame": 266,
+    "pixels": [
+     1310,
+     1023
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21L-shade",
+    "title": "Port · Near the join · 267",
+    "note": "Check the number and shadowed lip against the bright cuff in this part of the fold.",
+    "limit": "Some parts overlap in projection. The reopened mesh was also checked through the turn.",
+    "ref": null,
+    "old": "frames/V20/fold21L-shade.webp",
+    "now": "frames/V21/fold21L-shade.webp",
+    "frame": 267,
+    "pixels": [
+     1310,
+     1023
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21L-268-shade",
+    "title": "Port · Near the join · 268",
+    "note": "Check the number and shadowed lip against the bright cuff in this part of the fold.",
+    "limit": "Some parts overlap in projection. The reopened mesh was also checked through the turn.",
+    "ref": null,
+    "old": "frames/V20/fold21L-268-shade.webp",
+    "now": "frames/V21/fold21L-268-shade.webp",
+    "frame": 268,
+    "pixels": [
+     1310,
+     1023
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21R-266-shade",
+    "title": "Starboard · Near the join · 266",
+    "note": "Check the number and shadowed lip against the bright cuff in this part of the fold.",
+    "limit": "Some parts overlap in projection. The reopened mesh was also checked through the turn.",
+    "ref": null,
+    "old": "frames/V20/fold21R-266-shade.webp",
+    "now": "frames/V21/fold21R-266-shade.webp",
+    "frame": 266,
+    "pixels": [
+     1310,
+     1023
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21R-shade",
+    "title": "Starboard · Near the join · 267",
+    "note": "Check the number and shadowed lip against the bright cuff in this part of the fold.",
+    "limit": "Some parts overlap in projection. The reopened mesh was also checked through the turn.",
+    "ref": null,
+    "old": "frames/V20/fold21R-shade.webp",
+    "now": "frames/V21/fold21R-shade.webp",
+    "frame": 267,
+    "pixels": [
+     1310,
+     1023
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "fold21R-268-shade",
+    "title": "Starboard · Near the join · 268",
+    "note": "Check the number and shadowed lip against the bright cuff in this part of the fold.",
+    "limit": "Some parts overlap in projection. The reopened mesh was also checked through the turn.",
+    "ref": null,
+    "old": "frames/V20/fold21R-268-shade.webp",
+    "now": "frames/V21/fold21R-268-shade.webp",
+    "frame": 268,
+    "pixels": [
+     1310,
+     1023
+    ],
+    "paired": false,
+    "light": "Soft light"
+   },
+   {
+    "id": "lock20-267-pair",
+    "title": "Looking up · 267",
+    "note": "Compare both seats and the outside of the folded pair with the tanks fitted.",
+    "limit": "The long lower edge conceals the far side of the joint at some angles.",
+    "ref": null,
+    "old": "frames/V20/lock20-267-pair.webp",
+    "now": "frames/V21/lock20-267-pair.webp",
+    "frame": 267,
+    "pixels": [
+     1310,
+     851
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-337-pair",
+    "title": "Looking up · 337",
+    "note": "Compare both seats and the outside of the folded pair with the tanks fitted.",
+    "limit": "The long lower edge conceals the far side of the joint at some angles.",
+    "ref": null,
+    "old": "frames/V21/before-lock20-337-pair.webp",
+    "now": "frames/V21/lock20-337-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1310,
+     851
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lock20-546-pair",
+    "title": "Looking up · 546",
+    "note": "Compare both seats and the outside of the folded pair with the tanks fitted.",
+    "limit": "The long lower edge conceals the far side of the joint at some angles.",
+    "ref": null,
+    "old": "frames/V20/lock20-546-pair.webp",
+    "now": "frames/V21/lock20-546-pair.webp",
+    "frame": 546,
+    "pixels": [
+     1310,
+     851
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V20",
   "from": "V19",
   "title": "Main wheels and covers through the fold",

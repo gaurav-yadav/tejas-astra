@@ -23,6 +23,14 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'cheek21R': ((1.13217, -0.69872, 1.13303), (0.99999, -0.00349, -0.00398), 1.518827, 2099.525, 1.242126, 1, -2.2693),
+ 'cheek21L': ((1.1375, 0.83081, 1.13023), (0.99999, -0.00349, -0.00398), 1.518827, 2099.525, 1.242126, 1, -2.2693),
+ 'joint21L':((-1.367,.579,1.479),(.29,.273,-1.),1.320,269,1.54,337,126.34),
+ 'joint21R':((-1.367,-.579,1.479),(.29,-.273,-1.),1.320,269,1.54,337,54.028),
+ 'curl21L':((-.961,.709,1.002),(.911,.344,-.345),1.203,178,1.41,1,-1.4),
+ 'curl21R':((-.961,-.709,1.002),(.911,-.344,-.345),1.203,178,1.41,1,1.4),
+ 'fold21L':((-1.441,.878,1.090),(.33,.687,-.70),1.488,119,1.28,267,-4.3),
+ 'fold21R':((-1.441,-.878,1.090),(.33,-.687,-.70),1.488,119,1.28,267,4.3),
  'yard18': ((0.22791, 0.02525, 2.77898), (0.22545, 0.97327, -0.04367), 15.5137, 65, 1.5, 1, 0.414),
  'road09': ((1.17774, 0.11014, 2.71969), (0.0048, 0.99968, 0.02473), 19.3505, 275, 1.777778, 1, 1.3802),
  'floatWide20L':((-1.652,1.001,.728),(-.273,.863,.048),2.95,194,1.553,257,0),
@@ -825,7 +833,7 @@ for job in jobs:
         for opened,state in ((True,"Open"),(False,"Closed")):
             obj=s.objects.get('SM_TJ_V1_Chute'+state+'_'+part)
             if obj:obj.hide_render=obj.hide_viewport=opened!=('!' in job)
-    ground.hide_render=k not in ("yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
+    ground.hide_render=k not in ('cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
     light(eye,'~' in job,'^' in job,eye[2]<-.43)
     if not ground.hide_render:
         bounce.data.energy=1.16 if '~' in job else 1.64
