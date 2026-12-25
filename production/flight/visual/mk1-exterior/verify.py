@@ -741,6 +741,39 @@ def review(name,parent):
     added=sorted(set(b['objects'])-set(p['objects']))
     assert added==rec['added']
     changed=delta(p['geometry'],b['geometry'])
+    ledge=None
+    if 'shoulder_ledge' in rec['modules']:
+        parts=['SM_TJ_ShoulderRamp_'+x for x in 'LR']
+        assert rec['modules']==['shoulder_ledge'] and changed==parts and not added
+        for key in ('objects','actions','transforms','owners','packed','images','visibility'):
+            assert p[key]==b[key],key
+        for key in ('topology','materials','uv','face_slots'):
+            assert delta(p[key],b[key])==parts,key
+        old='M_TJ_HalfShade'
+        assert [n for n,entries in p['materials'].items()if ['DATA',old]in entries]==parts
+        assert delta(p['material_digests'],b['material_digests'])==[old]
+        assert old not in b['material_digests']
+        assert set(b['material_digests'])-set(p['material_digests'])=={
+            'M_TJ_V43_ShoulderSide','M_TJ_V43_ShoulderTip'}
+        ledge=read(W/f'tests/{name}-ledge.json')
+        assert ledge['source']==b['source'] and ledge['check']==sha(Path(__file__).with_name('ledge_check.py'))
+        for n in parts:
+            side=n[-1]
+            layer=rec['changes']['shoulder_ledge'][side]
+            q=ledge['sides'][side]
+            assert layer['name']==n and layer['shaded']==420
+            rows,cols=layer['rows'],layer['columns']
+            t=b['topology'][n]
+            assert t['islands']==1 and t['vertices']==rows*cols
+            assert t['triangles']==layer['triangles']==2*(rows-1)*(cols-1)
+            assert t['boundary_edges']==t['nonmanifold_edges']==2*(rows+cols-2)
+            assert b['objects'][n]['modifiers']==[['Thin return','SOLIDIFY']]
+            assert b['uv'][n]['active']=='UV_Base'
+            assert set(q['overlaps'])=={'SM_TJ_Body','SM_TJ_Wing_'+side,'SM_TJ_Cheek_'+side}
+            assert all(q['overlaps'].values()) and not q['other'] and not q['crossings']
+            assert min(q['crown'])>.0001 and min(q['uv'])>0
+            assert len(q['edge'])==4 and all(v['heights'][1]<-.00001 for v in q['edge'].values())
+            assert sum(v['samples'] for v in q['edge'].values())==20*(rows+cols-2)
     grille=None
     if 'shoulder_grille' in rec['modules']:
         assert rec['modules']==['shoulder_grille'] and not added
@@ -1019,7 +1052,7 @@ def review(name,parent):
                 mesh_triangle_delta=count(b)-count(p),changed_existing_materials=delta(p['material_digests'],b['material_digests']),
                 preserved=dict(actions=len(a['actions']),cabin_objects=len(cabin),cabin_materials=len(finishes),
                                original_packed_images=len(a['packed']),camera=b['scene']['camera']),
-                sampled_motion=motions,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,step=step,grille=grille,interfaces={key:len(q) for key,q in joints['frames'].items()},
+                sampled_motion=motions,stance=stance,wing=wing,fin=tail_check(name,b,rec),inlet=inlet,step=step,grille=grille,ledge=ledge,interfaces={key:len(q) for key,q in joints['frames'].items()},
                 local_flags=0,open='Image review required. Sampled poses and nominated contacts only. DCS, LOD and export untested.')
 if __name__=='__main__':
     name,parent=sys.argv[1:]

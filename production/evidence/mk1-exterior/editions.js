@@ -1,5 +1,746 @@
 const BOOK=[
  {
+  "id": "V43",
+  "from": "V42",
+  "title": "Tapered shoulders above both wing roots",
+  "short": "Wing roots",
+  "sha": "acd68065fddf2688c56c8c900c26a91497020b21019b135ae7059a9be1ad136b",
+  "shots": [
+   {
+    "id": "bar43R",
+    "title": "V08 · Right side",
+    "note": "Follow the long dark plane under the oval. It comes to a point under the yellow numeral and drops into a short dark corner at the other end.",
+    "limit": "Crop from the V41 shoulder camera. The two aircraft have different finishes. The point, darkness and height are visual estimates.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      970,
+      747,
+      910,
+      300
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V42/bar43R.webp",
+    "now": "frames/V43/bar43R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     369
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "full43L",
+    "title": "01:48 · Left side",
+    "note": "Compare the upper line under the grille, the triangular dark corner near the faint panel outline and the taper aft.",
+    "limit": "Enlarged frame. The panel and bright flecks over the taper are less clear than the outline.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0108.jpg",
+     "crop": [
+      0,
+      230,
+      1092,
+      460
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:47.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=107s"
+    },
+    "old": "frames/V42/full43L.webp",
+    "now": "frames/V43/full43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     472
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "ramp42L",
+    "title": "04:50 · Left side in sun",
+    "note": "Check that the extra slit along the lower edge disappears. Watch the distance between the grille and the top edge.",
+    "limit": "Same camera as V42. The camera looks along the surface. Direct sun and the painted face change the perceived height.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0290.jpg",
+     "crop": [
+      2262,
+      569,
+      713,
+      443
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:50.00",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=290s"
+    },
+    "old": "frames/V42/ramp42L.webp",
+    "now": "frames/V43/ramp42L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     696
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "flight43R-pair",
+    "title": "14:01 · Right flyby",
+    "note": "Check the forward dark tip below the grey protrusion. Look past the wing edge to the rear taper.",
+    "limit": "The bright line across the right shoulder in the footage does not persist across views. The light position is an estimate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      1970,
+      1124,
+      710,
+      336
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V42/flight43R-pair.webp",
+    "now": "frames/V43/flight43R-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     530
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "bank43L-pair",
+    "title": "12:51 · Banked",
+    "note": "Compare the dark footprint just outboard of the oval. Look for the angled aft corner and the short front edge.",
+    "limit": "Local fit to the red circle, paint and oval. Shadow and dark finish mix together. The camera misses the circle vertically.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      1640,
+      1156,
+      750,
+      344
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V42/bank43L-pair.webp",
+    "now": "frames/V43/bank43L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     514
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "flat43L-pair",
+    "title": "12:51 · Wing and strip",
+    "note": "Use the red circle, the grille and the yellow 2 to judge the length of the dark shape.",
+    "limit": "The skin below the strip needs more of the light-catching marks. The angle is approximate.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      1819,
+      1216,
+      490,
+      237
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V42/flat43L-pair.webp",
+    "now": "frames/V43/flat43L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     542
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "front43L",
+    "title": "01:38 · Front quarter",
+    "note": "Check how the top edge comes down under the red arrows and how the ends meet the wing.",
+    "limit": "Bank, camera angle and light affect the apparent width. The forward edge is partly obscured.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0098.jpg",
+     "crop": [
+      1478,
+      791,
+      674,
+      287
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:38.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=98s"
+    },
+    "old": "frames/V42/front43L.webp",
+    "now": "frames/V43/front43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     477
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "back43L",
+    "title": "00:53 · Rear quarter",
+    "note": "Look for the small dark triangle at the forward end.",
+    "limit": "Soft telephoto footage. It does not resolve the inside of the corner.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0053.jpg",
+     "crop": [
+      1540,
+      315,
+      816,
+      235
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "00:53.01",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=53s"
+    },
+    "old": "frames/V42/back43L.webp",
+    "now": "frames/V43/back43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     323
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "end43R",
+    "title": "V08 · Aft end",
+    "note": "The aft part of the dark face angles up to a narrow point. Compare it to the yellow 2 and the lower return.",
+    "limit": "The two small bright marks and their exact surface are unresolved.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      975,
+      810,
+      387,
+      241
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V42/end43R.webp",
+    "now": "frames/V43/end43R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     697
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tip43R",
+    "title": "V08 · Forward end",
+    "note": "Follow the narrow, dark corner from the edge to where it meets the wing.",
+    "limit": "A dark tip is visible. Its possible depth is unclear.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      1531,
+      770,
+      459,
+      281
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V42/tip43R.webp",
+    "now": "frames/V43/tip43R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     686
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "bend43L",
+    "title": "01:48 · Forward end",
+    "note": "Check the dark termination next to the faint panel line.",
+    "limit": "The source does not resolve a separate interior.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0108.jpg",
+     "crop": [
+      0,
+      372,
+      458,
+      354
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:47.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=107s"
+    },
+    "old": "frames/V42/bend43L.webp",
+    "now": "frames/V43/bend43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     866
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "box43L",
+    "title": "01:48 · Aft end",
+    "note": "Check how the angled base below the numeral meets the shoulder.",
+    "limit": "The area near the boundary remains cleaner than the photograph.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0108.jpg",
+     "crop": [
+      708,
+      370,
+      409,
+      321
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:47.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=107s"
+    },
+    "old": "frames/V42/box43L.webp",
+    "now": "frames/V43/box43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     879
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "tap43L",
+    "title": "04:50 · Low corner",
+    "note": "Look along the light edge toward the small dark tip beside the red circle.",
+    "limit": "The painted line projects differently across the rounded shell.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0290.jpg",
+     "crop": [
+      2349,
+      645,
+      314,
+      252
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:50.00",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=290s"
+    },
+    "old": "frames/V42/tap43L.webp",
+    "now": "frames/V43/tap43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     899
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "lace43L",
+    "title": "04:50 · Rear taper",
+    "note": "Compare the angle at the far end and the distance from the grille.",
+    "limit": "The large close-up magnifies small offsets in both the camera and the wing.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0290.jpg",
+     "crop": [
+      2648,
+      617,
+      375,
+      263
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:50.00",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=290s"
+    },
+    "old": "frames/V42/lace43L.webp",
+    "now": "frames/V43/lace43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     785
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "body41R",
+    "title": "V08 · Across the canopy",
+    "note": "Compare the changed strip with the grille and canopy symbol kept in place.",
+    "limit": "The two ends span different distances in the photo and the rendering.",
+    "ref": {
+     "path": "../../../References/AviationWall/AW_00-34.jpg",
+     "crop": [
+      1230,
+      572,
+      1746,
+      637
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "V08 · Aviation Wall · 00:34",
+     "url": "https://www.youtube.com/watch?v=og2wUpurALo&t=34s"
+    },
+    "old": "frames/V43/before-body41R.webp",
+    "now": "frames/V43/body41R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     409
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "profile42L",
+    "title": "04:50 · Across the canopy",
+    "note": "Read the whole shoulder and the strip from aft of the wing.",
+    "limit": "The visible thickness of the wing, the shoulder slope and light still differ.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0290.jpg",
+     "crop": [
+      1920,
+      536,
+      1045,
+      475
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:50.00",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=290s"
+    },
+    "old": "frames/V43/before-profile42L.webp",
+    "now": "frames/V43/profile42L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     509
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "sun40",
+    "title": "04:37 · Across the blades",
+    "note": "Look for a collision between the new upper line and the lower edge of the grille.",
+    "limit": "The real shadow is in a different position. The photographed blades reflect more light.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0277.jpg",
+     "crop": [
+      120,
+      1120,
+      990,
+      384
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "04:36.99",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=276s"
+    },
+    "old": "frames/V42/sun40.webp",
+    "now": "frames/V43/sun40.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     434
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "top43L-pair",
+    "title": "12:51 · Wide bank",
+    "note": "Check the strip in relation to the wing and cockpit glazing.",
+    "limit": "Expanded local camera. The fit drifts beyond the chosen area.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0771.jpg",
+     "crop": [
+      1390,
+      941,
+      1500,
+      838
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:51.02",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=771s"
+    },
+    "old": "frames/V42/top43L-pair.webp",
+    "now": "frames/V43/top43L-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     626
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "high43L",
+    "title": "Left · High view",
+    "note": "Look from above to see the tapered outboard face and the return into the wing.",
+    "limit": "Inspection light. The adjacent cheek has a different surface slope.",
+    "ref": null,
+    "old": "frames/V42/high43L.webp",
+    "now": "frames/V43/high43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     446
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "high43R",
+    "title": "Right · High view",
+    "note": "Look from above to see the tapered outboard face and the return into the wing.",
+    "limit": "Inspection light. The adjacent cheek has a different surface slope.",
+    "ref": null,
+    "old": "frames/V42/high43R.webp",
+    "now": "frames/V43/high43R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     446
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "shade43L-rake",
+    "title": "Left · Grazing light",
+    "note": "Trace the upper and lower edges across the join. Look for bright steps or a second dark slit.",
+    "limit": "Raking light deliberately brings out changes in the surface.",
+    "ref": null,
+    "old": "frames/V42/shade43L-rake.webp",
+    "now": "frames/V43/shade43L-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     492
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "shade43R-rake",
+    "title": "Right · Grazing light",
+    "note": "Trace the upper and lower edges across the join. Look for bright steps or a second dark slit.",
+    "limit": "Raking light deliberately brings out changes in the surface.",
+    "ref": null,
+    "old": "frames/V42/shade43R-rake.webp",
+    "now": "frames/V43/shade43R-rake.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     492
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "gaze43L",
+    "title": "Left · Along the wing",
+    "note": "Check the profile from ahead of the intake.",
+    "limit": "Very shallow angle chosen to expose gaps.",
+    "ref": null,
+    "old": "frames/V42/gaze43L.webp",
+    "now": "frames/V43/gaze43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "gaze43R",
+    "title": "Right · Along the wing",
+    "note": "Check the profile from ahead of the intake.",
+    "limit": "Very shallow angle chosen to expose gaps.",
+    "ref": null,
+    "old": "frames/V42/gaze43R.webp",
+    "now": "frames/V43/gaze43R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     761
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft43L",
+    "title": "Left · Rear corner",
+    "note": "Inspect how the angled end settles into the existing surface.",
+    "limit": "The transition into the cheek is still visible under some lights.",
+    "ref": null,
+    "old": "frames/V42/aft43L.webp",
+    "now": "frames/V43/aft43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "aft43R",
+    "title": "Right · Rear corner",
+    "note": "Inspect how the angled end settles into the existing surface.",
+    "limit": "The transition into the cheek is still visible under some lights.",
+    "ref": null,
+    "old": "frames/V42/aft43R.webp",
+    "now": "frames/V43/aft43R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     711
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "toe43L",
+    "title": "Left · Front corner",
+    "note": "Inspect the small dark end of the long face.",
+    "limit": "The exact edge and material break are estimates.",
+    "ref": null,
+    "old": "frames/V42/toe43L.webp",
+    "now": "frames/V43/toe43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     741
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "toe43R",
+    "title": "Right · Front corner",
+    "note": "Inspect the small dark end of the long face.",
+    "limit": "The exact edge and material break are estimates.",
+    "ref": null,
+    "old": "frames/V42/toe43R.webp",
+    "now": "frames/V43/toe43R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     741
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low43L",
+    "title": "Left · Low view",
+    "note": "Look past the wing toward the foot of the dark surface.",
+    "limit": "The foreground wing can hide the lower contour.",
+    "ref": null,
+    "old": "frames/V42/low43L.webp",
+    "now": "frames/V43/low43L.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     438
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "low43R",
+    "title": "Right · Low view",
+    "note": "Look past the wing toward the foot of the dark surface.",
+    "limit": "The foreground wing can hide the lower contour.",
+    "ref": null,
+    "old": "frames/V42/low43R.webp",
+    "now": "frames/V43/low43R.webp",
+    "frame": 1,
+    "pixels": [
+     1120,
+     438
+    ],
+    "paired": false,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V42",
   "from": "V41",
   "title": "The left shoulder circle and two small marks",

@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V42** · The left shoulder circle and two small marks
+**Current file · V43** · Tapered shoulders above both wing roots
 
 ```text
-4b9db5a8ceb1f06b5dd85a9b3338c54c42c45c2d84830b4096b7b7cf6700e9a1
+acd68065fddf2688c56c8c900c26a91497020b21019b135ae7059a9be1ad136b
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V43](log/V43.md) | Tapered shoulders above both wing roots | [30 matched pairs](review.html#V43/bar43R/photo) · [First still](frames/V43/bar43R.webp) | [File and checks](log/V43.json) |
 | [V42](log/V42.md) | The left shoulder circle and two small marks | [23 matched pairs](review.html#V42/profile42L/photo) · [First still](frames/V42/profile42L.webp) | [File and checks](log/V42.json) |
 | [V41](log/V41.md) | Painted warning arrows and canopy outlines on both shoulders | [29 matched pairs](review.html#V41/mark41R/photo) · [First still](frames/V41/mark41R.webp) | [File and checks](log/V41.json) |
 | [V40](log/V40.md) | Two recessed shoulder grilles above the wing roots | [25 matched pairs](review.html#V40/port40-pair/photo) · [First still](frames/V40/port40-pair.webp) | [File and checks](log/V40.json) |

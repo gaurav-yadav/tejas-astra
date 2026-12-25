@@ -249,3 +249,7 @@ Use project Python for `shoulder_stencil_art.py`, then apply `shoulder_stencil` 
 ## V42 · Left shoulder circle
 
 Generate `port_stamp_art.py` with project Python. Apply `port_circle port_stamp` together on the V41 save. Reopen with `circle_check.py` and the regular checks. Compare `profile42L`, `circle41L`, `dot41L`, `body41R`, `spark41R`, `tip42L` and `rake42L^`. [The V42 notes](../../../evidence/mk1-exterior/log/V42.md) distinguish the port colour and starboard fitting from the estimated centre, flecks and stencil detail.
+
+## V43 · Wing-root strips
+
+Apply `shoulder_ledge` to the V42 save. Reopen with `ledge_check.py` as well as the standard checks. The editable surfaces retain their thin return modifiers. Check `bar43R`, `full43L`, `ramp42L`, `bank43L+` and `flight43R+`, then inspect the ends with `high43L`, `high43R`, `shade43L^` and `shade43R^`. See [the comparison notes](../../../evidence/mk1-exterior/log/V43.md) for the residual pale return and the corner contrast.
