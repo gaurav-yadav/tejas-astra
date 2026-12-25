@@ -641,8 +641,52 @@ def check_images(name,original,parent,b,rec):
         y,x=np.where((a!=c).any(2))
         assert 1468<y.min()<y.max()<1576 and 888<x.min()<x.max()<2769
         assert ((x<1422)|(x>2235)).all()
+    elif 'root_wash' in rec['modules']:
+        import numpy as np
+        from PIL import Image
+        assert rec['modules']==['root_wash'] and not rec['added']
+        assert set(delta(parent,b))=={'file','image_materials','images','material_digests',
+                                     'packed','source','trees','uv'}
+        record=rec['changes']['root_wash']
+        points='TJ • V73 • Wing points'
+        assert set(b['packed'])-set(parent['packed'])=={points}
+        assert b['packed'][points]==record['pins']['digest']==sha(W/'art'/'V73-pins.png')
+        assert b['images'][points]==['FILE','//Textures/Exterior/V73-pins.png','Non-Color','STRAIGHT',1]
+        mat='M_TJ_V1_SkinFastener'
+        assert delta(parent['material_digests'],b['material_digests'])==[mat]
+        assert delta(parent['trees'],b['trees'])==['materials/'+mat+'/node_tree']
+        assert not delta(parent['image_materials'],b['image_materials'])
+        parts=['SM_TJ_V1_SkinWing_'+s for s in 'LR']
+        assert delta(parent['uv'],b['uv'])==parts
+        for k in parts:
+            q=b['uv'][k]
+            assert q['active']==parent['uv'][k]['active']=='UV_Base'
+            assert q['layers'][:-1]==parent['uv'][k]['layers']
+            assert q['layers'][-1][:2]==['UV_V73Detail',False]
+        replacements={
+            'TJ • V15 • Wing covers':('V15-wing-detail.png','V73-dabs.png'),
+            'TJ • V15 • Wing wash':('V15-wing-colour.png','V73-wash.png'),
+            'TJ • V15 • Wing markings':('V15-wing-register.png','V73-fade.png')}
+        for info in record['maps']:
+            key=info['key']
+            assert replacements[key]==(info['source'],info['file'])
+            assert info['digest']==b['packed'][key]
+            a,c=[np.array(Image.open(W/'art'/f)) for f in replacements[key]]
+            assert a.shape==c.shape
+            y,x=np.where((a!=c).any(2))
+            rows=2048 if a.shape[1]==4096 else 832
+            u=-4.18+(x+.5)*6.976/a.shape[1]
+            v=.63+((y%rows)+.5)*3.52/rows
+            assert -3.30<u.min()<u.max()<-.70
+            assert .82<v.min()<v.max()<1.55
+            if key.endswith('markings'):
+                assert (a[:,:,1:]==c[:,:,1:]).all()
+                assert (a[:,:,0]>=c[:,:,0]).all()
+                rule=np.interp(u,[-3.72,-2.35,-1.08,.05],[1.054,1.099,1.139,1.183])
+                assert abs(v-rule).max()<.019
     if replacements:
-        assert set(b['packed'])==set(parent['packed'])
+        additions={'TJ • V73 • Wing points'} if 'root_wash' in rec['modules'] else set()
+        assert set(b['packed'])==set(parent['packed'])|additions
         assert sorted(replacements)==delta(parent['images'],b['images'])
         for key,(source,revised) in replacements.items():
             assert parent['packed'][key]==sha(W/'art'/source)
@@ -1213,6 +1257,8 @@ def check_images(name,original,parent,b,rec):
                     assert all(v==parent['topology'][n][c] for c,v in t.items() if c!='signed_volume')
                 if n in rods:
                     assert b['materials'][n]==parent['materials'][n]+[['DATA',mat]for mat in bars]
+    if 'TJ • V73 • Wing points' in b['packed']:
+        links('V73 • Wing points',['M_TJ_V1_SkinFastener'])
     if 'TJ • V72 • Plate interior' in b['packed']:
         inner='M_TJ_V72Inside_Study_BrakeInner'
         foot='M_TJ_V72_CoolEnd'

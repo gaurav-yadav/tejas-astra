@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V72** · Ribs and surface wear inside the raised brakes
+**Current file · V73** · Broken highlights at the wing roots
 
 ```text
-feecbfe4be2894b0f76e5f07749316568e9c95e1916717b797d0619ddf31aae5
+11daacdfe68b28dc13153a369724a246978b69921cb20d453bc1994db038c7c4
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V73](log/V73.md) | Broken highlights at the wing roots | [36 matched pairs](review.html#V73/stepML/photo) · [First still](frames/V73/stepML.webp) | [File and checks](log/V73.json) |
 | [V72](log/V72.md) | Ribs and surface wear inside the raised brakes | [36 matched pairs](review.html#V72/rise72AX-pair/photo) · [First still](frames/V72/rise72AX-pair.webp) | [File and checks](log/V72.json) |
 | [V71](log/V71.md) | Folded side strip and broken highlights below the wing | [36 matched pairs](review.html#V71/rail71SG-pair/photo) · [First still](frames/V71/rail71SG-pair.webp) | [File and checks](log/V71.json) |
 | [V70](log/V70.md) | A tighter forward edge and a shallower rear sweep above the tanks | [36 matched pairs](review.html#V70/side70SG-pair/photo) · [First still](frames/V70/side70SG-pair.webp) | [File and checks](log/V70.json) |

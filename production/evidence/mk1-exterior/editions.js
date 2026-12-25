@@ -1,5 +1,842 @@
 const BOOK=[
  {
+  "id": "V73",
+  "from": "V72",
+  "title": "Broken highlights at the wing roots",
+  "short": "Upper wing finish",
+  "sha": "11daacdfe68b28dc13153a369724a246978b69921cb20d453bc1994db038c7c4",
+  "shots": [
+   {
+    "id": "stepML",
+    "title": "LA-5018 · Port root",
+    "note": "Check the worn line at the foot of the darker panels, the dots on the right and the dark aircraft shadow.",
+    "limit": "Orthographic registration to the Ministry photograph. The shadow, bank and upper shoulder overlap differ. The higher inscriptions on the body are still missing here.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1624,
+      1372,
+      1467,
+      502
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V72/stepML.webp",
+    "now": "frames/V73/stepML.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     383
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "stepMR",
+    "title": "LA-5018 · Far root",
+    "note": "Find the same group with the sunlight behind it. Look for an unbroken red stripe.",
+    "limit": "Orthographic registration to the Ministry photograph. The shadow, bank and upper shoulder overlap differ. The higher inscriptions on the body are still missing here.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1404,
+      836,
+      1326,
+      412
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V72/stepMR.webp",
+    "now": "frames/V73/stepMR.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     348
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperML",
+    "title": "LA-5018 · Near wing",
+    "note": "Look just outside the line. The pale dots should now be subordinate to the bigger marks.",
+    "limit": "Orthographic registration to the Ministry photograph. The shadow, bank and upper shoulder overlap differ. The higher inscriptions on the body are still missing here.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1572,
+      1368,
+      2064,
+      1196
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V72/upperML.webp",
+    "now": "frames/V73/upperML.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     649
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperMR",
+    "title": "LA-5018 · Opposite wing",
+    "note": "Compare the short panel marks and the large pale disc beyond the red line.",
+    "limit": "Orthographic registration to the Ministry photograph. The shadow, bank and upper shoulder overlap differ. The higher inscriptions on the body are still missing here.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      1362,
+      130,
+      1458,
+      1095
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V72/upperMR.webp",
+    "now": "frames/V73/upperMR.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     841
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "upperM",
+    "title": "LA-5018 · Complete bank",
+    "note": "Check the balance of the two grey fields from a distance.",
+    "limit": "Orthographic registration to the Ministry photograph. The shadow, bank and upper shoulder overlap differ. The higher inscriptions on the body are still missing here.",
+    "ref": {
+     "path": "../../../References/Finish-19/MoD-LA5018-first.jpg",
+     "crop": [
+      0,
+      0,
+      4096,
+      2731
+     ],
+     "full": [
+      4096,
+      2731
+     ],
+     "label": "LA-5018 · MoD",
+     "url": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_%28LA-5018%29_of_Squadron_18_Flying_Bullets.jpg"
+    },
+    "old": "frames/V72/upperM.webp",
+    "now": "frames/V73/upperM.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     747
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mistL",
+    "title": "Dubai · Near wing",
+    "note": "Check how the group reads in the second bank.",
+    "limit": "Long perspective. Identifying the variant or exact finish from the Dubai frame is difficult.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-Dubai-20251120.jpg",
+     "crop": [
+      850,
+      639,
+      800,
+      411
+     ],
+     "full": [
+      2157,
+      1438
+     ],
+     "label": "AFP · 20 November 2025",
+     "url": "https://www.livemint.com/news/india/caught-on-camera-hal-tejas-aircrafts-last-manoeuvre-at-dubai-air-show-before-crash-11763800919597.html"
+    },
+    "old": "frames/V72/mistL.webp",
+    "now": "frames/V73/mistL.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     575
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mistR",
+    "title": "Dubai · Far wing",
+    "note": "Check the other wing from the same pass.",
+    "limit": "Long perspective. Identifying the variant or exact finish from the Dubai frame is difficult.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-Dubai-20251120.jpg",
+     "crop": [
+      805,
+      198,
+      845,
+      437
+     ],
+     "full": [
+      2157,
+      1438
+     ],
+     "label": "AFP · 20 November 2025",
+     "url": "https://www.livemint.com/news/india/caught-on-camera-hal-tejas-aircrafts-last-manoeuvre-at-dubai-air-show-before-crash-11763800919597.html"
+    },
+    "old": "frames/V72/mistR.webp",
+    "now": "frames/V73/mistR.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     579
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mistPanel",
+    "title": "Dubai · Enlarged wing",
+    "note": "Watch the short rule and forward cover marks across the wing.",
+    "limit": "Long perspective. Identifying the variant or exact finish from the Dubai frame is difficult.",
+    "ref": {
+     "path": "../../../References/Exterior-25/AFP-Dubai-20251120.jpg",
+     "crop": [
+      978,
+      639,
+      533,
+      260
+     ],
+     "full": [
+      2157,
+      1438
+     ],
+     "label": "AFP · 20 November 2025",
+     "url": "https://www.livemint.com/news/india/caught-on-camera-hal-tejas-aircrafts-last-manoeuvre-at-dubai-air-show-before-crash-11763800919597.html"
+    },
+    "old": "frames/V72/mistPanel.webp",
+    "now": "frames/V73/mistPanel.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     546
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mediaRoot",
+    "title": "Aft · Root and lettering",
+    "note": "Look along the red line. The photograph shows darker edge staining.",
+    "limit": "Warm exposure and a partial serial. The full view and detail belong to the same instant.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      3032,
+      1575,
+      1828,
+      951
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V72/mediaRoot.webp",
+    "now": "frames/V73/mediaRoot.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     583
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "mediaWing",
+    "title": "Aft · Broad reflection",
+    "note": "Use the long reflections to judge whether the finish disappears at a distance.",
+    "limit": "Warm exposure and a partial serial. The full view and detail belong to the same instant.",
+    "ref": {
+     "path": "../../../References/Exterior-25/SunMedia-Tejas-09.jpg",
+     "crop": [
+      2660,
+      1650,
+      2870,
+      1326
+     ],
+     "full": [
+      7344,
+      4896
+     ],
+     "label": "Sunil Wangnoo · Tejas 09",
+     "url": "https://www.sunmediaonline.com/magazine/india_focus/tejas/tejas_09.jpg"
+    },
+    "old": "frames/V72/mediaWing.webp",
+    "now": "frames/V73/mediaWing.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     517
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "walk73AW-pair",
+    "title": "01:44.021 · Port",
+    "note": "Find the red stripe below the yellow 2. The grey points under the stripe merge into the reflection at this angle.",
+    "limit": "Inherited shoulder fit. The model wing looks flatter and hides part of the field. The red stripe and repeated text do not register accurately in this low view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      130,
+      150,
+      2465,
+      740
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V72/walk73AW-pair.webp",
+    "now": "frames/V73/walk73AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     336
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "walk73BR-pair",
+    "title": "01:45.522 · Port",
+    "note": "Find the red stripe below the yellow 2. The grey points under the stripe merge into the reflection at this angle.",
+    "limit": "Inherited shoulder fit. The model wing looks flatter and hides part of the field. The red stripe and repeated text do not register accurately in this low view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      208,
+      140,
+      2774,
+      708
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V72/walk73BR-pair.webp",
+    "now": "frames/V73/walk73BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     286
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "walk73RV-pair",
+    "title": "14:01.0 · Starboard",
+    "note": "Find the red stripe below the yellow 2. The grey points under the stripe merge into the reflection at this angle.",
+    "limit": "Starboard view. Different aircraft and fit. The shoulder registration is strongest near the small intake.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0841.jpg",
+     "crop": [
+      650,
+      904,
+      2110,
+      602
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "14:01.0",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=841s"
+    },
+    "old": "frames/V72/walk73RV-pair.webp",
+    "now": "frames/V73/walk73RV-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     320
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lit73AW-pair",
+    "title": "01:44.021 · In sun",
+    "note": "Find the red stripe below the yellow 2. The grey points under the stripe merge into the reflection at this angle.",
+    "limit": "Inherited shoulder fit. The model wing looks flatter and hides part of the field. The red stripe and repeated text do not register accurately in this low view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      130,
+      150,
+      2465,
+      740
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V72/lit73AW-pair.webp",
+    "now": "frames/V73/lit73AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     336
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "lit73BR-pair",
+    "title": "01:45.522 · In sun",
+    "note": "Find the red stripe below the yellow 2. The grey points under the stripe merge into the reflection at this angle.",
+    "limit": "Inherited shoulder fit. The model wing looks flatter and hides part of the field. The red stripe and repeated text do not register accurately in this low view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      208,
+      140,
+      2774,
+      708
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V72/lit73BR-pair.webp",
+    "now": "frames/V73/lit73BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     286
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "join73AW-pair",
+    "title": "01:44.021 · Closer strip",
+    "note": "Find the red stripe below the yellow 2. The grey points under the stripe merge into the reflection at this angle.",
+    "limit": "Inherited shoulder fit. The model wing looks flatter and hides part of the field. The red stripe and repeated text do not register accurately in this low view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/frames/0104.jpg",
+     "crop": [
+      227,
+      356,
+      1170,
+      465
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:44.021",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=104s"
+    },
+    "old": "frames/V72/join73AW-pair.webp",
+    "now": "frames/V73/join73AW-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     445
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "join73BR-pair",
+    "title": "01:45.522 · Closer strip",
+    "note": "Find the red stripe below the yellow 2. The grey points under the stripe merge into the reflection at this angle.",
+    "limit": "Inherited shoulder fit. The model wing looks flatter and hides part of the field. The red stripe and repeated text do not register accurately in this low view.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f02530.jpg",
+     "crop": [
+      520,
+      369,
+      1174,
+      370
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "01:45.522",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=105s"
+    },
+    "old": "frames/V72/join73BR-pair.webp",
+    "now": "frames/V73/join73BR-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     353
+    ],
+    "paired": true,
+    "light": "Daylight"
+   },
+   {
+    "id": "twice73L",
+    "title": "Port · Either side of the line",
+    "note": "Compare the paint along the fine seams, the interruptions in the red and the broken points below.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/twice73L.webp",
+    "now": "frames/V73/twice73L.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     565
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "twice73R",
+    "title": "Starboard · Either side of the line",
+    "note": "Compare the paint along the fine seams, the interruptions in the red and the broken points below.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/twice73R.webp",
+    "now": "frames/V73/twice73R.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     565
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dots73L",
+    "title": "Port · Dot row",
+    "note": "Read the small marks below the lettering. They differ in sheen as well as colour.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/dots73L.webp",
+    "now": "frames/V73/dots73L.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     559
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "dots73R",
+    "title": "Starboard · Dot row",
+    "note": "Read the small marks below the lettering. They differ in sheen as well as colour.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/dots73R.webp",
+    "now": "frames/V73/dots73R.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     559
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "end73L",
+    "title": "Port · Aft end",
+    "note": "Check the return under the last words and the sparse points on the outer row.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/end73L.webp",
+    "now": "frames/V73/end73L.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     619
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "end73R",
+    "title": "Starboard · Aft end",
+    "note": "Check the return under the last words and the sparse points on the outer row.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/end73R.webp",
+    "now": "frames/V73/end73R.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     619
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rib73L",
+    "title": "Port · Body join",
+    "note": "The warmer mottling follows the edge of the painted wing. The body is unchanged.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/rib73L.webp",
+    "now": "frames/V73/rib73L.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     478
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "rib73R",
+    "title": "Starboard · Body join",
+    "note": "The warmer mottling follows the edge of the painted wing. The body is unchanged.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/rib73R.webp",
+    "now": "frames/V73/rib73R.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     478
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "field73L",
+    "title": "Port · Whole strip",
+    "note": "Read across the whole row from the lighter forward area towards the rear.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/field73L.webp",
+    "now": "frames/V73/field73L.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     387
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "field73R",
+    "title": "Starboard · Whole strip",
+    "note": "Read across the whole row from the lighter forward area towards the rear.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/field73R.webp",
+    "now": "frames/V73/field73R.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     387
+    ],
+    "paired": false,
+    "light": "Daylight"
+   },
+   {
+    "id": "field73L-rake",
+    "title": "Port · Low sun",
+    "note": "Check the change in sheen across the lettering and the forward end of the row.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/field73L-rake.webp",
+    "now": "frames/V73/field73L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     387
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "field73R-rake",
+    "title": "Starboard · Low sun",
+    "note": "Check the change in sheen across the lettering and the forward end of the row.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/field73R-rake.webp",
+    "now": "frames/V73/field73R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     387
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "twice73L-rake",
+    "title": "Port · Inboard reflection",
+    "note": "Compare the small raised edges beside the grey strip with their appearance in diffuse light.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/twice73L-rake.webp",
+    "now": "frames/V73/twice73L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     565
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "twice73R-rake",
+    "title": "Starboard · Inboard reflection",
+    "note": "Compare the small raised edges beside the grey strip with their appearance in diffuse light.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/twice73R-rake.webp",
+    "now": "frames/V73/twice73R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     565
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "dots73L-rake",
+    "title": "Port · Points in low light",
+    "note": "Watch the very small highlights change along the row.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/dots73L-rake.webp",
+    "now": "frames/V73/dots73L-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     559
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "dots73R-rake",
+    "title": "Starboard · Points in low light",
+    "note": "Watch the very small highlights change along the row.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/dots73R-rake.webp",
+    "now": "frames/V73/dots73R-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     559
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "lampSweepL-rake",
+    "title": "Port · Full wing",
+    "note": "Check the hierarchy in the older full-wing light.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/lampSweepL-rake.webp",
+    "now": "frames/V73/lampSweepL-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     530
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "lampSweepR-rake",
+    "title": "Starboard · Full wing",
+    "note": "Check the hierarchy in the older full-wing light.",
+    "limit": "Matched studio light. The degree of wear, count and relief are artistic estimates.",
+    "ref": null,
+    "old": "frames/V72/lampSweepR-rake.webp",
+    "now": "frames/V73/lampSweepR-rake.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     530
+    ],
+    "paired": false,
+    "light": "Grazing light"
+   },
+   {
+    "id": "belly78match-pair",
+    "title": "12:08 · Underside control",
+    "note": "Check the lower surface from the earlier comparison. These edits are confined to the top of the fixed wings.",
+    "limit": "Another pass of the same aircraft. A control for unintended changes in the lower skin.",
+    "ref": {
+     "path": "../../../References/Mk1-fZs1dI_lHNo/detail/f17478.jpg",
+     "crop": [
+      2170,
+      1106,
+      728,
+      474
+     ],
+     "full": [
+      3840,
+      2160
+     ],
+     "label": "12:08.98",
+     "url": "https://www.youtube.com/watch?v=fZs1dI_lHNo&t=728s"
+    },
+    "old": "frames/V72/belly78match-pair.webp",
+    "now": "frames/V73/belly78match-pair.webp",
+    "frame": 337,
+    "pixels": [
+     1120,
+     729
+    ],
+    "paired": true,
+    "light": "Daylight"
+   }
+  ]
+ },
+ {
   "id": "V72",
   "from": "V71",
   "title": "Ribs and surface wear inside the raised brakes",

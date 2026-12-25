@@ -373,3 +373,7 @@ Generate `V71-strip.png` with `fair_ink.py` on the private art directory contain
 ## V72 · Inside the raised plates
 
 Run `inside_fold_art.py <art-directory>` with the existing V10 plate outlines. Apply `inside_fold` on V71 and reopen the result. Compare both 72AX and 72BX crops against the prior save, then examine `slot72`, `core72`, `ramp72`, both covers and frames 589 and 645. Keep the separate [V71 angle study](../../../evidence/mk1-exterior/log/V71-pose/index.html) outside the animation. The [V72 notes](../../../evidence/mk1-exterior/log/V72.md) record the different camera fits and remaining uncertainties.
+
+## V73 · Upper wing returns
+
+Run `field_dabs.py <art-directory>` and `wing_pin_art.py <art-directory>` in project Python using the V15 master images. Apply `root_wash` to V72 and reopen. Check `stepML`, `stepMR`, the paired `twice73`, `dots73`, `field73` and `end73` views, and the lower control. The [notes](../../../evidence/mk1-exterior/log/V73.md) distinguish the 62 small faces from the V15 painted covers and the V44 root patch.
