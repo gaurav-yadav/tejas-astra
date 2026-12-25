@@ -23,6 +23,17 @@ out=E/'proofs'/label
 out.mkdir(exist_ok=True,parents=True)
 # target in aircraft space, outward direction, field width, lens, aspect, frame, camera roll
 shots={
+ 'tyres49A04': ((2.5,0.,2.), (0.99101701,-0.0800901,0.10710211), 0.63428123, 2757.983332, 1.2385321, 1, -0.047838),
+ 'nose49A04': ((2.5,0.,2.), (0.99101701,-0.0800901,0.10710211), 1.19808678, 1460.108823, 0.8031496, 1, -0.047838),
+ 'cut49A04': ((2.5,0.,2.), (0.99101701,-0.0800901,0.10710211), 0.48393309, 3614.832522, 0.7923077, 1, -0.047838),
+ 'tyres49A19': ((1.14226,0.98024,2.19626), (0.99999,-0.00349,-0.00398), 0.74617484, 4273.548387, 1.3656388, 1, -2.2693),
+ 'nose49A19': ((1.14226,0.98024,2.19626), (0.99999,-0.00349,-0.00398), 1.14573944, 2783.193277, 0.7496063, 1, -2.2693),
+ 'cut49A19': ((1.14226,0.98024,2.19626), (0.99999,-0.00349,-0.00398), 0.57286972, 5566.386555, 1.3600000, 1, -2.2693),
+ 'tread49': ((2.74,0,.47),(1,0,.055),.61,192,1.267,1,0.),
+ 'tread49L': ((2.76,.065,.499),(.871,.403,.228),.657,167,1.38,1,-1.9),
+ 'tread49R': ((2.76,-.065,.499),(.871,-.403,.228),.657,167,1.38,1,1.9),
+ 'tread49back': ((2.708,0,.44),(-1,0,.037),.66,153,1.34,1,0.),
+ 'tread49air': ((2.718,0,.478),(.88,-.19,-.603),.696,152,1.362,201,1.7),
  'leg47': ((2.41167,0.19111,1.23877),(-0.09187,0.99519,0.03407),1.1373776,1097.1425,0.9256198,1,3.5072),
  'roll47': ((2.41167,0.19111,1.23877),(-0.09187,0.99519,0.03407),0.8022574,1555.442532,1.4363636,1,3.5072),
  'rim47': ((2.41167,0.19111,1.23877),(-0.09187,0.99519,0.03407),0.6225111,2004.567047,1.3931818,1,3.5072),
@@ -1432,7 +1443,7 @@ for job in jobs:
         for opened,state in ((True,"Open"),(False,"Closed")):
             obj=s.objects.get('SM_TJ_V1_Chute'+state+'_'+part)
             if obj:obj.hide_render=obj.hide_viewport=opened!=('!' in job)
-    ground.hide_render=k not in ('leg47','roll47','rim47','ramp47','sg47','afp47','hub47L','coin47L','cast47L','disc47L','axis47L','hub47R','coin47R','cast47R','disc47R','axis47R','pose46A19','feet46A19','knee46A19','gap46A19','far46A19','long46A19','pose46A21','feet46A21','knee46A21','gap46A21','far46A21','long46A21','link46L','heel46L','lug46L','aft46L','axle46L','bridge46L','out46L','link46R','heel46R','lug46R','aft46R','axle46R','bridge46R','out46R','right37','aft37','low37','low37b','rear33','ink31','ink31all','ink34','ink34all','ink270','direct26L','direct26R','detail26L','detail26R','inkFar26L','inkFar26R','inkSun26L','inkSun26R','line46','disc46','line273','disc273','low270','low270ink','angle25R','angle25L','rad25R','rad25L','in24L','in24R','port24','star24','inside24','both24','crest24','meena14','meena14all','pib14','pib14all','arm14','arm14all','arm25','arm25all','slot04','slot04all','ramp22','ramp22all','hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
+    ground.hide_render=k not in ('tyres49A04','nose49A04','cut49A04','tyres49A19','nose49A19','cut49A19','tread49','tread49L','tread49R','tread49back','leg47','roll47','rim47','ramp47','sg47','afp47','hub47L','coin47L','cast47L','disc47L','axis47L','hub47R','coin47R','cast47R','disc47R','axis47R','pose46A19','feet46A19','knee46A19','gap46A19','far46A19','long46A19','pose46A21','feet46A21','knee46A21','gap46A21','far46A21','long46A21','link46L','heel46L','lug46L','aft46L','axle46L','bridge46L','out46L','link46R','heel46R','lug46R','aft46R','axle46R','bridge46R','out46R','right37','aft37','low37','low37b','rear33','ink31','ink31all','ink34','ink34all','ink270','direct26L','direct26R','detail26L','detail26R','inkFar26L','inkFar26R','inkSun26L','inkSun26R','line46','disc46','line273','disc273','low270','low270ink','angle25R','angle25L','rad25R','rad25L','in24L','in24R','port24','star24','inside24','both24','crest24','meena14','meena14all','pib14','pib14all','arm14','arm14all','arm25','arm25all','slot04','slot04all','ramp22','ramp22all','hal08','hal08cut','taxiCut','runCut','yardCut','roadCut','bendCut','glance23L','glance23R','cheek21R','cheek21L',"yard18","road09",'taxi19','digits19','bend19','pass19','back20',"run182","run184","run04","end182","roll04","runStar","farPlate","starMark","starLink","portLink","airLink","portSpur","portAxle","afpWhole","afpWheel","afpShort","afpBlade","take36","takeflat","small36","block36","sgpFront","sgpWall","rearpass","taxiload","levelpair","rear54","trackwidth","turnstance","runstance","fullstance","stanceRear","pavement","apron","bogieL","bogieR","discL","discR","innerL","innerR","clampL","clampR","lowerpair","runR","runL","sideR","sideL","face","taxi","tarmac","front","frontlong","returnR","returnL","profileR","profileL")
     light(eye,'~' in job,'^' in job,eye[2]<-.43)
     if not ground.hide_render:
         bounce.data.energy=1.16 if '~' in job else 1.64
@@ -1461,6 +1472,12 @@ for job in jobs:
     # Reuse the earlier two-sided intake comparison, including the optical centre.
     windows.update({
         'leg47': (792,950,1120,1210,1635,1273.5),
+        'tyres49A04': (1978,1740,270,218,2098.330143,1204.927159),
+        'nose49A04': (1860,1360,510,635,2098.330143,1204.927159),
+        'cut49A04': (2012,1720,206,260,2107.330143,1202.927159),
+        'tyres49A19': (1370,1708,310,227,1920,1080),
+        'nose49A19': (1296,1287,476,635,1920,1080),
+        'cut49A19': (1399,1738,238,175,1912,1110),
         'roll47': (900,1610,790,550,1635,1273.5),
         'rim47': (1010,1720,613,440,1654,1273),
         'ramp47': (2316,1815,516,612,2048,1365.5),

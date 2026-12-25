@@ -4,16 +4,17 @@
 
 [V32 walkaround · 43 stills](walkaround/V32/index.html) · [Lighting and credits](walkaround/V32/README.md) · [Earlier V14 walkaround](walkaround/V14/index.html)
 
-**Current file · V48** · Worn sidewalls and the marks beside the rim
+**Current file · V49** · Nose-wheel crowns from the apron
 
 ```text
-929a94298bd2e6b6e72ae98d1e84b34543d895e0c5cbdb8c295f4949e75af2ca
+ee3a9c4cb4dc34f85770d6db756bb8016331b81ff519fa168de851900e77eb5f
 ```
 
 Open `review.html` locally alongside `editions.js` and `frames`. Choose a checkpoint, then a view. The wipe compares two renders with the camera held fixed. The photo pane uses crops from the local reference library. A checkout without that library can still show both renders and link to the public source.
 
 | Revision | Change | Evidence | Records |
 |---|---|---|---|
+| [V49](log/V49.md) | Nose-wheel crowns from the apron | [29 matched pairs](review.html#V49/tyres49A04/photo) · [First still](frames/V49/tyres49A04.webp) | [File and checks](log/V49.json) |
 | [V48](log/V48.md) | Worn sidewalls and the marks beside the rim | [29 matched pairs](review.html#V48/roll47-pair/photo) · [First still](frames/V48/roll47-pair.webp) | [File and checks](log/V48.json) |
 | [V47](log/V47.md) | A pale rim above the taxiway | [37 matched pairs](review.html#V47/roll47-pair/photo) · [First still](frames/V47/roll47-pair.webp) | [File and checks](log/V47.json) |
 | [V46](log/V46.md) | Under the numbered doors | [41 matched pairs](review.html#V46/gap46A19/photo) · [First still](frames/V46/gap46A19.webp) | [File and checks](log/V46.json) |

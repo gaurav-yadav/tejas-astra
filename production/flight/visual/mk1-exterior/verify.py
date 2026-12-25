@@ -50,13 +50,13 @@ def wheel_seats(tag,base,candidate):
             assert f['base']==base['actions'][f['action']]['digest']
     return record
 
-def main_pose(old,new):
+def main_pose(old,new,new_tread=False):
     """Compare both arms to the intended pose, including interpolated frames."""
     import numpy as np
     assert old['frame']==new['frame']
     assert set(old['wheels'])==set(new['wheels'])
     for k in old['wheels']:
-        if k.startswith('Front_'):
+        if k.startswith('Front_') and not new_tread:
             assert old['wheels'][k]==new['wheels'][k]
     for side,sign in [('L',1),('R',-1)]:
         hub=np.array((-.45,sign*.733,.613594-1.776))
@@ -105,18 +105,32 @@ def front_controls(a,b,stance=False):
                 expected=val*signs[i]+(shift[i] if j==3 else 0)
                 assert abs(b[name][i][j]-expected)<1e-6,(name,i,j,expected,b[name][i][j])
 
-def motion(name,mode,refit,stance=False):
+def motion(name,mode,refit,stance=False,new_tread=False):
     m=read(W/f'tests/{name}-{mode}-full.json')
     assert m['sha256']==sha(W/f'models/{name}.blend') and m['nposes']==len(m['samples'])==491
     basefile=W/f'tests/v1c-{mode}-full.json'
     if not basefile.exists():basefile=ROOT/f'production/evidence/h01-v1/tests/v1c-{mode}-full.json'
     old=read(basefile)
     assert old['sha256']==sha(W/'models/v1c.blend') and m['frames']==old['frames']
+    front_bounds=0.
+    front_floor=0.
+    if new_tread:
+        # Require the exact recorded front contact bounds at all 491
+        # poses as well as comparison to the original wheel envelope.
+        samples=[[t['wheels']['Front_'+s+'Tyre'] for s in 'LR'] for t in m['samples']]
+        assert digest20(samples)=='624cc9188df00737a408a13cb0ffbc79204fa15ea453b06de79546091f93691c'
+        for sa,sb in zip(old['samples'],m['samples'],strict=True):
+            for side in 'LR':
+                left,right=[s['wheels']['Front_'+side+'Tyre'] for s in (sa,sb)]
+                front_floor=max(front_floor,abs(left['floor']-right['floor']))
+                front_bounds=max(front_bounds,max(abs(x-y) for a,b in zip(left['bounds'],right['bounds'])
+                                                    for x,y in zip(a,b)))
+        assert front_floor<.000001 and front_bounds<.00015
     effort=[]
     for a,b in zip(old['samples'],m['samples'],strict=True):
         if stance:
             assert refit
-            effort.extend(main_pose(a,b))
+            effort.extend(main_pose(a,b,new_tread))
         else:
             for k in ('frame','wheels'):assert a[k]==b[k],(a['frame'],k)
         if refit:front_controls(a['controls'],b['controls'],stance)
@@ -125,6 +139,7 @@ def motion(name,mode,refit,stance=False):
     if stance:
         return dict(frames=m['nposes'],checked=m['checked'],contacts=0,
                     matched=['V14 nose controls','V20 main stance','all other inherited controls','wheel bounds','tyre floor samples'],
+                    front_tyre_delta=dict(tread49=new_tread,bounds=front_bounds,floor=front_floor),
                     max_error=dict(zip(('matrix','centre','bounds','floor'),[max(col) for col in zip(*effort)])))
     return dict(frames=m['nposes'],checked=m['checked'],contacts=0,matched=['V14 front axes and all original controls' if refit else 'controls','wheel bounds','tyre floor samples'])
 # Exact frame-one transforms, including world transforms, for the static
@@ -1210,15 +1225,40 @@ def review(name,parent):
               if 'SM_TJ_V28_Pads' in r.get('objects',[])]
         assert len(pads)==len(joints['frames']['rear']) and all(
               r['count']==r['attached']==29 for r in pads)
-    motions={k:motion(name,k,refit,bool(stance)) for k in ('clean','pair')}
+    # Only the reprofiled tread meshes can use the V49 motion baseline.
+    # Earlier versions retain exact V1c wheel comparisons.
+    tyres=['SM_TJ_Front_'+sd+'Tyre' for sd in 'LR']
+    caps=[b['geometry'][k] for k in tyres]
+    new_tread=caps==[
+        'f4ee21a95830e07abd6135af1fbca9b6c5982fa79e31279e86fe58ad63da07e5',
+        '4ab675a4707276011f00e3a7ee9468cb1cec5f0c9936c2e8027a53801310abe2']
+    if 'nose_tread' in rec['modules']:
+        assert new_tread and rec['modules']==['nose_tread'] and not rec['added']
+        for k in ('actions','objects','visibility','transforms','owners','materials','material_digests',
+                  'packed','images','emission','trees'):
+            assert b[k]==p[k],k
+        for k in ('geometry','topology','uv','face_slots'):
+            assert delta(p[k],b[k])==tyres,k
+        for sd,k in zip('LR',tyres):
+            info=rec['changes']['nose_tread'][sd]
+            t=b['topology'][k]
+            assert t['islands']==1 and t['signed_volume']>0 and not t['nonmanifold_edges']
+            assert t['vertices']==info['count']==64*43 and t['triangles']==5504
+            assert info['grooves']==5
+            assert b['uv'][k]['active']==p['uv'][k]['active']=='UV_Base'
+            assert [v[:2] for v in b['uv'][k]['layers']]==[v[:2] for v in p['uv'][k]['layers']]
+    else:
+        assert caps==[p['geometry'][k] for k in tyres]
+    motions={k:motion(name,k,refit,bool(stance),new_tread) for k in ('clean','pair')}
     turn=None
-    if set(rec['modules']) & {'nose_rim','nose_rubber'}:
+    if set(rec['modules']) & {'nose_rim','nose_rubber','nose_tread'}:
         turn=read(W/f'tests/{name}-roll.json')
         assert turn['source']==b['source'] and turn['samples']==913
         for side in 'LR':
             wheel=turn['sides'][side]
             assert wheel['max_drift_deg']<.002
-            assert {'1',*map(str,range(597,603))}<=wheel['projections'].keys()
+            required={'1','599','602'} if new_tread else {'1',*map(str,range(597,603))}
+            assert required<=wheel['projections'].keys()
             for xy in wheel['projections'].values():
                 assert set(xy)=={'A','B','spot'}
     return dict(saved=b['source'],parent=p['source'],blender=b['blender'],objects=len(b['objects']),

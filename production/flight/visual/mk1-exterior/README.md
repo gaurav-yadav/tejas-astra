@@ -273,3 +273,7 @@ Generate `wheel_paint_art.py` with project Python and apply `nose_rim` on V46. U
 ## V48 · Twin nose tyre finish
 
 Generate the data plate with `nose_rubber_art.py` in project Python and apply `nose_rubber` on V47. Reopen the saved result for the same checks and roll captures as V47. Run `nose_turn.py -- <proof series>` once the wheel captures are present. Compare `roll47+`, `sg47+`, `afp47` and both `cast47` and `disc47` views. The [comparison notes](../../../evidence/mk1-exterior/log/V48.md) distinguish the small marks at the rim from the earlier spots farther out.
+
+## V49 · Nose-wheel crowns
+
+Apply `nose_tread` on V48. Reopen the saved result for the standard checks. Capture `hub47L` and `hub47R` at parked, 599 and 602 and run `nose_turn.py -- <proof series>`. The comparison checks both V49 wheel mesh signatures before using the revised 491 front-tyre bounds. Inspect `tyres49A04`, `tyres49A19`, both `cut49` crops, both `tread49` quarters and the split between the tyres at frame 157. See [the V49 study](../../../evidence/mk1-exterior/log/V49.md) for the source rows and crop offsets.
