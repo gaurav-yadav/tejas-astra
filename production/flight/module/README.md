@@ -23,6 +23,10 @@ The private panel catalog includes 15 bezel commands in display order. IDs 9111â
 
 The module owns the three page numbers and shared point. The browser can send a group of page selections while the review clock is paused. Pointer, keyboard and direct test events all use the module callback. Bounds are local H01 screen rectangles only. No `clickabledata.lua` registration, model connector or argument has been validated in DCS.
 
+## Display-only transitions
+
+The preview accepts a cold-panel action (9301), a start or restart (9302) and a shutdown (9303). The shared state reports the current display stage and its tick. The initial stage is ready. Stage 0 is cold, 1 tests the displays, 2 allows normal use and 3 is closing. This state belongs to the artwork test alone. It is independent of aircraft power, engine and flight behaviour.
+
 ## Editing and testing
 
 Change the definitions first. Regenerate the two profile files only when intended, then run all checks from the project root.

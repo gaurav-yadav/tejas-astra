@@ -157,3 +157,17 @@
 .panelKeys summary {cursor:pointer; color:var(--cool)}
 .panelKeys p {margin-top:8px}
 #panelKeys td:nth-child(2) {font:13px var(--mono); color:var(--accent)}
+#sequence {display:flex; align-items:center; flex-wrap:wrap; gap:10px; justify-content:space-between;
+  padding:10px 14px; margin-top:12px; border:1px solid var(--rule); border-radius:10px; background:#171e25}
+.sequenceState {display:flex; align-items:center; gap:12px}
+.sequenceState small {font:11px var(--mono); color:var(--muted); letter-spacing:1px; text-transform:uppercase}
+#stageLabel {color:var(--good); font-size:14px}
+#sequence:not([data-stage="2"]) #stageLabel {color:var(--accent)}
+#stageBar {width:clamp(48px,8vw,129px); height:6px; accent-color:var(--good)}
+#sequence button {background:#202a32; border:1px solid var(--rim); white-space:nowrap}
+#sequence #start {border-color:#46705d; color:var(--good)}
+@media(max-width:680px) {
+  #sequence .pitGroup {width:100%}
+  #sequence button {padding:10px 6px; font-size:12px}
+  #sequence {padding:11px}
+}

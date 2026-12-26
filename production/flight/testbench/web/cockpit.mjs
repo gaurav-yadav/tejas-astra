@@ -1,6 +1,6 @@
 import { annunciator } from "./lamps.mjs";
 import { drawHud } from "./hud.mjs";
-import {points,route,plates, project, sides, names, sample, face, digit, heading, pct, list} from "./instruments.mjs";
+import {transition,points,route,plates, project, sides, names, sample, face, digit, heading, pct, list} from "./instruments.mjs";
 
 const $ = id=>document.getElementById(id);
 const all = selector=>[...$("cockpit").querySelectorAll(selector)];
@@ -217,13 +217,23 @@ export function cockpit({commands,tap,locked,send,centre}) {
   function pageLock(powered) {
     for (const b of all(".pageHot,[data-page],#routeStrip button")) b.disabled=!online || !powered;
   }
+  for(const id of ["cold","start","shutdown"]) $(id).onclick=()=>tap(id);
+  function sequenceLock() {
+    const ready=state?.stage===2;
+    $("cold").disabled=disabled || state?.stage===0;
+    $("start").disabled=disabled || state?.stage===1;
+    $("shutdown").disabled=disabled || !state?.panelPower || state?.stage===3;
+    $("hot-hudPower").disabled=disabled || !ready;
+    all('[data-lab="hudPower"]')[0].disabled=disabled || !ready;
+  }
   function mode(lockedNow,playing,connected) {
     online=connected;
-    pageLock(state?.panelPower);
+    pageLock(state?.panelPower && state?.stage===2);
     disabled=lockedNow;
     for (const item of all(".pitRack button, .pitRack input, .hot:not(.zoomHot,.pageHot)")) item.disabled=disabled;
     source.disabled=!online || playing;
     stick.inert=disabled;
+    sequenceLock();
     enableLamps();
   }
   function release() {drag=pointer=undefined;}
@@ -247,6 +257,15 @@ export function cockpit({commands,tap,locked,send,centre}) {
     if (previous!==pages[view]) hint();
     const d=sample(state,cycle,source.value);
     const powered=Boolean(state.panelPower);
+    const changing=state.stage===1 || state.stage===3;
+    const progress=changing?state.stageTick/(state.stage===1?72:48):Number(powered);
+    const status=["Cold","Starting",powered?"Ready":"Power off","Shutting down"][state.stage];
+    if ($("stageLabel").textContent!==status) $("stageLabel").textContent=status;
+    $("stageBar").value=progress;
+    $("stageBar").hidden=!changing;
+    $("start").textContent=state.stage===2 && powered?"Restart":"Start";
+    $("sequence").dataset.stage=state.stage;
+    sequenceLock();
     showLamps(d);
     const level=powered?state.brightness:0;
     const mode=cycle?"Cycle "+cycle:source.selectedOptions[0].textContent;
@@ -270,13 +289,13 @@ export function cockpit({commands,tap,locked,send,centre}) {
     stick.firstChild.style.left=50+state.roll*40+"%";
     stick.firstChild.style.top=50+state.pitch*40+"%";
     for (const [key] of gauges) {
-      const v=level?d[key]:null;
+      const v=level && !changing?d[key]:null;
       const suffix=key.endsWith("Deg") && Number.isFinite(v)?"°":"";
       $("read-"+key).textContent=key==="headingDeg"?heading(v):digit(v)+suffix;
     }
-    pageLock(powered);
+    pageLock(powered && !changing);
     const routeShown=view==="panel"?Object.values(pages).includes("route"):pages[view]==="route";
-    $("routeStrip").hidden=!routeShown;
+    $("routeStrip").hidden=changing || !routeShown;
     const fix=level?(point+1)+" / "+points.length+" · "+points[point][0]:"—";
     if ($("routeFix").textContent!==fix) $("routeFix").textContent=fix;
     for (const side of sides) {
@@ -296,7 +315,8 @@ export function cockpit({commands,tap,locked,send,centre}) {
       canvas.style.opacity=level;
       canvas.style.filter=state.night?"brightness(.72) saturate(.82)":"none";
       const original=originals[key];
-      if (key==="status") {
+      if (changing) transition(original,key,state.stage,progress);
+      else if (key==="status") {
         list(original,"DEMO  /  "+(cycle?"CYCLE":source.value==="manual"?"LUA":"CASE"),
           [...sides.map(s=>[s.toUpperCase(),names[pages[s]].toUpperCase()]),["LIGHT",state.light?"ON":"OFF"]]);
       } else if (pages[key]==="route") route(original,point);
@@ -310,7 +330,7 @@ export function cockpit({commands,tap,locked,send,centre}) {
       const zoom=$("pitDetail");
       zoom.style.opacity=level;
       zoom.style.filter=canvases[view].style.filter;
-      zoom.setAttribute("aria-label",level?view+" · "+names[pages[view]]:"Display dark");
+      zoom.setAttribute("aria-label",changing?status:level?view+" · "+names[pages[view]]:"Display dark");
       if (level) zoom.getContext("2d").drawImage(originals[view],0,0);
     }
   }

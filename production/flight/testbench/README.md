@@ -46,6 +46,15 @@ Open **Bindings → Cockpit shortcuts** for the commands and private IDs. These 
 
 [Panel definitions](../module/Tejas-Mk1/Cockpit/Scripts/panel_commands.lua) map each panel command to its H01 image bounds. The centre Route bezel button and WP share one command. Page and point selection continue to work when the clock is paused. The separate selection request rejects other input types and does not advance travel or throttle. The zoom controls, view selectors, test source and ACK button are local preview features. The pixel bounds do not describe simulator connectors.
 
+### Try a display restart
+
+The **Display test** strip is a fictional sequence for inspecting the artwork. Its timings and controls are local test choices. It does not reproduce an aircraft startup procedure.
+
+1. Select **Cold panel** to blank the displays and clear page choices. Axis and exterior preview requests remain intact.
+2. Choose **Start**. All six screens show a colour and grey-scale pattern for 72 review ticks (three seconds at normal speed). The lamps run in sequence, the HUD stays dark and the numeric readbacks show dashes. **Pause** and **+1 frame** let you inspect individual ticks.
+3. When the state reaches **Ready**, select **Restart** to repeat the test. **Shut down** shows a two-second closing pattern, then the panel goes cold. Starting during shutdown runs a fresh start.
+4. Toggle **Power** during a transition to interrupt it immediately. From cold, Power begins the check. During ordinary ready-state use it still works as an instant blackout and restore, preserving pages. The separate **Reset** action restores the entire bench to its initial ready state.
+
 ### Indications and power recovery
 
 Hold **Hold to test** or the TEST switch below the keypad. All five indicator lamps and the red button light up until release. Leaving the window releases the test. The movement lights describe the recorded artwork. When a leg is moving and another has no data, the strip reports both conditions. The status strip names the actual state even during the lamp test.
@@ -90,6 +99,8 @@ node production/flight/testbench/check.mjs --ui
 node production/flight/testbench/preflight.mjs
 node production/flight/testbench/test-browser.mjs --lab
 node production/flight/testbench/test-browser.mjs --clicks
+node production/flight/testbench/test-browser.mjs --startup
+node production/flight/testbench/soak-sequence.mjs 30 lua
 node production/flight/testbench/test-browser.mjs --full
 node production/flight/testbench/test-browser.mjs --cockpit
 node production/flight/testbench/test-browser.mjs --cockpit --expiry
@@ -107,6 +118,7 @@ The [Windows worksheet](WINDOWS-CHECKS.md) separates the source checks from simu
 - **Inventory** accounts for all 32 action labels from the archived scrub. `--v80` also requires `zstd`, checks the exact [V80 digest](../../evidence/mk1-exterior/log/V80.md), then searches the decompressed file for the action names. This is a read-only identity check. It cannot evaluate geometry, parenting or playback.
 - **Browser** checks local access, keyboard, pointer, a simulated controller, display loss, focus changes and widths down to 320 pixels. The separate `--full` run waits for the final frame and the cycle verdict. Screenshots go to `.research/phase1-ui`. The default is Google Chrome on macOS. Set `TEJAS_CHROME` for a different Chrome executable.
 - **Cockpit** verifies the additional Lua channel, synthetic sweeps, display masks and screen placement. The Chrome cockpit test exercises the panel using the loopback device. Its captures and endurance logs are under `.research/phase2-ui`. The optional endurance argument is in minutes. It exercises controls every minute, runs the full cycle every fifth minute and reloads every 15 minutes. Add `--faults` to check lost signals, acknowledgement, power interruption during gear travel and loss of focus during a held lamp test. Add `--integrated` to repeat the mock controller, disconnect, tab-switching and reset checks at multiple viewport sizes. The Lua soak takes seconds and accepts `--panel` after the runtime name.
+- **Transitions** checks every start and shutdown tick against an independent schedule. The separate `soak-sequence.mjs` takes seconds and a runtime name. Browser tests `--startup`, `--lab` and `--clicks` take an optional number of minutes for repeated runs. Captures go to `.research/phase3-ui`.
 - **Failure checks** inject twelve deliberate mistakes into a temporary copy under `.research`, including duplicate IDs, a reversed rudder, a bad closing angle a missing gear transition, inverted HUD pitch and incorrect point wrapping. The original files are never edited. Each test checks the diagnostic and the exit code.
 - **Session expiry** can be tested in the cockpit with `--cockpit --expiry`, which waits 32 minutes, sends a request, checks that the stale device is disabled, then reconnects. Server expiry can also be tested separately with `node production/flight/testbench/test-server.mjs --idle`. Over 32 minutes it checks whether an idle session expires while another one retains its state.
 - **Endurance** uses the duration in seconds and an optional second argument, `lua` or `luajit`. Every eight seconds of uninterrupted playback it completes one independent 192-step exercise. It resets after each cycle and reloads the Lua device every tenth cycle, recording response time and post-collection Lua memory. These figures describe this local process only.

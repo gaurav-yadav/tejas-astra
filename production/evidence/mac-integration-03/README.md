@@ -31,3 +31,13 @@ In the button test, pointer events hit the centre of each bezel and point button
 [Pointer exercise](review-04h/bezel.jsonl) · [Integrated browser exercise](review-04h/integration.jsonl)
 
 The pointer run completed 109 rounds across six window widths. Each round checked all 15 bezel selections, the five numbered buttons, both point arrows, independent switches and keyboard input. A concurrent 102-minute combined run passed 102 fault and controller sequences, six reloads and 21 full playbacks. All 14,133 playback frames matched.
+
+## Display startup and restart
+
+[Cold panel](review-06h/cold.png) · [Startup test](review-06h/starting.png) · [Shutdown](review-06h/closing.png) · [Narrow layout](review-06h/sequence-mobile.png) · [Offline results](review-06h/dual-checks.json) · [Source inventory](review-06h/preflight.json)
+
+The panel can start from dark, run a three-second colour test and return to dark after a two-second shutdown. The times and indications are fictional. This exercises the display state machine only. It gives no evidence about real aircraft procedures.
+
+[Chrome](review-06h/startup.jsonl) · [Lua](review-06h/lua.jsonl) · [LuaJIT](review-06h/luajit.jsonl)
+
+Chrome completed 107 rounds across six window widths, including pause, one tick, restart during shutdown and power loss during the colour test. Each Lua runtime ran for 111 minutes, completing 621 cycles and 4,976 button actions. No response exceeded the 41.67 ms frame interval in these two runs. The slowest responses were 39.515 ms in Lua and 28.933 ms in LuaJIT.

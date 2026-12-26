@@ -41,7 +41,7 @@ try {
   assert.deepEqual(await post({...step, events:[]}), up);
   assert.deepEqual(await post({op:"reload",id:a.id}), a.state);
   const lab=await post({op:"open",panel:true});
-  assert.equal(lab.panel.length,29);
+  assert.equal(lab.panel.length,32);
   assert.equal(lab.catalog.length,24);
   const bezel={op:"select",id:lab.id,ids:[9113,9205]};
   await post({...bezel,id:b.id},400);

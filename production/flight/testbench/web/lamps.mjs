@@ -15,6 +15,16 @@ export function annunciator() {
     reset() {acknowledged=current="";},
     evaluate(state,data) {
       const powered=Boolean(state.panelPower);
+      if (state.stage===1 || state.stage===3) {
+        acknowledged=current="";
+        const checking=state.stage===1;
+        const testing=Boolean(state.lampTest);
+        const lamps=[checking?"Starting":"Closing","Data check","Gear —","Canopy —","Brakes —"];
+        const tones=["green","red","blue","amber","amber"];
+        return {indicators:lamps.map((name,i)=>[!i || checking?name:"—",
+          testing || checking && state.stageTick>=i*10?tones[i]:i?"off":"amber"]),
+          warning:testing,canAck:false,noted:false,testing,powered,missing:[]};
+      }
       const testing=Boolean(state.lampTest && powered);
       const unavailable=missing(data);
       current=powered?unavailable.join("|"):"";

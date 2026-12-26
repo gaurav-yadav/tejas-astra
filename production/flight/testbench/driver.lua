@@ -65,7 +65,7 @@ local function dispatch(line)
         for id, row in pairs(axes) do
             if row[2] ~= "throttle" then device.command(id, row[2] == "wheelBrake" and -1 or 0) end
         end
-        device.tick()
+        -- Releases publish immediately without advancing any review timeline.
     elseif line == "heap" then
         collectgarbage("collect")
         return tostring(collectgarbage("count"))

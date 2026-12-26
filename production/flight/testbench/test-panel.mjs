@@ -5,8 +5,8 @@ try {
   const base = await lab.catalog();
   const extra = await lab.catalog(true);
   assert.equal(base.length, 24);
-  assert.equal(extra.length, 29);
-  assert.equal(new Set(base.concat(extra).map(r=>r.id)).size,53);
+  assert.equal(extra.length, 32);
+  assert.equal(new Set(base.concat(extra).map(r=>r.id)).size,56);
   const controls=extra.flatMap(row=>row.areas.map(a=>a.target));
   assert.equal(controls.length,30);
   assert.equal(new Set(controls).size,30);

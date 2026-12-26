@@ -53,4 +53,8 @@ for _, row in ipairs(rows) do
     row.areas = {assert(zones[row[1]])}
     if row[1] == 9125 then row.areas[2] = {"wp", 675, 212, 39, 37} end
 end
+-- Review-strip commands. These have no position on the source plate.
+rows[#rows + 1] = {9301, "cold", "Cold panel", "", "press"}
+rows[#rows + 1] = {9302, "start", "Start or restart display test", "", "press"}
+rows[#rows + 1] = {9303, "shutdown", "Shut down display test", "", "press"}
 return rows

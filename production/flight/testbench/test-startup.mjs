@@ -1,0 +1,60 @@
+import assert from "node:assert/strict";
+import {appendFileSync} from "node:fs";
+import {root} from "./channel.mjs";
+export async function startup({click,js,until,shot,call,sleep},minutes=0) {
+  assert.ok(Number.isInteger(minutes) && minutes>=0 && minutes<=180);
+  const file=root+".research/phase3-ui/startup-"+Date.now()+".jsonl";
+  const start=performance.now();
+  const log=(status,rounds)=>appendFileSync(file,JSON.stringify({status,rounds,
+    utc:new Date().toISOString(),seconds:Math.round((performance.now()-start)/1000)})+"\n");
+  console.log(file);
+  log("started",0);
+  await js("window.q=s=>document.querySelector(s)");
+  const stage=name=>until("q('#stageLabel').textContent==="+JSON.stringify(name));
+  for (let i=0;i<Math.max(1,minutes);i++) {
+    const width=[1440,1100,820,680,390,320][i%6];
+    await call("Emulation.setDeviceMetricsOverride",{width,height:1160,deviceScaleFactor:1,mobile:false});
+    await click("#hot-point-4");
+    await until("q('#routeFix').textContent.includes('RIDGE')");
+    await click("#cold");
+    await stage("Cold");
+    assert.ok(await js("q('#combiner').hidden && q('#pit-left').hidden && q('#read-iasKt').textContent==='—'"));
+    if(!i) await shot("cold",1440,1140);
+    await click("#start");
+    await stage("Starting");
+    await until("q('#stageBar').value>.30 && !q('#stageBar').hidden");
+    await click("#pause");
+    await sleep(160);
+    const frozen=await js("q('#stageBar').value");
+    assert.ok(await js("q('#hot-point-2').disabled && q('#combiner').hidden && q('#start').disabled"));
+    if(!i) await shot("starting",1440,1140);
+    await sleep(120);
+    assert.equal(await js("q('#stageBar').value"),frozen);
+    await click("#step");
+    await until("q('#stageBar').value>"+frozen);
+    assert.ok(Math.abs(await js("q('#stageBar').value")-frozen-1/72)<1e-8);
+    await click("#pause");
+    await stage("Ready");
+    assert.ok(await js("!q('#combiner').hidden && q('#routeStrip').hidden && q('#read-iasKt').textContent==='120'"));
+    await click("#shutdown");
+    await stage("Shutting down");
+    if(!i) await shot("closing",1440,1140);
+    await click("#start");
+    await stage("Starting");
+    await click('[data-lab="panelPower"]');
+    await stage("Cold");
+    await click("#start");
+    await stage("Ready");
+    await click("#shutdown");
+    await stage("Cold");
+    assert.ok(await js("q('#hot-wp').disabled && q('#lamp0').textContent==='Power off'"));
+    await click("#reset");
+    await stage("Ready");
+    await until("!q('#switch-gear').disabled");
+    if (!i) await shot("sequence-mobile",320,920);
+    if(i%5===0) log("running",i+1);
+    if(minutes) await sleep(Math.max(0,60000*(i+1)-(performance.now()-start)));
+  }
+  log("passed",minutes||1);
+  console.log("PASS cold, start, frozen clock, one tick, restart, power cut, shutdown and reset");
+}

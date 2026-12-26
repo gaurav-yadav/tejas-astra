@@ -119,3 +119,38 @@ export function route(canvas,selected) {
   label(c,points[selected][0],730,648,67,"#ffc677","right");
   label(c,"FICTIONAL SCHEMATIC",384,731,25,"#94d9bb","center");
 }
+
+// Test pattern for the display-only startup and shutdown demonstration.
+export function transition(canvas,key,stage,progress) {
+  const ctx=clear(canvas,"#041214"), closing=stage===3;
+  const ink=closing?"#ffc378":"#9ff8cb";
+  const title={left:"LEFT",centre:"CENTRE",right:"RIGHT",standby:"STBY",status:"PANEL",engine:"AUX"}[key];
+  label(ctx,title,42,70,51,ink);
+  label(ctx,"TEST",726,70,39,"#fccc75","right");
+  ctx.fillStyle="#285856";
+  ctx.fillRect(42,127,684,4);
+  if (!closing) {
+    const bars=["#a8fcbb","#83ddf9","#f4db8c","#df9177","#9d9acc","#edf4f1"];
+    for (let i=0;i<bars.length;i++) {
+      ctx.fillStyle=bars[i];
+      ctx.fillRect(42+i*115,170,109,143);
+      const g=38+38*i;
+      ctx.fillStyle="rgb("+g+","+g+","+g+")";
+      ctx.fillRect(42+i*115,319,109,50);
+    }
+  } else {
+    ctx.strokeStyle=ink;
+    ctx.lineWidth=12;
+    ctx.beginPath();
+    ctx.arc(384,267,95,-1.1,Math.PI*2-2.04);
+    ctx.stroke();
+    ctx.fillStyle=ink;
+    ctx.fillRect(377,145,14,128);
+  }
+  label(ctx,closing?"SHUTDOWN":"DISPLAY CHECK",384,466,67,ink,"center",660);
+  ctx.fillStyle="#163b37";
+  ctx.fillRect(42,558,684,28);
+  ctx.fillStyle=ink;
+  ctx.fillRect(42,558,684*progress,28);
+  label(ctx,pct(progress),384,660,67,"#dbfff6","center");
+}

@@ -8,7 +8,8 @@ import { setTimeout as sleep } from "node:timers/promises";
 import { start } from "./serve.mjs";
 import { root } from "./channel.mjs";
 
-const phase3 = process.argv.includes("--lab") || process.argv.includes("--clicks");
+const feature = ["--lab","--clicks","--startup"].find(flag=>process.argv.includes(flag));
+const phase3 = Boolean(feature);
 const panel = phase3 || process.argv.includes("--cockpit");
 const out = join(root, phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
 mkdirSync(out, {recursive:true});
@@ -82,12 +83,11 @@ try {
   await until("document.body?.dataset.online==='true'");
   if (panel) {
     const utils={click,js,until,shot,key,call,sleep};
-    if (process.argv.includes("--clicks")) {
-      const {clicks}=await import("./test-clicks.mjs");
-      await clicks(utils,Number(process.argv[process.argv.indexOf("--clicks")+1] ?? 0));
-    } else if (phase3) {
-      const {calibration}=await import("./test-calibration.mjs");
-      await calibration(utils,Number(process.argv[process.argv.indexOf("--lab")+1] ?? 0));
+    if (phase3) {
+      const features={"--lab":["calibration","calibration"],"--clicks":["clicks","clicks"],"--startup":["startup","startup"]};
+      const [file,name]=features[feature];
+      const suite=await import("./test-"+file+".mjs");
+      await suite[name](utils,Number(process.argv[process.argv.indexOf(feature)+1] ?? 0));
     } else if (process.argv.includes("--expiry")) {
       const {expiry}=await import("./test-expiry.mjs");
       await expiry(utils);

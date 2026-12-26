@@ -222,7 +222,7 @@ async function update(time) {
     packet = batch(cycle, 1, byName);
     advance = packet.ticks;
   } else {
-    const moving = commands.slice(0,3).some(name => state[name] !== state[name + "Travel"]);
+    const moving = [1,3].includes(state.stage) || commands.slice(0,3).some(name => state[name] !== state[name + "Travel"]);
     if (!moving && !queued.length && !step && !Array.from(held.values()).some(set => set.size)) {
       nextTick = time + 1000 / 24;
       return;

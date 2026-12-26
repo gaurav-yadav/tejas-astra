@@ -23,6 +23,7 @@ end
 local function apply(id, value)
     device.command(id, value)
     panel.command(id, value)
+    panel.tick()
     device.tick()
     compare()
 end

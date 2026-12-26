@@ -154,6 +154,18 @@
             <span class="pitCode" id="pitMode">Simulated · Lua</span>
           </div>
         </div>
+        <div id="sequence">
+          <div class="sequenceState">
+            <small>Display test</small>
+            <strong id="stageLabel" role="status">Ready</strong>
+            <progress id="stageBar" max="1" aria-label="Display transition"></progress>
+          </div>
+          <div class="pitGroup" role="group" aria-label="Simulated panel sequence">
+            <button id="cold" title="Darken the panel and reset the page selections">Cold panel</button>
+            <button id="start">Restart</button>
+            <button id="shutdown">Shut down</button>
+          </div>
+        </div>
         <div class="pitSignals">
           <div id="pitLamps" aria-label="Test indications">
             <span id="lamp0"></span><span id="lamp1" role="status"></span>

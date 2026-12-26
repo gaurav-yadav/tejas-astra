@@ -114,6 +114,7 @@ for (const lua of runtimes) {
   check(lua + " profile consistency", () => run(lua, [...args, bench + "/profiles.lua"]));
   check(lua + " module callbacks", () => run(lua, [...args, bench + "/test-module.lua"]));
   check(lua + " shared panel callbacks", () => run(lua, [...args, bench + "/panel.lua"]));
+  check(lua + " display transitions", () => run(process.execPath, [bench + "/test-sequence.mjs", lua]));
   check(lua + " cockpit panel", () => run(process.execPath, [bench + "/test-panel.mjs", lua]));
   check(lua + " combined playback", () => run(process.execPath, [bench + "/test-motion.mjs", lua]));
 }
@@ -124,6 +125,7 @@ if (runtimes.length) check("Action inventory", () => run(process.execPath, [
 if (process.argv.includes("--ui")) {
   check("Local server", () => run(process.execPath, [bench + "/test-server.mjs"]));
   check("Interactive cockpit", () => run(process.execPath, [bench + "/test-browser.mjs", "--cockpit"], "", 120000));
+  check("Display startup", () => run(process.execPath, [bench + "/test-browser.mjs", "--startup"], "", 120000));
   check("Panel hit areas", () => run(process.execPath, [bench + "/test-browser.mjs", "--clicks"], "", 120000));
   check("Binding calibration", () => run(process.execPath, [bench + "/test-browser.mjs", "--lab"], "", 120000));
   check("Chrome interaction", () => run(process.execPath, [bench + "/test-browser.mjs"], "", 120000));
