@@ -15,3 +15,7 @@ The input callback now publishes the panel readings and lighting state through p
 The controller editor reports raw and adjusted values, supports signed and idle-end dead zones, validates assignments and lets the reviewer copy and restore JSON profiles. The browser tests use simulated devices. Hardware detection, controller feel and DCS input routing remain open.
 
 The static preflight reads the source files and checks names, path spelling, Windows filename conflicts and literal references. The first candidate had nine Lua files and eight resolved references. A passing source check never authorises installation. No player-aircraft definition or exported model is present.
+
+[Lua exercise](review-02h/lua.jsonl) · [LuaJIT exercise](review-02h/luajit.jsonl) · [Browser calibration](review-02h/calibration.jsonl)
+
+Both runtimes completed 111 minutes with 832 complete input cycles and 83 reloads each. All state checks passed. Of 323,009 local requests, one LuaJIT response took 42.01 ms, exceeding the 41.67 ms frame interval. There were no late responses in the standard Lua run. Chrome passed 107 one-minute calibration rounds alternating disconnect and controller layout change. The keyboard, display and playback regression suites passed separately.
