@@ -1,12 +1,20 @@
 # Tejas Mk1 · From exterior to first flight
 
-**Build order · handoff updated 20 December 2026**
+**Build order · Mac validation updated 26 December 2026**
 
-[Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [H01 master](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
+[Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [V80 master](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
 
 **Review the [H01 motion and cockpit record](MAC_MOTION.md) and the [r04 cockpit layout study](../evidence/mac-cockpit-r04/review.html).** Check the chosen panel, forward sightline and test indications together. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior.
 
-The selected [H01 file](../evidence/hardware-h01/README.md) contains the P5-derived exterior and first-person cockpit with synthetic graphics. The flight versions below are proposed milestones. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
+The [V80 file](../../Tejas-Mk1.blend) carries the P5-derived exterior and [H01 cockpit](../evidence/hardware-h01/README.md) with synthetic graphics. The flight versions below are proposed milestones. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
+
+## Phase 1 · Mac validation
+
+See the [Mac review and screenshots](../evidence/mac-input-01/README.md). Open the [Mac input bench](testbench/README.md) or run `node production/flight/testbench/check.mjs` from the project root. Phase 1A covers the local runner. [1B and 1C](module/README.md) cover the candidate registration, cockpit callback and input profiles. [1D](testbench/motion-map.mjs) records preview signals and gaps. The [1E browser](testbench/README.md#controls-and-archive) exercises the same Lua callbacks with synthetic inputs. Player controls and simulator behaviour still need the [Windows control case](FIRST_FLIGHT.md#1-establish-a-control-case).
+
+## Phase 2 · Interactive Mac cockpit
+
+Open the [cockpit](testbench/README.md#interactive-cockpit) to exercise the Lua controls, HUD, five multifunction pages, lighting, power and signal-loss indications. The [checkpoint record](../evidence/mac-cockpit-02/README.md) includes screenshots, test logs and review limits. The H01 panel and r44 runway are static views. This local work does not establish any of the simulator milestones below.
 
 ## Release plan
 

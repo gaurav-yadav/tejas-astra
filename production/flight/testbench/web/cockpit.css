@@ -1,0 +1,154 @@
+/* The H01 plate is 1552 × 873. Its transparent overlays share one coordinate space. */
+#cockpit {--rim:#36434e; --glow:#94e6c1}
+.pitLayout {display:grid; grid-template-columns:minmax(0,1fr) 283px; gap:15px; align-items:start}
+.pitFrame,.pitRack {border-radius:12px; border:1px solid var(--rule); overflow:hidden; background:var(--panel)}
+.pitBar,.pitGroup,.pitRow,.pitView,.pitCaption,.pitQuick,.pitMeters {display:flex; align-items:center; gap:6px}
+.pitBar,.pitCaption,.pitRow {justify-content:space-between}
+.pitBar {padding:10px 12px; flex-wrap:wrap}
+.pitGroup,.pitView,.pitQuick {flex-wrap:wrap}
+#cockpit button {font-size:13px; color:#cad4df}
+#cockpit button[aria-pressed=true] {background:#32413e; color:var(--glow)}
+.pitView button {padding:7px 11px}
+.pitView {background:#0e1419; padding:3px; border-radius:9px; gap:1px}
+#cockpit .pitView button[aria-pressed=true] {background:#30404c; color:#f3f7fc}
+.pitBar select {font-size:13px}
+#pitStage {position:relative; aspect-ratio:16/9; overflow:hidden; background:#080c10; isolation:isolate}
+#pitPlate,.pitPhoto,#pitZoom {position:absolute; inset:0; width:100%; height:100%}
+.pitPhoto {user-select:none; pointer-events:none}
+#pitPlate canvas {position:absolute; left:0; top:0; width:768px; height:768px; transform-origin:0 0;
+  border:0; border-radius:24px; visibility:hidden; background:#020907}
+#pitPlate.ready canvas {visibility:visible}
+#pit-centre {clip-path:polygon(0 0,100% 0,100% 100%,95% 100%,90% 96%,83% 94%,61% 92%,60% 94%,45% 96%,32% 100%,0 100%)}
+#pitPlate .hot {position:absolute; padding:0; border:1px solid transparent; background:none; border-radius:5px; cursor:pointer}
+#pitPlate .hot:enabled:hover,#pitPlate .hot:focus-visible,#pitPlate.show .hot:enabled {
+  border-color:#ffce84; background:#e8bc551c; box-shadow:0 0 8px #ffc06c33}
+#pitPlate .hot:enabled:active {background:#ffc06c69}
+#pitPlate .dial {cursor:ns-resize; touch-action:none; border-radius:50%}
+.dial:before {position:absolute; content:""; left:47%; top:8%; height:33%; width:6%; background:var(--accent);
+  transform-origin:50% 128%; transform:rotate(var(--angle,0deg)); border-radius:2px}
+#pitZoom {display:grid; place-items:center; background:radial-gradient(ellipse at center,#21362e,#060a0e 75%)}
+#pitZoom canvas {width:auto; height:94%; max-width:100%; aspect-ratio:1; min-height:0; border:4px solid #253037; border-radius:12px}
+.pitCaption {padding:11px 15px; gap:12px}
+#pitHint {color:var(--muted); font-size:13px}
+.pitCode {font:11px var(--mono); color:var(--accent); text-transform:uppercase; letter-spacing:1px; flex-shrink:0}
+.pitMeters {gap:0; margin-top:12px; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); border:1px solid var(--rule);
+  border-radius:10px; background:#131920; padding:14px 0}
+.pitMeters div {padding:1px 14px; border-left:1px solid var(--rule)}
+.pitMeters div:first-child {border:none}
+.pitMeters small,.pitRack small {display:block; font:11px/1.5 var(--mono); text-transform:uppercase; color:var(--muted); letter-spacing:1px}
+.pitMeters output {font:500 clamp(15px,1.6vw,22px)/1.4 var(--mono); color:#c5f7e2; display:block; margin-top:3px}
+.pitRack>div {padding:15px; border-bottom:1px solid var(--rule)}
+.pitRack>div:last-child {border:none}
+.pitRack h3 {font-size:15px}
+.pitRack button,.pitBar>.outline {border:1px solid var(--rim); background:#202933; padding:8px 10px}
+.pitRack .switches {display:grid; grid-template-columns:1fr 1fr; gap:7px; margin-top:12px}
+.pitRack .switches button {text-align:left}
+.pitRack button output {font:12px var(--mono); display:block; color:var(--muted); margin-top:5px}
+.pitRack button[aria-pressed=true] output {color:var(--glow)}
+.pitRow>output {font:13px var(--mono); color:var(--cool)}
+.pitRack label {font-size:13px; color:#ccdae6; margin-top:12px}
+#cockpit .pitRack input {margin-top:3px}
+#pitStick {position:relative; height:87px; border:1px solid var(--rim); border-radius:8px; margin-top:10px;
+  background:linear-gradient(transparent 49%,#36434e 49% 51%,transparent 51%),
+    linear-gradient(90deg,transparent 49.7%,#36434e 49.7% 50.3%,transparent 50.3%),#0f151c;
+  cursor:crosshair; touch-action:none; user-select:none}
+#pitStick i {position:absolute; width:15px; height:15px; border-radius:50%; background:var(--accent); transform:translate(-50%,-50%);
+  box-shadow:0 0 10px #ffb25655}
+#pitStick:after {content:"PITCH  /  ROLL"; position:absolute; left:7px; bottom:5px; color:#a1b6c9; font:9px var(--mono)}
+.pitNote {margin-top:14px}
+.pitGroup button {flex:1}
+.pitRack .pitGroup {margin-top:10px}
+@media(max-width:1000px){
+  .pitLayout {grid-template-columns:1fr}
+  .pitRack {display:grid; grid-template-columns:repeat(3,1fr)}
+  .pitRack>div {border-bottom:0; border-right:1px solid var(--rule)}
+  .pitRack>div:last-child {border:0}
+  nav {gap:6px; margin-left:10px}
+}
+@media(max-width:820px){nav {margin:0}}
+@media(max-width:720px){
+  .pitRack {grid-template-columns:1fr 1fr}
+  .pitRack>div:last-child {grid-column:1/-1; border-top:1px solid var(--rule)}
+  .pitBar {padding:8px}
+  .pitView {width:100%}
+  .pitView button {padding:7px 5px; flex:1}
+  .pitMeters {grid-template-columns:repeat(3,1fr); row-gap:12px}
+  .pitMeters div:nth-child(4) {border-left:0}
+  .pitCaption {align-items:start; flex-direction:column-reverse; gap:6px}
+  .pitMeters small {font-size:10px}
+}
+@media(max-width:540px){
+  nav {gap:1px}
+  nav button {padding:0 2px; font-size:clamp(11px,3.25vw,13px)}
+  .pitRack {grid-template-columns:1fr}
+  .pitRack>div {border-right:0; border-bottom:1px solid var(--rule)}
+  .pitRack>div:last-child {border:0}
+  .pitRack button {min-height:42px}
+  .pitMeters div {padding:0 10px}
+  #pitStage:has(#pitZoom:not([hidden])) {aspect-ratio:1}
+  #pitZoom canvas {height:auto; width:94%}
+  #cockpit .pitView button {font-size:12px}
+}
+@media(max-width:400px){
+  header .inner {gap:5px}
+  header .status {font-size:10px}
+  #reset {padding:6px 8px; gap:4px; min-height:31px; font-size:12px}
+  .mark {width:23px}
+}
+@media(max-width:355px) {
+  #reset svg {display:none}
+  header h1 {font-size:16px}
+}
+/* Centred on x480 y150 in the 960 × 540 archived camera. No baked
+   instrument readings fall inside this viewport. */
+#pitHud {position:absolute; inset:0; overflow:hidden; background:#0e1419}
+#pitHud img {position:absolute; width:333.333%; height:auto; left:-116.667%; top:-42.6%; user-select:none}
+#combiner {position:absolute; width:43.1%; height:76.6%; left:28.45%; top:12%;
+  border:0; border-radius:4%; clip-path:polygon(0 0,100% 0,98% 100%,2% 100%)}
+#pageStrip {display:flex; align-items:center; justify-content:center; padding:10px;
+  background:#10171c; gap:14px; flex-wrap:wrap}
+#pageStrip button {padding:8px 14px; border:1px solid var(--rim)}
+#pageButtons {justify-content:center}
+@media(max-width:600px){
+  #pitStage:has(#pitHud:not([hidden])) {aspect-ratio:1}
+  #pitHud {left:-39%; right:-39%}
+  #pageStrip {gap:5px; flex-direction:column}
+  #pageStrip button {flex:1; padding:10px 8px}
+  #pageButtons {width:100%}
+}
+#routeStrip {display:flex; align-items:center; justify-content:center; gap:14px;
+  padding:9px 10px; background:#10171c; border-top:1px solid var(--rule)}
+#routeStrip output {font:14px var(--mono); color:var(--accent); min-width:135px; text-align:center}
+#routeStrip button {background:#202a32; border:1px solid var(--rim)}
+@media(max-width:480px) {
+  #routeStrip {gap:6px}
+  #routeStrip output {font-size:12px; min-width:110px}
+  #routeStrip button {padding:10px 6px}
+  #pageStrip button {min-width:28%; padding:9px 5px}
+}
+.pitSignals,.lampKeys,#pitLamps,#pitLamps span {display:flex; align-items:center}
+.pitSignals {justify-content:space-between; border-radius:10px; background:#171e25; border:1px solid var(--rule);
+  padding:11px 14px; gap:12px; margin-top:12px; flex-wrap:wrap}
+#pitLamps {gap:10px 17px; flex-wrap:wrap}
+#pitLamps span {font-size:12px; color:#d9e1e9; gap:7px; white-space:nowrap}
+#pitLamps span:before {display:block; content:""; width:7px; height:7px; border-radius:50%}
+[data-tone=green] {--tone:#80ebae}
+[data-tone=blue] {--tone:#88ccff}
+[data-tone=amber] {--tone:#ffbc61}
+[data-tone=red] {--tone:#ff7968}
+[data-tone=off] {--tone:#495664}
+#pitLamps span:before,.panelLed {background:var(--tone); box-shadow:0 0 7px color-mix(in srgb,var(--tone) 45%,transparent)}
+#pitLamps [data-tone=red] {color:var(--tone)}
+.panelLed {position:absolute; pointer-events:none; top:39%; width:1.82%; height:1.95%; border-radius:2px}
+.panelLed[data-tone=off] {visibility:hidden}
+.lampKeys {gap:6px; margin-left:auto}
+.lampKeys button {padding:6px 11px; border:1px solid #3c4a56}
+#pitPlate #hot-ack.warning,#cockpit #ack.warning {background:#b73127; color:#fff; opacity:1; border-color:#ff7866}
+#pitPlate #hot-ack.warning {box-shadow:0 0 10px 2px #ff634fb0, inset 0 0 0 3px #52211f}
+[data-hold] {user-select:none; touch-action:none}
+@media(max-width:800px) {
+  #pitLamps {gap:9px 14px}
+  #pitLamps span {min-width:96px}
+  .lampKeys {margin-left:0}
+  .lampKeys button {min-height:40px}
+}

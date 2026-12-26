@@ -1,0 +1,219 @@
+// Optional standalone Mac UI test. Uses a fresh local Chrome profile under .research.
+import assert from "node:assert/strict";
+import { spawn } from "node:child_process";
+import { mkdirSync, mkdtempSync, writeFileSync, rmSync } from "node:fs";
+import { join } from "node:path";
+import { once } from "node:events";
+import { setTimeout as sleep } from "node:timers/promises";
+import { start } from "./serve.mjs";
+import { root } from "./channel.mjs";
+
+const panel = process.argv.includes("--cockpit");
+const out = join(root, panel ? ".research/phase2-ui" : ".research/phase1-ui");
+mkdirSync(out, {recursive:true});
+const profile = mkdtempSync(join(out, "chrome-"));
+const {base, stop} = await start();
+const chrome = spawn(process.env.TEJAS_CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", [
+  "--headless", "--remote-debugging-pipe", "--no-first-run", "--disable-gpu", "--disable-extensions",
+  "--disable-background-networking", "--disable-sync", "--disable-component-update", "--no-default-browser-check",
+  "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1", "--disable-crash-reporter", "--no-pings",
+  "--user-data-dir=" + profile, "about:blank"
+], { stdio:["ignore","ignore","pipe","pipe","pipe"] });
+const exited = once(chrome,"close");
+chrome.stdio[3].on("error",error=>{
+  if (!["EPIPE","ECONNRESET"].includes(error.code)) errors.push(error.message);
+});
+const pending = new Map(), errors = [];
+let serial = 0, sessionId, buf = "", logs = "";
+chrome.stderr.on("data", chunk => {logs = (logs + chunk).slice(-1500);});
+chrome.stdio[4].setEncoding("utf8").on("data", chunk => {
+  const parts = (buf + chunk).split("\0");
+  buf = parts.pop();
+  for (const part of parts) {
+    const m = JSON.parse(part);
+    if (pending.has(m.id)) {
+      const {done,fail,timer} = pending.get(m.id);
+      pending.delete(m.id);
+      clearTimeout(timer);
+      if (m.error) fail(Error(m.error.message)); else done(m.result);
+    }
+    if (m.method === "Runtime.exceptionThrown") errors.push(m.params.exceptionDetails.exception?.description);
+    if (m.method === "Network.requestWillBeSent" && /^https?:/.test(m.params.request.url) &&
+        !m.params.request.url.startsWith(base + "/")) errors.push(m.params.request.url);
+  }
+});
+function call(method, params={}) {
+  return new Promise((done,fail) => {
+    const id = ++serial;
+    const timer = setTimeout(() => fail(Error(method + " timed out " + logs)), 12000);
+    pending.set(id,{done,fail,timer});
+    chrome.stdio[3].write(JSON.stringify({sessionId,id,method,params}) + "\0");
+  });
+}
+async function js(expression) {
+  const r = await call("Runtime.evaluate",{expression,returnByValue:true,awaitPromise:true});
+  if (r.exceptionDetails) throw Error(JSON.stringify(r.exceptionDetails).slice(0,600));
+  return r.result.value;
+}
+async function until(expression, ms=5000) {
+  const end = performance.now()+ms;
+  while (performance.now()<end) {
+    if (await js(expression)) return;
+    await sleep(50);
+  }
+  throw Error("Timed out " + expression + " " + JSON.stringify(errors) + " " + await js("document.body.innerText.slice(0,450)"));
+}
+async function shot(name,width=1400,height=1060) {
+  await call("Emulation.setDeviceMetricsOverride",{width,height,deviceScaleFactor:1,mobile:false});
+  await sleep(130);
+  assert.ok(await js("document.documentElement.scrollWidth <= innerWidth+1"),"overflow "+name);
+  const {data}=await call("Page.captureScreenshot",{format:"png",captureBeyondViewport:true});
+  writeFileSync(join(out,name+".png"), Buffer.from(data,"base64"));
+}
+const click = selector => js("document.querySelector(" + JSON.stringify(selector) + ").click()");
+const key = (code, down) => call("Input.dispatchKeyEvent", {type:down?"keyDown":"keyUp",code,
+  key:code.startsWith("Key")?code[3].toLowerCase():code});
+try {
+  const {targetId} = await call("Target.createTarget",{url:"about:blank"});
+  sessionId=(await call("Target.attachToTarget",{targetId,flatten:true})).sessionId;
+  for (const api of ["Page","Network","Runtime"]) await call(api+".enable");
+  await call("Page.navigate",{url:base+(panel?"/#cockpit":"")});
+  await until("document.body?.dataset.online==='true'");
+  if (panel) {
+    const utils={click,js,until,shot,key,call,sleep};
+    if (process.argv.includes("--expiry")) {
+      const {expiry}=await import("./test-expiry.mjs");
+      await expiry(utils);
+    } else if (process.argv.includes("--endurance")) {
+      const {endurance}=await import("./test-endurance.mjs");
+      await endurance(utils,Number(process.argv[process.argv.indexOf("--endurance")+1]));
+    } else {
+      const {testCockpit}=await import("./test-cockpit.mjs");
+      await testCockpit(utils);
+    }
+    assert.deepEqual(errors,[]);
+  } else {
+  await until("document.querySelector('video').readyState>=2 && document.querySelector('video').currentTime>9");
+  await shot("controls");
+  // Two events within the same JS task must not cancel a short trim input.
+  await js(`for (const type of ['keydown','keyup'])
+    document.body.dispatchEvent(new KeyboardEvent(type,{code:'KeyK',bubbles:true}))`);
+  await until("document.querySelector('#trim').textContent==='2%'");
+  await click("#trimReset");
+  await until("document.querySelector('#trim').textContent==='0%'");
+  const [x,y] = await js("(()=>{const b=document.querySelector('#stick').getBoundingClientRect();return [b.x+b.width*.75,b.y+b.height*.75]})()");
+  await call("Input.dispatchMouseEvent",{type:"mousePressed", x,y,button:"left",buttons:1,clickCount:1});
+  await until("document.querySelector('#pitch').textContent==='56%' && document.querySelector('#roll').textContent==='56%'");
+  await call("Input.dispatchMouseEvent",{type:"mouseReleased",x,y,button:"left",buttons:0,clickCount:1});
+  await until("document.querySelector('#pitch').textContent==='0%' && document.querySelector('#roll').textContent==='0%'");
+  await key("KeyG",true);
+  await key("KeyG",false);
+  await until("document.querySelector('#leg-nose').textContent==='transit'");
+  await click("#pause");
+  await sleep(130);
+  const old=await js("document.querySelector('#frameNo').textContent");
+  await click("#step");
+  await until("document.querySelector('#frameNo').textContent!==" + JSON.stringify(old));
+  await shot("mid",1100,980);
+  await click("#pause");
+  await until("document.querySelector('#leg-nose').textContent==='up'");
+  await click("#canopy");
+  await until("document.querySelector('#canopy output').textContent==='Open'");
+  await click("#airbrake");
+  await until("document.querySelector('#airbrake output').textContent==='Raised'");
+  await click("#light");
+  await until("document.querySelector('#light output').textContent==='On'");
+  await key("ArrowRight",true);
+  await until("document.querySelector('#roll').textContent==='100%'");
+  await js("window.dispatchEvent(new Event('blur'))");
+  await until("document.querySelector('#roll').textContent==='0%'");
+  await key("ArrowRight",false);
+  await click("#reset");
+  await until("document.querySelector('#leg-right').textContent==='down'");
+  for (const width of [1024,820,680,390,320]) await shot("controls-"+width,width,900);
+  await click('[data-tab="displays"]');
+  await shot("displays");
+  await js("document.querySelector('#preset').value='lost';document.querySelector('#preset').dispatchEvent(new Event('change'))");
+  assert.match(await js("document.querySelector('#middle').getAttribute('aria-label')"),/nose unknown/);
+  await shot("lost",390,844);
+  await click('[data-tab="motion"]');
+  await until("document.querySelector('#actionCount')?.textContent==='32 / 32'");
+  await click('[data-frame="121"]');
+  await until("document.querySelector('#sampleFilm').currentTime>5 && document.querySelector('#sampleFilm').readyState>=2");
+  assert.match(await js("document.querySelector('#inventory').innerText"),/19°/);
+  await js("document.querySelector('#signalFilter').value='linked';document.querySelector('#signalFilter').dispatchEvent(new Event('change'))");
+  assert.equal(await js("document.querySelector('#actionCount').textContent"),"16 / 32");
+  await click('[data-frame="421"]');
+  await js("document.querySelector('#signalFilter').value='recorded';document.querySelector('#signalFilter').dispatchEvent(new Event('change'))");
+  await until("!document.querySelector('#sampleFilm').seeking");
+  await shot("motion",1360,1050);
+  await shot("motion-mobile",320,840);
+  assert.equal(await js("document.querySelector('#leg-left').textContent"),"down");
+  await click('[data-tab="bindings"]');
+  await shot("bindings");
+  await shot("bindings-mobile",375,800);
+  // Exercise the actual mapping form with a synthetic browser Gamepad.
+  await js(`window.fakePad={index:0,id:'Test pad',connected:true,axes:[.625,-.75],buttons:[{pressed:true},{pressed:false}]};
+    Object.defineProperty(navigator,'getGamepads',{value:()=>[window.fakePad]})`);
+  await click("#scan");
+  await js(`document.querySelector('#map3001').value='0';document.querySelector('#map3002').value='0'`);
+  await click("#enablePad");
+  assert.match(await js("document.querySelector('#padStatus').textContent"), /two assignments/);
+  await js(`document.querySelector('#map3002').value='';
+    document.querySelector('#map3005').value='1';
+    document.querySelector('#map3051').value='0';
+    document.querySelector('#map3051').parentElement.querySelector('input').checked=true;
+    document.querySelector('#map3054').value='1'`);
+  await click("#enablePad");
+  await until("document.querySelector('#pitch').textContent==='-62%'");
+  assert.equal(await js("document.querySelector('#gear').getAttribute('aria-pressed')"), "false");
+  await shot("controller",1280,960);
+  await js("fakePad.buttons[0].pressed=false;fakePad.buttons[1].pressed=true;");
+  await until("document.querySelector('#wheelBrakeRead').textContent==='100%'");
+  await key("KeyW",true);
+  await js("fakePad.buttons[1].pressed=false;fakePad.buttons[0].pressed=true");
+  await until("document.querySelector('#gear').getAttribute('aria-pressed')==='true'");
+  assert.equal(await js("document.querySelector('#wheelBrakeRead').textContent"), "100%");
+  await key("KeyW",false);
+  await until("document.querySelector('#wheelBrakeRead').textContent==='0%'");
+  await js("fakePad.connected=false");
+  await until("document.querySelector('#pitch').textContent==='0%' && document.querySelector('#padStatus').textContent.includes('disconnected')");
+  assert.equal(await js("document.querySelector('#throttleRead').textContent"), "13%");
+  await click("#reset");
+  await until("document.querySelector('#preset').value==='parked' && document.querySelector('#throttleRead').textContent==='0%'");
+  await click('[data-tab="inputs"]');
+  await click("#cycle");
+  await until("parseInt(document.querySelector('#cycleText').textContent,10)>=33",4000);
+  if (process.argv.includes("--full")) {
+    await until("document.querySelector('#leg-nose').textContent==='up'",20000);
+    await until("document.querySelector('#cycleText').textContent==='673 / 673'",20000);
+    await until("document.querySelector('video').currentTime>28 && !document.querySelector('video').seeking");
+    assert.equal(await js("document.querySelector('#leg-nose').textContent"),"down");
+    assert.equal(await js("document.querySelector('#pause').textContent"),"Replay");
+    assert.equal(await js("document.querySelector('#verdict').dataset.result"),"passed");
+    await shot("complete");
+  }
+  await click("#cycle");
+  await until("document.querySelector('#cycleInfo').hidden && document.querySelector('#canopy output').textContent==='Closed'");
+  assert.deepEqual(errors,[]);
+  console.log("PASS keyboard, pointer, mock controller, playback, focus loss, displays, reset and responsive layouts");
+  }
+} finally {
+  stop();
+  // Close only the isolated browser launched above. Bound cleanup time even
+  // if a renderer stalls after the final assertion or the pipe has closed.
+  if (chrome.exitCode===null && chrome.signalCode===null) {
+    const polite=setTimeout(()=>chrome.kill("SIGTERM"),5000);
+    const forced=setTimeout(()=>chrome.kill("SIGKILL"),15000);
+    try {
+      if (chrome.stdio[3].writable) {
+        chrome.stdio[3].write(JSON.stringify({id:++serial,method:"Browser.close"})+"\0");
+      }
+      await exited;
+    } finally {
+      clearTimeout(polite);
+      clearTimeout(forced);
+    }
+  } else await exited;
+  rmSync(profile,{recursive:true,force:true,maxRetries:3});
+}

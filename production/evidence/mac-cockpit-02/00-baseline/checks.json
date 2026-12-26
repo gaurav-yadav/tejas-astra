@@ -1,0 +1,61 @@
+{
+  "scope": "offline",
+  "passed": true,
+  "checks": [
+    {
+      "name": "Module layout",
+      "status": "PASS",
+      "detail": "7 source files, exact profile paths, no extra payload"
+    },
+    {
+      "name": "Luacheck with Lua 5.1 globals",
+      "status": "PASS",
+      "detail": "Total: 0 warnings / 0 errors in 15 files"
+    },
+    {
+      "name": "Display fixtures",
+      "status": "PASS",
+      "detail": "7 tests passed"
+    },
+    {
+      "name": "LuaJIT",
+      "status": "SKIP",
+      "detail": "No standalone luajit on PATH"
+    },
+    {
+      "name": "lua readings",
+      "status": "PASS",
+      "detail": "Lua 5.5 · Synthetic reading conversion and validity checks passed"
+    },
+    {
+      "name": "lua replay against display fixtures",
+      "status": "PASS",
+      "detail": "673 frames, 2019 leg comparisons, 8 airspeed, vertical speed and gear presets"
+    },
+    {
+      "name": "lua profile consistency",
+      "status": "PASS",
+      "detail": "Profiles match device command definitions"
+    },
+    {
+      "name": "lua module callbacks",
+      "status": "PASS",
+      "detail": "Registration, 18 keys, 18 bindable joystick buttons, 6 axes, two isolated devices and restart"
+    },
+    {
+      "name": "lua combined playback",
+      "status": "PASS",
+      "detail": "248 canopy and 76 brake angles match the archived r45 study\n960 pose checks over four playback strides, seven invalid packets and independent reset"
+    },
+    {
+      "name": "Action inventory",
+      "status": "PASS",
+      "detail": "V80 hash and 32 action name strings verified read-only\n32 action labels accounted for, 16 linked to preview signals, 0 EDM assignments"
+    }
+  ],
+  "windowsUntested": [
+    "DCS module loading and controls",
+    "EDM and ModelViewer",
+    "Live readings and reload"
+  ]
+}

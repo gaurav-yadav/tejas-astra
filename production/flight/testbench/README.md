@@ -1,0 +1,99 @@
+# Tejas Mk1 · Mac input bench
+
+[Module source and limits](../module/README.md) · [First-flight plan](../ROADMAP.md) · [Windows control case](../FIRST_FLIGHT.md#1-establish-a-control-case)
+
+## Open the bench
+
+In Finder, double-click **[Open Tejas Bench.command](Open%20Tejas%20Bench.command)**. Keep its Terminal window open and press **Control+C** there when finished. Alternatively run this from the project root and open the printed loopback URL.
+
+```sh
+node production/flight/testbench/serve.mjs
+```
+
+The bench uses Node.js and either Lua or LuaJIT. There are no npm downloads. The server binds to `127.0.0.1` on a free port, with a separate Lua process for each tab. It serves the bench and its local study media. After a half hour without device requests, an idle session can expire. Reconnect starts a fresh device. Opening the raw HTML file cannot start Lua.
+
+[Phase 2 checkpoints and verification](../../evidence/mac-cockpit-02/README.md)
+
+### Interactive cockpit
+
+The Finder launcher opens **Cockpit**. For the same view from Terminal, choose that tab or add `/#cockpit` to the printed address. This is a local instrument study on the existing [H01 plate](../../evidence/hardware-h01/frames/pilot.off.webp). The instrument corners and clickable areas are estimates for this one view. The plate is a still image. The displays, readouts and controls are live.
+
+1. Keep **Lua inputs** selected. Drag the stick to bank and pitch the horizon. Move the throttle to sweep airspeed and RPM. Hold **Z** or **X** to check heading wrap and **J** or **K** for a small pitch offset. The sweeps exercise display ranges independent of airframe behaviour.
+2. Select **Show controls** to find active areas. Choose a main screen to enlarge it. Use **Panel** or Escape to return. Gear, canopy, air brakes and landing light share the device on **Controls**. Press **G** and watch the centre display during travel.
+3. Drag the two upper knobs on the left console vertically, scroll on them or use the lighting sliders. The lower left knob controls HUD brightness. The two switches on the right console duplicate **Night** and **Power**. Power leaves Lua input positions intact. **Reset** restores the initial session.
+4. Change the data source to compare fixed cases with the same Lua gear positions. Masked readings stay blank or show dashes. **Run cycle** temporarily replaces the selected readings with the recorded exercise. Switches and axes lock during playback.
+
+### HUD and display pages
+
+- **HUD** opens a close view of the glass in the [r44 camera study](../../evidence/mac-visual-r45/views/44-forward.webp). The runway image stays fixed. The heading tape, pitch ladder, bank, airspeed, altitude and vertical speed follow the selected source. HUD power and brightness work independently of the three main display levels. Main power cuts all screens.
+- **Left**, **Centre** and **Right** each have five selectable pages. The buttons above each screen on the panel follow the same order, from Flight to Route. The upper centre readout shows all three assignments. Changing a page or zoom leaves the device inputs alone.
+- **Route** displays five fictional test points. Select **WP** on the panel keypad for the centre Route page. Use keypad **1** through **5**, the left and right keypad arrows, or **Prev** and **Next**. All open Route pages share one selection. The drawing stays fixed during signal loss because it contains no live data. It has no position, map or guidance function.
+- Page choices and the point selection survive display power loss. **Reset** restores Flight on the left, Heading in the centre and Engine on the right. The point selector starts at APRON. Page changes also work while the review clock is paused.
+
+The seven extra controls live in [panel.lua](panel.lua), enabled only on request in the local test protocol. They are separate from DCS profiles. All values, switch assignments and lighting responses are illustrative. The bench does not simulate a flight model, aircraft procedures or physical systems.
+
+### Indications and power recovery
+
+Hold **Hold to test** or the TEST switch below the keypad. All five indicator lamps and the red button light up until release. Leaving the window releases the test. The movement lights describe the recorded artwork. When a leg is moving and another has no data, the strip reports both conditions. The status strip names the actual state even during the lamp test.
+
+1. Choose **Partial loss**. The red light indicates missing vertical speed, fuel and the right gear reading. Press **ACK** or the red button beside the small engine display. Amber means the loss is still present and acknowledged.
+2. Switch to **Signal loss**. A new red light identifies the changed condition. Select **Restored** to return to normal. Valid zeros never cause a signal fault.
+3. Turn off **Power**. The six screen overlays, HUD, light strip and numeric readbacks go dark. The labels on the test controls remain visible. Move the throttle or operate the gear, then restore power. The current state returns, with a fresh alert for any outstanding signal loss.
+4. Turn on **Night** to dim the plate and screens. **Panel light** adjusts the plate. The two other sliders control the six displays and HUD separately. A zero display level hides the readings while the independent lamp strip still operates.
+
+### Controls and archive
+
+1. Open **Controls** and press **G**. The preview switches to the gear shot. Watch the main legs leave DOWN before the nose. Press **Pause** during travel and **+1 frame** to inspect the three indications. Resume and press **G** again to reverse.
+2. Press **C** to lift the canopy, **B** for air brakes or **L** for the lamp request. The three view buttons select an archived shot without sending a command. The footage shows one recorded movement at a time. Independent Lua requests can overlap.
+3. Drag the stick. It returns to centre on release. Hold **W** for wheel brakes. Use **Z/X** for rudder, **A/D** for steering, **Page Up/Down** for throttle and **K/J/H** to increase, decrease or centre pitch trim. On a Mac keyboard the page keys may require Fn. The axis sliders hold their positions. Click outside a slider or select box to resume keyboard shortcuts.
+4. Open **Displays**. Compare Zero, Signal loss, Restored and Partial loss. The three displays use synthetic data. Gear follows Lua except for legs masked by a missing signal. The flight readings do not depend on stick or throttle input.
+5. Choose **Run cycle** to reset and replay the 673-frame study at a target 24 updates per second. Each step checks the three leg states, four requests and selected movement endpoints. The first mismatch stays visible. A slow browser may take longer than 28 seconds. **End cycle** restores manual mode.
+6. **Reset** clears held inputs, trim and throttle, returns the preview to the initial state, disables controller input and restores the parked display preset. Pausing or leaving the window releases momentary and spring-centred inputs. Throttle, trim and toggles persist until reset.
+
+### Test a controller
+
+Open **Bindings**, press a button on the controller and select **Scan devices**. Choose a browser-visible device, assign a button or axis, then select **Enable input**. Axis and button indexes start at zero. The throttle and brake axes map −1 to 0% and +1 to 100%. Use **Flip** to reverse a direction. Buttons held while enabling must be released before use. A controller disconnect or a loss of focus disables polling. Re-enable it on the Bindings page.
+
+Browser assignments are temporary and do not write a DCS profile. The [joystick profile](../module/Tejas-Mk1/Input/Tejas-Mk1/joystick/default.lua) deliberately leaves physical assignments open. The controller tests use simulated input. Real HOTAS detection, calibration and DCS routing remain open.
+
+### Inspect the recorded motion
+
+Open **Motion** to compare 38 recorded samples with the [r30 movie](../../evidence/mac-cycle-30/review.md) at the same frame. The camera shows an older revision. The table combines verified V80 action names with values from the [r45 scrub](../../evidence/mac-visual-r45/scrub-clean.json), [wing review](../../evidence/mac-visual-r45/wing-check.json) and [leg states](../../evidence/mac-visual-r45/link-check.json). The slider advances through recorded samples, so successive frames may be unevenly spaced. The wheel angles show cumulative rotation of representative wheels. Z is the recorded Blender root coordinate.
+
+Select **Closing** and filter by **With sample** to check the 19° canopy pose at frame 121. Select **Wing** to inspect the separate edge readings at frame 421. Use **Preview signal** or **No signal** to find the remaining gaps. This archive cursor never controls the device.
+
+## Run the checks
+
+Use Node 24, Luacheck and at least one of `lua` or `luajit` on PATH. Only the UI tests start a loopback server and an isolated Chrome process. Run from the project root.
+
+```sh
+node production/flight/testbench/check.mjs
+node production/flight/testbench/check.mjs --json
+node production/flight/testbench/check.mjs --v80
+node production/flight/testbench/check.mjs --ui
+node production/flight/testbench/test-browser.mjs --full
+node production/flight/testbench/test-browser.mjs --cockpit
+node production/flight/testbench/test-browser.mjs --cockpit --expiry
+node production/flight/testbench/test-browser.mjs --cockpit --endurance 10 --faults --integrated
+node production/flight/testbench/soak.mjs 30 lua --panel
+node production/flight/testbench/test-failures.mjs
+node production/flight/testbench/soak.mjs 30
+```
+
+The first command is the default offline check. Add `--json` for a machine-readable result. Exit 0 means the selected offline checks passed. A missing standalone LuaJIT is reported as SKIP when standard Lua is available. The runner uses every available Lua executable and disables JIT compilation for LuaJIT tests. Luacheck checks Lua 5.1 globals. A standard Lua run alone leaves LuaJIT compatibility open.
+
+- **Module** checks file names, generated profiles, input IDs and callback effects. [host.lua](host.lua) gives the entry point, input profiles and device separate environments. It calls `SetCommand` directly. The mock does not validate DCS command subscription or the target host's globals.
+- **Replay** converts the [r45 recorded transitions](../../evidence/mac-visual-r45/link-check.json) into synthetic flags and checks all 2,019 leg indications against the existing [display samples](../cockpit/instruments/samples.js). The [eight cases](replay.lua) cover airspeed, vertical speed, missing readings and independent legs.
+- **Motion** exercises four playback strides, early reversals and resets. [Canopy](../../evidence/mac-visual-r45/canopy-check.json) and [brake](../../evidence/mac-visual-r45/scrub-clean.json) samples check the presentation curves. Gear percent is timeline progress. Canopy and brake percentages are the fractions of the archived study angles. The door bars are approximate. No value represents a lock, physical limit or verified simulator argument.
+- **Inventory** accounts for all 32 action labels from the archived scrub. `--v80` also requires `zstd`, checks the exact [V80 digest](../../evidence/mk1-exterior/log/V80.md), then searches the decompressed file for the action names. This is a read-only identity check. It cannot evaluate geometry, parenting or playback.
+- **Browser** checks local access, keyboard, pointer, a simulated controller, display loss, focus changes and widths down to 320 pixels. The separate `--full` run waits for the final frame and the cycle verdict. Screenshots go to `.research/phase1-ui`. The default is Google Chrome on macOS. Set `TEJAS_CHROME` for a different Chrome executable.
+- **Cockpit** verifies the additional Lua channel, synthetic sweeps, display masks and screen placement. The Chrome cockpit test exercises the panel using the loopback device. Its captures and endurance logs are under `.research/phase2-ui`. The optional endurance argument is in minutes. It exercises controls every minute, runs the full cycle every fifth minute and reloads every 15 minutes. Add `--faults` to check lost signals, acknowledgement, power interruption during gear travel and loss of focus during a held lamp test. Add `--integrated` to repeat the mock controller, disconnect, tab-switching and reset checks at multiple viewport sizes. The Lua soak takes seconds and accepts `--panel` after the runtime name.
+- **Failure checks** inject twelve deliberate mistakes into a temporary copy under `.research`, including duplicate IDs, a reversed rudder, a bad closing angle a missing gear transition, inverted HUD pitch and incorrect point wrapping. The original files are never edited. Each test checks the diagnostic and the exit code.
+- **Session expiry** can be tested in the cockpit with `--cockpit --expiry`, which waits 32 minutes, sends a request, checks that the stale device is disabled, then reconnects. Server expiry can also be tested separately with `node production/flight/testbench/test-server.mjs --idle`. Over 32 minutes it checks whether an idle session expires while another one retains its state.
+- **Endurance** uses the duration in seconds and an optional second argument, `lua` or `luajit`. Every eight seconds of uninterrupted playback it completes one independent 192-step exercise. It resets after each cycle and reloads the Lua device every tenth cycle, recording response time and post-collection Lua memory. These figures describe this local process only.
+
+## Evidence limits
+
+The [r30 footage](../../evidence/mac-cycle-30/review.md) predates r45, H01 and V80. It illustrates the selected motion from a recorded camera. In manual mode the bench scrubs a single angle in both directions. The full cycle follows the original cuts. An archived image can show other controls in a different position. The cycle verdict checks Lua state against synthetic expectations. It cannot establish which pixels a video decoder presented or prove a combined 3D pose.
+
+The [action map](motion-map.mjs) links 16 labels to review signals including the rudder request. Four wing panels, four wheel spins and the root settle still need providers. Five synthetic display actions and two studio helpers are accounted for separately. All EDM argument assignments remain blank. The [exterior gates](../../QUALITY_GATES.md) and the [Windows tests](../WINDOWS.md) are separate.

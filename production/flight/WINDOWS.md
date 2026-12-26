@@ -4,6 +4,8 @@
 
 **Open the current exterior from main.** The [root Blender file](../../Tejas-Mk1.blend) contains the exterior, seated cockpit, synthetic indications and visual animation. Begin simulator work with the separate DCS control case below. The Tejas has no validated player slot, flight model or live indications. There is no flyable package yet.
 
+The [Mac input study](module/README.md) tests the device callbacks through a mock host. Its registration draft does not provide a player aircraft. Verify button delivery, release events, axis direction, device environment and any listener requirements on the separate test package before relying on these bindings.
+
 ## 1. Verify the checkout
 
 In PowerShell, from a parent folder where you want to keep the project, use Git to clone the repository. Skip the clone if you already have it.
@@ -32,7 +34,7 @@ The [Mac cockpit work](ROADMAP.md#first-build--cockpit-review-on-the-mac) is inc
 
 ## 3. What travels with the project
 
-- [Tejas-Mk1.blend](../../Tejas-Mk1.blend) opens at frame 1 with 62 packed images, the seated camera, an empty seat and the tank pair hidden. See the [673-frame guide](../../README.md#open-the-aircraft), [reopen record](../evidence/hardware-h01/reopen.json) and [hardware controls](visual/hardware-h01/README.md#study-controls).
+- [Tejas-Mk1.blend](../../Tejas-Mk1.blend) opens at frame 1 with 108 packed images in [V80](../evidence/mk1-exterior/log/V80.md), the seated camera, an empty seat and the tank pair hidden. See the [673-frame guide](../../README.md#open-the-aircraft), [earlier H01 reopen record](../evidence/hardware-h01/reopen.json) and [hardware controls](visual/hardware-h01/README.md#study-controls).
 - Start with the [H01 pilot view](../evidence/hardware-h01/review.html#pilot/used/original) and [night comparison](../evidence/hardware-h01/review.html#pilot/dark/low). The [r45 sightline check](../evidence/mac-visual-r45/sight.html#low) records the earlier shroud. The [motion players](MAC_MOTION.md#moving-reviews-by-source-aircraft) identify the revision used for each earlier film. The [r10 whole-aircraft viewer](../evidence/mac-visual-r10/review.html#wholeR/day/after) predates later gear, wing and canopy changes.
 - The checkout includes the DCS plans, project skills, production scripts, registry, review notes, [P5-r04 renders and pose viewer](../evidence/P5-r04/review.html#poses) and linked historical captures. Open HTML viewers locally. Earlier scripts describe individual builds and can depend on the original tools, fonts or archives. Do not rerun them to reconstruct the master.
 - The original workstation retains the reference photos and extracted video stills, nested tool checkouts, Mac configuration, scratch files, unreferenced intermediate renders, the r01 report containing local paths and the retired-build ZIP. The [photo guide](../../Tejas-Mk1-photo-guide.html), photo panes and recovery links need those local files. The [P5 review](../evidence/P5-r04/review.md), pose renders and standard production checker work without that material.

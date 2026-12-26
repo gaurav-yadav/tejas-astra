@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Tejas Mk1 · Input bench</title>
+  <link rel="icon" href="/gear.webp">
+  <link rel="stylesheet" href="/bench.css">
+  <link rel="stylesheet" href="/cockpit.css">
+  <script defer src="/samples.js"></script>
+  <script defer src="/faces.js"></script>
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+      <path fill="currentColor" d="M23 2h2l4 16 15 20-18-4-2 10-2-10-18 4L19 18Z"/>
+      <path fill="none" stroke="#11171d" stroke-width="2" d="m19 22-3 10 5-2m8-8 3 10-5-2"/>
+    </svg>
+    <h1>Tejas <span>Mk1</span></h1>
+    <nav aria-label="Test bench">
+      <button data-tab="inputs" aria-pressed="true">Controls</button>
+      <button data-tab="cockpit" aria-pressed="false">Cockpit</button>
+      <button data-tab="displays" aria-pressed="false">Displays</button>
+      <button data-tab="motion" aria-pressed="false">Motion</button>
+      <button data-tab="bindings" aria-pressed="false">Bindings</button>
+    </nav>
+    <div class="status"><i></i><span id="status" role="status">Connecting</span></div>
+    <button id="reset" class="outline" title="Reset the device and preview">
+      <svg width="16" height="16" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8a6.5 6.5 0 1 1-.1 5 M4 3v5h5"/></svg>
+      Reset
+    </button>
+  </div>
+</header>
+<main class="inner">
+  <div id="failure" role="alert" hidden><span></span><button id="retry">Reconnect</button></div>
+  <div class="title">
+    <div><div class="eyebrow">LA-5097 <em>/</em> Local test data</div><h2 id="title">Input bench</h2></div>
+    <div class="actions">
+      <button id="pause" class="outline">Pause</button>
+      <button id="step" class="outline" hidden>+1 frame</button>
+      <button id="cycle" class="primary">▶ Run cycle</button>
+    </div>
+  </div>
+  <div id="cycleInfo" hidden>
+    <span id="verdict"></span>
+    <progress max="673" value="1" aria-label="Cycle frames"></progress><output id="cycleText"></output>
+  </div>
+  <section id="inputs" class="view">
+    <div class="layout">
+      <div class="primaryCol">
+        <div class="stage">
+          <video id="film" muted playsinline preload="auto" poster="/gear.webp" src="/cycle.mp4" aria-label="Archived Blender poses, revision 30"></video>
+          <div class="frameTag">R30 <b>·</b> <span id="currentView">Gear</span></div>
+          <div class="frameNo" id="frameNo">F 241</div>
+          <div id="filmError" hidden>Archive unavailable. The controls still work.</div>
+        </div>
+        <div class="tray">
+          <p id="caption">R30 archive · One movement at a time</p>
+          <div id="views" role="group" aria-label="Archive angle">
+            <button data-view="gear" aria-pressed="true">Gear</button>
+            <button data-view="canopy" aria-pressed="false">Canopy</button>
+            <button data-view="airbrake" aria-pressed="false">Air brakes</button>
+          </div>
+        </div>
+        <div id="toggles" class="toggles"></div>
+        <section class="card positions">
+          <div class="sectionHead"><h3>Gear indications</h3><span>Lua <em>/</em> Pose only</span></div>
+          <div class="legGrid" id="legs"></div>
+          <div class="doorGrid" id="doors"></div>
+        </section>
+      </div>
+      <section class="card controls">
+        <div class="sectionHead"><h3>Control inputs</h3><button id="centre">Centre stick</button></div>
+        <div class="stickWrap">
+          <div id="stick" aria-label="Drag for pitch and roll. Release to centre.">
+            <div class="ring"></div><div class="ring small"></div>
+            <span class="top">Nose down</span><span class="bottom">Nose up</span>
+            <span class="left">L</span><span class="right">R</span>
+            <div id="cursor"></div>
+          </div>
+          <div class="stickRead">
+            <label>Pitch <output id="pitch">0</output></label>
+            <label>Roll <output id="roll">0</output></label>
+            <div class="arrows" aria-label="Stick keys"><kbd>↑</kbd><br><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></div>
+          </div>
+        </div>
+        <div id="axes"></div>
+        <div class="trim">
+          <div class="axisHead"><label>Pitch trim</label><output id="trim">0</output></div>
+          <div class="trimKeys">
+            <button data-hold="trimDown">− <kbd>J</kbd></button>
+            <button id="trimReset">Centre <kbd>H</kbd></button>
+            <button data-hold="trimUp">+ <kbd>K</kbd></button>
+          </div>
+        </div>
+        <div class="last"><span>Last input</span> <output id="last">Waiting for input</output></div>
+      </section>
+    </div>
+  </section>
+  <section id="cockpit" class="view" hidden>
+    <div class="pitLayout">
+      <div>
+        <div class="pitFrame">
+          <div class="pitBar">
+            <div class="pitView" role="group" aria-label="Cockpit view">
+              <button data-seat="panel" aria-pressed="true">Panel</button>
+              <button data-seat="hud">HUD</button>
+              <button data-seat="left">Left</button>
+              <button data-seat="centre">Centre</button>
+              <button data-seat="right">Right</button>
+            </div>
+            <div class="pitQuick">
+              <select id="pitSource" aria-label="Synthetic data source">
+                <option value="manual">Lua inputs</option>
+                <option value="level">Level</option>
+                <option value="climb">Climb</option>
+                <option value="descent">Descent</option>
+                <option value="approach">Approach</option>
+                <option value="zero">Zero</option>
+                <option value="partial">Partial loss</option>
+                <option value="lost">Signal loss</option>
+                <option value="restored">Restored</option>
+              </select>
+              <button id="pitFind" class="outline" aria-pressed="false">Show controls</button>
+            </div>
+          </div>
+          <div id="pitStage">
+            <div id="pitPlate">
+              <img class="pitPhoto" src="/pilot.webp" alt="H01 front panel study" draggable="false">
+            </div>
+            <div id="pitHud" hidden>
+              <img src="/forward.webp" alt="Static r44 runway view" draggable="false">
+              <canvas width="768" height="768" id="combiner"></canvas>
+            </div>
+            <div id="pitZoom" hidden>
+              <canvas width="768" height="768" id="pitDetail"></canvas>
+            </div>
+          </div>
+          <div id="pageStrip" hidden>
+            <span class="pitCode" id="activeScreen"></span>
+            <div class="pitGroup" role="group" aria-label="Choose a display page" id="pageButtons"></div>
+          </div>
+          <div id="routeStrip" hidden>
+            <button id="routePrev" aria-label="Previous test point">← Prev</button>
+            <output id="routeFix" aria-live="polite"></output>
+            <button id="routeNext" aria-label="Next test point">Next →</button>
+          </div>
+          <div class="pitCaption">
+            <span id="pitHint"></span>
+            <span class="pitCode" id="pitMode">Simulated · Lua</span>
+          </div>
+        </div>
+        <div class="pitSignals">
+          <div id="pitLamps" aria-label="Test indications">
+            <span id="lamp0"></span><span id="lamp1" role="status"></span>
+            <span id="lamp2"></span><span id="lamp3"></span><span id="lamp4"></span>
+          </div>
+          <div class="lampKeys">
+            <button id="ack" disabled aria-label="Acknowledge lost data">ACK</button>
+            <button id="testLights" data-hold="lampTest" title="Hold to illuminate every indicator">Hold to test</button>
+          </div>
+        </div>
+        <div class="pitMeters" aria-label="Display readback" id="pitMeters"></div>
+      </div>
+      <aside class="pitRack" aria-label="Cockpit controls">
+        <div>
+          <div class="pitRow"><h3>Switches</h3><small>Device 01</small></div>
+          <div class="switches" id="pitSwitches"></div>
+        </div>
+        <div>
+          <div class="pitRow"><h3>Test inputs</h3><small>Drag stick</small></div>
+          <div id="pitStick" aria-label="Pitch and roll. Drag or use arrow keys."><i></i></div>
+          <label class="pitRow" for="pitThrottle">Throttle <output id="pitThrottleRead"></output></label>
+          <input type="range" id="pitThrottle" min="0" max="100" value="0">
+        </div>
+        <div>
+          <div class="pitRow"><h3>Lighting</h3><small>Panel</small></div>
+          <div class="pitGroup">
+            <button data-lab="panelPower" aria-pressed="true">Power</button>
+            <button data-lab="hudPower" aria-pressed="true">HUD</button>
+            <button data-lab="night" aria-pressed="false">Night</button>
+          </div>
+          <label class="pitRow" for="pitBrt">Displays <output id="pitBrtRead"></output></label>
+          <input type="range" id="pitBrt" min="0" max="100" value="90">
+          <label class="pitRow" for="pitHudLevel">HUD <output id="pitHudLevelRead"></output></label>
+          <input type="range" id="pitHudLevel" min="0" max="100" value="85">
+          <label class="pitRow" for="pitFlood">Panel light <output id="pitFloodRead"></output></label>
+          <input type="range" id="pitFlood" min="0" max="100" value="80">
+        </div>
+      </aside>
+    </div>
+    <p class="pitNote">H01 cockpit study · Synthetic readings only. The sliders and stick sweep the instruments. Gear follows Lua when a signal is available. ACK clears the red light until the missing data changes.</p>
+  </section>
+  <section id="displays" class="view" hidden>
+    <div class="card">
+      <div class="sectionHead">
+        <h3>Flight displays</h3>
+        <label>Test case
+          <select id="preset">
+            <option value="parked">Parked</option>
+            <option value="level">Level</option><option value="climb">Climb</option><option value="descent">Descent</option>
+            <option value="zero">Zero</option><option value="lost">Signal loss</option><option value="restored">Restored</option>
+            <option value="partial">Partial loss</option><option value="approach">Approach</option>
+          </select>
+        </label>
+      </div>
+      <div class="screens">
+        <canvas id="left" width="768" height="768" aria-label="Attitude, airspeed and altitude"></canvas>
+        <canvas id="middle" width="768" height="768" aria-label="Heading and gear"></canvas>
+        <canvas id="right" width="768" height="768" aria-label="Vertical speed, engine and fuel"></canvas>
+      </div>
+      <div class="screenControl">
+        <button id="displayGear" class="outline">Toggle gear <kbd>G</kbd></button>
+        <label>Brightness <input id="brightness" type="range" min="10" max="100" value="100"></label>
+      </div>
+      <p id="screenSource">Readings use the selected test case. Gear follows the Lua device when its signal is available.</p>
+    </div>
+  </section>
+  <section id="motion" class="view" hidden>
+    <div class="bindingLayout">
+      <div class="sampleCol">
+        <div class="stage">
+          <video id="sampleFilm" muted playsinline preload="auto" aria-label="Recorded r30 views"></video>
+          <div class="frameTag">R30 <b>·</b> Archive</div>
+          <div id="sampleNo" class="frameNo"></div>
+        </div>
+        <div class="card sampleInfo">
+          <div class="sampleControls">
+            <button id="previous" class="outline" aria-label="Previous sample">←</button>
+            <input id="reviewFrame" type="range" min="0" step="1" value="0" aria-label="Recorded sample index">
+            <button id="next" class="outline" aria-label="Next sample">→</button>
+          </div>
+          <div class="sampleSelect">
+            <button data-frame="49">Opening</button><button data-frame="121">Closing</button>
+            <button data-frame="289">Gear</button><button data-frame="421">Wing</button>
+            <button data-frame="589">Brakes</button>
+          </div>
+          <div class="sectionHead"><h3>Recorded poses</h3><span>R45 study</span></div>
+          <dl>
+            <dt>Left / nose / right</dt><dd id="archiveLegs"></dd>
+            <dt>Main wheel roll</dt><dd id="spinMain"></dd>
+            <dt>Nose wheel roll</dt><dd id="spinNose"></dd>
+          </dl>
+          <p>Compare the r30 camera with the r45 measurements at the same frame. The wheel angles are cumulative. This cursor is independent of the input bench.</p>
+        </div>
+      </div>
+      <div class="card inventory">
+        <div class="sectionHead"><h3>Action inventory <span id="actionCount"></span></h3>
+          <select id="signalFilter" aria-label="Filter actions">
+            <option value="all">All actions</option><option value="linked">Preview signal</option>
+            <option value="unlinked">No signal</option><option value="recorded">With sample</option>
+          </select>
+        </div>
+        <p>V80 names with the AN_TJ_ prefix shortened. Signals refer to the Lua preview. Dashes mean no signal or no sample. No EDM arguments have been assigned.</p>
+        <table><thead><tr><th>Action</th><th>Signal</th><th>R45 value</th></tr></thead><tbody id="inventory"></tbody></table>
+      </div>
+    </div>
+  </section>
+  <section id="bindings" class="view" hidden>
+    <div class="bindingLayout">
+      <div class="card">
+        <div class="sectionHead"><h3>Key assignments</h3><span>Device 01</span></div>
+        <table><thead><tr><th>Action</th><th>Key</th><th>Type</th><th>ID</th></tr></thead><tbody id="keys"></tbody></table>
+      </div>
+      <div>
+        <section class="card">
+          <div class="sectionHead"><h3>Gamepad</h3><button id="scan">Scan devices</button></div>
+          <p id="padStatus">Press a button on a connected controller, then scan. Browser bindings last only for this session.</p>
+          <div id="gamepad" hidden>
+            <select aria-label="Controller" id="padSelect"></select>
+            <div id="padBindings"></div>
+            <div class="actions"><button id="enablePad" class="primary">Enable input</button><button id="clearPad" class="outline">Clear</button></div>
+          </div>
+        </section>
+        <section class="card activity">
+          <div class="sectionHead"><h3>Input history</h3><button id="clearLog">Clear</button></div>
+          <ol id="log"></ol>
+        </section>
+      </div>
+    </div>
+  </section>
+  <footer><span>Offline Lua device · DCS connection untested</span><span id="clock">24 Hz review clock</span></footer>
+</main>
+</body>
+</html>
