@@ -124,6 +124,7 @@ if (runtimes.length) check("Action inventory", () => run(process.execPath, [
 if (process.argv.includes("--ui")) {
   check("Local server", () => run(process.execPath, [bench + "/test-server.mjs"]));
   check("Interactive cockpit", () => run(process.execPath, [bench + "/test-browser.mjs", "--cockpit"], "", 120000));
+  check("Panel hit areas", () => run(process.execPath, [bench + "/test-browser.mjs", "--clicks"], "", 120000));
   check("Binding calibration", () => run(process.execPath, [bench + "/test-browser.mjs", "--lab"], "", 120000));
   check("Chrome interaction", () => run(process.execPath, [bench + "/test-browser.mjs"], "", 120000));
 }

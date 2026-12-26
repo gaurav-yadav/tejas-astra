@@ -1,6 +1,6 @@
 import { annunciator } from "./lamps.mjs";
 import { drawHud } from "./hud.mjs";
-import {points,advance,route,plates, project, sides, names, sample, face, digit, heading, pct, list} from "./instruments.mjs";
+import {points,route,plates, project, sides, names, sample, face, digit, heading, pct, list} from "./instruments.mjs";
 
 const $ = id=>document.getElementById(id);
 const all = selector=>[...$("cockpit").querySelectorAll(selector)];
@@ -15,7 +15,7 @@ const gauges = [["iasKt","IAS · KT"],["altFt","ALT · FT"],["headingDeg","Headi
 const sliders = {throttle:"pitThrottle",brightness:"pitBrt",flood:"pitFlood",hudLevel:"pitHudLevel"};
 const hints = "Select a display to enlarge it. The five buttons above each screen change its page.";
 
-export function cockpit({tap,locked,send,centre}) {
+export function cockpit({commands,tap,locked,send,centre}) {
   const plate=$("pitPlate"), source=$("pitSource"), stick=$("pitStick");
   const canvases={}, originals={}, knobs={}, switches={};
   const defaults=Object.fromEntries(sides.map(key=>[key,key]));
@@ -79,8 +79,7 @@ export function cockpit({tap,locked,send,centre}) {
     plate.append(b);
     return b;
   }
-  function dial(key,title,x,y) {
-    const b=hot(key,title+" · Drag up or down, or scroll",x,y,63,61);
+  function dial(key,b) {
     b.classList.add("dial");
     b.setAttribute("role","slider");
     b.setAttribute("aria-valuemin","0");
@@ -108,58 +107,40 @@ export function cockpit({tap,locked,send,centre}) {
     };
     knobs[key]=b;
   }
-  dial("brightness","Display brightness",214,673);
-  dial("flood","Panel light",285,673);
-  dial("hudLevel","HUD brightness",192,731);
-  hot("hudPower","Toggle HUD",730,491,33,34,()=>tap("hudPower"));
+  let testHot;
+  for (const cmd of commands) {
+    for (const {target,x,y,w,h} of cmd.areas) {
+      const title=cmd.label+(cmd.mode==="axis"?" · Drag up or down, or scroll":"");
+      const b=hot(target,title,x,y,w,h);
+      b.dataset.command=String(cmd.id);
+      if (cmd.mode==="axis") dial(cmd.name,b);
+      else if (cmd.mode==="hold") {
+        b.dataset.hold=cmd.name;
+        if (cmd.name==="lampTest") testHot=b;
+      } else {
+        if (cmd.mode==="select") b.classList.add("pageHot");
+        b.onclick=()=>tap(cmd.name);
+      }
+    }
+  }
   hot("hud","Show the head-up display",586,0,380,156,()=>choose("hud")).classList.add("zoomHot");
-  hot("panelPower","Toggle display power",1277,679,63,52,()=>tap("panelPower"));
-  hot("night","Toggle night lighting",1205,679,63,52,()=>tap("night"));
   for (const [key,x,y,w,h] of [["left",324,410,235,220],["centre",660,585,231,183],["right",994,410,233,220]]) {
     hot(key,"Enlarge "+key+" display",x,y,w,h,()=>choose(key)).classList.add("zoomHot");
   }
   function select(side,page) {
     if (!online || !state.panelPower) return;
-    pages[side]=page;
-    hint();
-    render(state,cycle);
+    tap(side+names[page]);
   }
-  const bezel={left:[351,389,428,466,505],centre:[689,732,776,819,863],right:[1046,1084,1123,1162,1200]};
-  Object.entries(names).forEach(([page,title],index)=>{
+  Object.entries(names).forEach(([page,title])=>{
     const b=document.createElement("button");
     b.textContent=title;
     b.dataset.page=page;
     b.onclick=()=>select(view,page);
     $("pageButtons").append(b);
-    for (const side of sides) {
-      const x=bezel[side][index];
-      hot(side+"-"+page,side+" display · "+title,x-18,side==="centre"?540:361,36,38,
-        ()=>select(side,page)).classList.add("pageHot");
-    }
   });
-  function changePoint(index) {
-    if (!online || !state.panelPower) return;
-    if (view==="panel" && !Object.values(pages).includes("route")) pages.centre="route";
-    point=index;
-    render(state,cycle);
-  }
-  function stepPoint(direction) {changePoint(advance(point,direction));}
-  $("routePrev").onclick=()=>stepPoint(-1);
-  $("routeNext").onclick=()=>stepPoint(1);
-  for (const [index,[name]] of points.entries()) {
-    const x=[615,655,695][index%3]+(index>2?2:0);
-    const y=index>2?309:270;
-    hot("point-"+(index+1),"Test point "+(index+1)+" · "+name,x-18,y-18,36,36,
-      ()=>changePoint(index)).classList.add("pageHot");
-  }
-  hot("wp","Select centre Route page",675,212,39,37,()=>select("centre","route")).classList.add("pageHot");
-  for (const [key,step,x] of [["prev",-1,624],["next",1,700]]) {
-    hot(key,(step<0?"Previous":"Next")+" test point",x-17,432,34,36,
-      ()=>stepPoint(step)).classList.add("pageHot");
-  }
+  $("routePrev").onclick=()=>tap("prevPoint");
+  $("routeNext").onclick=()=>tap("nextPoint");
   const ackHot=hot("ack","Acknowledge signal loss",1192,237,45,48,acknowledge);
-  const testHot=hot("lampTest","Hold for lamp test",630,488,39,38);
-  testHot.dataset.hold="lampTest";
   const led=[];
   for (let i=0;i<5;i++) {
     const light=document.createElement("i");
@@ -249,7 +230,7 @@ export function cockpit({tap,locked,send,centre}) {
   function reset(play) {
     signals.reset();
     source.value="manual";
-    if (!play) {Object.assign(pages,defaults);point=0;}
+
     if (!play) {
       press($("pitFind"),false);
       plate.classList.remove("show");
@@ -260,6 +241,10 @@ export function cockpit({tap,locked,send,centre}) {
   function render(snapshot,frame) {
     state=snapshot;
     cycle=frame;
+    const previous=pages[view];
+    for (const side of sides) pages[side]=Object.keys(names)[state[side+"Page"]-1];
+    point=state.point-1;
+    if (previous!==pages[view]) hint();
     const d=sample(state,cycle,source.value);
     const powered=Boolean(state.panelPower);
     showLamps(d);

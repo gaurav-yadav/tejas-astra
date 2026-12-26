@@ -152,3 +152,8 @@
   .lampKeys {margin-left:0}
   .lampKeys button {min-height:40px}
 }
+
+.panelKeys {margin-top:15px; padding-top:14px; border-top:1px solid var(--rule)}
+.panelKeys summary {cursor:pointer; color:var(--cool)}
+.panelKeys p {margin-top:8px}
+#panelKeys td:nth-child(2) {font:13px var(--mono); color:var(--accent)}

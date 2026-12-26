@@ -68,6 +68,13 @@ function stepLine(data, catalog) {
   return tokens.join(" ");
 }
 
+function selection(data,catalog) {
+  const ids=data.ids;
+  if (Array.isArray(ids) && ids.length && ids.length<=32 &&
+      ids.every(id=>catalog.some(row=>row.id===id && row.mode==="select")))
+    return "select "+ids.join(" ");
+}
+
 export function runtime() {
   for (const name of ["luajit", "lua"]) {
     const info = spawnSync(name, ["-e", "print(jit and jit.version or _VERSION)"],
@@ -136,7 +143,8 @@ export async function start(lua = runtime()) {
       return send(200, {});
     }
     if (session.busy) return send(409, "Request in progress");
-    const line = data.op === "step" ? stepLine(data, session.catalog) :
+    const line = data.op === "select" ? selection(data, session.catalog) :
+      data.op === "step" ? stepLine(data, session.catalog) :
       ["reset", "release", "reload"].includes(data.op) ? data.op : null;
     if (!line) return send(400, "Invalid device command");
     session.busy = true;

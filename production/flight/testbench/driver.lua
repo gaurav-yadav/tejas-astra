@@ -23,7 +23,9 @@ local function catalog(groups)
     local rows = {}
     for _, group in ipairs(groups) do
         for _, row in ipairs(group) do
-            rows[#rows + 1] = table.concat({row[1], row[2], row[3], row[4] or "", row[5] or "axis"}, "|")
+            local fields = {row[1], row[2], row[3], row[4] or "", row[5] or "axis"}
+            for _, area in ipairs(row.areas or {}) do fields[#fields + 1] = table.concat(area, ",") end
+            rows[#rows + 1] = table.concat(fields, "|")
         end
     end
     return table.concat(rows, "\t")
@@ -36,7 +38,21 @@ local function dispatch(line)
         for _, row in ipairs(device.panelDefs) do panel[row[1]] = row end
         return catalog({device.panelDefs})
     end
-    if line == "reload" then
+    if line:match("^select ") then
+        local ids = {}
+        for token in line:sub(8):gmatch("%S+") do
+            local id = tonumber(token)
+            if not panel or not panel[id] or panel[id][5] ~= "select" or #ids >= 32 then
+                return "error selection"
+            end
+            ids[#ids + 1] = id
+        end
+        if #ids == 0 then return "error selection" end
+        for _, id in ipairs(ids) do
+            device.command(id, 1)
+            device.command(id, 0)
+        end
+    elseif line == "reload" then
         reload()
     elseif line == "reset" then
         device.reset()

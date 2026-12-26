@@ -32,6 +32,20 @@ The Finder launcher opens **Cockpit**. For the same view from Terminal, choose t
 
 The [panel commands](../module/Tejas-Mk1/Cockpit/Scripts/panel_commands.lua) use the same [Lua callback](../module/Tejas-Mk1/Cockpit/Scripts/controls.lua) as the main device. The server exposes their readback only to sessions that request the panel catalog. They are separate from DCS profiles. All values, switch assignments and lighting responses are illustrative. The bench does not simulate a flight model, aircraft procedures or physical systems.
 
+### Cockpit keys and button mapping
+
+Open **Bindings → Cockpit shortcuts** for the commands and private IDs. These keys apply to the **Cockpit** tab when focus is outside text, select and slider controls.
+
+| Keys | Effect |
+| --- | --- |
+| P, U, N | Toggle display power, HUD power and night lighting respectively |
+| T | Hold to test the indicator lamps |
+| R | Show the Route page on the centre screen |
+| 1–5 | Select a test point and open the centre Route page if no Route page is visible |
+| [ and ] | Previous and next point, with wraparound |
+
+[Panel definitions](../module/Tejas-Mk1/Cockpit/Scripts/panel_commands.lua) map each panel command to its H01 image bounds. The centre Route bezel button and WP share one command. Page and point selection continue to work when the clock is paused. The separate selection request rejects other input types and does not advance travel or throttle. The zoom controls, view selectors, test source and ACK button are local preview features. The pixel bounds do not describe simulator connectors.
+
 ### Indications and power recovery
 
 Hold **Hold to test** or the TEST switch below the keypad. All five indicator lamps and the red button light up until release. Leaving the window releases the test. The movement lights describe the recorded artwork. When a leg is moving and another has no data, the strip reports both conditions. The status strip names the actual state even during the lamp test.
@@ -75,6 +89,7 @@ node production/flight/testbench/check.mjs --v80
 node production/flight/testbench/check.mjs --ui
 node production/flight/testbench/preflight.mjs
 node production/flight/testbench/test-browser.mjs --lab
+node production/flight/testbench/test-browser.mjs --clicks
 node production/flight/testbench/test-browser.mjs --full
 node production/flight/testbench/test-browser.mjs --cockpit
 node production/flight/testbench/test-browser.mjs --cockpit --expiry

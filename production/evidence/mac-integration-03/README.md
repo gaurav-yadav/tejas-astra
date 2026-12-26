@@ -19,3 +19,15 @@ The static preflight reads the source files and checks names, path spelling, Win
 [Lua exercise](review-02h/lua.jsonl) · [LuaJIT exercise](review-02h/luajit.jsonl) · [Browser calibration](review-02h/calibration.jsonl)
 
 Both runtimes completed 111 minutes with 832 complete input cycles and 83 reloads each. All state checks passed. Of 323,009 local requests, one LuaJIT response took 42.01 ms, exceeding the 41.67 ms frame interval. There were no late responses in the standard Lua run. Chrome passed 107 one-minute calibration rounds alternating disconnect and controller layout change. The keyboard, display and playback regression suites passed separately.
+
+## Panel command map
+
+[Clickable areas](review-04h/bezel.png) · [Selections during pause](review-04h/paused-pages.png) · [Shortcut table](review-04h/shortcuts.png) · [Offline checks](review-04h/dual-checks.json) · [Preflight](review-04h/preflight.json)
+
+Thirty H01 click areas are mapped to 29 private Lua commands. WP and the centre Route button are the two ways to invoke the same command. The zoom, ACK and source controls remain browser features. The recorded areas are pixel estimates on the study image. They cannot identify DCS connectors.
+
+In the button test, pointer events hit the centre of each bezel and point button. The test checks page and point readback and the frozen gear position while paused. Other cases cover direction, power loss, held buttons, point rollover, commands rejected on the input-only channel, and rejection of mixed requests before any selection changes.
+
+[Pointer exercise](review-04h/bezel.jsonl) · [Integrated browser exercise](review-04h/integration.jsonl)
+
+The pointer run completed 109 rounds across six window widths. Each round checked all 15 bezel selections, the five numbered buttons, both point arrows, independent switches and keyboard input. A concurrent 102-minute combined run passed 102 fault and controller sequences, six reloads and 21 full playbacks. All 14,133 playback frames matched.

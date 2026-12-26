@@ -3,7 +3,8 @@ local M = {}
 function M.new(rows)
     local byId, held, settings = {}, {}, {
         panelPower = 1, night = 0, hudPower = 1, lampTest = 0,
-        brightness = 0.9, flood = 0.8, hudLevel = 0.85
+        brightness = 0.9, flood = 0.8, hudLevel = 0.85,
+        leftPage = 1, centrePage = 2, rightPage = 3, point = 1
     }
     for _, row in ipairs(rows) do
         assert(not byId[row[1]], "duplicate panel ID")
@@ -11,12 +12,27 @@ function M.new(rows)
     end
     local panel = {}
 
+    local function select_page(field, value)
+        if settings.panelPower == 0 then return end
+        if field == "point" or field == "advance" then
+            if settings.leftPage ~= 5 and settings.centrePage ~= 5 and settings.rightPage ~= 5 then
+                settings.centrePage = 5
+            end
+            settings.point = field == "point" and value or (settings.point - 1 + value) % 5 + 1
+        else
+            settings[field] = value
+        end
+    end
+
     function panel.command(id, value)
         local row = byId[id]
         if not row or type(value) ~= "number" or not (value >= -1 and value <= 1) then return false end
         local key, kind = row[2], row[5]
         if kind and value ~= 0 and value ~= 1 then return false end
-        if kind == "toggle" then
+        if kind == "select" then
+            if value == 1 and not held[id] then select_page(row[6], row[7]) end
+            held[id] = value == 1 or nil
+        elseif kind == "toggle" then
             if value == 1 and not held[id] then settings[key] = 1 - settings[key] end
             held[id] = value == 1 or nil
         elseif kind == "hold" then

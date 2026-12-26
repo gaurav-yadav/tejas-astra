@@ -17,6 +17,12 @@ The [Tejas-Mk1](Tejas-Mk1/) directory contains nine Lua source files for one pro
 
 Run `lua production/flight/testbench/panel.lua` from the project root to compare a direct instance of the shared state with the isolated host callbacks. The additional [panel tests](../testbench/test-panel.mjs) check known sample values and compare two independent channels. See the [bench](../testbench/README.md) for the combined runner.
 
+## Panel selections
+
+The private panel catalog includes 15 bezel commands in display order. IDs 9111–9115 address the left display, 9121–9125 the centre and 9131–9135 the right. The last digit selects Flight, Heading, Engine, Status or Route. IDs 9201–9205 select a point on the fictional schematic. Commands 9211 and 9212 move backwards and forwards in the list. Selections are one-based. Held buttons need a release before the next activation.
+
+The module owns the three page numbers and shared point. The browser can send a group of page selections while the review clock is paused. Pointer, keyboard and direct test events all use the module callback. Bounds are local H01 screen rectangles only. No `clickabledata.lua` registration, model connector or argument has been validated in DCS.
+
 ## Editing and testing
 
 Change the definitions first. Regenerate the two profile files only when intended, then run all checks from the project root.

@@ -27,7 +27,8 @@ function _G.post_initialize()
     publish()
 end
 function _G.SetCommand(id, value)
-    if not controls.command(id, value) then panel.command(id, value) end
+    -- Page selection can also be inspected with the review clock paused.
+    if not controls.command(id, value) and panel.command(id, value) then publish() end
 end
 function _G.update()
     controls.tick()

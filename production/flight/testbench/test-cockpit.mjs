@@ -60,21 +60,23 @@ export async function testCockpit({click,js,until,shot,key,call,sleep}) {
   await read("read-pitchDeg","12°");
   await shot("flight",1280,920);
   await click('[data-page="right"]');
-  assert.equal(await js("q('#pitDetail').getAttribute('aria-label')"),"left · Engine");
+  await until("q('#pitDetail').getAttribute('aria-label')==='left · Engine'");
   await click('[data-seat="right"]');
   await click('[data-page="status"]');
   await shot("status",1280,920);
   await click('[data-seat="left"]');
-  assert.equal(await js("q('#pitDetail').getAttribute('aria-label')"),"left · Engine");
+  await until("q('#pitDetail').getAttribute('aria-label')==='left · Engine'");
   await click('[data-seat="panel"]');
   await click("#hot-centre-left");
   await click("#hot-centre");
-  assert.equal(await js("q('#pitDetail').getAttribute('aria-label')"),"centre · Flight");
+  await until("q('#pitDetail').getAttribute('aria-label')==='centre · Flight'");
   await click('[data-page="route"]');
+  await until("!q('#routeStrip').hidden");
   await read("routeFix","1 / 5 · APRON");
   await click("#routePrev");
   await read("routeFix","5 / 5 · BAY");
   await click("#routeNext");
+  await until("!q('#routeStrip').hidden");
   await read("routeFix","1 / 5 · APRON");
   await click('[data-seat="panel"]');
   await click("#hot-point-3");
@@ -151,14 +153,15 @@ export async function testCockpit({click,js,until,shot,key,call,sleep}) {
   await read("read-iasKt","120");
   await until("!q('#switch-canopy').disabled");
   await sleep(100);
-  assert.ok(await js("q('#routeStrip').hidden"));
+  await until("q('#routeStrip').hidden");
   await click("#hot-wp");
+  await until("!q('#routeStrip').hidden");
   await read("routeFix","1 / 5 · APRON");
   await click("#hot-centre-centre");
-  assert.ok(await js("q('#routeStrip').hidden"));
+  await until("q('#routeStrip').hidden");
   for (const w of [1024,900,820,680,390,320]) await shot("panel-"+w,w,900);
   // Exercise every screen/page/source combination and inspect the actual pixels.
-  const matrix=await js(`(()=>{
+  const matrix=await js(`(async()=>{
     const results=[];
     const ctx=q('#pitDetail').getContext('2d');
     for(const side of ['left','centre','right']) {
@@ -166,6 +169,10 @@ export async function testCockpit({click,js,until,shot,key,call,sleep}) {
       for(const button of document.querySelectorAll('#pageButtons button')) {
         button.click();
         const page=button.textContent;
+        for(let tries=0;button.getAttribute('aria-pressed')!=='true';tries++) {
+          if(tries>60) throw Error("Page did not reach Lua");
+          await new Promise(resolve=>setTimeout(resolve,15));
+        }
         for(const option of q('#pitSource').options) {
           q('#pitSource').value=option.value;
           q('#pitSource').dispatchEvent(new Event('change'));

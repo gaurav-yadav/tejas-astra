@@ -39,7 +39,7 @@ export async function endurance({click,js,until,key,call,sleep},minutes) {
     if (["left","centre","right"].includes(view)) {
       const [page,title]=[["left","Flight"],["centre","Heading"],["right","Engine"],["status","Status"]][minute%4];
       await click('[data-page="'+page+'"]');
-      assert.equal(await js("q('#pitDetail').getAttribute('aria-label')"),view+" · "+title);
+      await until("q('#pitDetail').getAttribute('aria-label')==="+JSON.stringify(view+" · "+title));
     }
     const speed=1+minute*17%100;
     await js("q('#pitThrottle').value="+speed+"; q('#pitThrottle').dispatchEvent(new Event('input'))");

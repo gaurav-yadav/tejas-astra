@@ -58,7 +58,8 @@ function M.open()
                 -- Restore the external spelling of each case-insensitive parameter.
                 local key = name:sub(10):lower()
                 local fields = {"iasKt", "verticalSpeedFpm", "pitchDeg", "bankDeg",
-                    "altFt", "headingDeg", "rpmPct", "fuelKg"}
+                    "altFt", "headingDeg", "rpmPct", "fuelKg",
+                    "leftPage", "centrePage", "rightPage", "point"}
                 for _, row in ipairs(panelDefs) do fields[#fields + 1] = row[2] end
                 for _, field in ipairs(fields) do
                     if field:lower() == key then return {set = function(_, v) panel[field] = v end} end

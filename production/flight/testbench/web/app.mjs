@@ -21,7 +21,7 @@ const film = el("film");
 const held = new Map();
 let pit, id, state, catalog, byName, byId, byKey, pad;
 let connected = false, busy = false, paused = false, step = false, view = "gear", tab = "inputs";
-let cycle = 0, queued = [], action = "", targetFrame = 241, lastFrame = 0;
+let cycle = 0, selected = [], queued = [], action = "", targetFrame = 241, lastFrame = 0;
 let nextTick = 0, inputTime = 0, lastLabel = "", stickPointer;
 let mismatch = "", inspected = 0;
 const locked = () => !connected || Boolean(cycle) || paused || Boolean(action);
@@ -159,6 +159,15 @@ function event(id, value, source = "Pointer") {
   if (value || cmd.mode === "axis") log(cmd.label + " · " + (cmd.mode === "axis" ? pct(shown) : source));
 }
 function tap(name) {
+  const cmd=byName[name];
+  if (cmd.mode==="select" && locked()) {
+    // These controls may change even while the review clock is paused.
+    if (connected && action!=="reset" && selected.length<32) {
+      selected.push(cmd.id);
+      log(cmd.label+" · Panel");
+    }
+    return;
+  }
   event(byName[name].id, 1);
   event(byName[name].id, 0);
 }
@@ -167,6 +176,7 @@ function release() {
   pit?.release();
   stickPointer = undefined;
   queued = [];
+  selected = [];
   if (!action && connected && !cycle) action = "release";
 }
 function blur() {
@@ -197,13 +207,15 @@ function reset(play = false) {
 
 async function update(time) {
   if (busy || !connected || time < nextTick) return;
-  if (action === "" && paused && !step) return;
+  if (action === "" && paused && !step && !selected.length) return;
   if (!action && !cycle) pad.poll();
   let packet, advance = 0;
   const ticks = step || !nextTick ? 1 : Math.min(4, 1 + Math.floor((time - nextTick) * 24 / 1000));
   if (action) {
     packet = {op:action};
     action = "";
+  } else if (selected.length) {
+    packet = {op:"select",ids:selected.splice(0)};
   } else if (cycle) {
     if (cycle === 673) { paused = true; mode(); return; }
     // Visit every frame even if the browser has to play more slowly.
@@ -229,11 +241,15 @@ async function update(time) {
   busy = true;
   const delta = (packet.ticks ?? 1) * 1000 / 24;
   nextTick = !nextTick || time - nextTick > 250 || step ? time + delta : nextTick + delta;
-  step = false;
+  if (packet.op!=="select") step = false;
   try {
     const result = await post(packet);
     if (action !== "reset") {
       state = result;
+      if (packet.op==="select") {
+        if (tab==="cockpit") pit.render(state,cycle);
+        return;
+      }
       if (advance) cycle += advance;
       if (cycle && (advance || packet.op === "reset")) {
         inspected++;
@@ -251,6 +267,19 @@ async function update(time) {
   } finally {
     busy = false;
     mode();
+  }
+}
+
+function initPanelKeys(rows) {
+  for (const row of rows.filter(item=>item.key)) {
+    const tr=document.createElement("tr");
+    const key=row.key.replace("Digit","").replace("BracketLeft","[").replace("BracketRight","]");
+    for (const text of [row.label,key,String(row.id)]) {
+      const td=document.createElement("td");
+      td.textContent=text;
+      tr.append(td);
+    }
+    el("panelKeys").append(tr);
   }
 }
 
@@ -326,13 +355,16 @@ stick.onlostpointercapture = e => {
   if (stickPointer === e.pointerId) { stickPointer = undefined; centre(); }
 };
 function key(e) {
-  if (locked() || e.repeat) return;
+  if (e.repeat) return;
   const item = byKey[e.code];
-  if (!item) return;
+  if (!item || (locked() && item.mode!=="select")) return;
+  if (e.type==="keydown" && item.id>=9000 && tab!=="cockpit") return;
   const down = e.type === "keydown";
   if (down && (e.ctrlKey || e.altKey || e.metaKey || e.shiftKey || e.target.matches("input, select, textarea, [contenteditable=true]"))) return;
   e.preventDefault();
-  event(item.id, Number(down), "Key");
+  if (item.mode==="select") {
+    if (down) tap(item.name);
+  } else event(item.id, Number(down), "Key");
 }
 window.addEventListener("keydown", key);
 window.addEventListener("keyup", key);
@@ -391,10 +423,11 @@ async function connect() {
     const complete = [...catalog, ...data.panel];
     byName = Object.fromEntries(complete.map(row => [row.name, row]));
     byId = Object.fromEntries(complete.map(row => [row.id, row]));
-    byKey = Object.fromEntries(catalog.filter(row => row.key).map(row =>
+    byKey = Object.fromEntries(complete.filter(row => row.key).map(row =>
       [keys[row.key] ?? (row.key.length === 1 ? "Key" + row.key : row.key), row]));
+    initPanelKeys(data.panel);
     pit = cockpit({
-      tap, locked, send:(name,value)=>event(byName[name].id,value), centre
+      commands:data.panel, tap, locked, send:(name,value)=>event(byName[name].id,value), centre
     });
     initControls();
     pad = gamepad(catalog, (id, value) => event(id, value, "Pad"), release, locked);

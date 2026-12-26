@@ -45,8 +45,17 @@ export function openChannel(lua = "lua") {
   }
   async function catalog(panel = false) {
     return (await request(panel ? "panel" : "catalog")).split("\t").map(row => {
-      const [id, name, label, key, mode] = row.split("|");
-      return { id: Number(id), name, label, key, mode };
+      const [id, name, label, key, mode, ...zones] = row.split("|");
+      const entry = { id: Number(id), name, label, key, mode };
+      if (panel) entry.areas=zones.map(area=>{
+        const [target,...box]=area.split(",");
+        const [x,y,w,h]=box.map(Number);
+        if (!/^[A-Za-z0-9-]+$/.test(target) || box.length!==4 ||
+            ![x,y,w,h].every(Number.isInteger) || x<0 || y<0 || w<1 || h<1 || x+w>1552 || y+h>873)
+          throw Error("Invalid panel area");
+        return {target,x,y,w,h};
+      });
+      return entry;
     });
   }
   async function read(line) {

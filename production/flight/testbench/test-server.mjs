@@ -41,8 +41,15 @@ try {
   assert.deepEqual(await post({...step, events:[]}), up);
   assert.deepEqual(await post({op:"reload",id:a.id}), a.state);
   const lab=await post({op:"open",panel:true});
-  assert.equal(lab.panel.length,7);
+  assert.equal(lab.panel.length,29);
   assert.equal(lab.catalog.length,24);
+  const bezel={op:"select",id:lab.id,ids:[9113,9205]};
+  await post({...bezel,id:b.id},400);
+  for (const ids of [[],[9113,9001],[9113,3051],["9113"],Array(33).fill(9201)])
+    await post({...bezel,ids},400);
+  const pages=await post(bezel);
+  assert.deepEqual([pages.leftPage,pages.centrePage,pages.point],[3,5,5]);
+  assert.deepEqual(await post({op:"reset",id:lab.id}),lab.state);
   const mix={...step,id:lab.id,events:[[9051,-.5],[9002,1],[3001,1]]};
   await post({...mix,events:[...mix.events,[9001,.25]]},400);
   assert.deepEqual(await post({...mix,events:[]}),lab.state);
