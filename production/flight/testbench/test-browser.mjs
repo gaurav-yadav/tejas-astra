@@ -8,8 +8,9 @@ import { setTimeout as sleep } from "node:timers/promises";
 import { start } from "./serve.mjs";
 import { root } from "./channel.mjs";
 
-const panel = process.argv.includes("--cockpit");
-const out = join(root, panel ? ".research/phase2-ui" : ".research/phase1-ui");
+const phase3 = process.argv.includes("--lab");
+const panel = phase3 || process.argv.includes("--cockpit");
+const out = join(root, phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
 mkdirSync(out, {recursive:true});
 const profile = mkdtempSync(join(out, "chrome-"));
 const {base, stop} = await start();
@@ -81,7 +82,10 @@ try {
   await until("document.body?.dataset.online==='true'");
   if (panel) {
     const utils={click,js,until,shot,key,call,sleep};
-    if (process.argv.includes("--expiry")) {
+    if (phase3) {
+      const {calibration}=await import("./test-calibration.mjs");
+      await calibration(utils,Number(process.argv[process.argv.indexOf("--lab")+1] ?? 0));
+    } else if (process.argv.includes("--expiry")) {
       const {expiry}=await import("./test-expiry.mjs");
       await expiry(utils);
     } else if (process.argv.includes("--endurance")) {

@@ -54,7 +54,7 @@ try {
   inject("missing motion link", bench + "motion-map.mjs", '"noseTravel"', '"wheelsMissing"', /GearRetract_FrontSupport/);
   inject("inverted climb", bench + "replay.lua", "7.62,", "-7.62,", /climb verticalSpeedFpm/);
   inject("accidental global", bench + "replay.lua", "local convert", "unexpected = 1\nlocal convert", /W111/);
-  inject("wrong display speed", bench + "panel.lua", "120 + input.throttle", "122 + input.throttle",
+  inject("wrong display speed", pkg + "Cockpit/Scripts/panel_state.lua", "120 + input.throttle", "122 + input.throttle",
     /cockpit panel/);
   inject("reversed HUD ladder", bench + "web/hud.mjs", "d.pitchDeg-n", "n-d.pitchDeg",
     /Cockpit fixtures/);

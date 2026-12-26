@@ -2,7 +2,7 @@
 
 [Open the Mac test bench](../testbench/README.md) · [First flight](../FIRST_FLIGHT.md) · [Windows checks](../WINDOWS.md)
 
-The [Tejas-Mk1](Tejas-Mk1/) directory contains seven Lua source files for one provisional module identity. The local tests load the draft entry point, two input profiles and one cockpit device. Keep this directory in the project. DCS registration, delivery of events and live instrument values remain untested. There is no aircraft database definition, player seat, flight provider, cockpit model or exported exterior here.
+The [Tejas-Mk1](Tejas-Mk1/) directory contains nine Lua source files for one provisional module identity. The local tests load the draft entry point, two input profiles and one cockpit device. Keep this directory in the project. DCS registration, delivery of events and live instrument values remain untested. There is no aircraft database definition, player seat, flight provider, cockpit model or exported exterior here.
 
 ## Trace a command
 
@@ -10,6 +10,12 @@ The [Tejas-Mk1](Tejas-Mk1/) directory contains seven Lua source files for one pr
 2. [command_defs.lua](Tejas-Mk1/Cockpit/Scripts/command_defs.lua) owns the private device ID, button and axis IDs, key names and labels. The generated [keyboard](Tejas-Mk1/Input/Tejas-Mk1/keyboard/default.lua) and [joystick](Tejas-Mk1/Input/Tejas-Mk1/joystick/default.lua) profiles are self-contained. They declare press and release separately. Hardware assignments are empty. See the community [binding examples](https://forum.dcs.world/topic/210134-convenient-controls-additions-rotaries-and-toggles/) for the general convention. These candidate command numbers carry no EDM argument meaning.
 3. [device_init.lua](Tejas-Mk1/Cockpit/Scripts/device_init.lua) proposes a single Lua device. [controls.lua](Tejas-Mk1/Cockpit/Scripts/controls.lua) receives callbacks and publishes eleven private `TJ_TEST_` parameters. [state.lua](Tejas-Mk1/Cockpit/Scripts/state.lua) keeps input requests separate from the test bench's visual progress. The [community device guide](https://modding.caffeinesimulations.com/Aircraft/Lua/Devices/avLuaDevice/) describes this style of callback.
 4. For **G**, the proposed key sends 3001 to device 1. A rising edge toggles the gear request and a release permits a later press. The host mock invokes `SetCommand` directly. The next update publishes `TJ_TEST_GEAR` as 0 for down requested or 1 for up requested. The [pose preview](../testbench/pose.lua) drives three separate leg indicators. Neither the command nor the indicators imply lock or contact.
+
+## Shared panel callback
+
+[panel_commands.lua](Tejas-Mk1/Cockpit/Scripts/panel_commands.lua) lists provisional study controls. [panel_state.lua](Tejas-Mk1/Cockpit/Scripts/panel_state.lua) owns power, lighting and the synthetic instrument sweeps. The same device callback publishes these as private `TJ_PANEL_` parameters. They stay independent of the existing `TJ_TEST_` input values. The browser opts into the panel catalog. Requests without this option retain the earlier input-only interface. The panel IDs have no confirmed DCS routing or physical model arguments.
+
+Run `lua production/flight/testbench/panel.lua` from the project root to compare a direct instance of the shared state with the isolated host callbacks. The additional [panel tests](../testbench/test-panel.mjs) check known sample values and compare two independent channels. See the [bench](../testbench/README.md) for the combined runner.
 
 ## Editing and testing
 

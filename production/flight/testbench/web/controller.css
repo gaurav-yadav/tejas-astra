@@ -1,0 +1,43 @@
+/* Session-only controller editor inside the Bindings tab. */
+#bindings .bindingLayout > *, #gamepad, #padBindings > div > * {min-width:0}
+#gamepad > p {margin:10px 0}
+#gamepad .actions {flex-wrap:wrap}
+#padMonitor {
+  background:var(--bg); color:var(--good); font:12px/1.65 var(--mono);
+  padding:9px 11px; border-radius:7px; white-space:pre-wrap; overflow-wrap:anywhere;
+  max-height:86px; overflow:auto
+}
+#padBindings {max-height:415px; padding-right:6px}
+#padBindings h4 {
+  margin:0; padding:6px 0; background:var(--panel); color:var(--muted);
+  font:11px var(--mono); text-transform:uppercase; letter-spacing:1px
+}
+#padBindings > div {
+  grid-template-columns:minmax(0,1fr) minmax(92px,1.2fr) 54px;
+  border-top:1px solid var(--rule); padding-top:8px; margin:0 0 9px; gap:3px 6px
+}
+#padBindings > div > label:first-child {overflow-wrap:anywhere}
+#padBindings > div > label:nth-child(3) {display:flex; align-items:center; gap:3px}
+#padBindings select {width:100%; padding:6px 4px}
+#padBindings[inert], #padProfile[inert] {opacity:.8}
+#gamepad summary {cursor:pointer; color:var(--cool); padding:5px 0; font-size:13px}
+#gamepad summary:focus-visible, #padJSON:focus-visible {
+  outline:2px solid var(--accent); outline-offset:1px
+}
+.axisTune {grid-column:1/-1}
+.axisTune output {float:right; font:12px/1.55 var(--mono); color:var(--good)}
+.axisTune .axisFields {display:grid; grid-template-columns:repeat(auto-fit,minmax(78px,1fr)); gap:7px; margin:6px 0}
+.axisFields label {color:var(--muted); font-size:12px; min-width:0}
+.axisFields input, #padJSON {
+  display:block; width:100%; padding:7px; margin-top:3px; background:var(--bg);
+  border:1px solid #475260; border-radius:6px; color:var(--white); font:12px var(--mono)
+}
+#gamepad details button {font-size:12px; min-height:32px; padding:5px 8px; margin:7px 7px 0 0}
+#gamepad details p {font-size:12px}
+#padProfile {margin-bottom:10px; padding:5px 0; border-top:1px solid var(--rule)}
+#padJSON {resize:vertical; margin-top:8px}
+@media(max-width:420px) {
+  #padBindings > div {font-size:12px; gap:4px}
+  #padBindings select {font-size:11px}
+  #gamepad .actions button {font-size:13px; padding:8px}
+}

@@ -30,7 +30,7 @@ The Finder launcher opens **Cockpit**. For the same view from Terminal, choose t
 - **Route** displays five fictional test points. Select **WP** on the panel keypad for the centre Route page. Use keypad **1** through **5**, the left and right keypad arrows, or **Prev** and **Next**. All open Route pages share one selection. The drawing stays fixed during signal loss because it contains no live data. It has no position, map or guidance function.
 - Page choices and the point selection survive display power loss. **Reset** restores Flight on the left, Heading in the centre and Engine on the right. The point selector starts at APRON. Page changes also work while the review clock is paused.
 
-The seven extra controls live in [panel.lua](panel.lua), enabled only on request in the local test protocol. They are separate from DCS profiles. All values, switch assignments and lighting responses are illustrative. The bench does not simulate a flight model, aircraft procedures or physical systems.
+The [panel commands](../module/Tejas-Mk1/Cockpit/Scripts/panel_commands.lua) use the same [Lua callback](../module/Tejas-Mk1/Cockpit/Scripts/controls.lua) as the main device. The server exposes their readback only to sessions that request the panel catalog. They are separate from DCS profiles. All values, switch assignments and lighting responses are illustrative. The bench does not simulate a flight model, aircraft procedures or physical systems.
 
 ### Indications and power recovery
 
@@ -52,6 +52,8 @@ Hold **Hold to test** or the TEST switch below the keypad. All five indicator la
 
 ### Test a controller
 
+See [calibration and portable profiles](CONTROLLER.md) for the live raw input monitor, direction, limits, resting centre and dead zone. Try a non-zero centre, then disconnect while holding an input and check that the stick releases. The preview uses browser controller data only.
+
 Open **Bindings**, press a button on the controller and select **Scan devices**. Choose a browser-visible device, assign a button or axis, then select **Enable input**. Axis and button indexes start at zero. The throttle and brake axes map −1 to 0% and +1 to 100%. Use **Flip** to reverse a direction. Buttons held while enabling must be released before use. A controller disconnect or a loss of focus disables polling. Re-enable it on the Bindings page.
 
 Browser assignments are temporary and do not write a DCS profile. The [joystick profile](../module/Tejas-Mk1/Input/Tejas-Mk1/joystick/default.lua) deliberately leaves physical assignments open. The controller tests use simulated input. Real HOTAS detection, calibration and DCS routing remain open.
@@ -71,6 +73,8 @@ node production/flight/testbench/check.mjs
 node production/flight/testbench/check.mjs --json
 node production/flight/testbench/check.mjs --v80
 node production/flight/testbench/check.mjs --ui
+node production/flight/testbench/preflight.mjs
+node production/flight/testbench/test-browser.mjs --lab
 node production/flight/testbench/test-browser.mjs --full
 node production/flight/testbench/test-browser.mjs --cockpit
 node production/flight/testbench/test-browser.mjs --cockpit --expiry
@@ -80,7 +84,7 @@ node production/flight/testbench/test-failures.mjs
 node production/flight/testbench/soak.mjs 30
 ```
 
-The first command is the default offline check. Add `--json` for a machine-readable result. Exit 0 means the selected offline checks passed. A missing standalone LuaJIT is reported as SKIP when standard Lua is available. The runner uses every available Lua executable and disables JIT compilation for LuaJIT tests. Luacheck checks Lua 5.1 globals. A standard Lua run alone leaves LuaJIT compatibility open.
+The [Windows worksheet](WINDOWS-CHECKS.md) separates the source checks from simulator testing. The first command is the default offline check. Add `--json` for a machine-readable result. Exit 0 means the selected offline checks passed. A missing standalone LuaJIT is reported as SKIP when standard Lua is available. The runner uses every available Lua executable and disables JIT compilation for LuaJIT tests. Luacheck checks Lua 5.1 globals. A standard Lua run alone leaves LuaJIT compatibility open.
 
 - **Module** checks file names, generated profiles, input IDs and callback effects. [host.lua](host.lua) gives the entry point, input profiles and device separate environments. It calls `SetCommand` directly. The mock does not validate DCS command subscription or the target host's globals.
 - **Replay** converts the [r45 recorded transitions](../../evidence/mac-visual-r45/link-check.json) into synthetic flags and checks all 2,019 leg indications against the existing [display samples](../cockpit/instruments/samples.js). The [eight cases](replay.lua) cover airspeed, vertical speed, missing readings and independent legs.

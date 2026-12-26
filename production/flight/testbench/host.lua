@@ -48,11 +48,23 @@ function M.open()
     local input = plugin.InputProfiles[id] .. "/" .. id .. "/"
     local keyboard = load_chunk(input .. "keyboard/default.lua", context())
     local joystick = load_chunk(input .. "joystick/default.lua", context())
-    local values = {}
+    local panelDefs = load_chunk(scripts .. "panel_commands.lua", context())
+    local values, panel = {}, {}
     local period
     local callbacks = context({
         LockOn_Options = options,
         get_param_handle = function(name)
+            if name:match("^TJ_PANEL_[A-Z]+$") then
+                -- Restore the external spelling of each case-insensitive parameter.
+                local key = name:sub(10):lower()
+                local fields = {"iasKt", "verticalSpeedFpm", "pitchDeg", "bankDeg",
+                    "altFt", "headingDeg", "rpmPct", "fuelKg"}
+                for _, row in ipairs(panelDefs) do fields[#fields + 1] = row[2] end
+                for _, field in ipairs(fields) do
+                    if field:lower() == key then return {set = function(_, v) panel[field] = v end} end
+                end
+                error("Unknown panel output " .. name)
+            end
             assert(name:match("^TJ_TEST_[A-Z]+$"), name)
             local key = name:sub(9):lower()
             return {set = function(_, value) values[key] = value end}
@@ -66,6 +78,7 @@ function M.open()
     assert(period and callbacks.need_to_be_closed == false)
     callbacks.post_initialize()
     return {
+        panel = panel, panelDefs = panelDefs,
         defs = defs, keyboard = keyboard, joystick = joystick, values = values,
         command = callbacks.SetCommand, reset = callbacks.post_initialize, tick = callbacks.update
     }

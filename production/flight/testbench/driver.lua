@@ -1,10 +1,8 @@
 -- Line protocol for a single local review session. Only registered numeric events are accepted.
 local host = dofile("production/flight/testbench/host.lua")
 local poses = dofile("production/flight/testbench/pose.lua")
-local panels = dofile("production/flight/testbench/panel.lua")
 local device, preview, buttons, axes, panel
 local function reload()
-    if panel then panel = panels.new() end
     device, preview = host.open(), poses.new()
     buttons, axes = {}, {}
     for _, row in ipairs(device.defs.buttons) do buttons[row[1]] = row end
@@ -14,7 +12,7 @@ reload()
 
 local function snapshot()
     local fields = {}
-    for _, source in ipairs({device.values, preview.read(), panel and panel.read(device.values)}) do
+    for _, source in ipairs({device.values, preview.read(), panel and device.panel}) do
         for key, value in pairs(source) do fields[#fields + 1] = key .. "=" .. tostring(value) end
     end
     table.sort(fields)
@@ -34,17 +32,19 @@ end
 local function dispatch(line)
     if line == "catalog" then return catalog({device.defs.buttons, device.defs.axes}) end
     if line == "panel" then
-        panel = panel or panels.new()
-        return catalog({panels.controls})
+        panel = {}
+        for _, row in ipairs(device.panelDefs) do panel[row[1]] = row end
+        return catalog({device.panelDefs})
     end
     if line == "reload" then
         reload()
     elseif line == "reset" then
-        if panel then panel = panels.new() end
         device.reset()
         preview = poses.new()
     elseif line == "release" then
-        if panel then panel.release() end
+        for id, row in pairs(panel or {}) do
+            if row[5] then device.command(id, 0) end
+        end
         for id in pairs(buttons) do device.command(id, 0) end
         for id, row in pairs(axes) do
             if row[2] ~= "throttle" then device.command(id, row[2] == "wheelBrake" and -1 or 0) end
@@ -61,14 +61,14 @@ local function dispatch(line)
         for token in data:gmatch("%S+") do
             local id, value = token:match("^(%d+):([^:]+)$")
             id, value = tonumber(id), tonumber(value)
-            local extra = panel and panel.control(id)
+            local extra = panel and panel[id]
             local row = extra or buttons[id] or axes[id]
             if not row or not value or value ~= value or value < -1 or value > 1
                 or (row[5] and value ~= 0 and value ~= 1) then return "error event" end
-            events[#events + 1] = {id, value, extra and panel or device}
+            events[#events + 1] = {id, value}
         end
         -- Validation of the entire packet precedes mutation.
-        for _, event in ipairs(events) do event[3].command(event[1], event[2]) end
+        for _, event in ipairs(events) do device.command(event[1], event[2]) end
         for _ = 1, ticks do
             device.tick()
             preview.tick(device.values)

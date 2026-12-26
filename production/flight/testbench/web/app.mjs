@@ -330,7 +330,7 @@ function key(e) {
   const item = byKey[e.code];
   if (!item) return;
   const down = e.type === "keydown";
-  if (down && (e.ctrlKey || e.altKey || e.metaKey || e.shiftKey || e.target.matches("input, select"))) return;
+  if (down && (e.ctrlKey || e.altKey || e.metaKey || e.shiftKey || e.target.matches("input, select, textarea, [contenteditable=true]"))) return;
   e.preventDefault();
   event(item.id, Number(down), "Key");
 }

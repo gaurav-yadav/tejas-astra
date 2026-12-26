@@ -1,59 +1,44 @@
--- Local instrument artwork exercise. None of these IDs belong to the module.
--- The numbers below are independent display sweeps, never aircraft dynamics.
-local M = {}
-M.controls = {
-    {9001, "panelPower", "Display power", "", "toggle"},
-    {9002, "night", "Night lighting", "", "toggle"},
-    {9003, "hudPower", "HUD power", "", "toggle"},
-    {9004, "lampTest", "Lamp test", "", "hold"},
-    {9051, "brightness", "Display brightness"},
-    {9052, "flood", "Panel light"},
-    {9053, "hudLevel", "HUD brightness"}
-}
-
-function M.new()
-    local byId, held, settings = {}, {}, {
-        panelPower = 1, night = 0, hudPower = 1, lampTest = 0,
-        brightness = 0.9, flood = 0.8, hudLevel = 0.85
-    }
-    for _, row in ipairs(M.controls) do byId[row[1]] = row end
-    local panel = {}
-
-    function panel.control(id) return byId[id] end
-
-    function panel.command(id, value)
-        local row = byId[id]
-        local key, kind = row[2], row[5]
-        if kind == "toggle" then
-            if value == 1 and not held[id] then settings[key] = 1 - settings[key] end
-            held[id] = value == 1 or nil
-        elseif kind == "hold" then
-            settings[key] = value
-        else
-            settings[key] = (value + 1) / 2
-        end
+-- Exercise both callback paths with the exact same command rows and test inputs.
+local host = dofile("production/flight/testbench/host.lua")
+local device, other = host.open(), host.open()
+local path = host.root .. "/Cockpit/Scripts/"
+local defs = dofile(path .. "panel_commands.lua")
+local panel = dofile(path .. "panel_state.lua").new(defs)
+local ids = {}
+for _, group in ipairs({device.defs.buttons, device.defs.axes, defs}) do
+    for _, row in ipairs(group) do
+        assert(not ids[row[1]], "duplicate command ID")
+        ids[row[1]] = true
     end
-
-    function panel.release()
-        held = {}
-        settings.lampTest = 0
-    end
-
-    function panel.read(input)
-        local sample = {
-            iasKt = 120 + input.throttle * 200,
-            verticalSpeedFpm = 1800 * input.pitch,
-            pitchDeg = 15 * input.pitch + 3 * input.trim,
-            bankDeg = 45 * input.roll,
-            altFt = 3200 + 800 * input.pitch,
-            headingDeg = (348 + 60 * input.yaw) % 360,
-            rpmPct = 55 + input.throttle * 45,
-            fuelKg = 1636
-        }
-        for key, value in pairs(settings) do sample[key] = value end
-        return sample
-    end
-
-    return panel
 end
-return M
+
+local function compare()
+    local expected = panel.read(device.values)
+    for name, value in pairs(expected) do
+        assert(device.panel[name] == value, "shared cockpit readback " .. name)
+    end
+    for name in pairs(device.panel) do assert(expected[name] ~= nil, "unknown output " .. name) end
+end
+
+local function apply(id, value)
+    device.command(id, value)
+    panel.command(id, value)
+    device.tick()
+    compare()
+end
+compare()
+for _, row in ipairs(defs) do
+    for _, bad in ipairs({false, {}, 0/0, 2, -2, math.huge, "1"}) do
+        assert(not panel.command(row[1], bad))
+        apply(row[1], bad)
+    end
+    for _, value in ipairs({1, 1, 0, -1, -.5, 0, .5, 1, 0}) do apply(row[1], value) end
+end
+for _, row in ipairs(device.defs.axes) do
+    for i = -10, 10 do apply(row[1], i / 10) end
+end
+assert(other.panel.brightness == .9 and other.panel.iasKt == 120)
+assert(other.panel.panelPower == 1 and other.panel.lampTest == 0)
+device.reset()
+for name, value in pairs(other.panel) do assert(device.panel[name] == value, name) end
+print("Private panel channel, invalid input, callback equality, isolation and reset passed")

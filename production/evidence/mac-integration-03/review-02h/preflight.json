@@ -1,0 +1,90 @@
+{
+  "scope": "offline source inspection",
+  "module": "Tejas-Mk1",
+  "passed": true,
+  "files": [
+    {
+      "path": "Tejas-Mk1/Cockpit/Scripts/command_defs.lua",
+      "bytes": 1583,
+      "sha256": "47ec9c158943ee1c597e907ab846686c255caf9bd006285eaf60daf157332918"
+    },
+    {
+      "path": "Tejas-Mk1/Cockpit/Scripts/controls.lua",
+      "bytes": 1200,
+      "sha256": "e5273e1bd517262bae41c1a43b39b0041b55a9aea8c1c47b10c9e2de7a4535bd"
+    },
+    {
+      "path": "Tejas-Mk1/Cockpit/Scripts/device_init.lua",
+      "bytes": 269,
+      "sha256": "2ff01409f2e0768dd538dcd804db74f7df4058b0983be771012b5d850e53e03a"
+    },
+    {
+      "path": "Tejas-Mk1/Cockpit/Scripts/panel_commands.lua",
+      "bytes": 511,
+      "sha256": "e80766cf5cd08706587f29077e39e336efdc4475ccfadd23b0d80a96fcc83c61"
+    },
+    {
+      "path": "Tejas-Mk1/Cockpit/Scripts/panel_state.lua",
+      "bytes": 1609,
+      "sha256": "d65be3e35388f14ff107746f16219bb5a06994bb85d0ec39ba89c2aea8e3c66d"
+    },
+    {
+      "path": "Tejas-Mk1/Cockpit/Scripts/state.lua",
+      "bytes": 2790,
+      "sha256": "90253ee7a02ec49b7e2ca239bcd5c454dea32c3dfd7e5ab74215a105ac36ebef"
+    },
+    {
+      "path": "Tejas-Mk1/Input/Tejas-Mk1/joystick/default.lua",
+      "bytes": 3643,
+      "sha256": "b67bbf5bcb11c715c321fa0453d35f733738ad7c292b5e39477393813278f642"
+    },
+    {
+      "path": "Tejas-Mk1/Input/Tejas-Mk1/keyboard/default.lua",
+      "bytes": 3635,
+      "sha256": "deddd28584da2a0948fa32df00149b6cc83534e0b0003c402f0ce2b174ea6e6f"
+    },
+    {
+      "path": "Tejas-Mk1/entry.lua",
+      "bytes": 596,
+      "sha256": "526519261806e10df4068462517ac29a5722315490a4d3e635b46a30ee17fec5"
+    }
+  ],
+  "references": [
+    {
+      "from": "Tejas-Mk1/entry.lua",
+      "to": "Tejas-Mk1/Input/Tejas-Mk1/keyboard/default.lua"
+    },
+    {
+      "from": "Tejas-Mk1/entry.lua",
+      "to": "Tejas-Mk1/Input/Tejas-Mk1/joystick/default.lua"
+    },
+    {
+      "from": "Tejas-Mk1/Cockpit/Scripts/controls.lua",
+      "to": "Tejas-Mk1/Cockpit/Scripts/state.lua"
+    },
+    {
+      "from": "Tejas-Mk1/Cockpit/Scripts/controls.lua",
+      "to": "Tejas-Mk1/Cockpit/Scripts/command_defs.lua"
+    },
+    {
+      "from": "Tejas-Mk1/Cockpit/Scripts/controls.lua",
+      "to": "Tejas-Mk1/Cockpit/Scripts/panel_commands.lua"
+    },
+    {
+      "from": "Tejas-Mk1/Cockpit/Scripts/controls.lua",
+      "to": "Tejas-Mk1/Cockpit/Scripts/panel_state.lua"
+    },
+    {
+      "from": "Tejas-Mk1/Cockpit/Scripts/device_init.lua",
+      "to": "Tejas-Mk1/Cockpit/Scripts/command_defs.lua"
+    },
+    {
+      "from": "Tejas-Mk1/Cockpit/Scripts/device_init.lua",
+      "to": "Tejas-Mk1/Cockpit/Scripts/controls.lua"
+    }
+  ],
+  "issues": [],
+  "sourceReview": "PASS",
+  "installation": "BLOCKED · Input study only. Player aircraft and exported model absent.",
+  "simulator": "UNVERIFIED · DCS loading, control delivery, indications and restart require Windows."
+}

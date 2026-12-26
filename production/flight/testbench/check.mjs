@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import "../cockpit/instruments/samples.js";
+import {preflight} from "./preflight.mjs";
 
 const root = fileURLToPath(new URL("../../../", import.meta.url));
 const flight = "production/flight";
@@ -22,28 +23,11 @@ function run(command, args, input = "", timeout = 30000) {
   return result.stdout.trim();
 }
 
-// Inspect paths independently of Lua, even on a case-insensitive Mac volume.
+// Preflight reads the exact on-disk names without executing the candidate.
 function packageFiles() {
-  const path = "production/flight/module/Tejas-Mk1";
-  const required = [
-    "entry.lua", "Cockpit/Scripts/device_init.lua", "Cockpit/Scripts/controls.lua",
-    "Cockpit/Scripts/command_defs.lua", "Cockpit/Scripts/state.lua",
-    "Input/Tejas-Mk1/keyboard/default.lua", "Input/Tejas-Mk1/joystick/default.lua"
-  ];
-  const found = [];
-  function visit(parent) {
-    for (const entry of readdirSync(root + path + "/" + parent, { withFileTypes: true })) {
-      const name = parent + entry.name;
-      if (entry.isDirectory()) visit(name + "/");
-      else {
-        assert.ok(entry.isFile(), "Unsupported entry " + name);
-        found.push(name);
-      }
-    }
-  }
-  visit("");
-  assert.deepEqual(found.sort(), required.sort(), "Unexpected module files or path spelling");
-  return found.length + " source files, exact profile paths, no extra payload";
+  const report = preflight();
+  assert.ok(report.passed, JSON.stringify(report.issues));
+  return report.files.length+" source files, "+report.references.length+" local references. "+report.installation;
 }
 
 function check(name, test) {
@@ -100,6 +84,8 @@ function replay(lua, args) {
 }
 
 check("Module layout", packageFiles);
+check("Preflight negative cases", () => run(process.execPath, [bench + "/test-preflight.mjs"]));
+check("Controller configuration", () => run(process.execPath, [bench + "/test-controller.mjs"]));
 check("Luacheck with Lua 5.1 globals", () => run("luacheck", [
   "--no-config", "--no-default-config", "--no-cache", "--no-color", "--codes",
   "--std", "lua51", flight
@@ -127,6 +113,7 @@ for (const lua of runtimes) {
   check(lua + " replay against display fixtures", () => replay(lua, args));
   check(lua + " profile consistency", () => run(lua, [...args, bench + "/profiles.lua"]));
   check(lua + " module callbacks", () => run(lua, [...args, bench + "/test-module.lua"]));
+  check(lua + " shared panel callbacks", () => run(lua, [...args, bench + "/panel.lua"]));
   check(lua + " cockpit panel", () => run(process.execPath, [bench + "/test-panel.mjs", lua]));
   check(lua + " combined playback", () => run(process.execPath, [bench + "/test-motion.mjs", lua]));
 }
@@ -137,6 +124,7 @@ if (runtimes.length) check("Action inventory", () => run(process.execPath, [
 if (process.argv.includes("--ui")) {
   check("Local server", () => run(process.execPath, [bench + "/test-server.mjs"]));
   check("Interactive cockpit", () => run(process.execPath, [bench + "/test-browser.mjs", "--cockpit"], "", 120000));
+  check("Binding calibration", () => run(process.execPath, [bench + "/test-browser.mjs", "--lab"], "", 120000));
   check("Chrome interaction", () => run(process.execPath, [bench + "/test-browser.mjs"], "", 120000));
 }
 const passed = !checks.some(c => c.status === "FAIL");

@@ -16,6 +16,10 @@ See the [Mac review and screenshots](../evidence/mac-input-01/README.md). Open t
 
 Open the [cockpit](testbench/README.md#interactive-cockpit) to exercise the Lua controls, HUD, five multifunction pages, lighting, power and signal-loss indications. The [checkpoint record](../evidence/mac-cockpit-02/README.md) includes screenshots, test logs and review limits. The H01 panel and r44 runway are static views. This local work does not establish any of the simulator milestones below.
 
+## Phase 3 · Mac integration preparation
+
+The [integration record](../evidence/mac-integration-03/README.md) tracks the shared Lua panel state, [controller calibration](testbench/CONTROLLER.md) and [package preflight](testbench/WINDOWS-CHECKS.md). The module source remains a candidate for offline review. The [Windows control case](FIRST_FLIGHT.md#1-establish-a-control-case) is still required before testing a playable aircraft.
+
 ## Release plan
 
 | Version | Build | What the reviewer should see |
