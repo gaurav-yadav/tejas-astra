@@ -76,3 +76,7 @@ The local cockpit review can proceed without Windows. The following tests need a
 ## Who does what
 
 For the first build, one artist can prepare the cockpit layout and a second agent can trace the two instrument data paths and reuse terms. The coordinator owns the shared scene, integration and version promotion. An independent reviewer checks the integrated result and both sides before the next iteration.
+
+## Phase 5 · Mac cockpit studio
+
+Use [Open Tejas Studio](studio/README.md) for the integrated 3D pilot view and browser camera controls. The [checkpoint record](../evidence/mac-studio-05/README.md) separates Mac observations from work that still needs an export and a Windows simulator run.

@@ -1,0 +1,101 @@
+// These names are also the view identifiers understood by the preview.
+export const views = Object.freeze([
+  "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
+  "Tail", "Underside", "Nose wheels", "Main wheels", "Nose bay", "Canopy", "Canopy hinge", "Air brakes"
+]);
+
+function element(tag, id, text) {
+  const node = document.createElement(tag);
+  if (id) node.id = id;
+  if (text) node.textContent = text;
+  return node;
+}
+
+export function studio({sendView}) {
+  const cockpit = document.getElementById("cockpit");
+  const panel = element("section", "studioPanel");
+  const controls = element("div", "studioControls");
+  const label = element("label", null, "Blender camera");
+  label.htmlFor = "studioView";
+  panel.setAttribute("aria-label", "Blender preview");
+  const select = element("select", "studioView");
+  for (const name of views) {
+    const option = element("option", null, name);
+    option.value = name;
+    select.append(option);
+  }
+  const quick = element("div", "studioQuick");
+  quick.setAttribute("role", "group");
+  quick.setAttribute("aria-label", "Camera shortcuts");
+  const buttons = views.slice(0,5).map((name,i) => {
+    const button = element("button", null, name);
+    button.type = "button";
+    button.dataset.studioView = name;
+    button.title = name + " · Alt+" + (i+1);
+    button.setAttribute("aria-keyshortcuts", "Alt+" + (i+1));
+    const number = element("kbd", null, String(i+1));
+    number.setAttribute("aria-hidden", "true");
+    button.append(number);
+    button.onclick = () => choose(name);
+    quick.append(button);
+    return button;
+  });
+  const info = element("div", "studioInfo");
+  const help = element("p", "studioHelp",
+    "Alt/Option + 1–5 · Keep the Cockpit tab focused and Blender visible. Data is simulated.");
+  const status = element("p", "studioStatus");
+  status.setAttribute("role", "status");
+  select.setAttribute("aria-describedby", help.id);
+  controls.append(label, select, quick);
+  info.append(help, status);
+  panel.append(controls, info);
+  cockpit.querySelector(".pitLayout").before(panel, element("div", "studioExtras"));
+
+  // Only commit the selection when the server accepts it. One request at a
+  // time prevents a late reply from overwriting a more recent selection.
+  let current = views[0], pending = "";
+  function render(error = "") {
+    panel.dataset.phase = pending ? "pending" : error ? "error" : "ready";
+    controls.setAttribute("aria-busy", String(Boolean(pending)));
+    select.value = pending || current;
+    select.disabled = Boolean(pending);
+    for (const button of buttons) {
+      const name = button.dataset.studioView;
+      button.setAttribute("aria-pressed", String(name === current));
+      button.setAttribute("aria-disabled", String(Boolean(pending)));
+      button.toggleAttribute("data-pending", name === pending);
+    }
+    status.textContent = pending ? "Selecting " + pending + "…" : error || current + " selected";
+  }
+  async function choose(name) {
+    if (pending || !views.includes(name)) {
+      select.value = pending || current;
+      return;
+    }
+    if (name === current && panel.dataset.phase === "ready") return;
+    pending = name;
+    render();
+    let error = "";
+    try {
+      await sendView(name);
+      current = name;
+    } catch (reason) {
+      error = "Could not select " + name + ". " + (reason?.message || "Try again.");
+    } finally {
+      pending = "";
+      render(error);
+    }
+  }
+  select.onchange = () => choose(select.value);
+  render();
+
+  // The Mac Option key changes event.key, so match the physical digit.
+  window.addEventListener("keydown", event => {
+    if (!event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.repeat ||
+        event.isComposing || event.defaultPrevented || cockpit.hidden || document.hidden ||
+        event.target.isContentEditable || event.target.closest?.("form, input, select, textarea") ||
+        !/^Digit[1-5]$/.test(event.code)) return;
+    event.preventDefault();
+    choose(views[Number(event.code[5])-1]);
+  });
+}

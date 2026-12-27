@@ -74,6 +74,27 @@ await exercise(async(dir,read)=>{
 });
 console.log("PASS preview session ownership, neutral handoff, stale callbacks, startup failure and shutdown");
 
+await exercise(async (dir,read)=>{
+  let hooks;
+  const session=await startPreview(dir,async(_,listeners)=>{
+    hooks=listeners;
+    return {base:"stub",stop(){}};
+  },true);
+  try {
+    hooks.onState("owner",a,true);
+    hooks.onState("shadow",b,true);
+    assert.equal(hooks.studio.owns("owner"),true);
+    hooks.onClose("owner");
+    hooks.onState("shadow",b,false);
+    assert.equal(hooks.studio.owns("shadow"),false);
+    assert.deepEqual(read().state,neutral);
+    hooks.onState("fresh",b,true);
+    assert.equal(hooks.studio.owns("fresh"),true);
+    assert.deepEqual(read().state,b);
+  } finally {session.stop();}
+});
+console.log("PASS studio reserves pose, camera and screen ownership for one fresh tab");
+
 if (process.argv.includes("--real")) await exercise(async(dir,read)=>{
   const {base,stop}=await startPreview(dir);
   async function post(data,status=200) {

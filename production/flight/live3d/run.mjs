@@ -13,23 +13,29 @@ import assert from "node:assert/strict";
 
 const here=fileURLToPath(new URL(".",import.meta.url));
 const root=fileURLToPath(new URL("../../../",import.meta.url));
-const base=join(root,".research","phase4");
+const studio=process.argv.includes("--studio");
+const base=join(root,".research",studio?"phase5":"phase4");
 const original=join(root,"Tejas-Mk1.blend");
 const source=JSON.parse(readFileSync(join(root,"production/evidence/mk1-exterior/log/V80.json"))).saved;
 const executable=process.env.TEJAS_BLENDER || "/Applications/Blender.app/Contents/MacOS/Blender";
 const args=process.argv.slice(2);
 const test=args.includes("--test") || args.includes("--viewport-test");
 const background=args.includes("--test");
+const minutes=Number(args.find(arg=>arg.startsWith("--minutes="))?.split("=")[1]||0);
+assert.ok(Number.isSafeInteger(minutes) && minutes>=0 && minutes<=720);
+if (minutes) assert.ok(studio && test && args.includes("--browser"));
 const runs=Number(args.find(arg=>arg.startsWith("--rounds="))?.split("=")[1]||1);
 assert.ok(Number.isSafeInteger(runs) && runs>=1 && runs<=10000);
 assert.ok(existsSync(executable),"Set TEJAS_BLENDER to the Blender executable");
 accessSync(executable,constants.X_OK);
 mkdirSync(base,{recursive:true});
+// Run the ownership and raster protocol checks before every studio test.
+if (test && studio) await import("../studio/test-bridge.mjs");
 const startup=new AbortController();
 const cancel=()=>startup.abort();
 process.once("SIGINT",cancel);
 process.once("SIGTERM",cancel);
-const {dir,copy,preview}=await prepare(base,original,source,startPreview,startup.signal);
+const {dir,copy,preview}=await prepare(base,original,source,dir=>startPreview(dir,undefined,studio),startup.signal);
 process.off("SIGINT",cancel);
 process.off("SIGTERM",cancel);
 let stopped=false;
@@ -40,7 +46,7 @@ function stop() {
 }
 const child=spawn(executable,[...(background?["--background"]:[]),
   "--factory-startup","--disable-autoexec",copy,"--python-exit-code","1","--python",
-  join(here,"session.py"),"--",dir,...(test?["--observe"]:[])],
+  join(here,"session.py"),"--",dir,...(studio?["--studio"]:[]),...(test?["--observe"]:[])],
   {stdio:["ignore",2,2],cwd:root,env:{...process.env,TMPDIR:dir+"/"}});
 const exited=once(child,"exit");
 process.once("SIGINT",stop);
@@ -76,11 +82,11 @@ try {
       ["gear100","CTRL_TJ_MainSupport_R"]]) assert.notDeepEqual(matrix(pose,part),matrix("neutral",part));
     if (args.includes("--browser")) {
       const browser=spawn(process.execPath,[join(here,"../testbench/test-browser.mjs"),"--live3d"],{
-        cwd:root,env:{...process.env,TEJAS_LOCAL_TEST:preview.base,TEJAS_OBSERVATIONS:dir},stdio:["ignore",2,2]});
+        cwd:root,env:{...process.env,TEJAS_LOCAL_TEST:preview.base,TEJAS_OBSERVATIONS:dir,TEJAS_STUDIO:studio?"1":"0",TEJAS_MINUTES:String(minutes)},stdio:["ignore",2,2]});
       const [result]=await once(browser,"exit");
       assert.equal(result,0,"Browser path failed");
     }
-    if (!background) {
+    if (!background && (!studio || args.includes("--browser"))) {
       const ready=join(dir,"viewport.png");
       const deadline=Date.now()+10000;
       while (!existsSync(ready) && Date.now()<deadline) await sleep(100);
@@ -93,7 +99,7 @@ try {
         matrices:createHash("sha256").update(JSON.stringify(metrics.transforms)).digest("hex")}))},null,2));
   } else {
     console.log("Open this page in your browser and keep it focused for input:\n"+preview.base+"/#cockpit");
-    console.log("Blender sidebar → Tejas for camera views. Close this Blender copy to finish.");
+    console.log(studio?"Choose a camera in the cockpit tab. Close this Blender copy to finish.":"Blender sidebar → Tejas for camera views. Close this Blender copy to finish.");
     if (process.platform==="darwin") spawn("/usr/bin/open",[preview.base+"/#cockpit"],{stdio:"ignore"}).on("error",console.warn);
   }
   const [code]=await exited;
@@ -106,7 +112,7 @@ try {
   }
   // Remove only a known unchanged temporary copy, never a user's saved edit.
   if(child.exitCode!==null && existsSync(copy) && hash(copy)===source) {
-    for(const file of ["pose.json","observed.json","ready","viewport.png","V80-live.blend"]) {
+    for(const file of ["pose.json","camera.json","displays.rgba","studio.json","snap.json","observed.json","ready","viewport.png","V80-live.blend"]) {
       if(existsSync(join(dir,file))) unlinkSync(join(dir,file));
     }
     if(test && existsSync(join(dir,"quit.blend"))) unlinkSync(join(dir,"quit.blend"));

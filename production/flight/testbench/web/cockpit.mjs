@@ -16,6 +16,7 @@ const sliders = {throttle:"pitThrottle",brightness:"pitBrt",flood:"pitFlood",hud
 const hints = "Select a display to enlarge it. The five buttons above each screen change its page.";
 
 export function cockpit({commands,tap,locked,send,centre}) {
+  let changed;
   const plate=$("pitPlate"), source=$("pitSource"), stick=$("pitStick");
   const canvases={}, originals={}, knobs={}, switches={};
   const defaults=Object.fromEntries(sides.map(key=>[key,key]));
@@ -325,6 +326,7 @@ export function cockpit({commands,tap,locked,send,centre}) {
       ctx.imageSmoothingQuality="high";
       ctx.drawImage(original,0,0,canvas.width,canvas.height);
     }
+    changed?.();
     if (sides.includes(view)) {
       $("activeScreen").textContent=view+" MFD";
       const zoom=$("pitDetail");
@@ -335,5 +337,5 @@ export function cockpit({commands,tap,locked,send,centre}) {
     }
   }
   hint();
-  return {mode,release,reset,render};
+  return {mode,release,reset,render,onPaint:fn=>{changed=fn;}};
 }

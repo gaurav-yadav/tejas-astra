@@ -1,0 +1,179 @@
+"""Session-only cameras, animated cockpit grips and dynamic display textures."""
+import json
+from hashlib import sha256
+from math import radians
+
+import bpy
+import numpy as np
+from mathutils import Matrix, Vector
+
+from views import VIEWS, view
+
+EXTRA = {
+    'Pilot': ((2.913, 0, 2.651), (3.42, 0, 2.463), 18),
+    'Panel': ((3.003, 0, 2.623), (3.38, 0, 2.355), 29),
+    'Chase': ((-16.2, 0, 6.6), (-1, 0, 1.94), 35),
+    'Port wing': ((-5.9, 6.8, 3.87), (-1.2, 1.65, 1.9), 23),
+    'Starboard wing': ((-5.9, -6.8, 3.87), (-1.2, -1.65, 1.9), 23),
+}
+SIDES = ('left', 'centre', 'right')
+
+
+class Studio:
+    def __init__(self, rig, reader, areas):
+        self.rig, self.reader, self.areas = rig, reader, areas
+        self.folder = rig.path.parent
+        self.view = 'Pilot'
+        self.serial = 0
+        self.stamp = None
+        self.refresh = 0
+        # The packed light guide is a shader mask, not keycap paint.
+        for mat in bpy.data.materials:
+            if mat.name.startswith('H01 • Window key'):
+                colors = {'Wine':(.16,.045,.052,1), 'Slate blue':(.05,.10,.16,1),
+                          'Slate':(.095,.11,.125,1), 'Smoke green':(.058,.14,.107,1)}
+                mat.diffuse_color = colors[mat.name.split('  /  ')[-1]]
+                for node in list(mat.node_tree.nodes):
+                    if node.type == 'TEX_IMAGE':
+                        mat.node_tree.nodes.remove(node)
+        self.faces = []
+        self.colors = []
+        self.camera = bpy.data.objects['Review • Eye'].copy()
+        self.camera.data = self.camera.data.copy()
+        self.camera.animation_data_clear()
+        self.camera.data.animation_data_clear()
+        self.camera.parent = None
+        self.camera.name = 'Studio • camera'
+        self.camera.data.passepartout_alpha = 1
+        self.camera.data.show_passepartout = True
+        self.camera.data.shift_x = self.camera.data.shift_y = 0
+        self.camera.data.sensor_width = 36
+        rig.scene.collection.objects.link(self.camera)
+        rig.scene.render.resolution_x, rig.scene.render.resolution_y = 1600, 900
+        rig.scene.camera = self.camera
+        self.grips = {}
+        for name in ('CentreGrip', 'GripCap', 'GripCrown', 'ThumbRest', 'BootBand', 'PowerGrip'):
+            obj = bpy.data.objects['SM_TJ_In_' + name]
+            self.grips[name] = (obj, obj.matrix_world.copy())
+        for side in SIDES:
+            obj = bpy.data.objects['SM_TJ_In_Display_' + side]
+            mesh = obj.data = obj.data.copy()
+            assert len(mesh.vertices) == 4
+            uv = mesh.uv_layers.new(name='Studio')
+            mesh.uv_layers.active = uv
+            for i, loop in enumerate(mesh.loops):
+                vertex = mesh.vertices[loop.vertex_index].co
+                uv.data[i].uv = (float(vertex.y < 0), float(vertex.z > 0))
+            mat = bpy.data.materials.new('Studio • ' + side)
+            mat.use_nodes = True
+            nodes = mat.node_tree.nodes
+            image = bpy.data.images.new('Studio • ' + side, 256, 256, alpha=False)
+            texture = nodes.new('ShaderNodeTexImage')
+            texture.image = image
+            nodes.active = texture
+            bsdf = nodes.get('Principled BSDF')
+            mat.node_tree.links.new(texture.outputs['Color'],bsdf.inputs['Emission Color'])
+            bsdf.inputs['Emission Strength'].default_value = 1.0
+            mesh.materials.clear()
+            mesh.materials.append(mat)
+            self.faces.append(image)
+        self.last = None
+        self.animate()
+
+    def animate(self):
+        s = self.rig.state
+        pose = s['pitch'], s['roll'], s['throttle']
+        if self.last == pose:
+            return False
+        self.last = pose
+        pivot = Matrix.Translation((3.282,0,2.19))
+        tilt = (pivot @ Matrix.Rotation(radians(13*s['roll']),4,'X') @
+                Matrix.Rotation(radians(-11*s['pitch']),4,'Y') @ pivot.inverted())
+        for name, (obj, rest) in self.grips.items():
+            motion = Matrix.Translation((.055*s['throttle'],0,0)) if name=='PowerGrip' else tilt
+            obj.matrix_world = motion @ rest
+        return True
+
+    def frame(self, area):
+        space = area.spaces.active
+        space.show_region_ui = False
+        space.shading.color_type = 'TEXTURE' if self.view in ('Pilot','Panel') else 'MATERIAL'
+        if self.view not in EXTRA:
+            view(area,self.view)
+            return
+        eye, focus, lens = EXTRA[self.view]
+        cam = self.camera
+        cam.location = eye
+        cam.rotation_euler = (Vector(focus)-Vector(eye)).to_track_quat('-Z','Y').to_euler()
+        cam.data.lens = lens
+        space.camera = cam
+        region = space.region_3d
+        region.view_camera_offset = (0,0)
+        region.view_camera_zoom = 29.29
+        region.view_perspective = 'CAMERA'
+        area.tag_redraw()
+
+    def update_faces(self):
+        path = self.folder / 'displays.rgba'
+        try:
+            stat = path.stat()
+            stamp = (stat.st_ino,stat.st_mtime_ns) if self.reader.active else None
+        except FileNotFoundError:
+            stamp = None
+        if stamp == self.stamp:
+            return False
+        try:
+            raw = path.read_bytes() if stamp else bytes(3*256*256*4)
+        except FileNotFoundError:
+            return False
+        if len(raw)!=3*256*256*4:
+            return False
+        self.stamp = stamp
+        pixels = np.frombuffer(raw,dtype=np.uint8).reshape(3,256,256,4)
+        self.colors = []
+        for image, data in zip(self.faces,pixels):
+            values = np.ascontiguousarray(data[::-1],dtype=np.float32)/255
+            values[:,:,3] = 1
+            image.pixels.foreach_set(values.ravel())
+            image.update()
+            image.gl_free()
+            obj = bpy.data.objects['SM_TJ_In_Display_' + SIDES[len(self.colors)]]
+            obj.data.update()
+            obj.active_material.update_tag()
+            obj.update_tag(refresh={'DATA'})
+            self.colors.append(sha256(data).hexdigest()[:16])
+        return True
+
+    def tick(self):
+        changed = self.animate()
+        path = self.folder / 'camera.json'
+        if path.exists():
+            data = json.loads(path.read_bytes())
+            name = data['view']
+            if data['serial']>self.serial and (name in EXTRA or name in VIEWS):
+                self.view,self.serial = name,data['serial']
+                for area in self.areas():
+                    self.frame(area)
+                changed = True
+        changed |= self.update_faces()
+        if changed:
+            self.refresh = 4
+        if self.refresh:
+            self.refresh -= 1
+            for area in self.areas():
+                area.tag_redraw()
+        if self.reader.diagnostics:
+            if changed or not (self.folder/'studio.json').exists():
+                bpy.context.view_layer.update()
+                message = dict(view=self.view,serial=self.serial,faces=self.colors,
+                               linked=bool(self.stamp),grips={name:list(obj.matrix_world.translation)
+                               for name,(obj,rest) in self.grips.items()})
+                temp = self.folder/'studio.tmp'
+                temp.write_text(json.dumps(message))
+                temp.replace(self.folder/'studio.json')
+            if (self.folder/'snap.json').exists() and not bpy.app.background:
+                area = max(self.areas(),key=lambda a:a.width*a.height)
+                with bpy.context.temp_override(window=bpy.context.window_manager.windows[0],area=area):
+                    bpy.ops.screen.screenshot_area(filepath=str(self.folder/'screen.png'))
+                    (self.folder/'screen.png').replace(self.folder/'viewport.png')
+                    (self.folder/'snap.json').unlink()

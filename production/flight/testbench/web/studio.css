@@ -1,0 +1,44 @@
+#studioPanel {
+  margin-bottom:14px; padding:11px 15px; border:1px solid var(--rule);
+  border-radius:12px; background:var(--panel);
+}
+#studioControls,#studioInfo {display:flex; align-items:center; gap:12px}
+#studioControls label {
+  font:11px/1.5 var(--mono); text-transform:uppercase; letter-spacing:1px; color:var(--accent);
+}
+#studioView {min-width:160px; min-height:40px; font-weight:550}
+#studioQuick {
+  display:flex; gap:4px; padding:3px; border-radius:9px; background:#0e1419;
+  flex:1; margin-left:8px;
+}
+#studioQuick button {
+  display:flex; flex:auto; justify-content:center; align-items:center; gap:8px;
+  min-height:36px; padding:6px 9px; border:1px solid transparent;
+}
+#studioQuick kbd {padding:2px 4px; min-width:20px; font-size:11px}
+#studioQuick [aria-pressed=true] {border-color:#578473}
+#studioQuick [aria-pressed=true] kbd {background:#22332e; color:var(--glow); border-color:#50806f}
+#studioQuick [aria-disabled=true] {cursor:progress}
+#cockpit #studioQuick [data-pending] {border-color:var(--accent); color:var(--accent); background:#322b23}
+#studioInfo {margin-top:7px; justify-content:space-between; flex-wrap:wrap; row-gap:4px}
+#studioHelp {font-size:13px}
+#studioStatus {font:12px/1.5 var(--mono); color:var(--glow); overflow-wrap:anywhere}
+#studioPanel[data-phase=pending] #studioStatus {color:var(--accent)}
+#studioPanel[data-phase=error] #studioStatus {color:#ffab99}
+@media (max-width:1020px) {
+  #studioControls {display:grid; grid-template-columns:auto minmax(0,1fr); gap:8px 14px}
+  #studioView {min-width:0}
+  #studioQuick {grid-column:1/-1; margin:0}
+  #studioQuick button {min-height:40px; padding:5px}
+}
+@media (max-width:650px) {
+  #studioPanel {padding:11px}
+  #studioQuick {display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:3px}
+  #studioQuick button {grid-column:span 2; gap:5px; padding:4px 1px}
+  #studioQuick button:nth-child(n+4) {grid-column:span 3}
+  #studioControls label {letter-spacing:.4px}
+}
+@media (max-width:380px) {
+  #studioControls {grid-template-columns:minmax(0,1fr); gap:6px}
+  #studioQuick kbd {display:none}
+}

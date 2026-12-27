@@ -1,0 +1,132 @@
+// Standalone Node interaction checks for the browser camera strip.
+import assert from "node:assert/strict";
+import {studio, views} from "../testbench/web/studio.mjs";
+
+const expected = [
+  "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
+  "Tail", "Underside", "Nose wheels", "Main wheels", "Nose bay", "Canopy", "Canopy hinge", "Air brakes"
+];
+assert.deepEqual(views,expected);
+
+class Element {
+  constructor(tag) {
+    this.tag = tag;
+    this.children = [];
+    this.dataset = {};
+    this.attributes = {};
+  }
+  append(...children) { this.children.push(...children); }
+  setAttribute(key,value) { this.attributes[key] = value; }
+  toggleAttribute(key,on) {
+    if (on) this.attributes[key] = "";
+    else delete this.attributes[key];
+  }
+  closest(selector) { return selector.split(", ").includes(this.tag) ? this : null; }
+  find(id) { return this.id === id ? this : this.children.map(child=>child.find(id)).find(Boolean); }
+}
+const cockpit = new Element("section"), layout = new Element("div");
+cockpit.id = "cockpit";
+cockpit.append(layout);
+cockpit.querySelector = selector => selector === ".pitLayout" ? layout : null;
+layout.before = (...items) => cockpit.children.unshift(...items);
+const byId = id => cockpit.find(id);
+const listeners = {};
+globalThis.document = {createElement:tag=>new Element(tag), getElementById:byId};
+globalThis.window = {addEventListener(type,fn) {listeners[type] = fn;}};
+
+const sent = [];
+let accept, reject;
+studio({sendView(name) {
+  sent.push(name);
+  return new Promise((resolve,fail)=>{accept=resolve; reject=fail;});
+}});
+const panel = byId("studioPanel"), select = byId("studioView"), status = byId("studioStatus");
+const quick = byId("studioQuick").children;
+assert.deepEqual(cockpit.children,[panel,byId("studioExtras"),layout]);
+assert.equal(byId("studioExtras").children.length,0);
+assert.deepEqual(select.children.map(item=>item.value),expected);
+assert.deepEqual(quick.map(b=>b.dataset.studioView),expected.slice(0,5));
+assert.ok(quick.every((b,i)=>b.attributes["aria-keyshortcuts"]==="Alt+"+(i+1)));
+assert.equal(status.attributes.role,"status");
+assert.equal(select.value,"Pilot");
+assert.equal(quick[0].attributes["aria-pressed"],"true");
+assert.equal(sent.length,0);
+
+function key(n, options = {}) {
+  let prevented = false;
+  listeners.keydown({
+    code:"Digit"+n, key:"¡", altKey:true, target:cockpit,
+    preventDefault() { prevented=true; }, ...options
+  });
+  return prevented;
+}
+for (const options of [
+  {altKey:false},{shiftKey:true},{ctrlKey:true},{metaKey:true},{isComposing:true},{defaultPrevented:true},
+  {repeat:true},{code:"Numpad1"},{code:"Digit10"},{target:{isContentEditable:true}},
+  ...["input","select","textarea","form"].map(tag=>({target:new Element(tag)}))
+]) assert.equal(key(2,options),false);
+for (const target of [document,cockpit]) {
+  target.hidden = true;
+  assert.equal(key(2),false);
+  target.hidden = false;
+}
+assert.equal(key(6),false);
+await quick[0].onclick();
+assert.deepEqual(sent,[]);
+
+const first = quick[2].onclick();
+assert.equal(panel.dataset.phase,"pending");
+assert.equal(byId("studioControls").attributes["aria-busy"],"true");
+assert.match(status.textContent,/Selecting Chase/);
+assert.ok(select.disabled && quick.every(b=>b.attributes["aria-disabled"] === "true"));
+assert.equal(quick[0].attributes["aria-pressed"],"true");
+assert.ok("data-pending" in quick[2].attributes);
+await quick[3].onclick();
+key(2);
+assert.deepEqual(sent,["Chase"]);
+accept();
+await first;
+assert.equal(panel.dataset.phase,"ready");
+assert.equal(select.value,"Chase");
+assert.equal(quick[2].attributes["aria-pressed"],"true");
+assert.ok(!("data-pending" in quick[2].attributes));
+
+select.value = "Nose bay";
+const failed = select.onchange();
+reject(new Error("Preview offline."));
+await failed;
+assert.equal(panel.dataset.phase,"error");
+assert.equal(status.textContent,"Could not select Nose bay. Preview offline.");
+assert.equal(select.value,"Chase");
+assert.equal(select.disabled,false);
+assert.equal(quick[2].attributes["aria-pressed"],"true");
+select.value = "Nose bay";
+const retry = select.onchange();
+accept();
+await retry;
+assert.equal(panel.dataset.phase,"ready");
+assert.equal(select.value,"Nose bay");
+assert.ok(quick.every(b=>b.attributes["aria-pressed"]==="false"));
+const count = sent.length;
+select.value = "Unknown";
+await select.onchange();
+assert.equal(sent.length,count);
+assert.equal(select.value,"Nose bay");
+
+for (let i=0;i<5;i++) {
+  assert.ok(key(i+1));
+  assert.equal(sent.at(-1),expected[i]);
+  accept();
+  await Promise.resolve();
+  assert.equal(select.value,expected[i]);
+  assert.equal(quick[i].attributes["aria-pressed"],"true");
+}
+for (const name of expected.slice(5)) {
+  select.value = name;
+  const change = select.onchange();
+  assert.equal(sent.at(-1),name);
+  accept();
+  await change;
+  assert.equal(status.textContent,name+" selected");
+}
+console.log("PASS studio · 15 views, 5 shortcuts, focus guards, pending, failure and retry");

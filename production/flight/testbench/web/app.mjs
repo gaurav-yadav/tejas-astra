@@ -21,6 +21,7 @@ const commands = ["gear", "canopy", "airbrake", "light"];
 const film = el("film");
 const held = new Map();
 const pending = [];
+let studioOn=false;
 let tape, pit, id, state, catalog, byName, byId, byKey, pad;
 let connected = false, busy = false, paused = false, step = false, view = "gear", tab = "inputs";
 let cycle = 0, selected = [], queued = [], action = "", targetFrame = 241, lastFrame = 0;
@@ -87,7 +88,7 @@ function render() {
   if (!state) return;
   renderFilm();
   renderScreens();
-  if (tab === "cockpit") pit?.render(state, cycle);
+  if (tab === "cockpit" || studioOn) pit?.render(state, cycle);
   for (const name of commands) {
     const button = el(name), on = Boolean(state[name]);
     const progress = ["canopy", "airbrake"].includes(name) ?
@@ -292,7 +293,7 @@ async function update(time) {
       state = result;
       tape.received(packet, result, sent, frame, final);
       if (packet.op==="select") {
-        if (tab==="cockpit") pit.render(state,cycle);
+        if (tab==="cockpit" || studioOn) pit.render(state,cycle);
         return;
       }
       if (advance) cycle += advance;
@@ -475,10 +476,18 @@ async function connect() {
     pit = cockpit({
       commands:data.panel, tap, locked, send:(name,value)=>event(byName[name].id,value), centre
     });
+    if (data.studio) {
+      studioOn=true;
+      const {studio}=await import("./studio.mjs");
+      const {mirror}=await import("./mirror.mjs");
+      studio({sendView:view=>post({op:"view",view})});
+      pit.onPaint(mirror(id,()=>connected));
+    }
     tape = recorder(complete, state, {reset, refresh:mode, finish:finishSession});
     initControls();
     pad = gamepad(catalog, (id, value) => event(id, value, "Pad"), release, locked);
-    el("status").textContent = data.version + " · Local";
+    el("status").textContent = data.studio===false ? "Independent tab · Reload after closing Studio" :
+      data.version + " · Local";
     document.body.dataset.online = "true";
     connected = true;
     if (data.leaseMs) {

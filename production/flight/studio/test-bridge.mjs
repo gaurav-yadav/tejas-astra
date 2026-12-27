@@ -1,0 +1,147 @@
+// Exercise the real loopback server, Lua tabs and on-disk bridge in isolation.
+import assert from "node:assert/strict";
+import {once} from "node:events";
+import {existsSync, mkdtempSync, readFileSync, readdirSync, rmSync} from "node:fs";
+import {request} from "node:http";
+import {tmpdir} from "node:os";
+import {join} from "node:path";
+import {startPreview} from "../live3d/stream.mjs";
+import {views} from "../testbench/web/studio.mjs";
+
+// Distinguish each of the three 256-square RGBA screens, including all bytes.
+const size = 3 * 256 * 256 * 4;
+const a = Buffer.alloc(size);
+for (let i=0; i<size; i++) a[i] = (i % 251 + Math.floor(3*i/size)) % 256;
+const b = Buffer.from(a);
+b[0] ^= 255;
+b[size-1] ^= 255;
+
+async function exercise(enabled) {
+  const dir = mkdtempSync(join(tmpdir(),"tejas-studio-http-"));
+  const path = name => join(dir,name);
+  const json = name => JSON.parse(readFileSync(path(name),"utf8"));
+  const screen = () => readFileSync(path("displays.rgba"));
+  const checkScreen = expected => assert.ok(screen().equals(expected), "Unexpected display bytes");
+  let preview, upload;
+  try {
+    preview = await startPreview(dir, undefined, enabled);
+    const {base} = preview;
+    assert.match(base,/^http:\/\/127\.0\.0\.1:\d+$/);
+    async function post(route, body, headers, status) {
+      const response = await fetch(base + route, {
+        method:"POST", body, headers:{Origin:base,...headers},
+        signal:AbortSignal.timeout(5000), redirect:"error"
+      });
+      const message = await response.json();
+      assert.equal(response.status,status,route + " expected HTTP " + status + ", got " + response.status);
+      return message;
+    }
+    const device = (packet,status=200,headers={}) => post("/device",JSON.stringify(packet),
+      {"Content-Type":"application/json",...headers},status);
+    const open = () => device({op:"open",panel:true});
+    const close = id => device({op:"close",id});
+    const view = (id,name,status,headers) => device({op:"view",view:name,id},status,headers);
+    const binary = id => ({"Content-Type":"application/octet-stream","X-Session":id});
+    const displays = (id,data,status=200,headers={}) => post("/displays",data,{...binary(id),...headers},status);
+    const first = await open();
+    const roll = first.catalog.find(row=>row.name==="roll").id;
+    const step = (id,value) => device({op:"step",id,ticks:1,events:[[roll,value]]});
+    await step(first.id,0.5);
+    assert.equal(json("pose.json").state.roll,0.5);
+    if (!enabled) {
+      assert.equal(first.studio,undefined);
+      await view(first.id,"Panel",400);
+      await displays(first.id,a,404);
+      await close(first.id);
+      assert.equal(json("pose.json").state.roll,0);
+      assert.deepEqual(readdirSync(dir),["pose.json"]);
+      return;
+    }
+
+    const second = await open();
+    assert.notEqual(first.id,second.id);
+    assert.equal(first.studio,true);
+    assert.equal(second.studio,false);
+    assert.equal((await step(second.id,-1)).roll,-1);
+    assert.equal(json("pose.json").state.roll,0.5);
+    let serial=0;
+    for (const name of views) {
+      await view(first.id,name);
+      assert.deepEqual(json("camera.json"),{view:name,serial:++serial});
+    }
+    await displays(first.id,a);
+    checkScreen(a);
+    await displays(first.id,a);
+    checkScreen(a);
+    await displays(first.id,b);
+    checkScreen(b);
+    for (const name of ["pilot","unknown","",["Pilot"],{},null,17,undefined])
+      await view(first.id,name,400);
+    await view(first.id,"Chase",403,{Origin:"null"});
+    await view(second.id,"Panel",400);
+    await displays(second.id,a,403);
+    await displays("unknown",a,403);
+    await displays(first.id,a,403,{Origin:"null"});
+    await displays(first.id,a,403,{"Content-Type":"application/json"});
+    await post("/displays",a,{"Content-Type":"application/octet-stream"},403);
+    for (const bad of [Buffer.alloc(0),a.subarray(0,size-1),Buffer.alloc(size+1)])
+      await displays(first.id,bad,400);
+    for (const file of ["camera.json","displays.rgba"]) {
+      const res=await fetch(base+"/"+file);
+      assert.equal(res.status,404);
+      await res.text();
+    }
+    assert.deepEqual(json("camera.json"),{view:views.at(-1),serial});
+    checkScreen(b);
+
+    assert.deepEqual(json("camera.json"),{view:views.at(-1),serial});
+    assert.equal(json("pose.json").state.roll,0.5);
+    checkScreen(b);
+
+    // Ensure an upload accepted before handoff cannot overwrite the new tab.
+    upload=request(base+"/displays",{method:"POST",headers:{
+      ...binary(first.id),Origin:base,"Content-Length":size,Expect:"100-continue"
+    },signal:AbortSignal.timeout(5000)});
+    const response=once(upload,"response");
+    const started=once(upload,"continue");
+    upload.flushHeaders();
+    await started;
+    upload.write(a.subarray(0,128));
+    await close(first.id);
+    assert.equal(json("pose.json").state.roll,0);
+    assert.equal(existsSync(path("displays.rgba")),false);
+    assert.deepEqual(json("camera.json"),{view:"Pilot",serial:++serial});
+    await view(first.id,"Chase",410);
+    await displays(first.id,a,403);
+    assert.equal((await step(second.id,0.75)).roll,0.75);
+    assert.equal(json("pose.json").state.roll,0);
+    await view(second.id,"Panel",400);
+    await close(second.id);
+    const next=await open();
+    assert.equal(next.studio,true);
+    assert.notEqual(next.id,first.id);
+    await view(next.id,"Panel");
+    // Reuse the previous owner's last image to exercise the cleared cache.
+    await displays(next.id,b);
+    checkScreen(b);
+    upload.end(a.subarray(128));
+    const [late]=await response;
+    late.resume();
+    assert.equal(late.statusCode,409);
+    assert.deepEqual(json("camera.json"),{view:"Panel",serial:++serial});
+    checkScreen(b);
+    await close(next.id);
+    assert.equal(existsSync(path("displays.rgba")),false);
+    assert.deepEqual(json("camera.json"),{view:"Pilot",serial:++serial});
+    assert.deepEqual(readdirSync(dir).sort(),["camera.json","pose.json"]);
+  } finally {
+    upload?.destroy();
+    await preview?.stop();
+    rmSync(dir,{recursive:true,force:true});
+  }
+}
+
+await exercise(true);
+await exercise(false);
+console.log("PASS studio HTTP · " + views.length + " cameras, exact RGBA bytes, malformed requests, origin, " +
+  "tab isolation, stale upload, fresh owner and ordinary preview");

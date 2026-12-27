@@ -72,6 +72,13 @@ def areas():
                 yield area
 
 
+studio = None
+if '--studio' in args:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'studio'))
+    from viewport import Studio
+    studio = Studio(rig, reader, areas)
+
+
 def configure():
     for cls in (TJ_OT_Frame, TJ_OT_Roller, TJ_PT_Preview):
         bpy.utils.register_class(cls)
@@ -89,7 +96,7 @@ def configure():
         space.shading.cavity_type = 'WORLD'
         space.shading.show_specular_highlight = True
         space.show_region_ui = True
-        view(area, "Exterior")
+        studio.frame(area) if studio else view(area, "Exterior")
     bpy.context.workspace.status_text_set('Tejas Mk1   /   Switch to the browser for inputs   •   N sidebar → Tejas for views')
     bpy.data.objects['Studio • matte sweep'].hide_set(True)
 
@@ -100,6 +107,8 @@ def update():
             return None
         prior = reader.status, reader.seq
         reader.tick()
+        if studio:
+            studio.tick()
         if prior != (reader.status, reader.seq):
             for area in areas():
                 area.tag_redraw()
@@ -120,11 +129,16 @@ if bpy.app.background:
         if time.monotonic() - reader.seen > 60:
             raise TimeoutError("Preview publisher timed out")
         reader.tick()
+        if studio:
+            studio.tick()
         time.sleep(1/48)
 else:
     configure()
     def select_tab():
         for area in areas():
+            if studio:
+                studio.frame(area)
+                continue
             view(area, 'Exterior')
             for region in area.regions:
                 if region.type == 'UI' and hasattr(region, "active_panel_category"):
@@ -132,7 +146,7 @@ else:
                     region.tag_redraw()
     bpy.app.timers.register(select_tab, first_interval=.7)
     bpy.app.timers.register(update)
-    if reader.diagnostics:
+    if reader.diagnostics and not studio:
         def capture_viewport():
             window = bpy.context.window_manager.windows[0]
             area = max(areas(), key=lambda area: area.width * area.height)

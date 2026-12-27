@@ -24,7 +24,8 @@ def checked(data):
 def check_copy():
     path = Path(bpy.data.filepath).resolve()
     root = Path(__file__).resolve().parents[3]
-    if (path.name != "V80-live.blend" or not path.is_relative_to(root / ".research" / "phase4")
+    if (path.name != "V80-live.blend" or not any(path.is_relative_to(root / ".research" / p)
+            for p in ("phase4","phase5"))
             or path.samefile(root / "Tejas-Mk1.blend") or sha256(path.read_bytes()).hexdigest() != V80):
         raise RuntimeError("Expected an isolated, byte-identical V80 preview copy.")
     return path

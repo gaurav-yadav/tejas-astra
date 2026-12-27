@@ -10,9 +10,10 @@ import { root } from "./channel.mjs";
 
 const feature = ["--lab","--clicks","--startup","--replay","--limit","--files"].find(flag=>process.argv.includes(flag));
 const phase3 = Boolean(feature);
+const studio = process.env.TEJAS_STUDIO==="1";
 const live = process.argv.includes("--live3d");
 const panel = live || phase3 || process.argv.includes("--cockpit");
-const out = join(root, live ? ".research/phase4/browser" : phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
+const out = join(root, live && studio ? ".research/phase5/browser" : live ? ".research/phase4/browser" : phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
 mkdirSync(out, {recursive:true});
 const profile = mkdtempSync(join(out, "chrome-"));
 const {base, stop} = live ? {base:process.env.TEJAS_LOCAL_TEST, stop:()=>{}} : await start();
@@ -86,7 +87,7 @@ try {
   if (panel) {
     const utils={click,js,until,shot,key,call,sleep,profile};
     if (live) {
-      const {testLive}=await import("../live3d/test-browser-link.mjs");
+      const {testLive}=await import(studio?"../studio/test-browser.mjs":"../live3d/test-browser-link.mjs");
       await testLive(utils, process.env.TEJAS_OBSERVATIONS);
     } else if (phase3) {
       const name={"--lab":"calibration","--clicks":"clicks","--startup":"startup",

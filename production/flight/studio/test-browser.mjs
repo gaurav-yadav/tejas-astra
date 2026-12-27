@@ -1,0 +1,89 @@
+import assert from "node:assert/strict";
+import {join} from "node:path";
+import {existsSync,writeFileSync,readFileSync,copyFileSync} from "node:fs";
+import {views} from "../testbench/web/studio.mjs";
+
+export async function testLive({js,click,until,shot,sleep,key},folder) {
+  const file=join(folder,"studio.json");
+  const read=()=>JSON.parse(readFileSync(file));
+  async function wait(condition) {
+    const end=Date.now()+8000;
+    while (Date.now()<end) {
+      if (existsSync(file) && condition(read())) return read();
+      await sleep(55);
+    }
+    throw Error("Studio timeout "+condition+" at "+JSON.stringify(read()));
+  }
+  async function select(name) {
+    await js('studioView.value='+JSON.stringify(name)+';studioView.onchange()');
+    await wait(s=>s.view===name);
+    await until("studioPanel.dataset.phase==='ready'");
+  }
+  async function snap(name) {
+    if(readFileSync(join(folder,"ready"),"utf8")!=="viewport") return;
+    await sleep(1250);
+    const request=join(folder,"snap.json");
+    writeFileSync(request,"{}");
+    await wait(()=>!existsSync(request));
+    copyFileSync(join(folder,"viewport.png"),join(folder,"..",name+".png"));
+  }
+  await until("document.querySelector('#studioPanel')");
+  const base=await wait(s=>s.linked && new Set(s.faces).size===3);
+  assert.equal(base.view,"Pilot");
+  const duration=Number(process.env.TEJAS_MINUTES||0);
+  if (duration) {
+    const begin=performance.now();
+    const end=begin+duration*60000;
+    let rounds=0;
+    const actions=["ArrowRight","ArrowLeft","ArrowUp","ArrowDown"];
+    const observed=()=>JSON.parse(readFileSync(join(folder,"observed.json")));
+    const neutral=observed().metrics.transforms;
+    while(performance.now()<end) {
+      const at=performance.now();
+      const code=actions[rounds%4];
+      await select(views[(rounds+1)%views.length]);
+      await key(code,true);
+      await wait(s=>Math.hypot(...s.grips.GripCap.map((v,i)=>v-base.grips.GripCap[i]))>.01 &&
+        s.faces[0]!==base.faces[0] && s.linked);
+      assert.notDeepEqual(observed().metrics.transforms.CTRL_TJ_InnerEdge_L,neutral.CTRL_TJ_InnerEdge_L);
+      await key(code,false);
+      await wait(s=>Math.hypot(...s.grips.GripCap.map((v,i)=>v-base.grips.GripCap[i]))<1e-5 &&
+        s.faces[0]===base.faces[0] && s.linked);
+      assert.deepEqual(observed().metrics.transforms,neutral);
+      if (rounds%15===14) {
+        await click("#cold");
+        await wait(s=>new Set(s.faces).size===1);
+        await click("#start");
+        await until("sequence.dataset.stage==='2'",9000);
+        await wait(s=>s.faces[0]===base.faces[0]);
+      }
+      rounds++;
+      if(rounds%60===0) console.error("PASS studio endurance",rounds,"at",new Date().toISOString());
+      await sleep(Math.max(0,Math.min(end,at+5000)-performance.now()));
+    }
+    console.error("PASS studio endurance",rounds,"camera, grip, surface, texture and return cycles",Math.round(performance.now()-begin),"ms");
+    if(readFileSync(join(folder,"ready"),"utf8")==="viewport") await snap("Endurance");
+    return;
+  }
+  await shot("camera",1400,1080);
+  await snap("Pilot");
+  for (const name of views.slice(1)) {
+    await select(name);
+    if (views.indexOf(name)<6) await snap(name.replaceAll(" ","-"));
+  }
+  await select("Panel");
+  await key("ArrowRight",true);
+  await wait(s=>s.grips.GripCap[1]<base.grips.GripCap[1]-.01);
+  await snap("Roll");
+  await key("ArrowRight",false);
+  await wait(s=>Math.abs(s.grips.GripCap[1]-base.grips.GripCap[1])<1e-5);
+  await click("#cold");
+  await wait(s=>new Set(s.faces).size===1);
+  await snap("Cold");
+  await click("#start");
+  await until("sequence.dataset.stage==='2'");
+  await wait(s=>new Set(s.faces).size===3);
+  await snap("Restart");
+  await shot("narrow",390,920);
+  console.error("PASS 15 camera presets, three distinct Blender textures, stick motion and return, cold and start");
+}

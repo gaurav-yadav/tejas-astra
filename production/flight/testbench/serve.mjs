@@ -10,6 +10,9 @@ import { archive } from "./archive.mjs";
 const files = new Map([
   ["/", ["web/index.html", "text/html; charset=utf-8"]],
   ["/bench.css", ["web/bench.css", "text/css"]],
+  ["/studio.css", ["web/studio.css", "text/css"]],
+  ["/studio.mjs", ["web/studio.mjs", "text/javascript"]],
+  ["/mirror.mjs", ["web/mirror.mjs", "text/javascript"]],
   ["/cockpit.css", ["web/cockpit.css", "text/css"]],
   ["/cockpit.mjs", ["web/cockpit.mjs", "text/javascript"]],
   ["/instruments.mjs", ["web/instruments.mjs", "text/javascript"]],
@@ -86,7 +89,7 @@ export function runtime() {
   throw new Error("Lua unavailable. Check PATH for lua or luajit.");
 }
 
-export async function start(lua = runtime(), {onState, onClose, leaseMs} = {}) {
+export async function start(lua = runtime(), {onState, onClose, leaseMs, studio} = {}) {
   const sessions = new Map();
   let base;
   function remove(id) {
@@ -110,6 +113,21 @@ export async function start(lua = runtime(), {onState, onClose, leaseMs} = {}) {
     if (["GET", "HEAD"].includes(req.method) && files.has(req.url)) {
       return asset(req, res, files.get(req.url));
     }
+    if (studio && req.url === "/displays") {
+      const id=req.headers["x-session"];
+      if (req.method!=="POST" || req.headers.origin!==base ||
+          req.headers["content-type"]!=="application/octet-stream" || !studio.owns(id))
+        return send(403,"No preview link");
+      if (Number(req.headers["content-length"])!==studio.bytes) return send(400,"Wrong display size");
+      const chunks=[];
+      let length=0;
+      for await (const chunk of req) {
+        length+=chunk.length;
+        if (length>studio.bytes) return send(413,"Oversize display");
+        chunks.push(chunk);
+      }
+      return studio.display(id,Buffer.concat(chunks)) ? send(200,{}) : send(409,"Preview changed");
+    }
     if (req.url !== "/device") return send(404, "Unknown resource");
     if (req.method !== "POST" || req.headers.origin !== base ||
         req.headers["content-type"] !== "application/json") return send(403, "Use the local bench");
@@ -132,9 +150,9 @@ export async function start(lua = runtime(), {onState, onClose, leaseMs} = {}) {
         const panel = data.panel === true ? await channel.catalog(true) : [];
         session.catalog = [...catalog, ...panel];
         const state = await channel.read("reset");
-        onState?.(id, state);
+        onState?.(id, state, true);
         session.busy = false;
-        return send(200, { id, catalog, panel, version: lua.version, state, leaseMs });
+        return send(200, { id, catalog, panel, version: lua.version, state, leaseMs, studio:studio?.owns(id) });
       } catch (error) {
         remove(id);
         throw error;
@@ -149,6 +167,9 @@ export async function start(lua = runtime(), {onState, onClose, leaseMs} = {}) {
     if (leaseMs && data.op === "pulse") {
       session.last = Date.now();
       return send(200, {});
+    }
+    if (studio && data.op==="view") {
+      return studio.select(data.id,data.view) ? send(200,{}) : send(400,"Invalid preview request");
     }
     if (session.busy) return send(409, "Request in progress");
     const line = data.op === "select" ? selection(data, session.catalog) :
