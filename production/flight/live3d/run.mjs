@@ -83,7 +83,7 @@ try {
       ["gear100","CTRL_TJ_MainSupport_R"]]) assert.notDeepEqual(matrix(pose,part),matrix("neutral",part));
     if (args.includes("--browser")) {
       const browser=spawn(process.execPath,[join(here,"../testbench/test-browser.mjs"),"--live3d"],{
-        cwd:root,env:{...process.env,TEJAS_LOCAL_TEST:preview.base,TEJAS_OBSERVATIONS:dir,TEJAS_STUDIO:studio?"1":"0",TEJAS_MINUTES:String(minutes),TEJAS_FUEL:args.includes("--fuel-test")?"1":"0"},stdio:["ignore",2,2]});
+        cwd:root,env:{...process.env,TEJAS_LOCAL_TEST:preview.base,TEJAS_OBSERVATIONS:dir,TEJAS_STUDIO:studio?"1":"0",TEJAS_MINUTES:String(minutes),TEJAS_EFFECTS:args.includes("--effects-test")?"1":"0",TEJAS_FUEL:args.includes("--fuel-test")?"1":"0"},stdio:["ignore",2,2]});
       const [result]=await once(browser,"exit");
       assert.equal(result,0,"Browser path failed");
     }
@@ -113,7 +113,7 @@ try {
   }
   // Remove only a known unchanged temporary copy, never a user's saved edit.
   if(child.exitCode!==null && existsSync(copy) && hash(copy)===source) {
-    for(const file of ["pose.json","power.json","receipt.json","camera.json","displays.rgba","studio.json","snap.json","observed.json","ready","viewport.png","V80-live.blend"]) {
+    for(const file of ["pose.json","effects.json","power.json","receipt.json","camera.json","displays.rgba","studio.json","snap.json","observed.json","ready","viewport.png","V80-live.blend"]) {
       if(existsSync(join(dir,file))) unlinkSync(join(dir,file));
     }
     if(test && existsSync(join(dir,"quit.blend"))) unlinkSync(join(dir,"quit.blend"));

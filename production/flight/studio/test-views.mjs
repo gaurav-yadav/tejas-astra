@@ -4,7 +4,8 @@ import {studio, views} from "../testbench/web/studio.mjs";
 
 const expected = [
   "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
-  "Tail", "Underside", "Nose wheels", "Main wheels", "Nose bay", "Canopy", "Canopy hinge", "Air brakes"
+  "Tail", "Underside", "Nose wheels", "Main wheels", "Nose bay", "Canopy", "Canopy hinge", "Air brakes",
+  "Port light", "Starboard light", "Fin lights", "Nose lights", "Rear rim", "Door edges"
 ];
 assert.deepEqual(views,expected);
 
@@ -129,4 +130,4 @@ for (const name of expected.slice(5)) {
   await change;
   assert.equal(status.textContent,name+" selected");
 }
-console.log("PASS studio · 15 views, 5 shortcuts, focus guards, pending, failure and retry");
+console.log("PASS studio · 21 views, 5 shortcuts, focus guards, pending, failure and retry");

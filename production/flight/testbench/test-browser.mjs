@@ -14,7 +14,8 @@ const phase3 = Boolean(feature);
 const studio = process.env.TEJAS_STUDIO==="1";
 const live = process.argv.includes("--live3d");
 const panel = live || phase3 || process.argv.includes("--cockpit");
-const survey = process.argv.includes("--sightlines");
+const doors = process.argv.includes("--doors");
+const survey = process.argv.includes("--sightlines") || doors;
 const out = join(root, (live && studio) || survey ? ".research/phase5/browser" : live ? ".research/phase4/browser" : phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
 mkdirSync(out, {recursive:true});
 const profile = mkdtempSync(join(out, "chrome-"));
@@ -84,7 +85,25 @@ try {
   const {targetId} = await call("Target.createTarget",{url:"about:blank"});
   sessionId=(await call("Target.attachToTarget",{targetId,flatten:true})).sessionId;
   for (const api of ["Page","Network","Runtime"]) await call(api+".enable");
-  if (survey) {
+  if (doors) {
+    const url=pathToFileURL(join(root,"production/evidence/mac-studio-05/06h/doors.html")).href;
+    await call("Page.navigate",{url});
+    await until("document.querySelectorAll('[data-view]').length===3 && [...document.images].every(i=>i.naturalWidth>0)");
+    await shot("door-viewer",1330,820);
+    for (const view of ["below","port","starboard"]) {
+      await click('[data-view="'+view+'"]');
+      for (let i=0;i<18;i++) {
+        await js("step.value="+i+";step.dispatchEvent(new Event('input'));Promise.all([...document.images].map(e=>e.decode()))");
+        assert.deepEqual(await js("[...document.images].map(e=>e.naturalWidth)"),[880,880]);
+        assert.ok(await js("[...document.images].every(e=>e.src.includes('/doors/"+view+"-'))"));
+      }
+    }
+    await click("#prev");
+    assert.ok(await js("document.getElementById('travel').textContent.startsWith('95%')"));
+    await shot("door-viewer-narrow",390,880);
+    assert.deepEqual(errors,[]);
+    console.log("PASS 108 matched gear images, three angles, 18 travel settings and narrow view");
+  } else if (survey) {
     const url=pathToFileURL(join(root,"production/evidence/mac-studio-05/04h/sightlines.html")).href;
     await call("Page.navigate",{url});
     await until("document.querySelectorAll('.dot').length===162 && [...document.images].every(i=>i.naturalWidth>0)");

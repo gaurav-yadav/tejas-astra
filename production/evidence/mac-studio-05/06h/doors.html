@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tejas Mk1 · Main door edges</title>
+<style>
+*{box-sizing:border-box}body{background:#10171e;color:#f6f7f8;font:16px/1.5 system-ui,sans-serif;max-width:1400px;margin:auto;padding:30px 4vw}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.04em;margin:6px 0}
+p{max-width:850px;color:#bac7d0;margin:.7rem 0}small,button,output,figcaption{font:13px/1.5 ui-monospace,monospace}
+small{color:#f6bd71;letter-spacing:.08em}
+section{border:1px solid #354452;margin:22px 0 16px;padding:16px;background:#16212b;border-radius:12px}
+nav,.bar{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+button{border:1px solid #536574;border-radius:6px;color:inherit;background:#21303e;cursor:pointer;min-height:38px;padding:6px 14px}
+button[aria-pressed=true]{background:#8ae2cc;color:#102122;border-color:#b7fbe8}
+button:enabled:hover{border-color:white}output{margin-left:auto;color:#8ae2cc;font-size:17px}
+.bar{margin-top:15px}input{min-width:64px;flex:auto;accent-color:#8ae2cc}main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+figure{margin:0}img{width:100%;display:block;border-radius:9px;background:#27303b;aspect-ratio:11/7}
+figcaption{padding:7px 0;color:#c8d4dc}a{color:#9be7d5}aside{font-size:14px;color:#aabbca;max-width:900px}
+@media(max-width:780px){main{grid-template-columns:1fr}body{padding:18px 3vw}section{padding:10px}button{padding:6px 10px}output{width:100%;margin-top:8px}}
+</style>
+<small>TEJAS MK1 &nbsp; / &nbsp; MAC STUDIO &nbsp; / &nbsp; 06H</small>
+<h1>Where the main doors meet</h1>
+<p>Follow the curved cut beside the painted 97. At 60% a narrow opening reveals parts behind the covers. Near the end of travel a dark line remains. Use both light directions to compare the joint and the painted edges.</p>
+<section>
+<nav aria-label="Camera">
+<button data-view="below">Underside</button><button data-view="port">Port</button><button data-view="starboard">Starboard</button>
+<output id="travel"></output>
+</nav>
+<div class="bar"><button id="prev">Previous</button><input type="range" aria-label="Travel sample" min="0" max="17" step="1" value="3" id="step"><button id="next">Next</button></div>
+</section>
+<main>
+<figure><a id="a"><img id="first" alt="Main door cut under the first fill light"></a><figcaption>A · Fill from one side, increasing travel</figcaption></figure>
+<figure><a id="b"><img id="second" alt="Same door cut with opposite fill direction"></a><figcaption>B · Fill from the other side, decreasing travel</figcaption></figure>
+</main>
+<p>The 18 positions are spaced more closely near closure. Percentages refer to travel in the artwork. No aircraft timing is implied. Click either image for a larger view.</p>
+<aside>The comparison uses the same isolated V80 copy with two lighting directions. The reverse sweep follows the same artwork curve. <a href="sweep.json">401 paired samples</a> cover twelve components. The samples compare transforms and selected edge points, without testing every surface for contact. See the <a href="../../mk1-exterior/log/V61.md">earlier photographic review</a> and <a href="../README.md">checkpoint notes</a>.</aside>
+<script>
+const samples=[45,50,55,60,62,64,65,66,68,70,72,74,75,80,85,90,95,100];
+const get=id=>document.getElementById(id);
+let view="below";
+const range=get("step");
+function draw(){
+  const index=Number(range.value),t=samples[index],suffix=String(t).padStart(3,"0");
+  range.setAttribute("aria-valuetext",t+"% travel");
+  get("travel").textContent=t+"% travel · "+(index+1)+" / "+samples.length;
+  get("prev").disabled=index===0;
+  get("next").disabled=index===samples.length-1;
+  document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.view===view));
+  get("first").src=get("a").href="doors/"+view+"-near-"+suffix+".jpg";
+  get("second").src=get("b").href="doors/"+view+"-far-"+suffix+".jpg";
+}
+document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;draw();});
+get("next").onclick=()=>{range.stepUp();draw();};
+get("prev").onclick=()=>{range.stepDown();draw();};
+range.oninput=draw;
+draw();
+</script>
+</html>

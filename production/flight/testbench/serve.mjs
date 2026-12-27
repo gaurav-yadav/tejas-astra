@@ -10,6 +10,8 @@ import { archive } from "./archive.mjs";
 const files = new Map([
   ["/", ["web/index.html", "text/html; charset=utf-8"]],
   ["/bench.css", ["web/bench.css", "text/css"]],
+  ["/effects.css", ["web/effects.css", "text/css"]],
+  ["/effects.mjs", ["web/effects.mjs", "text/javascript"]],
   ["/power.css", ["web/power.css", "text/css"]],
   ["/power.mjs", ["web/power.mjs", "text/javascript"]],
   ["/power-link.mjs", ["web/power-link.mjs", "text/javascript"]],
@@ -189,6 +191,11 @@ export async function start(lua = runtime(), {onState, onClose, leaseMs, studio}
         studio.publishPower(power);
         return send(200,power);
       } finally {session.powerBusy=false;}
+    }
+    if (studio && data.op==="effects") {
+      if (!studio.owns(data.id)) return send(403,"No studio link");
+      const report=studio.effect(data.id,data.key,data.value);
+      return report ? send(200,report) : send(400,"Unknown effect");
     }
     if (studio && data.op==="view") {
       return studio.select(data.id,data.view) ? send(200,{}) : send(400,"Invalid preview request");

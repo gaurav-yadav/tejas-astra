@@ -51,3 +51,33 @@ During a 3,050-second section of the first fuel test, a separate poller sampled 
 [The poller](../../flight/studio/observe.py) accepts a live test session folder as its argument. Run it while the browser fuel test is active. It writes a summary under the local research directory. The published version adds command-line validation and an optional duration to the original collector.
 
 The [108-minute fuel run](04h/fuel.json) completed nine full drain and refill cycles in 5,800 browser samples. It used the earlier timed starter. The [13-minute repeat](04h/fuel-recheck.json) explicitly selected Quick test in the updated interface, completed one full cycle and observed part of a second over 700 samples. The normal cockpit regression passed 135 screen, page and data combinations. The offline sightline viewer passed its two-camera test on desktop and narrow displays.
+
+## 06h · Exterior and ground visuals
+
+[Controls](06h/effects.jpg) · [Narrow layout](06h/effects-narrow.jpg) · [Source notes](../../flight/studio/RESEARCH.md#viewpoint-and-lighting) · [Viewport run](06h/exterior.json)
+
+| Visual comparison | Captured appearance |
+| --- | --- |
+| Scene colours | [Day](06h/Sunny.jpg) · [Dusk](06h/Dusk.jpg) · [Night](06h/Night.jpg) |
+| Position lights | [Off](06h/PortDark.jpg) · [Port](06h/PortLit.jpg) · [Starboard](06h/StarboardLit.jpg) · [Fin](06h/FinLit.jpg) |
+| Both nose lamps | [Dark](06h/NoseDark.jpg) · [Taxi](06h/Taxi.jpg) · [Landing](06h/Landing.jpg) |
+| Rear appearance | [Starting shape](06h/RingRest.jpg) · [Second shape](06h/RingStudy.jpg) · [Warm centre](06h/Warm.jpg) · [Return](06h/RingReturn.jpg) |
+| Door edges | [Open](06h/DoorOpen.jpg) · [Closed](06h/DoorClosed.jpg) · [108-frame comparison](06h/doors.html) |
+
+The independent review found the revised nose light levels distinct. The fin and tip assignments remain illustrative. The graded material faces have visible steps at close range and no projected spill in Workbench. The anti-collision sample stays in the browser. The wheel loop stopped on the brake key and on pause, then resumed. No speed or engine schedule is inferred.
+
+### Rim return
+
+The initial blend let patches of the backing appear through the folded liner. Applying a shared linear offset along the artwork fixed this. The [radial check](06h/liner.json) found both faces and no exposed backing on 23,400 rays per pose across 21 samples, including the return. All six mesh vertex arrays returned to their original values exactly.
+
+The [pixel test](06h/pixels.json) checks all six endpoint captures. A single repeated frame can differ across the viewport. In the final run the largest mean residual in the rim crop was 1.344 on a 255 scale, also seen between untouched repeated captures. The deliberate shape change measured 17.72. [A starting repeat](06h/RestRepeat.jpg) and [a return repeat](06h/ReturnThird.jpg) match pixel for pixel. The log reports all matching pairs in the original PNGs. The linked JPEGs are smaller viewing copies.
+
+### Main covers
+
+[The earlier V61 comparison](../mk1-exterior/log/V61.md) identifies the joint using two banks from one video and a different aircraft in the ground sequence. This new study uses the V80 copy. [401 samples in each direction](06h/sweep.json) returned identical matrices for twelve components at matching travel fractions. The edges move apart in transit and the line narrows towards closure. It is visible under both fill directions. The paired endpoint measurements are distances between corresponding artwork points. They cannot establish the closest gap between surfaces or identify a real seal. No geometry, motion curve or paint correction was made to the covers.
+
+Review across the three angles at 60%, 65%, 70% and 100% found an open band by the joint in the first two views of travel and a thin line by 70%. The closed line has a slightly heavier inner tip under both lights. The earlier V61 study linked a similar mark to a side wall and an interruption in the paint. We have not isolated the contributors in this version. [Viewer preview](06h/door-viewer.jpg)
+
+### Endurance
+
+The [initial 108-minute test](06h/endurance-first.json) completed 995 cycles. This ran before the liner fix and the lamp shading changes. It checked the switching and return of appearance values, so it could not detect the exposed liner. The [97-minute repeat](06h/endurance-graded.json) completed 893 cycles on the updated version with the pause test. Each cycle changed scene colour and the nose, navigation, glow and rim options while the wheels were moving, then checked restoration. The [combined regression](06h/combined.json) exercised all 21 cameras, power, the Blender check, replay and the three main screens.

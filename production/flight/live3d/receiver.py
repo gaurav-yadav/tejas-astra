@@ -18,6 +18,7 @@ class Receiver:
         self.ended = False
         self.spin = 0
         self.roller = False
+        self.frozen = False
         self.last = self.seen
         self.active = False
 
@@ -65,7 +66,7 @@ class Receiver:
         old = self.spin
         if state["gearTravel"] or not self.roller:
             self.spin = 0
-        elif not state["brake"]:
+        elif not self.frozen and not state["brake"]:
             self.spin = (self.spin + dt * .4) % 1
         if old != self.spin or state != self.rig.state:
             self.rig.apply(state, self.spin)

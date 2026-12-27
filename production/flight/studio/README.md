@@ -6,7 +6,7 @@ Double-click the launcher in Finder and leave Terminal open. The launcher uses t
 
 1. Arrange both windows so the 3D view is visible. Use the **Cockpit** tab in the browser for input. If the browser does not open automatically, follow the local address printed in Terminal.
 2. Choose **Pilot** or **Panel**. With the browser focused, hold an arrow key. Watch the stick and attitude display. Choose **Trailing edges** and repeat to see the wings. The throttle slider moves the left power grip.
-3. Choose any of the 15 camera positions with the selector. Option + 1 through 5 select Pilot, Panel, Chase, Port wing and Starboard wing outside text and form controls. After orbiting manually, switch to another camera and back to restore the view.
+3. Choose any of the 21 camera positions with the selector. Option + 1 through 5 select Pilot, Panel, Chase, Port wing and Starboard wing outside text and form controls. After orbiting manually, switch to another camera and back to restore the view.
 4. Use the browser cockpit to change the display pages or brightness. **Cold** in the display test darkens the three main screens. **Start** or **Restart** plays the panel test and restores the readings. The browser supplies synthetic data. The initial Blender upper displays and combiner are static.
 5. Close the isolated Blender window when finished and discard the temporary changes. Close the browser tab too. The launcher deletes only a byte-identical session copy and its known temporary files. It checks the original again on exit.
 
@@ -50,3 +50,24 @@ node production/flight/live3d/run.mjs --studio --test --browser --fuel-test --mi
 ```
 
 Use a longer duration to observe multiple depletion cycles. The fuel run uses a background Blender copy and checks the lamp assignments on the scene along with the browser indicators.
+
+## Exterior study
+
+The camera selector includes close views of the two wing lights, fin, paired nose lenses, rear rim and main door edges. The effects row belongs to the owning browser tab. Reset restores Day and cancels the comparisons. The recorder excludes these visual options.
+
+- **Nav** illustrates the red port, green starboard and white fin colours. The two small fin details are provisional. **Beacon sample** gently fades a pair of dots in the browser button. It stays steady with reduced motion enabled. The Mk1 mounting points remain unknown.
+- **Taxi** selects the lower white level on both nose lamps. Press **L** or use the existing **Landing light** switch for the brighter level. Turning Landing off restores Taxi if selected. These are independent appearance tests. The power row only controls the separate cockpit study.
+- **Wheel loop** repeats a fixed animation while the gear is down. Hold **W** to freeze the wheels. Pause also stops the loop. Retracting the gear returns the wheels to the reference orientation. The speed of the loop has no ground speed input.
+- **Rim study** compares two hand-authored shapes. **Rear glow** adds a warm centre independently. Neither derives from engine state. The [reference notes](RESEARCH.md#viewpoint-and-lighting) explain what the footage supports.
+- **Day**, **Dusk** and **Night** compare viewport material colours. They do not model the sun, projected light beams or exposure. Check the [captured examples](../../evidence/mac-studio-05/README.md#06h--exterior-and-ground-visuals) before evaluating colours.
+
+Run the following local checks from the repository root. The pixel test expects screenshots from the viewport run. The longer test uses a separate background copy.
+
+```sh
+node production/flight/live3d/run.mjs --studio --viewport-test --browser --effects-test
+.venv/bin/python -B production/flight/studio/test-exterior-pixels.py
+node production/flight/live3d/run.mjs --studio --test --browser --effects-test --minutes=5
+node production/flight/testbench/test-browser.mjs --doors
+```
+
+The [liner check](test-liner.py) and [door study](door-study.py) are background Blender scripts for a verified V80-live.blend copy only. Both use the rig's master-file guard. The latter renders 108 local frames and can take several minutes.

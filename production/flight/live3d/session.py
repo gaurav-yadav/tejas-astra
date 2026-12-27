@@ -59,6 +59,9 @@ class TJ_PT_Preview(bpy.types.Panel):
             row = layout.row()
             row.label(text=field.replace('Travel','').capitalize())
             row.label(text=f"{rig.state[field]:+.0%}")
+        if studio:
+            layout.label(text="Wheel loop in browser · W holds")
+            return
         layout.operator('tj.roller', text="Stop wheel loop" if reader.roller else "Loop wheels",
                         depress=reader.roller)
         layout.label(text="W holds loop · gear down only")

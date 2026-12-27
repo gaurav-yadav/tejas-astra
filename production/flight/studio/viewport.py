@@ -8,9 +8,16 @@ import numpy as np
 from mathutils import Matrix, Vector
 
 from lights import Indicators
+from exterior import Exterior
 from views import VIEWS, view
 
 EXTRA = {
+    'Port light': ((-3.28,5.21,2.55),(-3.59,3.99,1.8),53),
+    'Starboard light': ((-3.28,-5.21,2.55),(-3.59,-3.99,1.8),53),
+    'Fin lights': ((-7.72,.47,4.66),(-6.33,0,4.37),45),
+    'Nose lights': ((4.72,-.48,.8),(2.78,0,.77),53),
+    'Rear rim': ((-9.81,1.12,2.25),(-6.23,0,1.99),48),
+    'Door edges': ((-.73,0,-3.82),(-.73,.001,1.06),41),
     'Pilot': ((2.913, 0, 2.651), (3.42, 0, 2.463), 18),
     'Panel': ((3.06, 0, 2.65), (3.38, 0, 2.355), 27),
     'Chase': ((-16.2, 0, 6.6), (-1, 0, 1.94), 35),
@@ -25,6 +32,7 @@ class Studio:
         self.rig, self.reader, self.areas = rig, reader, areas
         self.folder = rig.path.parent
         self.indicators = Indicators(self.folder)
+        self.exterior = Exterior(self.folder, reader, areas)
         self.view = 'Pilot'
         self.serial = 0
         self.receipt = 0
@@ -182,6 +190,7 @@ class Studio:
                 changed = True
         changed |= self.update_faces()
         changed |= self.indicators.tick(self.reader.active)
+        changed |= self.exterior.tick()
         self.check_link()
         if changed:
             self.refresh = 4
@@ -193,6 +202,7 @@ class Studio:
             if changed or not (self.folder/'studio.json').exists():
                 bpy.context.view_layer.update()
                 message = dict(view=self.view,serial=self.serial,faces=self.colors,
+                               effects=self.exterior.report(),
                                linked=bool(self.stamp),lamps=self.indicators.lamps,grips={name:list(obj.matrix_world.translation)
                                for name,(obj,rest) in self.grips.items()})
                 temp = self.folder/'studio.tmp'

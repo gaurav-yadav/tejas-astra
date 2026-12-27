@@ -1,7 +1,8 @@
 // These names are also the view identifiers understood by the preview.
 export const views = Object.freeze([
   "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
-  "Tail", "Underside", "Nose wheels", "Main wheels", "Nose bay", "Canopy", "Canopy hinge", "Air brakes"
+  "Tail", "Underside", "Nose wheels", "Main wheels", "Nose bay", "Canopy", "Canopy hinge", "Air brakes",
+  "Port light", "Starboard light", "Fin lights", "Nose lights", "Rear rim", "Door edges"
 ]);
 
 function element(tag, id, text) {

@@ -1,0 +1,66 @@
+{
+  "sampleRGB": {
+    "PortDark": [
+      32.57,
+      1.0,
+      4.39
+    ],
+    "PortLit": [
+      254.12,
+      34.2,
+      27.82
+    ],
+    "StarboardLit": [
+      27.83,
+      254.12,
+      91.29
+    ],
+    "RingStudy": [
+      38.44,
+      37.7,
+      37.35
+    ],
+    "Warm": [
+      209.99,
+      109.48,
+      63.22
+    ]
+  },
+  "noseOffTaxiLanding": {
+    "0.4": [
+      48.36,
+      161.91,
+      254.99
+    ],
+    "0.6": [
+      48.58,
+      162.55,
+      255.0
+    ]
+  },
+  "dayDuskNight": [
+    94.54,
+    63.62,
+    37.73
+  ],
+  "ringChange": 17.72026,
+  "returnAndRepeatDifferences": {
+    "RingRest": 0.0,
+    "RestRepeat": 1.3437,
+    "RestThird": 1.3437,
+    "RingReturn": 1.25493,
+    "ReturnRepeat": 1.25493,
+    "ReturnThird": 1.3437
+  },
+  "identicalPairs": [
+    [
+      "RestRepeat",
+      "ReturnThird"
+    ],
+    [
+      "RestThird",
+      "ReturnThird"
+    ]
+  ],
+  "scope": "Original Mac screenshot RGB. Mean absolute crop differences on an 8-bit scale. No real light levels."
+}

@@ -21,7 +21,13 @@ const commands = ["gear", "canopy", "airbrake", "light"];
 const film = el("film");
 const held = new Map();
 const pending = [];
-let studioOn=false, powerLink;
+let studioOn=false, powerLink, visual, visualState;
+let visualQueue=Promise.resolve(), lastFreeze=false;
+function sendVisual(key,value) {
+  const reply=visualQueue.then(()=>post({op:"effects",key,value})).then(s=>visualState=s);
+  visualQueue=reply.catch(()=>{});
+  return reply;
+}
 let tape, pit, id, state, catalog, byName, byId, byKey, pad;
 let connected = false, busy = false, paused = false, step = false, view = "gear", tab = "inputs";
 let cycle = 0, selected = [], queued = [], action = "", targetFrame = 241, lastFrame = 0;
@@ -122,6 +128,14 @@ function render() {
 
 function mode() {
   powerLink?.refresh();
+  if (visual) {
+    const freeze=paused || Boolean(cycle) || tape.active();
+    visual.render(visualState,locked() || freeze);
+    if (connected && freeze!==lastFreeze) {
+      lastFreeze=freeze;
+      sendVisual("freeze",Number(freeze)).catch(fail);
+    }
+  }
   pit?.mode(locked(), Boolean(cycle) || tape?.active(), connected && !tape?.locked());
   tape?.mode(connected, Boolean(cycle));
   el("pause").textContent = cycle === 673 ? "Replay" : paused ? "Resume" : "Pause";
@@ -438,7 +452,11 @@ el("centre").onclick = centre;
 el("clearLog").onclick = () => el("log").replaceChildren();
 el("brightness").oninput = renderScreens;
 el("preset").onchange = renderScreens;
-el("reset").onclick = () => {reset(); powerLink?.reset();};
+el("reset").onclick = () => {
+  reset();
+  powerLink?.reset();
+  if (visual) sendVisual("reset",1).then(mode).catch(fail);
+};
 el("cycle").onclick = () => {
   if (!cycle && tab === "motion") document.querySelector('[data-tab="inputs"]').click();
   reset(!cycle);
@@ -497,6 +515,11 @@ async function connect() {
       post, connected:()=>connected, locked:()=>locked() || tape.active(),
       freeze:()=>paused || Boolean(cycle) || tape.active(), publish:pit.power, fail
     });
+    if (studioOn) {
+      const {effects}=await import("./effects.mjs");
+      visual=effects({send:sendVisual});
+      visual.render(await sendVisual("reset",1),locked());
+    }
     if (data.leaseMs) {
       // Distinguish an idle preview from a browser that stopped responding.
       const interval = setInterval(async () => {

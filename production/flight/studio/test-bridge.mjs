@@ -61,6 +61,15 @@ async function exercise(enabled) {
     const second = await open();
     const power=(id,action,value=1,status=200)=>device({id,op:"power",action,value},status);
     await power(second.id,"cold",1,403);
+    const fx=(id,key,value,status=200)=>device({id,op:"effects",key,value},status);
+    await fx(second.id,"nav",1,403);
+    for(const pair of [["unknown",0],["sky",3],["rim",.3],["nav",2],["beacon",-1],["glow",true],[["nav"],1],["reset",0]])
+      await fx(first.id,...pair,400);
+    assert.equal((await fx(first.id,"sky",2)).sky,2);
+    assert.equal((await fx(first.id,"nav",1)).sky,2);
+    assert.equal(json("effects.json").nav,1);
+    assert.equal((await fx(first.id,"reset",1)).sky,0);
+    assert.equal(json("effects.json").nav,0);
     for (const [action,value] of [["tick",.3],["tick",-1],["battery",null],["bad",1],["cold",2],
       ["progress",1.01],["review",.5],["check",.5],["progress",-.1]])
       await power(first.id,action,value,400);
@@ -144,6 +153,7 @@ async function exercise(enabled) {
     await view(second.id,"Panel",400);
     await close(second.id);
     assert.equal(existsSync(path("power.json")),false);
+    assert.equal(existsSync(path("effects.json")),false);
     const next=await open();
     assert.equal((await power(next.id,"tick",0)).phase,3);
     assert.equal((await power(next.id,"check")).link,undefined);

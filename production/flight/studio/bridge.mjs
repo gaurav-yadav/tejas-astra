@@ -8,6 +8,9 @@ export function bridge(dir,owns) {
   const panel=join(dir,"displays.rgba"), camera=join(dir,"camera.json");
   const power=join(dir,"power.json");
   const receipt=join(dir,"receipt.json");
+  const effects=join(dir,"effects.json");
+  const defaults={nav:0,taxi:0,beacon:0,rolling:0,glow:0,rim:0,sky:0,freeze:0};
+  let visual={...defaults}, hasVisual=false;
   let check=0, expected=0;
   let last,serial=0,hasPower=false;
   function replace(target,bytes) {
@@ -32,6 +35,16 @@ export function bridge(dir,owns) {
       }
       return true;
     },
+    effect(id,key,value) {
+      if (!owns(id) || typeof key!=="string" || !Number.isInteger(value)) return;
+      if (key==="reset" && value===1) visual={...defaults};
+      else if (Object.hasOwn(defaults,key) && value>=0 && value<=(key==="sky"?2:1))
+        visual={...visual,[key]:value};
+      else return;
+      replace(effects,JSON.stringify(visual));
+      hasVisual=true;
+      return visual;
+    },
     publishPower(snapshot) {
       if (snapshot.checkState===2) {
         if (!expected) expected=++check;
@@ -53,6 +66,9 @@ export function bridge(dir,owns) {
       hasPower=true;
     },
     reset() {
+      if (hasVisual) unlinkSync(effects);
+      hasVisual=false;
+      visual={...defaults};
       if (hasPower) unlinkSync(power);
       expected=0;
       hasPower=false;

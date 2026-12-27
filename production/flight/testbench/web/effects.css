@@ -1,0 +1,59 @@
+#effectsPanel {
+  display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:8px 18px;
+  margin:0 0 14px; padding:10px 15px; border:1px solid var(--rule);
+  border-radius:12px; background:var(--panel);
+}
+#effectsPanel>span {font:11px/1.45 var(--mono); letter-spacing:1px; text-transform:uppercase; color:var(--accent)}
+#effectsToggles,#effectsSky {display:grid; gap:6px}
+#effectsToggles {grid-template-columns:.65fr 1.45fr .65fr repeat(3,1fr)}
+#effectsPanel button {
+  display:flex; align-items:center; justify-content:center; gap:8px;
+  min-height:38px; padding:7px 6px; border:1px solid var(--rim); background:var(--sub);
+}
+#effectsPanel button::before {
+  content:""; flex:none; width:7px; height:7px; border-radius:50%; border:1px solid var(--muted);
+}
+#effectsPanel button:enabled:hover {border-color:var(--muted)}
+#cockpit #effectsToggles [aria-pressed=true] {background:#253d38; border-color:#578473}
+#effectsToggles [aria-pressed=true]::before {
+  border-color:var(--glow); background:var(--glow); box-shadow:0 0 7px #94e6c166;
+}
+#effectsToggles [data-effect=beacon]::before {display:none}
+#effectsBeacon {display:grid; flex:none; gap:4px; pointer-events:none}
+#effectsBeacon::before,#effectsBeacon::after {
+  content:""; width:6px; height:6px; border-radius:50%; border:1px solid var(--muted);
+}
+[aria-pressed=true] #effectsBeacon::before,[aria-pressed=true] #effectsBeacon::after {
+  background:#ff9885; border-color:#ffc2b5; box-shadow:0 0 6px #ff927588;
+}
+@keyframes effectsBeaconFade {from {opacity:.55} to {opacity:1}}
+@media (prefers-reduced-motion:no-preference) {
+  [aria-pressed=true] #effectsBeacon {animation:effectsBeaconFade 2.2s ease-in-out infinite alternate}
+}
+#effectsSky {grid-template-columns:repeat(3,1fr); padding:3px; gap:2px; background:#0e1419; border-radius:9px}
+#effectsSky button {background:transparent; border-color:transparent; min-height:34px}
+#effectsSky button::before {border-color:transparent; background:#ffdc93}
+#effectsSky [data-sky="1"]::before {background:#ed9a7d}
+#effectsSky [data-sky="2"]::before {background:#99c0f7}
+#cockpit #effectsSky [aria-pressed=true] {background:#30404c; border-color:#607888; color:var(--white)}
+#effectsPanel[aria-busy=true] button {cursor:progress}
+#cockpit #effectsPanel [data-pending] {border-color:var(--accent); color:var(--accent)}
+#effectsHelp {grid-column:1/-1; font-size:12px}
+#effectsHelp a {color:var(--cool); text-underline-offset:3px}
+#effectsHelp a:focus-visible {outline:2px solid var(--accent); outline-offset:2px}
+#effectsStatus {grid-column:1/-1; color:#ffab99; overflow-wrap:anywhere}
+#effectsStatus:empty {display:none}
+@media (max-width:1140px) {
+  #effectsPanel {grid-template-columns:minmax(0,1fr) auto}
+  #effectsToggles {grid-column:1/-1; grid-row:2}
+  #effectsPanel button {min-height:40px}
+}
+@media (max-width:760px) {
+  #effectsToggles {grid-template-columns:1fr 1.3fr 1fr}
+}
+@media (max-width:520px) {
+  #effectsPanel {grid-template-columns:minmax(0,1fr); padding:11px}
+  #effectsToggles {grid-template-columns:1fr 1.25fr}
+  #effectsPanel button {padding:7px 5px}
+}
+#effectsPanel[data-frozen] #effectsBeacon::before,#effectsPanel[data-frozen] #effectsBeacon::after {animation-play-state:paused}
