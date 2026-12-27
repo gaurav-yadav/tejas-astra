@@ -31,6 +31,10 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
   const base=await wait(s=>s.linked && new Set(s.faces).size===3);
   assert.equal(base.view,"Pilot");
   const duration=Number(process.env.TEJAS_MINUTES||0);
+  if (duration && process.env.TEJAS_FUEL==="1") {
+    const {fuelTest}=await import("./test-fuel.mjs");
+    return fuelTest({js,until,click,shot,sleep},{wait,select},duration);
+  }
   if (duration) {
     const begin=performance.now();
     const end=begin+duration*60000;
@@ -77,6 +81,14 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
   await snap("Roll");
   await key("ArrowRight",false);
   await wait(s=>Math.abs(s.grips.GripCap[1]-base.grips.GripCap[1])<1e-5);
+  for(const camera of ["Pilot","Panel"]) {
+    await select(camera);
+    await key("ArrowUp",true);
+    await wait(s=>s.grips.GripCap[0]>base.grips.GripCap[0]+.01);
+    await snap(camera+"Forward");
+    await key("ArrowUp",false);
+    await wait(s=>Math.abs(s.grips.GripCap[0]-base.grips.GripCap[0])<1e-5);
+  }
   await click("#cold");
   await wait(s=>new Set(s.faces).size===1);
   await snap("Cold");
@@ -85,5 +97,7 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
   await wait(s=>new Set(s.faces).size===3);
   await snap("Restart");
   await shot("narrow",390,920);
+  const {testPower}=await import("./test-power-browser.mjs");
+  await testPower({js,click,until,shot,sleep,key},{snap,wait,read,select});
   console.error("PASS 15 camera presets, three distinct Blender textures, stick motion and return, cold and start");
 }

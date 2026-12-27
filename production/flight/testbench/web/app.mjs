@@ -21,7 +21,7 @@ const commands = ["gear", "canopy", "airbrake", "light"];
 const film = el("film");
 const held = new Map();
 const pending = [];
-let studioOn=false;
+let studioOn=false, powerLink;
 let tape, pit, id, state, catalog, byName, byId, byKey, pad;
 let connected = false, busy = false, paused = false, step = false, view = "gear", tab = "inputs";
 let cycle = 0, selected = [], queued = [], action = "", targetFrame = 241, lastFrame = 0;
@@ -121,6 +121,7 @@ function render() {
 }
 
 function mode() {
+  powerLink?.refresh();
   pit?.mode(locked(), Boolean(cycle) || tape?.active(), connected && !tape?.locked());
   tape?.mode(connected, Boolean(cycle));
   el("pause").textContent = cycle === 673 ? "Replay" : paused ? "Resume" : "Pause";
@@ -437,7 +438,7 @@ el("centre").onclick = centre;
 el("clearLog").onclick = () => el("log").replaceChildren();
 el("brightness").oninput = renderScreens;
 el("preset").onchange = renderScreens;
-el("reset").onclick = () => reset();
+el("reset").onclick = () => {reset(); powerLink?.reset();};
 el("cycle").onclick = () => {
   if (!cycle && tab === "motion") document.querySelector('[data-tab="inputs"]').click();
   reset(!cycle);
@@ -476,8 +477,10 @@ async function connect() {
     pit = cockpit({
       commands:data.panel, tap, locked, send:(name,value)=>event(byName[name].id,value), centre
     });
+    let initPower;
     if (data.studio) {
       studioOn=true;
+      initPower=(await import("./power-link.mjs")).powerLink;
       const {studio}=await import("./studio.mjs");
       const {mirror}=await import("./mirror.mjs");
       studio({sendView:view=>post({op:"view",view})});
@@ -490,6 +493,10 @@ async function connect() {
       data.version + " · Local";
     document.body.dataset.online = "true";
     connected = true;
+    if (initPower) powerLink=await initPower({
+      post, connected:()=>connected, locked:()=>locked() || tape.active(),
+      freeze:()=>paused || Boolean(cycle) || tape.active(), publish:pit.power, fail
+    });
     if (data.leaseMs) {
       // Distinguish an idle preview from a browser that stopped responding.
       const interval = setInterval(async () => {

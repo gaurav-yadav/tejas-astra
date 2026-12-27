@@ -6,8 +6,8 @@ import { fileURLToPath } from "node:url";
 export const root = fileURLToPath(new URL("../../../", import.meta.url));
 export const driver = "production/flight/testbench/driver.lua";
 
-export function openChannel(lua = "lua") {
-  const child = spawn(lua, [...(lua === "luajit" ? ["-joff"] : []), driver], {
+export function openChannel(lua = "lua", script = driver) {
+  const child = spawn(lua, [...(lua === "luajit" ? ["-joff"] : []), script], {
     cwd: root, stdio: ["pipe", "pipe", "pipe"]
   });
   let pending, closed, errors = "";

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tejas Mk1 · Grip and screen visibility</title>
+<style>
+*{box-sizing:border-box}body{background:#0c1319;color:#f2f5f5;font:16px/1.5 system-ui,sans-serif;margin:auto;padding:32px 4vw;max-width:1280px}
+p{color:#b6c4cc;margin:.4em 0 1.2em}h1,h2{line-height:1.15;margin:8px 0}h1{font-size:clamp(28px,4vw,46px);font-weight:640;letter-spacing:-.04em}
+small,output,button{font:13px/1.45 ui-monospace,monospace}small{color:#fac178;letter-spacing:.1em}main{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:18px 0}
+article{border-radius:12px;background:#151f27;border:1px solid #31434e;min-width:0;overflow:hidden}
+img{display:block;width:100%;aspect-ratio:1.85;object-fit:cover}header{max-width:900px}section{padding:15px 18px 18px}
+button{background:#1c2b36;border:1px solid #425767;color:inherit;padding:9px 12px;border-radius:6px;cursor:pointer}
+nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center}nav span{margin-right:6px}nav button[aria-pressed=true]{color:#102328;background:#97e1d3;border-color:#97e1d3}button:focus-visible{outline:2px solid #fff}
+.grid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:3px}button.dot{padding:0;border:0;border-radius:3px;font-size:12px;min-height:29px;line-height:2.35}
+.dot[aria-pressed=true]{outline:2px solid white;outline-offset:1px;z-index:2}.dot:hover{filter:brightness(1.25)}
+footer,aside{color:#a3b6c0;font:13px/1.5 ui-monospace,monospace}footer{display:flex;justify-content:space-between;margin:8px 0}
+output{display:block;color:#92e8d3;margin:8px 0}a{color:#b9ece2}#pose{margin-top:14px}article p{font-size:14px}
+@media(max-width:850px){main{grid-template-columns:1fr}body{padding:18px 3vw}section{padding:10px}button.dot{font-size:11px}}
+</style>
+<header>
+<small>TEJAS MK1 &nbsp; / &nbsp; MAC STUDIO &nbsp; / &nbsp; 04H</small>
+<h1>How much can the grip hide?</h1>
+<p>Compare the lower centre screen from the seat and the closer inspection view. Each cell counts hidden or cropped points out of 1,600. Pale amber marks the largest losses. Select a cell to compare the same stick position in both views.</p>
+</header>
+<nav aria-label="Camera height">
+<span>Camera height</span>
+<button data-z="-0.035">Lower</button><button data-z="+0.000">Nominal</button><button data-z="+0.035">Higher</button>
+<button id="neutral">Centre stick</button><button id="forward">Full forward</button>
+</nav>
+<output id="pose" aria-live="polite"></output>
+<main></main>
+<aside>Both images show the Blender preview at nominal height and full forward stick. Select an image for the original framing. Only the grids respond to the controls. Height offsets are ±0.035 scene units. The grid uses a 16∶9 camera, nine pitch positions and nine roll positions. It ignores all obstructions except the five moving grip meshes and the camera crop. These fractions describe the artwork. They cannot establish a real pilot's field of view. <a href="sightlines-after.json">Survey</a> · <a href="../../../flight/studio/RESEARCH.md">Source notes</a></aside>
+<script>
+const survey={"source":"09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd","rows":[-1.0,-0.75,-0.5,-0.25,0.0,0.25,0.5,0.75,1.0],"columns":[-1.0,-0.75,-0.5,-0.25,0.0,0.25,0.5,0.75,1.0],"points":1600,"cameras":{"Pilot -0.035":[397,446,486,514,532,508,462,406,356,340,381,416,441,444,430,387,341,289,281,312,334,352,359,342,306,271,229,215,234,251,261,265,253,223,195,159,142,152,159,167,169,159,138,117,91,68,72,76,77,75,67,55,40,25,10,14,12,11,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"Pilot +0.000":[325,361,393,415,426,408,367,324,279,261,290,315,326,332,321,288,250,213,197,220,234,238,239,231,205,173,147,126,138,145,150,147,138,120,102,79,56,60,66,62,58,52,40,28,16,6,7,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"Pilot +0.035":[256,278,301,314,319,312,277,244,204,188,205,220,225,226,222,198,168,142,119,127,138,137,138,131,113,91,74,50,53,55,53,52,44,35,20,14,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"Panel -0.035":[36,43,45,42,33,26,17,6,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"Panel +0.000":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"Panel +0.035":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}};
+let offset="+0.000", index=4;
+const panels=["Pilot","Panel"].map(name=>{
+  const card=document.createElement("article");
+  card.innerHTML='<a href="'+name+'Forward.jpg"><img src="'+name+'Forward.jpg" alt="'+name+' camera, full forward stick at nominal height"></a>'+
+    '<section><h2>'+name+'</h2><output></output><footer><span>Forward</span><span>Roll left ↔ right</span></footer>'+
+    '<div class="grid"></div><footer><span>Aft</span><span class="worst"></span></footer></section>';
+  document.querySelector("main").append(card);
+  const cells=Array.from({length:81},(_,n)=>{
+    const b=document.createElement("button");
+    b.className="dot";
+    b.onclick=()=>{ index=n; draw(); };
+    card.querySelector(".grid").append(b);
+    return b;
+  });
+  return {card,name,cells};
+});
+const label=i=>"Pitch "+survey.rows[Math.floor(i/9)]+" · Roll "+survey.columns[i%9];
+function draw(){
+  document.querySelector("#pose").textContent=label(index)+" · Height "+offset;
+  document.querySelectorAll("[data-z]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.z===offset));
+  for(const {card,name,cells} of panels){
+    const row=survey.cameras[name+" "+offset];
+    card.querySelector("output").textContent=row[index]+" hidden · "+(100*row[index]/survey.points).toFixed(1)+"%";
+    card.querySelector(".worst").textContent="Most hidden "+Math.max(...row);
+    cells.forEach((b,n)=>{
+      const t=Math.min(1,row[n]/540);
+      const rgb=[28+227*t,58+144*t,66+56*t].map(Math.round).join(",");
+      b.style.background="rgb("+rgb+")";
+      b.style.color=t>.39?"#0c161b":"#ffffff";
+      b.setAttribute("aria-pressed",index===n);
+      b.textContent=row[n];
+      b.title=name+" · "+label(n)+" · "+row[n]+" hidden";
+      b.setAttribute("aria-label",b.title);
+    });
+  }
+}
+document.querySelectorAll("[data-z]").forEach(b=>b.onclick=()=>{offset=b.dataset.z;draw();});
+document.querySelector("#neutral").onclick=()=>{index=40;draw();};
+document.querySelector("#forward").onclick=()=>{index=4;draw();};
+draw();
+</script>
+</html>

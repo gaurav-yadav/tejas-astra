@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { mkdirSync, mkdtempSync, writeFileSync, rmSync } from "node:fs";
+import { pathToFileURL } from "node:url";
 import { join } from "node:path";
 import { once } from "node:events";
 import { setTimeout as sleep } from "node:timers/promises";
@@ -13,7 +14,8 @@ const phase3 = Boolean(feature);
 const studio = process.env.TEJAS_STUDIO==="1";
 const live = process.argv.includes("--live3d");
 const panel = live || phase3 || process.argv.includes("--cockpit");
-const out = join(root, live && studio ? ".research/phase5/browser" : live ? ".research/phase4/browser" : phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
+const survey = process.argv.includes("--sightlines");
+const out = join(root, (live && studio) || survey ? ".research/phase5/browser" : live ? ".research/phase4/browser" : phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
 mkdirSync(out, {recursive:true});
 const profile = mkdtempSync(join(out, "chrome-"));
 const {base, stop} = live ? {base:process.env.TEJAS_LOCAL_TEST, stop:()=>{}} : await start();
@@ -82,6 +84,25 @@ try {
   const {targetId} = await call("Target.createTarget",{url:"about:blank"});
   sessionId=(await call("Target.attachToTarget",{targetId,flatten:true})).sessionId;
   for (const api of ["Page","Network","Runtime"]) await call(api+".enable");
+  if (survey) {
+    const url=pathToFileURL(join(root,"production/evidence/mac-studio-05/04h/sightlines.html")).href;
+    await call("Page.navigate",{url});
+    await until("document.querySelectorAll('.dot').length===162 && [...document.images].every(i=>i.naturalWidth>0)");
+    const counts=()=>js("Array.from(document.querySelectorAll('article output'),e=>parseInt(e.textContent))");
+    assert.deepEqual(await counts(),[426,0]);
+    await shot("survey",1240,820);
+    await click("#neutral");
+    assert.deepEqual(await counts(),[58,0]);
+    await click("[data-z='-0.035']");
+    assert.deepEqual(await counts(),[169,0]);
+    await click(".grid button:nth-child(5)");
+    assert.deepEqual(await counts(),[532,33]);
+    await click("[data-z='+0.035']");
+    assert.deepEqual(await counts(),[319,0]);
+    await shot("survey-narrow",375,820);
+    assert.deepEqual(errors,[]);
+    console.log("PASS two cameras, three eye offsets, matched 81-cell grids, desktop and narrow");
+  } else {
   await call("Page.navigate",{url:base+(panel?"/#cockpit":"")});
   await until("document.body?.dataset.online==='true'");
   if (panel) {
@@ -210,6 +231,7 @@ try {
   await until("document.querySelector('#cycleInfo').hidden && document.querySelector('#canopy output').textContent==='Closed'");
   assert.deepEqual(errors,[]);
   console.log("PASS keyboard, pointer, mock controller, playback, focus loss, displays, reset and responsive layouts");
+  }
   }
 } finally {
   stop();

@@ -16,7 +16,7 @@ const sliders = {throttle:"pitThrottle",brightness:"pitBrt",flood:"pitFlood",hud
 const hints = "Select a display to enlarge it. The five buttons above each screen change its page.";
 
 export function cockpit({commands,tap,locked,send,centre}) {
-  let changed;
+  let changed, power, originalState;
   const plate=$("pitPlate"), source=$("pitSource"), stick=$("pitStick");
   const canvases={}, originals={}, knobs={}, switches={};
   const defaults=Object.fromEntries(sides.map(key=>[key,key]));
@@ -165,7 +165,11 @@ export function cockpit({commands,tap,locked,send,centre}) {
     const {warning,noted,testing,indicators}=lastSignals;
     indicators.forEach(([label,color],index)=>{
       const lamp=$("lamp"+index);
-      lamp.dataset.tone=led[index].dataset.tone=color;
+      lamp.dataset.tone=color;
+      if (power) {
+        const field=["battery","cautionLamp","starterLamp","runningLamp","fuelLamp"][index];
+        led[index].dataset.tone=power[field]?["green","red","blue","green","amber"][index]:"off";
+      } else led[index].dataset.tone=color;
       if (lamp.textContent!==label) lamp.textContent=label;
       led[index].style.opacity=state.night?".66":".92";
     });
@@ -221,6 +225,11 @@ export function cockpit({commands,tap,locked,send,centre}) {
   for(const id of ["cold","start","shutdown"]) $(id).onclick=()=>tap(id);
   function sequenceLock() {
     const ready=state?.stage===2;
+    if (power && !power.battery) {
+      for (const id of ["cold","start","shutdown","hot-hudPower"]) $(id).disabled=true;
+      for(const button of all('[data-lab="hudPower"],[data-lab="panelPower"],#hot-panelPower')) button.disabled=true;
+      return;
+    }
     $("cold").disabled=disabled || state?.stage===0;
     $("start").disabled=disabled || state?.stage===1;
     $("shutdown").disabled=disabled || !state?.panelPower || state?.stage===3;
@@ -250,19 +259,28 @@ export function cockpit({commands,tap,locked,send,centre}) {
   }
 
   function render(snapshot,frame) {
-    state=snapshot;
+    if (snapshot!==state) originalState=snapshot;
+    state=power && !power.battery ? {...originalState,panelPower:0,hudPower:0,stage:0} : originalState;
     cycle=frame;
     const previous=pages[view];
     for (const side of sides) pages[side]=Object.keys(names)[state[side+"Page"]-1];
     point=state.point-1;
     if (previous!==pages[view]) hint();
     const d=sample(state,cycle,source.value);
+    if (power && !cycle && source.value==="manual") {
+      // Cold and start are a stationary display fixture. Do not imply
+      // flight or derive airspeed from the engine illustration.
+      if (power.ramp) d.iasKt=d.altFt=d.verticalSpeedFpm=0;
+      d.rpmPct=power.rpmPct;
+      d.fuelKg=Math.round(16.36*power.fuelPct);
+    }
     const powered=Boolean(state.panelPower);
     const changing=state.stage===1 || state.stage===3;
     const progress=changing?state.stageTick/(state.stage===1?72:48):Number(powered);
     const status=["Cold","Starting",powered?"Ready":"Power off","Shutting down"][state.stage];
     if ($("stageLabel").textContent!==status) $("stageLabel").textContent=status;
     $("stageBar").value=progress;
+    if (power && !power.battery) $("stageLabel").textContent="Battery off";
     $("stageBar").hidden=!changing;
     $("start").textContent=state.stage===2 && powered?"Restart":"Start";
     $("sequence").dataset.stage=state.stage;
@@ -270,7 +288,8 @@ export function cockpit({commands,tap,locked,send,centre}) {
     showLamps(d);
     const level=powered?state.brightness:0;
     const mode=cycle?"Cycle "+cycle:source.selectedOptions[0].textContent;
-    $("pitMode").textContent="Simulated · "+mode;
+    const ramp=power?.ramp && !cycle && source.value==="manual";
+    $("pitMode").textContent=(ramp?"Simulated ramp · ":"Simulated · ")+mode;
     plate.querySelector("img").style.filter="brightness("+((state.night ? .15 : .53)+state.flood*(state.night ? .32 : .59))+")";
     for (const [key,b] of Object.entries(switches)) {
       const [,off,on]=toggles[key];
@@ -317,7 +336,11 @@ export function cockpit({commands,tap,locked,send,centre}) {
       canvas.style.filter=state.night?"brightness(.72) saturate(.82)":"none";
       const original=originals[key];
       if (changing) transition(original,key,state.stage,progress);
-      else if (key==="status") {
+      else if (key==="status" && power?.checkState===2 && !cycle && source.value==="manual") {
+        const result=power.link===1?"LINKED":power.link===-1?"MISSING":power.link===-2?"TIMEOUT":"WAIT";
+        list(original,"3D CHECK", [["LINK",result],["GRIPS",power.link===1?"6":"—"],
+          ["MFD",power.link===1?"3":"—"],["LAMPS",power.link===1?"5":"—"]]);
+      } else if (key==="status") {
         list(original,"DEMO  /  "+(cycle?"CYCLE":source.value==="manual"?"LUA":"CASE"),
           [...sides.map(s=>[s.toUpperCase(),names[pages[s]].toUpperCase()]),["LIGHT",state.light?"ON":"OFF"]]);
       } else if (pages[key]==="route") route(original,point);
@@ -337,5 +360,13 @@ export function cockpit({commands,tap,locked,send,centre}) {
     }
   }
   hint();
-  return {mode,release,reset,render,onPaint:fn=>{changed=fn;}};
+  return {mode,release,reset,render,onPaint:fn=>{changed=fn;},power:data=>{
+    const redraw=!power || power.battery!==data.battery || power.running!==data.running ||
+      power.checkState!==data.checkState || power.link!==data.link || power.ramp!==data.ramp ||
+      ["cautionLamp","starterLamp","runningLamp","fuelLamp"].some(key=>power[key]!==data[key]) ||
+      Math.round(power.rpmPct)!==Math.round(data.rpmPct) ||
+      Math.round(power.fuelPct*16.36)!==Math.round(data.fuelPct*16.36);
+    power=data;
+    if (redraw && originalState) render(originalState,cycle);
+  }};
 }

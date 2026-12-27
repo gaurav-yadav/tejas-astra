@@ -7,11 +7,12 @@ import bpy
 import numpy as np
 from mathutils import Matrix, Vector
 
+from lights import Indicators
 from views import VIEWS, view
 
 EXTRA = {
     'Pilot': ((2.913, 0, 2.651), (3.42, 0, 2.463), 18),
-    'Panel': ((3.003, 0, 2.623), (3.38, 0, 2.355), 29),
+    'Panel': ((3.06, 0, 2.65), (3.38, 0, 2.355), 27),
     'Chase': ((-16.2, 0, 6.6), (-1, 0, 1.94), 35),
     'Port wing': ((-5.9, 6.8, 3.87), (-1.2, 1.65, 1.9), 23),
     'Starboard wing': ((-5.9, -6.8, 3.87), (-1.2, -1.65, 1.9), 23),
@@ -23,8 +24,10 @@ class Studio:
     def __init__(self, rig, reader, areas):
         self.rig, self.reader, self.areas = rig, reader, areas
         self.folder = rig.path.parent
+        self.indicators = Indicators(self.folder)
         self.view = 'Pilot'
         self.serial = 0
+        self.receipt = 0
         self.stamp = None
         self.refresh = 0
         # The packed light guide is a shader mask, not keycap paint.
@@ -144,6 +147,28 @@ class Studio:
             self.colors.append(sha256(data).hexdigest()[:16])
         return True
 
+    def check_link(self):
+        # Inspect the actual in-memory copy once per request. This reports
+        # assigned art assets, not visible pixels or aircraft diagnostics.
+        request = self.indicators.power.get('request', 0)
+        if not request or request == self.receipt or not self.stamp:
+            return
+        faces = 0
+        for side, image in zip(SIDES, self.faces):
+            obj = bpy.data.objects.get('SM_TJ_In_Display_' + side)
+            mat = obj and obj.active_material
+            node = mat and mat.node_tree and mat.node_tree.nodes.active
+            if node and getattr(node, 'image', None) == image and image.has_data:
+                faces += 1
+        grips = sum(bpy.data.objects.get('SM_TJ_In_' + name) == obj
+                    for name, (obj, rest) in self.grips.items())
+        lamps = sum(mat.name in self.indicators.mesh.materials for mat in self.indicators.materials)
+        result = dict(request=request, faces=faces, grips=grips, lamps=lamps)
+        path = self.folder/'receipt.tmp'
+        path.write_text(json.dumps(result))
+        path.replace(self.folder/'receipt.json')
+        self.receipt = request
+
     def tick(self):
         changed = self.animate()
         path = self.folder / 'camera.json'
@@ -156,6 +181,8 @@ class Studio:
                     self.frame(area)
                 changed = True
         changed |= self.update_faces()
+        changed |= self.indicators.tick(self.reader.active)
+        self.check_link()
         if changed:
             self.refresh = 4
         if self.refresh:
@@ -166,7 +193,7 @@ class Studio:
             if changed or not (self.folder/'studio.json').exists():
                 bpy.context.view_layer.update()
                 message = dict(view=self.view,serial=self.serial,faces=self.colors,
-                               linked=bool(self.stamp),grips={name:list(obj.matrix_world.translation)
+                               linked=bool(self.stamp),lamps=self.indicators.lamps,grips={name:list(obj.matrix_world.translation)
                                for name,(obj,rest) in self.grips.items()})
                 temp = self.folder/'studio.tmp'
                 temp.write_text(json.dumps(message))

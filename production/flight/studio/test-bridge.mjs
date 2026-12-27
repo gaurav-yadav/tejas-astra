@@ -1,7 +1,7 @@
 // Exercise the real loopback server, Lua tabs and on-disk bridge in isolation.
 import assert from "node:assert/strict";
 import {once} from "node:events";
-import {existsSync, mkdtempSync, readFileSync, readdirSync, rmSync} from "node:fs";
+import {existsSync, mkdtempSync, readFileSync, writeFileSync, unlinkSync, readdirSync, rmSync} from "node:fs";
 import {request} from "node:http";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
@@ -59,6 +59,32 @@ async function exercise(enabled) {
     }
 
     const second = await open();
+    const power=(id,action,value=1,status=200)=>device({id,op:"power",action,value},status);
+    await power(second.id,"cold",1,403);
+    for (const [action,value] of [["tick",.3],["tick",-1],["battery",null],["bad",1],["cold",2],
+      ["progress",1.01],["review",.5],["check",.5],["progress",-.1]])
+      await power(first.id,action,value,400);
+    assert.equal((await power(first.id,"cold")).battery,0);
+    assert.equal((await power(first.id,"starter")).accepted,0);
+    await power(first.id,"battery");
+    assert.equal((await power(first.id,"starter")).phase,2);
+    for (let i=0;i<12;i++) await power(first.id,"tick",.25);
+    assert.equal(json("power.json").phase,2);
+    assert.equal((await power(first.id,"progress",.5)).rpmPct,27.5);
+    assert.equal((await power(first.id,"progress")).checkState,1);
+    assert.equal((await power(first.id,"check")).checkState,2);
+    const ack=(request,faces)=>writeFileSync(path("receipt.json"),JSON.stringify({request,faces,grips:6,lamps:5}));
+    const receiptId=json("power.json").request;
+    assert.ok(receiptId>0);
+    ack(receiptId-1,3);
+    assert.equal((await power(first.id,"tick",0)).link,undefined);
+    ack(receiptId,2);
+    assert.equal((await power(first.id,"tick",0)).link,-1);
+    ack(receiptId,3);
+    assert.equal((await power(first.id,"tick",0)).link,1);
+    assert.equal((await power(first.id,"check")).checkState,3);
+    assert.equal(json("power.json").phase,3);
+    assert.equal((await power(first.id,"shutdown")).phase,5);
     assert.notEqual(first.id,second.id);
     assert.equal(first.studio,true);
     assert.equal(second.studio,false);
@@ -117,7 +143,12 @@ async function exercise(enabled) {
     assert.equal(json("pose.json").state.roll,0);
     await view(second.id,"Panel",400);
     await close(second.id);
+    assert.equal(existsSync(path("power.json")),false);
     const next=await open();
+    assert.equal((await power(next.id,"tick",0)).phase,3);
+    assert.equal((await power(next.id,"check")).link,undefined);
+    assert.ok(json("power.json").request>receiptId);
+    unlinkSync(path("receipt.json"));
     assert.equal(next.studio,true);
     assert.notEqual(next.id,first.id);
     await view(next.id,"Panel");

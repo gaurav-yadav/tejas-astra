@@ -1,0 +1,274 @@
+{
+  "scope": "Quick test only. Local Lua state file to Blender lamp readback. Independent polling every 50 ms nominal. Does not measure screen presentation or aircraft behaviour.",
+  "samples": 52718,
+  "elapsed_sec": 3050.01,
+  "events": [
+    {
+      "sec": 0.0,
+      "phase": "Idle",
+      "fuel": 88.24
+    },
+    {
+      "sec": 882.375,
+      "phase": "Stopping",
+      "fuel": 0
+    },
+    {
+      "sec": 884.376,
+      "phase": "Battery",
+      "fuel": 0
+    },
+    {
+      "sec": 884.606,
+      "phase": "Cold",
+      "fuel": 100
+    },
+    {
+      "sec": 884.667,
+      "phase": "Battery",
+      "fuel": 100
+    },
+    {
+      "sec": 885.779,
+      "phase": "Starting",
+      "fuel": 100
+    },
+    {
+      "sec": 888.75,
+      "phase": "Idle",
+      "fuel": 100.0
+    },
+    {
+      "sec": 889.157,
+      "phase": "Running",
+      "fuel": 99.92
+    },
+    {
+      "sec": 1139.016,
+      "phase": "Stopping",
+      "fuel": 0
+    },
+    {
+      "sec": 1141.003,
+      "phase": "Battery",
+      "fuel": 0
+    },
+    {
+      "sec": 1141.293,
+      "phase": "Cold",
+      "fuel": 100
+    },
+    {
+      "sec": 1141.46,
+      "phase": "Battery",
+      "fuel": 100
+    },
+    {
+      "sec": 1142.537,
+      "phase": "Starting",
+      "fuel": 100
+    },
+    {
+      "sec": 1145.554,
+      "phase": "Idle",
+      "fuel": 100.0
+    },
+    {
+      "sec": 2145.503,
+      "phase": "Stopping",
+      "fuel": 0
+    },
+    {
+      "sec": 2147.531,
+      "phase": "Battery",
+      "fuel": 0
+    },
+    {
+      "sec": 2147.818,
+      "phase": "Cold",
+      "fuel": 100
+    },
+    {
+      "sec": 2147.933,
+      "phase": "Battery",
+      "fuel": 100
+    },
+    {
+      "sec": 2149.042,
+      "phase": "Starting",
+      "fuel": 100
+    },
+    {
+      "sec": 2152.025,
+      "phase": "Idle",
+      "fuel": 100.0
+    },
+    {
+      "sec": 2152.378,
+      "phase": "Running",
+      "fuel": 99.9
+    },
+    {
+      "sec": 2352.288,
+      "phase": "Stopping",
+      "fuel": 0
+    },
+    {
+      "sec": 2354.258,
+      "phase": "Battery",
+      "fuel": 0
+    },
+    {
+      "sec": 2355.056,
+      "phase": "Cold",
+      "fuel": 100
+    },
+    {
+      "sec": 2355.17,
+      "phase": "Battery",
+      "fuel": 100
+    },
+    {
+      "sec": 2356.318,
+      "phase": "Starting",
+      "fuel": 100
+    },
+    {
+      "sec": 2359.28,
+      "phase": "Idle",
+      "fuel": 100.0
+    }
+  ],
+  "lamps": [
+    {
+      "sec": 0.0,
+      "expected": "10010",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 732.531,
+      "expected": "11011",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 882.375,
+      "expected": "11001",
+      "ack_ms": 52.92
+    },
+    {
+      "sec": 884.606,
+      "expected": "00000",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 884.667,
+      "expected": "11111",
+      "ack_ms": 57.89
+    },
+    {
+      "sec": 885.779,
+      "expected": "11100",
+      "ack_ms": 60.4
+    },
+    {
+      "sec": 888.75,
+      "expected": "10010",
+      "ack_ms": 58.37
+    },
+    {
+      "sec": 1101.541,
+      "expected": "11011",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 1139.016,
+      "expected": "11001",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 1141.293,
+      "expected": "00000",
+      "ack_ms": 53.57
+    },
+    {
+      "sec": 1141.46,
+      "expected": "11111",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 1142.537,
+      "expected": "11100",
+      "ack_ms": 60.24
+    },
+    {
+      "sec": 1145.554,
+      "expected": "10010",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 1995.684,
+      "expected": "11011",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 2145.503,
+      "expected": "11001",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 2147.818,
+      "expected": "00000",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 2147.933,
+      "expected": "11111",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 2149.042,
+      "expected": "11100",
+      "ack_ms": 51.06
+    },
+    {
+      "sec": 2152.025,
+      "expected": "10010",
+      "ack_ms": 58.28
+    },
+    {
+      "sec": 2322.251,
+      "expected": "11011",
+      "ack_ms": 60.17
+    },
+    {
+      "sec": 2352.288,
+      "expected": "11001",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 2355.056,
+      "expected": "00000",
+      "ack_ms": 60.2
+    },
+    {
+      "sec": 2355.17,
+      "expected": "11111",
+      "ack_ms": 54.95
+    },
+    {
+      "sec": 2356.258,
+      "expected": "11000",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 2356.318,
+      "expected": "11100",
+      "ack_ms": 0.0
+    },
+    {
+      "sec": 2359.28,
+      "expected": "10010",
+      "ack_ms": 0.0
+    }
+  ]
+}

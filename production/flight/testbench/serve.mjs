@@ -10,6 +10,9 @@ import { archive } from "./archive.mjs";
 const files = new Map([
   ["/", ["web/index.html", "text/html; charset=utf-8"]],
   ["/bench.css", ["web/bench.css", "text/css"]],
+  ["/power.css", ["web/power.css", "text/css"]],
+  ["/power.mjs", ["web/power.mjs", "text/javascript"]],
+  ["/power-link.mjs", ["web/power-link.mjs", "text/javascript"]],
   ["/studio.css", ["web/studio.css", "text/css"]],
   ["/studio.mjs", ["web/studio.mjs", "text/javascript"]],
   ["/mirror.mjs", ["web/mirror.mjs", "text/javascript"]],
@@ -95,6 +98,7 @@ export async function start(lua = runtime(), {onState, onClose, leaseMs, studio}
   function remove(id) {
     const session = sessions.get(id);
     if (session) session.channel.close();
+    session?.power?.close();
     sessions.delete(id);
     if (session) onClose?.(id);
   }
@@ -150,6 +154,7 @@ export async function start(lua = runtime(), {onState, onClose, leaseMs, studio}
         const panel = data.panel === true ? await channel.catalog(true) : [];
         session.catalog = [...catalog, ...panel];
         const state = await channel.read("reset");
+        session.throttle=state.throttle;
         onState?.(id, state, true);
         session.busy = false;
         return send(200, { id, catalog, panel, version: lua.version, state, leaseMs, studio:studio?.owns(id) });
@@ -168,6 +173,23 @@ export async function start(lua = runtime(), {onState, onClose, leaseMs, studio}
       session.last = Date.now();
       return send(200, {});
     }
+    if (studio && data.op==="power") {
+      if (!studio.owns(data.id)) return send(403,"No studio link");
+      const {action,value}=data;
+      if (!["tick","battery","starter","shutdown","powerDown","lampTest","cold","running","review","progress","check"].includes(action)
+          || !Number.isFinite(value) || value<0 || value>1 || (action==="tick" && value>.25)
+          || (action!=="tick" && action!=="progress" && !Number.isInteger(value)))
+        return send(400,"Invalid power command");
+      if (session.powerBusy) return send(409,"Power command in progress");
+      session.powerBusy=true;
+      try {
+        session.power??=openChannel(lua.name,"production/flight/studio/power-driver.lua");
+        const power=await session.power.read([action,value,session.throttle].join(" "));
+        if (sessions.get(data.id)!==session || !studio.owns(data.id)) return send(410,"Expired power session");
+        studio.publishPower(power);
+        return send(200,power);
+      } finally {session.powerBusy=false;}
+    }
     if (studio && data.op==="view") {
       return studio.select(data.id,data.view) ? send(200,{}) : send(400,"Invalid preview request");
     }
@@ -180,6 +202,7 @@ export async function start(lua = runtime(), {onState, onClose, leaseMs, studio}
     session.last = Date.now();
     try {
       const state = await session.channel.read(line);
+      session.throttle=state.throttle;
       if (sessions.get(data.id) === session) onState?.(data.id, state);
       return send(200, state);
     } catch (error) {
