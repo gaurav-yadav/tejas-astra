@@ -40,6 +40,7 @@
   <div class="title">
     <div><div class="eyebrow">LA-5097 <em>/</em> Local test data</div><h2 id="title">Input bench</h2></div>
     <div class="actions">
+      <button id="tapeLive" title="Show the session recorder" hidden></button>
       <button id="pause" class="outline">Pause</button>
       <button id="step" class="outline" hidden>+1 frame</button>
       <button id="cycle" class="primary">▶ Run cycle</button>
@@ -205,6 +206,23 @@
         </div>
       </aside>
     </div>
+    <section id="recorder" aria-label="Local session recorder" data-phase="idle">
+      <div class="tapeHead">
+        <h3>Session recorder</h3>
+        <span class="pitCode" id="tapeReadout">0:00.0 · 0 packets</span>
+      </div>
+      <div class="tapeKeys">
+        <button id="record" disabled>Record</button>
+        <button id="stopTape" disabled>Stop</button>
+        <button id="playTape" disabled>Replay</button>
+        <button id="saveTape" disabled>Save JSON</button>
+        <button id="loadTape" disabled>Load JSON</button>
+        <input id="tapeFile" type="file" accept=".json,application/json" hidden>
+      </div>
+      <p role="status" id="tapeMessage">Capture the Lua controls, then replay to check every readback.</p>
+      <progress id="tapeProgress" value="0" max="1" hidden aria-label="Session progress"></progress>
+      <p class="tapeInfo">Record and Replay reset the panel. Save your session before recording again or leaving this tab.</p>
+    </section>
     <p class="pitNote">H01 cockpit study · Synthetic readings only. The sliders and stick sweep the instruments. Gear follows Lua when a signal is available. ACK clears the red light until the missing data changes.</p>
   </section>
   <section id="displays" class="view" hidden>

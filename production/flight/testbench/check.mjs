@@ -85,6 +85,7 @@ function replay(lua, args) {
 
 check("Module layout", packageFiles);
 check("Preflight negative cases", () => run(process.execPath, [bench + "/test-preflight.mjs"]));
+check("Session format", () => run(process.execPath, [bench + "/test-tape.mjs"]));
 check("Controller configuration", () => run(process.execPath, [bench + "/test-controller.mjs"]));
 check("Luacheck with Lua 5.1 globals", () => run("luacheck", [
   "--no-config", "--no-default-config", "--no-cache", "--no-color", "--codes",
@@ -125,6 +126,7 @@ if (runtimes.length) check("Action inventory", () => run(process.execPath, [
 if (process.argv.includes("--ui")) {
   check("Local server", () => run(process.execPath, [bench + "/test-server.mjs"]));
   check("Interactive cockpit", () => run(process.execPath, [bench + "/test-browser.mjs", "--cockpit"], "", 120000));
+  check("Record and replay", () => run(process.execPath, [bench + "/test-browser.mjs", "--replay"], "", 120000));
   check("Display startup", () => run(process.execPath, [bench + "/test-browser.mjs", "--startup"], "", 120000));
   check("Panel hit areas", () => run(process.execPath, [bench + "/test-browser.mjs", "--clicks"], "", 120000));
   check("Binding calibration", () => run(process.execPath, [bench + "/test-browser.mjs", "--lab"], "", 120000));

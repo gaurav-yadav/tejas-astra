@@ -12,7 +12,7 @@ node production/flight/testbench/serve.mjs
 
 The bench uses Node.js and either Lua or LuaJIT. There are no npm downloads. The server binds to `127.0.0.1` on a free port, with a separate Lua process for each tab. It serves the bench and its local study media. After a half hour without device requests, an idle session can expire. Reconnect starts a fresh device. Opening the raw HTML file cannot start Lua.
 
-[Phase 2 checkpoints and verification](../../evidence/mac-cockpit-02/README.md)
+[Phase 2 cockpit checks](../../evidence/mac-cockpit-02/README.md) · [Phase 3 integration](../../evidence/mac-integration-03/README.md)
 
 ### Interactive cockpit
 
@@ -73,6 +73,19 @@ Hold **Hold to test** or the TEST switch below the keypad. All five indicator la
 5. Choose **Run cycle** to reset and replay the 673-frame study at a target 24 updates per second. Each step checks the three leg states, four requests and selected movement endpoints. The first mismatch stays visible. A slow browser may take longer than 28 seconds. **End cycle** restores manual mode.
 6. **Reset** clears held inputs, trim and throttle, returns the preview to the initial state, disables controller input and restores the parked display preset. Pausing or leaving the window releases momentary and spring-centred inputs. Throttle, trim and toggles persist until reset.
 
+### Record and replay a session
+
+1. In **Cockpit**, choose **Sessions ↓** to reach the recorder. Choose **Record**. The panel resets, with **Lua inputs** selected. For a controller, enable input again under **Bindings**. Switching bench views keeps the recording active.
+2. Try **Cold panel**, **Start**, then **3** to select LAKE. Pause and change pages. Use **Resume** and try the lighting controls. To return from another view, select **Recording** at the top.
+3. Press **Stop**. Pending inputs finish, held controls release and the clock pauses. Use **Replay** to reset and send the same commands to Lua. All readbacks must match. A mismatch names the first failing packet, field and values. Stopping playback or switching away from the browser ends the replay. Resume manual control with **Resume**.
+4. Use **Save JSON** to keep the session before recording again, reloading or closing the tab. **Load JSON** checks a local file before replacing the clip. Loading alone sends no recorded inputs. Choose **Replay** to test it.
+
+The clip contains device commands, elapsed times and expected Lua outputs. It omits the browser session identifier, controller identity, assignments, screen zoom, ACK, test cases and images. It cannot restore a browser view. The comparison checks device behaviour. It says nothing about flight accuracy or simulator compatibility.
+
+- A clip begins with the default reset contract. Packets record input steps, paused page selections and releases. Their timestamps pace playback. If a response is slow, later packets wait their turn. Every recorded tick is sent once. Stored values serve only as expectations.
+- Limits are ten minutes, 20,000 packets and 8 MiB. Reaching a limit keeps completed packets. The browser keeps one clip in memory. If Lua disconnects, save any available clip before reconnecting.
+- A different command set, output list or reset state rejects the file. Gear labels must match exactly. Numeric comparisons tolerate a difference up to `1e-9 × max(1, |expected|, |actual|)`. The [format implementation](web/tape.mjs) and [format tests](test-tape.mjs) define version 1.
+
 ### Test a controller
 
 See [calibration and portable profiles](CONTROLLER.md) for the live raw input monitor, direction, limits, resting centre and dead zone. Try a non-zero centre, then disconnect while holding an input and check that the stick releases. The preview uses browser controller data only.
@@ -100,6 +113,8 @@ node production/flight/testbench/preflight.mjs
 node production/flight/testbench/test-browser.mjs --lab
 node production/flight/testbench/test-browser.mjs --clicks
 node production/flight/testbench/test-browser.mjs --startup
+node production/flight/testbench/test-browser.mjs --replay
+node production/flight/testbench/test-browser.mjs --limit
 node production/flight/testbench/soak-sequence.mjs 30 lua
 node production/flight/testbench/test-browser.mjs --full
 node production/flight/testbench/test-browser.mjs --cockpit
@@ -113,13 +128,14 @@ node production/flight/testbench/soak.mjs 30
 The [Windows worksheet](WINDOWS-CHECKS.md) separates the source checks from simulator testing. The first command is the default offline check. Add `--json` for a machine-readable result. Exit 0 means the selected offline checks passed. A missing standalone LuaJIT is reported as SKIP when standard Lua is available. The runner uses every available Lua executable and disables JIT compilation for LuaJIT tests. Luacheck checks Lua 5.1 globals. A standard Lua run alone leaves LuaJIT compatibility open.
 
 - **Module** checks file names, generated profiles, input IDs and callback effects. [host.lua](host.lua) gives the entry point, input profiles and device separate environments. It calls `SetCommand` directly. The mock does not validate DCS command subscription or the target host's globals.
-- **Replay** converts the [r45 recorded transitions](../../evidence/mac-visual-r45/link-check.json) into synthetic flags and checks all 2,019 leg indications against the existing [display samples](../cockpit/instruments/samples.js). The [eight cases](replay.lua) cover airspeed, vertical speed, missing readings and independent legs.
+- **Archive replay** converts the [r45 recorded transitions](../../evidence/mac-visual-r45/link-check.json) into synthetic flags and checks all 2,019 leg indications against the existing [display samples](../cockpit/instruments/samples.js). The [eight cases](replay.lua) cover airspeed, vertical speed, missing readings and independent legs.
+- **Session replay** uses the browser recorder, a simulated controller, paused selections, keyboard and panel commands. The test reads the JSON download in memory and loads it back. It checks incorrect expected outputs, damaged JSON and interrupted replay. Add minutes after `--replay` to repeat the test. The separate `--limit` test takes about twenty minutes. It holds one input for the full ten-minute recording window and checks its release after recording and playback.
 - **Motion** exercises four playback strides, early reversals and resets. [Canopy](../../evidence/mac-visual-r45/canopy-check.json) and [brake](../../evidence/mac-visual-r45/scrub-clean.json) samples check the presentation curves. Gear percent is timeline progress. Canopy and brake percentages are the fractions of the archived study angles. The door bars are approximate. No value represents a lock, physical limit or verified simulator argument.
 - **Inventory** accounts for all 32 action labels from the archived scrub. `--v80` also requires `zstd`, checks the exact [V80 digest](../../evidence/mk1-exterior/log/V80.md), then searches the decompressed file for the action names. This is a read-only identity check. It cannot evaluate geometry, parenting or playback.
 - **Browser** checks local access, keyboard, pointer, a simulated controller, display loss, focus changes and widths down to 320 pixels. The separate `--full` run waits for the final frame and the cycle verdict. Screenshots go to `.research/phase1-ui`. The default is Google Chrome on macOS. Set `TEJAS_CHROME` for a different Chrome executable.
 - **Cockpit** verifies the additional Lua channel, synthetic sweeps, display masks and screen placement. The Chrome cockpit test exercises the panel using the loopback device. Its captures and endurance logs are under `.research/phase2-ui`. The optional endurance argument is in minutes. It exercises controls every minute, runs the full cycle every fifth minute and reloads every 15 minutes. Add `--faults` to check lost signals, acknowledgement, power interruption during gear travel and loss of focus during a held lamp test. Add `--integrated` to repeat the mock controller, disconnect, tab-switching and reset checks at multiple viewport sizes. The Lua soak takes seconds and accepts `--panel` after the runtime name.
 - **Transitions** checks every start and shutdown tick against an independent schedule. The separate `soak-sequence.mjs` takes seconds and a runtime name. Browser tests `--startup`, `--lab` and `--clicks` take an optional number of minutes for repeated runs. Captures go to `.research/phase3-ui`.
-- **Failure checks** inject twelve deliberate mistakes into a temporary copy under `.research`, including duplicate IDs, a reversed rudder, a bad closing angle a missing gear transition, inverted HUD pitch and incorrect point wrapping. The original files are never edited. Each test checks the diagnostic and the exit code.
+- **Failure checks** inject twelve deliberate mistakes into a temporary copy under `.research`, including duplicate IDs, a reversed rudder, a bad closing angle, a missing gear transition, inverted HUD pitch and incorrect point wrapping. The original files are never edited. Each test checks the diagnostic and the exit code.
 - **Session expiry** can be tested in the cockpit with `--cockpit --expiry`, which waits 32 minutes, sends a request, checks that the stale device is disabled, then reconnects. Server expiry can also be tested separately with `node production/flight/testbench/test-server.mjs --idle`. Over 32 minutes it checks whether an idle session expires while another one retains its state.
 - **Endurance** uses the duration in seconds and an optional second argument, `lua` or `luajit`. Every eight seconds of uninterrupted playback it completes one independent 192-step exercise. It resets after each cycle and reloads the Lua device every tenth cycle, recording response time and post-collection Lua memory. These figures describe this local process only.
 

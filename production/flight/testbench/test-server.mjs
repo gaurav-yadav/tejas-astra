@@ -14,7 +14,7 @@ try {
   const home = await fetch(base);
   assert.match(await home.text(), /Input bench/);
   assert.match(home.headers.get("content-security-policy"), /frame-ancestors 'none'/);
-  for (const path of ["/app.mjs", "/timeline.mjs", "/devices.mjs", "/controller.mjs", "/controller.css", "/bench.css", "/faces.js", "/samples.js", "/gear.webp",
+  for (const path of ["/app.mjs", "/timeline.mjs", "/recorder.mjs", "/tape.mjs", "/devices.mjs", "/controller.mjs", "/controller.css", "/bench.css", "/faces.js", "/samples.js", "/gear.webp",
     "/cockpit.mjs", "/cockpit.css", "/instruments.mjs", "/pilot.webp", "/hud.mjs", "/lamps.mjs", "/forward.webp"]) {
     const asset = await fetch(base + path);
     assert.equal(asset.status, 200, path);

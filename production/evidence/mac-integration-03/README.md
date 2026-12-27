@@ -41,3 +41,17 @@ The panel can start from dark, run a three-second colour test and return to dark
 [Chrome](review-06h/startup.jsonl) · [Lua](review-06h/lua.jsonl) · [LuaJIT](review-06h/luajit.jsonl)
 
 Chrome completed 107 rounds across six window widths, including pause, one tick, restart during shutdown and power loss during the colour test. Each Lua runtime ran for 111 minutes, completing 621 cycles and 4,976 button actions. No response exceeded the 41.67 ms frame interval in these two runs. The slowest responses were 39.515 ms in Lua and 28.933 ms in LuaJIT.
+
+## Browser session recording
+
+[Record](review-08h/recording.png) · [Replay](review-08h/replaying.png) · [Match](review-08h/matched.png) · [Narrow layout](review-08h/matched-mobile.png) · [Intentional mismatch](review-08h/mismatch.png) · [Sample JSON](review-08h/session.json)
+
+Choose **Sessions ↓** in the cockpit. Load the sample and select **Replay**. Its 84 packets include a simulated controller disconnect, startup, keyboard and pointer input, a paused point selection, focus loss and a final switch change. Both local runtimes matched all 3,612 field comparisons. Screenshots show the browser display. Only Lua values are compared.
+
+[Initial run](review-08h/initial.jsonl) · [Revised test](review-08h/replay.jsonl) · [First limit test](review-08h/limit.jsonl) · [Limit retest](review-08h/limit-retest.jsonl) · [Combined exercise](review-08h/integration.jsonl)
+
+The original 111-round test passed 8,992 packets but missed a timing problem. An independent reviewer noticed that Pause or focus loss could discard a click accepted earlier in the same browser task. A new test reproduced the missing toggle. The revised recorder drains accepted commands before the release. It passed 78 rounds covering the three immediate actions of Pause, blur and Stop, verifying 6,631 packets. Both ten-minute runs released the held input automatically and on replay, matching 14,400 and 14,399 packets respectively. Packet counts depend on browser scheduling.
+
+A separate 75-minute regression overlapped the revision, including four reloads, 75 fault exercises and 15 complete archive cycles. All 10,095 frame comparisons passed. A 32-minute idle test checked that the [expired tab](review-08h/expired.png) locked and a new session worked. The concurrent server test preserved its active device.
+
+[Offline checks](review-08h/dual-checks.json) · [Source inventory](review-08h/preflight.json) · [Deliberate defects](review-08h/failures.txt)

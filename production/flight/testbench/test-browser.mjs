@@ -8,7 +8,7 @@ import { setTimeout as sleep } from "node:timers/promises";
 import { start } from "./serve.mjs";
 import { root } from "./channel.mjs";
 
-const feature = ["--lab","--clicks","--startup"].find(flag=>process.argv.includes(flag));
+const feature = ["--lab","--clicks","--startup","--replay","--limit"].find(flag=>process.argv.includes(flag));
 const phase3 = Boolean(feature);
 const panel = phase3 || process.argv.includes("--cockpit");
 const out = join(root, phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
@@ -84,7 +84,7 @@ try {
   if (panel) {
     const utils={click,js,until,shot,key,call,sleep};
     if (phase3) {
-      const features={"--lab":["calibration","calibration"],"--clicks":["clicks","clicks"],"--startup":["startup","startup"]};
+      const features={"--limit":["limit","limit"],"--replay":["recording","recording"],"--lab":["calibration","calibration"],"--clicks":["clicks","clicks"],"--startup":["startup","startup"]};
       const [file,name]=features[feature];
       const suite=await import("./test-"+file+".mjs");
       await suite[name](utils,Number(process.argv[process.argv.indexOf(feature)+1] ?? 0));

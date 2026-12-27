@@ -19,6 +19,8 @@ const files = new Map([
   ["/pilot.webp", ["../../evidence/hardware-h01/frames/pilot.off.webp", "image/webp"]],
   ["/app.mjs", ["web/app.mjs", "text/javascript"]],
   ["/timeline.mjs", ["web/timeline.mjs", "text/javascript"]],
+  ["/recorder.mjs", ["web/recorder.mjs", "text/javascript"]],
+  ["/tape.mjs", ["web/tape.mjs", "text/javascript"]],
   ["/controller.mjs", ["web/controller.mjs", "text/javascript"]],
   ["/controller.css", ["web/controller.css", "text/css"]],
   ["/devices.mjs", ["web/devices.mjs", "text/javascript"]],

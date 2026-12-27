@@ -1,3 +1,4 @@
+import { recorder } from "./recorder.mjs";
 import { cockpit } from "./cockpit.mjs";
 import { angleFraction, archiveFrame, batch, difference, displaySample } from "./timeline.mjs";
 import { gamepad } from "./devices.mjs";
@@ -19,12 +20,13 @@ const doors = [["frontDoor","Nose doors"], ["frontLeaf","Nose leaves"], ["mainLe
 const commands = ["gear", "canopy", "airbrake", "light"];
 const film = el("film");
 const held = new Map();
-let pit, id, state, catalog, byName, byId, byKey, pad;
+const pending = [];
+let tape, pit, id, state, catalog, byName, byId, byKey, pad;
 let connected = false, busy = false, paused = false, step = false, view = "gear", tab = "inputs";
 let cycle = 0, selected = [], queued = [], action = "", targetFrame = 241, lastFrame = 0;
 let nextTick = 0, inputTime = 0, lastLabel = "", stickPointer;
 let mismatch = "", inspected = 0;
-const locked = () => !connected || Boolean(cycle) || paused || Boolean(action);
+const locked = () => !connected || tape?.locked() || Boolean(cycle) || paused || Boolean(action);
 
 async function post(data, keepalive = false) {
   const response = await fetch("/device", {
@@ -118,10 +120,11 @@ function render() {
 }
 
 function mode() {
-  pit?.mode(locked(), Boolean(cycle), connected);
+  pit?.mode(locked(), Boolean(cycle) || tape?.active(), connected && !tape?.locked());
+  tape?.mode(connected, Boolean(cycle));
   el("pause").textContent = cycle === 673 ? "Replay" : paused ? "Resume" : "Pause";
   el("step").hidden = !paused;
-  el("step").disabled = cycle === 673;
+  el("step").disabled = cycle === 673 || tape?.locked() || !connected;
   el("cycle").textContent = cycle ? "■ End cycle" : "▶ Run cycle";
   el("cycleInfo").hidden = !cycle;
   el("caption").textContent = cycle ?
@@ -132,7 +135,8 @@ function mode() {
   el("clock").textContent = paused ? "Clock paused" : "24 Hz review clock";
   for (const item of all("#toggles button, #axes input, .trim button, #displayGear, #centre"))
     item.disabled = locked();
-  for (const item of all("#pause, #reset, #cycle")) item.disabled = !connected;
+  el("pause").disabled = !connected || tape?.locked();
+  el("reset").disabled = el("cycle").disabled = !connected || tape?.active();
 }
 function event(id, value, source = "Pointer") {
   if (locked()) return;
@@ -162,7 +166,7 @@ function tap(name) {
   const cmd=byName[name];
   if (cmd.mode==="select" && locked()) {
     // These controls may change even while the review clock is paused.
-    if (connected && action!=="reset" && selected.length<32) {
+    if (connected && !tape?.locked() && action!=="reset" && selected.length<32) {
       selected.push(cmd.id);
       log(cmd.label+" · Panel");
     }
@@ -171,15 +175,40 @@ function tap(name) {
   event(byName[name].id, 1);
   event(byName[name].id, 0);
 }
+function nextInput(ticks) {
+  // A short key tap can arrive entirely between ticks. Keep its release
+  // for the next tick so a throttle or trim tap produces one visible step.
+  const pressed = new Set();
+  const split = queued.findIndex(([id, value]) => {
+    if (byId[id].mode !== "hold") return false;
+    if (value) pressed.add(id);
+    return !value && pressed.has(id);
+  });
+  const events = queued.splice(0, split < 0 ? queued.length : split);
+  return {op:"step", ticks:split < 0 ? ticks : 1, events};
+}
 function release() {
   held.clear();
   pit?.release();
   stickPointer = undefined;
+  // A pause or focus change can happen between a click and the next tick.
+  // Flush accepted actions before centring inputs. Keep this batch separate
+  // from commands that arrive after focus returns.
+  if (connected && !cycle && action !== "reset" && (tape?.capturing() || tape?.draining())) {
+    if (action === "release") pending.push({op:"release"});
+    if (selected.length) pending.push({op:"select",ids:selected.splice(0)});
+    while (queued.length) pending.push(nextInput(1));
+    if (pending.at(-1)?.op !== "release") pending.push({op:"release"});
+    action = "";
+    return;
+  }
+  pending.length = 0;
   queued = [];
   selected = [];
   if (!action && connected && !cycle) action = "release";
 }
 function blur() {
+  if (tape?.playing()) tape.cancel();
   pad?.disable();
   release();
   if (cycle) paused = true;
@@ -205,13 +234,36 @@ function reset(play = false) {
   log(play ? "Cycle started" : "Device reset");
 }
 
+function finishSession() {
+  // Freeze travel at the last verified frame. Clear any held inputs even
+  // when the last packet in an imported clip is a button-down event.
+  paused = true;
+  step = false;
+  pad.disable();
+  release();
+  nextTick = 0;
+}
 async function update(time) {
-  if (busy || !connected || time < nextTick) return;
-  if (action === "" && paused && !step && !selected.length) return;
-  if (!action && !cycle) pad.poll();
-  let packet, advance = 0;
+  if (busy || !connected) return;
+  tape.tick(performance.now());
+  const replay = tape.replaying();
+  const draining = tape.draining();
+  if (!replay && time < nextTick) return;
+  if (!replay && !draining && !pending.length && !action && paused && !step && !selected.length) return;
+  if (!replay && !draining && !pending.length && !action && !cycle) pad.poll();
+  let packet, frame, advance = 0, final = false;
   const ticks = step || !nextTick ? 1 : Math.min(4, 1 + Math.floor((time - nextTick) * 24 / 1000));
-  if (action) {
+  if (replay) {
+    frame = tape.due(performance.now());
+    if (!frame) return;
+    packet = frame.packet;
+  } else if (pending.length) {
+    packet = pending.shift();
+  } else if (draining && !action && !queued.length && !selected.length && !step) {
+    // Take an explicit final release only after the last accepted input.
+    packet = {op:"release"};
+    final = true;
+  } else if (action) {
     packet = {op:action};
     action = "";
   } else if (selected.length) {
@@ -227,25 +279,18 @@ async function update(time) {
       nextTick = time + 1000 / 24;
       return;
     }
-    // A short key tap can arrive entirely between ticks. Keep its release
-    // for the next tick so a throttle or trim tap produces one visible step.
-    const pressed = new Set();
-    const split = queued.findIndex(([id, value]) => {
-      if (byId[id].mode !== "hold") return false;
-      if (value) pressed.add(id);
-      return !value && pressed.has(id);
-    });
-    const events = queued.splice(0, split < 0 ? queued.length : split);
-    packet = {op:"step", ticks:split < 0 ? ticks : 1, events};
+    packet = nextInput(ticks);
   }
   busy = true;
   const delta = (packet.ticks ?? 1) * 1000 / 24;
   nextTick = !nextTick || time - nextTick > 250 || step ? time + delta : nextTick + delta;
-  if (packet.op!=="select") step = false;
+  if (packet.op==="step") step = false;
   try {
+    const sent = performance.now();
     const result = await post(packet);
     if (action !== "reset") {
       state = result;
+      tape.received(packet, result, sent, frame, final);
       if (packet.op==="select") {
         if (tab==="cockpit") pit.render(state,cycle);
         return;
@@ -409,6 +454,7 @@ el("retry").onclick = () => location.reload();
 
 function fail(err) {
   connected = false;
+  tape?.disconnect();
   document.body.dataset.online = "false";
   el("status").textContent = "Disconnected";
   el("failure").hidden = false;
@@ -429,6 +475,7 @@ async function connect() {
     pit = cockpit({
       commands:data.panel, tap, locked, send:(name,value)=>event(byName[name].id,value), centre
     });
+    tape = recorder(complete, state, {reset, refresh:mode, finish:finishSession});
     initControls();
     pad = gamepad(catalog, (id, value) => event(id, value, "Pad"), release, locked);
     el("status").textContent = data.version + " · Local";
