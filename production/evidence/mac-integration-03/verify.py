@@ -34,7 +34,7 @@ LOGS = {
     6: "lua luajit startup",
     8: "initial replay limit integration limit-retest",
     10: "files lua-luajit luajit-lua",
-    12: "integration",
+    12: "integration lua luajit",
 }
 DUAL = {2: 21, 4: 21, 6: 23, 8: 24, 10: 28, 12: 28}
 
@@ -81,6 +81,15 @@ def check(hour):
         check_source(review, files)
         if hour >= 10:
             check_samples(review)
+        if hour == 12:
+            recorded = json.loads((HERE / "10h/snapshot.json").read_bytes())
+            require(files == recorded["files"], "Clean candidate differs from final source")
+            ui = json.loads((review / "clean-ui.json").read_bytes())
+            targets = {"test-server.mjs", "--full", "--cockpit", "--lab", "--clicks",
+                       "--startup", "--replay", "--files"}
+            require({row["cmd"].split()[-1].split("/")[-1] for row in ui} == targets, "UI coverage")
+            require(all(row["exit"] == 0 and any(line.startswith("PASS ") for line in row["output"])
+                        for row in ui), "UI results")
         for stem in LOGS[hour].split():
             require((review / (stem + ".jsonl")).is_file(), name + " missing " + stem)
         for path in sorted(review.glob("*.jsonl")):

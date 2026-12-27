@@ -1,0 +1,73 @@
+[
+  {
+    "cmd": "node production/flight/testbench/test-server.mjs",
+    "start": "2026-12-27 03:14:58 UTC",
+    "exit": 0,
+    "output": [
+      "PASS local assets, video ranges, request checks, two isolated Lua sessions and reconnect"
+    ]
+  },
+  {
+    "cmd": "node production/flight/testbench/test-browser.mjs --full",
+    "start": "2026-12-27 03:14:58 UTC",
+    "exit": 0,
+    "output": [
+      "PASS keyboard, pointer, mock controller, playback, focus loss, displays, reset and responsive layouts"
+    ]
+  },
+  {
+    "cmd": "node production/flight/testbench/test-browser.mjs --cockpit",
+    "start": "2026-12-27 03:41:10 UTC",
+    "exit": 0,
+    "output": [
+      "PASS shared device, mock gamepad, disconnect, pause, recovery and reset across all five tabs",
+      "PASS 135 screen, page and data combinations with pixel comparison",
+      "PASS Lua readback, pointer stick, dial, switch, pause, lighting, sources, HUD, independent MFD pages, test route and compact layouts"
+    ]
+  },
+  {
+    "cmd": "node production/flight/testbench/test-browser.mjs --lab",
+    "start": "2026-12-27 03:41:25 UTC",
+    "exit": 0,
+    "output": [
+      ".research/phase3-ui/calibration-1798342886098.jsonl",
+      "PASS calibration, portable assignments, invalid input, held-at-enable, loss and reset"
+    ]
+  },
+  {
+    "cmd": "node production/flight/testbench/test-browser.mjs --clicks",
+    "start": "2026-12-27 03:41:26 UTC",
+    "exit": 0,
+    "output": [
+      ".research/phase3-ui/bezel-1798342887545.jsonl",
+      "PASS Lua overlay and keyboard, all 15 page selectors, 5 points, both directions and paused animation"
+    ]
+  },
+  {
+    "cmd": "node production/flight/testbench/test-browser.mjs --startup",
+    "start": "2026-12-27 03:41:30 UTC",
+    "exit": 0,
+    "output": [
+      ".research/phase3-ui/startup-1798342891531.jsonl",
+      "PASS cold, start, frozen clock, one tick, restart, power cut, shutdown and reset"
+    ]
+  },
+  {
+    "cmd": "node production/flight/testbench/test-browser.mjs --replay",
+    "start": "2026-12-27 03:41:41 UTC",
+    "exit": 0,
+    "output": [
+      ".research/phase3-ui/recording-1798342901978",
+      "PASS recording, save, load, verification, interruption, invalid files, divergent output and recovery"
+    ]
+  },
+  {
+    "cmd": "node production/flight/testbench/test-browser.mjs --files",
+    "start": "2026-12-27 03:41:50 UTC",
+    "exit": 0,
+    "output": [
+      ".research/phase3-ui/files-1798342911379",
+      "PASS real JSON download, CLI verification, reload, failed import recovery and CLI sample in Chrome"
+    ]
+  }
+]

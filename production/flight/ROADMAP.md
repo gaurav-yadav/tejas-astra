@@ -1,6 +1,6 @@
 # Tejas Mk1 · From exterior to first flight
 
-**Build order · Mac validation updated 26 December 2026**
+**Build order · Mac validation updated 27 December 2026**
 
 [Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [V80 master](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
 
@@ -18,7 +18,19 @@ Open the [cockpit](testbench/README.md#interactive-cockpit) to exercise the Lua 
 
 ## Phase 3 · Mac integration preparation
 
-The [integration record](../evidence/mac-integration-03/README.md) tracks the shared Lua panel state, [controller calibration](testbench/CONTROLLER.md) and [package preflight](testbench/WINDOWS-CHECKS.md). The module source remains a candidate for offline review. The [Windows control case](FIRST_FLIGHT.md#1-establish-a-control-case) is still required before testing a playable aircraft.
+Start with the [Mac launcher](testbench/README.md#open-the-bench). In **Cockpit**, choose **Sessions ↓**, then **Load JSON**. Open the [captured session](../evidence/mac-integration-03/review-08h/session.json) and select **Replay**. The expected result is **84 packets matched**. Open the [integration record](../evidence/mac-integration-03/README.md) for screenshots, checkpoint archives and limitations.
+
+| Work | Mac result | Evidence or next check |
+| --- | --- | --- |
+| 3A · Shared state | The mock and browser call the same Lua panel code. | [Module and callback](module/README.md) |
+| 3B · Clickable areas | Thirty H01 panel areas map to 29 private commands. | [Keys and mapping](testbench/README.md#cockpit-keys-and-button-mapping) |
+| 3C · Panel restart | A synthetic display test covers startup, shutdown and interruption. | [Display test](testbench/README.md#try-a-display-restart) |
+| 3D · Controls | Keyboard and simulated controller tests cover calibration, mapping and disconnect. | [Try a physical device](testbench/CONTROLLER.md) |
+| 3E · Recordings | Browser and command-line playback compare device outputs. | [Replay a saved file](testbench/REPLAY.md) |
+| 3F · Package checks | The nine-file source inventory passes. A playable package is still missing. | [Windows worksheet](testbench/WINDOWS-CHECKS.md) |
+| 3G · Integration | The offline tests compare browser sessions and separate Lua processes. | [Reproduce the checks](testbench/README.md#run-the-checks) |
+
+The next simulator step is the [Windows control case](FIRST_FLIGHT.md#1-establish-a-control-case). No DCS cockpit connector, installed module, working player slot or simulator startup has been verified. The V80 master stays separate from these tests.
 
 ## Release plan
 

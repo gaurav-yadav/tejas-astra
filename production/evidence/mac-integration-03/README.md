@@ -67,3 +67,21 @@ Each direction completed 112 rounds with consecutive input seeds. Each round sen
 The file test completed 108 rounds. Chrome wrote a real JSON download inside its temporary profile and the command-line tool rechecked it. A reload cleared the in-memory clip. The test loaded the file back, attempted to replace it with a late invalid command, and verified that the good clip still replayed. Chrome also replayed the example produced by the command-line tool. Together these checks covered 1,626 packets and 69,918 field comparisons.
 
 [Offline checks](review-10h/dual-checks.json) · [Source inventory](review-10h/preflight.json) · [Deliberate defects](review-10h/failures.txt)
+
+## Clean checkout and final review
+
+[Panel](review-12h/panel.png) · [HUD](review-12h/hud.png) · [Display test](review-12h/starting.png) · [Calibration](review-12h/calibration-narrow.png) · [Full archive cycle](review-12h/complete.png) · [Replay](review-12h/matched.png) · [Narrow replay](review-12h/matched-mobile.png) · [Deliberate mismatch](review-12h/mismatch.png)
+
+The clean test used [commit 1215bab2](review-12h/clean-commit.txt). A local Git archive supplied the bench and module, instrument fixtures, recorded images and motion references, the eight-hour sample and the V80 file. The 69 bench and module files matched the ten-hour manifest. No personal profile or local working-tree edits were needed. The additional LuaJIT run used the separate local runtime described above.
+
+[Both interpreters](review-12h/dual-checks.json) · [Source inventory](review-12h/preflight.json) · [Browser and server](review-12h/clean-ui.json) · [Injected defects](review-12h/failures.txt) · [Sample in Lua](review-12h/lua-sample.json) · [Sample in LuaJIT](review-12h/luajit-sample.json)
+
+All 28 offline checks passed. The eight server and Chrome runs also passed, including a full archived cycle, 135 display comparisons, panel hit areas, calibration, display transitions, recording and real file exchange. All twelve deliberate defects in temporary copies triggered the expected failures. The V80 file passed the identity check. No live scene or export was involved.
+
+Independent review accepted the Mac preview of `1215bab2` after inspecting the real captures, input queue correction and its regression cases. The reviewer reran the standard Lua checks on the clean tree. Physical controllers and Windows integration remain unverified.
+
+[109-minute browser test](review-12h/integration.jsonl) · [Lua timing](review-12h/lua.jsonl) · [LuaJIT timing](review-12h/luajit.jsonl)
+
+The combined run completed 109 fault exercises, 22 full archive cycles and seven reloads. All 14,806 frames matched. The 78-minute timing repeats saw no late replies in 226,979 requests. The worst responses were 24.53 ms in Lua and 27.43 ms in LuaJIT. The earlier 42.01 ms outlier remains part of the record.
+
+Run `.venv/bin/python -B production/evidence/mac-integration-03/verify.py` from the project root to check the historical snapshots. Use `--current` only when the bench and module have not advanced beyond Phase 3.
