@@ -86,13 +86,14 @@ export function runtime() {
   throw new Error("Lua unavailable. Check PATH for lua or luajit.");
 }
 
-export async function start(lua = runtime()) {
+export async function start(lua = runtime(), {onState, onClose, leaseMs} = {}) {
   const sessions = new Map();
   let base;
   function remove(id) {
     const session = sessions.get(id);
     if (session) session.channel.close();
     sessions.delete(id);
+    if (session) onClose?.(id);
   }
   async function route(req, res) {
     res.setHeader("Cache-Control", "no-store");
@@ -131,8 +132,9 @@ export async function start(lua = runtime()) {
         const panel = data.panel === true ? await channel.catalog(true) : [];
         session.catalog = [...catalog, ...panel];
         const state = await channel.read("reset");
+        onState?.(id, state);
         session.busy = false;
-        return send(200, { id, catalog, panel, version: lua.version, state });
+        return send(200, { id, catalog, panel, version: lua.version, state, leaseMs });
       } catch (error) {
         remove(id);
         throw error;
@@ -144,6 +146,10 @@ export async function start(lua = runtime()) {
       remove(data.id);
       return send(200, {});
     }
+    if (leaseMs && data.op === "pulse") {
+      session.last = Date.now();
+      return send(200, {});
+    }
     if (session.busy) return send(409, "Request in progress");
     const line = data.op === "select" ? selection(data, session.catalog) :
       data.op === "step" ? stepLine(data, session.catalog) :
@@ -152,7 +158,9 @@ export async function start(lua = runtime()) {
     session.busy = true;
     session.last = Date.now();
     try {
-      return send(200, await session.channel.read(line));
+      const state = await session.channel.read(line);
+      if (sessions.get(data.id) === session) onState?.(data.id, state);
+      return send(200, state);
     } catch (error) {
       remove(data.id);
       throw error;
@@ -171,8 +179,8 @@ export async function start(lua = runtime()) {
   });
   base = "http://127.0.0.1:" + server.address().port;
   const cleanup = setInterval(() => {
-    for (const [id, session] of sessions) if (Date.now() - session.last > 30 * 60000) remove(id);
-  }, 60000);
+    for (const [id, session] of sessions) if (!session.busy && Date.now() - session.last > (leaseMs ?? 30 * 60000)) remove(id);
+  }, leaseMs ? 500 : 60000);
   function stop() {
     clearInterval(cleanup);
     for (const id of sessions.keys()) remove(id);

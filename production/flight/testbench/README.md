@@ -2,6 +2,8 @@
 
 [Module source and limits](../module/README.md) · [First-flight plan](../ROADMAP.md) · [Windows control case](../FIRST_FLIGHT.md#1-establish-a-control-case)
 
+For live exterior movement, use the [Phase 4 Blender launcher](../live3d/README.md). It opens this bench with an isolated 3D copy. The standard launcher below keeps the archived views and needs no Blender process.
+
 ## Open the bench
 
 In Finder, double-click **[Open Tejas Bench.command](Open%20Tejas%20Bench.command)**. Keep its Terminal window open and press **Control+C** there when finished. Alternatively run this from the project root and open the printed loopback URL.

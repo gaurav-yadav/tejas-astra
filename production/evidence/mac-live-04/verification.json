@@ -1,0 +1,649 @@
+{
+  "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "passed": true,
+  "objects": 26,
+  "channels": 122,
+  "maxMatrixErrors": {
+    "gear0": 0.0,
+    "airbrake0": 0.0,
+    "canopy0": 5.587935447692871e-08,
+    "gear25": 0.0,
+    "airbrake25": 0.0,
+    "canopy25": 5.960464477539063e-08,
+    "gear50": 0.0,
+    "airbrake50": 0.0,
+    "canopy50": 0.0,
+    "gear75": 0.0,
+    "airbrake75": 0.0,
+    "canopy75": 0.0,
+    "gear100": 0.0,
+    "airbrake100": 0.0,
+    "canopy100": 0.0,
+    "pitchDown": 0.0,
+    "pitchUp": 0.0,
+    "yawLeft": 0.0,
+    "yawRight": 0.0
+  },
+  "poseDeltas": {
+    "neutral": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "pitchUp": {
+      "edgeZ": [
+        0.051625,
+        0.051625,
+        0.062935,
+        0.062935
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "pitchDown": {
+      "edgeZ": [
+        -0.08594,
+        -0.08594,
+        -0.047346,
+        -0.047346
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "rollLeft": {
+      "edgeZ": [
+        0.051625,
+        -0.08594,
+        0.062935,
+        -0.047346
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "rollRight": {
+      "edgeZ": [
+        -0.08594,
+        0.051625,
+        -0.047346,
+        0.062935
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "yawLeft": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.052171,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "yawRight": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": -0.052167,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "steerLeft": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.20944,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "steerRight": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": -0.20944,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "light": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 6.0
+    },
+    "combined": {
+      "edgeZ": [
+        0.0,
+        0.051625,
+        0.0,
+        0.062935
+      ],
+      "finY": -0.052167,
+      "steer": 0.0,
+      "canopyY": -0.70323,
+      "brakeZ": [
+        0.24379,
+        0.24379
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "gear0": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "gear25": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 8.7e-05,
+      "mainZ": 0.08413,
+      "lamp": 0.0
+    },
+    "gear50": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.486773,
+      "mainZ": 0.9576,
+      "lamp": 0.0
+    },
+    "gear75": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 1.485063,
+      "mainZ": 1.504174,
+      "lamp": 0.0
+    },
+    "gear100": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 1.494161,
+      "mainZ": 1.50511,
+      "lamp": 0.0
+    },
+    "gearReverse75": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 1.485063,
+      "mainZ": 1.504174,
+      "lamp": 0.0
+    },
+    "gearReverse50": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.486773,
+      "mainZ": 0.9576,
+      "lamp": 0.0
+    },
+    "gearReverse25": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 8.7e-05,
+      "mainZ": 0.08413,
+      "lamp": 0.0
+    },
+    "gearReverse0": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "canopy0": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "canopy25": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": -0.072696,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "canopy50": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": -0.248081,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "canopy75": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": -0.525687,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "canopy100": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": -0.70323,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "airbrake0": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "airbrake25": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.039274,
+        0.039274
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "airbrake50": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.124973,
+        0.124973
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "airbrake75": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.208366,
+        0.208366
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "airbrake100": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.24379,
+        0.24379
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "trimUp": {
+      "edgeZ": [
+        0.018624,
+        0.018624,
+        0.017182,
+        0.017182
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "wheelBrake": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "throttle": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    },
+    "reset": {
+      "edgeZ": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finY": 0.0,
+      "steer": 0.0,
+      "canopyY": 0.0,
+      "brakeZ": [
+        0.0,
+        0.0
+      ],
+      "noseZ": 0.0,
+      "mainZ": 0.0,
+      "lamp": 0.0
+    }
+  },
+  "receiver": [
+    "invalid",
+    "stale",
+    "wheel loop",
+    "brake hold",
+    "gear stop",
+    "shutdown"
+  ]
+}

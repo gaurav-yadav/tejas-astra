@@ -32,6 +32,10 @@ Start with the [Mac launcher](testbench/README.md#open-the-bench). In **Cockpit*
 
 The next simulator step is the [Windows control case](FIRST_FLIGHT.md#1-establish-a-control-case). No DCS cockpit connector, installed module, working player slot or simulator startup has been verified. The V80 master stays separate from these tests.
 
+## Phase 4 · Live V80 control preview on Mac
+
+Open the [3D launcher](live3d/README.md) to drive a temporary V80 copy from the browser. Choose **Trailing edges** in Blender, then return to the browser and hold the pitch and roll keys. Review the [ten matched camera views](../evidence/mac-live-04/review.html), [synchronized motion](../evidence/mac-live-04/motion.mp4) and [test results](../evidence/mac-live-04/README.md). Inputs move the 3D artwork. Aircraft handling, live instrument data, viewer validation and DCS integration remain open.
+
 ## Release plan
 
 | Version | Build | What the reviewer should see |

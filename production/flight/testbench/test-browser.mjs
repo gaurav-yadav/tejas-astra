@@ -10,11 +10,13 @@ import { root } from "./channel.mjs";
 
 const feature = ["--lab","--clicks","--startup","--replay","--limit","--files"].find(flag=>process.argv.includes(flag));
 const phase3 = Boolean(feature);
-const panel = phase3 || process.argv.includes("--cockpit");
-const out = join(root, phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
+const live = process.argv.includes("--live3d");
+const panel = live || phase3 || process.argv.includes("--cockpit");
+const out = join(root, live ? ".research/phase4/browser" : phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
 mkdirSync(out, {recursive:true});
 const profile = mkdtempSync(join(out, "chrome-"));
-const {base, stop} = await start();
+const {base, stop} = live ? {base:process.env.TEJAS_LOCAL_TEST, stop:()=>{}} : await start();
+assert.match(base,/^http:\/\/127\.0\.0\.1:\d+$/);
 const chrome = spawn(process.env.TEJAS_CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", [
   "--headless", "--remote-debugging-pipe", "--no-first-run", "--disable-gpu", "--disable-extensions",
   "--disable-background-networking", "--disable-sync", "--disable-component-update", "--no-default-browser-check",
@@ -83,7 +85,10 @@ try {
   await until("document.body?.dataset.online==='true'");
   if (panel) {
     const utils={click,js,until,shot,key,call,sleep,profile};
-    if (phase3) {
+    if (live) {
+      const {testLive}=await import("../live3d/test-browser-link.mjs");
+      await testLive(utils, process.env.TEJAS_OBSERVATIONS);
+    } else if (phase3) {
       const name={"--lab":"calibration","--clicks":"clicks","--startup":"startup",
         "--limit":"limit","--replay":"recording","--files":"files"}[feature];
       const suite=await import("./test-"+name+".mjs");

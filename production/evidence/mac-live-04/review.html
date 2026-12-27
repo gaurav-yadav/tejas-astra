@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Tejas Mk1 · V80 pose review</title>
+<style>
+:root {
+  --bg:#0d151b; --plate:#17242d; --line:#334852; --text:#edf5f6;
+  --soft:#aabcC6; --mint:#93ead6; --amber:#ffd293;
+  --mono:ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+* {box-sizing:border-box}
+body {margin:0; background:var(--bg); color:var(--text); font:15px/1.45 system-ui,sans-serif}
+main {width:min(1440px,95%); margin:auto; padding-bottom:2rem}
+header,.tools,.bar,.switch,.marks,.legend,.help {display:flex; align-items:center; gap:12px}
+header {padding:20px 0; border-bottom:1px solid var(--line); gap:16px}
+h1,h2,p {margin:0}
+h1 {font-size:clamp(20px,2vw,28px); letter-spacing:-.035em; font-weight:620}
+h1 span,.muted {color:var(--soft); font-weight:400}
+.tag,.index,.count,h2,.letter {font:600 12px/1.4 var(--mono); letter-spacing:.08em; text-transform:uppercase}
+.tag {background:var(--mint); color:#10262a; padding:5px 10px; border-radius:3px; font-size:14px}
+.index {margin-left:auto; color:var(--soft)}
+.layout {display:grid; grid-template-columns:202px minmax(0,1fr); gap:24px; margin:20px 0}
+section,aside {min-width:0}
+h2 {color:var(--soft)}
+button,select {font:inherit; cursor:pointer; color:var(--text); background:var(--plate); border:1px solid var(--line); border-radius:6px; min-height:42px}
+button:hover,select:hover {border-color:var(--soft); background:#21343f}
+button[aria-pressed=true] {color:var(--mint); border-color:var(--mint); background:#183538}
+:focus-visible {outline:3px solid #fff; outline-offset:3px}
+a {color:inherit; text-underline-offset:4px}
+a:hover {text-decoration-thickness:2px}
+aside h2 {padding:12px 0 14px}
+#views {display:grid; gap:7px}
+#views button {display:flex; align-items:center; text-align:left; gap:10px; padding:12px; font-weight:550}
+.count {color:var(--soft)}
+[aria-pressed=true] .count {color:var(--mint)}
+#views [aria-pressed=true]::after {content:""; width:7px; height:7px; margin-left:auto; border-radius:50%; background:currentColor}
+.note {margin-top:24px; border-top:1px solid var(--line); font-size:14px; line-height:1.55; color:var(--soft)}
+.note h2 {color:var(--amber); padding-bottom:6px}
+.tools {justify-content:space-between; margin-bottom:12px; flex-wrap:wrap}
+.legend {gap:10px; flex-wrap:wrap}
+.letter {font-size:13px; padding:2px 6px; border:1px solid; border-radius:4px}
+.ref {color:var(--amber)}
+.pose {color:var(--mint)}
+select {padding:0 9px; font-weight:550; max-width:100%}
+.switch {gap:0}
+.switch button {font-size:14px; padding:6px 15px; font-weight:550}
+.switch button:first-child {border-radius:6px 0 0 6px}
+.switch button:last-child {border-radius:0 6px 6px 0}
+.switch button[aria-pressed=true] {z-index:1}
+.switch button+button {margin-left:-1px}
+#stage {display:grid; position:relative; isolation:isolate; gap:8px; --split:50%}
+.frame {position:relative; background:#101b22; aspect-ratio:16/9; min-width:0; overflow:hidden; border-radius:5px}
+.frame img,.thumb img {width:100%; height:100%; object-fit:contain; display:block}
+.frame .letter {position:absolute; top:10px; left:10px; background:#0d151bee; pointer-events:none}
+.failure {display:grid; align-content:center; text-align:center; padding:1em; color:var(--amber); overflow-wrap:anywhere}
+.wipe {cursor:ew-resize; touch-action:pan-y; user-select:none; -webkit-user-select:none}
+.wipe .frame {grid-area:1 / 1}
+.wipe #b {clip-path:inset(0 0 0 var(--split))}
+.wipe #b .letter {left:auto; right:10px}
+.wipe::after {content:""; position:absolute; top:0; bottom:0; left:var(--split); width:2px; transform:translateX(-50%); background:white; box-shadow:0 0 5px #0009; pointer-events:none}
+.pair {grid-template-columns:repeat(2,minmax(0,1fr))}
+.bar {min-height:48px; gap:15px; font:13px var(--mono)}
+.bar a {padding:12px 0}
+#split {flex:1; min-width:0; height:36px; margin:0; accent-color:var(--mint); cursor:ew-resize}
+#center {min-height:36px; padding:0 12px}
+#stage.pair+.bar {justify-content:space-between}
+#stage.pair+.bar :is(#split,#center) {display:none}
+.marks {justify-content:space-between; margin:6px 0 10px; border-top:1px solid var(--line); padding-top:14px}
+.marks p {font-size:13px; color:var(--soft)}
+#poses {display:grid; grid-template-columns:repeat(var(--n),minmax(0,1fr)); gap:10px}
+#poses button {padding:0; overflow:hidden; font-size:14px; font-weight:550}
+#poses button[aria-pressed=true] {box-shadow:0 0 0 1px var(--mint)}
+.thumb {display:block; aspect-ratio:16/9; background:#111c24}
+#poses .caption {display:block; padding:7px 2px}
+.help {align-items:baseline; border-top:1px solid var(--line); padding-top:14px; font-size:14px; color:var(--soft); flex-wrap:wrap}
+.help strong {color:var(--text); font-weight:550}
+.help p {flex:1 1 330px}
+.sr {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
+@media (max-width:1000px) {
+  .layout {grid-template-columns:minmax(0,1fr); gap:14px; margin-top:15px}
+  #views {grid-template-columns:repeat(4,minmax(0,1fr))}
+  #views button {padding:8px; font-size:14px}
+  aside>h2,#views [aria-pressed=true]::after {display:none}
+  .note {display:flex; align-items:baseline; gap:10px; border:0; margin-top:12px}
+  .note h2 {white-space:nowrap; padding:0}
+}
+@media (max-width:690px) {
+  main {width:93%}
+  header {gap:10px; padding:12px 0}
+  .index,#views .count {display:none}
+  #views {grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px}
+  #views button {justify-content:center; text-align:center; font-size:13px; padding:5px}
+  .tools {gap:10px}
+  .legend {font-size:14px; gap:7px}
+  .switch button {min-height:38px; padding:5px 10px}
+  .pair {grid-template-columns:minmax(0,1fr)}
+  .bar {gap:8px; font-size:12px}
+  #center {padding:0 7px}
+  #poses {grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px}
+  #poses button {font-size:13px}
+  .marks {flex-wrap:wrap; gap:5px}
+  .note {display:block}
+  .note h2 {display:inline; margin-right:5px}
+  .note p {display:inline}
+}
+@media (max-width:380px) {
+  h1 span {display:block; font-size:15px}
+  #views {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .legend {display:grid; grid-template-columns:auto 1fr}
+}
+#motion {margin-top:20px; border:1px solid var(--line); border-radius:12px; background:var(--plate)}
+#motion summary {padding:14px 16px;cursor:pointer;color:var(--mint);font-weight:600}
+#motion video {width:100%;display:block;background:#10181e}
+#motion .filmkeys {display:flex;align-items:center;gap:10px;padding:12px;flex-wrap:wrap}
+#motion p {margin:0 16px 15px;color:var(--soft);font-size:14px}
+#filmPos {flex:1;min-width:110px;accent-color:var(--mint)}
+#motor {min-width:72px}
+#frameNo {font:13px var(--mono);color:var(--amber)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="tag">V80</span>
+    <h1>Tejas Mk1 <span>Control pose review</span></h1>
+    <span class="index">10 cameras &nbsp; / &nbsp; 46 stills</span>
+  </header>
+  <noscript>Enable JavaScript to compare these local Blender renders.</noscript>
+  <div class="layout">
+    <aside>
+      <h2>Camera</h2>
+      <div id="views" role="group" aria-label="Camera"></div>
+      <div class="note">
+        <h2>Bench inputs</h2>
+        <p id="inputs"></p>
+      </div>
+    </aside>
+    <section aria-label="Matched renders">
+      <div class="tools">
+        <div class="legend">
+          <label for="reference" class="letter ref">A<span class="sr"> reference pose</span></label>
+          <select id="reference"></select>
+          <span class="letter pose">B</span>
+          <strong id="current"></strong>
+        </div>
+        <div class="switch" role="group" aria-label="Comparison mode">
+          <button id="wipe" aria-pressed="true">Divider</button>
+          <button id="pair" aria-pressed="false">Side by side</button>
+        </div>
+      </div>
+      <div id="stage" class="wipe">
+        <div class="frame" id="a"></div>
+        <div class="frame" id="b"></div>
+      </div>
+      <div class="bar">
+        <a class="ref" id="openA" target="_blank" rel="noopener">A JPG ↗</a>
+        <input type="range" id="split" aria-label="Reference image width" min="0" max="100" value="50">
+        <button id="center" aria-label="Center divider">50%</button>
+        <a class="pose" id="openB" target="_blank" rel="noopener">B JPG ↗</a>
+      </div>
+      <div class="marks">
+        <h2 id="heading">Choose pose B</h2>
+        <p id="tip">Drag the divider or use the slider.</p>
+      </div>
+      <div id="poses" role="group" aria-labelledby="heading"></div>
+      <p class="sr" role="status" id="status"></p>
+    </section>
+  </div>
+  <details id="motion">
+    <summary>Four-camera motion check · Play or step through 193 frames</summary>
+    <p>Top row · Trailing edges and canopy &nbsp; / &nbsp; Bottom row · Main wheels and nose bay</p>
+    <video src="motion.mp4" preload="metadata" playsinline muted aria-label="Synchronized V80 movement and return"></video>
+    <div class="filmkeys">
+      <button id="motor">Play</button>
+      <button id="back" aria-label="Previous frame">−1</button>
+      <button id="ahead" aria-label="Next frame">+1</button>
+      <input id="filmPos" type="range" min="0" max="192" value="0" aria-label="Motion frame">
+      <output id="frameNo">001 / 193</output>
+      <a href="motion.mp4">MP4 ↗</a>
+    </div>
+  </details>
+  <footer class="help">
+    <p><strong>Viewer keys</strong> &nbsp; Tab to a camera or pose. Use ← and → to step through that row. On the slider, arrows move the divider and Home or End reveals one full image.</p>
+    <p><strong>Visual study</strong> &nbsp; Synthetic control inputs on V80. Percentages show progress through provisional animation. These examples establish neither DCS behavior nor real aircraft motion.</p>
+  </footer>
+</main>
+<script>
+"use strict";
+const views = [
+  ["trailing", "Trailing edges", "neutral pitchUp pitchDown rollLeft rollRight combined", "rollRight",
+    "Hold ↓ for pitch up or ↑ for pitch down. Hold ← or → for left or right roll."],
+  ["tail", "Tail", "neutral yawLeft yawRight", "yawRight",
+    "Hold Z for left rudder or X for right rudder."],
+  ["exterior", "Exterior", "neutral combined gear100", "combined",
+    "G toggles the gear. The combined pose mixes pitch, roll, rudder, canopy and air brakes."],
+  ["underside", "Underside", "gear0 gear25 gear50 gear75 gear100", "gear100",
+    "G toggles the gear. The sequence runs from down to retracted."],
+  ["nose", "Nose wheels", "neutral steerLeft steerRight light", "steerRight",
+    "Hold A or D to steer left or right. L toggles the landing lights."],
+  ["canopy", "Canopy", "canopy0 canopy25 canopy50 canopy75 canopy100", "canopy100",
+    "C toggles the canopy. The sequence runs from closed to open."],
+  ["main", "Main wheels", "gear0 gear25 gear50 gear75 gear100", "gear50",
+    "The opposite angle shows the port wheel and the door numbers during travel."],
+  ["bay", "Nose bay", "gear0 gear25 gear50 gear75 gear100", "gear50",
+    "The close view follows the front wheel pair and door leaves during travel."],
+  ["hinge", "Canopy hinge", "canopy0 canopy25 canopy50 canopy75 canopy100", "canopy75",
+    "Check the moving rim against the sill and the fixed windscreen from the other side."],
+  ["brakes", "Air brakes", "airbrake0 airbrake25 airbrake50 airbrake75 airbrake100", "airbrake100",
+    "B toggles the air brakes. The sequence runs from flush to raised."]
+].map(([id, title, poses, start, inputs]) => ({id, title, poses:poses.split(" "), start, inputs}));
+const labels = {
+  neutral:"Neutral", pitchUp:"Pitch up", pitchDown:"Pitch down", rollLeft:"Roll left", rollRight:"Roll right",
+  combined:"Combined", yawLeft:"Rudder left", yawRight:"Rudder right", steerLeft:"Steer left",
+  steerRight:"Steer right", light:"Lights on"
+};
+function label(id) {
+  if (labels[id]) return labels[id];
+  const [,part,n] = /^(gear|canopy|airbrake)(\d+)$/.exec(id);
+  return {gear:"Gear", canopy:"Canopy", airbrake:"Brakes"}[part] + " " + n + "%";
+}
+const $ = id => document.getElementById(id);
+let camera, pose, reference, mode = "wipe";
+const path = id => "./views/" + camera.id + "-" + id + ".jpg";
+
+function button(text, activate) {
+  const b = document.createElement("button");
+  b.textContent = text;
+  b.onclick = activate;
+  return b;
+}
+function pressed(row, i) {
+  Array.from(row.children).forEach((b,j) => b.setAttribute("aria-pressed", String(i === j)));
+}
+for (const group of [$("views"), $("poses")]) {
+  group.onkeydown = event => {
+    if (event.altKey || event.metaKey || event.ctrlKey || !["ArrowLeft","ArrowRight"].includes(event.key)) return;
+    const buttons = Array.from(group.children);
+    const step = event.key === "ArrowLeft" ? -1 : 1;
+    const next = buttons[(buttons.indexOf(event.target) + step + buttons.length) % buttons.length];
+    event.preventDefault();
+    next.focus();
+    next.click();
+  };
+}
+views.forEach((item, i) => {
+  const b = button(item.title, () => {
+    if (camera !== item) show(item, item.start, item.poses[0]);
+  });
+  const index = document.createElement("span");
+  index.className = "count";
+  index.setAttribute("aria-hidden","true");
+  index.textContent = String(i+1).padStart(2,"0");
+  b.prepend(index);
+  $("views").append(b);
+});
+
+function loadCamera(item) {
+  camera = item;
+  pressed($("views"), views.indexOf(camera));
+  $("heading").textContent = camera.title + " · Choose pose B";
+  $("reference").replaceChildren();
+  $("poses").replaceChildren();
+  $("poses").style.setProperty("--n", camera.poses.length);
+  for (const id of camera.poses) {
+    $("reference").add(new Option(label(id), id));
+    const b = button("", () => show(camera, id, reference));
+    const thumb = document.createElement("span");
+    thumb.className = "thumb";
+    const img = new Image();
+    img.alt = "";
+    img.onerror = () => img.remove();
+    img.src = path(id);
+    thumb.append(img);
+    const caption = document.createElement("span");
+    caption.className = "caption";
+    caption.textContent = label(id);
+    b.append(thumb, caption);
+    $("poses").append(b);
+  }
+}
+
+function frame(side, id) {
+  const box = $(side.toLowerCase());
+  const url = path(id);
+  if (box.dataset.src === url && !box.classList.contains("failure")) return;
+  box.dataset.src = url;
+  box.classList.remove("failure");
+  const img = new Image();
+  img.alt = side + " · " + camera.title + " · " + label(id);
+  img.draggable = false;
+  const badge = document.createElement("span");
+  badge.className = "letter " + (side === "A" ? "ref" : "pose");
+  badge.textContent = side;
+  badge.setAttribute("aria-hidden","true");
+  box.replaceChildren(img, badge);
+  img.onerror = () => {
+    if (img.parentNode !== box) return;
+    box.classList.add("failure");
+    box.textContent = "Missing render " + url;
+  };
+  img.src = url;
+  const link = $("open"+side);
+  link.href = url;
+  link.setAttribute("aria-label", "Open " + img.alt + " JPEG in a new tab");
+}
+
+function show(item, selected, base, write = true) {
+  if (camera !== item) loadCamera(item);
+  pose = selected;
+  reference = base;
+  $("reference").value = reference;
+  $("current").textContent = label(pose);
+  pressed($("poses"), camera.poses.indexOf(pose));
+  $("inputs").textContent = camera.id === "trailing" && [reference,pose].includes("combined")
+    ? "Combined uses pitch up, right roll and right rudder with the canopy open and air brakes raised."
+    : camera.inputs;
+  frame("A", reference);
+  frame("B", pose);
+  $("status").textContent = camera.title + ". A " + label(reference) + ". B " + label(pose) + ".";
+  $("tip").textContent = pose === reference ? "A and B show the same pose."
+    : mode === "wipe" ? "Drag the divider or use the slider." : "Open either JPG for a closer look.";
+  if (write) {
+    const hash = "#" + [camera.id,pose,reference,mode].join("/");
+    try { history.replaceState(null, "", hash); }
+    catch { if (location.hash !== hash) location.hash = hash; }
+  }
+}
+function setMode(next) {
+  mode = next;
+  $("stage").className = mode;
+  for (const id of ["wipe","pair"]) $(id).setAttribute("aria-pressed", String(mode === id));
+}
+function restore() {
+  const [name, selected, base, layout] = location.hash.slice(1).split("/");
+  const item = views.find(v => v.id === name) || views[0];
+  setMode(layout === "pair" ? "pair" : "wipe");
+  show(item, item.poses.includes(selected) ? selected : item.start,
+       item.poses.includes(base) ? base : item.poses[0], false);
+}
+window.onhashchange = restore;
+$("reference").onchange = () => show(camera, pose, $("reference").value);
+for (const id of ["pair","wipe"]) $(id).onclick = () => {
+  setMode(id);
+  show(camera, pose, reference);
+};
+
+const stage = $("stage"), slider = $("split");
+function divide(value) {
+  slider.value = value;
+  stage.style.setProperty("--split", slider.value + "%");
+  slider.setAttribute("aria-valuetext", slider.value + "% reference, " + (100-slider.value) + "% selected pose");
+}
+slider.oninput = () => divide(slider.value);
+$("center").onclick = () => divide(50);
+function drag(event) {
+  const bounds = stage.getBoundingClientRect();
+  divide(Math.round(100 * (event.clientX - bounds.left) / bounds.width));
+}
+stage.onpointerdown = event => {
+  if (mode !== "wipe" || !event.isPrimary || event.button !== 0) return;
+  stage.setPointerCapture(event.pointerId);
+  drag(event);
+};
+stage.onpointermove = event => {
+  if (mode === "wipe" && event.isPrimary && stage.hasPointerCapture(event.pointerId)) drag(event);
+};
+divide(50);
+restore();
+</script>
+<script>
+{
+  const film=document.querySelector('#motion video'), scrub=document.getElementById('filmPos');
+  const motor=document.getElementById('motor');
+  function sync() {
+    const position=Math.min(192,Math.floor(film.currentTime*24+.00001));
+    scrub.value=position;
+    document.getElementById('frameNo').textContent=String(position+1).padStart(3,'0')+' / 193';
+    motor.textContent=film.paused ? 'Play':'Pause';
+    if (!film.paused) requestAnimationFrame(sync);
+  }
+  function seek(n) {
+    film.pause();
+    film.currentTime=(Math.max(0,Math.min(192,n))+.25)/24;
+    sync();
+  }
+  motor.onclick=()=> {
+    if(film.paused) {
+      if(+scrub.value===192) film.currentTime=0;
+      film.play().catch(()=>motor.textContent='Retry');
+    } else film.pause();
+  };
+  film.onplay=film.onpause=film.onended=sync;
+  document.getElementById('back').onclick=()=>seek(+scrub.value-1);
+  document.getElementById('ahead').onclick=()=>seek(+scrub.value+1);
+  scrub.oninput=()=>seek(+scrub.value);
+  document.getElementById('motion').ontoggle=e=>{ if(!e.target.open) film.pause(); };
+}
+</script>
+</body>
+</html>

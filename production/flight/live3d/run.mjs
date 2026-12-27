@@ -1,0 +1,116 @@
+// Launch an isolated V80 copy. The original file is never passed to Blender.
+import {spawn} from "node:child_process";
+import {createHash} from "node:crypto";
+import {accessSync, constants,copyFileSync,existsSync,mkdirSync,readFileSync,unlinkSync,rmdirSync} from "node:fs";
+import {join} from "node:path";
+import {fileURLToPath} from "node:url";
+import {setTimeout as sleep} from "node:timers/promises";
+import {once} from "node:events";
+import {hash,prepare} from "./prepare.mjs";
+import {startPreview} from "./stream.mjs";
+import {drive} from "./drive.mjs";
+import assert from "node:assert/strict";
+
+const here=fileURLToPath(new URL(".",import.meta.url));
+const root=fileURLToPath(new URL("../../../",import.meta.url));
+const base=join(root,".research","phase4");
+const original=join(root,"Tejas-Mk1.blend");
+const source=JSON.parse(readFileSync(join(root,"production/evidence/mk1-exterior/log/V80.json"))).saved;
+const executable=process.env.TEJAS_BLENDER || "/Applications/Blender.app/Contents/MacOS/Blender";
+const args=process.argv.slice(2);
+const test=args.includes("--test") || args.includes("--viewport-test");
+const background=args.includes("--test");
+const runs=Number(args.find(arg=>arg.startsWith("--rounds="))?.split("=")[1]||1);
+assert.ok(Number.isSafeInteger(runs) && runs>=1 && runs<=10000);
+assert.ok(existsSync(executable),"Set TEJAS_BLENDER to the Blender executable");
+accessSync(executable,constants.X_OK);
+mkdirSync(base,{recursive:true});
+const startup=new AbortController();
+const cancel=()=>startup.abort();
+process.once("SIGINT",cancel);
+process.once("SIGTERM",cancel);
+const {dir,copy,preview}=await prepare(base,original,source,startPreview,startup.signal);
+process.off("SIGINT",cancel);
+process.off("SIGTERM",cancel);
+let stopped=false;
+function stop() {
+  if (stopped) return;
+  stopped=true;
+  preview.stop();
+}
+const child=spawn(executable,[...(background?["--background"]:[]),
+  "--factory-startup","--disable-autoexec",copy,"--python-exit-code","1","--python",
+  join(here,"session.py"),"--",dir,...(test?["--observe"]:[])],
+  {stdio:["ignore",2,2],cwd:root,env:{...process.env,TMPDIR:dir+"/"}});
+const exited=once(child,"exit");
+process.once("SIGINT",stop);
+process.once("SIGTERM",stop);
+try {
+  const deadline=Date.now()+60000;
+  while (!existsSync(join(dir,"ready"))) {
+    if (child.exitCode!==null || child.signalCode || Date.now()>deadline || stopped)
+      throw Error("Blender preview failed to start. Check the Blender output above.");
+    await sleep(100);
+  }
+  if (test) {
+    let sample;
+    const start=Date.now();
+    for(let i=0;i<runs;i++) {
+      const result=await drive(preview.base,dir);
+      sample??=result.samples;
+      // Compare the scene matrices for every subsequent pass.
+      for(const [n,pose] of result.samples.entries()) assert.deepEqual(pose.metrics,sample[n].metrics);
+      if (i%50===49) console.error("PASS",i+1,"rounds",new Date().toISOString());
+    }
+    const poses=Object.fromEntries(sample.map(row=>[row.name,row.metrics]));
+    const matrix=(name,part)=>poses[name].transforms[part];
+    assert.deepEqual(poses.neutral,poses.reset);
+    assert.ok(poses.light.lamp>poses.neutral.lamp);
+    for(const side of ["L","R"]) for(const edge of ["Inner","Outer"]) {
+      const part="CTRL_TJ_"+edge+"Edge_"+side;
+      assert.notDeepEqual(matrix("pitchUp",part),matrix("pitchDown",part));
+      assert.deepEqual(matrix("pitchUp",part),matrix(side==="L"?"rollLeft":"rollRight",part));
+    }
+    for(const [pose,part] of [["yawRight","CTRL_TJ_FinRear"],["steerRight","CTRL_TJ_FrontCarrier"],
+      ["canopy100","CTRL_TJ_Canopy"],["airbrake100","SM_TJ_AirBrake_L"],["gear50","CTRL_TJ_FrontSupport"],
+      ["gear100","CTRL_TJ_MainSupport_R"]]) assert.notDeepEqual(matrix(pose,part),matrix("neutral",part));
+    if (args.includes("--browser")) {
+      const browser=spawn(process.execPath,[join(here,"../testbench/test-browser.mjs"),"--live3d"],{
+        cwd:root,env:{...process.env,TEJAS_LOCAL_TEST:preview.base,TEJAS_OBSERVATIONS:dir},stdio:["ignore",2,2]});
+      const [result]=await once(browser,"exit");
+      assert.equal(result,0,"Browser path failed");
+    }
+    if (!background) {
+      const ready=join(dir,"viewport.png");
+      const deadline=Date.now()+10000;
+      while (!existsSync(ready) && Date.now()<deadline) await sleep(100);
+      assert.ok(existsSync(ready),"Viewport capture missing");
+      copyFileSync(ready,join(base,"viewport.png"));
+    }
+    stop();
+    console.log(JSON.stringify({passed:true,source,background,runs,elapsedMs:Date.now()-start,
+      samples:sample.map(({name,seq,state,metrics})=>({name,seq,state,lamp:metrics.lamp,
+        matrices:createHash("sha256").update(JSON.stringify(metrics.transforms)).digest("hex")}))},null,2));
+  } else {
+    console.log("Open this page in your browser and keep it focused for input:\n"+preview.base+"/#cockpit");
+    console.log("Blender sidebar → Tejas for camera views. Close this Blender copy to finish.");
+    if (process.platform==="darwin") spawn("/usr/bin/open",[preview.base+"/#cockpit"],{stdio:"ignore"}).on("error",console.warn);
+  }
+  const [code]=await exited;
+  assert.equal(code,0,"Blender exited unexpectedly");
+} finally {
+  stop();
+  if (test && child.exitCode===null) {
+    const timeout=setTimeout(()=>child.kill("SIGTERM"),6000);
+    await exited.finally(()=>clearTimeout(timeout));
+  }
+  // Remove only a known unchanged temporary copy, never a user's saved edit.
+  if(child.exitCode!==null && existsSync(copy) && hash(copy)===source) {
+    for(const file of ["pose.json","observed.json","ready","viewport.png","V80-live.blend"]) {
+      if(existsSync(join(dir,file))) unlinkSync(join(dir,file));
+    }
+    if(test && existsSync(join(dir,"quit.blend"))) unlinkSync(join(dir,"quit.blend"));
+    try {rmdirSync(dir);} catch {console.error("Kept additional files in",dir);}
+  }
+  assert.equal(hash(original),source,"Master changed during preview");
+}

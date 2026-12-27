@@ -481,6 +481,14 @@ async function connect() {
     el("status").textContent = data.version + " · Local";
     document.body.dataset.online = "true";
     connected = true;
+    if (data.leaseMs) {
+      // Distinguish an idle preview from a browser that stopped responding.
+      const interval = setInterval(async () => {
+        if (!connected) { clearInterval(interval); return; }
+        try { await post({op:"pulse"}); }
+        catch (error) { clearInterval(interval); if (connected) fail(error); }
+      }, data.leaseMs / 4);
+    }
     if (location.hash === "#cockpit") document.querySelector('[data-tab="cockpit"]').click();
     mode();
     render();
