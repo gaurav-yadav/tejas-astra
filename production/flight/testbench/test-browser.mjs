@@ -8,7 +8,7 @@ import { setTimeout as sleep } from "node:timers/promises";
 import { start } from "./serve.mjs";
 import { root } from "./channel.mjs";
 
-const feature = ["--lab","--clicks","--startup","--replay","--limit"].find(flag=>process.argv.includes(flag));
+const feature = ["--lab","--clicks","--startup","--replay","--limit","--files"].find(flag=>process.argv.includes(flag));
 const phase3 = Boolean(feature);
 const panel = phase3 || process.argv.includes("--cockpit");
 const out = join(root, phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
@@ -82,11 +82,11 @@ try {
   await call("Page.navigate",{url:base+(panel?"/#cockpit":"")});
   await until("document.body?.dataset.online==='true'");
   if (panel) {
-    const utils={click,js,until,shot,key,call,sleep};
+    const utils={click,js,until,shot,key,call,sleep,profile};
     if (phase3) {
-      const features={"--limit":["limit","limit"],"--replay":["recording","recording"],"--lab":["calibration","calibration"],"--clicks":["clicks","clicks"],"--startup":["startup","startup"]};
-      const [file,name]=features[feature];
-      const suite=await import("./test-"+file+".mjs");
+      const name={"--lab":"calibration","--clicks":"clicks","--startup":"startup",
+        "--limit":"limit","--replay":"recording","--files":"files"}[feature];
+      const suite=await import("./test-"+name+".mjs");
       await suite[name](utils,Number(process.argv[process.argv.indexOf(feature)+1] ?? 0));
     } else if (process.argv.includes("--expiry")) {
       const {expiry}=await import("./test-expiry.mjs");

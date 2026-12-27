@@ -80,6 +80,8 @@ Hold **Hold to test** or the TEST switch below the keypad. All five indicator la
 3. Press **Stop**. Pending inputs finish, held controls release and the clock pauses. Use **Replay** to reset and send the same commands to Lua. All readbacks must match. A mismatch names the first failing packet, field and values. Stopping playback or switching away from the browser ends the replay. Resume manual control with **Resume**.
 4. Use **Save JSON** to keep the session before recording again, reloading or closing the tab. **Load JSON** checks a local file before replacing the clip. Loading alone sends no recorded inputs. Choose **Replay** to test it.
 
+To check a saved session without Chrome, run `node production/flight/testbench/replay.mjs path/to/session.json` from the project root. See [command-line replay](REPLAY.md) for an example, two-runtime checks and failure codes.
+
 The clip contains device commands, elapsed times and expected Lua outputs. It omits the browser session identifier, controller identity, assignments, screen zoom, ACK, test cases and images. It cannot restore a browser view. The comparison checks device behaviour. It says nothing about flight accuracy or simulator compatibility.
 
 - A clip begins with the default reset contract. Packets record input steps, paused page selections and releases. Their timestamps pace playback. If a response is slow, later packets wait their turn. Every recorded tick is sent once. Stored values serve only as expectations.
@@ -114,6 +116,7 @@ node production/flight/testbench/test-browser.mjs --lab
 node production/flight/testbench/test-browser.mjs --clicks
 node production/flight/testbench/test-browser.mjs --startup
 node production/flight/testbench/test-browser.mjs --replay
+node production/flight/testbench/test-browser.mjs --files
 node production/flight/testbench/test-browser.mjs --limit
 node production/flight/testbench/soak-sequence.mjs 30 lua
 node production/flight/testbench/test-browser.mjs --full
@@ -129,7 +132,7 @@ The [Windows worksheet](WINDOWS-CHECKS.md) separates the source checks from simu
 
 - **Module** checks file names, generated profiles, input IDs and callback effects. [host.lua](host.lua) gives the entry point, input profiles and device separate environments. It calls `SetCommand` directly. The mock does not validate DCS command subscription or the target host's globals.
 - **Archive replay** converts the [r45 recorded transitions](../../evidence/mac-visual-r45/link-check.json) into synthetic flags and checks all 2,019 leg indications against the existing [display samples](../cockpit/instruments/samples.js). The [eight cases](replay.lua) cover airspeed, vertical speed, missing readings and independent legs.
-- **Session replay** uses the browser recorder, a simulated controller, paused selections, keyboard and panel commands. The test reads the JSON download in memory and loads it back. It checks incorrect expected outputs, damaged JSON and interrupted replay. Add minutes after `--replay` to repeat the test. The separate `--limit` test takes about twenty minutes. It holds one input for the full ten-minute recording window and checks its release after recording and playback.
+- **Session replay** uses the browser recorder, a simulated controller, paused selections, keyboard and panel commands. The test reads the JSON download in memory and loads it back. It checks incorrect expected outputs, damaged JSON and interrupted replay. Add minutes after `--replay` to repeat the test. The `--files` test saves an actual JSON download in the disposable Chrome profile, checks it on the command line, and loads it after a browser reload. It also replays the command-line sample. The separate `--limit` test takes about twenty minutes. It holds one input for the full ten-minute recording window and checks its release after recording and playback.
 - **Motion** exercises four playback strides, early reversals and resets. [Canopy](../../evidence/mac-visual-r45/canopy-check.json) and [brake](../../evidence/mac-visual-r45/scrub-clean.json) samples check the presentation curves. Gear percent is timeline progress. Canopy and brake percentages are the fractions of the archived study angles. The door bars are approximate. No value represents a lock, physical limit or verified simulator argument.
 - **Inventory** accounts for all 32 action labels from the archived scrub. `--v80` also requires `zstd`, checks the exact [V80 digest](../../evidence/mk1-exterior/log/V80.md), then searches the decompressed file for the action names. This is a read-only identity check. It cannot evaluate geometry, parenting or playback.
 - **Browser** checks local access, keyboard, pointer, a simulated controller, display loss, focus changes and widths down to 320 pixels. The separate `--full` run waits for the final frame and the cycle verdict. Screenshots go to `.research/phase1-ui`. The default is Google Chrome on macOS. Set `TEJAS_CHROME` for a different Chrome executable.

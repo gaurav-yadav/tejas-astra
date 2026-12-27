@@ -55,3 +55,15 @@ The original 111-round test passed 8,992 packets but missed a timing problem. An
 A separate 75-minute regression overlapped the revision, including four reloads, 75 fault exercises and 15 complete archive cycles. All 10,095 frame comparisons passed. A 32-minute idle test checked that the [expired tab](review-08h/expired.png) locked and a new session worked. The concurrent server test preserved its active device.
 
 [Offline checks](review-08h/dual-checks.json) · [Source inventory](review-08h/preflight.json) · [Deliberate defects](review-08h/failures.txt)
+
+## Command-line verification and file exchange
+
+[Verifier guide](../../flight/testbench/REPLAY.md) · [Browser download](review-10h/download.json) · [Generated example in Chrome](review-10h/sample-replayed.png) · [Saved cockpit sample checked in Lua](review-10h/lua-sample.json) · [Same sample in LuaJIT](review-10h/luajit-sample.json)
+
+[Lua to LuaJIT](review-10h/lua-luajit.jsonl) · [LuaJIT to Lua](review-10h/luajit-lua.jsonl) · [Chrome file exchange](review-10h/files.jsonl)
+
+Each direction completed 112 rounds with consecutive input seeds. Each round sent 1,200 packets through a fresh device, then verified the recording in a second process. That gives 268,800 packets and 11,558,400 field comparisons across the two runs. Every comparison matched. This checks repeatability under different interpreters. Both still use the same synthetic device logic.
+
+The file test completed 108 rounds. Chrome wrote a real JSON download inside its temporary profile and the command-line tool rechecked it. A reload cleared the in-memory clip. The test loaded the file back, attempted to replace it with a late invalid command, and verified that the good clip still replayed. Chrome also replayed the example produced by the command-line tool. Together these checks covered 1,626 packets and 69,918 field comparisons.
+
+[Offline checks](review-10h/dual-checks.json) · [Source inventory](review-10h/preflight.json) · [Deliberate defects](review-10h/failures.txt)

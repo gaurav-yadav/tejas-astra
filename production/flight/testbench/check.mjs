@@ -117,6 +117,9 @@ for (const lua of runtimes) {
   check(lua + " shared panel callbacks", () => run(lua, [...args, bench + "/panel.lua"]));
   check(lua + " display transitions", () => run(process.execPath, [bench + "/test-sequence.mjs", lua]));
   check(lua + " cockpit panel", () => run(process.execPath, [bench + "/test-panel.mjs", lua]));
+  check(lua + " session CLI", () => run(process.execPath, [bench + "/test-replay.mjs", lua]));
+  const target = runtimes.find(runtime => runtime !== lua) || lua;
+  check(lua + " session to " + target, () => run(process.execPath, [bench + "/test-portability.mjs", lua, target]));
   check(lua + " combined playback", () => run(process.execPath, [bench + "/test-motion.mjs", lua]));
 }
 
@@ -127,6 +130,7 @@ if (process.argv.includes("--ui")) {
   check("Local server", () => run(process.execPath, [bench + "/test-server.mjs"]));
   check("Interactive cockpit", () => run(process.execPath, [bench + "/test-browser.mjs", "--cockpit"], "", 120000));
   check("Record and replay", () => run(process.execPath, [bench + "/test-browser.mjs", "--replay"], "", 120000));
+  check("Recording files", () => run(process.execPath, [bench + "/test-browser.mjs", "--files"], "", 120000));
   check("Display startup", () => run(process.execPath, [bench + "/test-browser.mjs", "--startup"], "", 120000));
   check("Panel hit areas", () => run(process.execPath, [bench + "/test-browser.mjs", "--clicks"], "", 120000));
   check("Binding calibration", () => run(process.execPath, [bench + "/test-browser.mjs", "--lab"], "", 120000));

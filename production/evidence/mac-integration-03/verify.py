@@ -28,6 +28,38 @@ def results(path):
     return sum(t["status"] == "PASS" for t in tests)
 
 
+LOGS = {
+    2: "lua luajit calibration",
+    4: "integration bezel",
+    6: "lua luajit startup",
+    8: "initial replay limit integration limit-retest",
+    10: "files lua-luajit luajit-lua",
+    12: "integration",
+}
+DUAL = {2: 21, 4: 21, 6: 23, 8: 24, 10: 28, 12: 28}
+
+
+def check_source(review, files):
+    source = json.loads((review / "preflight.json").read_bytes())
+    require(source["passed"] and not source["issues"], review)
+    require(source["installation"].startswith("BLOCKED") and
+            source["simulator"].startswith("UNVERIFIED"), review)
+    expected = {path: digest for path, digest in files.items()
+                if path.startswith("production/flight/module/Tejas-Mk1/")}
+    manifest = {"production/flight/module/" + row["path"]: row["sha256"]
+                for row in source["files"]}
+    require(manifest == expected and len(manifest) == 9, f"{review} module digest mismatch")
+
+
+def check_samples(review):
+    sample = json.loads((HERE / "review-08h/session.json").read_bytes())
+    count, fields = len(sample["frames"]), len(sample["fields"])
+    for runtime in ("lua", "luajit"):
+        report = json.loads((review / (runtime + "-sample.json")).read_bytes())
+        require(report["passed"] and report["lua"] == runtime and report["verified"] == count
+                and report["comparisons"] == count * fields, report)
+
+
 def check(hour):
     name = f"{hour:02d}h" if hour else "00-baseline"
     folder = HERE / name
@@ -45,7 +77,12 @@ def check(hour):
     print(name, meta["utc"], len(files), "files verified,", count, "offline passes")
     if hour:
         review = HERE / ("review-" + name)
-        require(results(review / "dual-checks.json") >= 21, name + " dual checks")
+        require(results(review / "dual-checks.json") >= DUAL[hour], name + " dual checks")
+        check_source(review, files)
+        if hour >= 10:
+            check_samples(review)
+        for stem in LOGS[hour].split():
+            require((review / (stem + ".jsonl")).is_file(), name + " missing " + stem)
         for path in sorted(review.glob("*.jsonl")):
             log = [json.loads(line) for line in path.read_bytes().splitlines()]
             require(log[0]["status"] == "started" and log[-1]["status"] == "passed", path)
