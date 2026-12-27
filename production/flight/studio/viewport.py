@@ -8,6 +8,7 @@ import numpy as np
 from mathutils import Matrix, Vector
 
 from lights import Indicators
+from glass import Glass, upper, keycaps
 from exterior import Exterior
 from views import VIEWS, view
 
@@ -18,6 +19,8 @@ EXTRA = {
     'Nose lights': ((4.72,-.48,.8),(2.78,0,.77),53),
     'Rear rim': ((-9.81,1.12,2.25),(-6.23,0,1.99),48),
     'Door edges': ((-.73,0,-3.82),(-.73,.001,1.06),41),
+    'HUD': ((3.025,0,2.636),(3.44,0,2.614),47),
+    'Upper panel': ((3.078,0,2.552),(3.39,0,2.433),26),
     'Pilot': ((2.913, 0, 2.651), (3.42, 0, 2.463), 18),
     'Panel': ((3.06, 0, 2.65), (3.38, 0, 2.355), 27),
     'Chase': ((-16.2, 0, 6.6), (-1, 0, 1.94), 35),
@@ -25,6 +28,8 @@ EXTRA = {
     'Starboard wing': ((-5.9, -6.8, 3.87), (-1.2, -1.65, 1.9), 23),
 }
 SIDES = ('left', 'centre', 'right')
+UPPER = ('standby','status','engine')
+SEATED = ('Pilot','HUD','Upper panel','Panel')
 
 
 class Studio:
@@ -32,22 +37,20 @@ class Studio:
         self.rig, self.reader, self.areas = rig, reader, areas
         self.folder = rig.path.parent
         self.indicators = Indicators(self.folder)
-        self.exterior = Exterior(self.folder, reader, areas)
         self.view = 'Pilot'
         self.serial = 0
         self.receipt = 0
         self.stamp = None
         self.refresh = 0
-        # The packed light guide is a shader mask, not keycap paint.
-        for mat in bpy.data.materials:
-            if mat.name.startswith('H01 • Window key'):
-                colors = {'Wine':(.16,.045,.052,1), 'Slate blue':(.05,.10,.16,1),
-                          'Slate':(.095,.11,.125,1), 'Smoke green':(.058,.14,.107,1)}
-                mat.diffuse_color = colors[mat.name.split('  /  ')[-1]]
-                for node in list(mat.node_tree.nodes):
-                    if node.type == 'TEX_IMAGE':
-                        mat.node_tree.nodes.remove(node)
-        self.faces = []
+        keycaps()
+        self.exterior = Exterior(self.folder, reader, areas)
+        # Solid texture mode shows a raw multichannel edge mask on this
+        # single polygon. Keep the rails and look through the opening.
+        bpy.data.objects['SM_TJ_CabinGlassEdge'].hide_set(True)
+        self.faces, self.panes = [], []
+        self.glass = Glass(self)
+        self.hud_hash = None
+        self.scenery = [o for o in rig.scene.objects if o.name.startswith('Backdrop ·')]
         self.colors = []
         self.camera = bpy.data.objects['Review • Eye'].copy()
         self.camera.data = self.camera.data.copy()
@@ -66,19 +69,28 @@ class Studio:
         for name in ('CentreGrip', 'GripCap', 'GripCrown', 'ThumbRest', 'BootBand', 'PowerGrip'):
             obj = bpy.data.objects['SM_TJ_In_' + name]
             self.grips[name] = (obj, obj.matrix_world.copy())
-        for side in SIDES:
-            obj = bpy.data.objects['SM_TJ_In_Display_' + side]
-            mesh = obj.data = obj.data.copy()
-            assert len(mesh.vertices) == 4
+        for side in SIDES + UPPER:
+            if side in SIDES:
+                obj = bpy.data.objects['SM_TJ_In_Display_' + side]
+                mesh = obj.data = obj.data.copy()
+                assert len(mesh.vertices) == 4
+            else:
+                obj = upper(side)
+                mesh = obj.data
+            self.panes.append(obj)
+            ys = [v.co.y for v in mesh.vertices]
+            zs = [v.co.z for v in mesh.vertices]
             uv = mesh.uv_layers.new(name='Studio')
             mesh.uv_layers.active = uv
             for i, loop in enumerate(mesh.loops):
                 vertex = mesh.vertices[loop.vertex_index].co
-                uv.data[i].uv = (float(vertex.y < 0), float(vertex.z > 0))
+                uv.data[i].uv = ((max(ys)-vertex.y)/(max(ys)-min(ys)),
+                                 (vertex.z-min(zs))/(max(zs)-min(zs)))
             mat = bpy.data.materials.new('Studio • ' + side)
             mat.use_nodes = True
             nodes = mat.node_tree.nodes
-            image = bpy.data.images.new('Studio • ' + side, 256, 256, alpha=False)
+            size = 256 if side in SIDES else 128
+            image = bpy.data.images.new('Studio • ' + side, size, size, alpha=False)
             texture = nodes.new('ShaderNodeTexImage')
             texture.image = image
             nodes.active = texture
@@ -108,7 +120,10 @@ class Studio:
     def frame(self, area):
         space = area.spaces.active
         space.show_region_ui = False
-        space.shading.color_type = 'TEXTURE' if self.view in ('Pilot','Panel') else 'MATERIAL'
+        space.shading.color_type = 'TEXTURE' if self.view in SEATED else 'MATERIAL'
+        for obj in self.scenery:
+            obj.hide_set(self.view not in ('Pilot','HUD'))
+        self.sky(area)
         if self.view not in EXTRA:
             view(area,self.view)
             return
@@ -117,12 +132,19 @@ class Studio:
         cam.location = eye
         cam.rotation_euler = (Vector(focus)-Vector(eye)).to_track_quat('-Z','Y').to_euler()
         cam.data.lens = lens
+        cam.data.clip_end = 1600
         space.camera = cam
         region = space.region_3d
         region.view_camera_offset = (0,0)
         region.view_camera_zoom = 29.29
         region.view_perspective = 'CAMERA'
         area.tag_redraw()
+
+    def sky(self, area):
+        camera_sky = self.view in ('Pilot','HUD')
+        tones = ((.43,.63,.81),(.43,.235,.21),(.012,.026,.061)) if camera_sky else (
+            (.022,.038,.051),(.086,.046,.056),(.004,.008,.018))
+        area.spaces.active.shading.background_color = tones[self.exterior.sky or 0]
 
     def update_faces(self):
         path = self.folder / 'displays.rgba'
@@ -134,25 +156,37 @@ class Studio:
         if stamp == self.stamp:
             return False
         try:
-            raw = path.read_bytes() if stamp else bytes(3*256*256*4)
+            raw = path.read_bytes() if stamp else bytes(5*256*256*4)
         except FileNotFoundError:
             return False
-        if len(raw)!=3*256*256*4:
+        if len(raw)!=5*256*256*4:
             return False
         self.stamp = stamp
-        pixels = np.frombuffer(raw,dtype=np.uint8).reshape(3,256,256,4)
-        self.colors = []
-        for image, data in zip(self.faces,pixels):
+        pixels = np.frombuffer(raw,dtype=np.uint8).reshape(1280,256,4)
+        tiles = [pixels[i:i+256] for i in (0,256,512)]
+        tiles += [pixels[y:y+128,x:x+128] for x,y in [(0,768),(128,768),(0,896)]]
+        keys = [sha256(data.tobytes()).hexdigest()[:16] for data in tiles]
+        for i,(obj,image,data) in enumerate(zip(self.panes,self.faces,tiles)):
+            if self.colors and keys[i]==self.colors[i]:
+                continue
             values = np.ascontiguousarray(data[::-1],dtype=np.float32)/255
             values[:,:,3] = 1
             image.pixels.foreach_set(values.ravel())
             image.update()
             image.gl_free()
-            obj = bpy.data.objects['SM_TJ_In_Display_' + SIDES[len(self.colors)]]
             obj.data.update()
             obj.active_material.update_tag()
             obj.update_tag(refresh={'DATA'})
-            self.colors.append(sha256(data).hexdigest()[:16])
+        self.colors = keys
+        hud = pixels[1024:]
+        key = sha256(hud).hexdigest()[:16]
+        if key != self.hud_hash:
+            self.hud_hash = key
+            self.glass.visible = int(np.count_nonzero(hud[:,:,3]))
+            image = self.glass.image
+            image.pixels.foreach_set((np.ascontiguousarray(hud[::-1],dtype=np.float32)/255).ravel())
+            image.update()
+            image.gl_free()
         return True
 
     def check_link(self):
@@ -162,8 +196,8 @@ class Studio:
         if not request or request == self.receipt or not self.stamp:
             return
         faces = 0
-        for side, image in zip(SIDES, self.faces):
-            obj = bpy.data.objects.get('SM_TJ_In_Display_' + side)
+        for pane, image in zip(self.panes, self.faces):
+            obj = bpy.data.objects.get(pane.name)
             mat = obj and obj.active_material
             node = mat and mat.node_tree and mat.node_tree.nodes.active
             if node and getattr(node, 'image', None) == image and image.has_data:
@@ -190,7 +224,11 @@ class Studio:
                 changed = True
         changed |= self.update_faces()
         changed |= self.indicators.tick(self.reader.active)
+        previous_sky = self.exterior.sky
         changed |= self.exterior.tick()
+        if self.exterior.sky != previous_sky:
+            for area in self.areas():
+                self.sky(area)
         self.check_link()
         if changed:
             self.refresh = 4
@@ -201,7 +239,8 @@ class Studio:
         if self.reader.diagnostics:
             if changed or not (self.folder/'studio.json').exists():
                 bpy.context.view_layer.update()
-                message = dict(view=self.view,serial=self.serial,faces=self.colors,
+                message = dict(view=self.view,serial=self.serial,faces=self.colors[:3],upper=self.colors[3:],
+                               hud=self.hud_hash,marks=self.glass.visible,draws=self.glass.draws,
                                effects=self.exterior.report(),
                                linked=bool(self.stamp),lamps=self.indicators.lamps,grips={name:list(obj.matrix_world.translation)
                                for name,(obj,rest) in self.grips.items()})

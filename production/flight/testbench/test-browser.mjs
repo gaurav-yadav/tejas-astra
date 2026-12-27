@@ -15,7 +15,8 @@ const studio = process.env.TEJAS_STUDIO==="1";
 const live = process.argv.includes("--live3d");
 const panel = live || phase3 || process.argv.includes("--cockpit");
 const doors = process.argv.includes("--doors");
-const survey = process.argv.includes("--sightlines") || doors;
+const glass = process.argv.includes("--compare-glass");
+const survey = process.argv.includes("--sightlines") || doors || glass;
 const out = join(root, (live && studio) || survey ? ".research/phase5/browser" : live ? ".research/phase4/browser" : phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
 mkdirSync(out, {recursive:true});
 const profile = mkdtempSync(join(out, "chrome-"));
@@ -27,7 +28,9 @@ const chrome = spawn(process.env.TEJAS_CHROME || "/Applications/Google Chrome.ap
   "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1", "--disable-crash-reporter", "--no-pings",
   "--user-data-dir=" + profile, "about:blank"
 ], { stdio:["ignore","ignore","pipe","pipe","pipe"] });
-const exited = once(chrome,"close");
+// Chrome helpers on macOS can inherit the debugging pipe. Its last
+// descriptor may outlive this particular browser during concurrent tests.
+const exited = once(chrome,"exit");
 chrome.stdio[3].on("error",error=>{
   if (!["EPIPE","ECONNRESET"].includes(error.code)) errors.push(error.message);
 });
@@ -85,7 +88,31 @@ try {
   const {targetId} = await call("Target.createTarget",{url:"about:blank"});
   sessionId=(await call("Target.attachToTarget",{targetId,flatten:true})).sessionId;
   for (const api of ["Page","Network","Runtime"]) await call(api+".enable");
-  if (doors) {
+  if (glass) {
+    const url=pathToFileURL(join(root,"production/evidence/mac-studio-05/08h/compare.html")).href;
+    await call("Page.navigate",{url});
+    await until("document.querySelectorAll('#views button').length===4 && image.naturalWidth>0");
+    await click("#compare");
+    assert.ok(await js("image.src.endsWith('/Outside.jpg')"));
+    await click("#compare");
+    assert.ok(await js("image.src.endsWith('/ClearHUD.jpg')"));
+    const all=new Set();
+    for (let i=1;i<=4;i++) {
+      await click("#views button:nth-child("+i+")");
+      const n=await js("document.querySelectorAll('#states button:not(#compare)').length");
+      for(let k=1;k<=Math.max(1,n);k++) {
+        if (n) await click("#states button:nth-child("+k+")");
+        await js("image.decode()");
+        all.add(await js("image.src"));
+      }
+    }
+    assert.equal(all.size,16);
+    await click("#views button:first-child");
+    await shot("compare-glass",1280,870);
+    await shot("compare-glass-narrow",390,800);
+    assert.deepEqual(errors,[]);
+    console.log("PASS 16 stills, compare toggle and two browser widths");
+  } else if (doors) {
     const url=pathToFileURL(join(root,"production/evidence/mac-studio-05/06h/doors.html")).href;
     await call("Page.navigate",{url});
     await until("document.querySelectorAll('[data-view]').length===3 && [...document.images].every(i=>i.naturalWidth>0)");
@@ -269,5 +296,6 @@ try {
       clearTimeout(forced);
     }
   } else await exited;
+  for (const stream of chrome.stdio) stream?.destroy();
   rmSync(profile,{recursive:true,force:true,maxRetries:3});
 }

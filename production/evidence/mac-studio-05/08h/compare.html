@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tejas Mk1 · Cockpit comparisons</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;background:#0c141a;color:#f3f6f7;margin:auto;max-width:1360px;padding:20px 3vw}
+header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:7px}header{justify-content:space-between}
+h1{font-size:clamp(24px,3vw,38px);margin:5px 0 9px;letter-spacing:-.035em}
+small,button,footer{font:13px/1.45 ui-monospace,monospace}small{color:#ffbf71;letter-spacing:.08em}
+button{color:inherit;background:#172530;border:1px solid #405564;border-radius:6px;padding:7px 11px;cursor:pointer;min-height:38px}
+button[aria-pressed=true]{background:#96e7cf;border-color:#afdccd;color:#0e2526}button:hover{border-color:white}
+figure{margin:14px 0 10px}img{display:block;width:100%;max-height:68vh;object-fit:contain;margin:auto;background:#080d11;border-radius:8px}
+p,footer{color:#b9c7cf}a{color:#9ee3d3}#compare{margin-left:auto;border-color:#d09f62;color:#ffc57b}
+figcaption{padding-top:10px}footer{font-size:12px;gap:12px}section{border-bottom:1px solid #324552;padding-bottom:10px;margin-bottom:10px}
+@media(max-width:650px){button{flex:auto}#compare{width:100%}nav{gap:5px}img{max-height:none}}
+</style>
+<header><small>TEJAS MK1 · MAC STUDIO · 08H</small><a href="../README.md">Test record</a></header>
+<h1>Through the glass</h1>
+<nav id="views" aria-label="Camera"></nav>
+<figure><a id="full"><img id="image" alt=""></a><figcaption id="description" aria-live="polite"></figcaption></figure>
+<section><nav id="states" aria-label="Captured state"></nav></section>
+<footer>Captured Blender preview · Simulated readings · Fixed runway <a href="pixels.json">Pixel measurements</a><a href="../../../flight/studio/RESEARCH.md">Design study</a></footer>
+<script>
+const groups={
+  HUD:[
+    ["ClearHUD","On","The parked demo reads zero speed and altitude. Compare the runway centreline through the green marks."],
+    ["Outside","Off","The HUD is off. The ridge, sheds and runway remain visible."],
+    ["GlassLeft","Left","A left stick input tilts the horizon reference. The scene stays fixed."],
+    ["GlassRight","Right","A right input mirrors the tilt and reverses the bank value."],
+    ["ZeroHUD","Zero","Valid zero readings remain numeric. Heading reads 000°."],
+    ["LossHUD","Signal lost","Amber dashes replace missing readings. The attitude ladder disappears."],
+    ["NightHUD","Night","Dark scene and dimmed instruments with the level-flight test data."] ],
+  Panel:[
+    ["SixRestored","Day","All six displays show the level-flight test data."],
+    ["SixDark","Battery off","All six faces are dark. Keycap legends are painted on the artwork."],
+    ["SixNight","Night","The same level-flight sample with night colours and reduced brightness."],
+    ["PanelSix","Parked","The ramp sample has zero speed, altitude and vertical speed."] ],
+  Upper:[
+    ["Upper","Normal","Standby attitude, page list and numeric readings occupy the three upper windows."],
+    ["UpperCheck","Link check","The separate check reports the display textures, grip parts and lamp materials on the copy."],
+    ["Partial","Partial loss","Valid fields remain readable alongside missing data."],
+    ["UpperLost","Signal lost","Missing values use dashes instead of plausible zeros."] ],
+  Pilot:[["SeatLit","Pilot","The seated view preserves the outside scene and the centre grip. Choose HUD or Panel to read the small details."]]
+};
+const byId=id=>document.getElementById(id);
+let camera="HUD", index=0, previous=1;
+function add(target,label,callback,selected){
+  const b=document.createElement("button");
+  b.textContent=label;
+  b.onclick=callback;
+  b.setAttribute("aria-pressed",String(selected));
+  byId(target).append(b);
+  return b;
+}
+function show(n){
+  if(index!==n) previous=index;
+  index=n;
+  const [name,label,description]=groups[camera][n];
+  byId("image").src=byId("full").href=name+".jpg";
+  byId("image").alt=camera+" · "+label;
+  byId("description").textContent=description;
+  [...byId("states").querySelectorAll("button:not(#compare)")].forEach((b,i)=>b.setAttribute("aria-pressed",String(i===n)));
+  if(byId("compare")) byId("compare").textContent="Compare · "+groups[camera][previous][1];
+}
+function choose(key){
+  camera=key;
+  index=0;
+  previous=1;
+  for(const button of byId("views").children) button.setAttribute("aria-pressed",String(button.textContent===key));
+  byId("states").replaceChildren();
+  const options=groups[key];
+  byId("states").hidden=options.length===1;
+  if(options.length>1){
+    options.forEach((row,i)=>add("states",row[1],()=>show(i),!i));
+    const b=add("states","Compare",()=>show(previous),false);
+    b.id="compare";
+    b.removeAttribute("aria-pressed");
+  }
+  show(0);
+}
+for(const key of Object.keys(groups)) add("views",key,()=>choose(key),key===camera);
+choose(camera);
+</script>
+</html>

@@ -26,10 +26,10 @@ function M.new(preset)
 
     function system.reset(mode)
         if mode == nil then mode = "cold" end
-        if mode ~= "cold" and mode ~= "running" then return false end
-        battery = mode == "running"
+        if mode ~= "cold" and mode ~= "running" and mode ~= "parked" then return false end
+        battery = mode ~= "cold"
         checkState = battery and 1 or 0
-        ramp = not battery
+        ramp = mode ~= "running"
         phase, rpm = battery and P.idle or P.cold, battery and idleMark or 0
         manualTest, testLeft, phaseLeft, stopMark, fuel = false, 0, 0, 0, 100
         return true
@@ -140,7 +140,7 @@ function M.new(preset)
         }
     end
 
-    assert(system.reset(preset), "Expected cold or running preset")
+    assert(system.reset(preset), "Expected cold, parked or running preset")
     return system
 end
 return M

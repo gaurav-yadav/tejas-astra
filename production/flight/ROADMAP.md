@@ -4,6 +4,8 @@
 
 [Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [V80 master](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
 
+**Read the [research brief](studio/RESEARCH.md)** for the timing evidence, international cockpit comparison, sources and annotated findings from the Mac preview. The [evidence map](studio/EVIDENCE.md) separates observations from the authored parts of the demo.
+
 **Review the [H01 motion and cockpit record](MAC_MOTION.md) and the [r04 cockpit layout study](../evidence/mac-cockpit-r04/review.html).** Check the chosen panel, forward sightline and test indications together. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior.
 
 The [V80 file](../../Tejas-Mk1.blend) carries the P5-derived exterior and [H01 cockpit](../evidence/hardware-h01/README.md) with synthetic graphics. The flight versions below are proposed milestones. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.

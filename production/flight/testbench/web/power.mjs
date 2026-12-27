@@ -69,7 +69,8 @@ export function power({send}) {
   button("powerDown", "Power down", "Switch the battery off and stop the RPM animation");
   button("lampTest", "Lamp test", "Toggle the power lamp test");
   button("cold", "Cold", "Reset to cold with full fuel", presets);
-  button("running", "Running", "Reset to idle with full fuel", presets);
+  button("parked", "Parked", "Reset to idle on the simulated ramp", presets);
+  button("running", "Airborne", "Reset to idle with airborne test readings and full fuel", presets);
   const batteryLevel = node("span", "powerBattery");
   batteryLevel.setAttribute("aria-hidden", "true");
   buttons.battery.append(batteryLevel);
@@ -112,7 +113,7 @@ export function power({send}) {
     cue.hidden = !scrubbing && ![1,2].includes(state?.checkState);
     cue.disabled = unavailable || cue.hidden || (state?.checkState===2 && !state.link);
     write(cue, scrubbing ? "Finish start" : state?.checkState===1 ? "Check Blender link" : "Close check");
-    const outcome = state?.link===1 ? "Blender · 3 screens, 6 grip parts, 5 lamps linked" :
+    const outcome = state?.link===1 ? "Blender · 6 screens, 6 grip parts, 5 lamps linked" :
       state?.link===-1 ? "Blender · Missing bindings" : state?.link===-2 ? "No reply from Blender" : "Waiting for Blender…";
     const labels = ["Link check inactive", "Link unchecked", outcome, outcome];
     write(stage, state?.starter ? (scrubbing ? "Release to set · throttle follows" : "Quick test in progress") :

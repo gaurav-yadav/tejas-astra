@@ -2,7 +2,7 @@
 export const views = Object.freeze([
   "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
   "Tail", "Underside", "Nose wheels", "Main wheels", "Nose bay", "Canopy", "Canopy hinge", "Air brakes",
-  "Port light", "Starboard light", "Fin lights", "Nose lights", "Rear rim", "Door edges"
+  "Port light", "Starboard light", "Fin lights", "Nose lights", "Rear rim", "Door edges", "HUD", "Upper panel"
 ]);
 
 function element(tag, id, text) {

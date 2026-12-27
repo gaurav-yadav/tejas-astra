@@ -339,7 +339,7 @@ export function cockpit({commands,tap,locked,send,centre}) {
       else if (key==="status" && power?.checkState===2 && !cycle && source.value==="manual") {
         const result=power.link===1?"LINKED":power.link===-1?"MISSING":power.link===-2?"TIMEOUT":"WAIT";
         list(original,"3D CHECK", [["LINK",result],["GRIPS",power.link===1?"6":"—"],
-          ["MFD",power.link===1?"3":"—"],["LAMPS",power.link===1?"5":"—"]]);
+          ["FACES",power.link===1?"6":"—"],["LAMPS",power.link===1?"5":"—"]]);
       } else if (key==="status") {
         list(original,"DEMO  /  "+(cycle?"CYCLE":source.value==="manual"?"LUA":"CASE"),
           [...sides.map(s=>[s.toUpperCase(),names[pages[s]].toUpperCase()]),["LIGHT",state.light?"ON":"OFF"]]);
@@ -349,7 +349,8 @@ export function cockpit({commands,tap,locked,send,centre}) {
       ctx.imageSmoothingQuality="high";
       ctx.drawImage(original,0,0,canvas.width,canvas.height);
     }
-    changed?.();
+    // Studio needs the same sample even when the browser HUD is closed.
+    changed?.({faces:originals,sample:d,level,hudLevel,night:state.night});
     if (sides.includes(view)) {
       $("activeScreen").textContent=view+" MFD";
       const zoom=$("pitDetail");

@@ -31,6 +31,10 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
   const base=await wait(s=>s.linked && new Set(s.faces).size===3);
   assert.equal(base.view,"Pilot");
   const duration=Number(process.env.TEJAS_MINUTES||0);
+  if (process.env.TEJAS_GLASS==="1") {
+    const {testGlass}=await import("./test-glass.mjs");
+    return testGlass({js,click,until,sleep,key,shot},{wait,snap,read,select},duration);
+  }
   if (process.env.TEJAS_EFFECTS==="1") {
     const {testEffects}=await import("./test-effects.mjs");
     return testEffects({js,click,until,shot,sleep,key},{snap,wait,read,select},duration);
@@ -103,5 +107,5 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
   await shot("narrow",390,920);
   const {testPower}=await import("./test-power-browser.mjs");
   await testPower({js,click,until,shot,sleep,key},{snap,wait,read,select});
-  console.error("PASS 21 camera presets, three distinct Blender textures, stick motion and return, cold and start");
+  console.error("PASS 23 camera presets, three distinct Blender textures, stick motion and return, cold and start");
 }

@@ -8,8 +8,8 @@ import {join} from "node:path";
 import {startPreview} from "../live3d/stream.mjs";
 import {views} from "../testbench/web/studio.mjs";
 
-// Distinguish each of the three 256-square RGBA screens, including all bytes.
-const size = 3 * 256 * 256 * 4;
+// Distinguish all seven tiles in the five-square RGBA atlas, including all bytes.
+const size = 5 * 256 * 256 * 4;
 const a = Buffer.alloc(size);
 for (let i=0; i<size; i++) a[i] = (i % 251 + Math.floor(3*i/size)) % 256;
 const b = Buffer.from(a);
@@ -85,11 +85,11 @@ async function exercise(enabled) {
     const ack=(request,faces)=>writeFileSync(path("receipt.json"),JSON.stringify({request,faces,grips:6,lamps:5}));
     const receiptId=json("power.json").request;
     assert.ok(receiptId>0);
-    ack(receiptId-1,3);
+    ack(receiptId-1,6);
     assert.equal((await power(first.id,"tick",0)).link,undefined);
     ack(receiptId,2);
     assert.equal((await power(first.id,"tick",0)).link,-1);
-    ack(receiptId,3);
+    ack(receiptId,6);
     assert.equal((await power(first.id,"tick",0)).link,1);
     assert.equal((await power(first.id,"check")).checkState,3);
     assert.equal(json("power.json").phase,3);

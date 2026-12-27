@@ -21,7 +21,7 @@ export function bridge(dir,owns) {
     replace(camera,JSON.stringify({view,serial:++serial}));
   }
   return {
-    owns,bytes:3*256*256*4,
+    owns,bytes:5*256*256*4,
     select(id,view) {
       if (!owns(id) || !views.includes(view)) return false;
       choose(view);
@@ -56,7 +56,7 @@ export function bridge(dir,owns) {
         try {
           const reply=JSON.parse(readFileSync(receipt,"utf8"));
           if (reply.request===expected) {
-            const ok=reply.faces===3 && reply.grips===6 && reply.lamps===5;
+            const ok=reply.faces===6 && reply.grips===6 && reply.lamps===5;
             snapshot.link=ok ? 1 : -1;
           }
         } catch (error) {

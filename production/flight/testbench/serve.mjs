@@ -178,7 +178,7 @@ export async function start(lua = runtime(), {onState, onClose, leaseMs, studio}
     if (studio && data.op==="power") {
       if (!studio.owns(data.id)) return send(403,"No studio link");
       const {action,value}=data;
-      if (!["tick","battery","starter","shutdown","powerDown","lampTest","cold","running","review","progress","check"].includes(action)
+      if (!["tick","battery","starter","shutdown","powerDown","lampTest","cold","running","parked","review","progress","check"].includes(action)
           || !Number.isFinite(value) || value<0 || value>1 || (action==="tick" && value>.25)
           || (action!=="tick" && action!=="progress" && !Number.isInteger(value)))
         return send(400,"Invalid power command");

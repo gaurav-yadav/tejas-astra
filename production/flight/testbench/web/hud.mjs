@@ -24,14 +24,19 @@ export function hudModel(d) {
     hdg:heading(d.headingDeg),ias:digit(d.iasKt),alt:digit(d.altFt),
     vsi:signed(d.verticalSpeedFpm),pitch:signed(d.pitchDeg),bank:signed(d.bankDeg)};
 }
-export function drawHud(canvas,data) {
+export function drawHud(canvas,data,{transparent=false}={}) {
   const c=canvas.getContext("2d");
   const m=hudModel(data);
   const green="#a7ffab", amber="#ffcf78", shade="#051912";
-  c.clearRect(0,0,768,768);
+  c.clearRect(0,0,canvas.width,canvas.height);
   c.save();
-  c.fillStyle="#001d16a6";
-  c.fillRect(0,0,768,768);
+  if (transparent) {
+    // The studio provides the background behind the combiner.
+    c.scale(canvas.width/768,canvas.height/768);
+  } else {
+    c.fillStyle="#001d16a6";
+    c.fillRect(0,0,768,768);
+  }
   c.strokeStyle=green;
   c.fillStyle=green;
   c.lineJoin="round";

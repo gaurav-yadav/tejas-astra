@@ -40,5 +40,5 @@ export async function powerLink({post,connected,locked,freeze,publish,fail}) {
     catch(error) {clearInterval(interval); if(connected()) fail(error);}
     finally {busy=false;}
   },125);
-  return {refresh,reset:()=>request("running",1).catch(fail)};
+  return {refresh,reset:()=>request("parked",1).catch(fail)};
 }

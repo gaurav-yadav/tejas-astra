@@ -1,7 +1,24 @@
 # What should a Tejas pilot see?
 
 **Mac studio research brief · 27 December 2026**
-[Evidence map](EVIDENCE.md) · [Seated comparison](../cockpit/footage.html#variants) · [Test results](../../evidence/mac-studio-05/README.md)
+
+[Startup evidence](#what-the-clock-measures) · [Design influences](#where-the-tejas-design-comes-from) · [International comparison](#different-answers-to-the-same-attention-problem) · [Camera study](#an-experiment-the-comparison-changed) · [HUD comparison](#what-can-the-pilot-see-through-the-hud)
+
+## Reading guide
+
+The most useful comparison is how pilots find the information they need. Early F-16 accounts describe the risk of concentrating too much on the HUD. Some MiG-29 pilots describe pulling information together from several places. An Indian pilot familiar with the MiG valued its conventional dials. For Tejas we can test both risks by checking how easily a player can look outside, find a reading, and notice a missing value. The interviews and their limits are [listed below](#different-answers-to-the-same-attention-problem).
+
+| For a closer look | Read on GitHub |
+| --- | --- |
+| Which single-seat cabin photographs support the layout? | [Cockpit reference study](../cockpit/RESEARCH.md) |
+| Which details are invented for the demo? | [Evidence map](EVIDENCE.md) |
+| Which motion came from footage? | [Video reference ledger](../../../References/Motion-19/README.md) |
+| What actually ran on the Mac? | [Test results and screenshots](../../evidence/mac-studio-05/README.md) |
+| Which parts still need DCS? | [First flight validation plan](../FIRST_FLIGHT.md) |
+
+![The V80 preview copy viewed from behind the centre grip, with the six displays on and the runway visible through the HUD](../../evidence/mac-studio-05/08h/SeatLit.jpg)
+
+*This is a capture from the game artwork. The photographs and accounts cited below are external evidence.*
 
 ## First decision
 
@@ -61,7 +78,7 @@ Two institutional accounts reinforce the importance of version and context. The 
 
 The accounts offer individual opinions and design histories. They do not measure workload or superiority across nations. The strongest contrast is between the reported difficulty of gathering scattered cues and the risk that one very prominent cue absorbs attention. Training, role and generation affect that tradeoff.
 
-## What to test next
+## What the research suggests testing
 
 1. **Glance and return.** A player in Pilot should see through the HUD. In Panel the player should identify which screen changed. [NASA's attention-capture review](https://ntrs.nasa.gov/citations/20040065771) and [a separate study of overlapping symbology](https://ntrs.nasa.gov/citations/20040121943) support testing both the outside scene and the marks. Simply reducing the number of marks is an incomplete test.
 2. **Stay consistent on attitude.** The [two common attitude conventions](https://pmc.ncbi.nlm.nih.gov/articles/PMC4914984/) move different visual elements. [Müller and colleagues](https://pubmed.ncbi.nlm.nih.gov/32915014/) found task-dependent differences. Keep one convention across browser and Blender until an identifiable Mk1 display sequence justifies a change. Check left, right, neutral and missing data.
@@ -88,3 +105,17 @@ The [new survey](../../evidence/mac-studio-05/04h/sightlines-after.json) and act
 [Review at your pace](../../evidence/mac-studio-05/04h/review.jpg) removes the invented start deadline. The 3 s shortcut is a test fixture. The [link check](../../evidence/mac-studio-05/04h/check-complete.jpg) requests a fresh acknowledgement from the copied Blender scene. It gives the player a separately observable outcome, without representing a real aircraft built-in test. A running indication can coexist with an unchecked or missing link. The browser keeps the synthetic ramp readings separate from airborne data. In the earlier version the same frame could show a starter at work and an airspeed of 120 knots.
 
 Next, compare the main, secondary and head-up displays during the same left, right and missing-data cases. Preserve the central grip, provide both seated and detail views, and test at more than one brightness. Treat account-to-account disagreements as prompts for tests. Keep a feature provisional until evidence identifies the relevant installation.
+
+## What can the pilot see through the HUD?
+
+The [supplier illustration](https://www.csio.res.in/upload/PDF/hud-lca.pdf#page=1) and the interviews motivate two checks. Can a player still see the runway markings? Can they distinguish a reading of zero from a failed signal? These captures use the same virtual camera. Select an image on GitHub to inspect it at full size.
+
+| Outside view | With the simulated display |
+| --- | --- |
+| ![Runway, HUD switched off](../../evidence/mac-studio-05/08h/Outside.jpg) | ![Same runway with green indications](../../evidence/mac-studio-05/08h/ClearHUD.jpg) |
+| **Valid zeros** | **Missing data** |
+| ![Numeric zeros on HUD](../../evidence/mac-studio-05/08h/ZeroHUD.jpg) | ![Amber dashes on HUD](../../evidence/mac-studio-05/08h/LossHUD.jpg) |
+
+In the [measured crop](../../evidence/mac-studio-05/08h/pixels.json), 88.3% of the pixels stayed within four levels of the HUD-off view on each 8-bit colour channel. That is enough to show how much changed on this particular screen. It says nothing about the optical properties of the equipment or how quickly a person can read it. A useful next study would ask people unfamiliar with the controls to distinguish the two bottom states in the seated view.
+
+The [interactive comparison](../../evidence/mac-studio-05/08h/compare.html) runs from a local checkout. The images and tables above work directly on GitHub.
