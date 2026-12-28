@@ -1,10 +1,12 @@
 # Tejas Mk1 · From exterior to first flight
 
-**Build order · Mac validation updated 27 December 2026**
+**Build order · Mac handoff updated 29 December 2026**
 
-[Windows handoff](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [V80 master](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
+[First Windows session](../../WINDOWS_START.md) · [Windows checkout](WINDOWS.md) · [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [V80 master](../../Tejas-Mk1.blend) · [Reuse options](README.md) · [Source walkthrough](SOURCES.md) · [Flight tests](FIRST_FLIGHT.md)
 
 **Read the [research brief](studio/RESEARCH.md)** for the timing evidence, international cockpit comparison, sources and annotated findings from the Mac preview. The [evidence map](studio/EVIDENCE.md) separates observations from the authored parts of the demo.
+
+**Start the [stock control test](testbench/WINDOWS-CHECKS.md#stock-control) on Windows.** The separate test aircraft and test missions are still needed. Use the existing Mac views for reference.
 
 **Review the [H01 motion and cockpit record](MAC_MOTION.md) and the [r04 cockpit layout study](../evidence/mac-cockpit-r04/review.html).** Check the chosen panel, forward sightline and test indications together. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior.
 
@@ -38,6 +40,18 @@ The next simulator step is the [Windows control case](FIRST_FLIGHT.md#1-establis
 
 Open the [3D launcher](live3d/README.md) to drive a temporary V80 copy from the browser. Choose **Trailing edges** in Blender, then return to the browser and hold the pitch and roll keys. Review the [ten matched camera views](../evidence/mac-live-04/review.html), [synchronized motion](../evidence/mac-live-04/motion.mp4) and [test results](../evidence/mac-live-04/README.md). Inputs move the 3D artwork. Aircraft handling, live instrument data, viewer validation and DCS integration remain open.
 
+## Phase 5 · Mac cockpit studio
+
+Try the [six-stop walkthrough](studio/TOUR.md) in [Tejas Studio](studio/README.md) to check the 3D surfaces, user-paced start, six displays, HUD, lights and optional sound. The [Mac inventory and Windows checklist](studio/HANDOFF.md) identifies the largest collections and the evidence needed before conversion. The [checkpoint record](../evidence/mac-studio-05/README.md) separates Mac observations from work that still needs an export and a Windows simulator run.
+
+## Phase 6 · Cockpit material studies
+
+The [material review](../evidence/cockpit-06/README.md) compares the daylight palette, keypad wear, edge highlights and warning borders. The selected lighter wear and yellow-black border carry into Phase 7.
+
+## Phase 7 · Approved cockpit
+
+Keep the [selected appearance](../evidence/cockpit-07/README.md) at `6f1636a3`. The [separate cockpit](../evidence/cockpit-07/SPLIT.md) supports seated inspection. V80 remains the master for the exterior and Studio. These Mac phases and the exterior [P6 runtime gate](../QUALITY_GATES.md) have different criteria.
+
 ## Release plan
 
 | Version | Build | What the reviewer should see |
@@ -69,16 +83,12 @@ The local cockpit review can proceed without Windows. The following tests need a
 
 ## Finish v0.1
 
-- [ ] **Viewer.** After the combined test succeeds, validate the exporter with a sample. On an export copy, isolate the clean aircraft from the studio and construction helpers. Check scale, orientation, glass, markings and independent motion in the viewer.
-- [ ] **Simulator.** Compare the [H01 gear and canopy poses](../../README.md#open-the-aircraft) with both in-game views. The nose gear travels forward and up, the mains aft, inward and up. The nose pair passes through two stepped openings. Each marked main cover follows its leg beside a separate body slot. Check glass and frame movement together while parked. Check tyre contact before revisiting rear stance.
+- [ ] **Viewer.** Test the exporter sample and an asymmetric shape independently. Once those and the combined test pass, make a separate Tejas conversion copy. On that copy, isolate the clean aircraft from the studio and construction helpers. Check scale, orientation, glass, markings and independent motion in the viewer.
+- [ ] **Simulator.** Compare the [V80 gear and canopy poses](../../README.md#open-the-aircraft) with both in-game views. The nose gear travels forward and up, the mains aft, inward and up. The nose pair passes through two stepped openings. Each marked main cover follows its leg beside a separate body slot. Check glass and frame movement together while parked. Check tyre contact before revisiting rear stance.
 - [ ] **Independent review.** Run the [flight and restart checklist](FIRST_FLIGHT.md#5-accept-or-hold). Record the exact package, dependencies, cockpit and exterior captures, observed failures and the second reviewer's result. Leave handling labelled provisional.
 
 **Keep the two milestones separate.** A successful circuit demonstrates playability. [P6 exterior acceptance](../QUALITY_GATES.md) also needs full component coverage, LOD and optional-state comparisons, measured performance, viewer evidence and simulator reload evidence.
 
 ## Who does what
 
-For the first build, one artist can prepare the cockpit layout and a second agent can trace the two instrument data paths and reuse terms. The coordinator owns the shared scene, integration and version promotion. An independent reviewer checks the integrated result and both sides before the next iteration.
-
-## Phase 5 · Mac cockpit studio
-
-Try the [six-stop walkthrough](studio/TOUR.md) in [Tejas Studio](studio/README.md) to check the 3D surfaces, user-paced start, six displays, HUD, lights and optional sound. The [Mac inventory and Windows checklist](studio/HANDOFF.md) identifies the largest collections and the evidence needed before conversion. The [checkpoint record](../evidence/mac-studio-05/README.md) separates Mac observations from work that still needs an export and a Windows simulator run.
+On Windows, record the stock and player tests independently of the exporter tool check. Keep the cockpit finish fixed. Trace the live data sources on the simple test aircraft first. The coordinator owns the shared scene, integration and version promotion. An independent reviewer checks the integrated result and both sides before the next iteration.

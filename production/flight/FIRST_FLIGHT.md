@@ -12,10 +12,10 @@ The first demonstration should let a player select a clean Tejas from a fresh DC
 Record the exact DCS version, distribution, Windows host, input device, installed dependencies and test mission. [2.9.33.31054.1](https://www.digitalcombatsimulator.com/en/news/changelog/release/2.9.33.31054.1/) is the research baseline. Use the actual installed build for the verdict.
 
 - [ ] Verify an unmodified free aircraft works in a simple single-player mission. Check cockpit and outside views, basic inputs and the game log. This separates a host or controller problem from a mod issue.
-- [ ] Use a separate, authorised test package with a unique aircraft identity and input profile. The [A-4E-C documentation](https://github.com/Community-A-4E/community-a4e-c/blob/3576a7ed03ddcef80383c2fc4d1b026fc74c603d/README.md#L79-L91) illustrates the per-user `Saved Games → DCS → Mods → aircraft` convention. No core-file changes.
+- [ ] After passing the [stock checks](testbench/WINDOWS-CHECKS.md#stock-control), use a separate, authorised test package with a unique aircraft identity and input profile. The [A-4E-C documentation](https://github.com/Community-A-4E/community-a4e-c/blob/3576a7ed03ddcef80383c2fc4d1b026fc74c603d/README.md#L79-L91) illustrates the per-user `Saved Games → DCS → Mods → aircraft` convention. No core-file changes.
 - [ ] Distinguish discovery, availability in the mission editor, successful player-seat entry and working controls. Record the first point of failure. An AI aircraft in the scene does not pass the player test.
 
-Keep this control independent of the Tejas export. If even a known example cannot fly on that build, diagnose the host first.
+The project supplies no independent player package. Preserve the stock results if the package is missing. The exporter sample and asymmetric test from [§4](#4-bring-in-the-reviewed-exterior) can proceed separately on the installed tools. Keep this control independent of the Tejas export. If even a known example cannot fly on that build, diagnose the host first.
 
 ## 2. Decide what to reuse
 
@@ -53,6 +53,8 @@ For [v0.2](ROADMAP.md#release-plan), also check that display page and brightness
 If the combination fails, keep the simple exterior and isolate the missing source or competing controller. Do not spend time diagnosing it in the production artwork.
 
 ## 4. Bring in the reviewed exterior
+
+The independent tool samples may run earlier. Begin the Tejas conversion when both those samples and the combined test above have succeeded.
 
 Keep [Tejas-Mk1.blend](../../Tejas-Mk1.blend) as the only authoring master. Verify it against the [V80 record](../evidence/mk1-exterior/log/V80.json) before creating the export copy. H01 is an earlier aircraft. Use the [V80 presentation timeline](../../README.md#open-the-aircraft) for the actual poses, including frame 673 for the return. The P5 images below illustrate earlier failure checks. The Blender animation has no simulator bindings.
 

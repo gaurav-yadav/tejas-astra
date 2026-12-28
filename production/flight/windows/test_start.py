@@ -57,7 +57,9 @@ class WindowsStart(unittest.TestCase):
         results = first / "RESULTS.md"
         self.assertEqual(json.loads((first / "SOURCE.json").read_text(encoding="utf-8")), report)
         text = results.read_text(encoding="utf-8")
-        self.assertIn("Runway", text)
+        for row in ("Stock player", "Stock keyboard", "Stock indication", "Stock views", "Stock reload",
+                    "Combined integration", "Asymmetric sample", "Optional v0.2", "Runway"):
+            self.assertIn("| " + row, text)
         self.assertIn("Process restart", text)
         self.assertIn("windows/MOTION.md", text)
         # Resolve from a generated run, not the testbench template's folder.

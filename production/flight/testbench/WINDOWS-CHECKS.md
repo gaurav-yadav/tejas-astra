@@ -6,7 +6,7 @@
 
 ## Check the source tree
 
-From the repository root on either host, use Node.js 24. The first command checks the candidate without running any of its Lua. The second returns the same result as JSON. The third exercises negative cases in memory.
+For the standard Windows start use the [start card](../../../WINDOWS_START.md) and Python 3. The following in-depth source review is optional. From the repository root on either host, use Node.js 24. The first command checks the candidate without running any of its Lua. The second returns the same result as JSON. The third exercises negative cases in memory.
 
 ```sh
 node production/flight/testbench/preflight.mjs
@@ -28,7 +28,7 @@ Use a fresh copy of this record for each build or dependency change. Keep raw lo
 | --- | --- |
 | Tester, date, timezone, machine label | — |
 | Commit from `git rev-parse HEAD` and local changes | — |
-| Node version, preflight exit code, source manifest ID | — |
+| Python version, source check status, optional Node version and review result | — |
 | Windows build, DCS version and distribution | — |
 | Free control aircraft, test mission, dependencies | — |
 | Authorised test package ID and revision, if available | — |
@@ -39,18 +39,31 @@ Use a fresh copy of this record for each build or dependency change. Keep raw lo
 | Flight provider, avionics provider, live data sources and rights | — |
 | Isolated package path, launch steps and rollback | — |
 
+## Stock control
+
+Use an existing, simple single-player mission with a free aircraft you have installed. Start DCS fresh. Keep existing bindings and record any unavailable device or missing mission. Use a short ID for each capture or relevant log excerpt. Preserve the original files locally.
+
+| Check | Record what happened | Initial status | Result and evidence ID |
+| --- | --- | --- | --- |
+| Stock player | First aircraft selected, mission ID, start condition, occupied player seat | UNVERIFIED | — |
+| Stock keyboard and controller | A press and release, an axis move and return to centre, observed control response | UNVERIFIED | — |
+| Stock indication | One changing cockpit reading, label, units and corresponding input or state | UNVERIFIED | — |
+| Stock views | Cockpit and outside captures of the same aircraft and state | UNVERIFIED | — |
+| Stock reload | Reload the same mission. Repeat the control check. Record any new errors in the baseline log. | UNVERIFIED | — |
+
+Keep these results separate from Tejas. A stock failure calls for host diagnosis. The independent exporter sample can run even if a player package is missing.
+
 ## Host and input evidence
 
-First complete the [independent control case](../FIRST_FLIGHT.md#1-establish-a-control-case) on an authorised Windows host. For the later rows, use only a separate permitted test aircraft that actually includes the candidate inputs. Do not infer a Tejas result from the free aircraft. Stop at the first missing prerequisite and record the reason.
+Continue the [independent control case](../FIRST_FLIGHT.md#1-establish-a-control-case) with a permitted player package. Record package discovery separately from actual control. Only run the candidate-specific rows on an aircraft that includes those inputs. Mark a blocked row and continue any independent checks. Clicks are optional for v0.1.
 
 | Check | Observation needed | Initial status | Result and evidence ID |
 | --- | --- | --- | --- |
-| Unmodified free aircraft | Fresh launch, player seat, keyboard and controller response, cockpit and external views, reload | UNVERIFIED | — |
 | Independent test package | Distinct aircraft and input profile, mission-editor visibility and actual player entry recorded separately | UNVERIFIED | — |
 | Candidate source present | Exact candidate revision, loaded plugin, input profile and instantiated cockpit device confirmed on that host | BLOCKED pending a permitted integration package | — |
 | Keyboard events | One press and release for G, one toggle per press, held input cleared on release, observed device ID and command | BLOCKED pending device loading | — |
 | Physical axes | Record centre, minimum, maximum, sign and disconnect behaviour for each assigned axis. Compare against the offline bench | BLOCKED pending device loading | — |
-| Cockpit input | Compare a key with a mapped click, check the same parameter changes once and record missing events or listener requirements | BLOCKED pending a click-enabled test cockpit | — |
+| Optional v0.2 cockpit click | Compare a key with a mapped click, check the same parameter changes once and record missing events or listener requirements | BLOCKED pending a click-enabled test cockpit | — |
 | Indications | Identify each value as synthetic or simulator-provided. Compare zero, missing and recovered readings and check for stale values | BLOCKED pending instrument integration | — |
 | Reload and restart | Repeat the same checks after mission reload and a fresh process launch, recording errors and changes in state | BLOCKED pending the combined test | — |
 
@@ -61,8 +74,10 @@ Run only the rows whose prerequisites are present. The [combined control test](.
 | Check | Observation needed | Initial status | Result and evidence ID |
 | --- | --- | --- | --- |
 | Independent flying example | Fresh process, player in control with live cues, units, missing-data behaviour, reload and restart | UNVERIFIED | — |
-| Exporter sample | Known sample opens, scale and axes checked, glass and one moving child verified on an asymmetric test | UNVERIFIED | — |
-| Tejas in viewer | Source and derivative hashes, orientation, scale, ground contact, materials, [arguments, rest and combined poses](../../../production/flight/windows/MOTION.md) | BLOCKED pending conversion | — |
+| Combined integration | One test aircraft loaded first with the chosen flight provider, cockpit, live values and inputs together. Confirm control, reload, restart and reconnection. | BLOCKED pending integration | — |
+| Exporter sample | Record sample version, exporter version, output and viewer load | UNVERIFIED | — |
+| Asymmetric sample | Scale, axes, ground contact, glass and one moving child in the viewer | UNVERIFIED | — |
+| Tejas in viewer | Source and derivative hashes, orientation, scale, ground contact, materials, [arguments, rest and combined poses](../windows/MOTION.md) | BLOCKED pending conversion | — |
 | Tejas load | Selected first after launch, editor, actual player seat, recognisable V80 exterior and cockpit view | BLOCKED pending package | — |
 | Airborne | Powered start, four controls tested separately, turn, climb, descent, level recovery, gear travel and corresponding indications inside and outside | BLOCKED pending player control | — |
 | Runway | Powered start, inside and outside canopy movement while stopped, tyre contact, braking, steering, roll, liftoff and controllable climb | BLOCKED pending player control | — |
