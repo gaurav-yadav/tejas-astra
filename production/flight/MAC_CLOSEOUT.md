@@ -23,19 +23,36 @@ Keep the root file intact. The [assembly proof](../evidence/cockpit-07/ASSEMBLY.
 | [Studio](studio/HANDOFF.md) · Phase 5 | The isolated test exercised the browser link, 23 camera choices, six display buffers, HUD, controls, lamps, power and optional audio cues. | The [authored signals](studio/EVIDENCE.md) are for presentation. Flight, performance and startup behaviour in DCS remain open. |
 | [Appearance](../evidence/cockpit-07/README.md) · Phases 6–7 | The [pilot split](../evidence/cockpit-07/SPLIT.md) preserved the checked 219-object subset. [Six aircraft views](../evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) compare V80, the selected finish in memory and the reopened preview. | The eye position, panel depths, glass and fine lettering still need in-game review. The appearance stays frozen. |
 
+The [19 matched views](../evidence/cockpit-07/ASSEMBLY.md#matched-renders) compared the saved aircraft with the approved material study. All twelve CPU comparisons matched pixel for pixel. The largest difference across seven Metal images was one 8-bit level. In a [separate seated test](../evidence/cockpit-07/ASSEMBLY.md#six-screens-in-the-complete-aircraft), all six display grids fit the Pilot and Panel views with either finish. The Upper panel view shows only the top row of centre-screen samples. Check framing and legibility again on the Windows host.
+
 ### Findings that affect the next build
 
-- **Focus loss.** The earlier bench could hold a control while drawing stalled. It now sends a release after any pending Lua response and services recording deadlines without advancing hidden travel. The [forced stall test](testbench/test-stall.mjs) passed. A ten-minute recording replayed all 14,339 packets and returned the held input to neutral. The fuel check completed depletion, shutdown and restart. After 32 minutes idle, the expired cockpit locked and a clean session accepted Lua input on reconnect.
-- **Control sweep.** The original recording passed the movement checks but a patch of the seat darkened on return. Another run showed a black port sill and a dark area near the nose bay. The [new film and stills](../evidence/mac-live-04/recheck/README.md) use the same V80 and Lua poses with persistent render data disabled. The 354 matched pairs passed the additional local check. In the [player](../evidence/mac-live-04/review.html#motion/077), select **Other pass** to compare sample 077 with 115. The player flags unequal brake travel.
+- **Focus loss.** The earlier bench could hold an input when drawing stalled. It now releases the control after the pending Lua response. The [stall test](testbench/test-stall.mjs) checked the release during an interrupted reply and confirmed that hidden gear travel stayed paused. After 32 minutes idle, the expired cockpit locked and a fresh session accepted input.
+- **Control sweep.** The original recording passed the movement checks even as the seat darkened on return. Another run showed a black port sill and a dark area near the nose bay. With persistent render data disabled, [two runs](../evidence/mac-live-04/recheck/README.md) passed all 354 return comparisons each. Select **Other pass** in the [player](../evidence/mac-live-04/review.html#motion/077) to compare 077 with 115. Unequal brake poses are flagged.
+- **Main doors.** Samples [062](../evidence/mac-live-04/review.html#motion/062) and 130 show motion. Use [096](../evidence/mac-live-04/review.html#motion/096) for stow. The [curved seam beside each 97 marking](windows/MOTION.md#main-door-close-up) remains visible at full stow. Some sightlines reach the underlying well or strut. Compare both sides after conversion.
 - **Gear-down height.** The [parked and unloaded poses](../evidence/cockpit-07/landmarks/README.md) differ by 0.236 Blender units at the fin tip. The Studio stance uses the latter. Match the pose before changing scale.
-- **Mesh visibility.** [Both sides and both canopy positions](../evidence/mac-distance-07/README.md) show why the 16 control meshes stay. Hiding them removed keys and lit edges. The triangle reduction alone gives no switch distance or performance result.
-- **Materials.** Both aircraft contain the same 108 packed image payloads. The [mapping tables](../evidence/cockpit-07/mapping/README.md) identify face assignments, alternate UVs and the absent fin attribute. Preserve authored masks elsewhere. The tables are source inventories, with baking and export still open.
+- **Mesh visibility.** The optional [distance comparison](../evidence/mac-distance-07/README.md) covers both sides and both canopy positions. Keep the 16 control meshes. Hiding them removed keys and lit edges. No switch distance or performance gain was established.
+- **Materials.** [All 108 textures](../evidence/cockpit-07/mapping/README.md#moving-the-packed-files) decoded identically from the relocated files. Blender found no unpacked dependencies. The [fin-base check](../evidence/cockpit-07/mapping/README.md#fin-base-exception) matched a zero mask on that material only. Preserve the authored masks on the fuselage, spine and airbrakes. Baking and export remain open.
 
 ## Recheck the handoff
 
-A fresh extraction of [995e59aa](https://github.com/gaurav-yadav/tejas-astra/commit/995e59aa881ee960c94dfe31d5e84cd69db795f1) matched all 14,051 tracked files and their executable flags before testing. The background Blender session repeated the 15-pose route 50 times. The browser run reported 27 passes and one skip for the unavailable LuaJIT runtime. The [deliberate failure tests](testbench/test-failures.mjs) detected all 12 changes on isolated copies.
+A fresh extraction of [717c92ed](https://github.com/gaurav-yadav/tejas-astra/commit/717c92ed10c45c477ad60c78f83c592bf9844fb4) matched all 14,088 tracked files and executable flags. A separate check decoded 11,248 image files and 12,673 frames across 40 films, and verified the 12 tracked ZIPs. The [player](../evidence/mac-live-04/review.html#motion/077) reached all 193 expected sample times across widths of 320 to 1440 pixels.
 
-Use a full checkout for the offline artwork and bench tests. From the repository root on the original Mac, with the existing Python environment, Node, Lua and Blender, start with the following checks.
+All 33 initial commands passed. Blender repeated the 15-pose test 50 times. The [fault tests](testbench/test-failures.mjs) detected 12 deliberate changes on isolated copies. The [browser suite](testbench/README.md) reported 27 passes and one skip for LuaJIT.
+
+### Browser timing and recovery
+
+Several long browser tests timed out during concurrent rendering, including six during one 83-minute run. Both original and intermediate tests were affected. With rendering idle, the original and revised tests each completed ten one-minute exercises and two 673-frame cycles. Each eight-minute sound and power test produced one low-fuel warning, shutdown and restart. The final ten-minute recording replayed all 14,400 packets and ended at neutral.
+
+The revised exercise and power tests also passed during a second render. The [stricter check](testbench/README.md#repeat-a-browser-failure) confirmed all ten power interruptions before the nose indicator reached up. The earlier timeouts remain unexplained.
+
+A separate 31-minute run reloaded the browser after 15 and 30 minutes. It completed 31 exercises with 31 interruptions and checked 4,711 updates in seven full playback cycles. Physical controllers and mission reload need direct testing in DCS.
+
+### Run the checks
+
+For Windows, use the [smaller checkout](WINDOWS.md#fresh-checkout) or [local transfer ZIP](WINDOWS.md#offline-source-copy). At [a4a5bb63](https://github.com/gaurav-yadav/tejas-astra/commit/a4a5bb63af236a438bad470406650b59ce18c246), this selection had 2,389 files, about 477 MB before compression. The complete working tree was about 4.49 GB. Sizes exclude Git history and installed tools.
+
+For the Mac artwork and bench checks, start in the root of a full checkout with the existing Python environment, Node, Lua and Blender.
 
 ```sh
 .venv/bin/python -B production/check.py --gate 5
@@ -48,7 +65,7 @@ node production/flight/visual/cockpit-07/lanes/run.mjs
 
 The Windows handoff uses standard Python 3. The Mac image checks use the additional packages documented in the [study guide](visual/cockpit-07/README.md). Local verification used Blender 5.1.1, Node 24.13.1, Lua 5.5.1 and Python 3.11.14. There was no standalone LuaJIT here. The [Windows commands](WINDOWS.md) have been rehearsed as source checks on macOS. Native PowerShell, Windows Blender, the exporter, ModelViewer and DCS need testing on the target machine.
 
-**Next decision.** After the stock check, prove the [separate player aircraft and combined cockpit](FIRST_FLIGHT.md) before incorporating the Tejas. The exporter samples can be checked independently. The exterior registry remains at [P5-r04](../evidence/P5-r04/review.md), with P6 waiting for viewer, simulator, reload and LOD evidence and a performance log. Mac Phase 7 does not advance that registry.
+**Next decision.** Prove the [independent player aircraft and combined cockpit](FIRST_FLIGHT.md) after the stock DCS test. Test exporter samples separately. The [preflight](visual/cockpit-07/handoff/README.md) correctly reported all five missing runtime inputs. Viewer, simulator, reload and LOD captures plus a performance log are still needed. The registry remains at [P5-r04](../evidence/P5-r04/review.md).
 
 ## Retained history
 
