@@ -38,7 +38,7 @@ The [installed](installed/captures.json) and [separate](separate/captures.json) 
 | Display artwork | Synthetic image packets and test fixtures | Upper glass, screens and HUD in the installed view |
 | Stick, throttle and indicators | Seated Blender test | Input hardware and running simulator |
 | Inputs, systems, displays, motion | [Four concurrent test groups](../../flight/visual/cockpit-07/lanes/README.md) | Browser and Lua integration |
-| Exterior visibility | [Reversible trial](distance.json) | Canopy and whole-aircraft views at distance |
+| Exterior visibility | [Matched exterior views](../mac-distance-07/README.md) · [Original visibility list](distance.json) | Keep full controls. A runtime transition needs new evidence |
 | Playback and Windows review | [Archived motion](../../flight/visual/cockpit-07/motion/README.md) and [preflight](../../flight/visual/cockpit-07/handoff/README.md) | Fresh captures and Windows runtime evidence |
 
 The saved pilot study keeps 216 cockpit and canopy objects plus the camera, root and canopy controller. After reopening, the checks matched 16 sampled frames, effective material assignments, UV data and 32 packed image digests. Seven Studio image buffers matched all 311,296 pixels per pattern in three synthetic patterns. Six movable grip parts and five indicator windows responded to the isolated tests. This does not verify display placement in the simulator or the live exterior rig.

@@ -16,7 +16,7 @@ In Blender 5.1.1 the saved first frame produced **1,069,023 evaluated triangles*
 | Both main gear groups | 128 | 94,020 | 8.8% |
 | Remaining visible surfaces | 439 | 363,485 | 34.0% |
 
-**First simplification trial** · Together the display frames and control head occupy 47.9% of this count. One bank of 29 keys alone accounts for 65,944 triangles. On a future exterior copy, compare a shallow representation behind the glass against the complete cockpit at identical angles. Preserve the detailed seated view. Start with the visible panel outlines, glints and screen brightness. Inspect the gear separately with doors open and shut before reducing wheel or brace detail. This is a proposed comparison, with no change to V80 or measured frame-time saving.
+**Keep the full controls.** Together the display frames and control head occupy 47.9% of this count. One bank of 29 keys alone accounts for 65,944 triangles. The [first matched trial](../../evidence/mac-distance-07/README.md) temporarily hid 16 meshes, reducing the evaluated scene by 387,596 triangles. That left blank strips and a visibly bare control head through the canopy. If reduction is needed later, compare a shallow exterior substitute at the same angles. Preserve panel outlines, glints, screen brightness and the detailed seated view. Inspect the gear separately with doors open and shut before reducing wheel or brace detail. Frame-time savings are untested.
 
 ![The six displays and their surrounding keys in the Mac preview](../../evidence/mac-studio-05/final/PanelSix.jpg)
 

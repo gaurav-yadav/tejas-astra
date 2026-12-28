@@ -47,6 +47,23 @@ The [worker](../../flight/visual/cockpit-07/whole.py) verifies the exact master 
 
 The [record](assembly.json) includes the checksums of the actual Mac saves. The shader check covers linked nodes, selected operations, ramps, unlinked socket values and common material properties. It cannot establish equality of every possible Blender property.
 
+## Six aircraft views
+
+[Open the aircraft comparison](aircraft/index.html#sill/source/split/detail) from the local checkout. Use **V80** to see where the selected cockpit changes the aircraft. **Before save** applies that finish in memory on an isolated V80 copy. **Reopened** reads the assembled file from disk in a separate Blender process. The slider compares either control with the reopened file. A detail crop uses the same pixels. All counts cover the full image.
+
+| View | Frame | What to check |
+| --- | ---: | --- |
+| [Parked](aircraft/frames/parked.saved.webp) | 1 | Closed canopy from port, nose, shoulder and stance |
+| [Canopy](aircraft/frames/raised.saved.webp) | 73 | Open canopy, starboard windscreen and seat |
+| [Cockpit](aircraft/frames/sill.saved.webp) | 73 | Look across the open port sill at the key faces, surrounds and centre stack |
+| [Gear](aircraft/frames/doors.saved.webp) | 289 | Underside during travel. The tank pair is visible only in this comparison. |
+| [Flight](aircraft/frames/clean.saved.webp) | 337 | Upper quarter with the gear stowed |
+| [Airbrakes](aircraft/frames/brakes.saved.webp) | 601 | Port rear, near panel and recess. The fin obscures the far brake. |
+
+The [18 lossless frames](aircraft/frames/data.js) share the camera, pose and lighting within each row. All used Cycles on CPU, 64 samples, seed 45 and 1920 × 1080. The largest intended difference against V80 appears in the sill view. In the underside view the cockpit is hidden and no channel changed by more than one level.
+
+Between **Before save** and **Reopened**, 716 of 12,441,600 pixels changed by one 8-bit level at most. Independent visual inspection found no unintended change in these six views. These are studio renders with floor and light cards. They do not establish flight behaviour, continuity between frames, or the condition of obscured or opposite surfaces. See the [two-sided distance study](../mac-distance-07/README.md) for the separate decision to keep all controls visible.
+
 ## Matched renders
 
 | Reference | Saved copy compared against original PNGs | Result |

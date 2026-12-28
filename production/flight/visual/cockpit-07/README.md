@@ -20,6 +20,32 @@ renderPhaseSeven controls controls 1896 60 $views
 
 Use Bash for the example above. The satin recipe reconstructs the Phase 6 lighter wear variant and the yellow-black border. The controls pass adds a day-only finish to fourteen existing H01 materials. [Angle definitions](angles.py) extend the Phase 6 cameras. [Capture checks](review.py) compare matching source, lens and lighting recipes, resolution, seed, engine and samples. Pixel changes indicate a difference, with no implied realism score.
 
+## Complete aircraft comparison
+
+[View the six poses](../../../evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) in the local checkout. Verify the published settings, checksums, decoded RGB data and full-frame differences with `.venv/bin/python -B production/flight/visual/cockpit-07/aircraft_gallery.py` using NumPy and Pillow with WebP support. Only verification of the published set works without the local preview.
+
+For a new comparison, first build and verify the complete aircraft. Use the protected V80 copy above. Set a fresh tag before each run. This takes 18 renders.
+
+```sh
+(
+  set -e
+  here=production/flight/visual/cockpit-07
+  tag=CheckAircraft01
+  for variant in source controls saved
+  do
+    /Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --disable-autoexec \
+      .research/phase5/V80-live.blend -t 4 --python-exit-code 1 --python "$here/whole_views.py" -- "$variant" "$tag" 1920 64
+  done
+  .venv/bin/python -B "$here/aircraft_gallery.py" --inspect "$tag"
+)
+```
+
+The [capture script](whole_views.py) keeps results under `.research/phase7`. The [gallery checker](aircraft_gallery.py) inspects each triplet before any publication. Review changes against the V80 and before-save controls separately. Keep the checked-in gallery intact.
+
+## Exterior visibility
+
+Open the [distance study](../../../evidence/mac-distance-07/README.md) to compare the two sides with the canopy closed and raised. The [capture and verification commands](distance/README.md) cover the 12 full, repeat and hidden triplets. Keep the full controls in the aircraft.
+
 ## Material dependencies
 
 Use the [worksheets and fin test](../../../evidence/cockpit-07/mapping/README.md) for the latest measurements on both aircraft. `map_report.py` validates the published tables without launching Blender. The earlier `inventory.py` command writes fixed filenames for the original working set. Only use it in a fresh study directory.
