@@ -54,6 +54,8 @@ node production/flight/live3d/run.mjs --viewport-test --browser
 node production/flight/testbench/check.mjs --v80
 ```
 
+The direct commands `test-drive.mjs`, `test-scenarios.mjs`, `scenarios.mjs` and `scrub.mjs` use the same Lua check as the interactive launcher. They try `luajit` first, then `lua`. Pass one of those names as the first argument to use only that interpreter. The [four-group runner](../visual/cockpit-07/lanes/README.md) has its own `--lua` switch.
+
 Use `--test --rounds=50` to repeat the complete 15-pose route and compare Blender matrices with the first pass. For direct source-frame checks, copy the verified master to a fresh folder under `.research/phase4/` as `V80-live.blend`. Redirect `node production/flight/live3d/scenarios.mjs` and `node production/flight/live3d/scrub.mjs` to separate JSON files. Run Blender on that copy with `--background --factory-startup --disable-autoexec` before the filename and `--python-exit-code 1 --python` followed by [verify.py](verify.py) or [test-scrub.py](test-scrub.py). After `--`, give the corresponding input JSON and output report paths.
 
 [Capture](capture.py) takes the pose JSON, output folder, width and sample count after `--`. For the film use the scrub JSON, `.research/phase4/film 640 3 scrub trailing main bay canopy` and then [motion.command](motion.command). The encoding step requires FFmpeg and refuses to overwrite a saved clip.

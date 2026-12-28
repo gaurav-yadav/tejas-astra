@@ -5,11 +5,12 @@ import { mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync } from "no
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { openChannel } from "../testbench/channel.mjs";
+import { runtime } from "../testbench/serve.mjs";
 import { createRelay } from "./relay.mjs";
 import { drive } from "./drive.mjs";
 
 const base = "http://127.0.0.1:23821";
-const lua = openChannel(process.argv[2] ?? "lua");
+const lua = openChannel(process.argv[2] ?? runtime().name);
 const originalFetch = globalThis.fetch;
 const id = "private-session";
 const names = ["neutral","pitchUp","pitchDown","rollLeft","rollRight","yawLeft","yawRight",

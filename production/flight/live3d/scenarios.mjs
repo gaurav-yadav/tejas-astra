@@ -2,8 +2,9 @@
 import assert from "node:assert/strict";
 import { pathToFileURL } from "node:url";
 import { openChannel } from "../testbench/channel.mjs";
+import { runtime } from "../testbench/serve.mjs";
 
-export async function scenarios(lua = "lua") {
+export async function scenarios(lua = runtime().name) {
   assert.ok(["lua", "luajit"].includes(lua), "Expected lua or luajit");
   const session = openChannel(lua);
   try {

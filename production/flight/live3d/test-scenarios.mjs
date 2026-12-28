@@ -2,11 +2,12 @@ import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { openChannel } from "../testbench/channel.mjs";
+import { runtime } from "../testbench/serve.mjs";
 import { scenarios } from "./scenarios.mjs";
 
-const lua = process.argv[2] ?? "lua";
+const lua = process.argv[2] ?? runtime().name;
 const script = fileURLToPath(new URL("./scenarios.mjs", import.meta.url));
-const run = spawnSync(process.execPath, [script, lua], {encoding:"utf8", timeout:15000});
+const run = spawnSync(process.execPath, [script, ...process.argv.slice(2)], {encoding:"utf8", timeout:15000});
 assert.equal(run.status, 0, run.stderr);
 const result = JSON.parse(run.stdout);
 assert.deepEqual(result, await scenarios(lua), "Fresh process and imported generator must match");

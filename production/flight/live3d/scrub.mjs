@@ -1,8 +1,11 @@
 // Record a reversible visual sweep. Each state comes from the same Lua device
 // as the Mac bench. Freeze the speed-independent wheel loop for this test.
 import {openChannel} from "../testbench/channel.mjs";
+import { runtime } from "../testbench/serve.mjs";
 import assert from "node:assert/strict";
-const device=openChannel();
+const lua = process.argv[2] ?? runtime().name;
+assert.ok(["lua", "luajit"].includes(lua), "Expected lua or luajit");
+const device = openChannel(lua);
 const sample=[];
 try {
   const commands=await device.catalog();
