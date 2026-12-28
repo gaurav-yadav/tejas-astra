@@ -14,7 +14,7 @@ The [Mac input study](module/README.md) tests the device callbacks through a moc
 
 ### Offline source copy
 
-If you received a `Tejas-Astra-source-<revision>.zip` and its `.zip.sha256` file from the authoring Mac, you can use them for inspection without Git. The pair is built locally from the [smaller selection](#fresh-checkout). It includes the source inputs, evidence needed by the checker, selected viewers and the cockpit assembly scripts. Git history, local experiments, installed tools and the DCS player package are absent. The ZIP itself stays outside the repository.
+If you received a `Tejas-Astra-source-<revision>.zip` and its `.zip.sha256` file from the authoring Mac, you can use them for inspection without Git. The pair is built locally from the [smaller selection](#fresh-checkout). It includes the source inputs, evidence needed by the checker, selected viewers and the cockpit assembly scripts. Git history, local experiments, installed tools and the DCS player package are absent. The ZIP itself stays outside the repository. Keep it private. [Packed image records](../evidence/cockpit-07/mapping/README.md#moving-the-packed-files) and some older render metadata contain paths from the original Mac. The packed images travel with the aircraft. Leave the source file and stored paths intact.
 
 Keep both files together. In PowerShell, supply the full path to the ZIP without surrounding quotes. Compare the checksum before extraction. This checks the transfer. Use a trusted copy of the checksum.
 

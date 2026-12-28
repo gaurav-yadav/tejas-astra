@@ -36,6 +36,12 @@ The reference object is `TJ • Root`. Moving origin-dependent shaders into a di
 - **Images.** The clean view uses 77 Non-Color and 17 sRGB images. Alpha outputs from 19 images are connected. The paired option adds six objects and the V9 tank finish and markings. The open cover adds V35 primer. Fabric adds three objects. Across all samples 97 of the 108 images are reached. Preserve the remaining 11, including alternate artwork. Absence from this sample does not establish safe deletion.
 - **Numbers and surfaces.** Raw triangle UV area at or below `1e-14` is counted as low area. Re-evaluation of a parked wing bevel produced values near `1e-19` instead of exact zero. The cross-check allows absolute rounding of `1e-7` in UV bounds only. It requires identical sampled layer names, counts and flags. It does not detect every overlap, internal UV shift, bad seam or texel-density problem.
 
+## Moving the packed files
+
+A local check decompressed both Blender saves with Zstandard and read the embedded PNGs in memory, without looking up the original paths. It checked every PNG chunk checksum and matched each image’s byte count, SHA-256 and dimensions to [images.csv](images.csv). Pillow decoded all 108 images in each save, totalling 437,721,304 pixels per file. Every pair matched.
+
+Blender 5.1.1 opened each copy alone in a new folder with spaces and non-Latin characters in the path. It reported zero unpacked local dependencies. The check read every RGBA value through Blender’s image API and compared the complete buffers, colour spaces and alpha settings. All 108 matched. Both checks ran on the Mac. Check the appearance and material assignments again in the Windows viewer.
+
 ## Fin-base exception
 
 The sole missing geometry input in every inventory is `TJ_BrakeOverlap` on `SM_TJ_FinBase`, slot 0, 5,913 faces. Do not remove the authored attribute from the body, spine or either airbrake.

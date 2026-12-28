@@ -76,7 +76,7 @@ Check the [stance, tyre levels and visible extents](landmarks/README.md) when co
 
 The [18 lossless frames](aircraft/frames/data.js) share the camera, pose and lighting within each row. All used Cycles on CPU, 64 samples, seed 45 and 1920 × 1080. The largest intended difference against V80 appears in the sill view. In the underside view the cockpit is hidden and no channel changed by more than one level.
 
-Between **Before save** and **Reopened**, 716 of 12,441,600 pixels changed by one 8-bit level at most. Independent visual inspection found no unintended change in these six views. These are studio renders with floor and light cards. They do not establish flight behaviour, continuity between frames, or the condition of obscured or opposite surfaces. See the [two-sided distance study](../mac-distance-07/README.md) for the separate decision to keep all controls visible.
+Between **Before save** and **Reopened**, 716 of 12,441,600 pixels changed by one 8-bit level at most. Independent visual inspection found no unintended change in these six views. These are studio renders with floor and light cards. They do not establish flight behaviour, continuity between frames, or the condition of obscured or opposite surfaces. The [two-sided distance study](../mac-distance-07/README.md) explains why all controls remain visible. That gallery is [optional on Windows](../../flight/WINDOWS.md#fresh-checkout).
 
 ## Matched renders
 

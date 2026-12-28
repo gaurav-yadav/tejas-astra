@@ -8,7 +8,7 @@
 
 | What you want to see | Start here |
 | --- | --- |
-| First Windows session | Use [main and the session card](WINDOWS_START.md). The stock test can begin with DCS alone. For source checks, follow the [smaller checkout instructions](production/flight/WINDOWS.md#fresh-checkout). |
+| First Windows session | Use [main and the session card](WINDOWS_START.md). The stock test can begin with DCS alone. For source checks, use the [smaller checkout](production/flight/WINDOWS.md#fresh-checkout) or the [offline source ZIP](production/flight/WINDOWS.md#offline-source-copy) from the Mac. |
 | Aircraft and authored animation | Open [Tejas-Mk1.blend](Tejas-Mk1.blend). V80 is the only master. It includes the H01 cockpit and synthetic displays. |
 | Approved cockpit on the whole aircraft | Follow the [assembly instructions](production/evidence/cockpit-07/ASSEMBLY.md#make-the-copy). The builder reproduces the selected finish from `6f1636a3` on a separate V80 copy. The local output stays out of Git. |
 | Interactive walkthrough | Follow [six stops in Mac Studio](production/flight/studio/TOUR.md). It connects a browser and Lua to a temporary V80 copy. The screen readings and grip motion belong to this local demonstration. |
@@ -40,6 +40,8 @@
 ## Review without Blender
 
 Open the HTML viewers **from a local checkout** with their neighbouring files. For GitHub or a phone, use the linked stills and Markdown guides. The original photographic research and source footage stay on the research Mac.
+
+The [smaller Windows selection](production/flight/WINDOWS.md#fresh-checkout) and the local transfer ZIP include the six aircraft views, seven pose pairs and four-camera player below. The V78 walkaround, canopy distance study, earlier galleries and film archive require a full checkout or the relevant folders from main.
 
 | Inspect | Evidence |
 | --- | --- |
