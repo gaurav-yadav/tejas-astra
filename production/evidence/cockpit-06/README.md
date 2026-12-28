@@ -1,6 +1,6 @@
 # Tejas Mk1 · Cockpit materials
 
-**[Seven-page phone review](Daylight.pdf)** · [4K upper panel](final/row.noon.jpg) · [Yellow-black border](selected/warning.shade.jpg)
+**[Seven-page phone review](Daylight.pdf)** · [4K upper panel](final/row.noon.jpg) · [4K right panel](final/plinth.warm.jpg) · [Yellow-black border](selected/warning.shade.jpg)
 
 ## Daytime wear
 
