@@ -12,8 +12,19 @@ Use the [seven V80 pairs](../../evidence/cockpit-07/landmarks/README.md#matched-
 
 - [Gear and doors](../../evidence/mac-live-04/review.html#underside/gear100/gear0/pair) · Down at rest. Compare extended and stowed. Check that all wheels disappear and doors close.
   - [Nose](../../evidence/mac-live-04/review.html#bay/gear50/gear0/pair) · The wheel pair folds forward and up. Follow the support, brace, both doors with shared returns and separate leaves.
-  - [Mains](../../evidence/mac-live-04/review.html#main/gear50/gear0/pair) · Both supports fold aft, inward and up. Each 97 stays on its plate. Watch both leaves near closure. A narrow seam already appears in the [Mac sweep at sample 062](../../evidence/mac-live-04/review.html#motion/062). Choose **Other pass** to compare 130. These are indices in the Lua preview. Match the door position visually in the viewer and record whether the seam changes, widens or exposes a gap.
+  - [Mains](../../evidence/mac-live-04/review.html#main/gear50/gear0/pair) · Both supports fold aft, inward and up. Each 97 stays on its plate. Watch both leaves near closure. Compare [the split beside each 97](#main-door-close-up) in transit and at full stow.
 - [Canopy](../../evidence/mac-live-04/review.html#canopy/canopy100/canopy0/pair) · Shut at rest. Compare sealed and raised from inside and outside. Rear glass and rim lift together. Windscreen and sill stay fixed.
+
+## Main-door close-up
+
+[Sample 062](../../evidence/mac-live-04/review.html#motion/062) and its return at 130 are **in transit**. Both use 62 of 96 steps between the down and stowed positions, about 64.6% on the preview slider. The nearest [door study](../../evidence/mac-studio-05/06h/doors.html) setting is **65%**. Compare [096](../../evidence/mac-live-04/review.html#motion/096) with **100%** for full stow. These percentages refer to the artwork. They cannot specify viewer arguments.
+
+| Pose | Underside | Port | Starboard |
+| --- | --- | --- | --- |
+| Closing · 65% | [Both 97s](../../evidence/mac-studio-05/06h/doors/below-far-065.jpg) | [Curved join](../../evidence/mac-studio-05/06h/doors/port-near-065.jpg) | [Curved join](../../evidence/mac-studio-05/06h/doors/starboard-near-065.jpg) |
+| Stowed · 100% | [Both 97s](../../evidence/mac-studio-05/06h/doors/below-far-100.jpg) | [Stowed join](../../evidence/mac-studio-05/06h/doors/port-near-100.jpg) | [Stowed join](../../evidence/mac-studio-05/06h/doors/starboard-near-100.jpg) |
+
+The broad dark opening around the outer edge shrinks as the door closes. A thinner dark line follows the curved split beside each 97 at full stow. The [sampled V80 views](../../evidence/cockpit-07/landmarks/README.md#what-lies-behind-the-door-seam) show that some sightlines between those edges reach the strut or well. Compare both lighting directions. Record any new holes, visible wheel parts, flicker or changes in line width at the equivalent pose. The [authored return](../../evidence/cockpit-07/landmarks/README.md#gear-in-both-directions) follows a different path from this reversible slider.
 
 ## Later checks if available
 

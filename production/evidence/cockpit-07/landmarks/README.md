@@ -50,6 +50,21 @@ The [Mac controls](../../../flight/live3d/rig.py) use the 241–337 poses for bo
 
 The [surface test](../../../flight/visual/cockpit-07/motion/README.md#evaluated-surfaces) matched 3,346 samples per aircraft. A separate Blender calculation on the GitHub checkout reproduced the three peak frame pairs on both sides and agreed within 0.000001 unit on the maximum shifts. In temporary tests, disabling any one of the six [dependencies](../../../flight/windows/MOTION.md#which-objects-to-follow) triggered a failure. Setting each nose Hook strength to zero in turn changed the evaluated points while leaving its object's world matrix unchanged. All tests used disposable Blender sessions.
 
+## What lies behind the door seam
+
+The [three-angle review](../../mac-studio-05/06h/doors.html) shows two different features. At 65% travel the outer edge is still closing. At 100% a thin curved line remains between the numbered door and the separate leaf on both sides. The [Windows guide](../../../flight/windows/MOTION.md#main-door-close-up) links the matched stills. Use [sample 096](../../mac-live-04/review.html#motion/096) to compare the stowed pose.
+
+We checked which surface the camera would meet first. In the [stowed underside view](../../mac-studio-05/06h/doors/below-far-100.jpg), each pair of rows below crosses the same part of the join on opposite sides. Coordinates start at the upper left of the original 880 × 560 image, counting from zero.
+
+| Row on port / starboard | Columns at 60% | Columns at 65%, 70% and 100% | First surface between the doors |
+| --- | --- | --- | --- |
+| 146 / 413 | 465–473 | 470–472 | Strut on the corresponding side |
+| 36 / 523 | 494–501 | 498–500 | Wheel well on the corresponding side |
+
+The [readback](door-sightlines.json) also covers two rows in each oblique view. At full stow those rows meet a joint or the well between the panels. In these samples the camera can see past the edges to underlying surfaces. None of the 2,300 sampled rays missed the aircraft. The rows cover selected points only. They cannot establish the colour of a shaded pixel, a physical clearance, or the condition of the entire seam.
+
+The [repeatable check](../../../flight/visual/cockpit-07/motion/README.md#door-sightlines) produced identical results on two isolated V80 copies. A separate local check projected evaluated triangles into the three views and picked the nearest surface at each sampled pixel centre. All 2,300 names agreed with the camera rays. The geometry and paint remain as approved.
+
 ## Size in the source
 
 | Frame 1, no tanks | Extent in Blender units | Endpoints |

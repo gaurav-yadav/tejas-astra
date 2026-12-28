@@ -20,6 +20,20 @@ The [script](dependencies.py) records the active aircraft modifiers and follows 
 
 For each main gear surface, the script pairs frames equidistant from the stowed hold, starting at 241 and 565 and ending at 337 and 469. It reports the largest absolute difference between corresponding minima or maxima across X, Y and Z. Each end must agree within 0.000001 Blender unit. Interior poses can differ. This measurement gives neither the distance between two parts nor a clearance test. Use the [Windows checklist](../../../windows/MOTION.md#which-objects-to-follow) to review the actual shapes.
 
+## Door sightlines
+
+The [readback](../../../../evidence/cockpit-07/landmarks/door-sightlines.json) identifies the first V80 surface at selected points of the [main-door study](../../../../evidence/mac-studio-05/06h/doors.html). Use a separate, byte-identical V80 copy. From the project root on the Mac, run
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --disable-autoexec \
+  .research/phase5/V80-live.blend -t 2 --python-exit-code 1 \
+  --python production/flight/visual/cockpit-07/motion/door_sightlines.py
+```
+
+Compare the JSON after `DOOR_SIGHTLINES` with the readback. The [script](door_sightlines.py) uses the three orthographic camera definitions from [the original study](../../../studio/door-study.py). It matches the twelve recorded transforms to [the 401-step survey](../../../../evidence/mac-studio-05/06h/sweep.json) at 60%, 65%, 70% and 100%. A different Blender build can change those digests. The script reads evaluated geometry in memory and saves nothing.
+
+Each pose has four horizontal scans from underneath and two more from each side. A span gives its inclusive first and last column and the name of the surface reached first. Both light directions use the same camera. The [interpretation](../../../../evidence/cockpit-07/landmarks/README.md#what-lies-behind-the-door-seam) applies to these 880 × 560 projections only. It does not model transparency, shadows, antialiasing or wear.
+
 ## Preview sweep
 
 Run from the repository root with the existing Python environment, NumPy, Pillow,
