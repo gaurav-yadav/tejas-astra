@@ -1,0 +1,46 @@
+#soundPanel {
+  display:grid; grid-template-columns:auto minmax(210px,1fr) auto; align-items:center;
+  gap:8px 24px; padding:10px 15px; margin:0 0 14px;
+  background:var(--panel); border:1px solid var(--rule); border-radius:12px;
+}
+#soundMain,#soundLevel,#soundPerspective {display:flex; align-items:center; gap:12px}
+#soundTitle {
+  color:var(--accent); font:11px/1.45 var(--mono); letter-spacing:1px; text-transform:uppercase;
+}
+#soundPanel button {min-height:38px; padding:7px 14px; border:1px solid transparent}
+#soundPanel button:enabled:hover {border-color:var(--muted)}
+#soundPanel #soundToggle {
+  display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  min-width:75px; border-color:var(--rim); background:var(--sub);
+}
+#soundToggle::before {
+  content:""; width:7px; height:7px; border:1px solid var(--muted); border-radius:50%;
+}
+#cockpit #soundToggle[aria-pressed=true] {background:#253d38; border-color:#578473}
+#soundToggle[aria-pressed=true]::before {
+  border-color:var(--glow); background:var(--glow); box-shadow:0 0 7px #94e6c166;
+}
+#soundStatus {font-size:12px; min-width:6em; color:var(--muted)}
+#soundPanel[data-phase=muted] #soundStatus {color:var(--accent)}
+#soundPanel[data-phase=error] #soundStatus {color:#ffab99}
+#soundPanel[data-phase=pending] #soundToggle {border-color:var(--accent); cursor:progress}
+#soundLevel label {font-size:13px; color:#cad4df}
+#soundVolume {min-width:0; flex:1; height:36px; margin:0; accent-color:var(--glow); cursor:pointer}
+#soundVolume:disabled {cursor:default}
+#soundPercent {font:13px var(--mono); color:var(--cool); min-width:4ch; text-align:right}
+#soundPerspective {gap:2px; padding:3px; background:#0e1419; border-radius:9px}
+#soundPerspective button {flex:1; min-height:34px}
+#cockpit #soundPerspective [aria-pressed=true] {background:#30404c; color:var(--white); border-color:#607888}
+@media (max-width:940px) {
+  #soundPanel {grid-template-columns:auto minmax(0,1fr); gap:8px 16px}
+  #soundPerspective {grid-row:1; grid-column:2}
+  #soundLevel {grid-column:1/-1}
+  #soundPanel button {min-height:40px}
+}
+@media (max-width:630px) {
+  #soundPanel {grid-template-columns:minmax(0,1fr); padding:11px}
+  #soundPerspective {grid-row:auto; grid-column:auto}
+  #soundMain {gap:8px; justify-content:space-between; flex-wrap:wrap}
+  #soundStatus {min-width:0}
+  #soundPanel button {padding:7px}
+}

@@ -93,3 +93,23 @@ The [viewport test](08h/glass.json) kept the browser on Panel throughout and swi
 Independent review passed the 16 states after an enlarged inspection confirmed the complete positive bank value. The seated view makes small marks difficult to read. Use HUD and Upper panel for close inspection. [The new browser test](../../flight/testbench/test-browser.mjs) opened all 16 images and exercised the comparison on desktop and narrow screens. The [combined run](08h/combined.json) also exercised the 23 cameras, power and tape controls. Both Lua runtimes passed 484 field comparisons and matched over [172,800 accelerated steps](08h/profile.json). The ordinary cockpit passed 135 screen comparisons.
 
 The first [108-minute run](08h/endurance-first.json) completed 2,023 preset comparisons. The [60-minute repeat](08h/endurance-parked.json) completed 1,123 after the parked default, keycap and glass changes. Both alternated the Pilot and HUD cameras and compared the main, upper and HUD image digests to the initial reading for each of seven fixtures. These background sessions verify consistency of the image data. They do not test the drawing speed of a visible GPU overlay. The actual viewport images above cover that separate path at selected instants.
+
+## 10h · Optional sound effects
+
+[Try the controls](../../flight/studio/README.md#optional-sound-effects) · [Desktop](10h/sound.jpg) · [Narrow](10h/sound-narrow.jpg) · [Signal test](10h/sound.json) · [Camera and cue mapping](10h/cues.txt)
+
+The browser starts with sound off. Chrome rendered 12 cases at each of 44.1 and 48 kHz. Cold and muted signals measured below the silence threshold. The largest sample magnitude in those cases was 0.3423 on a scale with 1.0 at full scale. Raising the default level from 25% to 100% quadrupled the steady signal. This measures generated samples. Aircraft acoustics and speaker output remain unverified.
+
+The muted browser test observed brake travel during recording and replay, checked that pause and simulated tab hiding silenced the output, and verified closure after 12 on/off cycles and a simulated disconnect. It also exercised a failed audio request followed by a successful retry. The [combined preview regression](10h/combined.json) and [ordinary cockpit](10h/cockpit.txt) passed with the audio option left alone.
+
+In the [107-minute run](10h/endurance.json), 701 round trips cycled through the air brakes, canopy and gear. Each round also exercised a half start, idle, stop and silence. A [parallel 105-minute run](10h/alerts.json) sampled 5,021 fuel readings, including nine complete depletions and a partial tenth. Each complete depletion triggered one sound envelope from [low fuel](10h/low-fuel.jpg) through [empty](10h/empty-fuel.jpg). Lighting every lamp generated no low-fuel alert.
+
+## 12h and 14h · Repeat validation
+
+| Recorded UTC | Source inventory and V80 | Offline bench |
+| --- | --- | --- |
+| 27 December 20:02 | [10h](10h/manifest.json) | [Passed](10h/checks.json) |
+| 27 December 22:02 | [12h](12h/manifest.json) | [Passed](12h/checks.json) |
+| 28 December 00:02 | [14h](14h/manifest.json) | [Passed](14h/checks.json) |
+
+The three scheduled local checks covered the same 133 files. A pending source lookup delayed publication. The results are grouped in one subsequent commit. These are three checks of one revision.

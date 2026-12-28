@@ -21,7 +21,10 @@ const commands = ["gear", "canopy", "airbrake", "light"];
 const film = el("film");
 const held = new Map();
 const pending = [];
-let studioOn=false, powerLink, visual, visualState;
+let studioOn=false, powerLink, visual, visualState, audio, powerState, camera="Pilot";
+function listen() {
+  audio?.render(state,powerState,camera,connected,paused || document.hidden);
+}
 let visualQueue=Promise.resolve(), lastFreeze=false;
 function sendVisual(key,value) {
   const reply=visualQueue.then(()=>post({op:"effects",key,value})).then(s=>visualState=s);
@@ -127,6 +130,7 @@ function render() {
 }
 
 function mode() {
+  listen();
   powerLink?.refresh();
   if (visual) {
     const freeze=paused || Boolean(cycle) || tape.active();
@@ -430,7 +434,7 @@ function key(e) {
 window.addEventListener("keydown", key);
 window.addEventListener("keyup", key);
 window.addEventListener("blur", blur);
-document.addEventListener("visibilitychange", () => { if (document.hidden) blur(); });
+document.addEventListener("visibilitychange", () => { if (document.hidden) blur(); else listen(); });
 window.addEventListener("pagehide", () => { if (id) post({op:"close"}, true).catch(() => {}); });
 window.addEventListener("pageshow", e => { if (e.persisted) location.reload(); });
 for (const button of all("[data-view]")) button.onclick = () => setCamera(button.dataset.view);
@@ -501,7 +505,11 @@ async function connect() {
       initPower=(await import("./power-link.mjs")).powerLink;
       const {studio}=await import("./studio.mjs");
       const {mirror}=await import("./mirror.mjs");
-      studio({sendView:view=>post({op:"view",view})});
+      studio({sendView:async view=>{
+        await post({op:"view",view});
+        camera=view;
+        listen();
+      }});
       pit.onPaint(mirror(id,()=>connected));
     }
     tape = recorder(complete, state, {reset, refresh:mode, finish:finishSession});
@@ -513,12 +521,18 @@ async function connect() {
     connected = true;
     if (initPower) powerLink=await initPower({
       post, connected:()=>connected, locked:()=>locked() || tape.active(),
-      freeze:()=>paused || Boolean(cycle) || tape.active(), publish:pit.power, fail
+      freeze:()=>paused || Boolean(cycle) || tape.active(), publish:panel=>{
+        powerState=panel;
+        pit.power(panel);
+        listen();
+      }, fail
     });
     if (studioOn) {
       const {effects}=await import("./effects.mjs");
       visual=effects({send:sendVisual});
       visual.render(await sendVisual("reset",1),locked());
+      const {sound}=await import("./sound.mjs");
+      audio=sound();
     }
     if (data.leaseMs) {
       // Distinguish an idle preview from a browser that stopped responding.

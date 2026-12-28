@@ -86,3 +86,19 @@ node production/flight/live3d/run.mjs --studio --viewport-test --browser --glass
 node production/flight/testbench/test-browser.mjs --compare-glass
 node production/flight/live3d/run.mjs --studio --test --browser --glass-test --minutes=5
 ```
+
+## Optional sound effects
+
+**Sound effects** starts off. Set the volume low and choose **On** in the Cockpit tab. The browser creates the sound locally. The engine sound follows the RPM bar in the top Power row, even when you select a different fixture for the instruments. Choose **Cold** to isolate the sounds of the canopy, gear or air brakes. Each has a switch click, movement noise and a short stop sound. The low fuel indication also produces one brief sound when it first appears. The lamp test stays independent.
+
+**Auto** follows the selected Blender camera. Pilot, Panel, Upper panel and HUD use the quieter seat mix. The remaining cameras use the outside mix. Choose **Seat** or **Outside** to keep a fixed listening position. Manual orbiting in Blender does not change it.
+
+Pause or hide the browser tab to mute temporarily. Switch **Off** to close the audio session. Reloading starts with sound off again. Replay regenerates motion sounds from the recorded controls. Power, listening preferences and audio are outside the recording. The sounds are original approximations made from oscillators and filtered noise. No recordings from an aircraft, microphone input or DCS sound files are involved.
+
+```sh
+node production/flight/studio/test-cues.mjs
+node production/flight/live3d/run.mjs --studio --test --browser --sound-test
+node production/flight/live3d/run.mjs --studio --test --browser --sound-test --fuel-test --minutes=5
+```
+
+The tests mute the temporary Chrome process. The first browser run measures both offline samples and the live audio graph before Chrome output. The longer fuel exercise counts low-fuel alert attacks. Allow at least four minutes for the first full depletion. The test does not measure sound through speakers or headphones.

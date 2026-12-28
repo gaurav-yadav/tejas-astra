@@ -8,6 +8,9 @@ import { openChannel } from "./channel.mjs";
 import { archive } from "./archive.mjs";
 
 const files = new Map([
+  ["/sound-controls.css", ["web/sound-controls.css", "text/css"]],
+  ["/sound-controls.mjs", ["web/sound-controls.mjs", "text/javascript"]],
+  ["/sound.mjs", ["web/sound.mjs", "text/javascript"]],
   ["/", ["web/index.html", "text/html; charset=utf-8"]],
   ["/bench.css", ["web/bench.css", "text/css"]],
   ["/effects.css", ["web/effects.css", "text/css"]],

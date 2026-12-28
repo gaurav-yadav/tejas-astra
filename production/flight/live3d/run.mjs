@@ -83,7 +83,7 @@ try {
       ["gear100","CTRL_TJ_MainSupport_R"]]) assert.notDeepEqual(matrix(pose,part),matrix("neutral",part));
     if (args.includes("--browser")) {
       const browser=spawn(process.execPath,[join(here,"../testbench/test-browser.mjs"),"--live3d"],{
-        cwd:root,env:{...process.env,TEJAS_LOCAL_TEST:preview.base,TEJAS_OBSERVATIONS:dir,TEJAS_STUDIO:studio?"1":"0",TEJAS_MINUTES:String(minutes),TEJAS_GLASS:args.includes("--glass-test")?"1":"0",TEJAS_EFFECTS:args.includes("--effects-test")?"1":"0",TEJAS_FUEL:args.includes("--fuel-test")?"1":"0"},stdio:["ignore",2,2]});
+        cwd:root,env:{...process.env,TEJAS_LOCAL_TEST:preview.base,TEJAS_OBSERVATIONS:dir,TEJAS_STUDIO:studio?"1":"0",TEJAS_MINUTES:String(minutes),TEJAS_SOUND:args.includes("--sound-test")?"1":"0",TEJAS_GLASS:args.includes("--glass-test")?"1":"0",TEJAS_EFFECTS:args.includes("--effects-test")?"1":"0",TEJAS_FUEL:args.includes("--fuel-test")?"1":"0"},stdio:["ignore",2,2]});
       const [result]=await once(browser,"exit");
       assert.equal(result,0,"Browser path failed");
     }

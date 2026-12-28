@@ -23,7 +23,7 @@ const profile = mkdtempSync(join(out, "chrome-"));
 const {base, stop} = live ? {base:process.env.TEJAS_LOCAL_TEST, stop:()=>{}} : await start();
 assert.match(base,/^http:\/\/127\.0\.0\.1:\d+$/);
 const chrome = spawn(process.env.TEJAS_CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", [
-  "--headless", "--remote-debugging-pipe", "--no-first-run", "--disable-gpu", "--disable-extensions",
+  "--headless", "--mute-audio", "--remote-debugging-pipe", "--no-first-run", "--disable-gpu", "--disable-extensions",
   "--disable-background-networking", "--disable-sync", "--disable-component-update", "--no-default-browser-check",
   "--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1", "--disable-crash-reporter", "--no-pings",
   "--user-data-dir=" + profile, "about:blank"
@@ -62,7 +62,8 @@ function call(method, params={}) {
   });
 }
 async function js(expression) {
-  const r = await call("Runtime.evaluate",{expression,returnByValue:true,awaitPromise:true});
+  const r = await call("Runtime.evaluate",{expression,returnByValue:true,awaitPromise:true,
+    userGesture:process.env.TEJAS_SOUND==="1"});
   if (r.exceptionDetails) throw Error(JSON.stringify(r.exceptionDetails).slice(0,600));
   return r.result.value;
 }

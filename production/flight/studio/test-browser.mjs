@@ -31,6 +31,10 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
   const base=await wait(s=>s.linked && new Set(s.faces).size===3);
   assert.equal(base.view,"Pilot");
   const duration=Number(process.env.TEJAS_MINUTES||0);
+  if (process.env.TEJAS_SOUND==="1" && process.env.TEJAS_FUEL!=="1") {
+    const {testSound}=await import("./test-sound.mjs");
+    return testSound({js,click,until,sleep,key,shot},{wait,snap,read,select},duration);
+  }
   if (process.env.TEJAS_GLASS==="1") {
     const {testGlass}=await import("./test-glass.mjs");
     return testGlass({js,click,until,sleep,key,shot},{wait,snap,read,select},duration);

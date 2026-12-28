@@ -1,0 +1,323 @@
+{
+  "log": [
+    "PASS offline preview sound · silence, level, perspective, motion, transients and headroom 126 ms [{\"rate\":44100,\"peak\":0.3344,\"seat\":0.006502,\"outside\":0.01176,\"gain\":4,\"moving\":0.005425,\"click\":0.03146,\"latch\":0.04735,\"warning\":0.02119},{\"rate\":48000,\"peak\":0.3423,\"seat\":0.006367,\"outside\":0.01146,\"gain\":4,\"moving\":0.005136,\"click\":0.02986,\"latch\":0.04706,\"warning\":0.02119}]",
+    "PASS auto and manual listening positions, volume, pause and simulated hidden tab {\"seat\":0.004581209155389515,\"outside\":0.008726517908513672}",
+    "PASS recorded brake motion, replay, automatic mute and reset",
+    "PASS sound cycles 30 2026-12-27T18:10:36.011Z",
+    "PASS sound cycles 60 2026-12-27T18:15:10.267Z",
+    "PASS sound cycles 90 2026-12-27T18:19:44.640Z",
+    "PASS sound cycles 120 2026-12-27T18:24:18.762Z",
+    "PASS sound cycles 150 2026-12-27T18:28:53.270Z",
+    "PASS sound cycles 180 2026-12-27T18:33:27.889Z",
+    "PASS sound cycles 210 2026-12-27T18:38:02.516Z",
+    "PASS sound cycles 240 2026-12-27T18:42:36.637Z",
+    "PASS sound cycles 270 2026-12-27T18:47:10.517Z",
+    "PASS sound cycles 300 2026-12-27T18:51:45.015Z",
+    "PASS sound cycles 330 2026-12-27T18:56:19.647Z",
+    "PASS sound cycles 360 2026-12-27T19:00:54.141Z",
+    "PASS sound cycles 390 2026-12-27T19:05:28.764Z",
+    "PASS sound cycles 420 2026-12-27T19:10:03.136Z",
+    "PASS sound cycles 450 2026-12-27T19:14:38.148Z",
+    "PASS sound cycles 480 2026-12-27T19:19:13.386Z",
+    "PASS sound cycles 510 2026-12-27T19:23:47.887Z",
+    "PASS sound cycles 540 2026-12-27T19:28:22.769Z",
+    "PASS sound cycles 570 2026-12-27T19:32:57.261Z",
+    "PASS sound cycles 600 2026-12-27T19:37:32.269Z",
+    "PASS sound cycles 630 2026-12-27T19:42:06.386Z",
+    "PASS sound cycles 660 2026-12-27T19:46:41.396Z",
+    "PASS sound cycles 690 2026-12-27T19:51:15.260Z",
+    "PASS sound 701 round trips with motion, silent rest, start scrub, idle and stop 6421796 ms"
+  ],
+  "passed": true,
+  "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "background": true,
+  "runs": 1,
+  "elapsedMs": 6423581,
+  "samples": [
+    {
+      "name": "neutral",
+      "seq": 1,
+      "state": {
+        "pitch": 0,
+        "roll": 0,
+        "yaw": 0,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "7b5d0118327faa00192ad902a95433e59c6f51c5170e6adb0104d49f81d84360"
+    },
+    {
+      "name": "pitchUp",
+      "seq": 2,
+      "state": {
+        "pitch": 1,
+        "roll": 0,
+        "yaw": 0,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "be913491f4f207df0af34759f6b6210ba41a43fb2346194149efaa8990712f00"
+    },
+    {
+      "name": "pitchDown",
+      "seq": 3,
+      "state": {
+        "pitch": -1,
+        "roll": 0,
+        "yaw": 0,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "563f1a8ad723995623da3c6b1ed80806fb102bd72f16e787f46e745ef18203cc"
+    },
+    {
+      "name": "rollLeft",
+      "seq": 4,
+      "state": {
+        "pitch": 0,
+        "roll": -1,
+        "yaw": 0,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "e26f1039fdba2fe0c3cb048541e4768387bd3496b03039fec5652c879c3fddcd"
+    },
+    {
+      "name": "rollRight",
+      "seq": 5,
+      "state": {
+        "pitch": 0,
+        "roll": 1,
+        "yaw": 0,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "e5e402439f59ad3c113eba27f167cf2c848aa4fc9916909ff4b5e0ea9941e8b3"
+    },
+    {
+      "name": "yawLeft",
+      "seq": 6,
+      "state": {
+        "pitch": 0,
+        "roll": 0,
+        "yaw": -1,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "6042e7712bbc606d8d8399484c2607446dd17c6035f1637bddc61437ebd03a43"
+    },
+    {
+      "name": "yawRight",
+      "seq": 7,
+      "state": {
+        "pitch": 0,
+        "roll": 0,
+        "yaw": 1,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "d90e836b5a1658b338a89da1c618673a8cf053dcac603a038b377c7fabae6f04"
+    },
+    {
+      "name": "steerRight",
+      "seq": 8,
+      "state": {
+        "pitch": 0,
+        "roll": 0,
+        "yaw": 0,
+        "steer": 1,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "e49f00037691f66144edab1e6b6c51bd87a971ec38d91c14e9f81fc8b12bd815"
+    },
+    {
+      "name": "canopy100",
+      "seq": 9,
+      "state": {
+        "pitch": 0,
+        "roll": 0,
+        "yaw": 0,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 1,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "1bbdbb0a56b552a8ddd899472f94ad1e6bf7c875f5e836823fd632bdc8a48523"
+    },
+    {
+      "name": "airbrake100",
+      "seq": 10,
+      "state": {
+        "pitch": 0,
+        "roll": 0,
+        "yaw": 0,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 0,
+        "airbrakeTravel": 1,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "0d3f5af8baf36bdcd8a72b359fec27ca6f031f6422d7b4b0754de1cc3364907c"
+    },
+    {
+      "name": "gear50",
+      "seq": 11,
+      "state": {
+        "pitch": 0,
+        "roll": 0,
+        "yaw": 0,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0.5,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "385f4177fc336f0419e6386e774cb07814e94a2ed03c277cadd5cfb44bfdff1f"
+    },
+    {
+      "name": "gear100",
+      "seq": 12,
+      "state": {
+        "pitch": 0,
+        "roll": 0,
+        "yaw": 0,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 1,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "ca34be0e62dfafd7f4376dc6e308289dd4fa38635de7f60058c4f0f4157b1869"
+    },
+    {
+      "name": "combined",
+      "seq": 13,
+      "state": {
+        "pitch": 1,
+        "roll": 1,
+        "yaw": 1,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 1,
+        "airbrakeTravel": 1,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "65e60653277e224181027f147f05794a55e2691c9f041f778193a2c903eba8fb"
+    },
+    {
+      "name": "light",
+      "seq": 14,
+      "state": {
+        "pitch": 0,
+        "roll": 0,
+        "yaw": 0,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 1
+      },
+      "lamp": 6,
+      "matrices": "7b5d0118327faa00192ad902a95433e59c6f51c5170e6adb0104d49f81d84360"
+    },
+    {
+      "name": "reset",
+      "seq": 15,
+      "state": {
+        "pitch": 0,
+        "roll": 0,
+        "yaw": 0,
+        "steer": 0,
+        "throttle": 0,
+        "brake": 0,
+        "trim": 0,
+        "gearTravel": 0,
+        "canopyTravel": 0,
+        "airbrakeTravel": 0,
+        "light": 0
+      },
+      "lamp": 0,
+      "matrices": "7b5d0118327faa00192ad902a95433e59c6f51c5170e6adb0104d49f81d84360"
+    }
+  ]
+}
