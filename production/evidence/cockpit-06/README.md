@@ -1,6 +1,12 @@
 # Tejas Mk1 · Cockpit materials
 
-**[Open the seven-page phone review](Daylight.pdf)** · [4K keypad](full/closeup.noon.jpg) · [4K left MFD](full/screen.noon.jpg) · [Warning border](amber/warning.shade.jpg)
+**[Worn keypad](used/closeup.noon.jpg)** · [Scratch detail](used/pad.sun.jpg) · [Earlier phone proof](Daylight.pdf) · [Warning border](amber/warning.shade.jpg)
+
+![Fine scratches on the number keys and polished edges](used/pad.sun.jpg)
+
+Compare the [same keys before wear](phone/pad.sun.jpg). The new finish uses key-specific contact masks, short scratches in two directions and small edge marks. At 816 pixels across, both [night checks](used-night.json) matched the selected yellow-black copy exactly.
+
+[Used copy audit](used-copy.json) · [Key captures](used/captures.json) · [Texture research](RESEARCH.md)
 
 [Research and photographs](RESEARCH.md) · [Render instructions](../../flight/visual/cockpit-06/README.md) · [Interactive comparisons for a local checkout](compare.html)
 

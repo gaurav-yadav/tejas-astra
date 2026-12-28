@@ -53,15 +53,18 @@ else:
     recipes=json.loads((base/'production/evidence/hardware-h01/study.json').read_text())['capture_recipes']
     if revision not in ('base','reopen'):
         import finishes
-        finishes.apply('r2' if revision in ('r3','r4','r5','r5y') else revision)
-        if revision in ('r3','r4','r5','r5y'):
+        finishes.apply('r2' if revision in ('r3','r4','r5','r5y','r6') else revision)
+        if revision in ('r3','r4','r5','r5y','r6'):
             import cabin
             cabin.apply()
     import daylight
-    if revision in ('r4','r5','r5y'):daylight.apply()
-    if revision in ('r5','r5y'):
+    if revision in ('r4','r5','r5y','r6'):daylight.apply()
+    if revision in ('r5','r5y','r6'):
         import accents
         accents.apply(revision=='r5')
+    if revision=='r6':
+        import wear
+        wear.apply()
     switch(1.)
     def insert(data):
         obj=bpy.data.objects.new('C06 • Study',data)

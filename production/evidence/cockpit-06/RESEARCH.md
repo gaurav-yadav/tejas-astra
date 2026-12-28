@@ -35,3 +35,13 @@ The owner liked the central keypad shape and night appearance. The colour review
 ### Matched night verification
 
 For R4 the R3 baseline and the revised study both used 1,560 pixels across, 52 Cycles samples and seed 45. Comparing decoded 8-bit RGB gave zero changed keypad pixels. On the display 85 pixels differed by at most one code value in any channel. The [published night views](README.md) use 2,048 pixels and 72 samples. The older published R2 views predate the R3 cabin work.
+
+## Surface wear on individual keys
+
+The updated request calls for visible scratches and handling marks in daylight. I compared these routes.
+
+| Source | Evidence | Decision |
+| --- | --- | --- |
+| [NVIDIA SimReady Central](https://huggingface.co/spaces/nvidia/simready-central) and [NVIDIA SimReady Assets](https://huggingface.co/datasets/nvidia/simready-assets) | The dataset card lists CC BY 4.0. The root listing includes a [keyboard](https://huggingface.co/datasets/nvidia/simready-assets/tree/main/computer_keyboard_a01) and [switch](https://huggingface.co/datasets/nvidia/simready-assets/tree/main/fixture_switch_old_a01). The provided links did not identify a specific scratched cockpit button. | Inspected the previews and [scratched white plastic material](https://huggingface.co/datasets/nvidia/simready-assets/tree/main/airSystem_compressor_a01/simready_usd/Textures) as visual references. Scattered scratches show up strongly in the packed surface map and less in the pale base colour. No NVIDIA asset is included. |
+| [ambientCG Scratches 004](https://ambientcg.com/view?id=Scratches004) and [Surface Imperfections 004](https://ambientcg.com/view?id=SurfaceImperfections004) | Both asset pages offer CC0 maps for surface imperfections. | A reasonable trial for broad panels. A shared overlay alone would ignore each key's contact pattern. |
+| [H01 mask generator](../../flight/visual/hardware-h01/key_art.py) and [new shader](../../flight/visual/cockpit-06/wear.py) | Each face already has separate lettering, touch and abrasion data. | Keep the existing masks. Break up the gloss with contact polishing, two directions of short cuts and small marks on the perimeter. Reduce the effect on the lettering. The placement is artistic and does not imply a service interval. |

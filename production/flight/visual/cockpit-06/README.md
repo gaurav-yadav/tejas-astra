@@ -126,3 +126,18 @@ The [lighting check](../../../evidence/cockpit-06/selected-check.json) verifies 
 The R5 and R5y graph topology matches. The verification step also rebuilds the expected node settings from the selected version, then compares the defaults, operations, attributes and Day group after reopening. The right-hand accent layer applies faint grain across its shared artwork, including areas outside the warning border. [Source checks](sources.py) associate the published folders with their expected revisions and audit files.
 
 The square close-ups use `renderCockpitStudy reopen DaylightProof full 4096 96 closeup.noon screen.noon`. Both crops exclude the changed right-hand border.
+
+## R6 · Daytime usage marks
+
+[wear.py](wear.py) adds contact polishing and scuffing to the four key pigments and two square MFD button materials on top of R5y. The ambient finish control disables the new layer at night. The original H01 wear control also gates it. The saved copy is `.research/phase6/Tejas-Cockpit-06-Used.blend`. The previous yellow-black version remains available.
+
+```sh
+variantCockpit build Tejas-Cockpit-06-Used r6
+variantCockpit verify Tejas-Cockpit-06-Used
+renderCockpitStudy reopen Tejas-Cockpit-06-Used used 1744 48 pad.sun closeup.noon trim.sun screen.noon digits.sun
+renderCockpitStudy reopen Tejas-Cockpit-06-Used usednight 816 16 panel.night glass.night
+renderCockpitStudy reopen Tejas-Cockpit-06 selected 2304 72 row.noon plinth.warm sweep.warm warning.shade station.shade vertical.noon
+renderCockpitStudy reopen Tejas-Cockpit-06 final 4096 90 row.noon plinth.warm
+```
+
+Use review.py with the folder and view list for each published set. The captures refer to the study hash of the file used for the published run. A new build can have a different binary digest. When reproducing, use the new audit for the matching folder in an isolated checkout. Run `node production/flight/testbench/test-browser.mjs --materials` to test the local viewer and `.venv/bin/python -B production/flight/visual/cockpit-06/check_gallery.py` to verify the gallery. The optional [phone PDF generator](phone.py) uses Python with ReportLab, Pillow and pypdf, available in the existing Codex runtime.

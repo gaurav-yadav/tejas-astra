@@ -6,7 +6,8 @@ V80='09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd'
 direct={'base':'reference cabinbase','r1':'r1 details','r2':'r2 portraits',
         'r3':'close weave','r4':'daylight phone unmarked','r5':'markings','r5y':'amber'}
 reopened={'installed':('daylight-copy','r5'),'full':('daylight-copy','r5'),
-          'selected':('selected-copy','r5y'),'final':('selected-copy','r5y')}
+          'selected':('selected-copy','r5y'),'final':('selected-copy','r5y'),
+          'used':('used-copy','r6')}
 
 def verify_capture(gallery,folder,row):
     if row.get('source')!=V80:
