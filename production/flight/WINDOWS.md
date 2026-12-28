@@ -72,11 +72,13 @@ On success reopen the updated [session card](../../WINDOWS_START.md#open-this-ch
     if (Test-Path -LiteralPath .\tejas-windows) { throw "Choose a parent without tejas-windows" }
     git clone --depth 1 --filter=blob:none --sparse --branch main https://github.com/gaurav-yadav/tejas-astra.git tejas-windows
     if ($LASTEXITCODE -ne 0) { throw "Clone failed" }
-    git -C .\tejas-windows sparse-checkout set .agents .codex/agents References production/flight production/evidence/P1-r04 production/evidence/P2-r03 production/evidence/P3-r04 production/evidence/P4-r10 production/evidence/P5-r04 production/evidence/mk1-exterior/log production/evidence/mac-studio-05/final production/evidence/mac-studio-05/06h production/evidence/mac-integration-03/review-12h production/evidence/mac-visual-r45 production/evidence/hardware-h01 production/evidence/cockpit-07 production/evidence/mac-live-04 production/evidence/mk1-exterior/frames/V79 production/evidence/mk1-exterior/frames/V80 production/evidence/mk1-exterior/comparisons/V78 production/evidence/mk1-exterior/comparisons/V80
+    git -C .\tejas-windows sparse-checkout set .agents .codex/agents References production/flight production/exterior production/evidence/P1-r04 production/evidence/P2-r03 production/evidence/P2-r05 production/evidence/P3-r04 production/evidence/P4-r10 production/evidence/P5-r04 production/evidence/mk1-exterior/log production/evidence/mac-studio-05/final production/evidence/mac-studio-05/06h production/evidence/mac-integration-03/review-12h production/evidence/mac-visual-r12 production/evidence/mac-visual-r45 production/evidence/hardware-h01 production/evidence/cockpit-07 production/evidence/mac-live-04 production/evidence/mk1-exterior/frames/V79 production/evidence/mk1-exterior/frames/V80 production/evidence/mk1-exterior/comparisons/V78 production/evidence/mk1-exterior/comparisons/V80
     if ($LASTEXITCODE -ne 0) { throw "Sparse checkout failed" }
     Set-Location -LiteralPath .\tejas-windows -ErrorAction Stop
 }
 ```
+
+The older folders in that command supply specific files. The [P3 comparison](../evidence/P3-r04/compare.html) uses the [P2-r05 quarter view](../evidence/P2-r05/parked_quarter.png), the [r45 shroud viewer](../evidence/mac-visual-r45/review.html#brow/pair) uses [r12 styles](../evidence/mac-visual-r12/look.css) and the [P5 review](../evidence/P5-r04/review.html) links to the [exterior build notes](../exterior/BUILD_SPEC.md). The Mac photos remain local. Links to earlier chapters and the V78 walkaround require the corresponding folders or a full checkout.
 
 **Full current tree.** Use this alternative if you want all the history viewers or your client lacks sparse checkout support. Skip both clone commands when you already have a clean checkout of main.
 
