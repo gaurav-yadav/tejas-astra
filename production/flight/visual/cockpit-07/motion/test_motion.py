@@ -46,6 +46,18 @@ class MotionTests(unittest.TestCase):
         tile[148:153] = tile[40]
         self.reject('canopy stalled', canopy=tile)
 
+    def test_dark_sill_on_both_legs(self):
+        tile = self.data['canopy'].copy()
+        # Same fault at equal canopy positions, outside all five reference poses.
+        for x, y in ((79, 73), (85, 70), (91, 67), (96, 64), (102, 60)):
+            tile[[53, 139], y, x, :] = 0
+        self.reject(r'canopy sill dark at 53 .*2 frames', canopy=tile)
+
+    def test_local_shadow(self):
+        tile = self.data['canopy'].copy()
+        tile[53, 67, 91, :] = 0
+        check({**self.data, 'canopy': tile}, self.state)
+
     def test_wrong_camera(self):
         self.reject('bay (wrong image|stalled)', bay=self.data['main'])
 

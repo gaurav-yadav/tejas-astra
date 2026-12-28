@@ -58,4 +58,30 @@ The direct commands `test-drive.mjs`, `test-scenarios.mjs`, `scenarios.mjs` and 
 
 Use `--test --rounds=50` to repeat the complete 15-pose route and compare Blender matrices with the first pass. For direct source-frame checks, copy the verified master to a fresh folder under `.research/phase4/` as `V80-live.blend`. Redirect `node production/flight/live3d/scenarios.mjs` and `node production/flight/live3d/scrub.mjs` to separate JSON files. Run Blender on that copy with `--background --factory-startup --disable-autoexec` before the filename and `--python-exit-code 1 --python` followed by [verify.py](verify.py) or [test-scrub.py](test-scrub.py). After `--`, give the corresponding input JSON and output report paths.
 
-[Capture](capture.py) takes the pose JSON, output folder, width and sample count after `--`. For the film use the scrub JSON, `.research/phase4/film 640 3 scrub trailing main bay canopy` and then [motion.command](motion.command). The encoding step requires FFmpeg and refuses to overwrite a saved clip.
+## Recreate the four-camera clip
+
+This optional Mac check draws 772 new images. To inspect the [existing film](../../evidence/mac-live-04/motion.mp4) without rendering, use the [playback checks](../visual/cockpit-07/motion/README.md#preview-sweep). With the existing authoring tools, run this block in zsh from the project root. Choose a new tag on each run.
+
+```sh
+(
+  set -eu
+  tag=Replay01
+  case "$tag" in ''|*[!a-zA-Z0-9_-]*) exit 1 ;; esac
+  trial=".research/phase4/$tag"
+  here=production/flight/live3d
+  python=.venv/bin/python
+  "$python" -B production/flight/windows/start.py
+  mkdir -p .research/phase4
+  mkdir "$trial"
+  cp Tejas-Mk1.blend "$trial/V80-live.blend"
+  node "$here/scrub.mjs" > "$trial/scrub.json"
+  /Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --disable-autoexec \
+    "$trial/V80-live.blend" -t 3 --python-exit-code 1 --python "$here/capture.py" -- \
+    "$trial/scrub.json" "$trial/film" 640 3 scrub trailing main bay canopy
+  cmp Tejas-Mk1.blend "$trial/V80-live.blend"
+  "$here/motion.command" "$tag"
+  "$python" -B production/flight/visual/cockpit-07/motion/motion_pixels.py "$trial/motion.mp4"
+)
+```
+
+[Capture](capture.py) takes the input poses, output folder, width, sample count and jobs. Use a new folder to keep earlier images. [Encoding](motion.command) requires FFmpeg, checks each camera for frames 000–192 and refuses to overwrite a clip. It writes only the local `motion.mp4` beside the `film` folder. With no argument it uses `.research/phase4/film` and `.research/phase4/motion.mp4`. The reviewed evidence stays untouched. The comparison needs FFprobe, NumPy and Pillow. Check any discrepancy against the same source, sweep and camera settings before drawing a conclusion.

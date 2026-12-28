@@ -78,6 +78,14 @@ def measure(movie):
     return {k: np.array(values, dtype=np.float32) for k,values in out.items()}
 
 
+def sill_levels(frames):
+    # Seven locations along the fixed port sill in this specific 160 x 90
+    # canopy crop. The median ignores local texture and isolated codec noise.
+    x = [73, 79, 85, 91, 96, 102, 108]
+    y = [75, 73, 70, 67, 64, 60, 55]
+    return np.median(frames[:, y, x, :].mean(axis=2), axis=1)
+
+
 def check(data, state):
     result = {}
     for k in (*WINGS,'fin'):
@@ -110,6 +118,12 @@ def check(data, state):
     for k in CAMERAS:
         pose = 'canopy' if k=='canopy' else 'gear'
         frames = data[k]
+        if k == 'canopy':
+            # A whole strip can go black on both legs and still match its return.
+            # Archived medians were above 138. A faulty batch fell below 17.
+            bad = np.flatnonzero(sill_levels(frames) < 64)
+            if bad.size:
+                raise ValueError(f'canopy sill dark at {bad[0]} ({bad.size} frames)')
         reverse = np.abs(frames[:96]-frames[:96:-1]).mean(axis=(1,2,3))
         require(reverse.max() < 1, k+' unmatched return at '+str(reverse.argmax()))
         for start,end in ACTIVE[k]:

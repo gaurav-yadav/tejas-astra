@@ -28,7 +28,8 @@ local Lua sweep via `live3d/scrub.mjs` and decodes the archived Phase 4
 with the same four cameras, crop, lighting, frame order and encoding settings.
 The recorded movie digest identifies the exact file tested. The source ID is
 checked against the V80 and Phase 4 records. A replacement movie needs its own
-source provenance.
+source provenance. To make a new clip without touching the archive, follow the
+[isolated capture instructions](../../../live3d/README.md#recreate-the-four-camera-clip).
 
 - Compare four separate trailing-edge strips against the pitch endpoint stills.
   Check direction, correlation with the Lua sweep, sudden changes and return.
@@ -39,8 +40,15 @@ source provenance.
   compare every outbound frame with its return, and check for pauses in
   visibly moving stretches. The last two main-gear views are too similar
   to distinguish reliably. The nose bay supplies a separate late-motion check.
+- Check the port sill separately at every frame. In this fixed 160 × 90 crop,
+  the median of seven RGB means along the painted strip stayed above 138/255
+  in the archive. A faulty fresh render fell below 17 throughout frames 000–053.
+  The check flags values below 64 even if both directions have the same fault.
+  The threshold applies only to this camera, lighting and crop.
 
 The thresholds allow for image compression in this framing. Scores describe
 pixels only. They do not measure hinge angles, timing on a real aircraft,
 clearances, or whether the current Blender rig still renders these frames.
-The tests inject nine faults into measured traces in memory. No gate is advanced.
+The tests inject ten faults into measured traces in memory and allow an isolated
+dark point on the sill. The original motion checks and thresholds still apply.
+No gate is advanced.

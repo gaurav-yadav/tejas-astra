@@ -2,11 +2,29 @@
 # Build a synchronized four-camera review from real Blender frames.
 set -eu
 cd "${0:A:h}/../../.."
-src=.research/phase4/film
-dest=production/evidence/mac-live-04
+# Read existing captures and leave the reviewed movie in Git untouched.
+if (( $# > 1 )) || { (( $# == 1 )) && [[ ! "$1" =~ '^[a-zA-Z0-9_-]+$' ]]; }; then
+  echo "Usage: motion.command [capture-tag]" >&2
+  exit 2
+fi
+dest=.research/phase4
+if (( $# )); then dest="$dest/$1"; fi
+src="$dest/film"
+if [[ ! -d "$src" || "${src:A}" != "${PWD:A}/$src" ]]; then
+  echo "Expected local film frames in $src" >&2
+  exit 1
+fi
+if [[ -e "$dest/motion.mp4" || -L "$dest/motion.mp4" ]]; then
+  echo "Keep the existing clip in $dest. Use a fresh capture tag." >&2
+  exit 1
+fi
 for camera in trailing canopy main bay; do
   for i in {000..192}; do
-    test -s "$src/$camera-frame$i.jpg" || { echo "Missing $camera frame $i" >&2; exit 1; }
+    frame="$src/$camera-frame$i.jpg"
+    if [[ ! -f "$frame" || ! -s "$frame" || -L "$frame" ]]; then
+      echo "Missing or invalid $camera frame $i" >&2
+      exit 1
+    fi
   done
 done
 ffmpeg -hide_banner -loglevel error -n \
