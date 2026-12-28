@@ -39,6 +39,8 @@ if ($LASTEXITCODE -ne 0) { throw "Read the handoff error before using the source
 
 The [starter](production/flight/windows/start.py) checks V80 against the saved record and compares the module with the reviewed Lua file hashes. It creates a fresh ignored `build/windows/run-…` folder with `SOURCE.json` and **RESULTS.md**. Omit `--new` for a read-only check. No game files, logs, settings or installations are touched. Check the printed commit and local changes. A missing Git revision must be recorded manually.
 
+**Optional Blender test.** Follow the [installed Blender check](production/flight/WINDOWS.md#check-v80-in-the-installed-blender) to compare frame 1 with the Mac inventory on a temporary V80 copy. Record the version and result. Skip this step for the stock flight.
+
 ## Work down this card
 
 | Order | Run | Evidence to keep in the local run |

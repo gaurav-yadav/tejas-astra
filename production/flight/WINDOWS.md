@@ -82,7 +82,7 @@ Both clone options skip the old checkpoint history. To expand the smaller checko
 
 **Optional Mac bench assets.** The smaller selection covers the Python handoff. The archived browser replay and the bench's earlier gear footage need additional files. To reproduce those offline tests in a compatible environment, expand that checkout from its root with `git sparse-checkout add production/evidence/mac-integration-03/review-08h production/evidence/mac-cycle-30`. See [replay instructions](testbench/REPLAY.md). Node and a separate Lua runtime are unnecessary for the Windows source check or stock test.
 
-The baseline SHA-256 is `09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd`. PowerShell may show uppercase letters. The checker uses standard Python 3 libraries. If your Python 3 command is `python`, substitute it for `py -3`. The original Mac virtual environment is unnecessary. Expect P5 to pass on record and P6 to have 0 of 21 groups ready. This verifies the saved review records and files.
+The baseline SHA-256 is `09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd`. PowerShell may show uppercase letters. Use a recent Python 3 interpreter. The checker uses the standard library. Local tests covered Python 3.11 and 3.13. If your Python 3 command is `python`, substitute it for `py -3`. The original Mac virtual environment is unnecessary. Expect P5 to pass on record and P6 to have 0 of 21 groups ready. This verifies the saved review records and files.
 
 ### Using an existing Python executable
 
@@ -95,9 +95,25 @@ if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw "Check the exe
 if ($LASTEXITCODE -ne 0) { throw "Could not run Python" }
 ```
 
-Confirm it prints Python 3. In the [first-session commands](../../WINDOWS_START.md#open-this-checkout), replace both occurrences of `py -3` with `& $python` and keep `-B`. Use the same substitution for the optional [assembled preview](../evidence/cockpit-07/ASSEMBLY.md#make-the-copy). If no interpreter is available, use the manual stock worksheet and inspect V80 in Blender.
+Confirm it prints Python 3. In the [first-session commands](../../WINDOWS_START.md#open-this-checkout), replace both occurrences of `py -3` with `& $python` and keep `-B`. Use the same substitution for the optional Blender check below and the [assembled preview](../evidence/cockpit-07/ASSEMBLY.md#make-the-copy). If no interpreter is available, use the manual stock worksheet and inspect V80 in Blender.
 
-On the Mac, Blender 5.1.1’s own Python 3.13.9 ran the P5 check, verified a fresh sparse checkout, generated a local worksheet and passed the 17 starter and preflight tests. The executable location and these commands still need checking on the Windows machine.
+On the Mac, Blender 5.1.1’s own Python 3.13.9 ran the P5 check, verified a fresh sparse checkout, generated a local worksheet and ran the [Blender comparison](#check-v80-in-the-installed-blender). The executable location and these commands still need checking on the Windows machine.
+
+### Check V80 in the installed Blender
+
+This optional test opens a temporary V80 copy with the existing [Studio inventory script](studio/inspect-copy.py). It needs the checkout, Python and Blender. It runs without Node, Lua, the EDM add-on or a simulator. Supply the full path to the installed Blender executable without surrounding quotes.
+
+```powershell
+$blender = Read-Host 'Full path to the installed blender.exe'
+py -3 -B .\production\flight\windows\start.py --blender $blender
+if ($LASTEXITCODE -ne 0) { throw "Read the local Blender inspection error" }
+```
+
+If creating a run for the first time, you can add `--blender $blender` to the one `start.py --new` invocation instead. This includes the measured version, frame, counts and reference digest in `SOURCE.json`. A failed inspection creates no worksheet. To keep working on the stock test, omit `--blender` and record that failure separately.
+
+Expect **703 visible surfaces and 1,069,023 evaluated triangles** at frame 1. The checker compares the reported fields, including the 32 action names, 108 packed images, visible surfaces by collection, transform counts and linked file counts, against the [Mac inventory](../evidence/mac-studio-05/final/inventory.json). The host Blender version is recorded separately. A mismatch means to compare versions and the named fields before conversion. The total includes presentation scenery. It measures neither export cost nor visual agreement. Inspect the [parked view](../evidence/cockpit-07/aircraft/frames/parked.source.webp) separately.
+
+The default check without either option is read-only. The Blender check launches a background process with factory startup and automatic scripts disabled, checks the hashes of both files and removes its temporary directory under `.research/phase5`. It never saves the aircraft. Keep any diagnostic output local.
 
 ## 2. Establish the Windows control case
 

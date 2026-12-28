@@ -4,14 +4,14 @@ import json
 from math import isfinite
 from pathlib import Path
 import re
-import sys
+import runpy
 
 import bpy
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "live3d"))
-from rig import V80, check_copy
-
-copy = check_copy()
+# Read the guard directly, even in a checkout with stale Blender bytecode.
+guard = runpy.run_path(str(Path(__file__).resolve().parents[1] / "live3d/rig.py"))
+V80 = guard["V80"]
+guard["check_copy"]()
 scene = bpy.context.scene
 assert scene.frame_current == 1
 assert len(bpy.data.objects) == 775 and len(bpy.data.actions) == 32

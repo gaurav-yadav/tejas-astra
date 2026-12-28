@@ -1,10 +1,12 @@
 """Offline checks on a disposable copy of the Lua inputs and run record."""
 from contextlib import redirect_stderr, redirect_stdout
 from io import StringIO
+import hashlib
 import json
 import re
 from pathlib import Path
 import shutil
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -108,6 +110,109 @@ class WindowsStart(unittest.TestCase):
         with patch.object(start, "inspect", side_effect=ValueError("changed")), \
                 patch.object(start, "begin") as begin, redirect_stderr(StringIO()):
             self.assertEqual(start.main(["--new"]), 2)
+            begin.assert_not_called()
+
+
+class InstalledBlender(unittest.TestCase):
+    def setUp(self):
+        folder = tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parent)
+        self.addCleanup(folder.cleanup)
+        self.root = Path(folder.name) / "V80 copy ü"
+        self.root.mkdir()
+        script = self.root / "Blender test.exe"
+        script.touch()
+        self.executable = script
+        self.master = self.root / "Tejas-Mk1.blend"
+        self.master.write_bytes(b"unchanged")
+        self.inventory = json.loads(start.INVENTORY.read_bytes())
+        for key in ("actionNamesMatched", "edmArgumentsVerified", "viewer", "dcs", "runtimeLODs"):
+            del self.inventory[key]
+        self.valid = b"TEJAS_INVENTORY " + json.dumps(self.inventory).encode() + b"\r\n"
+
+    def run_copy(self, invoke):
+        def digest(path):
+            return hashlib.sha256(path.read_bytes()).hexdigest()
+
+        with patch.object(start, "ROOT", self.root), patch.object(start.subprocess, "run", side_effect=invoke):
+            return start.check_blender(self.executable, digest(self.master), digest)
+
+    def test_batch_inspection(self):
+        def invoke(argv, **opts):
+            self.assertEqual(argv[:4], [str(self.executable), "--background", "--factory-startup",
+                                        "--disable-autoexec"])
+            self.assertEqual(argv[5:], ["--python-exit-code", "1", "--python",
+                                        str(start.FLIGHT / "studio/inspect-copy.py")])
+            self.assertEqual(opts["timeout"], 120)
+            self.assertNotIn("shell", opts)
+            copy = Path(argv[4])
+            self.assertFalse(copy.samefile(self.master))
+            self.assertEqual(copy.read_bytes(), self.master.read_bytes())
+            self.assertEqual(copy.name, "V80-live.blend")
+            self.assertEqual(copy.parent.parent, self.root / ".research/phase5")
+            for key in ("TMPDIR", "TEMP", "TMP"):
+                self.assertEqual(opts["env"][key], str(copy.parent))
+            return subprocess.CompletedProcess(argv, 0, b"UI \xfc\r\n" + self.valid + b"Blender quit\r\n")
+
+        result = self.run_copy(invoke)
+        self.assertEqual(result["surfaces"], 703)
+        self.assertEqual(result["triangles"], 1069023)
+        self.assertEqual(result["frame"], 1)
+        self.assertNotIn(str(self.root), json.dumps(result))
+        self.assertEqual(list((self.root / ".research/phase5").iterdir()), [])
+
+    def test_report_shape(self):
+        for data in (b"", self.valid * 2, b"TEJAS_INVENTORY [1]", b"TEJAS_INVENTORY {}"):
+            with self.subTest(data=data[:18]), self.assertRaises(ValueError):
+                start.inventory_result(data)
+        self.inventory["blender"] = "other version"
+        doc = b"TEJAS_INVENTORY " + json.dumps(self.inventory).encode()
+        self.assertEqual(start.inventory_result(doc)["version"], "other version")
+        for name, value in (("frame", True), ("actions", self.inventory["actions"][1:] + ["wrong"]),
+                            ("packed_images", 107), ("linked_libraries", 1), ("extra", 0)):
+            observed = {**self.inventory, name: value}
+            with self.subTest(field=name), self.assertRaisesRegex(ValueError, name):
+                start.inventory_result(b"TEJAS_INVENTORY " + json.dumps(observed).encode())
+
+    def test_missing_executable_or_bad_reference(self):
+        self.executable.unlink()
+        with self.assertRaisesRegex(ValueError, "full path"):
+            self.run_copy(None)
+        with patch.object(start, "INVENTORY", self.master), self.assertRaisesRegex(ValueError, "reference|Reference"):
+            start.inventory_result(self.valid)
+
+    def test_failed_or_changed_copy(self):
+        with self.assertRaisesRegex(ValueError, "120 seconds"):
+            self.run_copy(subprocess.TimeoutExpired("Blender", 120))
+        with self.assertRaisesRegex(ValueError, "code 7.*assertion failed") as caught:
+            error = str(self.root).encode() + b"\nassertion failed"
+            self.run_copy(lambda *a, **kw: subprocess.CompletedProcess(a, 7, self.valid, error))
+        self.assertNotIn(str(self.root.parent), str(caught.exception))
+        self.assertLess(len(str(caught.exception)), 680)
+
+        def mutate(argv, **opts):
+            Path(argv[4]).write_bytes(b"changed")
+            return subprocess.CompletedProcess(argv, 0, self.valid)
+
+        with self.assertRaisesRegex(ValueError, "bytes changed"):
+            self.run_copy(mutate)
+        self.assertEqual(self.master.read_bytes(), b"unchanged")
+        self.assertEqual(list((self.root / ".research/phase5").iterdir()), [])
+
+    def test_scratch_cannot_escape(self):
+        target = self.root / "outside"
+        target.mkdir()
+        try:
+            (self.root / ".research").symlink_to(target, target_is_directory=True)
+        except OSError:
+            self.skipTest("No directory symlinks on this host")
+        with self.assertRaisesRegex(ValueError, "local"):
+            self.run_copy(None)
+        self.assertEqual(list(target.iterdir()), [])
+
+    def test_failed_inventory_does_not_start_session(self):
+        with patch.object(start, "check_blender", side_effect=ValueError("mismatch")), \
+                patch.object(start, "begin") as begin, redirect_stderr(StringIO()):
+            self.assertEqual(start.main(["--blender", str(self.executable), "--new"]), 2)
             begin.assert_not_called()
 
 

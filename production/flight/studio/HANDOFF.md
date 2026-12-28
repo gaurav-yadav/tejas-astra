@@ -33,6 +33,8 @@ In Blender 5.1.1 the saved first frame produced **1,069,023 evaluated triangles*
 
 The [material worksheets](../../evidence/cockpit-07/mapping/README.md) exclude the eight visible presentation surfaces. On V80 they find 473 face-used materials on 695 surface objects. The optional Phase 7 copy uses 479. Both include 94 packed images in the parked aircraft and reach 97 over the sampled options. Preserve the remaining images until other uses are checked.
 
+For a direct comparison with the installed Blender, use the [Python check](../WINDOWS.md#check-v80-in-the-installed-blender) on the Windows checkout. It calls the same inspection script without launching Studio.
+
 ## Reproduce on Mac
 
 Run at the repository root. The inventory command opens a byte-identical temporary copy in background Blender with automatic scripts disabled. It does not start a server, save a scene, export a model or require the EDM add-on.
