@@ -4,17 +4,28 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from shared import bpy, base, source, out, sha, expected, protect, apply
 
-revision,folder,width,samples,*views=sys.argv[sys.argv.index('--')+1:]
+args=sys.argv[sys.argv.index('--')+1:]
+device='CPU'
+if args[-2:]==['--cycles-device','METAL']:
+    device='METAL'
+    args=args[:-2]
+revision,folder,width,samples,*views=args
 assert re.fullmatch('[A-Za-z0-9_-]+',folder) and views and len(set(views))==len(views)
 assert all(re.fullmatch('[A-Za-z0-9]+[.][a-z]+',v) for v in views)
 dest=out/folder
 assert dest.resolve()==dest
 dest.mkdir(exist_ok=True)
-if revision=='reopen':
-    audit=json.loads((out/'Cabin07.json').read_text())
-    study=out/'Cabin07.blend'
-    assert audit['source']==expected and sha(study)==audit['study']
+reopened=revision in ('reopen','pilot','stage')
+if reopened:
+    tag='Cabin07' if revision=='reopen' else 'Pilot07'
+    audit=json.loads((out/(tag+'.json')).read_text())
+    study=out/(tag+'.blend')
+    assert study.resolve()==study and audit['source']==expected and sha(study)==audit['study']
     bpy.ops.wm.open_mainfile(filepath=str(study),load_ui=False,use_scripts=False)
+    assert Path(bpy.data.filepath).samefile(study)
+    if revision=='stage':
+        from scenery import restore
+        restore()
 else:
     apply(revision)
 
@@ -48,6 +59,7 @@ def capture():
     r.use_persistent_data=True
     r.film_transparent=r.use_stamp=r.use_motion_blur=False
     c=scene.cycles
+    c.device='GPU' if device=='METAL' else 'CPU'
     c.use_denoising=True
     c.samples=int(samples)
     c.seed=45
@@ -62,9 +74,9 @@ def capture():
     bg=night.node_tree.nodes['Background']
     bg.inputs[0].default_value=(.0028,.0054,.0119,1.)
     bg.inputs[1].default_value=.336
-    horizon=bpy.data.collections['Review • Horizon and fill']
-    sweep=scene.objects['Studio • matte sweep']
-    hidden=horizon.hide_render,sweep.hide_render
+    backdrop=(bpy.data.collections.get('Review • Horizon and fill'),scene.objects.get('Studio • matte sweep'))
+    hidden=[(o,o.hide_render) for o in backdrop if o is not None]
+    if revision!='pilot':assert len(hidden)==2
     for job in views:
         view,light=job.split('.')
         dark=light=='night'
@@ -78,8 +90,7 @@ def capture():
             cam.data.dof.aperture_fstop=36
             cam.data.dof.aperture_blades=9
         scene.world=night if dark else day
-        horizon.hide_render=dark or hidden[0]
-        sweep.hide_render=dark or hidden[1]
+        for o,old in hidden:o.hide_render=dark or old
         backlight.set_look('dark' if dark else 'day')
         cam.matrix_basis=Matrix(cfg['pose'])
         cam.data.lens=cfg['lens']
@@ -119,15 +130,15 @@ def capture():
                               c.glossy_bounces,c.sample_clamp_indirect])
         recipe=hashlib.sha256(json.dumps(settings,sort_keys=True).encode()).hexdigest()
         bpy.ops.render.render(write_still=True)
-        info=dict(source=expected,recipe=recipe,revision=revision,job=job,engine=r.engine,seed=c.seed,
+        info=dict(source=expected,blender=bpy.app.version_string,device=device,recipe=recipe,revision=revision,job=job,engine=r.engine,seed=c.seed,
                   size=[r.resolution_x,r.resolution_y],samples=c.samples,
                   sha256=sha(image),elapsed=round(time.monotonic()-start,2))
-        if revision=='reopen':
+        if reopened:
             info['study']=audit['study']
         (dest/(job+'.json')).write_text(json.dumps(info,indent=2)+'\n')
         print('DONE',job,info['elapsed'],flush=True)
         for lamp in lamps:bpy.data.objects.remove(lamp,do_unlink=True)
-    if revision=='reopen':assert sha(study)==audit['study']
+    if reopened:assert sha(study)==audit['study']
     protect()
 
 capture()

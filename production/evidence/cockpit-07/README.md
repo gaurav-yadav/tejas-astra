@@ -2,6 +2,14 @@
 
 [Research and references](RESEARCH.md) · [Reproduce the studies](../../flight/visual/cockpit-07/README.md) · [Phase 6](../cockpit-06/README.md)
 
+## Full-size daylight review
+
+**[Keypad](firstLight/closeup.noon.jpg) · [Left MFD](firstLight/screen.noon.jpg) · [Centre stack](firstLight/vertical.noon.jpg) · [Night](controls/panel.night.jpg)**
+
+[![Centre stack in daylight](firstLight/vertical.noon.jpg)](firstLight/vertical.noon.jpg)
+
+These [3,024-pixel studies](firstLight/captures.json) retain the selected yellow and black warnings and the lighter keypad scratches. The switch positions, indicators and screen pages are illustrative.
+
 ## Daylight · Lower controls
 
 Tap either image to inspect the fluting, red moulding and metal rings. The white index marks stay clear. The change is subtle in this light. Both views use the same camera and light on a checked copy of V80.
@@ -15,6 +23,25 @@ Tap either image to inspect the fluting, red moulding and metal rings. The white
 [![Previous dials in sunlight](before/index.sun.jpg)](before/index.sun.jpg)
 
 [Capture comparison](controls/captures.json) · [Original captures](before/captures.json)
+
+### Additional matched views
+
+| View | Previous | Revised |
+| --- | --- | --- |
+| Test switches | [Previous](before/test.shade.jpg) | [Revised](controls/test.shade.jpg) |
+| Indicator lens | [Previous](before/adjust.noon.jpg) | [Revised](controls/adjust.noon.jpg) |
+| MFD wheel | [Previous](before/wheel.sun.jpg) | [Revised](controls/wheel.sun.jpg) |
+| Keypad fastener | [Previous](before/post.warm.jpg) | [Revised](controls/post.warm.jpg) |
+| Lower row | [Previous](before/lower.noon.jpg) | [Revised](controls/lower.noon.jpg) |
+| Rotary controls | [Previous](before/rotary.sun.jpg) | [Revised](controls/rotary.sun.jpg) |
+| Retaining screw | [Previous](before/keeper.shade.jpg) | [Revised](controls/keeper.shade.jpg) |
+| Night panel | [Previous](before/panel.night.jpg) | [Revised](controls/panel.night.jpg) |
+
+The night panel matched pixel for pixel. On the daytime controls the change is easiest to see at the rings and hand-contact edges. The stronger scratches on the numbered buttons already existed in the previous finish.
+
+## Separate cockpit
+
+[Open the split comparison and parallel work plan](SPLIT.md). The pilot file reopens independently. It retains the display attachments and grip movement. The wider view still depends on its surroundings.
 
 ## Work outside the pilot view
 

@@ -1,6 +1,7 @@
 """Make phone JPEGs and verify the published image sets in a local checkout."""
 from pathlib import Path
 import hashlib
+import tempfile
 import json
 import re
 import sys
@@ -22,22 +23,51 @@ def read(folder,key):
         assert im.mode=='RGB' and list(im.size)==meta['size']
         pixels=np.array(im,dtype=np.int16)
     assert pixels.std()>4
+    assert meta.get('blender') and meta.get('device'),(folder,key,'missing renderer')
     return meta,pixels
 
 def publish(folder,revision,baseline,*views):
     assert views and len(set(views))==len(views)
     assert all(re.fullmatch('[A-Za-z0-9_-]+',v) for v in (folder,revision,baseline))
     assert all(re.fullmatch('[A-Za-z0-9]+[.][a-z]+',v) for v in views)
-    result=[]
     target=dest/folder
     assert target.resolve()==target
-    target.mkdir(exist_ok=True,parents=True)
+    dest.mkdir(exist_ok=True,parents=True)
+    with tempfile.TemporaryDirectory(dir=dest) as work:
+        staging=Path(work)/folder
+        staging.mkdir()
+        records=prepare(staging,folder,revision,baseline,views)
+        if target.exists():
+            # Extend a published set only when every previous image is identical.
+            manifest=target/'captures.json'
+            old=json.loads(manifest.read_text())
+            assert set(target.iterdir())=={manifest,*(target/(m['job']+'.jpg') for m in old)}
+            for row in old:
+                name=row['job']+'.jpg'
+                assert row in records and sha(target/name)==row['jpeg'],name
+            added=[]
+            try:
+                for jpg in staging.glob('*.jpg'):
+                    output=target/jpg.name
+                    if not output.exists():
+                        jpg.rename(output)
+                        added.append(output)
+                (staging/'captures.json').replace(manifest)
+            except Exception:
+                for output in added:output.unlink()
+                raise
+        else:
+            staging.rename(target)
+    print(folder,len(records),'verified sources')
+
+def prepare(target,folder,revision,baseline,views):
+    result=[]
     for key in views:
         m,a=read(folder,key)
         assert m['revision']==revision
         if baseline!='-':
             orig,b=read(baseline,key)
-            for k in ('job','size','seed','samples','recipe','engine','source'):
+            for k in ('job','size','seed','samples','recipe','engine','source','blender','device'):
                 assert m[k]==orig[k],(key,k)
             delta=np.abs(a-b)
             m.update(before=baseline,original=orig['sha256'],maxChange=int(delta.max()),
@@ -47,7 +77,7 @@ def publish(folder,revision,baseline,*views):
         m['jpeg']=sha(jpg)
         result.append(m)
     (target/'captures.json').write_text(json.dumps(result,indent=2)+'\n')
-    print(folder,len(result),'verified sources')
+    return result
 
 def verify():
     assert sha(root/'Tejas-Mk1.blend')==v80
@@ -69,7 +99,9 @@ def verify():
     for name,row in records.items():
         if 'before' in row:
             prev=records[dest/row['before']/name.name]
-            assert prev['sha256']==row['original'] and prev['recipe']==row['recipe']
+            assert prev['sha256']==row['original']
+            for k in ('job','size','seed','samples','recipe','engine','source','blender','device'):
+                assert prev[k]==row[k],(name,k)
     print(len(records),'verified captures and',len(pages),'gallery pages')
 
 if __name__=='__main__':

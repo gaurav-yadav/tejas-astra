@@ -13,6 +13,152 @@
     "samples": 60,
     "sha256": "fdfb0276b6f1925de9c7038739bb8766bfa019f0aeb0001d07beb8e723d85f65",
     "elapsed": 319.32,
+    "blender": "5.1.1",
+    "device": "CPU",
     "jpeg": "e55b17fdf2a3d9476064937ea40dc20393606f444131378cb2c7aa7af0b8f82e"
+  },
+  {
+    "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+    "recipe": "d6ed1f275b22f083d25a1e396c897490a7406fbfcedab47f39773fbdf342b0c6",
+    "revision": "satin",
+    "job": "test.shade",
+    "engine": "CYCLES",
+    "seed": 45,
+    "size": [
+      1896,
+      1554
+    ],
+    "samples": 60,
+    "sha256": "e1cab30e61389623a0982be9b61c004a8a5719ee29c987b5ad8a424e6e15af74",
+    "elapsed": 384.04,
+    "blender": "5.1.1",
+    "device": "CPU",
+    "jpeg": "2426684d7d606536025218f1ee1be45b7e5d29817016bcca3db47ece93130b29"
+  },
+  {
+    "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+    "recipe": "f1ce12064436a6ec9b59b42e5093cac2bb19bfa9adaa787f385bff884925db1e",
+    "revision": "satin",
+    "job": "adjust.noon",
+    "engine": "CYCLES",
+    "seed": 45,
+    "size": [
+      1896,
+      1326
+    ],
+    "samples": 60,
+    "sha256": "6559dae26e75f77cf9199a8bea4938e95e264a5c20b19b4a2b5509f732b0fd9b",
+    "elapsed": 317.85,
+    "blender": "5.1.1",
+    "device": "CPU",
+    "jpeg": "317a3ab952899c78548472aa56d0377d6dd934e18eb0dacfe8bc39203f810873"
+  },
+  {
+    "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+    "recipe": "fda21511e8d22b2c35b912db6f989e27d8bb632750e633e3c96c97b4397288a9",
+    "revision": "satin",
+    "job": "wheel.sun",
+    "engine": "CYCLES",
+    "seed": 45,
+    "size": [
+      1896,
+      1607
+    ],
+    "samples": 60,
+    "sha256": "ec59912fc680232af692797c3a8115b7e4cf8091db593428448978d90af7ea01",
+    "elapsed": 395.39,
+    "blender": "5.1.1",
+    "device": "CPU",
+    "jpeg": "2f5c679b1cff4b506f897ca2c3aa9ca1a6d21304dab01886e5ec68094f29e733"
+  },
+  {
+    "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+    "recipe": "4fe6a777c6f2b07867680fe99f46f94ef0b35c1b0b8500fc3e0415f08c1ca274",
+    "revision": "satin",
+    "job": "post.warm",
+    "engine": "CYCLES",
+    "seed": 45,
+    "size": [
+      1896,
+      1789
+    ],
+    "samples": 60,
+    "sha256": "e8218f3f1fc819b7300454b2dfd58ff5854682714456992e3b3f414d51a83939",
+    "elapsed": 529.58,
+    "blender": "5.1.1",
+    "device": "CPU",
+    "jpeg": "21d2388865a369abaeaeeeec327fd8fcd886dfcd66fb70bab729936fceca443f"
+  },
+  {
+    "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+    "recipe": "ca4c5ae15494629192d256de92b85e27f71b85d97204c24399024faacd74eaf3",
+    "revision": "satin",
+    "job": "lower.noon",
+    "engine": "CYCLES",
+    "seed": 45,
+    "size": [
+      1896,
+      1102
+    ],
+    "samples": 60,
+    "sha256": "5b5d14a4eb731cb55f4919354c8927aec06508f4d5e456032b5904beb5fd795a",
+    "elapsed": 274.25,
+    "blender": "5.1.1",
+    "device": "CPU",
+    "jpeg": "ef4896da6cb71c04876abafbf4caea8940ce8625713d6d167542816a5516ec4e"
+  },
+  {
+    "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+    "recipe": "92ac14aed57b96f1677ebc8904ce349568c9c0e9b21d44b9d7d6affaeb1a833c",
+    "revision": "satin",
+    "job": "rotary.sun",
+    "engine": "CYCLES",
+    "seed": 45,
+    "size": [
+      1896,
+      1135
+    ],
+    "samples": 60,
+    "sha256": "727f9df977114f0c53c636a038ad728e62c5fe86181a1c4dbe392c9c36638d3a",
+    "elapsed": 281.48,
+    "blender": "5.1.1",
+    "device": "CPU",
+    "jpeg": "d7aa1b0184b9e3f273c1228019bab73ffe9bee333e194cce751faceccf80aae9"
+  },
+  {
+    "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+    "recipe": "ee8d8fd3b6f48ef8c04c9f728dd43922a010fa7df132ee957893592e8968a407",
+    "revision": "satin",
+    "job": "keeper.shade",
+    "engine": "CYCLES",
+    "seed": 45,
+    "size": [
+      1896,
+      1693
+    ],
+    "samples": 60,
+    "sha256": "16bb66fd67b2121b0aa4064b4834316264f368296ba80ef2fe709e7d958abdeb",
+    "elapsed": 472.97,
+    "blender": "5.1.1",
+    "device": "CPU",
+    "jpeg": "f4e3a379d9915a3e6ecef0b2ba85724bb6f6cb32f24680a309a805b13860e31e"
+  },
+  {
+    "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+    "recipe": "73ab02cabdd62879c4bfacac7ba723417ffb0b08a127a2186b1f3736f023bed9",
+    "revision": "satin",
+    "job": "panel.night",
+    "engine": "CYCLES",
+    "seed": 45,
+    "size": [
+      1896,
+      1754
+    ],
+    "samples": 60,
+    "sha256": "1836b3209f78d163a88a2043e3cc19862b084f9f8ea2f1f2bdbd57cc7f8117b9",
+    "elapsed": 452.4,
+    "blender": "5.1.1",
+    "device": "CPU",
+    "jpeg": "c3474828617af2575673e95553961cf768d9fa4454e0ba08dec6793cef28250b"
   }
 ]

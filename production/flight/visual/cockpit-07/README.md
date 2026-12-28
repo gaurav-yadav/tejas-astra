@@ -17,3 +17,55 @@ renderPhaseSeven controls controls 1896 60 $views
 ```
 
 Use Bash for the example above. The satin recipe reconstructs the Phase 6 lighter wear variant and the yellow-black border. The controls pass adds a day-only finish to fourteen existing H01 materials. [Angle definitions](angles.py) extend the Phase 6 cameras. [Capture checks](review.py) compare matching source, lens and lighting recipes, resolution, seed, engine and samples. Pixel changes indicate a difference, with no implied realism score.
+
+## Independent development
+
+Use [the offline runner](lanes/README.md) to run 17 checks in four concurrent groups. Use the [handoff preflight](handoff/README.md) and [recorded motion comparison](motion/README.md) separately. These require no render queue.
+
+The pilot study is a generated working copy. Its 216 cockpit and canopy objects keep the root, camera and canopy controller. The master stays the only source of shared placement. Edit the appearance scripts and regenerate both views to keep changes aligned. Avoid editing two copies by hand.
+
+```sh
+runCabinCheck() {
+  local check="$1"
+  shift
+  /Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --disable-autoexec .research/phase5/V80-live.blend --python-exit-code 1 --python "production/flight/visual/cockpit-07/$check.py" -- "$@"
+}
+runCabinCheck inventory
+runCabinCheck pilot build Pilot07 controls
+runCabinCheck pilot verify Pilot07 controls
+.venv/bin/python -B -m unittest discover -s production/flight/visual/cockpit-07
+node production/flight/visual/cockpit-07/lanes/test-run.mjs
+```
+
+Use a fresh tag to build another working copy. Build refuses to replace an existing file. The verification step reconstructs the expected state from the checked source, then reads the saved file with scripts disabled. It checks object membership and parentage, canopy pose keys and frame 241, effective material names, face slot indices, UV data, shader graph sizes and packed image digests. The [seat preflight](seat_adapter.py) checks display surfaces, lamp windows, camera and movable grip names. Matching graph sizes alone cannot prove identical shading.
+
+A full aircraft check remains necessary for exterior reflections, gaps at the sill, view occlusion, the exterior animation rig and final integration. Do not run the full Studio launcher on the trimmed copy. The original V80 guard and rig requirements are unchanged.
+
+The gallery publisher stages all files before adding captures to a set. Include all previous views to extend a set. Replacements belong in a new folder. Renderer version, image dimensions, camera and lighting recipe, seed and sample count must match for comparisons.
+
+## Seat integration on Mac
+
+Run `runCabinCheck seated Pilot07` from the same Bash session after verification. [The isolated test](seated.py) opens the saved cockpit and exercises Studio's display, grip and lamp code in memory. It skips the exterior constructor and the Solid-mode keycap replacement. The original interactive launch path is unchanged.
+
+- A synthetic display packet addresses three lower screens, three upper screens and the HUD. For each of three patterns the check reads back all 311,296 Blender image pixels. It includes a status-only update, rejects short packets without losing good data and verifies clearing on disconnect.
+- Neutral, single-axis and return checks cover pitch, roll and throttle poses. Five annunciator windows light individually. These poses and indicators are preview artwork.
+- [The result](../../../evidence/cockpit-07/Pilot07-seat.json) identifies the tested file by digest. It checks image buffers and object movement. Screen placement in the final camera, viewport drawing, live hardware and DCS still need separate tests.
+
+## Compare installed and isolated views
+
+The study uses a process-only Cycles command-line override to put all three sets on the same Metal device. Omit the override from all three commands for a CPU comparison. The stage option appends only the backdrop and sweep from the verified copy for the duration of the render.
+
+```sh
+views="closeup.noon screen.noon pilot.day panel.night vertical.noon grip.sun power.shade"
+renderPhaseSeven controls installed 1944 64 $views --cycles-device METAL
+renderPhaseSeven pilot separate 1944 64 $views --cycles-device METAL
+renderPhaseSeven stage scenic 1944 64 pilot.day screen.noon power.shade --cycles-device METAL
+review=production/flight/visual/cockpit-07/review.py
+.venv/bin/python -B "$review" installed controls - $views
+.venv/bin/python -B "$review" separate pilot installed $views
+.venv/bin/python -B "$review" scenic stage installed pilot.day screen.noon power.shade
+```
+
+The first two CPU sets predate automatic device and version fields. Their manifests include the CPU selection and Blender version confirmed from the source settings and each completed render process. The optional Metal runs and all subsequent captures log these directly.
+
+For the larger [phone views](../../../evidence/cockpit-07/README.md) use `renderPhaseSeven controls firstLight 3024 80 vertical.noon closeup.noon screen.noon` and `.venv/bin/python -B "$review" firstLight controls - vertical.noon closeup.noon screen.noon`.
