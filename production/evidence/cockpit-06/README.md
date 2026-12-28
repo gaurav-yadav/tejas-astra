@@ -2,6 +2,38 @@
 
 [Research and photographs](RESEARCH.md) · [Render instructions](../../flight/visual/cockpit-06/README.md) · [Interactive comparison for a local checkout](compare.html)
 
+## R2 · Phone review
+
+Tap either picture to zoom in. The keypad and MFD use the same V80 geometry as R1. These are Blender Cycles studies. The warm and cool lights are set up for inspecting the finishes.
+
+### Keypad in warm light
+
+![Close view of cap shoulders, recesses and legends](portraits/pad.sun.jpg)
+
+[Complete keypad](portraits/type.sun.jpg) · [In shade](portraits/type.shade.jpg) · [Lower dials](portraits/rotary.sun.jpg) · [Mount](r2/mount.day.jpg) · [Dial detail](r2/dial.day.jpg)
+
+### Multifunction display
+
+![Left display and controls in warm light](portraits/faceplate.sun.jpg)
+
+[In shade](portraits/faceplate.shade.jpg) · [Right rim](portraits/trim.sun.jpg) · [Corner fastener](portraits/corner.rim.jpg) · [Right display](r2/bRight.day.jpg) · [Lower display](r2/bLow.day.jpg)
+
+### Compare under the original lights
+
+| View | V80 | R1 | R2 |
+| --- | --- | --- | --- |
+| Control head | [Original](reference/panel.day.jpg) | [First](r1/panel.day.jpg) | [Revised](r2/panel.day.jpg) |
+| Keys | [Original](reference/keys.day.jpg) | [First](r1/keys.day.jpg) | [Revised](r2/keys.day.jpg) |
+| Display | [Original](reference/glass.day.jpg) | [First](r1/glass.day.jpg) | [Revised](r2/glass.day.jpg) |
+| Bezel | [Original](reference/bezel.day.jpg) | [First](r1/bezel.day.jpg) | [Revised](r2/bezel.day.jpg) |
+| Pilot view | [Original](reference/pilot.day.jpg) | [First](r1/pilot.day.jpg) | [Revised](r2/pilot.day.jpg) |
+| Keys at night | [Original](reference/panel.night.jpg) | [First](r1/panel.night.jpg) | [Revised](r2/panel.night.jpg) |
+| Display at night | [Original](reference/glass.night.jpg) | [First](r1/glass.night.jpg) | [Revised](r2/glass.night.jpg) |
+
+Independent review found the first keycaps too coarse. R2 softens the grain and preserves the shadow inside each key well. The revised caps read as smooth plastic against painted metal. A soft blue reflection crosses the upper display in daylight. The header remains readable. The review covers appearance only. Material composition and night luminance are artistic estimates.
+
+[Matched captures](r2/captures.json) · [Angled captures](portraits/captures.json)
+
 ## R1 · The keypad and display
 
 Turn the phone sideways and tap a picture for a closer look. These are Cycles renders of the V80 copy at frame 1. The display graphics are synthetic. The [interactive Mac preview](../mac-studio-05/MOBILE.md) uses a different renderer.

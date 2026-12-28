@@ -28,3 +28,13 @@ For publication, use the scratch folder names `reference` and `r1` respectively.
 Static Cycles lighting is independent of the Solid viewport in the [interactive Mac preview](../../studio/README.md). No DCS runtime or export verdict follows from this work.
 
 Run `node production/flight/testbench/test-browser.mjs --materials` with the existing Chrome test environment to check image loading, comparison controls and layout at 390 and 1,440 pixels. The HTML viewer requires only its neighbouring image folders.
+
+## R2 · Refined surfaces
+
+Run each recipe directly from the verified copy. R2 includes the R1 layers. [Portrait cameras](portraits.py) use local art coordinates. The sun, shade and rim presets are studio lights, independent of the H01 day and night comparison.
+
+```sh
+renderCockpitStudy r2 matchedR2 2048 72 panel.day glass.day keys.day bezel.day edge.day rake.day bFace.day pilot.day panel.night glass.night bRight.day bLow.day mount.day dial.day
+renderCockpitStudy r2 angledR2 2296 76 type.sun faceplate.sun pad.sun trim.sun corner.rim rotary.sun type.shade faceplate.shade
+node production/flight/testbench/test-browser.mjs --materials
+```

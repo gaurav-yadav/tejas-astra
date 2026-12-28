@@ -83,7 +83,14 @@ else:
     for job in views:
         view,light=job.split('.')
         dark=light=='night'
-        cfg=recipes[view+'/'+light]
+        import portraits
+        close=view in portraits.frames
+        cfg=portraits.setup(view,light) if close else recipes[view+'/'+light]
+        cam.data.dof.use_dof=close
+        if close:
+            cam.data.dof.focus_distance=cfg['focus']
+            cam.data.dof.aperture_fstop=36
+            cam.data.dof.aperture_blades=9
         scene.world=night if dark else day
         horizon.hide_render=dark or hidden[0]
         sweep.hide_render=dark or hidden[1]

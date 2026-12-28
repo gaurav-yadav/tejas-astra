@@ -15,11 +15,12 @@ def stretch(f,scale):
     n.inputs[1].default_value=scale
     return n.outputs[0]
 
-def coat(mat,kind):
+def coat(mat,kind,refined):
     f=Finish(existing=mat)
     b=f.bsdf.inputs
     rough=incoming(b['Roughness'])
     color=incoming(b['Base Color'])
+    original,rough0=color,rough
     normal=incoming(b['Normal']) if b['Normal'].is_linked else None
     if kind=='glass':
         # Preserve the active image source, UV transform and illumination.
@@ -65,10 +66,32 @@ def coat(mat,kind):
         f.set(b['Base Color'],color)
         f.set(b['Roughness'],f.math('MAXIMUM',.08,rough,clamp=True))
         if normal is not None:f.set(b['Normal'],normal)
+    if refined:
+        # Preserve the old legend mask and the inherited hand-contact pattern.
+        # Split relief and colour to avoid the felt appearance in R1.
+        if kind=='glass':
+            f.set(b['Specular IOR Level'],.139)
+            f.set(b['Coat Weight'],.018)
+            f.set(b['Roughness'],f.add(.046,f.mul(.34,rough),f.mul(.017,swipe)))
+        elif kind in ('key','paint','plate','rubber'):
+            weight={'key':.19,'paint':.51,'plate':.58,'rubber':.23}[kind]
+            if mat.name.endswith(('insert','crown','fluting','edging','apron')):weight=.22
+            f.set(b['Base Color'],f.lerp(weight,original,color))
+            grain=f.noise(6500,1.45,.55,label='Fine stipple')
+            # Attenuate the extra R1 relief only. Keep the underlying emboss.
+            last=normal.node
+            if last.type=='BUMP':
+                last.inputs['Strength'].default_value*=weight
+            if kind=='key':
+                f.set(b['Roughness'],f.add(f.mul(.87,rough0),f.ramp(grain,-.03,.137)))
+                f.set(b['Specular IOR Level'],.398)
+                f.set(b['Coat Weight'],.107)
+            elif kind!='rubber':
+                f.set(b['Roughness'],f.add(f.mul(.86,rough0),f.ramp(grain,-.02,.159),f.ramp(patch,-.048,.045)))
     tidy(f.tree,f.out)
 
 def apply(revision):
-    assert revision=='r1'
+    assert revision in ('r1','r2')
     families={
         'metal':['Panel screws','Panel screw slot','Bushing','Warm mounting ring','Bright edge',
                  'Spun bevel','Satin fastener','Strip screw','Strip screw edge'],
@@ -83,5 +106,5 @@ def apply(revision):
     jobs={bpy.data.materials[prefix+name]:kind for kind,names in families.items() for name in names}
     for part in ('left','centre','right'):
         jobs[model('In_Display_'+part).material_slots[0].material]='glass'
-    for mat,kind in jobs.items():coat(mat,kind)
+    for mat,kind in jobs.items():coat(mat,kind,revision=='r2')
     print('C06 material count',len(jobs),flush=True)
