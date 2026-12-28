@@ -1,6 +1,6 @@
 # Phase 5 · Mac studio checkpoint record
 
-[Walkthrough](../../flight/studio/TOUR.md) · [Launcher and verification steps](../../flight/studio/README.md) · [Research](../../flight/studio/RESEARCH.md) · [Windows handoff and scene counts](../../flight/studio/HANDOFF.md) · [Final checks](#final-checks)
+[Phone review with motion clip](MOBILE.md) · [Walkthrough](../../flight/studio/TOUR.md) · [Launcher and verification steps](../../flight/studio/README.md) · [Research](../../flight/studio/RESEARCH.md) · [Windows handoff and scene counts](../../flight/studio/HANDOFF.md) · [Final checks](#final-checks)
 
 ## 02h · Cockpit and cameras
 
