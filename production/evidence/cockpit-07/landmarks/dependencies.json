@@ -1,0 +1,133 @@
+{
+  "blender": "5.1.1",
+  "compared": "53ee8bd1932329d49e91776b8a08bf069629109ec8a340dae23d202054c12b07",
+  "digest": "1a35f492aa365cb56026a6997e36e39fff166cdf5ff76421a37886697b01d144",
+  "links": {
+    "SM_TJ_AirBrakeDiagonal_L": {
+      "kind": "STRETCH_TO",
+      "parent": "REF_TJ_AirBrakeAxis_L",
+      "target": "REF_TJ_AirBrakeSpot_L",
+      "targetHidden": false,
+      "targetParent": "SM_TJ_AirBrake_L",
+      "targetRenderOff": false
+    },
+    "SM_TJ_AirBrakeDiagonal_R": {
+      "kind": "STRETCH_TO",
+      "parent": "REF_TJ_AirBrakeAxis_R",
+      "target": "REF_TJ_AirBrakeSpot_R",
+      "targetHidden": false,
+      "targetParent": "SM_TJ_AirBrake_R",
+      "targetRenderOff": false
+    },
+    "SM_TJ_Body": {
+      "kind": "BOOLEAN",
+      "parent": "TJ \u2022 Root",
+      "target": "SM_TJ_CockpitCut",
+      "targetHidden": true,
+      "targetParent": "TJ \u2022 Root",
+      "targetRenderOff": true
+    },
+    "SM_TJ_UpperFork_L": {
+      "kind": "HOOK",
+      "parent": "CTRL_TJ_FrontCarrier",
+      "target": "CTRL_TJ_FrontSupport",
+      "targetHidden": false,
+      "targetParent": "TJ \u2022 Root",
+      "targetRenderOff": false
+    },
+    "SM_TJ_UpperFork_R": {
+      "kind": "HOOK",
+      "parent": "CTRL_TJ_FrontCarrier",
+      "target": "CTRL_TJ_FrontSupport",
+      "targetHidden": false,
+      "targetParent": "TJ \u2022 Root",
+      "targetRenderOff": false
+    },
+    "SM_TJ_V3_NoseStroke": {
+      "kind": "HOOK",
+      "parent": "CTRL_TJ_FrontCarrier",
+      "target": "CTRL_TJ_FrontSupport",
+      "targetHidden": false,
+      "targetParent": "TJ \u2022 Root",
+      "targetRenderOff": false
+    }
+  },
+  "localPointSets": {
+    "SM_TJ_UpperFork_L": 116,
+    "SM_TJ_UpperFork_R": 116,
+    "SM_TJ_V3_NoseStroke": 131
+  },
+  "master": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "matchedOffsets": {
+    "SM_TJ_MainDoor_L": {
+      "at293And513": 0.017176,
+      "maxBoundShift": 0.020457,
+      "peakFrames": [
+        289,
+        517
+      ]
+    },
+    "SM_TJ_MainDoor_R": {
+      "at293And513": 0.017176,
+      "maxBoundShift": 0.020457,
+      "peakFrames": [
+        289,
+        517
+      ]
+    },
+    "SM_TJ_MainLeaf_L": {
+      "at293And513": 0.049891,
+      "maxBoundShift": 0.051616,
+      "peakFrames": [
+        294,
+        512
+      ]
+    },
+    "SM_TJ_MainLeaf_R": {
+      "at293And513": 0.049898,
+      "maxBoundShift": 0.051623,
+      "peakFrames": [
+        294,
+        512
+      ]
+    },
+    "SM_TJ_Main_LTyre": {
+      "at293And513": 0.032399,
+      "maxBoundShift": 0.04257,
+      "peakFrames": [
+        288,
+        518
+      ]
+    },
+    "SM_TJ_Main_RTyre": {
+      "at293And513": 0.032399,
+      "maxBoundShift": 0.04257,
+      "peakFrames": [
+        288,
+        518
+      ]
+    }
+  },
+  "modifiers": {
+    "BEVEL": 175,
+    "BOOLEAN": 1,
+    "HOOK": 3,
+    "SOLIDIFY": 26,
+    "WEIGHTED_NORMAL": 172
+  },
+  "samples": {
+    "SM_TJ_AirBrakeDiagonal_L": 81,
+    "SM_TJ_AirBrakeDiagonal_R": 81,
+    "SM_TJ_Body": 1,
+    "SM_TJ_MainDoor_L": 194,
+    "SM_TJ_MainDoor_R": 194,
+    "SM_TJ_MainLeaf_L": 194,
+    "SM_TJ_MainLeaf_R": 194,
+    "SM_TJ_Main_LTyre": 194,
+    "SM_TJ_Main_RTyre": 194,
+    "SM_TJ_UpperFork_L": 673,
+    "SM_TJ_UpperFork_R": 673,
+    "SM_TJ_V3_NoseStroke": 673
+  },
+  "script": "b6132e757a49c2f63156ad524a973b9cee9974f52f74d5c00647ae6e9d2d6f02"
+}

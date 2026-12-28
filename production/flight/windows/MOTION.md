@@ -24,8 +24,23 @@ You can skip these and mark them **UNVERIFIED**. Steering and contact still need
 - [Nose light](../../evidence/mac-live-04/review.html#nose/light/neutral/pair) · Off at rest. Compare both lenses unlit and lit with the surrounding skin.
 - [Rudder](../../evidence/mac-live-04/review.html#tail/yawRight/yawLeft/pair) · Centred, then left and right against the fixed fin. The bench supplies only a request.
 - [Wing edges](../../evidence/mac-live-04/review.html#trailing/pitchUp/pitchDown/pair) · Neutral, then up and down on each inner and outer panel. [Opposed poses](../../evidence/mac-live-04/review.html#trailing/rollRight/rollLeft/pair) are illustrative.
-- [Wheel roll](../live3d/README.md#controls) · Stopped at rest. Compare loop start and finish. Watch all four hubs and tyres rotate between matching ends without spinning the supports.
+- [Wheel roll](../live3d/README.md#controls) · Stopped at rest. Check one complete turn in the manual preview. Watch all four hubs and tyres rotate without spinning the supports.
 - [Stance](../MAC_MOTION.md#motion-to-complete) · Parked at rest. Compare loaded and unloaded height. Watch for sinking tyres or jumps on return.
+
+## Which objects to follow
+
+Start with a **separate** V80 copy. Inspect an action on its owner and follow the child meshes, modifiers and constraint targets. The [timeline record](../../evidence/cockpit-07/timeline.json) identifies 35 owner bindings for 32 actions. In particular, each nose door shares an action with its return. The other shared action is for the presentation camera.
+
+| Area | What to keep together in the source | What to check in the viewer |
+| --- | --- | --- |
+| Cockpit opening | `SM_TJ_Body` uses the hidden `SM_TJ_CockpitCut` Boolean operand. | Preserve the evaluated aperture before omitting the cutter. Look down the sill on each side. |
+| Nose | `CTRL_TJ_FrontCarrier` has steering rotation and changing translation. The two upper forks and `SM_TJ_V3_NoseStroke` have Hook modifiers targeting `CTRL_TJ_FrontSupport`. | Compare the three shapes at centre, steered and partway through travel. Matching origins alone can miss a detached end. |
+| Mains | Each numbered plate follows its support via `CTRL_TJ_MainDoor_L` or `_R`. The separate `MainLeaf` has its own action. | Compare the black gap at each tyre against the leaf edge on the way up and down. |
+| Wheels | The `AN_TJ_Roll_Main_L` and `_R` actions include delta rotation during folding as well as wheel spin. | A stationary tyre still needs to turn into the bay. Test spin separately. Frames 1 and 673 agree on stance but the front wheels finish half a turn from their initial orientation. |
+| Upper brakes | Each `SM_TJ_AirBrakeDiagonal` uses Stretch To on its side's `REF_TJ_AirBrakeSpot` target. Its parent is the axis, while the target follows the panel. | Watch both ends of each diagonal at intermediate lift and on return. |
+| Nose lamps | `AN_TJ_Lens` animates the material node tree shared by both light glass meshes. | Check off and lit independently of gear travel. |
+
+The [surface check](../../evidence/cockpit-07/landmarks/dependencies.json) covers the two Blender files. See [how to repeat it](../visual/cockpit-07/motion/README.md#evaluated-surfaces). It does not establish export support or a simulator argument.
 
 ## Windows evidence
 

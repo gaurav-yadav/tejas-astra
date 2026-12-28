@@ -12,6 +12,14 @@ This check is separate from the 193-frame Lua exercise. It compares the Blender 
 
 The [checker](timeline.py) reads the actual animated properties and world matrices after each frame change. It checks the names, action slots, bound channels, marker list, active camera and object visibility. It rejects unexpected action stacks and compares finite property values with no epsilon. A signed zero counts separately. It writes no Blender files. On success the output ends with a `MATCHED_TIMELINE` JSON line before Blender exits. See the [reviewed result](../../../../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) for the scope of the comparison.
 
+## Evaluated surfaces
+
+Run the same Blender command above with `--python production/flight/visual/cockpit-07/motion/dependencies.py` in place of the timeline script. It compares an isolated V80 copy with the saved Phase 7 aircraft and prints a `SURFACE_CHECK` line. Keep the [reviewed record](../../../../evidence/cockpit-07/landmarks/dependencies.json) as the Mac baseline. A different save has a different file hash.
+
+The [script](dependencies.py) records the active aircraft modifiers and follows six links from the visible surfaces. It checks the cockpit opening at frame 1, the two upper forks and nose stroke at all 673 frames, six main gear surfaces at 241–337 and 469–565 and both brake diagonals at 577–657. This gives 3,346 surface samples per file. Each sample includes ordered local vertex coordinates as 32-bit floats and the six extrema in world space rounded to seven decimals. The digest depends on vertex order and Blender version. Distinct coordinate sets can include rounding differences.
+
+For each main gear surface, the script pairs frames equidistant from the stowed hold, starting at 241 and 565 and ending at 337 and 469. It reports the largest absolute difference between corresponding minima or maxima across X, Y and Z. Each end must agree within 0.000001 Blender unit. Interior poses can differ. This measurement gives neither the distance between two parts nor a clearance test. Use the [Windows checklist](../../../windows/MOTION.md#which-objects-to-follow) to review the actual shapes.
+
 ## Preview sweep
 
 Run from the repository root with the existing Python environment, NumPy, Pillow,

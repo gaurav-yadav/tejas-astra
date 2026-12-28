@@ -18,6 +18,20 @@ These values describe the V80 artwork in Blender 5.1.1. They do not measure a Te
 
 Track the **bottom of each tyre mesh** against world Z = 0. Ignore the position of the tyre object origin and the presentation floor. Across all 350 integer frames in 1–241 and 565–673, each tyre minimum stayed within 0.00042 Blender units of that plane. The largest offsets for the front pair occurred at frame 188, and for the mains at 580. This is a visual check. It does not establish actual ground contact, wheel clearance through travel or the agreement of an in-game indicator.
 
+## Gear in both directions
+
+The [main gear bounds](dependencies.json) agree at the two extended poses and at the two stowed poses. In between, the two main wheels, their numbered plates and the separate leaves take slightly different paths. In the source timeline, compare 241–337 against 565–469. Those are 97 pairs of integer poses at equal offsets from the stowed hold.
+
+| Surface on each side | Frames of largest difference in a world-space bound | Largest shift, in Blender units |
+| --- | --- | ---: |
+| Main tyre | 288 and 518 | 0.043 |
+| Plate marked 97 | 289 and 517 | 0.020 |
+| Separate leaf | 294 and 512 | 0.052 |
+
+The [Mac controls](../../../flight/live3d/rig.py) use the 241–337 poses for both directions. They cannot demonstrate the authored differences on extension. Compare both authored sequences on a future viewer copy. The figures above compare outer limits of evaluated surfaces. They do not measure physical gaps or specify the timing of a real aircraft.
+
+The [surface test](../../../flight/visual/cockpit-07/motion/README.md#evaluated-surfaces) matched 3,346 samples per aircraft. A separate Blender calculation on the GitHub checkout reproduced the three peak frame pairs on both sides and agreed within 0.000001 unit on the maximum shifts. In temporary tests, disabling any one of the six [dependencies](../../../flight/windows/MOTION.md#which-objects-to-follow) triggered a failure. Setting each nose Hook strength to zero in turn changed the evaluated points while leaving its object's world matrix unchanged. All tests used disposable Blender sessions.
+
 ## Size in the source
 
 | Frame 1, no tanks | Extent in Blender units | Endpoints |
