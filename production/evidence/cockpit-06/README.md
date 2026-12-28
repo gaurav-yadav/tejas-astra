@@ -2,6 +2,31 @@
 
 [Research and photographs](RESEARCH.md) · [Render instructions](../../flight/visual/cockpit-06/README.md) · [Interactive comparison for a local checkout](compare.html)
 
+## R4 · Daylight colour review
+
+Tap the pictures for detail. The new number keys use darker graphite-plum resin with less pink in the highlights. Blue, green and grey still identify the other groups. The lettering is closer to white in daylight. On the MFD the square inserts sit inside lighter grey edges.
+
+![Daylight keypad and central window](phone/type.sun.jpg)
+
+[Before](portraits/type.sun.jpg) · [Number keys](phone/pad.sun.jpg) · [Closer](phone/digits.sun.jpg) · [LCD](phone/window.shade.jpg) · [Shade](phone/type.shade.jpg)
+
+![Daylight MFD and bezel controls](phone/faceplate.sun.jpg)
+
+[Before](portraits/faceplate.sun.jpg) · [Corner detail](phone/trim.sun.jpg) · [Shade](phone/faceplate.shade.jpg)
+
+| Matched light | Previous review | Revised |
+| --- | --- | --- |
+| Entire keypad | [R2](r2/panel.day.jpg) | [Day](daylight/panel.day.jpg) |
+| Numpad | [R2](r2/keys.day.jpg) | [Day](daylight/keys.day.jpg) |
+| MFD | [R2](r2/glass.day.jpg) | [Day](daylight/glass.day.jpg) |
+| Pilot | [R2](r2/pilot.day.jpg) | [Day](daylight/pilot.day.jpg) |
+| Night keypad | [R2](r2/panel.night.jpg) | [Night](daylight/panel.night.jpg) |
+| Night MFD | [R2](r2/glass.night.jpg) | [Night](daylight/glass.night.jpg) |
+
+The day tint switches off for the night preset. R4 includes R3's cabin finishes. Independent review of three daytime colour trials favoured the less saturated option. The exact resin colours remain estimates. This gallery shows the Cycles study. It does not verify DCS.
+
+[Day and night captures](daylight/captures.json) · [Close-ups](phone/captures.json) · [R3 copy audit](variant.json) · [R3 pixel comparison](pixels.json)
+
 ## R2 · Phone review
 
 Tap either picture to zoom in. The keypad and MFD use the same V80 geometry as R1. These are Blender Cycles studies. The warm and cool lights are set up for inspecting the finishes.

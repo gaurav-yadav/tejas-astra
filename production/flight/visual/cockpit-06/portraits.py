@@ -35,8 +35,21 @@ def aim(p,t,roll):
     return Matrix.Translation(p)@((t-p).to_track_quat('-Z','Y')@
         Quaternion((0,0,1),radians(roll))).to_matrix().to_4x4()
 
+def track(name):
+    """Ninety-six camera samples per shot. The aircraft stays at frame one."""
+    from math import cos, pi
+    shot,index=name[:-3],int(name[-3:])
+    assert shot in ('pad','faceplate','web','type','trim') and 0<=index<96
+    return shot,-cos(pi*index/95)
+
 def setup(name,light):
+    travel=0
+    if name[-3:].isdigit():
+        name,travel=track(name)
     fn,centre,eye,width,lens,roll,ratio=frames[name]
+    x,y,z=eye
+    eye=(x+.235*travel,y+.068*travel,z)
+    roll+=2.3*travel
     t=fn(*centre)
     u=(fn(1,0,0)-fn(0,0,0)).normalized()
     up=(fn(0,1,0)-fn(0,0,0)).normalized()
@@ -56,7 +69,7 @@ def setup(name,light):
     card(-.14,-.101,.21,.207,.128,.081,(1,.82,.65),18)
     card(.198,.064,.028,.018,.104,.103,(.669,.78,1),23)
     if light=='sun':
-        card(-.204,.125,.102,.046,.061,1.14,(1,.765,.51),-21)
+        card(-.204+.075*travel,.125-.056*travel,.102+.053*travel,.046,.061,1.14,(1,.765,.51),-21)
     elif light=='rim':
         card(.166,.14,.044,.024,.112,.706,(1,.785,.546),33)
     else:

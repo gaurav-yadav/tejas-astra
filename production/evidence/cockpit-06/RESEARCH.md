@@ -23,3 +23,15 @@ The question for this pass is how to make the keypad and the three multifunction
 [Adobe’s material overview](https://helpx.adobe.com/substance-3d-modeler/desktop/interface/the-top-bar/material-panel.html) explains why a reflective part needs a lighting environment to reveal curvature. We use matching light sources in Blender Cycles. The earlier interactive session uses Solid shading, which omits much of the rendered material response. Comparing that session directly to a Cycles render would confuse changes in lighting with changes to the materials.
 
 The finish classes are artistic hypotheses. None of the images identifies an alloy, paint chemistry, resin, rubber compound, exact glass coating or measured roughness. Existing H01 masks and newly generated procedural patterns supply the texture. No aircraft photograph is sampled into a texture or included in the published files. Screens show the existing fictional study graphics.
+
+## Daylight revision after phone review
+
+The owner liked the central keypad shape and night appearance. The colour review therefore holds the 38 faces, control positions, legend masks, illumination channels and exposure fixed. The trial changes reflected pigment, key shoulders and gloss. The display graphics are untouched.
+
+- The [front photograph](https://www.delopt.co.in/wp-content/uploads/2022/10/up-front-control-panel.jpg) shows purplish number keys, blue command keys, subdued green and grey groups. The lettering is illuminated. The [installed view](https://www.youtube.com/watch?v=aneh4XkzOgY&t=206s) shows cool reflections and changes in apparent colour across the panel. Neither image is colour-calibrated.
+- In the [airshow view](https://fullafterburner.weebly.com/uploads/8/4/8/6/84869598/airshow-lca-cockpit_orig.jpg) the left striped control is yellow and black. Several lower sections of the split windows have warmer colour. A divided red insert sits to the right of the upper instrument. Installation and aircraft revision are uncertain. The [2019 cockpit picture](https://x.com/delhidefence/status/1088737396886302725) also shows isolated accents on a mostly dark panel.
+- The Mirage and MiG photographs above helped distinguish narrow markings, solid red surfaces and bare metal highlights. A [civil cockpit illustration on page 5](https://ulc.gov.pl/_download/ACRM_w_Lotniczym_Pogotowiu_Ratunkowym.pdf#page=5) offers a separate example of red and white on a discrete feature. It has no authority for Tejas placement. A red-white border on the right is an optional fictional paint treatment inspired by the owner's request. The earlier [right-hand surround artwork](../../flight/visual/r27/marks.js) is the local basis for the pattern.
+
+### Matched night verification
+
+For R4 the R3 baseline and the revised study both used 1,560 pixels across, 52 Cycles samples and seed 45. Comparing decoded 8-bit RGB gave zero changed keypad pixels. On the display 85 pixels differed by at most one code value in any channel. The [published night views](README.md) use 2,048 pixels and 72 samples. The older published R2 views predate the R3 cabin work.

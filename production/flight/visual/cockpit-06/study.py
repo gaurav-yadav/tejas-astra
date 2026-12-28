@@ -4,7 +4,10 @@ from pathlib import Path
 base=Path.cwd()
 here=Path(__file__).resolve().parent
 sys.path[:0]=[str(here),str(here.parent/'hardware-h01')]
-from hardware import sha, master, root, prefix, scene, key, panel
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+master=base/'Tejas-Mk1.blend'
 source=Path(bpy.data.filepath).resolve()
 expected='09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd'
 assert bpy.app.background and source.is_relative_to((base/'.research').resolve())
@@ -12,6 +15,17 @@ assert not source.samefile(master) and sha(master)==sha(source)==expected
 out=base/'.research/phase6'
 out.mkdir(parents=True,exist_ok=True)
 args=sys.argv[sys.argv.index('--')+1:]
+if args[:1]==['reopen']:
+    import re
+    tag=args.pop(1)
+    assert re.fullmatch('[A-Za-z0-9_-]+',tag) and out.resolve()==out
+    study=out/(tag+'.blend')
+    audit=json.loads((out/(tag+'.json')).read_text())
+    assert study.resolve()==study and audit['source']==expected and sha(study)==audit['study']
+    bpy.ops.wm.open_mainfile(filepath=str(study),load_ui=False,use_scripts=False)
+    assert Path(bpy.data.filepath).samefile(study)
+
+from hardware import root, prefix, scene
 if args==['inspect']:
     mats={m.name:m for o in scene.objects if o.name.startswith(prefix) or any(x in o.name for x in ['Screen','MFD','Keypad']) for m in getattr(o.data,'materials',[]) if m}
     report={}
@@ -37,12 +51,14 @@ else:
     assert (scene.frame_current,scene.frame_end)==(1,673)
     assert prefix+'Cockpit illumination' in bpy.data.node_groups
     recipes=json.loads((base/'production/evidence/hardware-h01/study.json').read_text())['capture_recipes']
-    if revision!='base':
+    if revision not in ('base','reopen'):
         import finishes
-        finishes.apply('r2' if revision=='r3' else revision)
-        if revision=='r3':
+        finishes.apply('r2' if revision in ('r3','r4') else revision)
+        if revision in ('r3','r4'):
             import cabin
             cabin.apply()
+    import daylight
+    if revision=='r4':daylight.apply()
     switch(1.)
     def insert(data):
         obj=bpy.data.objects.new('C06 • Study',data)
@@ -86,8 +102,9 @@ else:
     for job in views:
         view,light=job.split('.')
         dark=light=='night'
+        if daylight.controls in bpy.data.node_groups:daylight.daylight(not dark)
         import portraits
-        close=view in portraits.frames
+        close=view in portraits.frames or (view[-3:].isdigit() and view[:-3] in portraits.frames)
         cfg=portraits.setup(view,light) if close else recipes[view+'/'+light]
         cam.data.dof.use_dof=close
         if close:
@@ -122,7 +139,10 @@ else:
         info=dict(source=expected,revision=revision,job=job,engine=r.engine,seed=c.seed,
                   size=[r.resolution_x,r.resolution_y],samples=c.samples,
                   sha256=sha(image),elapsed=round(time.monotonic()-start,2))
+        if revision=='reopen':
+            info['study']=audit['study']
         (dest/(job+'.json')).write_text(json.dumps(info,indent=2)+'\n')
         print('DONE',job,info['elapsed'],flush=True)
         for lamp in lamps:bpy.data.objects.remove(lamp,do_unlink=True)
+    if revision=='reopen':assert sha(study)==audit['study']
     assert sha(master)==sha(source)==expected

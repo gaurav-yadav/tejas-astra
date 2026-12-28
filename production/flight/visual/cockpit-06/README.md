@@ -52,3 +52,34 @@ renderCockpitStudy r3 weave 1856 64 grip.sun power.sun right.rim web.sun harness
 Run [review.py](review.py) with each folder and its list of views to publish after rendering. The weave set uses cabinbase as the matched reference. [Gallery QA](check_gallery.py) checks the published JPEGs against the capture lists and tests local Markdown destinations within the gallery.
 
 For the tighter instrument details run `renderCockpitStudy r3 close 2704 92 digits.sun keeper.shade sill.sun window.shade`.
+
+## Save and verify the isolated study
+
+[variant.py](variant.py) builds a material-only copy from the verified V80 input. It refuses to replace a saved study. Use a fresh tag to rebuild. The study used for the phone gallery is local at `.research/phase6/Cabin06.blend`. The original camera, world and illumination settings remain in the file. The studio lights and inspection cameras are created only while rendering.
+
+```sh
+variantCockpit() {
+  /Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --disable-autoexec .research/phase5/V80-live.blend --python-exit-code 1 --python production/flight/visual/cockpit-06/variant.py -- "$@"
+}
+variantCockpit build Cabin06
+variantCockpit verify Cabin06
+renderCockpitStudy r3 memory 1560 52 panel.day glass.day panel.night glass.night grip.sun web.sun
+renderCockpitStudy reopen Cabin06 reopened 1560 52 panel.day glass.day panel.night glass.night grip.sun web.sun
+.venv/bin/python -B production/flight/visual/cockpit-06/pixels.py .research/phase6/memory .research/phase6/reopened .research/phase6/Cabin06.json
+```
+
+The initial study was built under a temporary tag and copied byte for byte to Cabin06. Two builds passed separate reopen checks. Their [audit records](../../../evidence/cockpit-06/variant.json) agreed except for the binary file hash. The checks cover scene membership, parent and action assignments, transforms at frames 1, 220, 425 and 673, keyframe coordinates and handles, mesh positions, topology, material indices, UVs, packed image data, material slots and shader connectivity. The illumination test writes three presets in memory and checks their node values. The [pixel comparison](../../../evidence/cockpit-06/pixels.json) uses decoded RGB, independent of embedded PNG metadata. These tests sample the scene and do not cover every property or frame.
+
+## R4 · Daylight pigment
+
+[Daylight](daylight.py) uses one shared shader value, `C06 • Ambient finish` → `Day`. The render driver sets it to one for daytime and zero for night. It leaves the H01 lighting controls in place. The group is an art control independent of simulator time. The first four technical comparisons use the same cameras as R2. R4 includes the R3 cabin finishes.
+
+```sh
+renderCockpitStudy r4 daylight 2048 72 panel.day glass.day keys.day bezel.day edge.day rake.day bFace.day pilot.day panel.night glass.night bRight.day bLow.day
+renderCockpitStudy r4 phone 2296 76 type.sun pad.sun digits.sun window.shade faceplate.sun trim.sun type.shade faceplate.shade
+renderCockpitStudy r4 nightcheck 1560 52 panel.night glass.night
+```
+
+For the night check compare the decoded RGB arrays against the R3 memory renders from the previous section. Compare with matching seeds, light presets and resolutions.
+
+The camera track code and [sequence utility](encode.py) are for a separate, unfinished R3 camera study. The initial run paused after the webbing and the beginning of the keypad sweep. The utility expects 96 samples for each named shot. It does not form part of the daylight comparison.
