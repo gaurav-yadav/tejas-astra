@@ -34,6 +34,27 @@ Independent review found the first keycaps too coarse. R2 softens the grain and 
 
 [Matched captures](r2/captures.json) · [Angled captures](portraits/captures.json)
 
+### R3 · Inspect at 2,704 pixels
+
+[Keycap edges](close/digits.sun.jpg) · [LCD and surround](close/window.shade.jpg) · [MFD fastener and brightness knob](close/keeper.shade.jpg) · [Lower bezel and glass](close/sill.sun.jpg) · [Capture settings](close/captures.json)
+
+## R3 · Cabin finishes
+
+![Grip with highlights on moulded edges](weave/grip.sun.jpg)
+
+| Area | V80 | R3 | Alternate light |
+| --- | --- | --- | --- |
+| Grip | [Original](cabinbase/grip.sun.jpg) | [Revised](weave/grip.sun.jpg) | [Detail](weave/grip.shade.jpg) |
+| Throttle | [Original](cabinbase/power.sun.jpg) | [Revised](weave/power.sun.jpg) | [Detail](weave/power.shade.jpg) |
+| Console | [Original](cabinbase/right.rim.jpg) | [Revised](weave/right.rim.jpg) | [Detail](weave/right.sun.jpg) |
+| Shoulder buckle | [Original](cabinbase/web.sun.jpg) | [Revised](weave/web.sun.jpg) | [Detail](weave/web.rim.jpg) |
+| Harness | [Original](cabinbase/harness.sun.jpg) | [Revised](weave/harness.sun.jpg) | — |
+| Pilot view | [Original](cabinbase/pilot.day.jpg) | [Revised](weave/pilot.day.jpg) | — |
+
+The grip gained a fine pressed texture. Close review caught an overly regular weave on the shoulder straps. Mixing irregular fibres into the original webbing reduced that pattern and made the buckle insert smoother. Independent review cleared that specific issue in the revised stills. A fine grid remains on the lower strap. The angular profiles of the existing parts are unchanged.
+
+[Baseline captures](cabinbase/captures.json) · [Cabin captures](weave/captures.json)
+
 ## R1 · The keypad and display
 
 Turn the phone sideways and tap a picture for a closer look. These are Cycles renders of the V80 copy at frame 1. The display graphics are synthetic. The [interactive Mac preview](../mac-studio-05/MOBILE.md) uses a different renderer.

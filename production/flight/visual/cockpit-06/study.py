@@ -39,7 +39,10 @@ else:
     recipes=json.loads((base/'production/evidence/hardware-h01/study.json').read_text())['capture_recipes']
     if revision!='base':
         import finishes
-        finishes.apply(revision)
+        finishes.apply('r2' if revision=='r3' else revision)
+        if revision=='r3':
+            import cabin
+            cabin.apply()
     switch(1.)
     def insert(data):
         obj=bpy.data.objects.new('C06 • Study',data)

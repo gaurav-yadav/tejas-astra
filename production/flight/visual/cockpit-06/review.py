@@ -21,6 +21,7 @@ def publish(folder,views):
     dest=target/folder
     dest.mkdir(exist_ok=True,parents=True)
     results=[]
+    baseline=src/('cabinbase' if folder=='weave' else 'reference')
     for key in views:
         assert re.fullmatch('[A-Za-z0-9]+[.][a-z]+',key)
         data=json.loads((src/folder/(key+'.json')).read_text())
@@ -32,10 +33,10 @@ def publish(folder,views):
             assert a.std()>5 and a.max()>65
             data['meanRGB']=a.mean(axis=(0,1)).round(2).tolist()
             data['whiteFraction']=round(float(np.all(a>=252,axis=2).mean()),6)
-        if folder!='reference' and (src/'reference'/(key+'.json')).is_file():
-            ref=json.loads((src/'reference'/(key+'.json')).read_text())
+        if folder not in ('reference','cabinbase') and (baseline/(key+'.json')).is_file():
+            ref=json.loads((baseline/(key+'.json')).read_text())
             if all(data[t]==ref[t] for t in ('job','samples','seed','size','engine','source')):
-                with Image.open(src/'reference'/(key+'.png')) as img:
+                with Image.open(baseline/(key+'.png')) as img:
                     data['meanAbsoluteChange']=round(float(np.abs(a.astype(np.int16)-np.asarray(img)).mean()),4)
         view=dest/(key+'.jpg')
         subprocess.run(['sips','-s','format','jpeg','-s','formatOptions','94',str(path),'--out',str(view)],

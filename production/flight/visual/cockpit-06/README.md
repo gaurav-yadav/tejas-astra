@@ -38,3 +38,17 @@ renderCockpitStudy r2 matchedR2 2048 72 panel.day glass.day keys.day bezel.day e
 renderCockpitStudy r2 angledR2 2296 76 type.sun faceplate.sun pad.sun trim.sun corner.rim rotary.sun type.shade faceplate.shade
 node production/flight/testbench/test-browser.mjs --materials
 ```
+
+## R3 · Cabin and controls
+
+[Cockpit materials](cabin.py) use each object's resolved slots. The mesh defaults alone miss overrides on the grip, strap and buckle. The script makes 62 local material copies, preserves linked metallic maps and blends the original roughness with each new finish. Small Cycles bevels change edge reflections. The weave uses directional noise to avoid coherent interference with the original fabric pattern.
+
+```sh
+renderCockpitStudy base cabinbase 1856 64 grip.sun power.sun right.rim web.sun harness.sun pilot.day
+renderCockpitStudy r3 weave 1856 64 grip.sun power.sun right.rim web.sun harness.sun pilot.day web.rim grip.shade power.shade right.sun
+.venv/bin/python -B production/flight/visual/cockpit-06/check_gallery.py
+```
+
+Run [review.py](review.py) with each folder and its list of views to publish after rendering. The weave set uses cabinbase as the matched reference. [Gallery QA](check_gallery.py) checks the published JPEGs against the capture lists and tests local Markdown destinations within the gallery.
+
+For the tighter instrument details run `renderCockpitStudy r3 close 2704 92 digits.sun keeper.shade sill.sun window.shade`.
