@@ -6,9 +6,11 @@ Use **main**. First check the installed game with a stock aircraft. Save the res
 
 No download, plug-in or source check is needed for this step. Use a local note or a copy of the [stock worksheet](production/flight/testbench/WINDOWS-CHECKS.md#stock-control). If you already have the checkout and Python, you can [create that record automatically](#open-this-checkout) first.
 
-1. Note the date, Windows and DCS builds, distribution and active Saved Games profile. Start DCS fresh. Choose a simple existing single-player mission with an installed free aircraft as the first aircraft. Record the mission, map, start state and whether you can enter the player seat.
+1. Choose a local session ID such as `stock-01` or use the generated run folder name. Note the date, Windows and DCS builds, distribution and active Saved Games profile. Start DCS fresh. Choose a simple existing single-player mission with an installed free aircraft as the first aircraft. Record the mission, map, start state and whether you can enter the player seat.
 2. Press and release a bound keyboard control and record the visible response. Check a physical axis separately if available, including its return to centre. If there is no controller, mark only the device check **BLOCKED**. Keep the existing bindings.
 3. Note a changing cockpit reading with its label, units and the change you observed. Capture the cockpit and exterior in the same state. Reload the mission, repeat the input check and note new errors in the baseline log. Keep captures, logs and personal paths local.
+
+After the reload check, close DCS. Before the next launch, keep a local copy of [`dcs.log`](https://www.digitalcombatsimulator.com/en/support/faq/support_ticket/) from `Saved Games\<active DCS profile>\Logs`. Confirm that its timestamp matches this run. Label the copy with your session ID. If you cannot identify the right log, mark that evidence as missing. Avoid copying the log into tracked files.
 
 If the stock aircraft fails, record the exact step and diagnose that before attributing any failure to Tejas. If it works, carry these observations forward as step 1 below. This test checks the host only.
 
@@ -20,9 +22,9 @@ The next dependency is a separate, permitted test aircraft with a working player
 
 ## Open this checkout
 
-For the project checks, read [AGENTS.md](AGENTS.md), [production plan](production/MASTER_PLAN.md), [current progress](production/PROGRESS.md) and [Windows guide](production/flight/WINDOWS.md). If you need the files, use the [smaller checkout](production/flight/WINDOWS.md#1-verify-the-checkout) or a shallow clone of main. Leave any older checkout with local work intact. The historical Windows branch at `985a1b58` predates V80.
+For the project checks, read [AGENTS.md](AGENTS.md), [production plan](production/MASTER_PLAN.md), [current progress](production/PROGRESS.md) and [Windows guide](production/flight/WINDOWS.md). For an [existing checkout](production/flight/WINDOWS.md#existing-checkout), confirm the remote and fast-forward clean main before checking files. For a [fresh checkout](production/flight/WINDOWS.md#fresh-checkout), choose the smaller selection or a shallow clone of main. Leave any older checkout with local work intact. The historical Windows branch at `985a1b58` predates V80.
 
-For one new local session run these commands in PowerShell from the repository root. If you already have a worksheet for this build and session, keep using it and omit `--new`.
+For one new local session run these commands in PowerShell from the repository root. If you already have a worksheet for this build and session, keep using it and omit `--new`. If `py -3 --version` is unavailable, use `python` if it runs Python 3, or check for [a Python executable alongside Blender](production/flight/WINDOWS.md#using-an-existing-python-executable).
 
 ```powershell
 git status --short --branch
@@ -35,14 +37,14 @@ py -3 -B .\production\flight\windows\start.py --new
 if ($LASTEXITCODE -ne 0) { throw "Read the handoff error before using the source" }
 ```
 
-Use `python -B` if that is your Python 3 command. The [starter](production/flight/windows/start.py) checks V80 against the saved record and compares the module with the reviewed Lua file hashes. It creates a fresh ignored `build/windows/run-…` folder with `SOURCE.json` and **RESULTS.md**. Omit `--new` for a read-only check. No game files, logs, settings or installations are touched. Check the printed commit and local changes. A missing Git revision must be recorded manually.
+The [starter](production/flight/windows/start.py) checks V80 against the saved record and compares the module with the reviewed Lua file hashes. It creates a fresh ignored `build/windows/run-…` folder with `SOURCE.json` and **RESULTS.md**. Omit `--new` for a read-only check. No game files, logs, settings or installations are touched. Check the printed commit and local changes. A missing Git revision must be recorded manually.
 
 ## Work down this card
 
 | Order | Run | Evidence to keep in the local run |
 | --- | --- | --- |
 | 1 | **Stock control.** Use the [DCS-only check](#start-with-dcs-alone) and [stock rows](production/flight/testbench/WINDOWS-CHECKS.md#stock-control). | Carry over the exact session ID and observations if already tested. Save the original baseline log. |
-| 2 | **Independent player test.** Use a permitted test package with a distinct ID. Follow the [provider tests](production/flight/FIRST_FLIGHT.md#2-decide-what-to-reuse). Test flight and avionics dependencies separately. | Distinguish discovery, editor placement, player entry, command delivery and actual control. Repeat after a full restart with the test aircraft first. Record the first unmet dependency. |
+| 2 | **Independent player test.** Follow the [separate package checks](production/flight/FIRST_FLIGHT.md#1-establish-a-control-case) for a distinct aircraft ID and input profile, then the [provider tests](production/flight/FIRST_FLIGHT.md#2-decide-what-to-reuse). Test flight and avionics dependencies separately. | Distinguish discovery, editor placement, player entry, command delivery and actual control. Repeat after a full restart with the test aircraft first. Record the first unmet dependency. |
 | 3 | **Combined test.** Use a simple permitted exterior and the minimum live cockpit in the same test aircraft. Run the [integration check](production/flight/FIRST_FLIGHT.md#integration-check-before-the-tejas-export). | Record input press, release, axis signs, live units, zero, missing data and recovery. Check the independent aircraft on both starts. A borrowed cockpit alone cannot establish player flight. |
 | 4 | **Exporter control.** If the supported Windows tools and samples are available, verify the matching exporter example, then a separate asymmetric sample. This tool check can run in parallel with 2–3. | Record Blender, exporter and viewer versions. Check axes, scale, ground reference, transparency and a moving child. Review [handoff risks](production/flight/studio/HANDOFF.md) and the [export guide](.agents/skills/dcs-export/SKILL.md). |
 | 5 | **Tejas load.** After the combined test and exporter control pass, work on a separate aircraft copy. Follow the [conversion checklist](production/flight/FIRST_FLIGHT.md#4-bring-in-the-reviewed-exterior). Keep the known inputs and flight provider fixed. | Check the clean shape and [moving parts](production/flight/windows/MOTION.md) in the viewer, then in the test package. Select Tejas first after launch. Capture actual exterior, seated view, instrument state, motion and any new log errors. |

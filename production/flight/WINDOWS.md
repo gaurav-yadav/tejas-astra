@@ -12,6 +12,37 @@ The [Mac input study](module/README.md) tests the device callbacks through a moc
 
 ## 1. Verify the checkout
 
+### Existing checkout
+
+First check whether you have a clean copy of `main` from [this repository](https://github.com/gaurav-yadav/tejas-astra). A matching V80 hash alone can pass on an older revision with an incomplete handoff. From the checkout root, the following PowerShell block checks the origin and branch, then advances only by fast-forward. It never switches branches or discards edits.
+
+```powershell
+& {
+    if (-not (Test-Path -LiteralPath .git)) { throw "Start at the checkout root" }
+    $remote = git remote get-url origin
+    if ($LASTEXITCODE -ne 0 -or $remote -notmatch '^(https://github\.com/|git@github\.com:)gaurav-yadav/tejas-astra(\.git)?/?$') { throw "Check the origin" }
+    $branch = git branch --show-current
+    if ($LASTEXITCODE -ne 0 -or $branch -cne "main") { throw "Use a separate checkout of main" }
+    $changes = git status --porcelain
+    if ($LASTEXITCODE -ne 0 -or $changes) { throw "Keep this checkout intact" }
+    git fetch --no-tags origin refs/heads/main:refs/remotes/origin/main
+    if ($LASTEXITCODE -ne 0) { throw "Cannot confirm the current main" }
+    git merge-base --is-ancestor HEAD origin/main
+    if ($LASTEXITCODE -ne 0) { throw "Keep local commits and use a separate checkout" }
+    git merge --ff-only --no-overwrite-ignore origin/main
+    if ($LASTEXITCODE -ne 0) { throw "Could not fast-forward" }
+    $head = git rev-parse HEAD
+    if ($LASTEXITCODE -ne 0) { throw "Cannot read HEAD" }
+    $tip = git rev-parse origin/main
+    if ($LASTEXITCODE -ne 0 -or $head -ne $tip) { throw "Check the revision" }
+    Write-Output "Verified main at $head"
+}
+```
+
+On success reopen the updated [session card](../../WINDOWS_START.md#open-this-checkout). For an older sparse checkout, compare `git sparse-checkout list` with the selection below. If a step fails or an older selection lacks files, keep that checkout intact and use a fresh sibling folder. Do not reset local work. Without network access you can still run the stock control and record your local revision as unconfirmed.
+
+### Fresh checkout
+
 **New checkout for testing.** In PowerShell use a short, unused local path outside the game. For the smaller option, use a Git version with partial clone and sparse checkout support. This selects the V80 master, flight sources, review records and key images. It omits most historical galleries and films. Run the complete sparse command before checking the project.
 
 ```powershell
@@ -45,13 +76,28 @@ py -3 -B .\production\check.py --gate 5
 py -3 -B .\production\flight\windows\start.py
 ```
 
-Both options skip the old checkpoint history. For an existing clean checkout of main, use `git pull --ff-only origin main`. To expand the smaller checkout later, run `git sparse-checkout disable` in that checkout with network access and space for the full tree. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, download the [current root file](https://github.com/gaurav-yadav/tejas-astra/blob/main/Tejas-Mk1.blend). The [exterior log](../evidence/mk1-exterior/README.md) lists the revisions. A standalone Blender download is insufficient for the source checks.
+Both clone options skip the old checkpoint history. To expand the smaller checkout later, run `git sparse-checkout disable` in that checkout with network access and space for the full tree. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, download the [current root file](https://github.com/gaurav-yadav/tejas-astra/blob/main/Tejas-Mk1.blend). The [exterior log](../evidence/mk1-exterior/README.md) lists the revisions. A standalone Blender download is insufficient for the source checks.
 
 **Optional visual studies.** The smaller selection includes [six matched aircraft views](../evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views). Open the viewer from disk. For the [distance comparison](../evidence/mac-distance-07/README.md) and earlier cockpit studies, add `git sparse-checkout add production/evidence/mac-distance-07 production/evidence/cockpit-06` from the checkout root.
 
 **Optional Mac bench assets.** The smaller selection covers the Python handoff. The archived browser replay and the bench's earlier gear footage need additional files. To reproduce those offline tests in a compatible environment, expand that checkout from its root with `git sparse-checkout add production/evidence/mac-integration-03/review-08h production/evidence/mac-cycle-30`. See [replay instructions](testbench/REPLAY.md). Node and a separate Lua runtime are unnecessary for the Windows source check or stock test.
 
 The baseline SHA-256 is `09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd`. PowerShell may show uppercase letters. The checker uses standard Python 3 libraries. If your Python 3 command is `python`, substitute it for `py -3`. The original Mac virtual environment is unnecessary. Expect P5 to pass on record and P6 to have 0 of 21 groups ready. This verifies the saved review records and files.
+
+### Using an existing Python executable
+
+If neither `py -3` nor `python` runs Python 3, look for `python.exe` under the Blender version folder, for example in `python\bin`. Use it only if present. In PowerShell, paste its full path without surrounding quotes at the prompt below. No PATH change or installation is needed.
+
+```powershell
+$python = Read-Host 'Full path to the existing python.exe'
+if (-not (Test-Path -LiteralPath $python -PathType Leaf)) { throw "Check the executable path" }
+& $python -B --version
+if ($LASTEXITCODE -ne 0) { throw "Could not run Python" }
+```
+
+Confirm it prints Python 3. In the [first-session commands](../../WINDOWS_START.md#open-this-checkout), replace both occurrences of `py -3` with `& $python` and keep `-B`. Use the same substitution for the optional [assembled preview](../evidence/cockpit-07/ASSEMBLY.md#make-the-copy). If no interpreter is available, use the manual stock worksheet and inspect V80 in Blender.
+
+On the Mac, Blender 5.1.1’s own Python 3.13.9 ran the P5 check, verified a fresh sparse checkout, generated a local worksheet and passed the 17 starter and preflight tests. The executable location and these commands still need checking on the Windows machine.
 
 ## 2. Establish the Windows control case
 
