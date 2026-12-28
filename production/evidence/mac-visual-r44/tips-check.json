@@ -1,0 +1,35 @@
+{
+  "source": "846c92c125ac0fa78fa4470ed362c2f431d4e43af2bdf198f5e5d50abf871921",
+  "film": "81ccbf7b5968b80f9dd51dbb3fb4448c553a6ed8e7a99c87e9d860912452ea2f",
+  "offline": true,
+  "stats": {
+    "390": {
+      "count": 97,
+      "holds": 9,
+      "chapters": 9,
+      "innerWidth": 390
+    },
+    "1470": {
+      "count": 97,
+      "holds": 9,
+      "chapters": 9,
+      "innerWidth": 1470
+    }
+  },
+  "play": {
+    "forward": {
+      "end": 445,
+      "decoded": 132,
+      "dropped": 0,
+      "wall_ms": 4115
+    },
+    "reverse": {
+      "end": 349,
+      "decoded": 137,
+      "dropped": 0,
+      "wall_ms": 4040
+    }
+  },
+  "seek": 18,
+  "note": "Chrome headless on this machine under render load. Browser decode and drop counts include seeks. Source frame and movie checks are in decode.json."
+}

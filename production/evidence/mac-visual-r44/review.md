@@ -2,6 +2,10 @@
 
 [Moving edge comparison](review.html#highR/pair) · [Starboard reference](review.html#bankR/three/marks) · [Port reference](review.html#bankL/three/marks) · [Blender copy](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r44/Tejas-Mk1-visual-r44.blend) · [Previous](../mac-visual-r43/review.md)
 
+[Play the matched wingtip comparison](tips.html) · [Forward](forward.mp4) · [Reverse](reverse.mp4) · [Frame 410](stills/0410.webp) · [Decode check](decode.json)
+
+Compare r43 on the left with r44 on the right. Watch the starboard edge from above and the port edge from below through frames 349–445. Pause at 410 to see where the fixed sliver used to extend below the moving edge. This is an archived Blender comparison. For the current aircraft, use the [V80 review](../mk1-exterior/log/V80.md).
+
 ## Why this changed
 
 The [36 flight study](../mac-flight-36/opening.md) showed a narrow stationary projection when the outer edge moved. It persisted through [43](../mac-visual-r43/study.json). Near the tip, a thin part of the fixed wing extended all the way to the aft corner and the moving edge stopped inboard of it. A narrow bevel followed that extension. The earlier coloured lenses also looked like tiny slivers rather than broad panels wrapping the leading corner.

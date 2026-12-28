@@ -1,0 +1,105 @@
+{
+ "sources": {
+  "43": "3bc99225aca8c888c1e82e6e3385070b3f66d8693509c2358f22176943f3825d",
+  "44": "9e5c3157dd160d885ad82297eb703c7e9d7451957bb4c58b73f21d54635d5fc6"
+ },
+ "encode": "81ccbf7b5968b80f9dd51dbb3fb4448c553a6ed8e7a99c87e9d860912452ea2f",
+ "decoder": "936c593656bec656a4781687a36ea634937462459cdf0473f7c2d59c42b30471",
+ "results": {
+  "forward": {
+   "sha256": "b096bf5a0480df610c30453620fd376eba9bbb4a0df21ca7454859e27757a386",
+   "frame_count": 97,
+   "max_timestamp_error_seconds": 3.33333333379926e-07,
+   "raster_per_tile": [
+    400,
+    225
+   ],
+   "views": {
+    "highR43": {
+     "count": 97,
+     "mean_absolute_rgb": 2.3084,
+     "worst_mean": 2.3512,
+     "worst_mean_frame": 382,
+     "largest_single_channel_error": 38,
+     "most_channels_over_20_fraction": 0.0002741,
+     "most_over_20_frame": 445
+    },
+    "highR44": {
+     "count": 97,
+     "mean_absolute_rgb": 2.3153,
+     "worst_mean": 2.3589,
+     "worst_mean_frame": 384,
+     "largest_single_channel_error": 38,
+     "most_channels_over_20_fraction": 0.0002815,
+     "most_over_20_frame": 445
+    },
+    "lowL43": {
+     "count": 97,
+     "mean_absolute_rgb": 2.2809,
+     "worst_mean": 2.3135,
+     "worst_mean_frame": 445,
+     "largest_single_channel_error": 30,
+     "most_channels_over_20_fraction": 7.78e-05,
+     "most_over_20_frame": 385
+    },
+    "lowL44": {
+     "count": 97,
+     "mean_absolute_rgb": 2.287,
+     "worst_mean": 2.3181,
+     "worst_mean_frame": 445,
+     "largest_single_channel_error": 30,
+     "most_channels_over_20_fraction": 7.78e-05,
+     "most_over_20_frame": 361
+    }
+   }
+  },
+  "reverse": {
+   "sha256": "1f7fc2fb08f7f535d2d2573dfb87b292b98334f53f049234d76d5fe00acc3a10",
+   "frame_count": 97,
+   "max_timestamp_error_seconds": 3.33333333379926e-07,
+   "raster_per_tile": [
+    400,
+    225
+   ],
+   "views": {
+    "highR43": {
+     "count": 97,
+     "mean_absolute_rgb": 2.3078,
+     "worst_mean": 2.3506,
+     "worst_mean_frame": 369,
+     "largest_single_channel_error": 38,
+     "most_channels_over_20_fraction": 0.0002741,
+     "most_over_20_frame": 349
+    },
+    "highR44": {
+     "count": 97,
+     "mean_absolute_rgb": 2.3143,
+     "worst_mean": 2.3612,
+     "worst_mean_frame": 362,
+     "largest_single_channel_error": 38,
+     "most_channels_over_20_fraction": 0.0002815,
+     "most_over_20_frame": 349
+    },
+    "lowL43": {
+     "count": 97,
+     "mean_absolute_rgb": 2.2803,
+     "worst_mean": 2.3135,
+     "worst_mean_frame": 349,
+     "largest_single_channel_error": 30,
+     "most_channels_over_20_fraction": 7.78e-05,
+     "most_over_20_frame": 397
+    },
+    "lowL44": {
+     "count": 97,
+     "mean_absolute_rgb": 2.2873,
+     "worst_mean": 2.3181,
+     "worst_mean_frame": 349,
+     "largest_single_channel_error": 30,
+     "most_channels_over_20_fraction": 7.41e-05,
+     "most_over_20_frame": 433
+    }
+   }
+  }
+ },
+ "limit": "Half-size RGB check for ordered transfer and tile pairing. Inspect the moving surfaces separately."
+}
