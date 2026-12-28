@@ -89,6 +89,22 @@ def evidence(paths):
     return records
 
 
+# Only the part copied into a new local run is pinned. Updating it is a
+# deliberate review of the blank form, never a way to reuse a filled record.
+BLANK_SESSION = "c9f72ee9cc1a2c3e04acd1d766a99b5fd65a4916a4d3d1d8915f045fdd71ca1f"
+
+
+def blank_session(text):
+    """Return the reviewed empty form, with identical line endings on both hosts."""
+    lines = text.splitlines()
+    heading = "## Test session"
+    require(lines.count(heading) == 1, "Missing or repeated Test session in WINDOWS-CHECKS.md")
+    form = "\n".join(lines[lines.index(heading):]) + "\n"
+    require(hashlib.sha256(form.encode("utf-8")).hexdigest() == BLANK_SESSION,
+            "WINDOWS-CHECKS.md differs from the reviewed blank form. Keep observations in local RESULTS.md.")
+    return form
+
+
 def inspect(paths):
     production = ROOT / "production"
     checker = runpy.run_path(str(regular(production / "check.py")))
@@ -99,7 +115,10 @@ def inspect(paths):
     scope = sorted(row["id"] for row in registry["components"] if row["from"] <= 6)
     require({"edm", "lod", "state"} <= set(scope), "P6 is missing edm, lod or state")
     for doc in DOCS:
-        require(read(production / doc).strip(), f"Blank handoff document {doc}")
+        text = read(production / doc)
+        require(text.strip(), f"Blank handoff document {doc}")
+        if doc == "flight/testbench/WINDOWS-CHECKS.md":
+            blank_session(text)
     require(SOURCE in read(production / DOCS[0]).lower(), "Windows guide lacks the V80 digest")
     log = json.loads(read(production / "evidence/mk1-exterior/log/V80.json"))
     inventory = json.loads(read(production / "evidence/mac-studio-05/final/inventory.json"))

@@ -57,9 +57,24 @@ class WindowsStart(unittest.TestCase):
         results = first / "RESULTS.md"
         self.assertEqual(json.loads((first / "SOURCE.json").read_text(encoding="utf-8")), report)
         text = results.read_text(encoding="utf-8")
-        for row in ("Stock player", "Stock keyboard", "Stock indication", "Stock views", "Stock reload",
+        for row in ("Stock player", "Stock keyboard", "Stock controller", "Stock indication", "Stock views",
+                    "Stock reload", "Active Saved Games profile",
                     "Combined integration", "Asymmetric sample", "Optional v0.2", "Runway"):
             self.assertIn("| " + row, text)
+        sections = text.split("## ")[1:]
+        self.assertEqual([section.splitlines()[0] for section in sections],
+                         ["Test session", "Stock control", "Host and input evidence", "First-flight evidence"])
+        for i, section in enumerate(sections):
+            rows = [line.strip("|").split("|") for line in section.splitlines() if line.startswith("| ")][2:]
+            self.assertEqual(len(rows), [13, 6, 7, 14][i])
+            for row in rows:
+                cells = [cell.strip() for cell in row]
+                self.assertEqual(len(cells), 2 if i == 0 else 4)
+                self.assertEqual(cells[-1], "—")
+                self.assertTrue(all(cells))
+                if i:
+                    self.assertEqual(cells[0].startswith("Stock "), i == 1)
+                    self.assertTrue(cells[2] == "UNVERIFIED" or cells[2].startswith("BLOCKED pending "))
         self.assertIn("Process restart", text)
         self.assertIn("windows/MOTION.md", text)
         # Resolve from a generated run, not the testbench template's folder.

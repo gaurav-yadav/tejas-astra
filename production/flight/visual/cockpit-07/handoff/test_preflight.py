@@ -19,6 +19,26 @@ class Handoff(unittest.TestCase):
         self.assertEqual(set(report["evidence"]), set(p.VIEWS) | {"runtime_log"})
         self.assertIn("UNVERIFIED", report["runtime"])
 
+    def test_reject_incomplete_or_filled_in_template_before_creating_a_run(self):
+        original = p.read
+        path = p.ROOT / "production/flight/testbench/WINDOWS-CHECKS.md"
+        text = original(path)
+        profile = next(row for row in text.splitlines() if row.startswith("| Active Saved Games"))
+        candidate = next(row for row in text.splitlines() if row.startswith("| Candidate source"))
+        keyboard = next(row for row in text.splitlines() if row.startswith("| Stock keyboard"))
+        self.assertEqual(p.blank_session(text), p.blank_session(text.replace("\n", "\r\n")))
+        for damaged in ("nonblank but no test card", text.replace("## Test session", "## Wrong"),
+                        text + "\n## Stock control", text.replace("Stock controller", "Stock keyboard"),
+                        text.replace("| UNVERIFIED |", "| PASS |", 1), text.replace(profile, ""),
+                        text[:text.index("## First-flight evidence") + len("## First-flight evidence")],
+                        text.replace(candidate, "").replace(keyboard, keyboard + "\n" + candidate),
+                        text.replace(candidate, candidate.replace("—", "PASS · HOST-01")),
+                        text.replace(keyboard, "| Stock keyboard | UNVERIFIED | — |")):
+            with self.subTest(fragment=damaged[-20:]), redirect_stderr(StringIO()) as error, \
+                    patch.object(p, "read", side_effect=lambda file: damaged if file == path else original(file)):
+                self.assertEqual(p.main(["--json"]), 2)
+                self.assertIn("WINDOWS-CHECKS.md", json.loads(error.getvalue())["error"])
+
     def test_partial_is_never_complete(self):
         log = str(p.ROOT / "production/flight/WINDOWS.md")
         with redirect_stdout(StringIO()) as output:

@@ -6,7 +6,7 @@
 
 ## Check the source tree
 
-For the standard Windows start use the [start card](../../../WINDOWS_START.md) and Python 3. The following in-depth source review is optional. From the repository root on either host, use Node.js 24. The first command checks the candidate without running any of its Lua. The second returns the same result as JSON. The third exercises negative cases in memory.
+The [stock control](#stock-control) can run with DCS alone. Use the [start card](../../../WINDOWS_START.md) and Python 3 for project verification. The following in-depth source review is optional. From the repository root on either host, use Node.js 24. The first command checks the candidate without running any of its Lua. The second returns the same result as JSON. The third exercises negative cases in memory.
 
 ```sh
 node production/flight/testbench/preflight.mjs
@@ -18,7 +18,7 @@ Exit code 0 means the source checks passed. Exit code 1 means the inspection fai
 
 The checker expects nine Lua files with exact spelling, including the folder name, profile directories and registered module ID. It rejects extra files and folders inside the package, links, invalid UTF-8, empty sources, Windows filename conflicts and unresolved references in the current literal Lua path conventions. It does not parse all Lua syntax or predict runtime loading. Run the [full offline checks](README.md#run-the-checks) separately to test callbacks and profile consistency. Resolve any differences in the source tree before recording a candidate for later review.
 
-To create a local worksheet with the source revision, V80 identity and exact Lua file hashes, run `py -3 -B production/flight/windows/start.py --new` from the repository root. This requires Python and no Node installation. The [start guide](../../../WINDOWS_START.md) explains the first session. Edit the resulting `RESULTS.md` under `build/windows/`. This tracked document remains the blank template.
+If you already made a worksheet for this build and session, use that record. To create one with the source revision, V80 identity and exact Lua file hashes, run `py -3 -B production/flight/windows/start.py --new` from the repository root. This requires Python and no Node installation. The [start guide](../../../WINDOWS_START.md) explains the first session. Edit the resulting `RESULTS.md` under `build/windows/`. This tracked document remains the blank template.
 
 ## Test session
 
@@ -30,6 +30,7 @@ Use a fresh copy of this record for each build or dependency change. Keep raw lo
 | Commit from `git rev-parse HEAD` and local changes | — |
 | Python version, source check status, optional Node version and review result | — |
 | Windows build, DCS version and distribution | — |
+| Active Saved Games profile label and baseline log ID | — |
 | Free control aircraft, test mission, dependencies | — |
 | Authorised test package ID and revision, if available | — |
 | Keyboard and physical controller model, profile and calibration | — |
@@ -46,12 +47,13 @@ Use an existing, simple single-player mission with a free aircraft you have inst
 | Check | Record what happened | Initial status | Result and evidence ID |
 | --- | --- | --- | --- |
 | Stock player | First aircraft selected, mission ID, start condition, occupied player seat | UNVERIFIED | — |
-| Stock keyboard and controller | A press and release, an axis move and return to centre, observed control response | UNVERIFIED | — |
+| Stock keyboard | Bound key, response on press and release | UNVERIFIED | — |
+| Stock controller | Device, bound axis, response on movement and return to centre. Mark BLOCKED if unavailable. | UNVERIFIED | — |
 | Stock indication | One changing cockpit reading, label, units and corresponding input or state | UNVERIFIED | — |
 | Stock views | Cockpit and outside captures of the same aircraft and state | UNVERIFIED | — |
 | Stock reload | Reload the same mission. Repeat the control check. Record any new errors in the baseline log. | UNVERIFIED | — |
 
-Keep these results separate from Tejas. A stock failure calls for host diagnosis. The independent exporter sample can run even if a player package is missing.
+Keep these results separate from Tejas. A stock failure calls for host diagnosis. A missing controller leaves physical input unverified. Continue the keyboard and other independent checks. The independent exporter sample can run even if a player package is missing.
 
 ## Host and input evidence
 

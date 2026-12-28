@@ -9,7 +9,7 @@ The first demonstration should let a player select a clean Tejas from a fresh DC
 
 ## 1. Establish a control case
 
-Record the exact DCS version, distribution, Windows host, input device, installed dependencies and test mission. [2.9.33.31054.1](https://www.digitalcombatsimulator.com/en/news/changelog/release/2.9.33.31054.1/) is the research baseline. Use the actual installed build for the verdict.
+Start with the [DCS-only check](../../WINDOWS_START.md#start-with-dcs-alone). Record the exact DCS version, distribution, Windows host, active profile, input device, installed dependencies and test mission. [2.9.33.31054.1](https://www.digitalcombatsimulator.com/en/news/changelog/release/2.9.33.31054.1/) is the research baseline. Use the actual installed build for the verdict.
 
 - [ ] Verify an unmodified free aircraft works in a simple single-player mission. Check cockpit and outside views, basic inputs and the game log. This separates a host or controller problem from a mod issue.
 - [ ] After passing the [stock checks](testbench/WINDOWS-CHECKS.md#stock-control), use a separate, authorised test package with a unique aircraft identity and input profile. The [A-4E-C documentation](https://github.com/Community-A-4E/community-a4e-c/blob/3576a7ed03ddcef80383c2fc4d1b026fc74c603d/README.md#L79-L91) illustrates the per-user `Saved Games → DCS → Mods → aircraft` convention. No core-file changes.

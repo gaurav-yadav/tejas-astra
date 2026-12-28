@@ -1,6 +1,18 @@
 # Tejas Mk1 · First session on Windows
 
-Use **main**. The first result you can get with this checkout and DCS is a repeatable **stock aircraft control test**. Confirm player entry, controls, a live indication and reload. Save the evidence even if that is all you can run.
+Use **main**. First check the installed game with a stock aircraft. Save the result even if that is all you can run.
+
+## Start with DCS alone
+
+No download, plug-in or source check is needed for this step. Use a local note or a copy of the [stock worksheet](production/flight/testbench/WINDOWS-CHECKS.md#stock-control). If you already have the checkout and Python, you can [create that record automatically](#open-this-checkout) first.
+
+1. Note the date, Windows and DCS builds, distribution and active Saved Games profile. Start DCS fresh. Choose a simple existing single-player mission with an installed free aircraft as the first aircraft. Record the mission, map, start state and whether you can enter the player seat.
+2. Press and release a bound keyboard control and record the visible response. Check a physical axis separately if available, including its return to centre. If there is no controller, mark only the device check **BLOCKED**. Keep the existing bindings.
+3. Note a changing cockpit reading with its label, units and the change you observed. Capture the cockpit and exterior in the same state. Reload the mission, repeat the input check and note new errors in the baseline log. Keep captures, logs and personal paths local.
+
+If the stock aircraft fails, record the exact step and diagnose that before attributing any failure to Tejas. If it works, carry these observations forward as step 1 below. This test checks the host only.
+
+## What the project provides
 
 The next dependency is a separate, permitted test aircraft with a working player slot. This checkout supplies neither that package nor test missions. If you have no suitable example, record the missing dependency at step 2. You can still test installed exporter tools with their own samples at step 4. Tejas flight and takeoff come later.
 
@@ -8,13 +20,15 @@ The next dependency is a separate, permitted test aircraft with a working player
 
 ## Open this checkout
 
-Read [AGENTS.md](AGENTS.md), [production plan](production/MASTER_PLAN.md), [current progress](production/PROGRESS.md) and [Windows guide](production/flight/WINDOWS.md). If you need the files, use the [smaller checkout](production/flight/WINDOWS.md#1-verify-the-checkout) or a shallow clone of main. Leave any older checkout with local work intact. The historical Windows branch at `985a1b58` predates V80.
+For the project checks, read [AGENTS.md](AGENTS.md), [production plan](production/MASTER_PLAN.md), [current progress](production/PROGRESS.md) and [Windows guide](production/flight/WINDOWS.md). If you need the files, use the [smaller checkout](production/flight/WINDOWS.md#1-verify-the-checkout) or a shallow clone of main. Leave any older checkout with local work intact. The historical Windows branch at `985a1b58` predates V80.
 
-In PowerShell, from the repository root, run
+For one new local session run these commands in PowerShell from the repository root. If you already have a worksheet for this build and session, keep using it and omit `--new`.
 
 ```powershell
 git status --short --branch
+if ($LASTEXITCODE -ne 0) { throw "Check the Git checkout" }
 git rev-parse HEAD
+if ($LASTEXITCODE -ne 0) { throw "Check the current revision" }
 py -3 -B .\production\check.py --gate 5
 if ($LASTEXITCODE -ne 0) { throw "Check the recorded exterior evidence" }
 py -3 -B .\production\flight\windows\start.py --new
@@ -27,7 +41,7 @@ Use `python -B` if that is your Python 3 command. The [starter](production/fligh
 
 | Order | Run | Evidence to keep in the local run |
 | --- | --- | --- |
-| 1 | **Stock control.** Use the [stock test rows](production/flight/testbench/WINDOWS-CHECKS.md#stock-control) in your local worksheet. Note Windows, DCS build and distribution, active Saved Games profile, installed free aircraft, map and input device. In a new DCS process select the free aircraft first. | Mission ID, seat entry, keyboard and physical controls, live readings, external view and mission reload. Keep a baseline log. A stock failure needs diagnosis first. |
+| 1 | **Stock control.** Use the [DCS-only check](#start-with-dcs-alone) and [stock rows](production/flight/testbench/WINDOWS-CHECKS.md#stock-control). | Carry over the exact session ID and observations if already tested. Save the original baseline log. |
 | 2 | **Independent player test.** Use a permitted test package with a distinct ID. Follow the [provider tests](production/flight/FIRST_FLIGHT.md#2-decide-what-to-reuse). Test flight and avionics dependencies separately. | Distinguish discovery, editor placement, player entry, command delivery and actual control. Repeat after a full restart with the test aircraft first. Record the first unmet dependency. |
 | 3 | **Combined test.** Use a simple permitted exterior and the minimum live cockpit in the same test aircraft. Run the [integration check](production/flight/FIRST_FLIGHT.md#integration-check-before-the-tejas-export). | Record input press, release, axis signs, live units, zero, missing data and recovery. Check the independent aircraft on both starts. A borrowed cockpit alone cannot establish player flight. |
 | 4 | **Exporter control.** If the supported Windows tools and samples are available, verify the matching exporter example, then a separate asymmetric sample. This tool check can run in parallel with 2–3. | Record Blender, exporter and viewer versions. Check axes, scale, ground reference, transparency and a moving child. Review [handoff risks](production/flight/studio/HANDOFF.md) and the [export guide](.agents/skills/dcs-export/SKILL.md). |

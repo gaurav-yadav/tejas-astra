@@ -71,10 +71,10 @@ def inspect():
 
 
 def worksheet(report):
-    text = (FLIGHT / "testbench/WINDOWS-CHECKS.md").read_text(encoding="utf-8")
-    start = text.index("## Test session")
+    text = (FLIGHT / "testbench/WINDOWS-CHECKS.md").read_text(encoding="utf-8-sig")
+    form = runpy.run_path(str(PREFLIGHT))["blank_session"](text)
     # The session lives in build/windows/<run>, three levels below the root.
-    checks = text[start:].replace("](../", "](../../../production/flight/")
+    checks = form.replace("](../", "](../../../production/flight/")
     changes = {True: "yes", False: "no", None: "unknown"}[report["local_changes"]]
     return f"""# Tejas Mk1 · Local run
 
@@ -129,7 +129,7 @@ def main(argv=None):
     print("Windows and DCS untested by this command. No flyable module is included.")
     if dest:
         print("Local run:", (dest / "RESULTS.md").as_posix())
-    print("Next: follow WINDOWS_START.md and record the stock-aircraft test in RESULTS.md.")
+    print("Next: follow WINDOWS_START.md. Use one local record for the session and stock-aircraft test.")
     return 0
 
 
