@@ -138,8 +138,25 @@ else:
         r.filepath=str(image)
         start=time.monotonic()
         bpy.context.view_layer.update()
+        # Match the actual lighting and colour settings independently of job names.
+        def pose(obj):
+            return [list(row) for row in obj.matrix_basis]
+        optics=cam.data
+        view=scene.view_settings
+        settings=dict(frame=scene.frame_current,pose=pose(cam),lens=optics.lens,
+                      film=[optics.sensor_fit,optics.sensor_width,optics.shift_x,optics.shift_y],
+                      dof=[optics.dof.use_dof,optics.dof.focus_distance,optics.dof.aperture_fstop,
+                           optics.dof.aperture_blades] if close else [False],
+                      world=scene.world.name,lights=[
+                          [o.data.type,pose(o),list(o.data.color),o.data.energy,o.data.shape,
+                           o.data.size,o.data.size_y] for o in lamps],
+                      grade=[view.view_transform,view.look,view.exposure,view.gamma],
+                      panel=backlight.looks['dark' if dark else 'day'],
+                      cycles=[c.use_denoising,c.adaptive_threshold,c.max_bounces,c.diffuse_bounces,
+                              c.glossy_bounces,c.sample_clamp_indirect])
+        recipe=hashlib.sha256(json.dumps(settings,sort_keys=True).encode()).hexdigest()
         bpy.ops.render.render(write_still=True)
-        info=dict(source=expected,revision=revision,job=job,engine=r.engine,seed=c.seed,
+        info=dict(source=expected,recipe=recipe,revision=revision,job=job,engine=r.engine,seed=c.seed,
                   size=[r.resolution_x,r.resolution_y],samples=c.samples,
                   sha256=sha(image),elapsed=round(time.monotonic()-start,2))
         if revision=='reopen':

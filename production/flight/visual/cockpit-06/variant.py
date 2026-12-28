@@ -89,6 +89,30 @@ def graphs():
         data[m.name]=digest([nodes,links])
     return data
 
+def palette(materials):
+    """Check colour values and shader operations as well as graph connectivity."""
+    import daylight
+    def value(sock):
+        v=getattr(sock,'default_value',None)
+        if isinstance(v,bpy.types.ID):return name(v)
+        if v is None or isinstance(v,(str,float,int)):return v
+        return list(v)
+    def settings(n):
+        attrs=('blend_type','operation','uv_map','attribute_name','use_clamp','data_type',
+               'noise_dimensions','distribution','interpolation','extension')
+        knobs={k:getattr(n,k) for k in attrs if hasattr(n,k)}
+        knobs['inputs']=[(s.identifier,value(s)) for s in n.inputs if not s.is_linked]
+        if n.type in ('VALUE','RGB'):knobs['outputs']=[value(s) for s in n.outputs]
+        return knobs
+    trees={m:bpy.data.materials[m].node_tree for m in materials}
+    trees[daylight.controls]=bpy.data.node_groups[daylight.controls]
+    data={}
+    for key,t in trees.items():
+        wires=sorted((l.from_node.name,l.from_socket.identifier,l.to_node.name,l.to_socket.identifier)
+                     for l in t.links)
+        data[key]=digest([{n.name:settings(n) for n in t.nodes},wires])
+    return data
+
 def compare(a,b):
     errors=[k for k in a.keys()|b.keys() if a.get(k)!=b.get(k)]
     assert not errors,errors[:20]
@@ -142,6 +166,15 @@ else:
     audit=json.loads(report.read_text())
     assert dest.resolve()==dest and audit['source']==expected and sha(dest)==audit['study']
     compare(audit['preserved'],before)
+    if 'revision' in audit:
+        import accents, daylight
+        assert audit['revision'] in ('r5','r5y')
+        finishes.apply('r2')
+        cabin.apply()
+        daylight.apply()
+        accents.apply(audit['revision']=='r5')
+        expected_palette=palette(audit['dayMaterials'])
+        assert digest(slots())==audit['assignments'] and digest(graphs())==audit['graphs']
     bpy.ops.wm.open_mainfile(filepath=str(dest),load_ui=False,use_scripts=False)
     assert Path(bpy.data.filepath).samefile(dest)
     compare(before,snapshot())
@@ -149,6 +182,8 @@ else:
     assert digest(graphs())==audit['graphs'],'shader nodes'
     if 'revision' in audit:
         import daylight
+        compare(expected_palette,palette(audit['dayMaterials']))
+        print('Rebuilt palette',digest(expected_palette),flush=True)
         control=bpy.data.node_groups[daylight.controls].nodes['Day'].outputs[0]
         assert control.default_value==1
         for value in (False,True):

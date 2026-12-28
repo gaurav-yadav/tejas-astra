@@ -95,24 +95,43 @@ try {
     await call("Page.navigate",{url});
     const pair="document.querySelectorAll('#images img').length===2 && document.getElementById('notice').hidden";
     await until(pair);
-    const views=new Set();
+    const sets=[
+      ["border",5,1816,"markings","amber"],
+      ["accents",7,1816,"unmarked","markings"],
+      ["keys",10,2048,"r2","daylight"],
+      ["daylight",10,2048,"reference","daylight"],
+      ["r2",10,2048,"reference","r2"],
+      ["r1",10,2048,"reference","r1"]
+    ];
     for (const width of [1440,390]) {
       await shot("materials-"+width,width,930);
-      for(let i=0;i<10;i++) {
-        await until(pair);
-        assert.ok(await js("Array.from(document.images).every(el=>el.naturalWidth===2048)"));
-        views.add(await js("document.getElementById('jump').value"));
-        for(const [button,value] of [["onlyBase",100],["onlyStudy",0],["center",50]]) {
-          await click("#"+button);
-          assert.equal(await js("document.getElementById('split').valueAsNumber"),value);
+      for(const [key,count,pixels,left,right] of sets) {
+        await js(`(() => {
+          const r=document.querySelector("#revision");
+          r.value="${key}";
+          r.dispatchEvent(new Event("change"));
+        })()`);
+        const views=new Set();
+        for(let i=0;i<count;i++) {
+          await until(pair);
+          const id=await js("document.getElementById('jump').value");
+          views.add(id);
+          assert.ok(await js(`Array.from(document.images).every(el=>el.naturalWidth===${pixels})`));
+          for(const [n,folder] of [left,right].entries()) {
+            assert.ok(await js(`document.images[${n}].src.endsWith("/${folder}/${id}.jpg")`));
+          }
+          for(const [button,value] of [["onlyBase",100],["onlyStudy",0],["center",50]]) {
+            await click("#"+button);
+            assert.equal(await js("document.getElementById('split').valueAsNumber"),value);
+          }
+          assert.ok(await js("document.documentElement.scrollWidth<=innerWidth+1"));
+          await click("#next");
         }
-        assert.ok(await js("document.documentElement.scrollWidth<=innerWidth+1"));
-        await click("#next");
+        assert.equal(views.size,count);
       }
     }
-    assert.equal(views.size,10);
     assert.deepEqual(errors,[]);
-    console.log("PASS ten cockpit comparisons at desktop and phone widths, both endpoints and centre");
+    console.log("PASS 52 cockpit comparisons at desktop and phone widths, both endpoints and centre");
   } else if (glass) {
     const url=pathToFileURL(join(root,"production/evidence/mac-studio-05/08h/compare.html")).href;
     await call("Page.navigate",{url});

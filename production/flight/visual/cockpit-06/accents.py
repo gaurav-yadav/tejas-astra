@@ -66,7 +66,7 @@ def lower():
     f,b,old=start('M_TJ_V34_YellowRim')
     paint(f,b,old,(.91,.606,.021))
 
-def apply(red=True):
+def apply(red=False):
     right(red)
     windows()
     lower()

@@ -1,5 +1,6 @@
 """Compare R5 reopened RGB to direct R5 art and prior R3 night frames."""
 from pathlib import Path
+from hashlib import sha256
 import json
 from pixels import read
 import numpy as np
@@ -7,6 +8,9 @@ import numpy as np
 def inspect(root):
     audit=json.loads((root/'DaylightProof.json').read_text())
     assert audit['revision']=='r5'
+    assert sha256((root/'DaylightProof.blend').read_bytes()).hexdigest()==audit['study']
+    master=root.parents[1]/'Tejas-Mk1.blend'
+    assert sha256(master.read_bytes()).hexdigest()==audit['source']
     jobs={'markings':('warning.sun caution.sun guard.sun bridge.sun pilot.day','markedcopy','r5'),
           'memory':('panel.night glass.night','nightcopy','r3')}
     rows={}
@@ -17,6 +21,8 @@ def inspect(root):
             assert a['revision']==revision and b['revision']=='reopen' and b['study']==audit['study']
             assert a['job']==job and a['source']==audit['source']
             assert all(a[k]==b[k] for k in ('source','size','samples','seed','engine','job'))
+            if 'recipe' in a or 'recipe' in b:
+                assert a['recipe']==b['recipe'],job
             delta=np.abs(x-y)
             rows[job]=dict(baseline=revision,size=a['size'],samples=a['samples'],
                            mean=float(delta.mean()),maximum=int(delta.max()),

@@ -1,20 +1,24 @@
 # Tejas Mk1 · Cockpit materials
 
-[Research and photographs](RESEARCH.md) · [Render instructions](../../flight/visual/cockpit-06/README.md) · [R1–R4 comparison for a local checkout](compare.html)
+**[Open the seven-page phone review](Daylight.pdf)** · [Keypad](phone/type.sun.jpg) · [Left MFD](phone/faceplate.sun.jpg) · [Warning border](amber/warning.shade.jpg)
 
-## R5 · Daytime warning markings
+[Research and photographs](RESEARCH.md) · [Render instructions](../../flight/visual/cockpit-06/README.md) · [Interactive comparisons for a local checkout](compare.html)
 
-**Phone close-ups** · [Red and white](markings/warning.shade.jpg) · [Yellow and black](amber/warning.shade.jpg) · [Amber inserts](markings/caution.sun.jpg) · [Daytime keypad](phone/type.sun.jpg) · [MFD](phone/faceplate.sun.jpg)
+## Selected · Yellow and black
 
-![The full upper instrument panel with revised keys and warning border](installed/row.noon.jpg)
+The phone review combines R4 keypad, MFD and night views, an R2 key comparison, the R5 left-side details and the selected R5y warning and cockpit views.
 
-[Portrait view](installed/vertical.noon.jpg) · [Left side](installed/cluster.noon.jpg) · [Right side](installed/plinth.warm.jpg) · [Pilot perspective](installed/sweep.warm.jpg)
+Yellow and black is the approved paint choice for the right-hand border. The divided red lens stays in place. The left panel retains yellow stripes and gains two amber panes.
 
-### Compare the border
+![The full upper instrument panel with revised keys and warning border](amber/bridge.sun.jpg)
 
-![Red and ivory diagonal border in shade](markings/warning.shade.jpg)
+[Right panel](amber/station.shade.jpg) · [Pilot view](amber/pilot.day.jpg) · [Selected copy audit](selected-copy.json)
 
-The red and ivory border is a provisional design choice. The earlier yellow and black design is closer to the installed photo. Both versions keep the divided red lens. The left caution stripes stay yellow and black.
+### Warning markings
+
+![Yellow and black diagonal border in shade](amber/warning.shade.jpg)
+
+The red and white trial is retained for comparison. Yellow and black is closer to the installed Tejas photograph.
 
 | View | Before accents | Red and white | Yellow and black |
 | --- | --- | --- | --- |
@@ -27,7 +31,9 @@ The red and ivory border is a provisional design choice. The earlier yellow and 
 
 [Before](unmarked/caution.sun.jpg) · [Shade](markings/caution.shade.jpg) · [Lower red centre and yellow collar](markings/guard.rim.jpg) · [Left MFD context](markings/port.sun.jpg)
 
-The new pigment uses the surfaces already in the model. The amber and green panes do not emit light. The red and white design cleared independent review in these stills. A highlight makes the red appear pinker in one sunlit view. The artwork does not establish warning states, button functions or exact fitment on a particular aircraft.
+The new pigment uses the surfaces already in the model. The amber and green panes do not emit light. The artwork does not establish warning states, button functions or exact fitment on a particular aircraft.
+
+### Earlier red and white trial
 
 In the [reopened file check](day-check.json) four of five daytime views matched exactly. In the fifth, 137 pixels changed by at most one level out of 255. Compared with R3 at night the keypad matched exactly and the MFD differed by at most one level in 85 pixels.
 

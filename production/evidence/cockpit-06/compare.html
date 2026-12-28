@@ -129,7 +129,7 @@ footer {border-top:1px solid var(--line); margin-top:18px; padding-top:12px; fon
   <div class="layout">
     <aside>
       <nav id="views" aria-label="Matched views"></nav>
-      <p><strong>Matched Cycles renders</strong><br>V80 is the baseline. The study changes the material finish. Display graphics are static and synthetic.</p>
+      <p><strong>Matched Cycles renders</strong><br>The left and right links identify each finish. Display graphics are static and synthetic.</p>
     </aside>
     <section aria-label="Image comparison">
       <div class="bar">
@@ -162,16 +162,13 @@ footer {border-top:1px solid var(--line); margin-top:18px; padding-top:12px; fon
   </div>
   <footer class="muted">
     <p id="help">Drag across the image to compare. Use ← → to change views or focus the slider to move the divider.</p>
-    <p class="mobile">Matched Cycles renders of V80 and the material study. Display graphics are static and synthetic.</p>
+    <p class="mobile">Matched Cycles renders. Display graphics are static and synthetic.</p>
     <p>Open either image link for the full size.</p>
   </footer>
 </main>
 <script>
 "use strict";
-// To add a study, put the same ten filenames in a sibling directory and append
-// its folder and short label below. The newest entry opens by default.
-const studies = [{folder:"r1",label:"R1"},{folder:"r2",label:"R2"},{folder:"daylight",label:"R4 daylight"}];
-const shots = [
+const hardware = [
   ["panel.day","Control panel","the outlines of the keys and the weight of the lettering."],
   ["glass.day","Left display","the glass reflections with the dark surround."],
   ["keys.day","Nine-key cluster","the broad key faces with their rounded shoulders."],
@@ -183,9 +180,28 @@ const shots = [
   ["panel.night","Control panel","the illuminated legends against the key surfaces."],
   ["glass.night","Left display","the illuminated bezel markings with the edge of the glass."]
 ];
+const accents = [
+  ["warning.sun","Right border","the diagonal paint and the four unlit red faces."],
+  ["station.shade","Right panel","how the border stands out next to the display in shade."],
+  ["bridge.sun","Upper row","the red lens under the bright reflection."],
+  ["pilot.day","Pilot’s view","whether the markings stay visible from the seat."]
+];
+const studies = [
+  {folder:"r1",label:"R1"}, {folder:"r2",label:"R2"},
+  {folder:"daylight",label:"R4 daylight"},
+  {folder:"keys",label:"Day colours",base:"r2",left:"R2",right:"R4",target:"daylight"},
+  {folder:"accents",label:"R5 trial",base:"unmarked",left:"R4",right:"R5",target:"markings",
+    shots:[...accents,
+      ["caution.sun","Split windows","the two amber inserts below the left instrument."],
+      ["guard.sun","Lower collar","the red centre inside the yellow ring."],
+      ["port.sun","Left panel","the coloured inserts with nearby screen graphics."]]},
+  {folder:"border",label:"R5 yellow",base:"markings",left:"Red",right:"Yellow",target:"amber",
+    shots:[["warning.shade","Right border","the earlier red border with the selected yellow and black."],...accents]}
+];
+const leftName=()=>study.left || "V80", rightName=()=>study.right || study.label;
 const $ = id => document.getElementById(id);
 const num = n => String(n).padStart(2,"0");
-const lighting = id => id.endsWith(".night") ? "Night" : "Day";
+const lighting = id => ({night:"Night",shade:"Shade",sun:"Sun"})[id.split(".")[1]] || "Day";
 const stage = $("stage"), split = $("split");
 let selected=0, study=studies.at(-1), request=0;
 
@@ -193,7 +209,17 @@ for (const item of studies) $("revision").add(new Option(item.label,item.folder)
 $("revision").hidden=studies.length===1;
 $("edition").hidden=studies.length!==1;
 $("edition").textContent=study.label;
-const choices=shots.map(([id,title],i)=>{
+let shots, choices;
+function choose(item) {
+  study=item;
+  shots=study.shots || hardware;
+  $("views").replaceChildren();
+  $("jump").replaceChildren();
+  $("original").textContent=leftName()+" ↗";
+  $("onlyBase").textContent=leftName();
+  $("onlyBase").setAttribute("aria-label","Show only "+leftName());
+  split.setAttribute("aria-label",leftName()+" share of the image");
+  choices=shots.map(([id,title],i)=>{
   const light=lighting(id);
   if (i===0 || light!==lighting(shots[i-1][0])) {
     const group=document.createElement("div");
@@ -211,14 +237,15 @@ const choices=shots.map(([id,title],i)=>{
   $("views").append(b);
   $("jump").add(new Option(title+" · "+light,id));
   return b;
-});
+  });
+}
 
 function divide(value) {
   split.value=Math.max(0,Math.min(100,Math.round(value)));
   const left=Number(split.value);
   stage.style.setProperty("--split",left+"%");
   $("line").hidden=left===0 || left===100 || !$("notice").hidden;
-  split.setAttribute("aria-valuetext",left+"% V80, "+(100-left)+"% "+study.label);
+  split.setAttribute("aria-valuetext",left+"% "+leftName()+", "+(100-left)+"% "+rightName());
   $("onlyBase").setAttribute("aria-pressed",String(left===100));
   $("onlyStudy").setAttribute("aria-pressed",String(left===0));
   $("center").setAttribute("aria-pressed",String(left===50));
@@ -239,9 +266,9 @@ function compare(id,title) {
   }
   let loaded=0;
   pair.forEach((image,i)=>{
-    const url=(i ? study.folder : "reference")+"/"+id+".jpg";
+    const url=(i ? study.target || study.folder : study.base || "reference")+"/"+id+".jpg";
     const link=$(i?"candidate":"original");
-    const variant=i?study.label:"V80";
+    const variant=i?rightName():leftName();
     image.draggable=false;
     image.alt=title+" · "+lighting(id)+" · "+variant+(i?" material study":" baseline");
     link.href=url;
@@ -276,10 +303,10 @@ function show(index,update=true) {
   $("index").textContent=num(selected+1)+" / "+num(shots.length);
   $("index").setAttribute("aria-label",title+", "+light+", "+(selected+1)+" of "+shots.length);
   $("cue").textContent=cue;
-  $("candidate").textContent=study.label+" material study ↗";
-  $("onlyStudy").textContent=study.label;
-  $("onlyStudy").setAttribute("aria-label","Show only "+study.label);
-  document.title=title+" · "+light+" · V80 / "+study.label;
+  $("candidate").textContent=rightName()+" ↗";
+  $("onlyStudy").textContent=rightName();
+  $("onlyStudy").setAttribute("aria-label","Show only "+rightName());
+  document.title=title+" · "+light+" · "+leftName()+" / "+rightName();
   compare(id,title);
   divide(split.value);
   const hash="#"+study.folder+"/"+id;
@@ -290,14 +317,15 @@ function show(index,update=true) {
 }
 function restore() {
   const path=location.hash.slice(1).split("/");
-  study=studies.find(item=>item.folder===path[0]) || studies.at(-1);
+  choose(studies.find(item=>item.folder===path[0]) || studies.at(-1));
   const index=shots.findIndex(([id])=>id===path.at(-1));
   show(index<0?0:index,false);
 }
 window.onhashchange=restore;
 $("revision").onchange=()=>{
-  study=studies[$("revision").selectedIndex];
-  show(selected);
+  const was=shots[selected][0];
+  choose(studies[$("revision").selectedIndex]);
+  show(Math.max(0,shots.findIndex(([id])=>id===was)));
 };
 $("jump").onchange=()=>show($("jump").selectedIndex);
 $("prev").onclick=()=>show(selected-1);
