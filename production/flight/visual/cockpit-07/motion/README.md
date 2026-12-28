@@ -1,5 +1,19 @@
 # V80 motion review
 
+## Authored timeline
+
+This check is separate from the 193-frame Lua exercise. It compares the Blender presentation on the V80 master copy with the saved Phase 7 aircraft. Make a [verified local preview](../../../../evidence/cockpit-07/ASSEMBLY.md#make-the-copy) and a [protected V80 source copy](../../cockpit-06/README.md) first. Run from the repository root.
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --disable-autoexec \
+  .research/phase5/V80-live.blend -t 2 --python-exit-code 1 \
+  --python production/flight/visual/cockpit-07/motion/timeline.py
+```
+
+The [checker](timeline.py) reads the actual animated properties and world matrices after each frame change. It checks the names, action slots, bound channels, marker list, active camera and object visibility. It rejects unexpected action stacks and compares finite property values with no epsilon. A signed zero counts separately. It writes no Blender files. On success the output ends with a `MATCHED_TIMELINE` JSON line before Blender exits. See the [reviewed result](../../../../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) for the scope of the comparison.
+
+## Preview sweep
+
 Run from the repository root with the existing Python environment, NumPy, Pillow,
 FFmpeg, ffprobe, Node and Lua. Both commands are read-only.
 

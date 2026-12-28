@@ -47,6 +47,18 @@ The [worker](../../flight/visual/cockpit-07/whole.py) verifies the exact master 
 
 The [record](assembly.json) includes the checksums of the actual Mac saves. The shader check covers linked nodes, selected operations, ramps, unlinked socket values and common material properties. It cannot establish equality of every possible Blender property.
 
+## What survived the save
+
+The [timeline check](../../flight/visual/cockpit-07/motion/README.md#authored-timeline) compared V80 and the reopened copy at **each of the 673 integer frames** at 24 fps. The [record](timeline.json) lists all 32 actions, their 35 owners and the 27 timeline markers. Some actions have more than one owner.
+
+- At every frame the active camera matched. For 775 objects, world matrices packed as 32-bit floats and three visibility flags matched. That covers 521,575 object samples.
+- The 143 bound properties across objects, camera data and material node trees matched numerically at every frame, with no tolerance. This includes values evaluated through the active action slots.
+- The two frame digests differ. The Z component of `CTRL_TJ_FrontCarrier.delta_location` changed only the sign of zero at frames 1–193. This affected the number representation without changing its value or the sampled world matrices.
+
+A second run reproduced the record. Five in-memory faults were detected in separate trials, covering the clip rate, active camera, world matrices, visibility and one airbrake channel. No fault was written to a Blender file.
+
+These checks cover authored integer poses. Subframes, deformed surface clearances, playback in DCS and the [viewer argument assignments](../../flight/windows/MOTION.md#windows-evidence) remain unverified.
+
 ## Six aircraft views
 
 [Open the aircraft comparison](aircraft/index.html#sill/source/split/detail) from the local checkout. Use **V80** to see where the selected cockpit changes the aircraft. **Before save** applies that finish in memory on an isolated V80 copy. **Reopened** reads the assembled file from disk in a separate Blender process. The slider compares either control with the reopened file. A detail crop uses the same pixels. All counts cover the full image.

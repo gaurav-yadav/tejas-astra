@@ -29,7 +29,9 @@ You can skip these and mark them **UNVERIFIED**. Steering and contact still need
 
 ## Windows evidence
 
-The [map](../testbench/motion-map.mjs) links 16 of [32 actions](../../evidence/mac-studio-05/final/inventory.json) to bench signals. Four wing panels, four wheel spins and root settle lack mapped signals. Five synthetic display actions are preview only. Exclude framing and floor motion. **All EDM arguments are unassigned.** Leave unknowns blank.
+The [map](../testbench/motion-map.mjs) links 16 of [32 actions](../../evidence/mac-studio-05/final/inventory.json) to bench signals. Four wing panels, four wheel spins and root settle lack entries tied to a bench output in that table. The [Mac preview](../live3d/rig.py) separately mixes illustrative pitch, trim and roll requests for the four wing panels. Five synthetic display actions are preview only. Exclude framing and floor motion. **All EDM arguments are unassigned.** Leave unknowns blank.
+
+The [673-frame comparison](../../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) covers authored Blender keys and their evaluated results on a saved copy. Keep the frame number, bench signal and observed viewer argument in separate fields.
 
 Recheck rest and a [combined pose](../../evidence/mac-live-04/review.html#exterior/combined/neutral/pair) after viewer reload and across available LODs. [P6](../../QUALITY_GATES.md) remains open.
 

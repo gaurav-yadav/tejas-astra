@@ -1,0 +1,432 @@
+{
+  "aircraft": "53ee8bd1932329d49e91776b8a08bf069629109ec8a340dae23d202054c12b07",
+  "approval": "6f1636a3dbb1178c903f386054362571816509d8",
+  "bindings": [
+    {
+      "action": "AN_TJ_AirBrake_L",
+      "channels": 1,
+      "distinctValues": 53,
+      "kind": "object",
+      "owner": "SM_TJ_AirBrake_L"
+    },
+    {
+      "action": "AN_TJ_AirBrake_R",
+      "channels": 1,
+      "distinctValues": 53,
+      "kind": "object",
+      "owner": "SM_TJ_AirBrake_R"
+    },
+    {
+      "action": "AN_TJ_BraceSilhouette",
+      "channels": 7,
+      "distinctValues": 103,
+      "kind": "object",
+      "owner": "SM_TJ_FrontBrace"
+    },
+    {
+      "action": "AN_TJ_Canopy",
+      "channels": 1,
+      "distinctValues": 95,
+      "kind": "object",
+      "owner": "CTRL_TJ_Canopy"
+    },
+    {
+      "action": "AN_TJ_Doors_FrontDoor_L",
+      "channels": 7,
+      "distinctValues": 70,
+      "kind": "object",
+      "owner": "CTRL_TJ_FrontDoor_L"
+    },
+    {
+      "action": "AN_TJ_Doors_FrontDoor_L",
+      "channels": 7,
+      "distinctValues": 70,
+      "kind": "object",
+      "owner": "CTRL_TJ_FrontReturn_L"
+    },
+    {
+      "action": "AN_TJ_Doors_FrontDoor_R",
+      "channels": 7,
+      "distinctValues": 68,
+      "kind": "object",
+      "owner": "CTRL_TJ_FrontDoor_R"
+    },
+    {
+      "action": "AN_TJ_Doors_FrontDoor_R",
+      "channels": 7,
+      "distinctValues": 68,
+      "kind": "object",
+      "owner": "CTRL_TJ_FrontReturn_R"
+    },
+    {
+      "action": "AN_TJ_Doors_FrontLeaf_L",
+      "channels": 7,
+      "distinctValues": 86,
+      "kind": "object",
+      "owner": "CTRL_TJ_FrontLeaf_L"
+    },
+    {
+      "action": "AN_TJ_Doors_FrontLeaf_R",
+      "channels": 7,
+      "distinctValues": 86,
+      "kind": "object",
+      "owner": "CTRL_TJ_FrontLeaf_R"
+    },
+    {
+      "action": "AN_TJ_Doors_MainLeaf_L",
+      "channels": 7,
+      "distinctValues": 106,
+      "kind": "object",
+      "owner": "CTRL_TJ_MainLeaf_L"
+    },
+    {
+      "action": "AN_TJ_Doors_MainLeaf_R",
+      "channels": 7,
+      "distinctValues": 106,
+      "kind": "object",
+      "owner": "CTRL_TJ_MainLeaf_R"
+    },
+    {
+      "action": "AN_TJ_GearRetract_FrontSupport",
+      "channels": 9,
+      "distinctValues": 120,
+      "kind": "object",
+      "owner": "CTRL_TJ_FrontSupport"
+    },
+    {
+      "action": "AN_TJ_GearRetract_MainSupport_L",
+      "channels": 14,
+      "distinctValues": 148,
+      "kind": "object",
+      "owner": "CTRL_TJ_MainSupport_L"
+    },
+    {
+      "action": "AN_TJ_GearRetract_MainSupport_R",
+      "channels": 14,
+      "distinctValues": 148,
+      "kind": "object",
+      "owner": "CTRL_TJ_MainSupport_R"
+    },
+    {
+      "action": "AN_TJ_Lens",
+      "assignedTo": [
+        "SM_TJ_LightGlass_L",
+        "SM_TJ_LightGlass_R"
+      ],
+      "channels": 1,
+      "distinctValues": 35,
+      "kind": "material",
+      "owner": "M_TJ_Lens"
+    },
+    {
+      "action": "AN_TJ_NoseTurn",
+      "channels": 3,
+      "distinctValues": 117,
+      "kind": "object",
+      "owner": "CTRL_TJ_FrontCarrier"
+    },
+    {
+      "action": "AN_TJ_Roll_Front_L",
+      "channels": 1,
+      "distinctValues": 169,
+      "kind": "object",
+      "owner": "CTRL_TJ_FrontWheel_L"
+    },
+    {
+      "action": "AN_TJ_Roll_Front_R",
+      "channels": 1,
+      "distinctValues": 169,
+      "kind": "object",
+      "owner": "CTRL_TJ_FrontWheel_R"
+    },
+    {
+      "action": "AN_TJ_Roll_Main_L",
+      "channels": 4,
+      "distinctValues": 216,
+      "kind": "object",
+      "owner": "CTRL_TJ_MainWheel_L"
+    },
+    {
+      "action": "AN_TJ_Roll_Main_R",
+      "channels": 4,
+      "distinctValues": 214,
+      "kind": "object",
+      "owner": "CTRL_TJ_MainWheel_R"
+    },
+    {
+      "action": "AN_TJ_Settle",
+      "channels": 1,
+      "distinctValues": 38,
+      "kind": "object",
+      "owner": "TJ • Root"
+    },
+    {
+      "action": "AN_TJ_Study02_centre",
+      "assignedTo": [
+        "SM_TJ_In_Display_centre"
+      ],
+      "channels": 2,
+      "distinctValues": 41,
+      "kind": "material",
+      "owner": "H01 • Zone V21_Display_centre"
+    },
+    {
+      "action": "AN_TJ_Study02_left",
+      "assignedTo": [
+        "SM_TJ_In_Display_left"
+      ],
+      "channels": 2,
+      "distinctValues": 175,
+      "kind": "material",
+      "owner": "H01 • Zone Display  /  optical cover"
+    },
+    {
+      "action": "AN_TJ_Study02_right",
+      "assignedTo": [
+        "SM_TJ_In_Display_right"
+      ],
+      "channels": 2,
+      "distinctValues": 165,
+      "kind": "material",
+      "owner": "H01 • Zone V21_Display_right"
+    },
+    {
+      "action": "AN_TJ_Study15_left",
+      "assignedTo": [
+        "SM_TJ_In_Standby_L"
+      ],
+      "channels": 2,
+      "distinctValues": 173,
+      "kind": "material",
+      "owner": "H01 • Zone Study15_left"
+    },
+    {
+      "action": "AN_TJ_Study15_right",
+      "assignedTo": [
+        "SM_TJ_In_Standby_R"
+      ],
+      "channels": 2,
+      "distinctValues": 84,
+      "kind": "material",
+      "owner": "H01 • Zone Study15_right"
+    },
+    {
+      "action": "AN_TJ_SurfaceReview_Fin",
+      "channels": 1,
+      "distinctValues": 95,
+      "kind": "object",
+      "owner": "CTRL_TJ_FinRear"
+    },
+    {
+      "action": "AN_TJ_SurfaceReview_InnerEdge_L",
+      "channels": 1,
+      "distinctValues": 95,
+      "kind": "object",
+      "owner": "CTRL_TJ_InnerEdge_L"
+    },
+    {
+      "action": "AN_TJ_SurfaceReview_InnerEdge_R",
+      "channels": 1,
+      "distinctValues": 95,
+      "kind": "object",
+      "owner": "CTRL_TJ_InnerEdge_R"
+    },
+    {
+      "action": "AN_TJ_SurfaceReview_OuterEdge_L",
+      "channels": 1,
+      "distinctValues": 95,
+      "kind": "object",
+      "owner": "CTRL_TJ_OuterEdge_L"
+    },
+    {
+      "action": "AN_TJ_SurfaceReview_OuterEdge_R",
+      "channels": 1,
+      "distinctValues": 95,
+      "kind": "object",
+      "owner": "CTRL_TJ_OuterEdge_R"
+    },
+    {
+      "action": "Review • Framing",
+      "channels": 1,
+      "distinctValues": 10,
+      "kind": "camera",
+      "owner": "Review • feature"
+    },
+    {
+      "action": "Review • Framing",
+      "channels": 7,
+      "distinctValues": 600,
+      "kind": "object",
+      "owner": "Review • cut camera"
+    },
+    {
+      "action": "Studio • floor follow",
+      "channels": 2,
+      "distinctValues": 600,
+      "kind": "object",
+      "owner": "Studio • matte sweep"
+    }
+  ],
+  "blender": "5.1.1",
+  "channels": "fbcab7f1b975a40826e0b0b3cfaba4b32db571a268b79fe964e8b63dd29af71c",
+  "clock": [
+    1,
+    673,
+    24,
+    1.0
+  ],
+  "frames": 673,
+  "markers": [
+    [
+      1,
+      "01   Parked",
+      ""
+    ],
+    [
+      25,
+      "02   Canopy  /  rise",
+      ""
+    ],
+    [
+      73,
+      "Open  ·  guide 17",
+      ""
+    ],
+    [
+      97,
+      "Closing study",
+      ""
+    ],
+    [
+      145,
+      "03   Roll + turn",
+      ""
+    ],
+    [
+      193,
+      "04   Unload",
+      ""
+    ],
+    [
+      217,
+      "Extended",
+      ""
+    ],
+    [
+      241,
+      "05   Wheel study",
+      ""
+    ],
+    [
+      265,
+      "One quarter",
+      ""
+    ],
+    [
+      289,
+      "Middle",
+      ""
+    ],
+    [
+      313,
+      "Three quarters",
+      ""
+    ],
+    [
+      337,
+      "Concealed",
+      ""
+    ],
+    [
+      349,
+      "06   Edge review",
+      ""
+    ],
+    [
+      373,
+      "Displaced A",
+      ""
+    ],
+    [
+      397,
+      "Neutral",
+      ""
+    ],
+    [
+      421,
+      "Displaced B",
+      ""
+    ],
+    [
+      445,
+      "Clean",
+      ""
+    ],
+    [
+      469,
+      "07   Gear return",
+      ""
+    ],
+    [
+      517,
+      "Lowering",
+      ""
+    ],
+    [
+      565,
+      "Extended again",
+      ""
+    ],
+    [
+      577,
+      "08   Rollout + brakes",
+      ""
+    ],
+    [
+      589,
+      "Rising",
+      ""
+    ],
+    [
+      601,
+      "Raised",
+      ""
+    ],
+    [
+      625,
+      "09   Brake return",
+      ""
+    ],
+    [
+      641,
+      "Returning",
+      ""
+    ],
+    [
+      657,
+      "Seated",
+      ""
+    ],
+    [
+      673,
+      "Parked",
+      ""
+    ]
+  ],
+  "master": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "objectNames": "0a9e07b3b4ac52c20a0fc13f42451f1d8880f59ecae7b2164e7541aa489c7e3f",
+  "objects": 775,
+  "savedFrameDigest": "d60cec9a8a95670d99157a12d68653952126f004fee126206e74713e6b04841b",
+  "script": "480ed488155803c5cfc99b7ee5d66c02b6c95662ba9059bbe4055994092da3b2",
+  "signedZeros": [
+    {
+      "count": 193,
+      "first": 1,
+      "index": 2,
+      "last": 193,
+      "owner": "CTRL_TJ_FrontCarrier",
+      "property": "delta_location"
+    }
+  ],
+  "sourceFrameDigest": "28f5c11e712d1dd90a8d8cf2de68f6ce75e6c38e0f1d15856a56dd7f806e2557"
+}
