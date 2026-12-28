@@ -64,10 +64,10 @@ Keep [Tejas-Mk1.blend](../../Tejas-Mk1.blend) as the only authoring master. Veri
 
 | Check | Existing visual evidence | Runtime failure to catch |
 | --- | --- | --- |
-| Canopy | [Closed](../evidence/P5-r04/new_skyGlass_001.png) · [open](../evidence/P5-r04/new_open_073.png) | A moving outer shell with a stationary inner frame, duplicated reflections or an unreachable control |
-| Gear travel | [Paired pose viewer](../evidence/P5-r04/review.html#poses) · frames 241, 289, 337 and reverse | Nose moving aft, mains moving forward, detached covers or digits, a body slot that never closes |
-| Ground contact | [Parked](../evidence/P5-r04/contact_001.png) · [return](../evidence/P5-r04/contact_601.png) | Floating or buried tyres, a jump on reload or a gear light that disagrees with the visible wheels |
-| Shape and visibility | [Clean quarter](../evidence/P5-r04/new_qR_001.png) · [underside](../evidence/P5-r04/new_bottomQ_337.png) | Reversed markings, always-visible optional parts, pilot duplication or missing glass |
+| Canopy | [V80 closed](../evidence/cockpit-07/aircraft/frames/parked.source.webp) · [open](../evidence/cockpit-07/aircraft/frames/raised.source.webp) · [matched motion](../evidence/mac-live-04/review.html#canopy/canopy100/canopy0/pair) | A moving outer shell with a stationary inner frame, duplicated reflections or an unreachable control |
+| Gear travel | [V80 in transit with tanks](../evidence/cockpit-07/aircraft/frames/doors.source.webp) · [both gear groups](windows/MOTION.md) · frames 241, 289, 337 and reverse | Nose moving aft, mains moving forward, detached covers or digits, a body slot that never closes |
+| Ground contact | [V80 tyre levels and stance](../evidence/cockpit-07/landmarks/README.md) · [parked](../evidence/cockpit-07/aircraft/frames/parked.source.webp) | Floating or buried tyres, a jump on reload or a gear light that disagrees with the visible wheels |
+| Shape and visibility | [V80 upper quarter](../evidence/cockpit-07/aircraft/frames/clean.source.webp) · [underside with tanks](../evidence/cockpit-07/aircraft/frames/doors.source.webp) · [V80 cockpit](../evidence/cockpit-07/aircraft/frames/sill.source.webp) · [approved finish](../evidence/cockpit-07/aircraft/frames/sill.saved.webp) | Reversed markings, always-visible optional parts, pilot duplication or missing glass |
 
 ## 5. Accept or hold
 

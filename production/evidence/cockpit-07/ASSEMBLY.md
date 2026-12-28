@@ -61,6 +61,8 @@ These checks cover authored integer poses. Subframes, deformed surface clearance
 
 ## Six aircraft views
 
+Check the [stance, tyre levels and visible extents](landmarks/README.md) when comparing poses.
+
 [Open the aircraft comparison](aircraft/index.html#sill/source/split/detail) from the local checkout. Use **V80** to see where the selected cockpit changes the aircraft. **Before save** applies that finish in memory on an isolated V80 copy. **Reopened** reads the assembled file from disk in a separate Blender process. The slider compares either control with the reopened file. A detail crop uses the same pixels. All counts cover the full image.
 
 | View | Frame | What to check |
