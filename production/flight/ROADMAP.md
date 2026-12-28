@@ -8,7 +8,7 @@
 
 **Start the [stock control test](testbench/WINDOWS-CHECKS.md#stock-control) on Windows.** The separate test aircraft and test missions are still needed. Use the existing Mac views for reference.
 
-**Review the [H01 motion and cockpit record](MAC_MOTION.md) and the [r04 cockpit layout study](../evidence/mac-cockpit-r04/review.html).** Check the chosen panel, forward sightline and test indications together. Prove that a player can control a separate test aircraft in DCS before converting the finished Tejas exterior.
+Use the [Mac verification record](MAC_CLOSEOUT.md) for the current files and limits. The [authored presentation](../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) and the [interactive preview](studio/TOUR.md) have different inputs. Prove the player slot and controls on a separate test aircraft before importing the Tejas.
 
 The [V80 file](../../Tejas-Mk1.blend) carries the P5-derived exterior and [H01 cockpit](../evidence/hardware-h01/README.md) with synthetic graphics. The flight versions below are proposed milestones. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
 
@@ -50,7 +50,7 @@ The [material review](../evidence/cockpit-06/README.md) compares the daylight pa
 
 ## Phase 7 · Approved cockpit
 
-Keep the [selected appearance](../evidence/cockpit-07/README.md) at `6f1636a3`. The [separate cockpit](../evidence/cockpit-07/SPLIT.md) supports seated inspection. V80 remains the master for the exterior and Studio. These Mac phases and the exterior [P6 runtime gate](../QUALITY_GATES.md) have different criteria.
+Keep the [selected appearance](../evidence/cockpit-07/README.md) at `6f1636a3`. The [assembled preview](../evidence/cockpit-07/ASSEMBLY.md) shows the selected finish on a complete copy. The [trimmed study](../evidence/cockpit-07/SPLIT.md) supports seated inspection. V80 remains the master for the exterior and Studio. These Mac phases and the exterior [P6 runtime gate](../QUALITY_GATES.md) have different criteria.
 
 ## Release plan
 
@@ -64,7 +64,7 @@ Keep the pilot, optional tanks, multiplayer, full systems simulation and further
 
 ## First build · Cockpit review on the Mac
 
-Use the [Mac checklist](MAC_TODO.md) to track tasks and evidence. The browser controls are a local design exercise. Their DCS integration remains a later milestone.
+The [Mac art checklist](MAC_TODO.md) records the earlier studies. The browser controls are a local design exercise. Their DCS integration remains a later milestone.
 
 The earlier P5 [open cockpit](../evidence/P5-r04/new_highSeat_073.png) and [closed canopy](../evidence/P5-r04/new_skyGlass_001.png) were judged from outside. They constrain the frame and sightlines. They leave the seated eye point and panel depth uncertain.
 

@@ -1,6 +1,6 @@
 # Tejas Mk1 · V1c to V80 in eight views
 
-[Open all three](index.html#row15-pair/three) · [Slide between saves](index.html#leaf36-pair/wipe) · [V80 only](index.html#rear54-pair/current) · [V78 walkaround](../../walkaround/V78/index.html) · [Shot record](views.json)
+[Compare both renders](index.html#row15-pair/pair) · [Add the local photo](index.html#row15-pair/three) · [Slide between saves](index.html#leaf36-pair/wipe) · [V80 only](index.html#rear54-pair/current) · [V78 walkaround](../../walkaround/V78/index.html) · [Shot record](views.json)
 
 These are fresh 1,800-pixel renders of the [V80 saved aircraft](https://github.com/gaurav-yadav/tejas-astra/commit/d2e1b0122f4303f43ea0b933fa4a9fc377697616). Compare them with [V1c](https://github.com/gaurav-yadav/tejas-astra/commit/24dc24aaeca729922eccb7c67348fcf2b84ce00f), the model used for the original critique. The viewer shares eight V1c images with the [15-view V78 study](../V78/README.md). Keep both folders together. **Wipe** compares the same camera and pose. **All three** adds the local source crop. Use the arrow keys to switch views and 1–6 to select modes.
 

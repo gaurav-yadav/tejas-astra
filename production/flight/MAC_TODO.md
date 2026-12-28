@@ -2,6 +2,8 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
+**29 December · Current handoff.** The [Mac closeout](MAC_CLOSEOUT.md) lists the validated work. Continue with [the first Windows session](../../WINDOWS_START.md) on main. Keep the [approved appearance](../evidence/cockpit-07/README.md) frozen. The older tasks and checkboxes below record earlier iterations. They do not restart an art pass or a timer.
+
 **Exterior work.** Check the [current root](../../Tejas-Mk1.blend) against the [exterior log](../evidence/mk1-exterior/README.md) and branch an isolated copy. Use the [comparison viewer](../evidence/mk1-exterior/review.html) to follow the latest changes. Prior time blocks, budgets and continuation instructions below describe earlier sessions. The T01 finish remains a separate historical comparison.
 
 [H01 cockpit](../evidence/hardware-h01/review.html#pilot/used/original) · [Motion and open questions](MAC_MOTION.md) · [Archived source files](../history/index.html#mac)

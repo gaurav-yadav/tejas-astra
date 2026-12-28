@@ -4,6 +4,10 @@
 
 **How to read this record.** Reviews describe the evidence available at the time. P4-r08 was reopened after user feedback. P4-r10 superseded it. P5-r02 passed the earlier scope. P5-r04 passed the expanded exterior review. The user selected [H01](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) as the baseline for the [current exterior](evidence/mk1-exterior/README.md). No runtime or [first-flight test](flight/FIRST_FLIGHT.md) has passed.
 
+**29 December 2026 · V80 and Mac Phase 7.** The protected root and preview source both matched V80. The [reopened aircraft](evidence/cockpit-07/ASSEMBLY.md) preserved the tested geometry, UVs, animation and packed artwork. The [timeline check](evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) records the signed-zero difference. The [stance checks](evidence/cockpit-07/landmarks/README.md) record the 0.236-unit change between two gear-down poses. Independent inspection of the [six matched triplets](evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) found no unintended visible change. The [canopy comparison](evidence/mac-distance-07/README.md) ruled out hiding the detailed controls at close range. Keep the approved appearance.
+
+The [offline verification record](flight/MAC_CLOSEOUT.md) covers the stalled drawing and recording tests, material dependencies and remaining limitations. No simulator or exporter result was recorded. The [Windows session card](../WINDOWS_START.md) starts with an existing stock aircraft. P6 has 0 of 21 groups ready.
+
 **25 December 2026 · V80** · [Saved model and review](evidence/mk1-exterior/log/V80.md) · [Matched views](evidence/mk1-exterior/review.html#V80/low37/photo) · [Capture and test details](evidence/mk1-exterior/log/V80.json). P6 remains open.
 
 **25 December 2026 · V79** · [Saved model and review](evidence/mk1-exterior/log/V79.md) · [Matched views](evidence/mk1-exterior/review.html#V79/fork60A33-pair/photo) · [Capture and test details](evidence/mk1-exterior/log/V79.json). P6 remains open.

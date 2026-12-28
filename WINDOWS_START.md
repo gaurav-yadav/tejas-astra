@@ -1,6 +1,6 @@
 # Tejas Mk1 · First session on Windows
 
-Use **main**. First check the installed game with a stock aircraft. Save the result even if that is all you can run.
+Use **main**. First check the installed game with a stock aircraft. Save the result even if that is all you can run. The [Mac handoff](production/flight/MAC_CLOSEOUT.md) identifies the master, approved finish and verified checks.
 
 ## Start with DCS alone
 

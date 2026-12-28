@@ -1,22 +1,25 @@
 # Tejas Mk1 · Exterior · V80
 
-**[Open the aircraft in Blender](Tejas-Mk1.blend)** · **[First Light · 90 seconds](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4)** · [Original · 70 seconds](https://raw.githubusercontent.com/gaurav-yadav/tejas-astra/main/production/evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Cockpit comparison](production/evidence/hardware-h01/review.html#panel/used/original) · [Day and night](production/evidence/hardware-h01/review.html#panel/light-test/levels/caps) · [Motion guide](production/flight/MAC_MOTION.md) · [Windows handoff](production/flight/WINDOWS.md)
+**[Start on Windows](WINDOWS_START.md)** · [Blender master](Tejas-Mk1.blend) · [Complete Phase 7 preview](production/evidence/cockpit-07/ASSEMBLY.md) · [Mac Studio](production/flight/studio/TOUR.md) · [Checks and limits](production/flight/MAC_CLOSEOUT.md)
 
-**Exterior revision** · 25 December 2026 · [View V80](production/evidence/mk1-exterior/review.html#V80/low37/photo) · [Evidence and limits](production/evidence/mk1-exterior/log/V80.md) · [Full-size still](production/evidence/mk1-exterior/frames/V80/low37.webp)
+**LA-5097** is a fictional single-seat Indian Air Force Tejas Mk1 for visual development. This repository contains the packed Blender aircraft, cockpit studies and an offline control preview. The first Windows task is a stock DCS test. A flyable Tejas package, exported model and live simulator instruments are still missing.
+
+[![LA-5097 parked with canopy shut and tanks hidden](production/evidence/cockpit-07/aircraft/frames/parked.saved.webp)](production/evidence/cockpit-07/aircraft/frames/parked.saved.webp)
+
+| What you want to see | Start here |
+| --- | --- |
+| First Windows session | Use [main and the session card](WINDOWS_START.md). The stock test can begin with DCS alone. For source checks, follow the [smaller checkout instructions](production/flight/WINDOWS.md#1-verify-the-checkout). |
+| Aircraft and authored animation | Open [Tejas-Mk1.blend](Tejas-Mk1.blend). V80 is the only master. It includes the H01 cockpit and synthetic displays. |
+| Approved cockpit on the whole aircraft | Follow the [assembly instructions](production/evidence/cockpit-07/ASSEMBLY.md#make-the-copy). The builder reproduces the selected finish from `6f1636a3` on a separate V80 copy. The local output stays out of Git. |
+| Interactive walkthrough | Follow [six stops in Mac Studio](production/flight/studio/TOUR.md). It connects a browser and Lua to a temporary V80 copy. The screen readings and grip motion belong to this local demonstration. |
+
+[![Selected Phase 7 cockpit from the pilot seat](production/evidence/cockpit-07/installed/pilot.day.jpg)](production/evidence/cockpit-07/installed/pilot.day.jpg)
+
+[Daylight keypad](production/evidence/cockpit-07/firstLight/closeup.noon.jpg) · [Left display](production/evidence/cockpit-07/firstLight/screen.noon.jpg) · [Night lighting](production/evidence/cockpit-07/controls/panel.night.jpg) · [Research and uncertainties](production/evidence/cockpit-07/RESEARCH.md)
+
+**Exterior revision** · 25 December 2026 · [Compare V79 and V80](production/evidence/mk1-exterior/review.html#V80/low37/pair) · [Evidence and limits](production/evidence/mk1-exterior/log/V80.md) · [Full-size still](production/evidence/mk1-exterior/frames/V80/low37.webp)
 
 <!-- Summary --> Both closed cover halves now have a longer lower edge and a softer turn into the rear split. The lower tab still appears farther forward in the port view. The 16 matched pairs include the unmodified open option. The fictional IAF aircraft **LA-5097** retains the H01 cockpit and illustrative motion. DCS export and first flight remain open.
-
-[**Compare V1c with V80**](production/evidence/mk1-exterior/comparisons/V80/index.html#row15-pair/three) · [8 matched views](production/evidence/mk1-exterior/comparisons/V80/README.md) · [**Walk around V78**](production/evidence/mk1-exterior/walkaround/V78/index.html) · [52 exterior stills](production/evidence/mk1-exterior/walkaround/V78/README.md)
-
-[![Tejas LA-5097 with the tank pair on the apron at the fictional First Light airfield](production/evidence/mk1-exterior/walkaround/V78/firstRow-pair.webp)](production/evidence/mk1-exterior/walkaround/V78/firstRow-pair.webp)
-
-[![H01 pilot view with the illuminated control head and three main displays](production/evidence/hardware-h01/frames/pilot.used.webp)](production/evidence/hardware-h01/frames/pilot.used.webp)
-
-| [Keys in daylight](production/evidence/hardware-h01/frames/keys.used.webp) | [Full panel at night](production/evidence/hardware-h01/frames/panel.dark.webp) |
-| --- | --- |
-| ![Round, triangular and rounded-square keys in individual wells](production/evidence/hardware-h01/frames/keys.used.webp) | ![Illuminated legends, LCD and lower controls](production/evidence/hardware-h01/frames/panel.dark.webp) |
-
-The archived [T01 finish proposal](production/evidence/texture-t01/README.md) and [H01 snapshot](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) share the r45 parent. The working master is V80.
 
 ## Open the aircraft
 
@@ -36,7 +39,14 @@ The archived [T01 finish proposal](production/evidence/texture-t01/README.md) an
 
 ## Review without Blender
 
-[**Compare the current exterior**](production/evidence/mk1-exterior/review.html) · [What changed](production/evidence/mk1-exterior/README.md) · [Visual QA](production/evidence/mk1-exterior/log/)
+Open the HTML viewers **from a local checkout** with their neighbouring files. For GitHub or a phone, use the linked stills and Markdown guides. The original photographic research and source footage stay on the research Mac.
+
+| Inspect | Evidence |
+| --- | --- |
+| Complete aircraft | [Six matched views](production/evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) · [Local slider](production/evidence/cockpit-07/aircraft/index.html#sill/source/split/detail) · [Cockpit close-ups](production/evidence/cockpit-07/README.md) |
+| Size and movement | [Parked and unloaded poses](production/evidence/cockpit-07/landmarks/README.md) · [Full presentation check](production/evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) · [193-frame Lua sweep](production/evidence/mac-live-04/motion.mp4) |
+| Exterior details | [V1c to V80](production/evidence/mk1-exterior/comparisons/V80/README.md) · [V80 log](production/evidence/mk1-exterior/README.md) · [Earlier V78 walkaround](production/evidence/mk1-exterior/walkaround/V78/README.md) |
+| Preparing a future export | [Face assignments and packed images](production/evidence/cockpit-07/mapping/README.md) · [Visibility through the canopy](production/evidence/mac-distance-07/README.md) · [Unassigned animation arguments](production/flight/windows/MOTION.md) |
 
 The films below show the earlier H01 build.
 
@@ -46,23 +56,14 @@ The films below show the earlier H01 build.
 
 Both films open with 15 seconds in the cockpit. The camera follows LA-5097 through takeoff, gear retraction, a bank and the landing roll. The extended edit adds a [20-second formation sequence](production/evidence/tejas-film/review.html#formation) with the fictional LA-5086. The [camera and music notes](production/flight/visual/tejas-film/README.md) describe how the films were made.
 
-Open the HTML files locally with their neighbouring files. The [H01 viewer](production/evidence/hardware-h01/review.html) includes 163 renders from 38 angles. Press **C** to compare, **F** to enlarge or **R** for a reference. Select **Light test** to isolate the lettering. The rendered views travel with the repository. Source photographs and footage stay on the research Mac. Each comparison represents the revision named in its link.
-
-| Area | Evidence | Remaining question |
-| --- | --- | --- |
-| H01 cockpit | [Pilot by day](production/evidence/hardware-h01/review.html#pilot/used/original) · [Night and Dim](production/evidence/hardware-h01/review.html#pilot/dark/low) · [Key lighting](production/evidence/hardware-h01/review.html#panel/light-test/zones/text) · [Controls](production/evidence/hardware-h01/README.md) | Check fine lettering, glass reflections and the provisional centre surround. RGB previews cannot validate night-vision compatibility. |
-| H01 exterior | [Access panel](production/evidence/hardware-h01/review.html#plate/used/original) · [Rear metal](production/evidence/hardware-h01/review.html#metal/used/original) · [Review](production/evidence/hardware-h01/QA.md) | Pale fastener rings and repeated seam marks remain visible close up. The separate [T01 paint trial](production/evidence/texture-t01/README.md) stays archived. |
-| r45 cockpit history | [Forward](production/evidence/mac-visual-r45/review.html#forward/45) · [Landing](production/evidence/mac-visual-r45/review.html#landing/45) · [Shroud](production/evidence/mac-visual-r45/review.md) · [Low eye](production/evidence/mac-visual-r45/sight.html#low) | The wider crest hides a little more lower glass. The eye position, depth beyond the glass and in-game view remain provisional. |
-| T01 materials | [Service renders](production/evidence/texture-t01/README.md) · [Paint and numbers](production/art/Tejas-Mk1/README.md#what-a-swap-changes) · [Assessment](production/QA_REPORT.md#t01-study) | Compare the quieter wings with the cockpit contact wear. Both skin identities are fictional. |
-| Exterior | [r44 wing tips](production/evidence/mac-visual-r44/review.html#highR/pair) · [r41 intake](production/evidence/mac-visual-r41/review.html#Rlow/pair) · [r20 stance](production/evidence/mac-visual-r20/review.html#runR/1/overlay) | Verify the moving tip in continuous footage. Camera angle and gear loading affect the stance comparison. |
-| Movement | [r43 head turn](production/evidence/mac-visual-r43/turn.html#1/all/forward) · [r36 wheels and doors](production/evidence/mac-flight-36/close.html#door/319/marks) · [r32 canopy](production/evidence/mac-visual-r32/travel.html#25/all/forward) · [r30 full sequence](production/evidence/mac-cycle-30/review.html#1/cycle/forward) | Earlier films illustrate the motion. Use the recorded source revision when comparing movement. Simulator playback is unverified. |
+The [motion guide](production/flight/MAC_MOTION.md) identifies the aircraft used for each clip. The [H01 viewer](production/evidence/hardware-h01/review.html#pilot/used/original), [r45 sightline check](production/evidence/mac-visual-r45/sight.html#low), [r44 wing comparison](production/evidence/mac-visual-r44/review.html#highR/pair) and [T01 paint study](production/evidence/texture-t01/README.md) remain available for historical review.
 
 ## Continue from the current aircraft
 
-Create an isolated copy of the **root file** for the next change. The dense hardware is authoring geometry. Optimisation belongs on a separate export copy. Keep the selected file intact. Preserve the hidden cockpit cutter, the rig under `TJ • Root`, the paired tank instances and the matching fin and cover numbers. The studio, horizon and review cameras are for presentation. Earlier build scripts expect particular parents and can discard later work if used to regenerate the aircraft.
+Use an isolated copy of the **root file** for an exterior change. Preserve the [approved cockpit sources](production/evidence/cockpit-07/ASSEMBLY.md). The dense hardware is authoring geometry. Optimisation belongs on a separate export copy. Keep the selected file intact. Preserve the hidden cockpit cutter, the rig under `TJ • Root`, the paired tank instances and the matching fin and cover numbers. The studio, horizon and review cameras are for presentation. Earlier build scripts expect particular parents and can discard later work if used to regenerate the aircraft.
 
-- **Visual work** · [Current state](production/PROGRESS.md) · [Production plan](production/MASTER_PLAN.md) · [Mac checklist](production/flight/MAC_TODO.md) · [Cockpit research](production/flight/cockpit/RESEARCH.md) · [Instrument lab](production/flight/cockpit/instruments/index.html)
-- **References** · [Visual specification](Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md) · [Accessories and movement](Tejas-Mk1-accessories-and-animation.md) · [Numbered photos](Tejas-Mk1-photo-guide.html) · [Gear](References/Gear-17/README.md) · [Intakes](References/Intakes-20/README.md)
+- **Visual work** · [Current state](production/PROGRESS.md) · [Production plan](production/MASTER_PLAN.md) · [Mac results](production/flight/MAC_CLOSEOUT.md) · [Earlier art checklist](production/flight/MAC_TODO.md) · [Cockpit research](production/flight/cockpit/RESEARCH.md) · [Instrument lab](production/flight/cockpit/instruments/index.html)
+- **References** · [Visual specification](Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md) · [Accessories and movement](Tejas-Mk1-accessories-and-animation.md) · [Numbered photos on the research Mac](Tejas-Mk1-photo-guide.html) · [Gear](References/Gear-17/README.md) · [Intakes](References/Intakes-20/README.md)
 - **DCS** · [First-flight plan](production/flight/ROADMAP.md) · [Display connections](production/flight/cockpit/CONNECTIONS.md) · [Reuse and sources](production/flight/README.md) · [Windows tests](production/flight/FIRST_FLIGHT.md)
 - **Review history** · [P5 exterior](production/evidence/P5-r04/review.html) · [Production lessons](PROCESS.md) · [Decisions](production/DECISIONS.md) · [QA](production/QA_REPORT.md) · [Gates](production/QUALITY_GATES.md)
 

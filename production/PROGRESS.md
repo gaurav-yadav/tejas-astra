@@ -2,6 +2,10 @@
 
 [Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
 
+**29 December 2026 · Mac consolidation.** Start on [main with the Windows session card](../WINDOWS_START.md). The [Mac verification record](flight/MAC_CLOSEOUT.md) distinguishes the **V80** source, the [saved whole-aircraft preview](evidence/cockpit-07/ASSEMBLY.md) with the selected `6f1636a3` finish and the [interactive Studio](flight/studio/TOUR.md). The [landmark measurements](evidence/cockpit-07/landmarks/README.md) explain the two gear-down heights. P5-r04 remains the recorded exterior acceptance. P6 and first flight still need Windows evidence.
+
+**26–28 December 2026 · Local control and cockpit studies.** The [input bench](flight/testbench/README.md) and [V80 control preview](evidence/mac-live-04/README.md) connect a local Lua session to a disposable copy. Studio adds the [user-paced start and synthetic instruments](flight/studio/EVIDENCE.md). The [cockpit review](evidence/cockpit-07/README.md) selected the lighter finish and warning colours. Keep the [separate pilot study](evidence/cockpit-07/SPLIT.md) outside the master.
+
 **25 December 2026 · V80 · Closed parachute cover.** Both closed cover halves now have a longer lower edge and a softer turn into the rear split. The lower tab still appears farther forward in the port view. The 16 matched pairs include the unmodified open option. [Review](evidence/mk1-exterior/review.html#V80/low37/photo) · [Checks and limits](evidence/mk1-exterior/log/V80.md) · [Build history](evidence/mk1-exterior/README.md).
 
 **25 December 2026 · V79 · Main door profiles.** Four raised shapes beside the main gear door numbers taper sooner and sit slightly lower near their ends. The forward tips and gear travel are unchanged. [Review](evidence/mk1-exterior/review.html#V79/fork60A33-pair/photo) · [Checks and limits](evidence/mk1-exterior/log/V79.md) · [Build history](evidence/mk1-exterior/README.md).

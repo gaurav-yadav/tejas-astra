@@ -1,8 +1,8 @@
 # LA-5097 · Exterior checkpoints
 
-[Open the aircraft](../../../Tejas-Mk1.blend) · [Review the latest comparison](review.html) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
+[Open the aircraft](../../../Tejas-Mk1.blend) · [Review V80 against V79](review.html#V80/low37/pair) · [Project status](../../PROGRESS.md) · [Source notes](../../flight/visual/mk1-exterior/README.md) · [Windows handoff](../../flight/WINDOWS.md)
 
-[**V1c to V80 · 8 comparisons**](comparisons/V80/index.html#row15-pair/three) · [Revisit the four reference angles](comparisons/V80/README.md)
+[**V1c to V80 · 8 comparisons**](comparisons/V80/index.html#row15-pair/pair) · [Revisit the four reference angles](comparisons/V80/README.md)
 
 [**V78 walkaround · 52 stills**](walkaround/V78/index.html) · [Lighting and credits](walkaround/V78/README.md)
 
