@@ -72,7 +72,7 @@ Check the [stance, tyre levels and visible extents](landmarks/README.md) when co
 | [Cockpit](aircraft/frames/sill.saved.webp) | 73 | Look across the open port sill at the key faces, surrounds and centre stack |
 | [Gear](aircraft/frames/doors.saved.webp) | 289 | Underside during travel. The tank pair is visible only in this comparison. |
 | [Flight](aircraft/frames/clean.saved.webp) | 337 | Upper quarter with the gear stowed |
-| [Airbrakes](aircraft/frames/brakes.saved.webp) | 601 | Port rear, near panel and recess. The fin obscures the far brake. |
+| [Airbrakes](aircraft/frames/brakes.saved.webp) | 601 | Port rear, near panel and recess. The fin obscures the far brake. [Each side has its own close view](landmarks/README.md#matched-camera-views). |
 
 The [18 lossless frames](aircraft/frames/data.js) share the camera, pose and lighting within each row. All used Cycles on CPU, 64 samples, seed 45 and 1920 × 1080. The largest intended difference against V80 appears in the sill view. In the underside view the cockpit is hidden and no channel changed by more than one level.
 

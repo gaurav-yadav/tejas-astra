@@ -6,7 +6,7 @@ Use at [step 5](../../../WINDOWS_START.md#work-down-this-card) on a [separate Te
 
 Check orientation, scale, materials and glass. Match [parked V80](../../../README.md#open-the-aircraft) with gear down, canopy shut and tanks hidden. Check all four tyre contacts separately. Check [the height and tyre levels](../../evidence/cockpit-07/landmarks/README.md) at the corresponding pose before judging scale. The [Mac pose pairs](../../evidence/mac-live-04/README.md#evidence) use an unloaded stance.
 
-Capture **rest** on load, then **both ends** from the same angle. Rest may match one end. Scrub one group at a time through quarter, half and three-quarter travel and back. Check both sides for clipping or unrelated movement.
+Use the [seven V80 pairs](../../evidence/cockpit-07/landmarks/README.md#matched-camera-views) for stance, doors and both brake recesses. Capture **rest** on load, then **both ends** from the same angle. Rest may match one end. Scrub one group at a time through quarter, half and three-quarter travel and back. Check both sides for clipping or unrelated movement.
 
 ### Required for [v0.1](../ROADMAP.md#release-plan)
 

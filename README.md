@@ -8,7 +8,7 @@
 
 | What you want to see | Start here |
 | --- | --- |
-| First Windows session | Use [main and the session card](WINDOWS_START.md). The stock test can begin with DCS alone. For source checks, follow the [smaller checkout instructions](production/flight/WINDOWS.md#1-verify-the-checkout). |
+| First Windows session | Use [main and the session card](WINDOWS_START.md). The stock test can begin with DCS alone. For source checks, follow the [smaller checkout instructions](production/flight/WINDOWS.md#fresh-checkout). |
 | Aircraft and authored animation | Open [Tejas-Mk1.blend](Tejas-Mk1.blend). V80 is the only master. It includes the H01 cockpit and synthetic displays. |
 | Approved cockpit on the whole aircraft | Follow the [assembly instructions](production/evidence/cockpit-07/ASSEMBLY.md#make-the-copy). The builder reproduces the selected finish from `6f1636a3` on a separate V80 copy. The local output stays out of Git. |
 | Interactive walkthrough | Follow [six stops in Mac Studio](production/flight/studio/TOUR.md). It connects a browser and Lua to a temporary V80 copy. The screen readings and grip motion belong to this local demonstration. |
@@ -44,7 +44,7 @@ Open the HTML viewers **from a local checkout** with their neighbouring files. F
 | Inspect | Evidence |
 | --- | --- |
 | Complete aircraft | [Six matched views](production/evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) · [Local slider](production/evidence/cockpit-07/aircraft/index.html#sill/source/split/detail) · [Cockpit close-ups](production/evidence/cockpit-07/README.md) |
-| Size and movement | [Parked and unloaded poses](production/evidence/cockpit-07/landmarks/README.md) · [Full presentation check](production/evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) · [193-frame Lua sweep](production/evidence/mac-live-04/motion.mp4) |
+| Size and movement | [Seven pose pairs](production/evidence/cockpit-07/landmarks/README.md#matched-camera-views) · [Local slider](production/evidence/cockpit-07/landmarks/index.html#travel/second/split) · [Full presentation check](production/evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) · [193-frame Lua sweep](production/evidence/mac-live-04/motion.mp4) |
 | Exterior details | [V1c to V80](production/evidence/mk1-exterior/comparisons/V80/README.md) · [V80 log](production/evidence/mk1-exterior/README.md) · [Earlier V78 walkaround](production/evidence/mk1-exterior/walkaround/V78/README.md) |
 | Preparing a future export | [Face assignments and packed images](production/evidence/cockpit-07/mapping/README.md) · [Visibility through the canopy](production/evidence/mac-distance-07/README.md) · [Unassigned animation arguments](production/flight/windows/MOTION.md) |
 
