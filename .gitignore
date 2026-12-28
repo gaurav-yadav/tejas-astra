@@ -1,6 +1,8 @@
 # Local development, credentials and independent tool checkouts
 /.venv/
 /.research/
+# Standalone preview repository and its local working files.
+/.preview80/
 /tools/
 /.codex/*
 !/.codex/agents/
@@ -40,6 +42,11 @@ Desktop.ini
 !/References/**/
 !/References/**/README.md
 /production/evidence/P5-r01/reopen.json
+# Original Mac review sets contain workstation-specific image metadata.
+# V1c is preserved in history. Keep its private H01 comparisons and the
+# source gallery for the local Aviation Wall viewer on this workstation.
+/production/evidence/h01-v1/
+/production/evidence/mac-visual-r45/gallery/
 
 # The reviewed captures and linked films are already tracked. The remaining
 # frames from the original P1–P5 sessions are disposable render intermediates.

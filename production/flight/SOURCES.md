@@ -30,6 +30,10 @@ That distinction matters for the Tejas. A donor might provide some cockpit behav
 
 The older [dcs-make-flyable project](https://github.com/necr0n/dcs-make-flyable/blob/1b0fb5c34a3cc3d8c70d0eb5f74ba42d70312bd5/README.md#L1-L13) describes selectable existing cockpits and discusses the DCS 2.5 era. That illustrates the attraction of a quick conversion. It cannot establish a supported drop-in route on the December 2026 build. I would skip old installers and avoid making a premium full-fidelity cockpit a prerequisite.
 
+## Independent paint resources
+
+The [Gripen registration file](https://github.com/whisky-actual/Community-JAS-39-C/blob/be0739d9c7d3905306b92551bc68dccd5d509552/Mods/aircraft/JAS39/entry.lua#L48-L69) also provides a paint example independent of the cockpit decision. Its livery directories select named resources. Separate mounts supply the common artwork, operator packs, aircraft and cockpit. See the [folder comparison and material examples](../art/Tejas-Mk1/README.md#why-these-folders-are-separate) and [Tejas paint swap check](../evidence/texture-t01/paint-check.json). The Tejas demonstration is a Blender authoring test. Final material bindings, bakes and simulator checks still belong to the Windows work.
+
 ## Flight behaviour and cockpit fidelity are independent choices
 
 [ED’s fidelity glossary](https://www.digitalcombatsimulator.com/en/support/faq/general/) separates how a plane flies from how a player operates the cockpit. Flaming Cliffs is a useful example. ED lists aircraft with advanced flight behaviour and simpler keyboard or joystick interaction. A first flyable version can likewise prioritise readable instruments and controllable flight before mouse interaction.

@@ -1,5 +1,7 @@
 # Intake references · 20 December 2026 IST
 
+Local image filenames are listed for the original research checkout. A clone includes the notes and source links only.
+
 [Study 39](../../production/evidence/mac-visual-r39/review.md) · [Compare both sides](../../production/evidence/mac-visual-r39/review.html#meena/three/marks) · [Numbered guide](../../Tejas-Mk1-photo-guide.html#17)
 
 These additional photographs show the port intake. The viewing copies stay local. The review page opens each original from this folder when available. No photograph has been used as texture art. The comparisons on the right also use previously registered [Aviation Wall frames](../../Tejas-Mk1-photo-guide.html#08) and [the gear collection](../Gear-17/README.md).
@@ -17,3 +19,9 @@ The two PNG files use a single decoded frame from the existing local viewing cop
 | `Meena-390.png` | `55933ae91cf4cb49efe663ce885ea4965ab365925e8fb5e0c113553685c8f776` |
 | `Meena-450.png` | `1b552e59b05649622b945026e428ce4c4dee54f498efc2dabe223d1cde3e1304` |
 | `PIB-Singapore.jpg` | `9fc29f5975b2356c9e4d4656f22d8ff332887bd64a5b2dd433a7e63d689d9b23` |
+
+## Panel behind the warning
+
+In Aviation Wall V06 at 25 s (`../AviationWall/AW_00-25.jpg`), a dark upright crosses the pointed aft part of the starboard intake warning beneath the wing. V07 at 30 s (`../AviationWall/AW_00-30.jpg`) shows the lettering and rounded lip more side-on, with the upright outside the crop. The 31.35 s frame (`../Finish-19/AW-00m31s35.jpg`) and V08 at 34 s (`../AviationWall/AW_00-34.jpg`) reveal a broader, nearly rectangular body-coloured face, a dark aft edge and small steps at its ends. The yellow diagonal warning lines continue across that face with short interruptions at the edges. The red lettering lies forward on the curved intake. These are views from one recording. [Aviation Wall at 25 s](https://www.youtube.com/watch?v=og2wUpurALo&t=25s) · [30 s](https://www.youtube.com/watch?v=og2wUpurALo&t=30s) · [31 s](https://www.youtube.com/watch?v=og2wUpurALo&t=31s) · [34 s](https://www.youtube.com/watch?v=og2wUpurALo&t=34s).
+
+The port Meena 390 s (`Meena-390.png`) and 450 s (`Meena-450.png`) views corroborate the dark upright at oblique angles. The [41 review](../../production/evidence/mac-visual-r41/review.md) leaves its relative prominence open. Compare the edge-on and broadside views together, including the warning's continuity across the face. Projection, shadow, image softness and aircraft differences limit interpretation. The exact depth, section, dimensions, attachment, purpose and any movement remain unknown. [Meena at 390 s](https://www.youtube.com/watch?v=DehzNw_W7CA&t=390s) · [450 s](https://www.youtube.com/watch?v=DehzNw_W7CA&t=450s).
