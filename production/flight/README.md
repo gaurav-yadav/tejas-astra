@@ -1,6 +1,7 @@
 # Tejas Mk1 · Cockpit and flight model reuse
 
-**Research only · 17 December 2026**  
+**Feasibility notes from 17 December 2026.** For the current work order start with [the Windows session card](../../WINDOWS_START.md).
+
 [Windows handoff](WINDOWS.md) · [Build order and release plan](ROADMAP.md) · [Source walkthrough and reuse terms](SOURCES.md) · [First-flight checklist](FIRST_FLIGHT.md) · [Existing exterior](../../README.md)
 
 **Recommendation.** Keep the Tejas exterior. Give the player a small original cockpit, a clear forward view and working flight instruments. Assume single-player use and no paid modules. After the Windows control case works, spend at most an hour on the installed Su-25T avionics route if there is a documented, permitted way to use it. Separately check whether a Standard Flight Model (SFM) can support player control on the target build. If it cannot, the IGServal External Flight Model (EFM) template is a candidate fallback pending source, licence, build and runtime checks.
@@ -52,8 +53,8 @@ The [Mac finish study](MAC_TODO.md#review-log) builds on the [r04 cockpit](../ev
 
 The proposed reproducible baseline is **[DCS 2.9.33.31054.1, 9 December 2026](https://www.digitalcombatsimulator.com/en/news/changelog/release/2.9.33.31054.1/)**. Record the actual version before testing. The current project is on macOS. The [inspected exporter](https://github.com/EagleDynamics/Blender-EDM-Exporter/blob/8562a71d07707a3194ddee4ad1fcf8e4a44ab50b/io_scene_edm/pyedm_platform_selector.py#L7-L20) selects native bindings on Windows and [rejects export without them](https://github.com/EagleDynamics/Blender-EDM-Exporter/blob/8562a71d07707a3194ddee4ad1fcf8e4a44ab50b/io_scene_edm/__init__.py#L540-L546). A Windows export and DCS test host is still needed. No installation or transfer was performed.
 
-1. Prove that a permitted, separate test aircraft can be selected and controlled from a fresh launch. Test the installed free avionics route only if it has a documented and permitted integration path.
+1. Establish the [stock control](testbench/WINDOWS-CHECKS.md#stock-control) first. Then prove that a permitted, separate test aircraft can be selected and controlled from a fresh launch. Test the installed free avionics route only if it has a documented and permitted integration path.
 2. If it needs a paid module, copied files, a main-install change or a warm-up flight in another plane, drop that dependency. Try the original minimal panel with a separately verified flight provider.
 3. Prove the chosen flight provider, controls and instruments together in [one test aircraft after a restart](FIRST_FLIGHT.md#integration-check-before-the-tejas-export). Only then bring in the clean Tejas exterior on an export copy and run the ground, circuit and reload checks. Preserve the only editable [master](../../Tejas-Mk1.blend).
 
-**Status.** This is a feasibility study. The working file is [H01](../../Tejas-Mk1.blend). P5-r04 is the recorded exterior pass. The first-flight tests are unrun. A flyable demonstration and the [P6 runtime review](../QUALITY_GATES.md) have different acceptance criteria.
+**Status.** The master is [V80](../../Tejas-Mk1.blend). Its [Phase 7 preview](../evidence/cockpit-07/ASSEMBLY.md) keeps the approved cockpit separate from the stock control test. P5-r04 is the recorded exterior pass. The first-flight tests are unrun. A flyable demonstration and the [P6 runtime review](../QUALITY_GATES.md) have different acceptance criteria.

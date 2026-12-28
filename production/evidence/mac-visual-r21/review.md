@@ -2,7 +2,7 @@
 
 [Open 21](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r21/Tejas-Mk1-visual-r21.blend) · [Compare the menu](review.html#panel/373/change/crop) · [See the right reflection](review.html#rightCard/373/change) · [See all three frames](review.html#front/1/three/marks) · [Motion record](../../flight/MAC_MOTION.md)
 
-**Keep this finish for the next visual check.** It preserves the chosen cockpit layout and makes the small menu easier to read. A bright return can still obscure parts of a display. All readings and ON labels are synthetic. The accepted [P5-r04 exterior](../../../Tejas-Mk1.blend) remains unchanged.
+**Keep this finish for the next visual check.** It preserves the chosen cockpit layout and makes the small menu easier to read. A bright return can still obscure parts of a display. All readings and ON labels are synthetic. The accepted [P5-r04 exterior](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) remains unchanged.
 
 ## What was edited
 

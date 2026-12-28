@@ -1,6 +1,6 @@
 # Tejas Mk1 · First seat study · r01
 
-18 December 2026 · **Independent visual pass for seated visibility** · Superseded for review by [r02](../mac-cockpit-r02/review.md). The [P5-r04 exterior master](../../../Tejas-Mk1.blend) remains the working aircraft.
+18 December 2026 · **Independent visual pass for seated visibility** · Superseded for review by [r02](../mac-cockpit-r02/review.md). The [P5-r04 exterior master](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) remains the working aircraft.
 
 [Compare the views](review.html) · [Local study](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-cockpit-r01/Tejas-Mk1-cockpit-r01.blend) · [Layout](../../flight/cockpit/LAYOUT.md) · [Browser demo](../../flight/cockpit/displays/index.html) · [Build record](study.json) · [Reopen check](reopen.json) · [Browser checks](browser.json) · [Viewer checks](viewer.json) · [Image record](captures.json)
 

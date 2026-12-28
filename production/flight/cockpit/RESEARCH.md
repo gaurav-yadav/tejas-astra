@@ -1,6 +1,8 @@
 # Tejas Mk1 cockpit · What the evidence supports
 
-**20 December 2026.** The [H01 working file](../../../Tejas-Mk1.blend) follows the [r45 shroud](../../evidence/mac-visual-r45/review.md) and [glass coverage](../../evidence/mac-visual-r45/sight.html#low) studies. See the [supplier photographs and variant notes](../../evidence/hardware-h01/README.md#why-the-buttons-differ) for the 38-key face, lower dials and display frames. The [independent checks](../../evidence/hardware-h01/QA.md) cover lighting, legibility and the provisional centre display. Precise switch construction and night-vision response remain unknown.
+**Current finish.** The [approved Phase 7 study](../../evidence/cockpit-07/README.md) builds on the H01 equipment in [V80](../../../Tejas-Mk1.blend). See [the later research](../../evidence/cockpit-07/RESEARCH.md). Photographs and extracted frames in these notes stay local on the research Mac.
+
+**20 December 2026.** The [H01 snapshot](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) follows the [r45 shroud](../../evidence/mac-visual-r45/review.md) and [glass coverage](../../evidence/mac-visual-r45/sight.html#low) studies. See the [supplier photographs and variant notes](../../evidence/hardware-h01/README.md#why-the-buttons-differ) for the 38-key face, lower dials and display frames. The [independent checks](../../evidence/hardware-h01/QA.md) cover lighting, legibility and the provisional centre display. Precise switch construction and night-vision response remain unknown.
 
 19 December 2026 · [r04 visual study](../../evidence/mac-cockpit-r04/review.html) · [Annotated comparisons](footage.html) · [Source log](../../../References/Cockpit-19/README.md) · [Original layout](LAYOUT.md)
 

@@ -162,6 +162,13 @@
 
 **24 December 2026 · V2** · [Saved model and review](evidence/mk1-exterior/log/V2.md) · [Matched views](evidence/mk1-exterior/review.html#V2/well/photo) · [Capture and test details](evidence/mk1-exterior/log/V2.json). P6 remains open.
 
+<a id="h01-v1"></a>
+## 24 December 2026 · H01-V1c exterior study
+
+[Historical snapshots](evidence/mk1-exterior/BASE.md) · [Source, checks and limits](flight/visual/h01-v1/README.md) · [Research decisions](flight/H01_VISUAL_UPDATE_PLAN.md) · [Later comparison with V80](evidence/mk1-exterior/comparisons/V80/README.md)
+
+The saved V1c follows H01 through V1 and V1b. The last correction flattened two fixed lower margins and masked two remnants of yellow paint at the aft grilles. The saved scope check preserved earlier controls, 32 actions and 62 packed images. The 491-position comparisons in each tank state and the sampled joins check establish limited regression evidence. The independent image review records the remaining dark seams, estimated trim, projected tyre discrepancy, incomplete fine markings and single static chute spread. H01 remained selected during that study. See the source notes for the local viewers. The P5-r04 verdict stands and P6 still requires runtime evidence.
+
 <a id="first-light-extended"></a>
 ## 21 December 2026 · First Light, extended
 
@@ -197,9 +204,18 @@ The film source matched the [H01 reopen record](evidence/hardware-h01/reopen.jso
 <a id="h01-consolidation"></a>
 ## 20 December 2026 · H01 consolidation
 
-The user selected the [corrected H01 aircraft](https://github.com/gaurav-yadav/tejas-astra/blob/ab28925ea51f6b15cdb1405a0b88cf677cc99fc9/production/evidence/hardware-h01/Tejas-Mk1-hardware-h01.blend). The [root file](../Tejas-Mk1.blend) was copied without resaving. Blender 5.1.1 reopened it in an isolated checkout with 672 scene objects, 62 packed images, 32 actions, the seated camera and the tank pair excluded. The [reopen record](evidence/hardware-h01/reopen.json) agrees with the saved H01 survey across geometry, UVs, materials, frame range, image hashes, display assignments, lighting and visibility. No linked library or external file was required.
+The user selected the [corrected H01 aircraft](https://github.com/gaurav-yadav/tejas-astra/blob/ab28925ea51f6b15cdb1405a0b88cf677cc99fc9/production/evidence/hardware-h01/Tejas-Mk1-hardware-h01.blend). The [H01 root](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) was copied without resaving. Blender 5.1.1 reopened it in an isolated checkout with 672 scene objects, 62 packed images, 32 actions, the seated camera and the tank pair excluded. The [reopen record](evidence/hardware-h01/reopen.json) agrees with the saved H01 survey across geometry, UVs, materials, frame range, image hashes, display assignments, lighting and visibility. No linked library or external file was required.
 
 [Independent visual checks](evidence/hardware-h01/QA.md) covered the controls and lighting, the corrected screen captions and the two exterior samples. The [viewer](evidence/hardware-h01/review.html#panel/used/original) distinguishes r45, two early profiles, the first H01 and the final chart revision. Keep the small dim labels, left display reflection, bright grouping lines, fastener rings and rear seam repetition open. The cockpit lighting is an RGB interpretation. This selection makes no change to P5-r04, P6 or simulator readiness.
+
+<a id="t01-study"></a>
+## 20 December 2026 · T01 material study
+
+[Service renders](evidence/texture-t01/README.md) · [Archived files](history/index.html#mac) · [Paint and number comparison](art/Tejas-Mk1/README.md#what-a-swap-changes)
+
+**Separate T01 proposal.** The first independent review held the Full wing treatment for repeated warm streaks and mottling visible from a distance. The coordinator saved a Service copy with quieter wings and secondary printing. Independent reviews of both wings and the wider aircraft cleared the original concern. Some pattern repetition, a uniform red line and dark, evenly brushed exhaust petals remain visible. The separate cockpit review preferred Service after six matched r45 pairs and two Light comparisons. Wear looks similar on several keys close up. No loss of legibility was seen at the sampled seated distance.
+
+The [paint check](evidence/texture-t01/paint-check.json) isolated registration and palette changes on Service. A separate visual check covered the eight Full grey and Slate pairs, including both fins and both main covers. No old numbers showed through. The Slate cuff turns blue and the cover digits have lower contrast in shadow. The [return check](evidence/texture-t01/livery-roundtrip.json) and [independent rebuild](evidence/texture-t01/line/rebuild.json) document the source files. The original side-by-side viewer stays local. T01 remained a separate trial.
 
 <a id="r45-consolidation"></a>
 ## 20 December 2026 · r45 consolidation

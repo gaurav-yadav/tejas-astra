@@ -2,7 +2,7 @@
 
 [Open the viewer](review.html#M/337/three) · [Play the sweep](review.html#motion/25) · [Blender](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r18/Tejas-Mk1-visual-r18.blend) · [17 rear deck](../mac-visual-r17/review.html#Aft/73/three) · [Motion and cockpit handoff](../../flight/MAC_MOTION.md)
 
-**20 December 2026 IST.** This is a visual study of the single-seat aircraft. The [saved file](study.json) is a direct branch of [17](../mac-visual-r17/study.json). The accepted [P5-r04](../../../Tejas-Mk1.blend) and all earlier revisions are untouched.
+**20 December 2026 IST.** This is a visual study of the single-seat aircraft. The [saved file](study.json) is a direct branch of [17](../mac-visual-r17/study.json). The accepted [P5-r04](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) and all earlier revisions are untouched.
 
 ## What changed
 

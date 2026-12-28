@@ -28,7 +28,7 @@ The [study](study.json), [reopen](reopen.json) and [hood check](hood-check.json)
 
 The [canopy test](canopy-check.json) repeated 248 samples. The [display check](display-check.json) and [leg and indication comparison](link-check.json) cover all 673 frames. The earlier [rear, gear and tank checks](../mac-visual-r23/review.md#checks-on-the-selected-file) were conducted on 23. The long [combined motion study](../mac-combined-21/poses.md) uses 21. The later copies keep the same actions. Those earlier images do not depict the new hood.
 
-The [24 pairs](captures.json) include the low and high angles, two eye offsets, both light directions, dim light and open and closed exterior checks. [Browser tests](viewer-check.json) cover the comparisons, crops, pins, wipes and links at two widths. [Cockpit connections](../../flight/cockpit/CONNECTIONS.md) distinguishes the offline display examples from future simulator work. The [root aircraft](../../../Tejas-Mk1.blend) remains P5-r04. Export, pilot interaction, live display values and in-simulator appearance remain untested.
+The [24 pairs](captures.json) include the low and high angles, two eye offsets, both light directions, dim light and open and closed exterior checks. [Browser tests](viewer-check.json) cover the comparisons, crops, pins, wipes and links at two widths. [Cockpit connections](../../flight/cockpit/CONNECTIONS.md) distinguishes the offline display examples from future simulator work. The [root aircraft](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) remains P5-r04. Export, pilot interaction, live display values and in-simulator appearance remain untested.
 
 ## Independent review
 

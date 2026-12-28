@@ -1,6 +1,6 @@
 # Tejas Mk1 · Glass retest · r02
 
-18 December 2026 · **Coordinator check. Superseded by [r03](../mac-cockpit-r03/review.md).** This was an intermediate study. It has no independent acceptance. The [original exterior](../../../Tejas-Mk1.blend) remains the master.
+18 December 2026 · **Coordinator check. Superseded by [r03](../mac-cockpit-r03/review.md).** This was an intermediate study. It has no independent acceptance. The [original exterior](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) remains the master.
 
 [Compare the views](review.html) · [Local study](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-cockpit-r02/Tejas-Mk1-cockpit-r02.blend) · [Parent review](../mac-cockpit-r01/review.md) · [Glass change](../../flight/cockpit/glass.py) · [Build](study.json) · [Reopen check](reopen.json) · [Browser](browser.json) · [Viewer](viewer.json) · [Image record](captures.json)
 

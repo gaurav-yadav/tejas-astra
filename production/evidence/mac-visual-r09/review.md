@@ -4,7 +4,7 @@
 
 **Recommendation.** Retain the three changes. The fin still looks short above its fairing, especially beside LA-5021. The aircraft as a whole stands close to the photographed height. Another change to the crown alone would make the parked outline taller than the published envelope.
 
-[This copy](study.json) starts from the selected 06 study. Both 07 and 08 inspected 06. The accepted [P5-r04 exterior](../../../Tejas-Mk1.blend) and every earlier Blender file remain unchanged. The coordinator chose the shape, colours, photo landmarks and comparisons by eye. Blender Python edited the existing meshes, added the backing and saved the branch. There was no hand edit in a live scene.
+[This copy](study.json) starts from the selected 06 study. Both 07 and 08 inspected 06. The accepted [P5-r04 exterior](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) and every earlier Blender file remain unchanged. The coordinator chose the shape, colours, photo landmarks and comparisons by eye. Blender Python edited the existing meshes, added the backing and saved the branch. There was no hand edit in a live scene.
 
 ## Three corrections
 

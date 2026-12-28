@@ -37,7 +37,7 @@ The [left LA-5021](review.html#L-0001/pair) mark is only a few pixels across. Th
 | [Wheel and door links](link-check.json), [canopy](canopy-check.json) and [display selection](display-check.json) | 673 timeline frames, 248 canopy samples and the 673-frame display repeat respectively. |
 | [Viewer](viewer-check.json) and [paint test](test-viewer-check.json) | 23 camera pairs, seven source crops and the separate paint detail sheet at two widths. |
 
-These tests cover the stated samples. They cannot prove continuous clearance or visual fidelity. The [full aircraft study](../mac-combined-21/poses.md) uses 21. No DCS export or in-game test was performed. The [accepted master](../../../Tejas-Mk1.blend) is unchanged.
+These tests cover the stated samples. They cannot prove continuous clearance or visual fidelity. The [full aircraft study](../mac-combined-21/poses.md) uses 21. No DCS export or in-game test was performed. The [accepted master](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) is unchanged.
 
 ## Independent review
 

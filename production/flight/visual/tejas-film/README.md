@@ -2,7 +2,7 @@
 
 [Extended](../../../evidence/tejas-film/Tejas-Mk1-First-Light-Extended.mp4) · [Original](../../../evidence/tejas-film/Tejas-Mk1-First-Light.mp4) · [Playback notes](../../../evidence/tejas-film/README.md) · [Shot and file record](../../../evidence/tejas-film/print.json)
 
-The original 70-second film follows the fictional **LA-5097** from the illuminated keypad to the runway, into a bank over the hills and home again. The first 360 of 1,680 frames stay inside the cockpit. The [cut list](cut.py) is in zero-based film frames at 24 fps. The two pose columns there refer to the original 1–673 timeline of the [packed H01 aircraft](../../../../Tejas-Mk1.blend).
+The original 70-second film follows the fictional **LA-5097** from the illuminated keypad to the runway, into a bank over the hills and home again. The first 360 of 1,680 frames stay inside the cockpit. The [cut list](cut.py) is in zero-based film frames at 24 fps. The two pose columns there refer to the original 1–673 timeline of the [packed H01 aircraft](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend).
 
 | Movie time | Camera and movement |
 | --- | --- |

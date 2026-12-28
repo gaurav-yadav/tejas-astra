@@ -2,7 +2,7 @@
 
 [Project guide](../../README.md) · [Accepted exterior](../PROGRESS.md) · [Flight roadmap](ROADMAP.md) · [Windows handoff](WINDOWS.md)
 
-**Exterior work.** Check the [current root](../../Tejas-Mk1.blend) against the [exterior log](../evidence/mk1-exterior/README.md) and branch an isolated copy. Use the [comparison viewer](../evidence/mk1-exterior/review.html) to follow the latest changes. Prior time blocks, budgets and continuation instructions below describe earlier sessions.
+**Exterior work.** Check the [current root](../../Tejas-Mk1.blend) against the [exterior log](../evidence/mk1-exterior/README.md) and branch an isolated copy. Use the [comparison viewer](../evidence/mk1-exterior/review.html) to follow the latest changes. Prior time blocks, budgets and continuation instructions below describe earlier sessions. The T01 finish remains a separate historical comparison.
 
 [H01 cockpit](../evidence/hardware-h01/review.html#pilot/used/original) · [Motion and open questions](MAC_MOTION.md) · [Archived source files](../history/index.html#mac)
 
@@ -16,6 +16,8 @@
 ## Checkpoint history
 
 **20 December 2026 IST · Selected H01.** [Control head](../evidence/hardware-h01/README.md) · [Lighting](../evidence/hardware-h01/review.html#panel/light-test/zones/text) · [Source files](visual/hardware-h01/README.md). T01 remains a separate paint trial.
+
+**20 December 2026 IST · T01 paint study, archived separately.** See the [Service renders](../evidence/texture-t01/README.md), [livery controls](../art/Tejas-Mk1/README.md#what-a-swap-changes), [paint checks](../evidence/texture-t01/paint-check.json) and [review](../QA_REPORT.md#t01-study). This study preceded H01.
 
 **20 December 2026 IST · Selected 45.** [Blender copy](https://github.com/gaurav-yadav/tejas-astra/blob/7c5f028fcdb93625bd0c1e638cced18bea993146/Tejas-Mk1.blend) · [LIMA](../evidence/mac-visual-r45/review.html#a3Sun/three/marks) · [Visibility](../evidence/mac-visual-r45/sight.html#low) · [Review](../evidence/mac-visual-r45/review.md). Verify the deck beyond the glass from the installed aircraft before refining it. The in-game sightline is open.
 

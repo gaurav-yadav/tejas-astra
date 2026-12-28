@@ -1,6 +1,6 @@
 # Tejas Mk1 · View from the seat · Mac r03
 
-18 December 2026 · **Independent visual check complete · Awaiting user review** · The accepted [P5-r04 exterior](../../../Tejas-Mk1.blend) remains the sole master.
+18 December 2026 · **Independent visual check complete · Awaiting user review** · The accepted [P5-r04 exterior](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) remains the sole master.
 
 [Open the comparison viewer](review.html) · [Open the local Blender study](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-cockpit-r03/Tejas-Mk1-cockpit-r03.blend) · [Try the instruments](../../flight/cockpit/displays/index.html) · [Annotated photographs](../../flight/cockpit/references.html) · [Mac checklist](../../flight/MAC_TODO.md)
 

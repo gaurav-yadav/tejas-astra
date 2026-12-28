@@ -2,7 +2,7 @@
 
 17 December 2026 · **PASS for the visual exterior** by Pascal (Terra). The user selected this build as the [working baseline](../../../README.md). No pilot, weapons, weapon hardware, functional systems, new animation, runtime conversion or DCS export.
 
-[Project guide](../../../README.md) · [Revision history](../../PROGRESS.md) · [Open the working aircraft](../../../Tejas-Mk1.blend) · [P5-r04 archive record](../../history/index.html#P5-r04) · [Interactive review](review.html) · [Build brief](../../exterior/BUILD_SPEC.md) · [Photograph credits](../../../References/Exterior-17/README.md)
+[Project guide](../../../README.md) · [Revision history](../../PROGRESS.md) · [Reviewed P5-r04 aircraft](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) · [P5-r04 archive record](../../history/index.html#P5-r04) · [Interactive review](review.html) · [Build brief](../../exterior/BUILD_SPEC.md) · [Photograph credits](../../../References/Exterior-17/README.md)
 
 ## What to inspect first
 

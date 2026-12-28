@@ -3,7 +3,7 @@
 
 [Start with the keys](review.html#panel/light-test/surface/caps) · [Compare the illuminated legends](review.html#panel/light-test/zones/text) · [Check the seat](review.html#pilot/dark/low) · [Sources and decisions](README.md)
 
-**Recommendation.** Use the low crown, the three distinct key shapes and the dark gaps around them as the working direction. Prefer Night for the seated presentation. Keep Dim for low-light inspection and the amber lamp for a separate check. The user selected [H01](../../../Tejas-Mk1.blend) as the working aircraft. The [root reopen record](reopen.json) verifies the promoted file. DCS validation remains open.
+**Recommendation.** Use the low crown, the three distinct key shapes and the dark gaps around them as the working direction. Prefer Night for the seated presentation. Keep Dim for low-light inspection and the amber lamp for a separate check. The user selected [H01](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) for the 20 December milestone. The [root reopen record](reopen.json) verifies the promoted file. DCS validation remains open.
 
 ## Proportions in the front view
 

@@ -1,6 +1,6 @@
 # Tejas Mk1 · Service grey
 
-**LA-5097** · Fictional IAF markings on the T01 finish proposal. These are Blender renders from the [packed Service aircraft](https://github.com/gaurav-yadav/tejas-astra/blob/ab28925ea51f6b15cdb1405a0b88cf677cc99fc9/production/evidence/texture-t01/line/Tejas-Mk1-texture-t01.blend). This trial and the [selected H01 aircraft](../../../Tejas-Mk1.blend) share the same [r45 parent](https://github.com/gaurav-yadav/tejas-astra/blob/7c5f028fcdb93625bd0c1e638cced18bea993146/Tejas-Mk1.blend). The T01 paint swap is separate from H01. Open any image at 1920 pixels.
+**LA-5097** · Fictional IAF markings on the T01 finish proposal. These are Blender renders from the [packed Service aircraft](https://github.com/gaurav-yadav/tejas-astra/blob/ab28925ea51f6b15cdb1405a0b88cf677cc99fc9/production/evidence/texture-t01/line/Tejas-Mk1-texture-t01.blend). This trial and the [selected H01 aircraft](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) share the same [r45 parent](https://github.com/gaurav-yadav/tejas-astra/blob/7c5f028fcdb93625bd0c1e638cced18bea993146/Tejas-Mk1.blend). The T01 paint swap is separate from H01. Open any image at 1920 pixels.
 
 ![Tejas Mk1 with the two external tanks fitted](views/line-paired.webp)
 

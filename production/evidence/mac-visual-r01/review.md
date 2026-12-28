@@ -2,7 +2,7 @@
 
 [Overview](overview.png) · [Two choices in day and shade](options.png) · [Interactive review](review.html) · [Detail checks](checks.html) · [Local Blender copy](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r01/Tejas-Mk1-visual-r01.blend) · [Source register](../../../References/Finish-19/README.md) · [Checkpoint log](../../flight/MAC_TODO.md#review-log)
 
-**19 December 2026 · Mac visual study · LA-5097.** This is a material comparison on the [cockpit r04 branch](../mac-cockpit-r04/review.md). The accepted [exterior](../../../Tejas-Mk1.blend) is still P5-r04. No geometry, motion, display data, export or simulator changes are included.
+**19 December 2026 · Mac visual study · LA-5097.** This is a material comparison on the [cockpit r04 branch](../mac-cockpit-r04/review.md). The accepted [exterior](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) is still P5-r04. No geometry, motion, display data, export or simulator changes are included.
 
 ## Decision for this stop
 
@@ -128,7 +128,7 @@ Purple in the [existing artwork check](detail/maps/ink.json) shows a different i
 
 | File | SHA-256 |
 | --- | --- |
-| [Accepted P5-r04](../../../Tejas-Mk1.blend) | `c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3` |
+| [Accepted P5-r04](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) | `c22b597727600a9d73368fd9ebe55ef19679a5386745e100ab890b7847ba04c3` |
 | [Direct parent](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-cockpit-r04/Tejas-Mk1-cockpit-r04.blend) | `a0ac57f81fc8da9f5ea6333de5decaa6e5e8517f73db2e457972757848294b17` |
 | [Checkpoint 01](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r01/Tejas-Mk1-visual-r01.blend) | `e78f8b85e4040ab3f4dd2ea30df7de7048e7d4840fa082ac9c156d48e22a197a` |
 

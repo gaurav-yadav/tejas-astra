@@ -1,6 +1,6 @@
 # H01 · How the cockpit hardware study was made
 
-Open the [visual comparison](../../../evidence/hardware-h01/review.html#panel/used/original) locally or read the [findings and source notes](../../../evidence/hardware-h01/README.md). The [root file](../../../../Tejas-Mk1.blend) is H01. Its [reopen record](../../../evidence/hardware-h01/reopen.json) covers the selected chart revision. The [T01 finish study](../../../evidence/texture-t01/README.md) remains independent.
+Open the [visual comparison](../../../evidence/hardware-h01/review.html#panel/used/original) locally or read the [findings and source notes](../../../evidence/hardware-h01/README.md). The [H01 snapshot](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) predates the [current V80 root](../../../../Tejas-Mk1.blend). Its [reopen record](../../../evidence/hardware-h01/reopen.json) covers the selected chart revision. The [T01 finish study](../../../evidence/texture-t01/README.md) remains independent.
 
 ## Authoring decisions
 

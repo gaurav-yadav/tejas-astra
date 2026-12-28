@@ -2,7 +2,7 @@
 
 **Start** · 19 December 2026, 14:38:08 UTC. [08 verdict](../mac-visual-r08/review.md#independent-decision) · [Profile evidence](../mac-visual-r08/near/review.md) · [Lighting](../mac-visual-r07/review.md) · [Checklist](../../flight/MAC_TODO.md#09--18-h--correct-the-agreed-priorities)
 
-Branch directly from the [selected 06 file](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r06/Tejas-Mk1-visual-r06.blend). Its SHA-256 is `e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960`. The [accepted root](../../../Tejas-Mk1.blend) and all existing versions stay untouched. 07 and 08 are inspections of 06.
+Branch directly from the [selected 06 file](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r06/Tejas-Mk1-visual-r06.blend). Its SHA-256 is `e769e4752cbe52ccdfab03eceb4d083d6ad38453ee5a71f0d4ad02038b219960`. The [accepted root](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) and all existing versions stay untouched. 07 and 08 are inspections of 06.
 
 | Priority | Owner and evidence | Target and stop condition |
 | --- | --- | --- |

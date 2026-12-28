@@ -2,7 +2,7 @@
 
 [Project guide](../README.md) · [Current status and chronology](PROGRESS.md) · [Registry](COMPONENT_REGISTRY.json) · [QA record](QA_REPORT.md)
 
-Read these decisions in date order. Later decisions supersede earlier scope and approval statements. The working file is [H01](../Tejas-Mk1.blend). P5-r04 is the last exterior pass on record. Runtime acceptance is open.
+Read these decisions in date order. Later decisions supersede earlier scope and approval statements. The working file is [V80](../Tejas-Mk1.blend). P5-r04 is the last exterior pass on record. Runtime acceptance is open.
 
 ## Original setup · 16 December 2026
 
@@ -35,7 +35,7 @@ The user requested consolidation from r09 and flagged rear size. Retain the appr
 
 ## 17 December 2026 · P5-r02 original exterior handoff
 
-[Tejas-Mk1.blend](../Tejas-Mk1.blend) was promoted as the single working file. At that time the identical [P5-r02](history/index.html#P5-r02) snapshot identified the visual revision that passed independent review. Keep production snapshots and comparison images as history. Do not combine their meshes again.
+The P5-r02 copy of `Tejas-Mk1.blend` was promoted as the single working file. At that time the identical [P5-r02](history/index.html#P5-r02) snapshot identified the visual revision that passed independent review. Keep production snapshots and comparison images as history. Do not combine their meshes again.
 
 The main wheels are smaller by photographic estimate and the existing front study remains locked. Keep the stance for review because the runway and climb views disagree on apparent hub height. Use the fictional LA-5097 skin with digits 97. Use the [paired photos and poses](evidence/P5-r02/review.html) when deciding whether to revisit stance, the cover edge or the canopy surround. The visual goal ends at P5. P6 requires separate user direction.
 
@@ -65,6 +65,12 @@ The [r45 review](evidence/mac-visual-r45/review.md) concerns the shroud, its sig
 
 ## 20 December 2026 · Select the reviewed H01 aircraft
 
-The user approved the [H01 chart revision](https://github.com/gaurav-yadav/tejas-astra/blob/ab28925ea51f6b15cdb1405a0b88cf677cc99fc9/production/evidence/hardware-h01/Tejas-Mk1-hardware-h01.blend) for main. It supersedes r45 as the [single working model](../Tejas-Mk1.blend). The control head, six lighting channels, three display surrounds and two exterior detail samples belong to the same packed file. Use the [reopen record](evidence/hardware-h01/reopen.json) to verify the selection and the [visual review](evidence/hardware-h01/QA.md) to check its limits.
+The user approved the [H01 chart revision](https://github.com/gaurav-yadav/tejas-astra/blob/ab28925ea51f6b15cdb1405a0b88cf677cc99fc9/production/evidence/hardware-h01/Tejas-Mk1-hardware-h01.blend) for main. It superseded r45 as the [working model on that date](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend). The control head, six lighting channels, three display surrounds and two exterior detail samples belong to the same packed file. Use the [reopen record](evidence/hardware-h01/reopen.json) to verify the selection and the [visual review](evidence/hardware-h01/QA.md) to check its limits.
 
 The [T01 finish study](evidence/texture-t01/README.md) shares the r45 parent. Its paint options were never applied to H01. [Archived sources](history/index.html#mac) preserve both studies. P5-r04 remains the accepted exterior. Simulator work needs its own evidence.
+
+## 25–29 December 2026 · Use V80 and retain the approved Phase 7 appearance
+
+The [V80 record](evidence/mk1-exterior/log/V80.md) identifies the one packed master. [H01 and V1c](evidence/mk1-exterior/BASE.md) are comparison points. The optional [complete aircraft preview](evidence/cockpit-07/ASSEMBLY.md) reproduces the 28 December cockpit at `6f1636a3` on an isolated copy. Keep the exterior and Studio bound to V80. Stronger wear tests remain outside the selected appearance.
+
+Start [Windows work](../WINDOWS_START.md) on main. Test the stock control first. Keep the separate player, export and first-flight checks open until each has direct evidence. The Mac preview provides no simulator result.

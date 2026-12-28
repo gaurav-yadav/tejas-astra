@@ -25,7 +25,7 @@ Open [the player](review.html) with the MP4s and JPEGs in this folder. Choose **
 
 ## What the pictures establish
 
-Both films are original Blender animations of the [packed H01 aircraft](../../../Tejas-Mk1.blend). The scene omits the pilot and tanks. Both identities and the valley are fictional. The flight path, optical effects, cut timing and test graphics are illustrative. The [original Blender actions](../../flight/MAC_MOTION.md) stay intact. DCS integration and simulator performance remain open.
+Both films are original Blender animations of the [packed H01 aircraft](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend). The scene omits the pilot and tanks. Both identities and the valley are fictional. The flight path, optical effects, cut timing and test graphics are illustrative. The [original Blender actions](../../flight/MAC_MOTION.md) stay intact. DCS integration and simulator performance remain open.
 
 A score written for the film accompanies a composite of synthesised sounds and recordings from other sources, including F-16s. The [credits](../../flight/visual/tejas-film/README.md#sound) identify the public recordings, instruments and sky maps. The [extended edit](../../flight/visual/tejas-film/README.md#extended-cut) adds eight bars and two moving jet sound layers.
 

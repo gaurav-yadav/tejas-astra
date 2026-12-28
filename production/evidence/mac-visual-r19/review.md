@@ -2,7 +2,7 @@
 
 [HUD pane](review.html#pane/373/wipe) · [LIMA A3](review.html#A3Day/1/three) · [Paired motion](review.html#motion/49/split) · [Blender](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/production/evidence/mac-visual-r19/Tejas-Mk1-visual-r19.blend) · [Previous glazing](../mac-visual-r18/review.html#M/337/three) · [Current plan](../../flight/MAC_MOTION.md)
 
-**20 December 2026 IST.** This study is a direct copy of [18](../mac-visual-r18/study.json) with three related finish changes. It inherits the active cockpit, synthetic displays and visual animation. The [accepted exterior](../../../Tejas-Mk1.blend) and earlier builds are unchanged.
+**20 December 2026 IST.** This study is a direct copy of [18](../mac-visual-r18/study.json) with three related finish changes. It inherits the active cockpit, synthetic displays and visual animation. The [accepted exterior](https://github.com/gaurav-yadav/tejas-astra/blob/54b56d28126e970ca5aa0c3308176cb81ed074c1/Tejas-Mk1.blend) and earlier builds are unchanged.
 
 ## What to inspect
 

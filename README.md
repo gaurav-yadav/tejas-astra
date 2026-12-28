@@ -16,6 +16,8 @@
 | --- | --- |
 | ![Round, triangular and rounded-square keys in individual wells](production/evidence/hardware-h01/frames/keys.used.webp) | ![Illuminated legends, LCD and lower controls](production/evidence/hardware-h01/frames/panel.dark.webp) |
 
+The archived [T01 finish proposal](production/evidence/texture-t01/README.md) and [H01 snapshot](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) share the r45 parent. The working master is V80.
+
 ## Open the aircraft
 
 1. Open the root file in Blender. It was checked in **5.1.1** with 108 packed images and no linked libraries or external file dependencies. Frame 1 is parked, canopy closed and tanks hidden.
@@ -51,6 +53,7 @@ Open the HTML files locally with their neighbouring files. The [H01 viewer](prod
 | H01 cockpit | [Pilot by day](production/evidence/hardware-h01/review.html#pilot/used/original) · [Night and Dim](production/evidence/hardware-h01/review.html#pilot/dark/low) · [Key lighting](production/evidence/hardware-h01/review.html#panel/light-test/zones/text) · [Controls](production/evidence/hardware-h01/README.md) | Check fine lettering, glass reflections and the provisional centre surround. RGB previews cannot validate night-vision compatibility. |
 | H01 exterior | [Access panel](production/evidence/hardware-h01/review.html#plate/used/original) · [Rear metal](production/evidence/hardware-h01/review.html#metal/used/original) · [Review](production/evidence/hardware-h01/QA.md) | Pale fastener rings and repeated seam marks remain visible close up. The separate [T01 paint trial](production/evidence/texture-t01/README.md) stays archived. |
 | r45 cockpit history | [Forward](production/evidence/mac-visual-r45/review.html#forward/45) · [Landing](production/evidence/mac-visual-r45/review.html#landing/45) · [Shroud](production/evidence/mac-visual-r45/review.md) · [Low eye](production/evidence/mac-visual-r45/sight.html#low) | The wider crest hides a little more lower glass. The eye position, depth beyond the glass and in-game view remain provisional. |
+| T01 materials | [Service renders](production/evidence/texture-t01/README.md) · [Paint and numbers](production/art/Tejas-Mk1/README.md#what-a-swap-changes) · [Assessment](production/QA_REPORT.md#t01-study) | Compare the quieter wings with the cockpit contact wear. Both skin identities are fictional. |
 | Exterior | [r44 wing tips](production/evidence/mac-visual-r44/review.html#highR/pair) · [r41 intake](production/evidence/mac-visual-r41/review.html#Rlow/pair) · [r20 stance](production/evidence/mac-visual-r20/review.html#runR/1/overlay) | Verify the moving tip in continuous footage. Camera angle and gear loading affect the stance comparison. |
 | Movement | [r43 head turn](production/evidence/mac-visual-r43/turn.html#1/all/forward) · [r36 wheels and doors](production/evidence/mac-flight-36/close.html#door/319/marks) · [r32 canopy](production/evidence/mac-visual-r32/travel.html#25/all/forward) · [r30 full sequence](production/evidence/mac-cycle-30/review.html#1/cycle/forward) | Earlier films illustrate the motion. Use the recorded source revision when comparing movement. Simulator playback is unverified. |
 
