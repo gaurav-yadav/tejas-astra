@@ -18,7 +18,9 @@ source=Path(bpy.data.filepath).resolve()
 scratch=base/'.research/phase6'
 assert bpy.app.background and source.is_relative_to((base/'.research').resolve())
 assert not source.samefile(master) and sha(master)==sha(source)==expected
-mode,tag=sys.argv[sys.argv.index('--')+1:]
+mode,tag,*options=sys.argv[sys.argv.index('--')+1:]
+assert not options or (mode=='build' and options in (['r5'],['r5y']))
+revision=options[0] if options else 'r3'
 assert mode in ('build','verify') and re.fullmatch('[A-Za-z0-9_-]+',tag)
 assert scratch.resolve()==scratch
 dest=scratch/(tag+'.blend')
@@ -115,6 +117,22 @@ if mode=='build':
     assert len(copies)==62
     audit=dict(source=expected,preserved=before,cabinObjects=len(affected),copies=len(copies),
                h01=updated,h01Users=users,assignments=digest(changed),graphs=digest(shaders))
+    if revision!='r3':
+        import daylight, accents
+        daylight.apply()
+        accents.apply(revision=='r5')
+        compare(before,snapshot())
+        assert digest(slots())==audit['assignments']
+        final=graphs()
+        altered=sorted(m for m in shaders if shaders[m]!=final[m])
+        allowed={prefix+'Window key  /  '+k for k in daylight.pigments}
+        allowed.update(prefix+k for k in ('Dark square insert','Grey key edging',
+                                           'Milk-grey insert','Opaque split window'))
+        allowed.update(('C06 • Study_BrickKey','M_TJ_V34_YellowRim','M_TJ_V27_RightSurround'))
+        assert set(altered)==allowed and final.keys()==shaders.keys(),altered
+        users=sorted(o for o,lst in changed.items() if any(m in altered for _,m in lst))
+        assert all(o.startswith((prefix,'SM_TJ_In_')) for o in users),users
+        audit.update(revision=revision,dayMaterials=altered,dayUsers=users,graphs=digest(final))
     assert bpy.ops.wm.save_as_mainfile(filepath=str(dest),compress=True,relative_remap=False,
                                        copy=True)=={'FINISHED'}
     audit['study']=sha(dest)
@@ -129,6 +147,13 @@ else:
     compare(before,snapshot())
     assert digest(slots())==audit['assignments'],'material slots'
     assert digest(graphs())==audit['graphs'],'shader nodes'
+    if 'revision' in audit:
+        import daylight
+        control=bpy.data.node_groups[daylight.controls].nodes['Day'].outputs[0]
+        assert control.default_value==1
+        for value in (False,True):
+            daylight.daylight(value)
+            assert control.default_value==float(value)
     for preset in ('off','low','lit'):
         backlight.set_look(preset)
         nodes=bpy.data.node_groups[backlight.controls].nodes

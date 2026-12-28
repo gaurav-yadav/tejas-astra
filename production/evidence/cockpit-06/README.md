@@ -1,6 +1,37 @@
 # Tejas Mk1 · Cockpit materials
 
-[Research and photographs](RESEARCH.md) · [Render instructions](../../flight/visual/cockpit-06/README.md) · [Interactive comparison for a local checkout](compare.html)
+[Research and photographs](RESEARCH.md) · [Render instructions](../../flight/visual/cockpit-06/README.md) · [R1–R4 comparison for a local checkout](compare.html)
+
+## R5 · Daytime warning markings
+
+**Phone close-ups** · [Red and white](markings/warning.shade.jpg) · [Yellow and black](amber/warning.shade.jpg) · [Amber inserts](markings/caution.sun.jpg) · [Daytime keypad](phone/type.sun.jpg) · [MFD](phone/faceplate.sun.jpg)
+
+![The full upper instrument panel with revised keys and warning border](installed/row.noon.jpg)
+
+[Portrait view](installed/vertical.noon.jpg) · [Left side](installed/cluster.noon.jpg) · [Right side](installed/plinth.warm.jpg) · [Pilot perspective](installed/sweep.warm.jpg)
+
+### Compare the border
+
+![Red and ivory diagonal border in shade](markings/warning.shade.jpg)
+
+The red and ivory border is a provisional design choice. The earlier yellow and black design is closer to the installed photo. Both versions keep the divided red lens. The left caution stripes stay yellow and black.
+
+| View | Before accents | Red and white | Yellow and black |
+| --- | --- | --- | --- |
+| Detail | [Before](unmarked/warning.sun.jpg) | [Red](markings/warning.sun.jpg) | [Yellow](amber/warning.sun.jpg) |
+| Right panel | [Before](unmarked/station.shade.jpg) | [Red](markings/station.shade.jpg) | [Yellow](amber/station.shade.jpg) |
+| Sunlight | [Before](unmarked/bridge.sun.jpg) | [Red](markings/bridge.sun.jpg) | [Yellow](amber/bridge.sun.jpg) |
+| Pilot view | [Before](unmarked/pilot.day.jpg) | [Red](markings/pilot.day.jpg) | [Yellow](amber/pilot.day.jpg) |
+
+![Left instrument with two amber lower panes and muted green inserts](markings/caution.sun.jpg)
+
+[Before](unmarked/caution.sun.jpg) · [Shade](markings/caution.shade.jpg) · [Lower red centre and yellow collar](markings/guard.rim.jpg) · [Left MFD context](markings/port.sun.jpg)
+
+The new pigment uses the surfaces already in the model. The amber and green panes do not emit light. The red and white design cleared independent review in these stills. A highlight makes the red appear pinker in one sunlit view. The artwork does not establish warning states, button functions or exact fitment on a particular aircraft.
+
+In the [reopened file check](day-check.json) four of five daytime views matched exactly. In the fifth, 137 pixels changed by at most one level out of 255. Compared with R3 at night the keypad matched exactly and the MFD differed by at most one level in 85 pixels.
+
+[Saved copy audit](daylight-copy.json) · [Before](unmarked/captures.json) · [Red](markings/captures.json) · [Yellow](amber/captures.json) · [Reopened views](installed/captures.json)
 
 ## R4 · Daylight colour review
 

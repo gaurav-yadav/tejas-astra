@@ -83,3 +83,28 @@ renderCockpitStudy r4 nightcheck 1560 52 panel.night glass.night
 For the night check compare the decoded RGB arrays against the R3 memory renders from the previous section. Compare with matching seeds, light presets and resolutions.
 
 The camera track code and [sequence utility](encode.py) are for a separate, unfinished R3 camera study. The initial run paused after the webbing and the beginning of the keypad sweep. The utility expects 96 samples for each named shot. It does not form part of the daylight comparison.
+
+## R5 · Warning accents
+
+[Accent layer](accents.py) uses the four-tile V27 UV layout, the left split windows and the existing lower ring. The diagonal mask is read from the original surround artwork. The inks have no emission. R5 uses a provisional red-white border and R5y uses yellow-black. Both retain the original base assignments, geometry, legend masks and night illumination. Both use the R4 ambient control.
+
+```sh
+renderCockpitStudy r4 unmarked 1816 62 caution.sun warning.sun guard.sun bridge.sun station.shade port.sun pilot.day
+renderCockpitStudy r5 markings 1816 62 caution.sun warning.sun guard.sun bridge.sun station.shade port.sun pilot.day warning.shade caution.shade guard.rim station.sun port.shade
+renderCockpitStudy r5y amber 1816 62 warning.sun station.shade bridge.sun pilot.day warning.shade
+variantCockpit build DaylightProof r5
+variantCockpit verify DaylightProof
+renderCockpitStudy reopen DaylightProof installed 2544 80 row.noon sweep.warm cluster.noon plinth.warm vertical.noon
+renderCockpitStudy reopen DaylightProof markedcopy 1816 62 warning.sun caution.sun guard.sun bridge.sun pilot.day
+```
+
+Use a different tag and `r5y` for a separate yellow-black copy. The [audit](../../../evidence/cockpit-06/daylight-copy.json) lists the eleven material graphs touched after R3 and all affected object users. The `noon` and `warm` camera presets use wider light sources above the panel for review. They represent chosen studio conditions.
+
+### Reopened daylight and night checks
+
+```sh
+renderCockpitStudy reopen DaylightProof nightcopy 1560 52 panel.night glass.night
+.venv/bin/python -B production/flight/visual/cockpit-06/check_day.py
+```
+
+[check_day.py](check_day.py) requires the R3 memory, R5 markings, markedcopy and nightcopy outputs from above. It checks matching settings, source identities and decoded pixels. The [recorded run](../../../evidence/cockpit-06/day-check.json) compares the reopened daytime views with R5 and the reopened night pair with R3. Any RGB channel difference greater than one 8-bit code value triggers review. The byte digests of PNG files may differ even when their pixel arrays match.

@@ -12,6 +12,19 @@ def seat(x,y,z):
     return Vector((.001*z,.001*x,.001*y))
 
 frames={
+    'sweep': (panel,(-41,23,24),(.285,.26,1),.579,34,-3,1.66),
+    'row': (panel,(0,60,28),(.113,.174,1),.479,42,2,1.84),
+    'cluster': (panel,(-69,58,21),(-.25,.18,1),.324,53,3,1.25),
+    'plinth': (panel,(89,41,27),(.22,.25,1),.335,54,-2,1.25),
+    'vertical': (panel,(0,9,34),(.035,.28,1),.226,60,0,.73),
+    'closeup': (key,(0,-10,18),(.17,.36,1),.181,64,-1,1.),
+    'screen': (panel,(-153,-18,28),(.23,.27,1),.205,67,1,1.),
+    'caution': (panel,(-134,88,12),(.16,.11,1),.143,73,-1,1.36),
+    'warning': (panel,(173,86,9),(-.32,.08,1),.135,72,-3,1.38),
+    'guard': (panel,(-216,-70,31),(.27,.42,1),.11,74,4,1.18),
+    'bridge': (panel,(0,60,30),(-.12,.14,1),.487,46,0,2.1),
+    'station': (panel,(135,18,22),(-.33,.16,1),.298,52,2,1.12),
+    'port': (panel,(-130,21,23),(.245,.22,1),.317,53,-2,1.19),
     'digits': (key,(-49,13,24),(.6,.42,1),.062,88,-4,1.14),
     'keeper': (panel,(206,44,34),(-.42,.67,1),.057,86,-4,1.12),
     'sill': (panel,(-174,-78,36),(-.61,.34,1),.121,68,3,1.25),
@@ -63,7 +76,17 @@ def setup(name,light):
     def card(x,y,z,w,h,energy,tint,angle=0):
         a=t+vec(x,y,z)
         lamps.append(dict(type='AREA',pose=aim(a,t,angle),size=[w,h],tint=tint,watts=energy))
-    assert light in ('sun','shade','rim')
+    assert light in ('sun','shade','rim','noon','warm')
+    if light in ('noon','warm'):
+        # Wider, higher cards for a clean daylight reading at pilot distance.
+        card(-.03,.285,.34,.58,.29,1.85,(.62,.78,1),-8)
+        card(.24,.012,.254,.27,.41,.59,(.76,.835,.95),18)
+        card(-.185,-.126,.31,.31,.19,.24,(1,.86,.73),-10)
+        if light=='noon':
+            card(.315,.336,.31,.09,.07,4.8,(1,.938,.819),24)
+        else:
+            card(-.272,.212,.25,.135,.113,3.6,(1,.8,.6),-27)
+        return dict(pose=aim(p,t,roll),lens=lens,shift=[0,0],size=[ratio,1],lamps=lamps,focus=dist)
     # A broad sky, a narrow canopy edge and warm bounce from below.
     card(.04,.145,.164,.29,.127,.39,(.55,.72,1),10)
     card(-.14,-.101,.21,.207,.128,.081,(1,.82,.65),18)
