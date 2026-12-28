@@ -20,6 +20,10 @@ renderPhaseSeven controls controls 1896 60 $views
 
 Use Bash for the example above. The satin recipe reconstructs the Phase 6 lighter wear variant and the yellow-black border. The controls pass adds a day-only finish to fourteen existing H01 materials. [Angle definitions](angles.py) extend the Phase 6 cameras. [Capture checks](review.py) compare matching source, lens and lighting recipes, resolution, seed, engine and samples. Pixel changes indicate a difference, with no implied realism score.
 
+## Material dependencies
+
+Use the [worksheets and fin test](../../../evidence/cockpit-07/mapping/README.md) for the latest measurements on both aircraft. `map_report.py` validates the published tables without launching Blender. The earlier `inventory.py` command writes fixed filenames for the original working set. Only use it in a fresh study directory.
+
 ## Independent development
 
 Use [the offline runner](lanes/README.md) to run 17 checks in four concurrent groups. Use the [handoff preflight](handoff/README.md) and [recorded motion comparison](motion/README.md) separately. These require no render queue.

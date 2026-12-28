@@ -50,7 +50,7 @@ The night panel matched pixel for pixel. On the daytime controls the change is e
 ## Work outside the pilot view
 
 - The [distance trial](distance.json) temporarily hid 16 small cockpit meshes. The evaluated scene fell from 1,069,023 to 681,427 triangles and returned to its starting count after restoration. Canopy visibility and actual simulator performance still need review.
-- The [material inventory](materials.json) found 96 of 140 visible cockpit surfaces without UV layers. Materials using solid colours may need none. Review texture needs before assigning UV work.
+- Use the [face assignments, UVs and packed images](mapping/README.md) for conversion planning. The [initial material inventory](materials.json) predates the correction to named UV tracking. Both counts show that 96 of the 140 dedicated cockpit surfaces have no UV layer. Solid colours may need none.
 - The [motion check](../../flight/visual/cockpit-07/motion/README.md) compared the archived 193-frame sequence with the Lua sweep. [Recorded results](../../flight/visual/cockpit-07/motion/results.json) cover visible movement. The main gear alone is ambiguous late in travel. The nose bay provides another view.
 - The [Windows preflight](../../flight/visual/cockpit-07/handoff/README.md) checks the local baseline and identifies missing evidence. The viewer, simulator, reload and distance views and runtime log are outstanding.
 

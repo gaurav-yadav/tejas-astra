@@ -1,0 +1,417 @@
+Revision,First state,Object,Slot,Link,Material,Sampler,Image,Output,Sampled UV,Render UV,Extension,Interpolation,Projection,Upstream operations,Other inputs,Animated tree,Triangles,Low area,Outside 0 to 1
+Assembled,clean,H01 • Crowned keys A,2,Data,H01 • Window key  /  Wine,Image Texture.002,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,6330,384,0
+Assembled,clean,H01 • Crowned keys A,3,Data,H01 • Window key  /  Slate blue,Image Texture.002,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,6099,370,0
+Assembled,clean,H01 • Crowned keys A,4,Data,H01 • Window key  /  Wine,Image Texture.002,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,2110,128,0
+Assembled,clean,H01 • Crowned keys A,5,Data,H01 • Window key  /  Smoke green,Image Texture.002,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,4220,256,0
+Assembled,clean,H01 • Surrounding 29 keys,2,Data,H01 • Window key  /  Smoke green,Image Texture.002,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,6330,384,0
+Assembled,clean,H01 • Surrounding 29 keys,3,Data,H01 • Window key  /  Slate,Image Texture.002,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,14770,896,0
+Assembled,clean,H01 • Surrounding 29 keys,4,Data,H01 • Window key  /  Wine,Image Texture.002,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,23210,1408,0
+Assembled,clean,H01 • Surrounding 29 keys,5,Data,H01 • Window key  /  Slate blue,Image Texture.002,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,16187,985,0
+Assembled,clean,SM_TJ_In_LapEdge_L,0,Object,C06 • V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,728,134,715
+Assembled,clean,SM_TJ_In_LapEdge_L,1,Object,C06 • V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,108,0,108
+Assembled,clean,SM_TJ_In_LapEdge_R,0,Object,C06 • V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,624,118,611
+Assembled,clean,SM_TJ_In_LapEdge_R,1,Object,C06 • V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,92,0,92
+Assembled,clean,SM_TJ_In_NeckFold_L,0,Object,C06 • V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,182,50,169
+Assembled,clean,SM_TJ_In_NeckFold_L,1,Object,C06 • V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,24,0,24
+Assembled,clean,SM_TJ_In_NeckFold_R,0,Object,C06 • V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,182,50,169
+Assembled,clean,SM_TJ_In_NeckFold_R,1,Object,C06 • V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,24,0,24
+Assembled,clean,SM_TJ_In_ShoulderWeb_L,0,Object,C06 • V17_Web,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,1346,266,1333
+Assembled,clean,SM_TJ_In_ShoulderWeb_L,1,Object,C06 • V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,240,0,240
+Assembled,clean,SM_TJ_In_ShoulderWeb_L,2,Object,C06 • V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,240,0,240
+Assembled,clean,SM_TJ_In_ShoulderWeb_R,0,Object,C06 • V17_Web,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,1236,246,1223
+Assembled,clean,SM_TJ_In_ShoulderWeb_R,1,Object,C06 • V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,220,0,220
+Assembled,clean,SM_TJ_In_ShoulderWeb_R,2,Object,C06 • V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,220,0,220
+Both,cap,SM_TJ_V1_ChuteOpen_L,0,Data,M_TJ_V11End_V1_ChuteSkin,"V11End · Finish · colour, roughness, relief",TJ • V11 • End paint,Color,UV_V11End,UV_Base,EXTEND,Linear,FLAT,,,,1432,0,0
+Both,cap,SM_TJ_V1_ChuteOpen_L,6,Data,M_TJ_V35_V1_ChuteLiner,"V35 · Finish · colour, roughness, relief",TJ • V35 • Primer,Color,UV_V35,UV_Base,EXTEND,Linear,FLAT,,,,1152,0,0
+Both,cap,SM_TJ_V1_ChuteOpen_R,0,Data,M_TJ_V11End_V1_ChuteSkin,"V11End · Finish · colour, roughness, relief",TJ • V11 • End paint,Color,UV_V11End,UV_Base,EXTEND,Linear,FLAT,,,,1432,0,0
+Both,cap,SM_TJ_V1_ChuteOpen_R,6,Data,M_TJ_V35_V1_ChuteLiner,"V35 · Finish · colour, roughness, relief",TJ • V35 • Primer,Color,UV_V35,UV_Base,EXTEND,Linear,FLAT,,,,1152,0,0
+Both,clean,H01 • Crowned keys A,2,Data,H01 • Window key  /  Wine,Image Texture,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,6330,384,0
+Both,clean,H01 • Crowned keys A,2,Data,H01 • Window key  /  Wine,Image Texture.001,H01 • light-guide.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,6330,384,0
+Both,clean,H01 • Crowned keys A,3,Data,H01 • Window key  /  Slate blue,Image Texture,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,6099,370,0
+Both,clean,H01 • Crowned keys A,3,Data,H01 • Window key  /  Slate blue,Image Texture.001,H01 • light-guide.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,6099,370,0
+Both,clean,H01 • Crowned keys A,4,Data,H01 • Window key  /  Wine,Image Texture,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,2110,128,0
+Both,clean,H01 • Crowned keys A,4,Data,H01 • Window key  /  Wine,Image Texture.001,H01 • light-guide.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,2110,128,0
+Both,clean,H01 • Crowned keys A,5,Data,H01 • Window key  /  Smoke green,Image Texture,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,4220,256,0
+Both,clean,H01 • Crowned keys A,5,Data,H01 • Window key  /  Smoke green,Image Texture.001,H01 • light-guide.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,4220,256,0
+Both,clean,H01 • Surrounding 29 keys,2,Data,H01 • Window key  /  Smoke green,Image Texture,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,6330,384,0
+Both,clean,H01 • Surrounding 29 keys,2,Data,H01 • Window key  /  Smoke green,Image Texture.001,H01 • light-guide.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,6330,384,0
+Both,clean,H01 • Surrounding 29 keys,3,Data,H01 • Window key  /  Slate,Image Texture,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,14770,896,0
+Both,clean,H01 • Surrounding 29 keys,3,Data,H01 • Window key  /  Slate,Image Texture.001,H01 • light-guide.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,14770,896,0
+Both,clean,H01 • Surrounding 29 keys,4,Data,H01 • Window key  /  Wine,Image Texture,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,23210,1408,0
+Both,clean,H01 • Surrounding 29 keys,4,Data,H01 • Window key  /  Wine,Image Texture.001,H01 • light-guide.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,23210,1408,0
+Both,clean,H01 • Surrounding 29 keys,5,Data,H01 • Window key  /  Slate blue,Image Texture,H01 • key-moulds.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,16187,985,0
+Both,clean,H01 • Surrounding 29 keys,5,Data,H01 • Window key  /  Slate blue,Image Texture.001,H01 • light-guide.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,16187,985,0
+Both,clean,H01 • Twenty sheet faces and folded edges,2,Data,H01 • Sheet  /  warm alloy,Image Texture,H01 • grain.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,4320,0,0
+Both,clean,H01 • Twenty sheet faces and folded edges,2,Data,H01 • Sheet  /  warm alloy,Image Texture.001,TJ • Metal • LA-5097,Alpha | Color,UV_Metal,UV_H01,REPEAT,Linear,FLAT,,,,4320,0,0
+Both,clean,H01 • Twenty sheet faces and folded edges,2,Data,H01 • Sheet  /  warm alloy,V34 · Edge marks and stain,TJ • V34 • Sheet edges,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,4320,0,0
+Both,clean,H01 • centre  /  BRT wheel,1,Data,H01 • Dull grey ferrule,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,512,0,0
+Both,clean,H01 • centre  /  BRT wheel,2,Data,H01 • Button apron,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,1086,0,0
+Both,clean,H01 • centre  /  BRT wheel,3,Data,H01 • Blue-grey fluting,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,3646,0,0
+Both,clean,H01 • centre  /  BRT wheel,4,Data,H01 • Matt rotary crown,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2494,0,0
+Both,clean,H01 • centre  /  Eight annular keys,0,Data,H01 • Blackened surround,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,5616,0,0
+Both,clean,H01 • centre  /  Eight annular keys,1,Data,H01 • Graphite ferrules,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,4096,0,0
+Both,clean,H01 • centre  /  Eight annular keys,3,Data,H01 • Spun bevel,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,4096,0,0
+Both,clean,H01 • centre  /  Eight annular keys,4,Data,H01 • Black elastomer,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,9712,0,0
+Both,clean,H01 • centre  /  Shelf and fixings,0,Data,H01 • Instrument casting,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,3056,0,0
+Both,clean,H01 • centre  /  Shelf and fixings,2,Data,H01 • Satin fastener,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,7320,0,0
+Both,clean,H01 • centre  /  Shelf and fixings,4,Data,H01 • Spun bevel,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,1168,0,0
+Both,clean,H01 • centre  /  Ten square keys,0,Data,H01 • Blackened surround,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,7780,1,0
+Both,clean,H01 • centre  /  Ten square keys,1,Data,H01 • Graphite ferrules,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2080,0,0
+Both,clean,H01 • centre  /  Ten square keys,3,Data,H01 • Grey key edging,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,8820,0,0
+Both,clean,H01 • centre  /  Ten square keys,4,Data,H01 • Dark square insert,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,5160,0,0
+Both,clean,H01 • centre  /  Three rockers,0,Data,H01 • Instrument casting,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,354,0,0
+Both,clean,H01 • centre  /  Three rockers,1,Data,H01 • Blackened surround,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,720,0,0
+Both,clean,H01 • centre  /  Three rockers,3,Data,H01 • Button apron,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,1416,0,0
+Both,clean,H01 • centre  /  Three rockers,4,Data,H01 • Lower insert,Image Texture,H01 • switches.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,2628,0,0
+Both,clean,H01 • centre  /  Three rockers,4,Data,H01 • Lower insert,Image Texture.001,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,2628,0,0
+Both,clean,H01 • centre  /  Three rockers,5,Data,H01 • CON insert,Image Texture,H01 • switches.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,1314,0,0
+Both,clean,H01 • centre  /  Three rockers,5,Data,H01 • CON insert,Image Texture.001,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,1314,0,0
+Both,clean,H01 • centre  /  optical flange,0,Data,H01 • Display trim  /  narrow,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2560,0,0
+Both,clean,H01 • centre  /  optical flange,0,Data,H01 • Display trim  /  narrow,Image Texture.001,H01 • switches.png,Color,UV_H01_BRT,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2560,0,2560
+Both,clean,H01 • centre  /  optical flange,0,Data,H01 • Display trim  /  narrow,Image Texture.002,H01 • optical-edge.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2560,0,0
+Both,clean,H01 • centre  /  optical flange,1,Data,H01 • Dull grey ferrule,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,160,0,0
+Both,clean,H01 • left  /  BRT wheel,1,Data,H01 • Dull grey ferrule,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,512,0,0
+Both,clean,H01 • left  /  BRT wheel,2,Data,H01 • Button apron,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,1086,0,0
+Both,clean,H01 • left  /  BRT wheel,3,Data,H01 • Blue-grey fluting,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,3646,0,0
+Both,clean,H01 • left  /  BRT wheel,4,Data,H01 • Matt rotary crown,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2494,0,0
+Both,clean,H01 • left  /  Eight annular keys,0,Data,H01 • Blackened surround,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,5616,0,0
+Both,clean,H01 • left  /  Eight annular keys,1,Data,H01 • Graphite ferrules,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,4096,0,0
+Both,clean,H01 • left  /  Eight annular keys,3,Data,H01 • Spun bevel,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,4096,0,0
+Both,clean,H01 • left  /  Eight annular keys,4,Data,H01 • Black elastomer,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,9712,0,0
+Both,clean,H01 • left  /  Shelf and fixings,0,Data,H01 • Instrument casting,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,3056,0,0
+Both,clean,H01 • left  /  Shelf and fixings,2,Data,H01 • Satin fastener,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,7320,0,0
+Both,clean,H01 • left  /  Shelf and fixings,4,Data,H01 • Spun bevel,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,1168,0,0
+Both,clean,H01 • left  /  Ten square keys,0,Data,H01 • Blackened surround,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,7780,0,0
+Both,clean,H01 • left  /  Ten square keys,1,Data,H01 • Graphite ferrules,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2080,0,0
+Both,clean,H01 • left  /  Ten square keys,3,Data,H01 • Grey key edging,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,8820,0,0
+Both,clean,H01 • left  /  Ten square keys,4,Data,H01 • Dark square insert,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,5160,1,0
+Both,clean,H01 • left  /  Three rockers,0,Data,H01 • Instrument casting,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,354,0,0
+Both,clean,H01 • left  /  Three rockers,1,Data,H01 • Blackened surround,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,720,0,0
+Both,clean,H01 • left  /  Three rockers,3,Data,H01 • Button apron,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,1416,0,0
+Both,clean,H01 • left  /  Three rockers,4,Data,H01 • Lower insert,Image Texture,H01 • switches.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,2628,0,0
+Both,clean,H01 • left  /  Three rockers,4,Data,H01 • Lower insert,Image Texture.001,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,2628,0,0
+Both,clean,H01 • left  /  Three rockers,5,Data,H01 • CON insert,Image Texture,H01 • switches.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,1314,0,0
+Both,clean,H01 • left  /  Three rockers,5,Data,H01 • CON insert,Image Texture.001,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,1314,0,0
+Both,clean,H01 • left  /  optical flange,0,Data,H01 • Display trim  /  wide,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2560,0,0
+Both,clean,H01 • left  /  optical flange,0,Data,H01 • Display trim  /  wide,Image Texture.001,H01 • switches.png,Color,UV_H01_BRT,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2560,0,2560
+Both,clean,H01 • left  /  optical flange,0,Data,H01 • Display trim  /  wide,Image Texture.002,H01 • optical-edge.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2560,0,0
+Both,clean,H01 • left  /  optical flange,1,Data,H01 • Dull grey ferrule,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,160,0,0
+Both,clean,H01 • right  /  BRT wheel,1,Data,H01 • Dull grey ferrule,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,512,0,0
+Both,clean,H01 • right  /  BRT wheel,2,Data,H01 • Button apron,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,1086,0,0
+Both,clean,H01 • right  /  BRT wheel,3,Data,H01 • Blue-grey fluting,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,3646,0,0
+Both,clean,H01 • right  /  BRT wheel,4,Data,H01 • Matt rotary crown,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2494,0,0
+Both,clean,H01 • right  /  Eight annular keys,0,Data,H01 • Blackened surround,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,5616,0,0
+Both,clean,H01 • right  /  Eight annular keys,1,Data,H01 • Graphite ferrules,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,4096,0,0
+Both,clean,H01 • right  /  Eight annular keys,3,Data,H01 • Spun bevel,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,4096,0,0
+Both,clean,H01 • right  /  Eight annular keys,4,Data,H01 • Black elastomer,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,9712,0,0
+Both,clean,H01 • right  /  Shelf and fixings,0,Data,H01 • Instrument casting,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,3056,0,0
+Both,clean,H01 • right  /  Shelf and fixings,2,Data,H01 • Satin fastener,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,7320,0,0
+Both,clean,H01 • right  /  Shelf and fixings,4,Data,H01 • Spun bevel,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,1168,0,0
+Both,clean,H01 • right  /  Ten square keys,0,Data,H01 • Blackened surround,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,7780,0,0
+Both,clean,H01 • right  /  Ten square keys,1,Data,H01 • Graphite ferrules,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2080,0,0
+Both,clean,H01 • right  /  Ten square keys,3,Data,H01 • Grey key edging,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,8820,0,0
+Both,clean,H01 • right  /  Ten square keys,4,Data,H01 • Dark square insert,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,5160,2,0
+Both,clean,H01 • right  /  Three rockers,0,Data,H01 • Instrument casting,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,354,0,0
+Both,clean,H01 • right  /  Three rockers,1,Data,H01 • Blackened surround,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,720,0,0
+Both,clean,H01 • right  /  Three rockers,3,Data,H01 • Button apron,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,1416,1,0
+Both,clean,H01 • right  /  Three rockers,4,Data,H01 • Lower insert,Image Texture,H01 • switches.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,2628,0,0
+Both,clean,H01 • right  /  Three rockers,4,Data,H01 • Lower insert,Image Texture.001,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,2628,0,0
+Both,clean,H01 • right  /  Three rockers,5,Data,H01 • CON insert,Image Texture,H01 • switches.png,Color,UV_H01,UV_H01,EXTEND,Linear,FLAT,,,,1314,0,0
+Both,clean,H01 • right  /  Three rockers,5,Data,H01 • CON insert,Image Texture.001,H01 • surround.png,Color,UV_H01_Trim,UV_H01,EXTEND,Linear,FLAT,,,,1314,0,0
+Both,clean,H01 • right  /  optical flange,0,Data,H01 • Display trim  /  wide,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2560,0,0
+Both,clean,H01 • right  /  optical flange,0,Data,H01 • Display trim  /  wide,Image Texture.001,H01 • switches.png,Color,UV_H01_BRT,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2560,0,2560
+Both,clean,H01 • right  /  optical flange,0,Data,H01 • Display trim  /  wide,Image Texture.002,H01 • optical-edge.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,2560,0,0
+Both,clean,H01 • right  /  optical flange,1,Data,H01 • Dull grey ferrule,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_H01_Trim,EXTEND,Linear,FLAT,,,,160,0,0
+Both,clean,SM_TJ_AftInset_L,0,Data,M_TJ_V29Insert_V6_Scoop_Seat,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,90,16,0
+Both,clean,SM_TJ_AftInset_L,1,Data,M_TJ_V29Insert_V6_Scoop_Flange,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,240,32,0
+Both,clean,SM_TJ_AftInset_R,0,Data,M_TJ_V29Insert_V6_Scoop_Seat,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,90,16,0
+Both,clean,SM_TJ_AftInset_R,1,Data,M_TJ_V29Insert_V6_Scoop_Flange,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,240,32,0
+Both,clean,SM_TJ_AftLip_L,0,Data,M_TJ_V29Insert_V6_Scoop_Seat,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,384,256,0
+Both,clean,SM_TJ_AftLip_L,1,Data,M_TJ_V29Insert_V6_Scoop_Shell,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,384,0,0
+Both,clean,SM_TJ_AftLip_R,0,Data,M_TJ_V29Insert_V6_Scoop_Seat,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,384,256,0
+Both,clean,SM_TJ_AftLip_R,1,Data,M_TJ_V29Insert_V6_Scoop_Shell,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,384,0,0
+Both,clean,SM_TJ_AirBrake_L,0,Data,M_TJ_V10Plate_Airframe,Image Texture,TJ • V04 • Fuselage,Alpha | Color,UV_Fuselage,UV_Base,CLIP,Linear,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_L,0,Data,M_TJ_V10Plate_Airframe,Image Texture.001,TJ • Deck • LA-5097,Alpha | Color,UV_Deck,UV_Base,CLIP,Linear,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_L,0,Data,M_TJ_V10Plate_Airframe,Image Texture.002,TJ • Fuselage sheen,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_L,0,Data,M_TJ_V10Plate_Airframe,Image Texture.003,TJ • V05 • Fuselage relief,Color,UV_Fuselage,UV_Base,EXTEND,Cubic,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_L,0,Data,M_TJ_V10Plate_Airframe,Image Texture.004,TJ • V05 • Deck relief,Color,UV_Deck,UV_Base,EXTEND,Cubic,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_L,0,Data,M_TJ_V10Plate_Airframe,V06 · Aft patina,TJ • V06 Aft skin,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_L,0,Data,M_TJ_V10Plate_Airframe,"V10Plate · Finish · colour, roughness, relief",TJ • V10 • Brake skins,Color,UV_V10Plate,UV_Base,EXTEND,Linear,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_L,1,Data,M_TJ_V72Inside_Study_BrakeInner,"V72Inside · Finish · colour, roughness, relief",TJ • V72 • Plate interior,Color,UV_V72Inside,UV_Base,EXTEND,Linear,FLAT,,,,306,0,0
+Both,clean,SM_TJ_AirBrake_R,0,Data,M_TJ_V10Plate_Airframe,Image Texture,TJ • V04 • Fuselage,Alpha | Color,UV_Fuselage,UV_Base,CLIP,Linear,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_R,0,Data,M_TJ_V10Plate_Airframe,Image Texture.001,TJ • Deck • LA-5097,Alpha | Color,UV_Deck,UV_Base,CLIP,Linear,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_R,0,Data,M_TJ_V10Plate_Airframe,Image Texture.002,TJ • Fuselage sheen,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_R,0,Data,M_TJ_V10Plate_Airframe,Image Texture.003,TJ • V05 • Fuselage relief,Color,UV_Fuselage,UV_Base,EXTEND,Cubic,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_R,0,Data,M_TJ_V10Plate_Airframe,Image Texture.004,TJ • V05 • Deck relief,Color,UV_Deck,UV_Base,EXTEND,Cubic,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_R,0,Data,M_TJ_V10Plate_Airframe,V06 · Aft patina,TJ • V06 Aft skin,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_R,0,Data,M_TJ_V10Plate_Airframe,"V10Plate · Finish · colour, roughness, relief",TJ • V10 • Brake skins,Color,UV_V10Plate,UV_Base,EXTEND,Linear,FLAT,,,,298,0,0
+Both,clean,SM_TJ_AirBrake_R,1,Data,M_TJ_V72Inside_Study_BrakeInner,"V72Inside · Finish · colour, roughness, relief",TJ • V72 • Plate interior,Color,UV_V72Inside,UV_Base,EXTEND,Linear,FLAT,,,,306,0,0
+Both,clean,SM_TJ_Backrest,0,Object,M_TJ_V31_DeepCloth,Image Texture,TJ • V05 • Upholstery,Color,UV_V05_Fabric,UV_Base,REPEAT,Linear,FLAT,,,,972,0,972
+Both,clean,SM_TJ_Backrest,0,Object,M_TJ_V31_DeepCloth,Image Texture.001,TJ • V05 • Cushion folds,Color,UV_V05_Crease,UV_Base,EXTEND,Linear,FLAT,,,,972,809,0
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,Image Texture,TJ • V04 • Fuselage,Alpha | Color,UV_Fuselage,UV_Base,CLIP,Linear,FLAT,,,,3904,555,330
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,Image Texture.001,TJ • Deck • LA-5097,Alpha | Color,UV_Deck,UV_Base,CLIP,Linear,FLAT,,,,3904,916,690
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,Image Texture.002,TJ • Fuselage sheen,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,,,,3904,555,330
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,Image Texture.003,TJ • V05 • Fuselage relief,Color,UV_Fuselage,UV_Base,EXTEND,Cubic,FLAT,,,,3904,555,330
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,Image Texture.004,TJ • V05 • Deck relief,Color,UV_Deck,UV_Base,EXTEND,Cubic,FLAT,,,,3904,916,690
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,Image Texture.005,H01 • access.png,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3904,555,330
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,Image Texture.006,H01 • access-wear.png,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3904,555,330
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,V06 · Aft patina,TJ • V06 Aft skin,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,,,,3904,555,330
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,V10 · Body ink,TJ • V10 • Shoulder finish,Color,UV_V10Quarter,UV_Base,CLIP,Linear,FLAT,,,,3904,3275,31
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,"V10Quarter · Finish · colour, roughness, relief",TJ • V10 • Brake surround,Color,UV_V10Quarter,UV_Base,EXTEND,Linear,FLAT,,,,3904,3275,31
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,"V22 · Skin, sheen, relief and footprint",TJ • V22 • Keel finish,Alpha | Color,UV_V22_Keel,UV_Base,EXTEND,Linear,FLAT,,,,3904,2531,992
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,V27 · Aft underside,TJ • V27 • Ventral strip,Alpha | Color,UV_V22_Keel,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3904,2531,992
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,V32 · Aft paint,TJ • V32 • Lower flanks,Alpha | Color,UV_V32_Flanks,UV_Base,EXTEND,Linear,FLAT,,,,3904,3281,128
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,V41 · Two local stencils,TJ • V41 • Shoulder stencil,Color,UV_V6_Shoulder,UV_Base,CLIP,Linear,FLAT,VECT_MATH,,,3904,2402,3520
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,V42 · Local stencil and wear,TJ • V42 • Port marks,Color,UV_V6_Shoulder,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3904,2402,3520
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,V45 · Paired finish,TJ • V45 • Inboard finish,Alpha | Color,UV_V6_Shoulder,UV_Base,EXTEND,Linear,FLAT,COMBXYZ | MATH | SEPXYZ,,,3904,2402,3520
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,V6 · Body inks,TJ • V6 • Shoulder marks,Color,UV_V6_Shoulder,UV_Base,CLIP,Linear,FLAT,,,,3904,2402,3520
+Both,clean,SM_TJ_Body,0,Data,M_TJ_V10Quarter_V6_Airframe,V74 · Seam and inscriptions,TJ • V74 • Inboard row,Alpha | Color,UV_Deck,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3904,916,690
+Both,clean,SM_TJ_Bolster_L,0,Object,M_TJ_V05_SideCloth,Image Texture,TJ • V05 • Upholstery,Color,UV_V05_Fabric,UV_Base,REPEAT,Linear,FLAT,,,,588,0,588
+Both,clean,SM_TJ_Bolster_R,0,Object,M_TJ_V05_SideCloth,Image Texture,TJ • V05 • Upholstery,Color,UV_V05_Fabric,UV_Base,REPEAT,Linear,FLAT,,,,588,0,588
+Both,clean,SM_TJ_Bow,0,Object,M_TJ_V32_Screen,Image Texture,TJ • V32 • Bow finish,Color,Bow details,UV_Base,EXTEND,Linear,FLAT,,,,80,0,0
+Both,clean,SM_TJ_CabinGlassEdge,0,Object,M_TJ_V19_Combiner,Image Texture,TJ_V19_OpticEdge,Color,UV_V19_Pane,UV_Base,EXTEND,Linear,FLAT,,,,4,0,0
+Both,clean,SM_TJ_Canopy,0,Object,M_TJ_V43_MovingGlass,Image Texture,TJ_V19_Crown_RG,Color,UV_V18_Crown,UV_Base,EXTEND,Linear,FLAT,,,,1600,0,1440
+Both,clean,SM_TJ_CanopyArch,0,Object,M_TJ_V32_MovingBow,Image Texture,TJ • V32 • Bow finish,Color,UVMap,UVMap,EXTEND,Linear,FLAT,,,,816,16,0
+Both,clean,SM_TJ_Cheek_L,0,Data,M_TJ_Shoulders,Image Texture,TJ • V04 • Cheeks,Alpha | Color,UV_Cheeks,UV_Base,CLIP,Linear,FLAT,,,,1613,919,928
+Both,clean,SM_TJ_Cheek_L,0,Data,M_TJ_Shoulders,Image Texture.001,TJ • Cheeks sheen,Color,UV_Cheeks,UV_Base,EXTEND,Linear,FLAT,,,,1613,919,928
+Both,clean,SM_TJ_Cheek_L,0,Data,M_TJ_Shoulders,Image Texture.002,TJ • V04 • Intake,Alpha | Color,UV_V04_Intake,UV_Base,CLIP,Linear,FLAT,,,,1613,911,1217
+Both,clean,SM_TJ_Cheek_L,0,Data,M_TJ_Shoulders,Image Texture.003,TJ • V05 • Cheeks relief,Color,UV_Cheeks,UV_Base,EXTEND,Cubic,FLAT,,,,1613,919,928
+Both,clean,SM_TJ_Cheek_L,0,Data,M_TJ_Shoulders,V44 · Fine impressions,TJ • V44 • Root marks,Color,UV_V44_Root,UV_Base,EXTEND,Linear,FLAT,,,,1613,1575,8
+Both,clean,SM_TJ_Cheek_L,0,Data,M_TJ_Shoulders,V45 · Paired finish,TJ • V45 • Inboard finish,Alpha | Color,UV_V44_Root,UV_Base,EXTEND,Linear,FLAT,COMBXYZ | MATH | SEPXYZ,,,1613,1575,8
+Both,clean,SM_TJ_Cheek_R,0,Data,M_TJ_Shoulders,Image Texture,TJ • V04 • Cheeks,Alpha | Color,UV_Cheeks,UV_Base,CLIP,Linear,FLAT,,,,1615,915,973
+Both,clean,SM_TJ_Cheek_R,0,Data,M_TJ_Shoulders,Image Texture.001,TJ • Cheeks sheen,Color,UV_Cheeks,UV_Base,EXTEND,Linear,FLAT,,,,1615,915,973
+Both,clean,SM_TJ_Cheek_R,0,Data,M_TJ_Shoulders,Image Texture.002,TJ • V04 • Intake,Alpha | Color,UV_V04_Intake,UV_Base,CLIP,Linear,FLAT,,,,1615,911,1271
+Both,clean,SM_TJ_Cheek_R,0,Data,M_TJ_Shoulders,Image Texture.003,TJ • V05 • Cheeks relief,Color,UV_Cheeks,UV_Base,EXTEND,Cubic,FLAT,,,,1615,915,973
+Both,clean,SM_TJ_Cheek_R,0,Data,M_TJ_Shoulders,V44 · Fine impressions,TJ • V44 • Root marks,Color,UV_V44_Root,UV_Base,EXTEND,Linear,FLAT,,,,1615,1593,0
+Both,clean,SM_TJ_Cheek_R,0,Data,M_TJ_Shoulders,V45 · Paired finish,TJ • V45 • Inboard finish,Alpha | Color,UV_V44_Root,UV_Base,EXTEND,Linear,FLAT,COMBXYZ | MATH | SEPXYZ,,,1615,1593,0
+Both,clean,SM_TJ_CrownReturn_L,0,Data,M_TJ_V29Insert_V6_Scoop_Shell,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,400,0,0
+Both,clean,SM_TJ_CrownReturn_L,1,Data,M_TJ_V29Insert_V6_Scoop_Turn,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,120,0,0
+Both,clean,SM_TJ_CrownReturn_L,2,Data,M_TJ_V29Insert_V6_Scoop_Seat,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,40,0,0
+Both,clean,SM_TJ_CrownReturn_R,0,Data,M_TJ_V29Insert_V6_Scoop_Shell,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,400,0,0
+Both,clean,SM_TJ_CrownReturn_R,1,Data,M_TJ_V29Insert_V6_Scoop_Turn,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,120,0,0
+Both,clean,SM_TJ_CrownReturn_R,2,Data,M_TJ_V29Insert_V6_Scoop_Seat,"V29Insert · Finish · colour, roughness, relief",TJ • V29 • Fin insert,Color,UV_V29Insert,UV_Base,EXTEND,Linear,FLAT,,,,40,0,0
+Both,clean,SM_TJ_Cushion,0,Object,M_TJ_V31_PanCloth,Image Texture,TJ • V05 • Upholstery,Color,UV_V05_Fabric,UV_Base,REPEAT,Linear,FLAT,,,,972,0,972
+Both,clean,SM_TJ_Cushion,0,Object,M_TJ_V31_PanCloth,Image Texture.001,TJ • V05 • Cushion folds,Color,UV_V05_Crease,UV_Base,EXTEND,Linear,FLAT,,,,972,809,0
+Both,clean,SM_TJ_Fin,0,Data,M_TJ_V11Fin_FinPaint,Image Texture,TJ • V20 • Fin,Alpha | Color,UV_Fin,UV_Base,CLIP,Linear,FLAT,,,,136,46,44
+Both,clean,SM_TJ_Fin,0,Data,M_TJ_V11Fin_FinPaint,Image Texture.001,TJ • Fin sheen,Color,UV_Fin,UV_Base,EXTEND,Linear,FLAT,,,,136,46,44
+Both,clean,SM_TJ_Fin,0,Data,M_TJ_V11Fin_FinPaint,Image Texture.002,TJ • V05 • Fin relief,Color,UV_Fin,UV_Base,EXTEND,Cubic,FLAT,,,,136,46,44
+Both,clean,SM_TJ_Fin,0,Data,M_TJ_V11Fin_FinPaint,"V11Fin · Finish · colour, roughness, relief",TJ • V11 • Fin coat,Color,UV_V11Fin,UV_Base,EXTEND,Linear,FLAT,,,,136,42,0
+Both,clean,SM_TJ_FinBase,0,Data,M_TJ_V11End_V10Base_Airframe,Image Texture,TJ • V04 • Fuselage,Alpha | Color,UV_Fuselage,UV_Base,CLIP,Linear,FLAT,,,,11462,886,942
+Both,clean,SM_TJ_FinBase,0,Data,M_TJ_V11End_V10Base_Airframe,Image Texture.001,TJ • Deck • LA-5097,Alpha | Color,UV_Deck,UV_Base,CLIP,Linear,FLAT,,,,11462,2806,2870
+Both,clean,SM_TJ_FinBase,0,Data,M_TJ_V11End_V10Base_Airframe,Image Texture.002,TJ • Fuselage sheen,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,,,,11462,886,942
+Both,clean,SM_TJ_FinBase,0,Data,M_TJ_V11End_V10Base_Airframe,Image Texture.003,TJ • V05 • Fuselage relief,Color,UV_Fuselage,UV_Base,EXTEND,Cubic,FLAT,,,,11462,886,942
+Both,clean,SM_TJ_FinBase,0,Data,M_TJ_V11End_V10Base_Airframe,Image Texture.004,TJ • V05 • Deck relief,Color,UV_Deck,UV_Base,EXTEND,Cubic,FLAT,,,,11462,2806,2870
+Both,clean,SM_TJ_FinBase,0,Data,M_TJ_V11End_V10Base_Airframe,V06 · Aft patina,TJ • V06 Aft skin,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,,,,11462,886,942
+Both,clean,SM_TJ_FinBase,0,Data,M_TJ_V11End_V10Base_Airframe,"V10Base · Finish · colour, roughness, relief",TJ • V10 • Fin base,Color,UV_V10Base,UV_Base,EXTEND,Linear,FLAT,,,,11462,1455,116
+Both,clean,SM_TJ_FinBase,0,Data,M_TJ_V11End_V10Base_Airframe,"V11End · Finish · colour, roughness, relief",TJ • V11 • End paint,Color,UV_V11End,UV_Base,EXTEND,Linear,FLAT,,,,11462,11302,0
+Both,clean,SM_TJ_FinRear,0,Data,M_TJ_V11Fin_Rudder,Image Texture,TJ • V20 • Fin,Alpha | Color,UV_Fin,UV_Base,CLIP,Linear,FLAT,,,,28,17,16
+Both,clean,SM_TJ_FinRear,0,Data,M_TJ_V11Fin_Rudder,Image Texture.001,TJ • Fin sheen,Color,UV_Fin,UV_Base,EXTEND,Linear,FLAT,,,,28,17,16
+Both,clean,SM_TJ_FinRear,0,Data,M_TJ_V11Fin_Rudder,Image Texture.002,TJ • V05 • Fin relief,Color,UV_Fin,UV_Base,EXTEND,Cubic,FLAT,,,,28,17,16
+Both,clean,SM_TJ_FinRear,0,Data,M_TJ_V11Fin_Rudder,"V11Fin · Finish · colour, roughness, relief",TJ • V11 • Fin coat,Color,UV_V11Fin,UV_Base,EXTEND,Linear,FLAT,,,,28,17,0
+Both,clean,SM_TJ_FrontDoorInset_L,1,Data,M_TJ_V14Lining_Lining,"V14Lining · Finish · colour, roughness, relief",TJ • V14 • Nose lining,Color,UV_V14Lining,UV_Base,EXTEND,Linear,FLAT,,,,768,0,108
+Both,clean,SM_TJ_FrontDoor_L,0,Data,M_TJ_V13Chin_V1_NosePanel,"V13Chin · Finish · colour, roughness, relief",TJ • V13 • Chin coat,Color,UV_V13Chin,UV_Base,EXTEND,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_FrontDoor_R,0,Data,M_TJ_V13Chin_V1_NosePanel,"V13Chin · Finish · colour, roughness, relief",TJ • V13 • Chin coat,Color,UV_V13Chin,UV_Base,EXTEND,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_FrontLeaf_L,0,Data,M_TJ_V13Chin_DoorPaint,"V13Chin · Finish · colour, roughness, relief",TJ • V13 • Chin coat,Color,UV_V13Chin,UV_Base,EXTEND,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_FrontLeaf_R,0,Data,M_TJ_V13Chin_DoorPaint,"V13Chin · Finish · colour, roughness, relief",TJ • V13 • Chin coat,Color,UV_V13Chin,UV_Base,EXTEND,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_FrontReturn_L,0,Data,M_TJ_V13Chin_DoorPaint,"V13Chin · Finish · colour, roughness, relief",TJ • V13 • Chin coat,Color,UV_V13Chin,UV_Base,EXTEND,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_FrontReturn_R,0,Data,M_TJ_V13Chin_DoorPaint,"V13Chin · Finish · colour, roughness, relief",TJ • V13 • Chin coat,Color,UV_V13Chin,UV_Base,EXTEND,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_FrontShoulder_L,0,Data,M_TJ_V13Chin_DoorPaint,"V13Chin · Finish · colour, roughness, relief",TJ • V13 • Chin coat,Color,UV_V13Chin,UV_Base,EXTEND,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_FrontShoulder_R,0,Data,M_TJ_V13Chin_DoorPaint,"V13Chin · Finish · colour, roughness, relief",TJ • V13 • Chin coat,Color,UV_V13Chin,UV_Base,EXTEND,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_Front_LCentre,0,Data,M_TJ_WheelFace,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,318,128,0
+Both,clean,SM_TJ_Front_LHub,0,Data,M_TJ_WheelFace,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,318,128,0
+Both,clean,SM_TJ_Front_LTyre,0,Data,M_TJ_V48_Tyre,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_Front_LTyre,0,Data,M_TJ_V48_Tyre,"V48 · Finish · colour, roughness, relief",TJ • V48 • Nose rubber,Alpha | Color,UV_V48_Casing,UV_Base,REPEAT,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_Front_LTyre,1,Data,M_TJ_V48_ContactBand,"V48 · Finish · colour, roughness, relief",TJ • V48 • Nose rubber,Color,UV_V48_Casing,UV_Base,REPEAT,Linear,FLAT,,,,4736,0,0
+Both,clean,SM_TJ_Front_RCentre,0,Data,M_TJ_WheelFace,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,318,128,0
+Both,clean,SM_TJ_Front_RHub,0,Data,M_TJ_WheelFace,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,318,128,0
+Both,clean,SM_TJ_Front_RTyre,0,Data,M_TJ_V48_Tyre,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_Front_RTyre,0,Data,M_TJ_V48_Tyre,"V48 · Finish · colour, roughness, relief",TJ • V48 • Nose rubber,Alpha | Color,UV_V48_Casing,UV_Base,REPEAT,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_Front_RTyre,1,Data,M_TJ_V48_ContactBand,"V48 · Finish · colour, roughness, relief",TJ • V48 • Nose rubber,Color,UV_V48_Casing,UV_Base,REPEAT,Linear,FLAT,,,,4736,0,0
+Both,clean,SM_TJ_HeadPad,0,Object,M_TJ_V05_HeadCloth,Image Texture,TJ • V05 • Upholstery,Color,UV_V05_Fabric,UV_Base,REPEAT,Linear,FLAT,,,,972,0,972
+Both,clean,SM_TJ_HeadPad,0,Object,M_TJ_V05_HeadCloth,Image Texture.001,TJ • V05 • Cushion folds,Color,UV_V05_Crease,UV_Base,EXTEND,Linear,FLAT,,,,972,805,0
+Both,clean,SM_TJ_In_Display_centre,0,Data,H01 • Zone V21_Display_centre,Image Texture,H01 • test-centre.png,Color,Face,Face,EXTEND,Linear,FLAT,,,Yes,2,0,0
+Both,clean,SM_TJ_In_Display_centre,0,Data,H01 • Zone V21_Display_centre,Study 02 • Film,TEST FLIGHT • centre,Color,Face,Face,EXTEND,Linear,FLAT,MATH | VECT_MATH,VALUE.Value,Yes,2,0,0
+Both,clean,SM_TJ_In_Display_left,0,Data,H01 • Zone Display  /  optical cover,Image Texture,H01 • test-left.png,Color,Face,Face,EXTEND,Linear,FLAT,,,Yes,2,0,0
+Both,clean,SM_TJ_In_Display_left,0,Data,H01 • Zone Display  /  optical cover,Study 02 • Film,TEST FLIGHT • left,Color,Face,Face,EXTEND,Linear,FLAT,MATH | VECT_MATH,VALUE.Value,Yes,2,0,0
+Both,clean,SM_TJ_In_Display_right,0,Data,H01 • Zone V21_Display_right,Image Texture,H01 • test-right.png,Color,Face,Face,EXTEND,Linear,FLAT,,,Yes,2,0,0
+Both,clean,SM_TJ_In_Display_right,0,Data,H01 • Zone V21_Display_right,Study 02 • Film,TEST FLIGHT • right,Color,Face,Face,EXTEND,Linear,FLAT,MATH | VECT_MATH,VALUE.Value,Yes,2,0,0
+Both,clean,SM_TJ_In_Frame_centre,0,Object,H01 • Display  /  stove enamel,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_V04_Surround,EXTEND,Linear,FLAT,,,,202,5,0
+Both,clean,SM_TJ_In_Frame_left,0,Object,H01 • Display  /  stove enamel,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_V04_Surround,EXTEND,Linear,FLAT,,,,220,7,0
+Both,clean,SM_TJ_In_Frame_right,0,Object,H01 • Display  /  stove enamel,Image Texture,H01 • surround.png,Color,UV_H01_Trim,UV_V04_Surround,EXTEND,Linear,FLAT,,,,220,4,0
+Both,clean,SM_TJ_In_HeadCheek_L,3,Object,M_TJ_V31_SeatCheek,Image Texture,TJ • V31 • Seat cheek,Color,Seat side print,Seat side print,EXTEND,Linear,FLAT,,,,6,0,0
+Both,clean,SM_TJ_In_HeadCheek_R,3,Object,M_TJ_V31_SeatCheek,Image Texture,TJ • V31 • Seat cheek,Color,Seat side print,Seat side print,EXTEND,Linear,FLAT,,,,6,0,0
+Both,clean,SM_TJ_In_KeypadHousing,2,Object,H01 • Black lightplate,Image Texture,H01 • lightplate.png,Color,UV_V04_Labels,UV_V04_Labels,EXTEND,Linear,FLAT,,,,92,86,86
+Both,clean,SM_TJ_In_KeypadHousing,5,Object,H01 • Recessed LCD,Synthetic card,TJ • V21 • Menu test,Color,Test face,UV_V04_Labels,EXTEND,Linear,FLAT,VECT_MATH,,,92,86,0
+Both,clean,SM_TJ_In_LowerBead,1,Object,H01 • Engraved strip,Image Texture,H01 • lower-type.png,Color,UV_H01_Lower,UV_H01_Lower,EXTEND,Linear,FLAT,,,,92,1,0
+Both,clean,SM_TJ_In_ShoulderKeys_R,6,Data,M_TJ_V27_RightSurround,Image Texture,TJ • V27 • Right surround,Color,Right detail,Right detail,EXTEND,Linear,FLAT,,,,41,0,0
+Both,clean,SM_TJ_In_SidePanel_L,0,Object,H01 • Zone V04_Plate_L,Image Texture,TJ • V04 • Console lines,Color,UV_V04_Group,UV_V04_Group,CLIP,Linear,FLAT,,,,184,172,172
+Both,clean,SM_TJ_In_SidePanel_R,0,Object,H01 • Zone V04_Plate_R,Image Texture,TJ • V04 • Console lines,Color,UV_V04_Group,UV_V04_Group,CLIP,Linear,FLAT,,,,184,172,172
+Both,clean,SM_TJ_In_Standby_L,3,Object,H01 • Zone Study15_left,Synthetic card,UPPER TEST • left,Color,Test face,Test face,EXTEND,Linear,FLAT,VECT_MATH,,Yes,92,86,0
+Both,clean,SM_TJ_In_Standby_R,3,Object,H01 • Zone Study15_right,Synthetic card,TJ • V26 • Upper right test,Color,Test face,Test face,EXTEND,Linear,FLAT,VECT_MATH,,Yes,92,86,0
+Both,clean,SM_TJ_In_WindowStrip_L,3,Object,H01 • Zone Study15_strip,Synthetic card,UPPER TEST • strip,Color,Test face,Test face,EXTEND,Linear,FLAT,VECT_MATH,,,184,172,0
+Both,clean,SM_TJ_In_WindowStrip_R,3,Object,H01 • Zone Study15_strip,Synthetic card,UPPER TEST • strip,Color,Test face,Test face,EXTEND,Linear,FLAT,VECT_MATH,,,184,172,0
+Both,clean,SM_TJ_InnerEdge_L,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture,TJ • V04 • Wings,Alpha | Color,UV_Wings,UV_Base,CLIP,Linear,FLAT,,,,540,230,230
+Both,clean,SM_TJ_InnerEdge_L,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.001,TJ • Wings sheen,Color,UV_Wings,UV_Base,EXTEND,Linear,FLAT,,,,540,230,230
+Both,clean,SM_TJ_InnerEdge_L,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.002,TJ • V04 • No-step,Color,UV_V04_EdgeLabel,UV_Base,CLIP,Linear,FLAT,,,,540,385,540
+Both,clean,SM_TJ_InnerEdge_L,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.003,TJ • V05 • Wings relief,Color,UV_Wings,UV_Base,EXTEND,Cubic,FLAT,,,,540,230,230
+Both,clean,SM_TJ_InnerEdge_L,0,Data,M_TJ_V8_WingSkin_EdgePanels,"V8_WingSkin · Finish · colour, roughness, relief",TJ • V8 • Rear wing finish,Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,,,,540,230,0
+Both,clean,SM_TJ_InnerEdge_R,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture,TJ • V04 • Wings,Alpha | Color,UV_Wings,UV_Base,CLIP,Linear,FLAT,,,,540,233,233
+Both,clean,SM_TJ_InnerEdge_R,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.001,TJ • Wings sheen,Color,UV_Wings,UV_Base,EXTEND,Linear,FLAT,,,,540,233,233
+Both,clean,SM_TJ_InnerEdge_R,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.002,TJ • V04 • No-step,Color,UV_V04_EdgeLabel,UV_Base,CLIP,Linear,FLAT,,,,540,387,540
+Both,clean,SM_TJ_InnerEdge_R,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.003,TJ • V05 • Wings relief,Color,UV_Wings,UV_Base,EXTEND,Cubic,FLAT,,,,540,233,233
+Both,clean,SM_TJ_InnerEdge_R,0,Data,M_TJ_V8_WingSkin_EdgePanels,"V8_WingSkin · Finish · colour, roughness, relief",TJ • V8 • Rear wing finish,Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,,,,540,233,0
+Both,clean,SM_TJ_Lip_L,0,Data,M_TJ_IntakeLip,Image Texture,TJ • V04 • Cheeks,Alpha | Color,UV_Cheeks,UV_Base,CLIP,Linear,FLAT,,,,400,316,334
+Both,clean,SM_TJ_Lip_R,0,Data,M_TJ_IntakeLip,Image Texture,TJ • V04 • Cheeks,Alpha | Color,UV_Cheeks,UV_Base,CLIP,Linear,FLAT,,,,400,312,332
+Both,clean,SM_TJ_MainDoor_L,0,Data,M_TJ_V2Lower_DoorDigits,Image Texture,TJ • Covers • LA-5097,Alpha | Color,UV_Covers,UV_Base,CLIP,Linear,FLAT,,,,772,0,0
+Both,clean,SM_TJ_MainDoor_L,0,Data,M_TJ_V2Lower_DoorDigits,V05 Cover Relief Image,TJ • V05 Cover relief,Color,UV_Covers,UV_Base,EXTEND,Linear,FLAT,,,,772,0,0
+Both,clean,SM_TJ_MainDoor_L,0,Data,M_TJ_V2Lower_DoorDigits,V21 · Edge and paint,TJ • V21 • Door finish,Alpha | Color,UV_V21_Rim,UV_Base,EXTEND,Linear,FLAT,,,,772,0,0
+Both,clean,SM_TJ_MainDoor_L,0,Data,M_TJ_V2Lower_DoorDigits,"V2Lower · Finish · colour, roughness, relief",TJ • V2 • Lower covers,Color,UV_V2Lower,UV_Base,EXTEND,Linear,FLAT,,,,772,0,0
+Both,clean,SM_TJ_MainDoor_R,0,Data,M_TJ_V2Lower_DoorDigits,Image Texture,TJ • Covers • LA-5097,Alpha | Color,UV_Covers,UV_Base,CLIP,Linear,FLAT,,,,772,0,0
+Both,clean,SM_TJ_MainDoor_R,0,Data,M_TJ_V2Lower_DoorDigits,V05 Cover Relief Image,TJ • V05 Cover relief,Color,UV_Covers,UV_Base,EXTEND,Linear,FLAT,,,,772,0,0
+Both,clean,SM_TJ_MainDoor_R,0,Data,M_TJ_V2Lower_DoorDigits,V21 · Edge and paint,TJ • V21 • Door finish,Alpha | Color,UV_V21_Rim,UV_Base,EXTEND,Linear,FLAT,,,,772,0,0
+Both,clean,SM_TJ_MainDoor_R,0,Data,M_TJ_V2Lower_DoorDigits,"V2Lower · Finish · colour, roughness, relief",TJ • V2 • Lower covers,Color,UV_V2Lower,UV_Base,EXTEND,Linear,FLAT,,,,772,0,0
+Both,clean,SM_TJ_MainLeaf_L,0,Data,M_TJ_V2Lower_DoorPaint,"V2Lower · Finish · colour, roughness, relief",TJ • V2 • Lower covers,Color,UV_V2Lower,UV_Base,EXTEND,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_MainLeaf_R,0,Data,M_TJ_V2Lower_DoorPaint,"V2Lower · Finish · colour, roughness, relief",TJ • V2 • Lower covers,Color,UV_V2Lower,UV_Base,EXTEND,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_Main_LCentre,0,Object,M_TJ_V01_MainDisc,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,508,128,0
+Both,clean,SM_TJ_Main_LCentre,0,Object,M_TJ_V01_MainDisc,Image Texture.001,TJ • Main face relief,Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,508,128,0
+Both,clean,SM_TJ_Main_LHub,0,Object,M_TJ_V01_MainDisc,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,508,128,0
+Both,clean,SM_TJ_Main_LHub,0,Object,M_TJ_V01_MainDisc,Image Texture.001,TJ • Main face relief,Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,508,128,0
+Both,clean,SM_TJ_Main_LTyre,0,Data,M_TJ_Tyre,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,1024,0,0
+Both,clean,SM_TJ_Main_RCentre,0,Object,M_TJ_V01_MainDisc,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,508,128,0
+Both,clean,SM_TJ_Main_RCentre,0,Object,M_TJ_V01_MainDisc,Image Texture.001,TJ • Main face relief,Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,508,128,0
+Both,clean,SM_TJ_Main_RHub,0,Object,M_TJ_V01_MainDisc,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,508,128,0
+Both,clean,SM_TJ_Main_RHub,0,Object,M_TJ_V01_MainDisc,Image Texture.001,TJ • Main face relief,Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,508,128,0
+Both,clean,SM_TJ_Main_RTyre,0,Data,M_TJ_Tyre,Image Texture,TJ • Wheels • LA-5097,Alpha | Color,UV_Wheels,UV_Base,CLIP,Linear,FLAT,,,,1024,0,0
+Both,clean,SM_TJ_Nose,0,Data,M_TJ_V25_PaleNose,"V25 · Wash, sheen, line and disc",TJ • V25 • Cone finish,Alpha | Color,UV_V25_Cone,UV_Base,EXTEND,Linear,FLAT,,,,1238,68,0
+Both,clean,SM_TJ_OuterEdge_L,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture,TJ • V04 • Wings,Alpha | Color,UV_Wings,UV_Base,CLIP,Linear,FLAT,,,,444,277,277
+Both,clean,SM_TJ_OuterEdge_L,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.001,TJ • Wings sheen,Color,UV_Wings,UV_Base,EXTEND,Linear,FLAT,,,,444,277,277
+Both,clean,SM_TJ_OuterEdge_L,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.002,TJ • V04 • No-step,Color,UV_V04_EdgeLabel,UV_Base,CLIP,Linear,FLAT,,,,444,372,444
+Both,clean,SM_TJ_OuterEdge_L,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.003,TJ • V05 • Wings relief,Color,UV_Wings,UV_Base,EXTEND,Cubic,FLAT,,,,444,277,277
+Both,clean,SM_TJ_OuterEdge_L,0,Data,M_TJ_V8_WingSkin_EdgePanels,"V8_WingSkin · Finish · colour, roughness, relief",TJ • V8 • Rear wing finish,Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,,,,444,277,0
+Both,clean,SM_TJ_OuterEdge_R,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture,TJ • V04 • Wings,Alpha | Color,UV_Wings,UV_Base,CLIP,Linear,FLAT,,,,444,277,277
+Both,clean,SM_TJ_OuterEdge_R,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.001,TJ • Wings sheen,Color,UV_Wings,UV_Base,EXTEND,Linear,FLAT,,,,444,277,277
+Both,clean,SM_TJ_OuterEdge_R,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.002,TJ • V04 • No-step,Color,UV_V04_EdgeLabel,UV_Base,CLIP,Linear,FLAT,,,,444,372,444
+Both,clean,SM_TJ_OuterEdge_R,0,Data,M_TJ_V8_WingSkin_EdgePanels,Image Texture.003,TJ • V05 • Wings relief,Color,UV_Wings,UV_Base,EXTEND,Cubic,FLAT,,,,444,277,277
+Both,clean,SM_TJ_OuterEdge_R,0,Data,M_TJ_V8_WingSkin_EdgePanels,"V8_WingSkin · Finish · colour, roughness, relief",TJ • V8 • Rear wing finish,Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,,,,444,277,0
+Both,clean,SM_TJ_RearRecess,0,Data,M_TJ_InnerPetal,Image Texture,TJ • Metal • LA-5097,Alpha | Color,UV_Metal,UV_Base,CLIP,Linear,FLAT,,,,40,0,0
+Both,clean,SM_TJ_RearRecess,1,Data,M_TJ_InnerPetalLight,Image Texture,TJ • Metal • LA-5097,Alpha | Color,UV_Metal,UV_Base,CLIP,Linear,FLAT,,,,40,0,0
+Both,clean,SM_TJ_RimFoldedLining,0,Data,H01 • FoldedLining 0,V34 · Liner marks and stain,TJ • V34 • Inner finish,Color,UV_Base,UV_Base,EXTEND,Linear,FLAT,,,,3864,552,0
+Both,clean,SM_TJ_RimFoldedLining,1,Data,H01 • FoldedLining 1,V34 · Liner marks and stain,TJ • V34 • Inner finish,Color,UV_Base,UV_Base,EXTEND,Linear,FLAT,,,,672,96,0
+Both,clean,SM_TJ_RimFoldedLining,2,Data,M_TJ_RimRelief,V34 · Liner marks and stain,TJ • V34 • Inner finish,Color,UV_Base,UV_Base,EXTEND,Linear,FLAT,,,,960,384,0
+Both,clean,SM_TJ_RimFoldedLining,3,Data,H01 • FoldedLining 3,V34 · Liner marks and stain,TJ • V34 • Inner finish,Color,UV_Base,UV_Base,EXTEND,Linear,FLAT,,,,840,120,0
+Both,clean,SM_TJ_ShoulderPad_L,0,Object,M_TJ_V05_SideCloth,Image Texture,TJ • V05 • Upholstery,Color,UV_V05_Fabric,UV_Base,REPEAT,Linear,FLAT,,,,588,0,588
+Both,clean,SM_TJ_ShoulderPad_R,0,Object,M_TJ_V05_SideCloth,Image Texture,TJ • V05 • Upholstery,Color,UV_V05_Fabric,UV_Base,REPEAT,Linear,FLAT,,,,588,0,588
+Both,clean,SM_TJ_ShoulderRamp_L,0,Data,M_TJ_V44_RootSatin,V44 · Fine impressions,TJ • V44 • Root marks,Color,UV_V44_Root,UV_Base,EXTEND,Linear,FLAT,,,,2966,1830,0
+Both,clean,SM_TJ_ShoulderRamp_L,0,Data,M_TJ_V44_RootSatin,V45 · Paired finish,TJ • V45 • Inboard finish,Alpha | Color,UV_V44_Root,UV_Base,EXTEND,Linear,FLAT,COMBXYZ | MATH | SEPXYZ,,,2966,1830,0
+Both,clean,SM_TJ_ShoulderRamp_R,0,Data,M_TJ_V44_RootSatin,V44 · Fine impressions,TJ • V44 • Root marks,Color,UV_V44_Root,UV_Base,EXTEND,Linear,FLAT,,,,2966,1950,0
+Both,clean,SM_TJ_ShoulderRamp_R,0,Data,M_TJ_V44_RootSatin,V45 · Paired finish,TJ • V45 • Inboard finish,Alpha | Color,UV_V44_Root,UV_Base,EXTEND,Linear,FLAT,COMBXYZ | MATH | SEPXYZ,,,2966,1950,0
+Both,clean,SM_TJ_Spine,0,Data,M_TJ_V29Spine_Airframe,Image Texture,TJ • V04 • Fuselage,Alpha | Color,UV_Fuselage,UV_Base,CLIP,Linear,FLAT,,,,2544,484,484
+Both,clean,SM_TJ_Spine,0,Data,M_TJ_V29Spine_Airframe,Image Texture.001,TJ • Deck • LA-5097,Alpha | Color,UV_Deck,UV_Base,CLIP,Linear,FLAT,,,,2544,404,404
+Both,clean,SM_TJ_Spine,0,Data,M_TJ_V29Spine_Airframe,Image Texture.002,TJ • Fuselage sheen,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,,,,2544,484,484
+Both,clean,SM_TJ_Spine,0,Data,M_TJ_V29Spine_Airframe,Image Texture.003,TJ • V05 • Fuselage relief,Color,UV_Fuselage,UV_Base,EXTEND,Cubic,FLAT,,,,2544,484,484
+Both,clean,SM_TJ_Spine,0,Data,M_TJ_V29Spine_Airframe,Image Texture.004,TJ • V05 • Deck relief,Color,UV_Deck,UV_Base,EXTEND,Cubic,FLAT,,,,2544,404,404
+Both,clean,SM_TJ_Spine,0,Data,M_TJ_V29Spine_Airframe,V06 · Aft patina,TJ • V06 Aft skin,Color,UV_Fuselage,UV_Base,EXTEND,Linear,FLAT,,,,2544,484,484
+Both,clean,SM_TJ_Spine,0,Data,M_TJ_V29Spine_Airframe,"V29Spine · Finish · colour, roughness, relief",TJ • V29 • Dorsal strip,Color,UV_V29Spine,UV_Base,EXTEND,Linear,FLAT,,,,2544,76,1488
+Both,clean,SM_TJ_V05_DoorFairing_L,0,Data,M_TJ_V12Web_DoorPaint,"V12Web · Finish · colour, roughness, relief",TJ • V12 • Closed belly,Color,UV_V12Web,UV_V2Lower,EXTEND,Linear,FLAT,,,,1504,0,0
+Both,clean,SM_TJ_V05_DoorFairing_L,0,Data,M_TJ_V12Web_DoorPaint,V38 · Web wear,TJ • V38 • Satin,Color,UV_V12Web,UV_V2Lower,EXTEND,Linear,FLAT,,,,1504,0,0
+Both,clean,SM_TJ_V05_DoorFairing_R,0,Data,M_TJ_V12Web_DoorPaint,"V12Web · Finish · colour, roughness, relief",TJ • V12 • Closed belly,Color,UV_V12Web,UV_V2Lower,EXTEND,Linear,FLAT,,,,1504,0,0
+Both,clean,SM_TJ_V05_DoorFairing_R,0,Data,M_TJ_V12Web_DoorPaint,V38 · Web wear,TJ • V38 • Satin,Color,UV_V12Web,UV_V2Lower,EXTEND,Linear,FLAT,,,,1504,0,0
+Both,clean,SM_TJ_V1_BrakeSide_L,2,Data,M_TJ_V57_V5_WornSide,"V57 · Finish · colour, roughness, relief",TJ • V57 • Recess skin,Color,UV_Base,UV_Base,EXTEND,Linear,FLAT,,,,288,0,0
+Both,clean,SM_TJ_V1_BrakeSide_R,2,Data,M_TJ_V57_V5_WornSide,"V57 · Finish · colour, roughness, relief",TJ • V57 • Recess skin,Color,UV_Base,UV_Base,EXTEND,Linear,FLAT,,,,288,0,0
+Both,clean,SM_TJ_V1_CentreSkin,0,Data,M_TJ_V12Web_DoorPaint,"V12Web · Finish · colour, roughness, relief",TJ • V12 • Closed belly,Color,UV_V12Web,UV_Base,EXTEND,Linear,FLAT,,,,1004,0,0
+Both,clean,SM_TJ_V1_CentreSkin,0,Data,M_TJ_V12Web_DoorPaint,V38 · Web wear,TJ • V38 • Satin,Color,UV_V12Web,UV_Base,EXTEND,Linear,FLAT,,,,1004,0,0
+Both,clean,SM_TJ_V1_ChuteClosed_L,0,Data,M_TJ_V11End_V1_ChuteSkin,"V11End · Finish · colour, roughness, relief",TJ • V11 • End paint,Color,UV_V11End,UV_Base,EXTEND,Linear,FLAT,,,,768,0,0
+Both,clean,SM_TJ_V1_ChuteClosed_R,0,Data,M_TJ_V11End_V1_ChuteSkin,"V11End · Finish · colour, roughness, relief",TJ • V11 • End paint,Color,UV_V11End,UV_Base,EXTEND,Linear,FLAT,,,,782,0,0
+Both,clean,SM_TJ_V1_Margin_L,0,Data,M_TJ_V2Lower_DoorPaint,"V2Lower · Finish · colour, roughness, relief",TJ • V2 • Lower covers,Color,UV_V2Lower,UV_Base,EXTEND,Linear,FLAT,,,,440,152,0
+Both,clean,SM_TJ_V1_Margin_R,0,Data,M_TJ_V2Lower_DoorPaint,"V2Lower · Finish · colour, roughness, relief",TJ • V2 • Lower covers,Color,UV_V2Lower,UV_Base,EXTEND,Linear,FLAT,,,,440,152,0
+Both,clean,SM_TJ_V1_SkinWing_L,0,Data,M_TJ_V1_SkinFastener,"V73 · Finish · colour, roughness, relief",TJ • V73 • Wing points,Color,UV_V73Detail,UV_Base,EXTEND,Linear,FLAT,,,,186,0,0
+Both,clean,SM_TJ_V1_SkinWing_R,0,Data,M_TJ_V1_SkinFastener,"V73 · Finish · colour, roughness, relief",TJ • V73 • Wing points,Color,UV_V73Detail,UV_Base,EXTEND,Linear,FLAT,,,,186,0,0
+Both,clean,SM_TJ_V2_Belly_Rear,0,Data,M_TJ_V38_V2_Belly_Skin,"V38 · Finish · colour, roughness, relief",TJ • V38 • Pressed panels,Color,UV_Base,UV_Base,EXTEND,Linear,FLAT,,,,1223,0,0
+Both,clean,SM_TJ_V2_Belly_Rear,3,Data,M_TJ_V38_V2_Belly_Slate,"V38 · Finish · colour, roughness, relief",TJ • V38 • Pressed panels,Color,UV_Base,UV_Base,EXTEND,Linear,FLAT,,,,120,0,0
+Both,clean,SM_TJ_V2_Belly_Rear,4,Data,M_TJ_V38_V2_Belly_Return,"V38 · Finish · colour, roughness, relief",TJ • V38 • Pressed panels,Color,UV_Base,UV_Base,EXTEND,Linear,FLAT,,,,130,0,0
+Both,clean,SM_TJ_V2_ForeFill_L,0,Data,M_TJ_V2Lower_DoorPaint,"V2Lower · Finish · colour, roughness, relief",TJ • V2 • Lower covers,Color,UV_V2Lower,UV_Base,EXTEND,Linear,FLAT,,,,112,0,0
+Both,clean,SM_TJ_V2_ForeFill_R,0,Data,M_TJ_V2Lower_DoorPaint,"V2Lower · Finish · colour, roughness, relief",TJ • V2 • Lower covers,Color,UV_V2Lower,UV_Base,EXTEND,Linear,FLAT,,,,112,0,0
+Both,clean,SM_TJ_V3_NoseLeg_Lip_L,0,Data,M_TJ_V47_Shell,Image Texture,TJ • V47 • Nose rim,Color,UVMap,UVMap,EXTEND,Linear,FLAT,,,,3200,0,0
+Both,clean,SM_TJ_V3_NoseLeg_Lip_L,1,Data,M_TJ_V47_Cap,Image Texture,TJ • V47 • Nose rim,Color,UVMap,UVMap,EXTEND,Linear,FLAT,,,,2660,0,0
+Both,clean,SM_TJ_V3_NoseLeg_Lip_R,0,Data,M_TJ_V47_Shell,Image Texture,TJ • V47 • Nose rim,Color,UVMap,UVMap,EXTEND,Linear,FLAT,,,,3200,0,0
+Both,clean,SM_TJ_V3_NoseLeg_Lip_R,1,Data,M_TJ_V47_Cap,Image Texture,TJ • V47 • Nose rim,Color,UVMap,UVMap,EXTEND,Linear,FLAT,,,,2660,0,0
+Both,clean,SM_TJ_V8_CoverInner_L,0,Data,M_TJ_V8_WingSkin_V8_LowerCover,V18 · Local treatment,TJ • V18 • Fairing finish,Alpha | Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,648,0,0
+Both,clean,SM_TJ_V8_CoverInner_L,0,Data,M_TJ_V8_WingSkin_V8_LowerCover,"V8_WingSkin · Finish · colour, roughness, relief",TJ • V8 • Rear wing finish,Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,,,,648,0,0
+Both,clean,SM_TJ_V8_CoverInner_R,0,Data,M_TJ_V8_WingSkin_V8_LowerCover,V18 · Local treatment,TJ • V18 • Fairing finish,Alpha | Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,648,0,0
+Both,clean,SM_TJ_V8_CoverInner_R,0,Data,M_TJ_V8_WingSkin_V8_LowerCover,"V8_WingSkin · Finish · colour, roughness, relief",TJ • V8 • Rear wing finish,Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,,,,648,0,0
+Both,clean,SM_TJ_V8_CoverOuter_L,0,Data,M_TJ_V8_WingSkin_V8_LowerCover,V18 · Local treatment,TJ • V18 • Fairing finish,Alpha | Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,648,0,0
+Both,clean,SM_TJ_V8_CoverOuter_L,0,Data,M_TJ_V8_WingSkin_V8_LowerCover,"V8_WingSkin · Finish · colour, roughness, relief",TJ • V8 • Rear wing finish,Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,,,,648,0,0
+Both,clean,SM_TJ_V8_CoverOuter_R,0,Data,M_TJ_V8_WingSkin_V8_LowerCover,V18 · Local treatment,TJ • V18 • Fairing finish,Alpha | Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,648,0,0
+Both,clean,SM_TJ_V8_CoverOuter_R,0,Data,M_TJ_V8_WingSkin_V8_LowerCover,"V8_WingSkin · Finish · colour, roughness, relief",TJ • V8 • Rear wing finish,Color,UV_V8_WingSkin,UV_Base,EXTEND,Linear,FLAT,,,,648,0,0
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,Image Texture,TJ • V04 • Wings,Alpha | Color,UV_V7_Registration,UV_Base,CLIP,Linear,FLAT,MATH | MIX_RGB | VECT_MATH,,,3520,85,103
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,Image Texture,TJ • V04 • Wings,Alpha | Color,UV_Wings,UV_Base,CLIP,Linear,FLAT,MATH | MIX_RGB | VECT_MATH,,,3520,88,80
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,Image Texture.001,TJ • Wings sheen,Color,UV_Wings,UV_Base,EXTEND,Linear,FLAT,,,,3520,88,80
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,Image Texture.002,TJ • V05 • Wings relief,Color,UV_Wings,UV_Base,EXTEND,Cubic,FLAT,,,,3520,88,80
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,Image Texture.003,TJ • V04 • No-step,Color,UV_V1_WingPrintA,UV_Base,CLIP,Linear,FLAT,,,,3520,2356,3520
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,Image Texture.004,TJ • V04 • No-step,Color,UV_V1_WingPrintB,UV_Base,CLIP,Linear,FLAT,,,,3520,3460,3520
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,V15 · Wing covers,TJ • V15 • Wing covers,Color,UV_V15_Detail,UV_Base,EXTEND,Linear,FLAT,,,,3520,1640,98
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,V15 · Wing markings,TJ • V15 • Wing markings,Color,UV_V15_Field,UV_Base,EXTEND,Linear,FLAT,,,,3520,1640,98
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,V15 · Wing wash,TJ • V15 • Wing wash,Color,UV_V15_Field,UV_Base,EXTEND,Linear,FLAT,,,,3520,1640,98
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,V16 · Worn edges,TJ • V16 • Swept edge,Color,UV_V16_Band,UV_Base,EXTEND,Linear,FLAT,,,,3520,1336,0
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,V17 · Lower details,TJ • V17 • Lower details,Color,UV_V7_Registration,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3520,85,103
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,V17 · Lower markings,TJ • V17 • Lower markings,Color,UV_V7_Registration,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3520,85,103
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,V17 · Lower wash,TJ • V17 • Lower wash,Color,UV_V7_Registration,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3520,85,103
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,V32 · Trim at rear,TJ • V32 • Root boundary,Alpha | Color,UV_V7_Registration,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3520,85,103
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,V44 · Fine impressions,TJ • V44 • Root marks,Color,UV_V15_Field,UV_Base,EXTEND,Linear,FLAT,COMBXYZ | MATH | SEPXYZ,,,3520,1640,98
+Both,clean,SM_TJ_Wing_L,0,Object,M_TJ_V1_SkinWingPrint,V45 · Paired finish,TJ • V45 • Inboard finish,Alpha | Color,UV_V15_Field,UV_Base,EXTEND,Linear,FLAT,COMBXYZ | MATH | SEPXYZ,,,3520,1640,98
+Both,clean,SM_TJ_Wing_L,3,Data,M_TJ_V8_PaintedReturn,V39 · Lip response,TJ • V39 • Wing lip,Color,UV_V7_Registration,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,88,0,0
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,Image Texture,TJ • V04 • Wings,Alpha | Color,UV_V7_Registration,UV_Base,CLIP,Linear,FLAT,MATH | MIX_RGB | VECT_MATH,,,3521,86,103
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,Image Texture,TJ • V04 • Wings,Alpha | Color,UV_Wings,UV_Base,CLIP,Linear,FLAT,MATH | MIX_RGB | VECT_MATH,,,3521,87,80
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,Image Texture.001,TJ • Wings sheen,Color,UV_Wings,UV_Base,EXTEND,Linear,FLAT,,,,3521,87,80
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,Image Texture.002,TJ • V05 • Wings relief,Color,UV_Wings,UV_Base,EXTEND,Cubic,FLAT,,,,3521,87,80
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,Image Texture.003,TJ • V04 • No-step,Color,UV_V1_WingPrintA,UV_Base,CLIP,Linear,FLAT,,,,3521,2357,3521
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,Image Texture.004,TJ • V04 • No-step,Color,UV_V1_WingPrintB,UV_Base,CLIP,Linear,FLAT,,,,3521,3461,3521
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,V15 · Wing covers,TJ • V15 • Wing covers,Color,UV_V15_Detail,UV_Base,EXTEND,Linear,FLAT,,,,3521,1655,89
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,V15 · Wing markings,TJ • V15 • Wing markings,Color,UV_V15_Field,UV_Base,EXTEND,Linear,FLAT,,,,3521,1655,40
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,V15 · Wing wash,TJ • V15 • Wing wash,Color,UV_V15_Field,UV_Base,EXTEND,Linear,FLAT,,,,3521,1655,40
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,V16 · Worn edges,TJ • V16 • Swept edge,Color,UV_V16_Band,UV_Base,EXTEND,Linear,FLAT,,,,3521,1337,0
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,V17 · Lower details,TJ • V17 • Lower details,Color,UV_V7_Registration,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3521,86,103
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,V17 · Lower markings,TJ • V17 • Lower markings,Color,UV_V7_Registration,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3521,86,103
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,V17 · Lower wash,TJ • V17 • Lower wash,Color,UV_V7_Registration,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3521,86,103
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,V32 · Trim at rear,TJ • V32 • Root boundary,Alpha | Color,UV_V7_Registration,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,3521,86,103
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,V44 · Fine impressions,TJ • V44 • Root marks,Color,UV_V15_Field,UV_Base,EXTEND,Linear,FLAT,COMBXYZ | MATH | SEPXYZ,,,3521,1655,40
+Both,clean,SM_TJ_Wing_R,0,Object,M_TJ_V1_SkinWingPrint,V45 · Paired finish,TJ • V45 • Inboard finish,Alpha | Color,UV_V15_Field,UV_Base,EXTEND,Linear,FLAT,COMBXYZ | MATH | SEPXYZ,,,3521,1655,40
+Both,clean,SM_TJ_Wing_R,3,Data,M_TJ_V8_PaintedReturn,V39 · Lip response,TJ • V39 • Wing lip,Color,UV_V7_Registration,UV_Base,EXTEND,Linear,FLAT,VECT_MATH,,,88,0,0
+Both,pair,SM_TJ_TankBlend_L,0,Data,M_TJ_V9Wall_V9_TankWall,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,750,0,0
+Both,pair,SM_TJ_TankBlend_L,0,Data,M_TJ_V9Wall_V9_TankWall,"V9Wall · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,750,0,0
+Both,pair,SM_TJ_TankBlend_L,1,Data,M_TJ_V9Wall_V9_TankReturn,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,540,8,0
+Both,pair,SM_TJ_TankBlend_L,1,Data,M_TJ_V9Wall_V9_TankReturn,"V9Wall · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,540,8,0
+Both,pair,SM_TJ_TankBlend_L,3,Data,M_TJ_V9Wall_V9_TankEdge,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,180,0,0
+Both,pair,SM_TJ_TankBlend_L,3,Data,M_TJ_V9Wall_V9_TankEdge,"V9Wall · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,180,0,0
+Both,pair,SM_TJ_TankBlend_L,4,Data,M_TJ_V9Wall_V9_BackPatch,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,180,8,0
+Both,pair,SM_TJ_TankBlend_L,4,Data,M_TJ_V9Wall_V9_BackPatch,"V9Wall · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,180,8,0
+Both,pair,SM_TJ_TankBlend_L,5,Data,M_TJ_V9Wall_V9_TankScallop,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,420,0,0
+Both,pair,SM_TJ_TankBlend_L,5,Data,M_TJ_V9Wall_V9_TankScallop,"V9Wall · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,420,0,0
+Both,pair,SM_TJ_TankBlend_R,0,Data,M_TJ_V9Wall_V9_TankWall,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,750,0,0
+Both,pair,SM_TJ_TankBlend_R,0,Data,M_TJ_V9Wall_V9_TankWall,"V9Wall · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,750,0,0
+Both,pair,SM_TJ_TankBlend_R,1,Data,M_TJ_V9Wall_V9_TankReturn,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,540,8,0
+Both,pair,SM_TJ_TankBlend_R,1,Data,M_TJ_V9Wall_V9_TankReturn,"V9Wall · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,540,8,0
+Both,pair,SM_TJ_TankBlend_R,3,Data,M_TJ_V9Wall_V9_TankEdge,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,180,0,0
+Both,pair,SM_TJ_TankBlend_R,3,Data,M_TJ_V9Wall_V9_TankEdge,"V9Wall · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,180,0,0
+Both,pair,SM_TJ_TankBlend_R,4,Data,M_TJ_V9Wall_V9_BackPatch,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,180,8,0
+Both,pair,SM_TJ_TankBlend_R,4,Data,M_TJ_V9Wall_V9_BackPatch,"V9Wall · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,180,8,0
+Both,pair,SM_TJ_TankBlend_R,5,Data,M_TJ_V9Wall_V9_TankScallop,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,420,0,0
+Both,pair,SM_TJ_TankBlend_R,5,Data,M_TJ_V9Wall_V9_TankScallop,"V9Wall · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,420,0,0
+Both,pair,SM_TJ_TankShell_L,0,Data,M_TJ_V9Cylinder_V1_TankShell,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,4038,0,0
+Both,pair,SM_TJ_TankShell_L,0,Data,M_TJ_V9Cylinder_V1_TankShell,"V9Cylinder · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,4038,0,0
+Both,pair,SM_TJ_TankShell_R,0,Data,M_TJ_V9Cylinder_V1_TankShell,V9 · Tank paint masks,TJ • V9 • Tank markings,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,4038,0,0
+Both,pair,SM_TJ_TankShell_R,0,Data,M_TJ_V9Cylinder_V1_TankShell,"V9Cylinder · Finish · colour, roughness, relief",TJ • V9 • Tank finish,Color,UV_V9Shell,UV_Base,EXTEND,Linear,FLAT,,,,4038,0,0
+V80,clean,SM_TJ_In_LapEdge_L,0,Object,M_TJ_V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,728,134,715
+V80,clean,SM_TJ_In_LapEdge_L,1,Object,M_TJ_V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,108,0,108
+V80,clean,SM_TJ_In_LapEdge_R,0,Object,M_TJ_V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,624,118,611
+V80,clean,SM_TJ_In_LapEdge_R,1,Object,M_TJ_V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,92,0,92
+V80,clean,SM_TJ_In_NeckFold_L,0,Object,M_TJ_V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,182,50,169
+V80,clean,SM_TJ_In_NeckFold_L,1,Object,M_TJ_V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,24,0,24
+V80,clean,SM_TJ_In_NeckFold_R,0,Object,M_TJ_V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,182,50,169
+V80,clean,SM_TJ_In_NeckFold_R,1,Object,M_TJ_V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,24,0,24
+V80,clean,SM_TJ_In_ShoulderWeb_L,0,Object,M_TJ_V17_Web,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,1346,266,1333
+V80,clean,SM_TJ_In_ShoulderWeb_L,1,Object,M_TJ_V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,240,0,240
+V80,clean,SM_TJ_In_ShoulderWeb_L,2,Object,M_TJ_V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,240,0,240
+V80,clean,SM_TJ_In_ShoulderWeb_R,0,Object,M_TJ_V17_Web,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,1236,246,1223
+V80,clean,SM_TJ_In_ShoulderWeb_R,1,Object,M_TJ_V05_Belt,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,220,0,220
+V80,clean,SM_TJ_In_ShoulderWeb_R,2,Object,M_TJ_V05_WebEdge,Image Texture,TJ • V05 • Web grain,Color,UV_V05_Warp,UV_V05_Warp,REPEAT,Linear,FLAT,,,,220,0,220
