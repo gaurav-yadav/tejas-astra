@@ -1,0 +1,83 @@
+{
+  "scope": "Visible evaluated surfaces in the current view layer, without instance expansion. Material users require assigned faces. Image inventory covers the loaded file. Flags identify inspection candidates only. Runtime behaviour remains unverified.",
+  "blender": "5.1.1",
+  "frame": 1,
+  "summary": {
+    "presentation": {
+      "surfaces": 8,
+      "surfaces_without_uv": 8,
+      "surfaces_with_issues": 0,
+      "used_slots": 8,
+      "object_linked_slots": 0,
+      "distinct_materials": 8,
+      "families": {
+        "no_texture_detected": 8
+      },
+      "image_states": {},
+      "mapping_review": {}
+    },
+    "cockpit": {
+      "surfaces": 140,
+      "surfaces_without_uv": 96,
+      "surfaces_with_issues": 0,
+      "used_slots": 543,
+      "object_linked_slots": 248,
+      "distinct_materials": 139,
+      "families": {
+        "procedural_only": 56,
+        "no_texture_detected": 46,
+        "image_plus_procedural": 31,
+        "image": 6
+      },
+      "image_states": {
+        "packed": 21
+      },
+      "mapping_review": {
+        "non_uv_coordinates": 87,
+        "coordinate_object": 51
+      }
+    },
+    "exterior": {
+      "surfaces": 488,
+      "surfaces_without_uv": 5,
+      "surfaces_with_issues": 1,
+      "used_slots": 1056,
+      "object_linked_slots": 135,
+      "distinct_materials": 319,
+      "families": {
+        "no_texture_detected": 176,
+        "procedural_only": 97,
+        "image": 13,
+        "image_plus_procedural": 33
+      },
+      "image_states": {
+        "packed": 69
+      },
+      "mapping_review": {
+        "non_uv_coordinates": 124,
+        "coordinate_object": 14,
+        "vertex_color": 3
+      }
+    },
+    "cockpit_and_canopy": {
+      "surfaces": 67,
+      "surfaces_without_uv": 0,
+      "surfaces_with_issues": 0,
+      "used_slots": 81,
+      "object_linked_slots": 34,
+      "distinct_materials": 26,
+      "families": {
+        "procedural_only": 15,
+        "image_plus_procedural": 8,
+        "no_texture_detected": 3
+      },
+      "image_states": {
+        "packed": 5
+      },
+      "mapping_review": {
+        "non_uv_coordinates": 20
+      }
+    }
+  },
+  "materials": 481
+}

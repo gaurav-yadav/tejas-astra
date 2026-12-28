@@ -1,0 +1,74 @@
+{
+  "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "movieSHA256": "3b2d46a80ddfe44da21df6a7da1d88f9a52621b6533da644b45db220ea3b10bc",
+  "frames": 193,
+  "results": {
+    "outerL": {
+      "pixelCorrelation": 0.96
+    },
+    "innerL": {
+      "pixelCorrelation": 0.9921
+    },
+    "innerR": {
+      "pixelCorrelation": 0.9867
+    },
+    "outerR": {
+      "pixelCorrelation": 0.9855
+    },
+    "fin": {
+      "pixelCorrelation": 0.9928
+    },
+    "brakeL": {
+      "darkPixelsAtEighths": [
+        0,
+        15,
+        130,
+        327,
+        501,
+        648,
+        756
+      ]
+    },
+    "brakeR": {
+      "darkPixelsAtEighths": [
+        2,
+        46,
+        179,
+        372,
+        558,
+        741,
+        824
+      ]
+    },
+    "canopy": {
+      "quarterRGBErrors": [
+        1.918,
+        1.919,
+        1.963,
+        2.08,
+        2.135
+      ],
+      "maxReturnError": 0.66
+    },
+    "main": {
+      "quarterRGBErrors": [
+        1.607,
+        1.746,
+        1.499,
+        1.247,
+        1.24
+      ],
+      "maxReturnError": 0.482
+    },
+    "bay": {
+      "quarterRGBErrors": [
+        1.236,
+        1.313,
+        1.334,
+        1.15,
+        0.947
+      ],
+      "maxReturnError": 0.292
+    }
+  }
+}
