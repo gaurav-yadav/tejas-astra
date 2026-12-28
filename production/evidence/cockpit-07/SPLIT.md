@@ -2,7 +2,7 @@
 
 [Phone review](README.md) · [Build and test](../../flight/visual/cockpit-07/README.md) · [Pilot manifest](Pilot07.json) · [Seat test](Pilot07-seat.json)
 
-Use the separate file for detailed panel work. Check the installed cockpit for sight lines, lighting, reflections and seams before accepting changes.
+The approved finish is frozen at `6f1636a3`. The small pilot file is for isolated inspection. Use the [complete saved aircraft](ASSEMBLY.md) to check sight lines, lighting, reflections and seams.
 
 **Installed in the full aircraft**
 

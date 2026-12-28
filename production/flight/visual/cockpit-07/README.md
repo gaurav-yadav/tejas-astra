@@ -1,5 +1,7 @@
 # Phase 7 · Mac visual studies
 
+**Current build.** Use the [complete aircraft instructions](../../../evidence/cockpit-07/ASSEMBLY.md) to make a local copy with the finish selected at `6f1636a3`. The [wrapper](assemble.py) and [background worker](whole.py) create or verify the output. The following research commands describe separate studies and require the authoring environment. Retain existing captures and choose new tags for any reproductions.
+
 [Phone gallery](../../../evidence/cockpit-07/README.md) · [Research](../../../evidence/cockpit-07/RESEARCH.md) · [Archived motion regression](motion/README.md) · [Windows preflight](handoff/README.md)
 
 Run from the repository root with the same Blender 5.1.1 environment as Phase 6. Use the [protected source copy instructions](../cockpit-06/README.md). The input must be a separate byte-identical copy of V80 beneath .research. All rendering happens in a separate Blender process. The scripts do not start the interactive studio.
@@ -22,7 +24,7 @@ Use Bash for the example above. The satin recipe reconstructs the Phase 6 lighte
 
 Use [the offline runner](lanes/README.md) to run 17 checks in four concurrent groups. Use the [handoff preflight](handoff/README.md) and [recorded motion comparison](motion/README.md) separately. These require no render queue.
 
-The pilot study is a generated working copy. Its 216 cockpit and canopy objects keep the root, camera and canopy controller. The master stays the only source of shared placement. Edit the appearance scripts and regenerate both views to keep changes aligned. Avoid editing two copies by hand.
+The pilot study is a generated working copy. Its 216 cockpit and canopy objects keep the root, camera and canopy controller. The master stays the only source of shared placement. The release checks pin the accepted appearance sources. Preserve both reference copies.
 
 ```sh
 runCabinCheck() {
@@ -39,7 +41,7 @@ node production/flight/visual/cockpit-07/lanes/test-run.mjs
 
 Use a fresh tag to build another working copy. Build refuses to replace an existing file. The verification step reconstructs the expected state from the checked source, then reads the saved file with scripts disabled. It checks object membership and parentage, canopy pose keys and frame 241, effective material names, face slot indices, UV data, shader graph sizes and packed image digests. The [seat preflight](seat_adapter.py) checks display surfaces, lamp windows, camera and movable grip names. Matching graph sizes alone cannot prove identical shading.
 
-A full aircraft check remains necessary for exterior reflections, gaps at the sill, view occlusion, the exterior animation rig and final integration. Do not run the full Studio launcher on the trimmed copy. The original V80 guard and rig requirements are unchanged.
+The [complete aircraft test](../../../evidence/cockpit-07/ASSEMBLY.md#reopen-evidence) keeps the exterior present for comparisons. Do not run the full Studio launcher on the trimmed copy. The original V80 guard and rig requirements are unchanged.
 
 The gallery publisher stages all files before adding captures to a set. Include all previous views to extend a set. Replacements belong in a new folder. Renderer version, image dimensions, camera and lighting recipe, seed and sample count must match for comparisons.
 

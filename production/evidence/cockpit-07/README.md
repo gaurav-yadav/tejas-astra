@@ -1,4 +1,8 @@
-# Phase 7 · Phone review
+# Phase 7 · Approved cockpit
+
+[Build the complete aircraft preview](ASSEMBLY.md) · [Saved and reopened comparison](assembly.json) · [Windows start](../../../WINDOWS_START.md)
+
+The selected finish is frozen at `6f1636a3`. The root V80 file stays unchanged. Use the optional full copy to see the finish on the aircraft.
 
 [Research and references](RESEARCH.md) · [Reproduce the studies](../../flight/visual/cockpit-07/README.md) · [Phase 6](../cockpit-06/README.md)
 
@@ -41,7 +45,7 @@ The night panel matched pixel for pixel. On the daytime controls the change is e
 
 ## Separate cockpit
 
-[Open the split comparison and parallel work plan](SPLIT.md). The pilot file reopens independently. It retains the display attachments and grip movement. The wider view still depends on its surroundings.
+[Open the split comparison and test record](SPLIT.md). The pilot file reopens independently. It retains the display attachments and grip movement. The wider view still depends on its surroundings.
 
 ## Work outside the pilot view
 

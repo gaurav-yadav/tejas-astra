@@ -6,10 +6,6 @@ sys.path.insert(0,str(Path(__file__).resolve().parent))
 from shared import bpy, out, expected, sha, apply, protect
 import seat_adapter
 
-mode,tag,revision=sys.argv[sys.argv.index('--')+1:]
-assert mode in ('build','verify') and re.fullmatch('[a-zA-Z0-9-]+',tag)
-dest=out/(tag+'.blend')
-log=out/(tag+'.json')
 keep={'TJ • Root','CTRL_TJ_Canopy','Review • Eye'}
 groups=('03  |  Cockpit and canopy','11A ·','11B ·','11C ·','11D ·','11E ·','11F ·',
         'H01 • 01  /  Control head','H01 • 02  /  Display frame')
@@ -85,35 +81,45 @@ def snapshot():
     scene.frame_set(start)
     return dict(layout=stamp(layout),members=all_names,poses=frames,**appearance(objects))
 
-apply(revision)
-before=snapshot()
-if mode=='build':
-    assert dest.resolve()==dest and log.resolve()==log
-    assert all(not q.exists() and not q.is_symlink() for q in (dest,log))
-    # Dispose of unrelated objects only in the isolated Blender process.
-    keep_names=set(before['members'])
-    bpy.data.batch_remove(ids=[o for o in bpy.data.objects if o.name not in keep_names])
-    # Remove unrelated non-scene users only inside this disposable copy.
-    for group in (bpy.data.materials,bpy.data.images,bpy.data.meshes):
-        for item in group:
-            if item.use_fake_user:item.use_fake_user=False
-    bpy.data.orphans_purge(do_local_ids=True,do_linked_ids=False,do_recursive=True)
-    bpy.context.view_layer.update()
-    assert snapshot()==before
-    assert bpy.ops.wm.save_as_mainfile(filepath=str(dest),relative_remap=False,compress=True,copy=True)=={'FINISHED'}
-    audit=dict(source=expected,revision=revision,study=sha(dest),bytes=dest.stat().st_size,**before)
-    log.write_text(json.dumps(audit,indent=2)+'\n')
-else:
-    assert log.resolve()==log
-    audit=json.loads(log.read_text())
-    assert audit['source']==expected and dest.resolve()==dest and audit['study']==sha(dest)
-    assert audit['revision']==revision
-    assert all(audit[k]==v for k,v in before.items())
-    bpy.ops.wm.open_mainfile(filepath=str(dest),load_ui=False,use_scripts=False)
-    assert Path(bpy.data.filepath).samefile(dest)
-    assert sorted(bpy.context.scene.objects.keys())==before['members']
-    assert snapshot()==before
-    assert sha(dest)==audit['study']
-    print('Packed',sum(bool(x.packed_files) for x in bpy.data.images),'actions',len(bpy.data.actions))
-protect()
-print(mode,tag,len(before['members']),len(before['poses']),audit['bytes'])
+
+def main():
+    mode,tag,revision=sys.argv[sys.argv.index('--')+1:]
+    assert mode in ('build','verify') and re.fullmatch('[a-zA-Z0-9-]+',tag)
+    dest=out/(tag+'.blend')
+    log=out/(tag+'.json')
+    apply(revision)
+    before=snapshot()
+    if mode=='build':
+        assert dest.resolve()==dest and log.resolve()==log
+        assert all(not q.exists() and not q.is_symlink() for q in (dest,log))
+        # Dispose of unrelated objects only in the isolated Blender process.
+        keep_names=set(before['members'])
+        bpy.data.batch_remove(ids=[o for o in bpy.data.objects if o.name not in keep_names])
+        # Remove unrelated non-scene users only inside this disposable copy.
+        for group in (bpy.data.materials,bpy.data.images,bpy.data.meshes):
+            for item in group:
+                if item.use_fake_user:item.use_fake_user=False
+        bpy.data.orphans_purge(do_local_ids=True,do_linked_ids=False,do_recursive=True)
+        bpy.context.view_layer.update()
+        assert snapshot()==before
+        assert bpy.ops.wm.save_as_mainfile(filepath=str(dest),relative_remap=False,compress=True,copy=True)=={'FINISHED'}
+        audit=dict(source=expected,revision=revision,study=sha(dest),bytes=dest.stat().st_size,**before)
+        log.write_text(json.dumps(audit,indent=2)+'\n')
+    else:
+        assert log.resolve()==log
+        audit=json.loads(log.read_text())
+        assert audit['source']==expected and dest.resolve()==dest and audit['study']==sha(dest)
+        assert audit['revision']==revision
+        assert all(audit[k]==v for k,v in before.items())
+        bpy.ops.wm.open_mainfile(filepath=str(dest),load_ui=False,use_scripts=False)
+        assert Path(bpy.data.filepath).samefile(dest)
+        assert sorted(bpy.context.scene.objects.keys())==before['members']
+        assert snapshot()==before
+        assert sha(dest)==audit['study']
+        print('Packed',sum(bool(x.packed_files) for x in bpy.data.images),'actions',len(bpy.data.actions))
+    protect()
+    print(mode,tag,len(before['members']),len(before['poses']),audit['bytes'])
+
+
+if __name__=="__main__":
+    main()

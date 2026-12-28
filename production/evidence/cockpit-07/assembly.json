@@ -1,0 +1,208 @@
+{
+  "build": {
+    "aircraft": "53ee8bd1932329d49e91776b8a08bf069629109ec8a340dae23d202054c12b07",
+    "approval": "6f1636a3dbb1178c903f386054362571816509d8",
+    "blender": "5.1.1",
+    "bytes": 90835882,
+    "changedMaterials": 104,
+    "installed": {
+      "cockpit": {
+        "frames": 16,
+        "images": 32,
+        "materials": 182,
+        "members": 219,
+        "pilotLayout": "076f4fd9f814b7399b46aa0ecccceb3dc75f70ab83c6f8221a70415c9c75131d",
+        "referencePoseMatch": true,
+        "transforms": "d3a664528d29ab924729794c5770f732ae9cae67ef7a58debd956f2f3ca24bdc"
+      },
+      "graphs": "26cb4df01b1b73c25c11097b78aa125211cc0135477618e230e79c53a1f94e5e",
+      "palette": "7e775d61879230196eb0d0500b1cdd41beaeabfba380ea80aaa1c4a01d5dd837",
+      "slots": "e93091f372e8c0c4fee38831f91b36c663b719ecc831a5e2d4aba15886e9e059"
+    },
+    "master": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+    "materialUsers": 146,
+    "preserved": {
+      "actions": 32,
+      "geometryUV": "603efebab69ac49c53a60999b592d952c27f148f66c749328db8310feae54d8d",
+      "hierarchy": "04b8101a946cdee33ff8f570e1e6d497e79822b319cbba9b5ddddb58567a6af4",
+      "illumination": [
+        0.34599998593330383,
+        0.02500000037252903,
+        0.6970000267028809,
+        0.6539999842643738,
+        0.027000000700354576,
+        0.0
+      ],
+      "imageData": "eec16bcac8c1932a821d622904ebff007e39e990565845836ecd085a3ba8e500",
+      "keyframes": "e14afe8ed756c798cbd9eb3466b0f7caa0f02a73af1b8777fbef45cba758d1d9",
+      "meshes": 515,
+      "objects": 775,
+      "packed": 108,
+      "poses": "e07742c79fe6e522e3347a47e4a75ba6647299aba7048d983e1749c279c6c83f",
+      "scene": [
+        1,
+        1,
+        673,
+        "Review \u2022 Eye",
+        "Review \u2022 Sea haze",
+        "CYCLES"
+      ],
+      "wear": 1.0
+    },
+    "recipe": "1618066348bf6f696d555c5f51f7a337f110366040db3bc75a593bc1cb986552",
+    "slotOverrides": 113
+  },
+  "comparisons": {
+    "controls": [
+      {
+        "device": "CPU",
+        "differentPixels": 0,
+        "job": "index.sun",
+        "maxChange": 0,
+        "meanChange": 0.0,
+        "original": "c0b09908213a3cc4fd69b5b9c5460bcc0bd06f7fc7101ed76ec045a391a046bf",
+        "recipe": "47e14994b10a2c64f247a90eb0b59c0617b870ea1a5bcfa2ac45d0161ae0f568",
+        "samples": 60,
+        "saved": "a8a8865418f88fbadc5241cd132b25caf995c6ee433db62dd1144e9d93970e7a",
+        "size": [
+          1896,
+          1335
+        ]
+      },
+      {
+        "device": "CPU",
+        "differentPixels": 0,
+        "job": "panel.night",
+        "maxChange": 0,
+        "meanChange": 0.0,
+        "original": "e02520118304e74c743772e4eb43ebb385002520579bf1a2177262166a909a4e",
+        "recipe": "73ab02cabdd62879c4bfacac7ba723417ffb0b08a127a2186b1f3736f023bed9",
+        "samples": 60,
+        "saved": "a8a9fac50de013c6cec69d8a75067f47b2d4d00d8a4b059c3282bc2093edb8ac",
+        "size": [
+          1896,
+          1754
+        ]
+      }
+    ],
+    "installed": [
+      {
+        "device": "METAL",
+        "differentPixels": 411,
+        "job": "closeup.noon",
+        "maxChange": 1,
+        "meanChange": 3.6251672339921085e-05,
+        "original": "b0ff1d40e6b576b6df283987746365ed0a8c6c3eaac43747157ffc35761f2713",
+        "recipe": "e4aa107e4b493b9572d5dd2383bc2dd712ed87c198103b46ae5be635e6afba91",
+        "samples": 64,
+        "saved": "6753ba96efc5e957ea98e29bc112aac7647892a0a75f65a73c59708dee56ef8c",
+        "size": [
+          1944,
+          1944
+        ]
+      },
+      {
+        "device": "METAL",
+        "differentPixels": 360,
+        "job": "screen.noon",
+        "maxChange": 1,
+        "meanChange": 3.175328964080679e-05,
+        "original": "5c32ae80c16fbcac0ca3a7cfc0e264f651758bf787086b2fe9544a9d207b1990",
+        "recipe": "53d677a1acf3da78fe04a6eba7df81811d8a5988e5e0f5a8d3ce6437134fee02",
+        "samples": 64,
+        "saved": "1955adffb52ad4d0f3f4aa308818a48fa68a2a40e6c1196b16a1ac0e26c91e51",
+        "size": [
+          1944,
+          1944
+        ]
+      },
+      {
+        "device": "METAL",
+        "differentPixels": 196,
+        "job": "pilot.day",
+        "maxChange": 1,
+        "meanChange": 3.072000160496335e-05,
+        "original": "6552701b4ed5b262fc6bc3c012f0fb24016e338bc506da9183c42752164fea40",
+        "recipe": "b07fcbb4298b43679da636be4202affe09e7037d5afb7d59191cf93fccbec4ad",
+        "samples": 64,
+        "saved": "e3f34482a53a3dd7b46e8603d88660c1e1c3881a5d7c2559f8a4c44c33393041",
+        "size": [
+          1944,
+          1094
+        ]
+      },
+      {
+        "device": "METAL",
+        "differentPixels": 139,
+        "job": "panel.night",
+        "maxChange": 1,
+        "meanChange": 1.3248482048020886e-05,
+        "original": "bac97ce27c0a7243ec198d18cb59c24dc627cb2ed37f482c170bd5b5dec1d009",
+        "recipe": "73ab02cabdd62879c4bfacac7ba723417ffb0b08a127a2186b1f3736f023bed9",
+        "samples": 64,
+        "saved": "ba2acd1082ec63be23e55fbaeed069d72e719b7b32181578a5c39d5dac8ef0c8",
+        "size": [
+          1944,
+          1799
+        ]
+      },
+      {
+        "device": "METAL",
+        "differentPixels": 518,
+        "job": "vertical.noon",
+        "maxChange": 1,
+        "meanChange": 3.3417863142067255e-05,
+        "original": "dd007234920e946b85cafe4e324667ad87a6e0dae43a77ad8285ea571302814a",
+        "recipe": "49b1c4917eeb89798e69e8b06e400ebd262561ea3f16b98e95576386b6ee58fa",
+        "samples": 64,
+        "saved": "32873f0e1b1d46e3b3188b57d4111f7f030f0f75ab120cd0fbe9574d0d85137b",
+        "size": [
+          1944,
+          2663
+        ]
+      },
+      {
+        "device": "METAL",
+        "differentPixels": 262,
+        "job": "grip.sun",
+        "maxChange": 1,
+        "meanChange": 2.3807394903981688e-05,
+        "original": "c7647cce133ddde394ace460908f80e2ca3a073be32b5535ba6bc849c6c23e7e",
+        "recipe": "20f6a09c483af275d36d59cb0a73d51c849d2a65b44df1563d7aba1be7d20749",
+        "samples": 64,
+        "saved": "d99526336d595bfa244fa6b8aec74872c10a9908656a242678aa83728f8d2162",
+        "size": [
+          1944,
+          1887
+        ]
+      },
+      {
+        "device": "METAL",
+        "differentPixels": 202,
+        "job": "power.shade",
+        "maxChange": 1,
+        "meanChange": 2.1197361285307247e-05,
+        "original": "cf6d9a9457b49769e3c092b5ab7de7b3cefdc4ab1b713637e3bfb4aad0df3b3d",
+        "recipe": "2ffa8252097df505cfbbdd3ff916e475571cd26604a9e83919ed9339aaa03a34",
+        "samples": 64,
+        "saved": "b7edaf79d752ae6f1bcb4e9d169bd15debe020b9922d05eb217060d53eb105fe",
+        "size": [
+          1944,
+          1634
+        ]
+      }
+    ]
+  },
+  "outsidePilot": {
+    "groups": 1,
+    "materials": 363,
+    "sha256": "349180c38493fa4253b836e47df9c328be93a7b6433b00ad6d13accb10e85c52",
+    "trees": 363
+  },
+  "repeatBuild": {
+    "aircraft": "285694dea92acdc7df5a340363d9a1fafc9a704ba17d15775aeb7aca51086b13",
+    "bytes": 90836830,
+    "restMatched": true
+  },
+  "scope": "Blender on Mac. Exact V80 and approved finish. RGB measurements use original PNGs. No Windows, viewer or simulator result."
+}

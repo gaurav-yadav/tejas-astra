@@ -4,7 +4,7 @@ Use **main**. The first result you can get with this checkout and DCS is a repea
 
 The next dependency is a separate, permitted test aircraft with a working player slot. This checkout supplies neither that package nor test missions. If you have no suitable example, record the missing dependency at step 2. You can still test installed exporter tools with their own samples at step 4. Tejas flight and takeoff come later.
 
-**What's ready** · V80 is the packed aircraft for Blender. The approved cockpit finish is a separate Phase 7 study. The nine-file Lua tree is an input experiment. It does not register a player aircraft. We still need a working flight provider, live indications and an exported model. Do not install the input study as a mod.
+**What's ready** · V80 is the packed aircraft for Blender. The [complete Phase 7 preview](production/evidence/cockpit-07/ASSEMBLY.md) reproduces the approved cockpit on a V80 copy. It is optional for inspection. Skip it for the stock test. The nine-file Lua tree is an input experiment. It does not register a player aircraft. We still need a working flight provider, live indications and an exported model. Do not install the input study as a mod.
 
 ## Open this checkout
 

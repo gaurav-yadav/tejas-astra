@@ -18,13 +18,6 @@ source=Path(bpy.data.filepath).resolve()
 scratch=base/'.research/phase6'
 assert bpy.app.background and source.is_relative_to((base/'.research').resolve())
 assert not source.samefile(master) and sha(master)==sha(source)==expected
-mode,tag,*options=sys.argv[sys.argv.index('--')+1:]
-assert not options or (mode=='build' and options in (['r5'],['r5y'],['r6'],['r6b']))
-revision=options[0] if options else 'r3'
-assert mode in ('build','verify') and re.fullmatch('[A-Za-z0-9_-]+',tag)
-assert scratch.resolve()==scratch
-dest=scratch/(tag+'.blend')
-report=scratch/(tag+'.json')
 
 def digest(data):
     return hashlib.sha256(json.dumps(data,sort_keys=True).encode()).hexdigest()
@@ -116,90 +109,105 @@ def palette(materials):
 def compare(a,b):
     errors=[k for k in a.keys()|b.keys() if a.get(k)!=b.get(k)]
     assert not errors,errors[:20]
-before=snapshot()
-initial=slots()
-original=graphs()
-if mode=='build':
-    assert not any(p.exists() or p.is_symlink() for p in (dest,report))
-    finishes.apply('r2')
-    cabin.apply()
-    compare(before,snapshot())
-    changed=slots()
-    affected=[k for k in initial if initial[k]!=changed[k]]
-    assert affected and all(k.startswith('SM_TJ_In_') for k in affected)
-    shaders=graphs()
-    updated=sorted(m for m in original if m in shaders and shaders[m]!=original[m])
-    assert len(updated)==36 and all(m.startswith(prefix) for m in updated),updated
-    users=sorted(o for o,lst in initial.items() if any(m in updated for _,m in lst))
-    assert len(users)==34 and all(o.startswith((prefix,'SM_TJ_In_')) for o in users)
-    assert len(affected)==113
-    for o in affected:
-        for old,new in zip(initial[o],changed[o],strict=True):
-            if old!=new:
-                assert new[0]=='OBJECT' and new[1].startswith('C06 • ')
-    copies=[m for m in shaders if m.startswith('C06 • ')]
-    assert len(copies)==62
-    audit=dict(source=expected,preserved=before,cabinObjects=len(affected),copies=len(copies),
-               h01=updated,h01Users=users,assignments=digest(changed),graphs=digest(shaders))
-    if revision!='r3':
-        import daylight, accents
-        daylight.apply()
-        accents.apply(revision=='r5')
-        if revision in ('r6','r6b'):
-            import wear
-            wear.apply(revision=='r6b')
-        compare(before,snapshot())
-        assert digest(slots())==audit['assignments']
-        final=graphs()
-        altered=sorted(m for m in shaders if shaders[m]!=final[m])
-        allowed={prefix+'Window key  /  '+k for k in daylight.pigments}
-        allowed.update(prefix+k for k in ('Dark square insert','Grey key edging',
-                                           'Milk-grey insert','Opaque split window'))
-        allowed.update(('C06 • Study_BrickKey','M_TJ_V34_YellowRim','M_TJ_V27_RightSurround'))
-        assert set(altered)==allowed and final.keys()==shaders.keys(),altered
-        users=sorted(o for o,lst in changed.items() if any(m in altered for _,m in lst))
-        assert all(o.startswith((prefix,'SM_TJ_In_')) for o in users),users
-        audit.update(revision=revision,dayMaterials=altered,dayUsers=users,graphs=digest(final))
-    assert bpy.ops.wm.save_as_mainfile(filepath=str(dest),compress=True,relative_remap=False,
-                                       copy=True)=={'FINISHED'}
-    audit['study']=sha(dest)
-    assert audit['study']!=expected
-    report.write_text(json.dumps(audit,indent=2)+'\n')
-else:
-    audit=json.loads(report.read_text())
-    assert dest.resolve()==dest and audit['source']==expected and sha(dest)==audit['study']
-    compare(audit['preserved'],before)
-    if 'revision' in audit:
-        import accents, daylight
-        assert audit['revision'] in ('r5','r5y','r6','r6b')
+
+
+def main():
+    mode,tag,*options=sys.argv[sys.argv.index('--')+1:]
+    assert not options or (mode=='build' and options in (['r5'],['r5y'],['r6'],['r6b']))
+    revision=options[0] if options else 'r3'
+    assert mode in ('build','verify') and re.fullmatch('[A-Za-z0-9_-]+',tag)
+    assert scratch.resolve()==scratch
+    dest=scratch/(tag+'.blend')
+    report=scratch/(tag+'.json')
+
+    before=snapshot()
+    initial=slots()
+    original=graphs()
+    if mode=='build':
+        assert not any(p.exists() or p.is_symlink() for p in (dest,report))
         finishes.apply('r2')
         cabin.apply()
-        daylight.apply()
-        accents.apply(audit['revision']=='r5')
-        if audit['revision'] in ('r6','r6b'):
-            import wear
-            wear.apply(audit['revision']=='r6b')
-        expected_palette=palette(audit['dayMaterials'])
-        assert digest(slots())==audit['assignments'] and digest(graphs())==audit['graphs']
-    bpy.ops.wm.open_mainfile(filepath=str(dest),load_ui=False,use_scripts=False)
-    assert Path(bpy.data.filepath).samefile(dest)
-    compare(before,snapshot())
-    assert digest(slots())==audit['assignments'],'material slots'
-    assert digest(graphs())==audit['graphs'],'shader nodes'
-    if 'revision' in audit:
-        import daylight
-        compare(expected_palette,palette(audit['dayMaterials']))
-        print('Rebuilt palette',digest(expected_palette),flush=True)
-        control=bpy.data.node_groups[daylight.controls].nodes['Day'].outputs[0]
-        assert control.default_value==1
-        for value in (False,True):
-            daylight.daylight(value)
-            assert control.default_value==float(value)
-    for preset in ('off','low','lit'):
-        backlight.set_look(preset)
-        nodes=bpy.data.node_groups[backlight.controls].nodes
-        assert all(abs(nodes[k].outputs[0].default_value-v)<1e-5
-                   for k,v in zip(backlight.channels,backlight.looks[preset]))
-    assert sha(dest)==audit['study']
-assert sha(master)==sha(source)==expected
-print(mode,tag,before,flush=True)
+        compare(before,snapshot())
+        changed=slots()
+        affected=[k for k in initial if initial[k]!=changed[k]]
+        assert affected and all(k.startswith('SM_TJ_In_') for k in affected)
+        shaders=graphs()
+        updated=sorted(m for m in original if m in shaders and shaders[m]!=original[m])
+        assert len(updated)==36 and all(m.startswith(prefix) for m in updated),updated
+        users=sorted(o for o,lst in initial.items() if any(m in updated for _,m in lst))
+        assert len(users)==34 and all(o.startswith((prefix,'SM_TJ_In_')) for o in users)
+        assert len(affected)==113
+        for o in affected:
+            for old,new in zip(initial[o],changed[o],strict=True):
+                if old!=new:
+                    assert new[0]=='OBJECT' and new[1].startswith('C06 • ')
+        copies=[m for m in shaders if m.startswith('C06 • ')]
+        assert len(copies)==62
+        audit=dict(source=expected,preserved=before,cabinObjects=len(affected),copies=len(copies),
+                   h01=updated,h01Users=users,assignments=digest(changed),graphs=digest(shaders))
+        if revision!='r3':
+            import daylight, accents
+            daylight.apply()
+            accents.apply(revision=='r5')
+            if revision in ('r6','r6b'):
+                import wear
+                wear.apply(revision=='r6b')
+            compare(before,snapshot())
+            assert digest(slots())==audit['assignments']
+            final=graphs()
+            altered=sorted(m for m in shaders if shaders[m]!=final[m])
+            allowed={prefix+'Window key  /  '+k for k in daylight.pigments}
+            allowed.update(prefix+k for k in ('Dark square insert','Grey key edging',
+                                               'Milk-grey insert','Opaque split window'))
+            allowed.update(('C06 • Study_BrickKey','M_TJ_V34_YellowRim','M_TJ_V27_RightSurround'))
+            assert set(altered)==allowed and final.keys()==shaders.keys(),altered
+            users=sorted(o for o,lst in changed.items() if any(m in altered for _,m in lst))
+            assert all(o.startswith((prefix,'SM_TJ_In_')) for o in users),users
+            audit.update(revision=revision,dayMaterials=altered,dayUsers=users,graphs=digest(final))
+        assert bpy.ops.wm.save_as_mainfile(filepath=str(dest),compress=True,relative_remap=False,
+                                           copy=True)=={'FINISHED'}
+        audit['study']=sha(dest)
+        assert audit['study']!=expected
+        report.write_text(json.dumps(audit,indent=2)+'\n')
+    else:
+        audit=json.loads(report.read_text())
+        assert dest.resolve()==dest and audit['source']==expected and sha(dest)==audit['study']
+        compare(audit['preserved'],before)
+        if 'revision' in audit:
+            import accents, daylight
+            assert audit['revision'] in ('r5','r5y','r6','r6b')
+            finishes.apply('r2')
+            cabin.apply()
+            daylight.apply()
+            accents.apply(audit['revision']=='r5')
+            if audit['revision'] in ('r6','r6b'):
+                import wear
+                wear.apply(audit['revision']=='r6b')
+            expected_palette=palette(audit['dayMaterials'])
+            assert digest(slots())==audit['assignments'] and digest(graphs())==audit['graphs']
+        bpy.ops.wm.open_mainfile(filepath=str(dest),load_ui=False,use_scripts=False)
+        assert Path(bpy.data.filepath).samefile(dest)
+        compare(before,snapshot())
+        assert digest(slots())==audit['assignments'],'material slots'
+        assert digest(graphs())==audit['graphs'],'shader nodes'
+        if 'revision' in audit:
+            import daylight
+            compare(expected_palette,palette(audit['dayMaterials']))
+            print('Rebuilt palette',digest(expected_palette),flush=True)
+            control=bpy.data.node_groups[daylight.controls].nodes['Day'].outputs[0]
+            assert control.default_value==1
+            for value in (False,True):
+                daylight.daylight(value)
+                assert control.default_value==float(value)
+        for preset in ('off','low','lit'):
+            backlight.set_look(preset)
+            nodes=bpy.data.node_groups[backlight.controls].nodes
+            assert all(abs(nodes[k].outputs[0].default_value-v)<1e-5
+                       for k,v in zip(backlight.channels,backlight.looks[preset]))
+        assert sha(dest)==audit['study']
+    assert sha(master)==sha(source)==expected
+    print(mode,tag,before,flush=True)
+
+
+if __name__=="__main__":
+    main()

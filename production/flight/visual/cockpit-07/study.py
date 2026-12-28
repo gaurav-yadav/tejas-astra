@@ -15,11 +15,20 @@ assert all(re.fullmatch('[A-Za-z0-9]+[.][a-z]+',v) for v in views)
 dest=out/folder
 assert dest.resolve()==dest
 dest.mkdir(exist_ok=True)
-reopened=revision in ('reopen','pilot','stage')
+reopened=revision in ('reopen','pilot','stage','assembled')
 if reopened:
-    tag='Cabin07' if revision=='reopen' else 'Pilot07'
-    audit=json.loads((out/(tag+'.json')).read_text())
-    study=out/(tag+'.blend')
+    if revision=='assembled':
+        import assemble
+        assemble.inputs()
+        result=assemble.check_saved(assemble.OUTPUT)
+        study=assemble.OUTPUT/assemble.AIRCRAFT
+        audit=dict(source=result['master'],study=result['aircraft'])
+        if len(set(views))!=len(views) or any((dest/(v+ext)).exists() for v in views for ext in ('.png','.json')):
+            raise FileExistsError('Keep existing captures. Choose a fresh folder.')
+    else:
+        tag='Cabin07' if revision=='reopen' else 'Pilot07'
+        audit=json.loads((out/(tag+'.json')).read_text())
+        study=out/(tag+'.blend')
     assert study.resolve()==study and audit['source']==expected and sha(study)==audit['study']
     bpy.ops.wm.open_mainfile(filepath=str(study),load_ui=False,use_scripts=False)
     assert Path(bpy.data.filepath).samefile(study)
