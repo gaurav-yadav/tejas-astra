@@ -83,6 +83,17 @@ Run `runCabinCheck seated Pilot07` from the same Bash session after verification
 - Neutral, single-axis and return checks cover pitch, roll and throttle poses. Five annunciator windows light individually. These poses and indicators are preview artwork.
 - [The result](../../../evidence/cockpit-07/Pilot07-seat.json) identifies the tested file by digest. It checks image buffers and object movement. Screen placement in the final camera, viewport drawing, live hardware and DCS still need separate tests.
 
+## Check Studio with the complete aircraft
+
+From the project root, run [installed_check.py](installed_check.py) without a Blender input file. The check makes a temporary V80 copy, opens it twice, and prints `INSTALLED_CHECK` followed by JSON. The first pass uses V80 materials. The second applies the verified finish in memory. Both attach the Studio overlays in a background process with the aircraft present. Nothing is saved to a Blender file.
+
+```sh
+/Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup --disable-autoexec \
+  -t 2 --python-exit-code 1 --python production/flight/visual/cockpit-07/installed_check.py
+```
+
+See the [results and camera crops](../../../evidence/cockpit-07/ASSEMBLY.md#six-screens-in-the-complete-aircraft). To test GPU drawing and sightlines with the controls moving, use the separate [Studio walkthrough](../../studio/TOUR.md).
+
 ## Compare installed and isolated views
 
 The study uses a process-only Cycles command-line override to put all three sets on the same Metal device. Omit the override from all three commands for a CPU comparison. The stage option appends only the backdrop and sweep from the verified copy for the duration of the render.

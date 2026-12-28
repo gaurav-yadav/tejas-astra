@@ -82,7 +82,27 @@ Between **Before save** and **Reopened**, 716 of 12,441,600 pixels changed by on
 
 | Reference | Saved copy compared against original PNGs | Result |
 | --- | --- | --- |
-| [Daytime controls and night panel](controls/captures.json) | 2 CPU views at 1,896 pixels wide and up to 60 samples | 5,856,744 pixels compared, all exact |
+| [Daytime controls and night panel](controls/captures.json) | 9 CPU views at 1,896 pixels wide and up to 60 samples | All 25,207,320 pixels exact |
+| [Daylight close views](firstLight/captures.json) | 3 CPU views at 3,024 pixels wide and up to 80 samples | All 30,814,560 pixels exact |
 | [Installed cockpit](installed/captures.json) | 7 Metal views at 1,944 pixels wide and up to 64 samples | 2,088 of 25,203,960 pixels differ. Largest absolute change is one level per 8-bit channel. |
 
+Across these 19 renders the check compared 81,225,840 pixels. Repeating the same saved build also produced changes of at most one level. In the Metal display repeat, 350 pixels changed. In the separate CPU aircraft repeats, 75 pixels changed in the parked view and 36 along the open sill. These repeats give context for the small differences above. They do not identify a cause.
+
 The [comparison](../../flight/visual/cockpit-07/assembly_proof.py) checks the source PNG digest, Blender version, engine, device, size, seed, sample count, camera and lighting recipe against the published records. It returns 1 on any pixel change to prompt inspection. JPEGs in this gallery are for viewing. The original PNGs stay on the authoring Mac. Independent review of the daylight pilot, keypad and night panel found no visible difference. This is a check against the approved artwork. Real aircraft equivalence, live instruments, export, frame rate and simulator behaviour remain unverified.
+
+## Six screens in the complete aircraft
+
+The [installed check](../../flight/visual/cockpit-07/README.md#check-studio-with-the-complete-aircraft) opened a temporary V80 copy twice. It tested the source finish, then applied the approved finish in memory before attaching Studio. Both runs used the exterior and keycap code that the [pilot-only test](SPLIT.md) omits. This leaves the interactive Studio launcher on V80.
+
+Each of three synthetic patterns covered 311,296 pixels across the six screen buffers and HUD. Each channel matched the expected [mapped output](../../flight/visual/cockpit-07/tile_checks.py) within 0.000002 on a 0–1 scale. The six screens use opaque alpha. The HUD retains its transparency. The same six grip parts moved and returned. The five indicator windows responded individually. The active and render UV coordinates on each pane agreed.
+
+With the grip neutral, the [placement record](installed-check.json) gives the centre of each screen as a fraction of a nominal 16:9 frame measured from the top left. For each pane the test sampled nine positions at 15%, 50% and 85% of its width and height. Each in-frame ray hit the expected pane first.
+
+| Studio camera | Sample points inside the frame, per finish | Interpretation |
+| --- | ---: | --- |
+| Pilot | 54 of 54 | All six grids fit. |
+| Panel | 54 of 54 | Use this to review all displays together. |
+| Upper panel | 48 of 54 | The centre display retains only its top row of samples. |
+| HUD | 0 of 54 | The six instrument grids fall outside the forward crop. |
+
+The two runs agreed on the sampled positions and counts. These geometric checks cannot establish readability, glass blending, the live HUD overlay or a DCS eye position. They sample screen interiors. Edges and moving-grip obstruction need separate inspection.

@@ -109,4 +109,6 @@ def run():
     (out/(tag+'-seat.json')).write_text(json.dumps(data,indent=2)+'\n')
     print('Seat passed',tag,anchors)
 
-run()
+
+if __name__ == "__main__":
+    run()
