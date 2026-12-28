@@ -31,11 +31,14 @@ Each run used Blender 5.1.1, Cycles on CPU, up to three samples per pixel and fo
 | First rerender | 54 | 0 | 71 | 0 | 145.188 |
 | Cached repeat | 0 | 0 | 0 | 0 | 2.625 |
 | Rechecked | 0 | 0 | 0 | 0 | 2.750 |
+| Rechecked from main | 0 | 0 | 0 | 0 | 2.729 |
 
 The last column is the largest mean absolute change across the RGB channels of a 16 × 16 source area, after averaging down to 160 × 90. The review flags a change of 32 or more on a 0–255 scale. The independent seven-point sill check also rejected samples 000 through 053 in the first rerender.
 
-An independent calculation reproduced all four camera counts and peaks from each MP4. Before encoding, the largest single-channel differences on the rechecked JPEG pairs were 8, 5, 7 and 4 for canopy, main gear, nose bay and rear respectively. The [record](measurements.json) includes those measurements, the hashes and the count of source pixels with a change above 40 in any channel. That count is diagnostic only.
+An independent calculation reproduced all four camera counts and peaks from each MP4. Before encoding, the largest single-channel differences on the first rechecked run’s JPEG pairs were 8, 5, 7 and 4 for canopy, main gear, nose bay and rear respectively. The repeat from main gave 8, 5, 6 and 4 in the same order. The [record](measurements.json) includes those measurements, the hashes and the count of source pixels with a change above 40 in any channel. That count is diagnostic only.
 
-A further run with persistent data enabled passed the same checks. The render logs reached image 772 at 26 min 41 s with persistent data enabled and 1 h 23 min 19 s with it disabled. Concurrent workloads differed, so these elapsed times cannot isolate the speed cost. The observations do not establish a Blender root cause.
+The cached repeat also passed. The render log reached the last image at 26 min 41 s. The two runs with persistent data disabled reached that point at 1 h 23 min 19 s and 38 min 32 s. Workloads differed. The timings cannot establish the cost of disabling persistent data or explain the original shading problem.
+
+**Repeat from [main at 569d560d](https://github.com/gaurav-yadav/tejas-astra/commit/569d560d750798eeb3628e3062ab548ec6a62a29).** The repeat passed all 354 return comparisons. We also compared the same camera and time across both runs with persistent data disabled. That check includes the midpoint and every brake position. Of 772 camera frames, 45 matched pixel for pixel. Across the decoded JPEGs, 114,657 of 177,868,800 pixels differed in at least one channel. The largest difference was 7 levels out of 255. These are consistency checks. The first rechecked film is the published example. The repeat and test footage stay on the research Mac.
 
 **Limits.** The local comparison can miss small features. For example, small areas changed below this threshold in the original main view at 074 and 118, and near the upper edge of the first rerender’s rear view at 019 and 173. Identical defects on both passes can also escape it. Sample 096 has no separate partner. The rear view omits 30 unequal brake pairs from this comparison and tests brake movement separately. These results apply to the Mac review cameras. No viewer, cockpit integration, runtime or flight result follows from them.

@@ -315,6 +315,180 @@
         "minimum": 138.333
       }
     },
+    "repeat": {
+      "captureScript": "b5bb87b9180ea32d7e75e4f395d676b519468eb6802547dbeb8adccb77644f04",
+      "frames": 193,
+      "inspection": true,
+      "jpegPairs": {
+        "bay": {
+          "largestChannelChange": 6,
+          "onePair": [
+            14,
+            178
+          ],
+          "pixelsAbove40": 0
+        },
+        "canopy": {
+          "largestChannelChange": 8,
+          "onePair": [
+            45,
+            147
+          ],
+          "pixelsAbove40": 0
+        },
+        "main": {
+          "largestChannelChange": 5,
+          "onePair": [
+            22,
+            170
+          ],
+          "pixelsAbove40": 0
+        },
+        "trailing": {
+          "largestChannelChange": 4,
+          "onePair": [
+            86,
+            106
+          ],
+          "pixelsAbove40": 0
+        }
+      },
+      "matches": {
+        "bay": {
+          "flaggedPairs": 0,
+          "frames": [
+            18,
+            174
+          ],
+          "pairs": 96,
+          "peak": 2.729,
+          "topLeft": [
+            252,
+            136
+          ]
+        },
+        "canopy": {
+          "flaggedPairs": 0,
+          "frames": [
+            27,
+            165
+          ],
+          "pairs": 96,
+          "peak": 2.292,
+          "topLeft": [
+            316,
+            180
+          ]
+        },
+        "main": {
+          "flaggedPairs": 0,
+          "frames": [
+            31,
+            161
+          ],
+          "pairs": 96,
+          "peak": 2.417,
+          "topLeft": [
+            332,
+            248
+          ]
+        },
+        "trailing": {
+          "flaggedPairs": 0,
+          "frames": [
+            0,
+            192
+          ],
+          "pairs": 66,
+          "peak": 2.104,
+          "topLeft": [
+            304,
+            96
+          ]
+        }
+      },
+      "measurements": {
+        "bay": {
+          "maxReturnError": 0.301,
+          "quarterRGBErrors": [
+            1.24,
+            1.316,
+            1.331,
+            1.149,
+            0.948
+          ]
+        },
+        "brakeL": {
+          "darkPixelsAtEighths": [
+            0,
+            15,
+            132,
+            328,
+            502,
+            644,
+            753
+          ]
+        },
+        "brakeR": {
+          "darkPixelsAtEighths": [
+            2,
+            45,
+            180,
+            373,
+            555,
+            740,
+            823
+          ]
+        },
+        "canopy": {
+          "maxReturnError": 0.307,
+          "quarterRGBErrors": [
+            1.854,
+            1.885,
+            1.814,
+            1.879,
+            2.134
+          ]
+        },
+        "fin": {
+          "pixelCorrelation": 0.9927
+        },
+        "innerL": {
+          "pixelCorrelation": 0.9914
+        },
+        "innerR": {
+          "pixelCorrelation": 0.9868
+        },
+        "main": {
+          "maxReturnError": 0.489,
+          "quarterRGBErrors": [
+            1.602,
+            1.744,
+            1.495,
+            1.241,
+            1.236
+          ]
+        },
+        "outerL": {
+          "pixelCorrelation": 0.9598
+        },
+        "outerR": {
+          "pixelCorrelation": 0.9856
+        }
+      },
+      "motionWithSill": "passed",
+      "movieSHA256": "3b4562c333dc61a739ad342bfbd72b29e1ad9e59ce81db1dd8a5247ed183f584",
+      "persistentData": false,
+      "rawJpgSet": "b32f867f6cd525df884d0b0aff9d5e807a3a261a2b507975d3dcac895fc88bee",
+      "secondsToLastImage": 2311.866,
+      "sill": {
+        "below": 0,
+        "first": null,
+        "last": null,
+        "maximum": 147.333,
+        "minimum": 139.333
+      }
+    },
     "review": {
       "captureScript": "b5bb87b9180ea32d7e75e4f395d676b519468eb6802547dbeb8adccb77644f04",
       "frames": 193,
@@ -554,6 +728,58 @@
       "shot": "initial",
       "sourceJPEG": "48d6a4c0bf12961925caab4806ea7c00f023349b84df7bf1e9e1da5e3fbc24bb"
     }
+  },
+  "independentRepeat": {
+    "byCamera": {
+      "bay": {
+        "average": 0.00061291,
+        "changed": 30048,
+        "equal": 0,
+        "frames": 193,
+        "maximum": 7,
+        "over1": 8716,
+        "over8": 0,
+        "pixels": 44467200,
+        "sum": 81763
+      },
+      "canopy": {
+        "average": 0.00047542,
+        "changed": 24102,
+        "equal": 38,
+        "frames": 193,
+        "maximum": 6,
+        "over1": 8300,
+        "over8": 0,
+        "pixels": 44467200,
+        "sum": 63422
+      },
+      "main": {
+        "average": 0.00077897,
+        "changed": 37985,
+        "equal": 0,
+        "frames": 193,
+        "maximum": 5,
+        "over1": 10589,
+        "over8": 0,
+        "pixels": 44467200,
+        "sum": 103916
+      },
+      "trailing": {
+        "average": 0.00038625,
+        "changed": 22522,
+        "equal": 7,
+        "frames": 193,
+        "maximum": 4,
+        "over1": 4360,
+        "over8": 0,
+        "pixels": 44467200,
+        "sum": 51527
+      }
+    },
+    "commit": "569d560d750798eeb3628e3062ab548ec6a62a29",
+    "description": "Compare the same camera and index across two separate renders before video encoding. Values use decoded 8-bit JPEG RGB. Equal counts frames with all pixels equal. Changed, over1 and over8 count pixels whose largest absolute channel difference exceeds 0, 1 and 8. Maximum is the largest single absolute channel difference. Sum and average use all channels. Same-index comparisons include the midpoint and all brake states. They test consistency only.",
+    "reference": "review",
+    "test": "repeat"
   },
   "renderScripts": {
     "capture.py": "b5bb87b9180ea32d7e75e4f395d676b519468eb6802547dbeb8adccb77644f04",
