@@ -242,8 +242,7 @@ The hour labels are cumulative targets. Tick a task when its result has been che
 
 ### Optional extensions
 
-- [ ] **22 h** · Only if requested, address the named blocker or test one alternative approach. Show the result beside the 20 h candidate and stop for review.
-- [ ] **24 h** · Only if requested, integrate the preferred fix and repeat the affected checks. Hand over the strongest verified version and stop.
+The optional 22 h comparison and 24 h integration applied to the original r10 review. Later checkpoints superseded that request. For the current next step, use the [Windows session card](../../WINDOWS_START.md).
 
 ## Review log
 
@@ -337,7 +336,7 @@ The [build record](../evidence/mac-cockpit-r03/study.json) gives the parent and 
 - [x] Preserve r03 and the exterior. Make one new [r04 study](../evidence/mac-cockpit-r04/study.json). Refine the HUD and keypad, display surrounds and grip, seat and shoulder forms. Keep the camera and main screen planes fixed for comparison.
 - [x] Pair the [frontal arrangement](../evidence/mac-cockpit-r04/review.html#layout/photo) with the [installed angle](../evidence/mac-cockpit-r04/review.html#mount/photo). Check the deeper-looking housing against [low](../evidence/mac-cockpit-r04/review.html#oblique/photo) and [high](../evidence/mac-cockpit-r04/review.html#front-left/photo) views. Compare the foreground cutaway with its [intact counterpart](../evidence/mac-cockpit-r04/review.html#intact).
 - [x] Reopen the [saved branch](../evidence/mac-cockpit-r04/reopen.json). Recheck the [sills](../evidence/mac-cockpit-r04/sill-check.json), both exterior sides, [inherited open rim](../../References/Cockpit-19/open-rim-check.png) and [four eye offsets](../evidence/mac-cockpit-r04/offsets/screen-check.json). Record [independent findings](../evidence/mac-cockpit-r04/review.md#review-result) on geometry and all twelve preset stills.
-- [ ] **User review.** Decide whether to keep the [shorter housing](../evidence/mac-cockpit-r04/review.html#mount/mix) and [default eye](../evidence/mac-cockpit-r04/review.html#forward). The left strip, hidden console runs, grip base and empty belt drape are estimates. No promotion or runtime change.
+- **Archived r04 decision.** The [shorter housing](../evidence/mac-cockpit-r04/review.html#mount/mix) and [default eye](../evidence/mac-cockpit-r04/review.html#forward) were earlier studies. Keep the [Phase 7 selection](../evidence/cockpit-07/ASSEMBLY.md) for appearance. The left strip, hidden console runs, grip base and empty belt drape were estimates. Check the actual eye point [in the simulator](FIRST_FLIGHT.md#3-build-the-smallest-useful-cockpit).
 
 **Revision history.** [r01](../evidence/mac-cockpit-r01/review.md) introduced the interior and browser demo. [r02](../evidence/mac-cockpit-r02/review.md) restored the exterior glass response. [r03](../evidence/mac-cockpit-r03/review.md) backs both inner sills. [r04](../evidence/mac-cockpit-r04/review.md) applies the selected front and oblique references. All four are local studies using the same demo.
 
