@@ -33,7 +33,9 @@ s.cycles.device = 'CPU'
 s.cycles.samples = int(samples)
 s.cycles.use_denoising = True
 s.cycles.max_bounces = 5
-s.render.use_persistent_data = True
+# Build each inspection frame independently. A long cached sweep showed
+# a black port sill through frame 053 that disappeared for the return.
+s.render.use_persistent_data = False
 s.render.use_motion_blur = False
 s.render.resolution_percentage = 100
 s.render.resolution_x = int(width)

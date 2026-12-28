@@ -140,4 +140,4 @@ A local Git archive of [3b185fa4](https://github.com/gaurav-yadav/tejas-astra/co
 
 The overnight pause interrupted the longer tour runs and the ten-minute starter hold. Those runs have no final verdict. After the pause a [fresh six-stop run](final/tour.json) passed, including all four wing transforms, the seat and outside sound levels, canopy motion and reset. The [accelerated profile](final/profile.json) matched over 172,800 ticks per runtime. The [closing bench check](final/checks.json) and [source manifest](final/manifest.json) were recorded on resumption. V80 retained its original digest.
 
-[Watch the earlier four-view control demonstration on mobile](final/controls.gif) · [Original MP4](../mac-live-04/motion.mp4)
+[Watch the earlier four-view control demonstration on mobile](final/controls.gif) · [Original MP4](../mac-live-04/motion.mp4) · [Rechecked playback and limits](../mac-live-04/recheck/README.md)

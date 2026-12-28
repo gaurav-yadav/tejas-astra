@@ -51,7 +51,7 @@ The night panel matched pixel for pixel. On the daytime controls the change is e
 
 - The [36-image distance study](../mac-distance-07/README.md) shows why the full controls stay. Hiding [16 meshes](distance.json) left blank key strips visible even through the closed canopy. The evaluated scene fell from 1,069,023 to 681,427 triangles and returned to its starting count in every trial. Runtime performance and LOD transitions remain open.
 - Use the [face assignments, UVs and packed images](mapping/README.md) for conversion planning. The [initial material inventory](materials.json) predates the correction to named UV tracking. Both counts show that 96 of the 140 dedicated cockpit surfaces have no UV layer. Solid colours may need none.
-- The [motion check](../../flight/visual/cockpit-07/motion/README.md) compared the archived 193-frame sequence with the Lua sweep. [Recorded results](../../flight/visual/cockpit-07/motion/results.json) cover visible movement. The main gear alone is ambiguous late in travel. The nose bay provides another view.
+- The [motion check](../../flight/visual/cockpit-07/motion/README.md) compares 193 Lua samples with four views. Use the [rechecked playback](../mac-live-04/recheck/README.md). The [original results](../../flight/visual/cockpit-07/motion/results.json) cover movement and predate the check for local dark areas. The main gear alone is ambiguous late in travel. The nose bay provides another view.
 - The [Windows preflight](../../flight/visual/cockpit-07/handoff/README.md) checks the local baseline and identifies missing evidence. The viewer, simulator, reload and distance views and runtime log are outstanding.
 
 These are Mac studies. The exterior registry and V80 master are unchanged.

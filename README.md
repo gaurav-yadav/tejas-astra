@@ -44,7 +44,7 @@ Open the HTML viewers **from a local checkout** with their neighbouring files. F
 | Inspect | Evidence |
 | --- | --- |
 | Complete aircraft | [Six matched views](production/evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) · [Local slider](production/evidence/cockpit-07/aircraft/index.html#sill/source/split/detail) · [Cockpit close-ups](production/evidence/cockpit-07/README.md) |
-| Size and movement | [Seven pose pairs](production/evidence/cockpit-07/landmarks/README.md#matched-camera-views) · [Local slider](production/evidence/cockpit-07/landmarks/index.html#travel/second/split) · [Full presentation check](production/evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) · [193-frame Lua sweep](production/evidence/mac-live-04/motion.mp4) |
+| Size and movement | [Seven pose pairs](production/evidence/cockpit-07/landmarks/README.md#matched-camera-views) · [Local slider](production/evidence/cockpit-07/landmarks/index.html#travel/second/split) · [Full presentation check](production/evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) · [193-sample Lua sweep](production/evidence/mac-live-04/recheck/motion.mp4) · [Compare both passes](production/evidence/mac-live-04/review.html#motion/077) |
 | Exterior details | [V1c to V80](production/evidence/mk1-exterior/comparisons/V80/README.md) · [V80 log](production/evidence/mk1-exterior/README.md) · [Earlier V78 walkaround](production/evidence/mk1-exterior/walkaround/V78/README.md) |
 | Preparing a future export | [Face assignments and packed images](production/evidence/cockpit-07/mapping/README.md) · [Visibility through the canopy](production/evidence/mac-distance-07/README.md) · [Unassigned animation arguments](production/flight/windows/MOTION.md) |
 

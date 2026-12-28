@@ -117,8 +117,24 @@ select {padding:0 9px; font-weight:550; max-width:100%}
 #motion .filmkeys {display:flex;align-items:center;gap:10px;padding:12px;flex-wrap:wrap}
 #motion p {margin:0 16px 15px;color:var(--soft);font-size:14px}
 #filmPos {flex:1;min-width:110px;accent-color:var(--mint)}
-#motor {min-width:72px}
 #frameNo {font:13px var(--mono);color:var(--amber)}
+#motion {scroll-margin-top:10px}
+#motion video {max-height:65vh;object-fit:contain}
+#motion button {min-width:44px; min-height:44px}
+#motion #motor {min-width:72px}
+#motion #mirror {min-width:158px}
+#motion button:disabled {opacity:.55;cursor:default}
+#motion .filmkeys input {min-height:28px}
+#motion .match {display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;padding:0 12px 14px}
+#motion .match p {margin:0;flex:1 1 240px}
+#motion [data-different="true"] {color:var(--amber)}
+#motion .match a {font-size:14px;color:var(--mint)}
+@media (max-width:564px) {
+  #motion .filmkeys {display:grid;grid-template-columns:72px 44px 44px 1fr;gap:8px}
+  #filmPos {grid-column:1/4;min-width:0;margin:0}
+  #frameNo {grid-column:4;grid-row:1;justify-self:end}
+  #motion .filmkeys a {grid-column:4;justify-self:end;font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -170,20 +186,25 @@ select {padding:0 9px; font-weight:550; max-width:100%}
     </section>
   </div>
   <details id="motion">
-    <summary>Four-camera motion check · Play or step through 193 frames</summary>
+    <summary>Four-camera motion check · Play or step through 193 samples · 000–192</summary>
     <p>Top row · Trailing edges and canopy &nbsp; / &nbsp; Bottom row · Main wheels and nose bay</p>
-    <video src="motion.mp4" preload="metadata" playsinline muted aria-label="Synchronized V80 movement and return"></video>
+    <video src="recheck/motion.mp4" preload="metadata" playsinline muted aria-label="Synchronized V80 movement and return"></video>
     <div class="filmkeys">
       <button id="motor">Play</button>
       <button id="back" aria-label="Previous frame">−1</button>
       <button id="ahead" aria-label="Next frame">+1</button>
       <input id="filmPos" type="range" min="0" max="192" value="0" aria-label="Motion frame">
-      <output id="frameNo">001 / 193</output>
-      <a href="motion.mp4">MP4 ↗</a>
+      <output id="frameNo">Index 000</output>
+      <a href="recheck/motion.mp4">MP4 ↗</a>
+    </div>
+    <div class="match">
+      <button id="mirror">Other pass · 192</button>
+      <p id="travel"></p>
+      <a href="../cockpit-07/landmarks/index.html#travel/second/split">Authored gear poses ↗</a>
     </div>
   </details>
   <footer class="help">
-    <p><strong>Viewer keys</strong> &nbsp; Tab to a camera or pose. Use ← and → to step through that row. On the slider, arrows move the divider and Home or End reveals one full image.</p>
+    <p><strong>Viewer keys</strong> &nbsp; Tab to a camera or pose. Use ← and → to step through that row. On the divider slider, Home and End reveal each still. On the film slider, use the arrows to step one sample at a time.</p>
     <p><strong>Visual study</strong> &nbsp; Synthetic control inputs on V80. Percentages show progress through provisional animation. These examples establish neither DCS behavior nor real aircraft motion.</p>
   </footer>
 </main>
@@ -373,18 +394,54 @@ restore();
 <script>
 {
   const film=document.querySelector('#motion video'), scrub=document.getElementById('filmPos');
-  const motor=document.getElementById('motor');
+  const motor=document.getElementById('motor'), mirror=document.getElementById('mirror');
+  const note=document.getElementById('travel'), panel=document.getElementById('motion');
+  const label=n=>String(n).padStart(3,'0');
+  let raf=0, last=-1;
+
   function sync() {
-    const position=Math.min(192,Math.floor(film.currentTime*24+.00001));
-    scrub.value=position;
-    document.getElementById('frameNo').textContent=String(position+1).padStart(3,'0')+' / 193';
+    cancelAnimationFrame(raf);
+    const index=Math.min(192,Math.floor(film.currentTime*24+.00001));
     motor.textContent=film.paused ? 'Play':'Pause';
-    if (!film.paused) requestAnimationFrame(sync);
+    if (last!==index) {
+      last=index;
+      scrub.value=index;
+      scrub.setAttribute('aria-valuetext','Sample '+index+' of 0 to 192');
+      document.getElementById('frameNo').textContent='Index '+label(index);
+      const peer=192-index, first=Math.min(index,peer);
+      mirror.textContent=index===96 ? 'Midpoint' : 'Other pass · '+label(peer);
+      mirror.disabled=index===96;
+      document.getElementById('back').disabled=index===0;
+      document.getElementById('ahead').disabled=index===192;
+      // From the 193 samples in live3d/scrub.mjs. The brakes move out
+      // in 24 ticks and back in 32. At index 48 both passes reach halfway.
+      const different=first>=33 && first<=63 && first!==48;
+      note.dataset.different=String(different);
+      note.textContent=index===96 ? 'This is the turn between passes.'
+        : different ? 'Gear and canopy travel match. Airbrake travel differs.'
+        : 'Same gear, canopy and airbrake travel on the other pass.';
+    }
+    if (!film.paused) raf=requestAnimationFrame(sync);
   }
-  function seek(n) {
+  function seek(n,write=true) {
     film.pause();
-    film.currentTime=(Math.max(0,Math.min(192,n))+.25)/24;
+    const index=Math.max(0,Math.min(192,n));
+    film.currentTime=(index+.25)/24;
     sync();
+    if (write) mark(index);
+  }
+  function mark(index) {
+    const hash='#motion/'+label(index);
+    if (location.hash===hash) return;
+    try { history.replaceState(null, '', hash); }
+    catch { /* Frame stepping still works if local history is disabled. */ }
+  }
+  function restoreFilm() {
+    const hash=location.hash.match(/^#motion(?:\/(\d{1,3}))?$/);
+    if (!hash) return;
+    panel.open=true;
+    seek(Number(hash[1] || 0),false);
+    requestAnimationFrame(()=>panel.scrollIntoView({block:'start'}));
   }
   motor.onclick=()=> {
     if(film.paused) {
@@ -392,11 +449,20 @@ restore();
       film.play().catch(()=>motor.textContent='Retry');
     } else film.pause();
   };
-  film.onplay=film.onpause=film.onended=sync;
+  film.onplay=sync;
+  film.onpause=film.onended=()=>{
+    sync();
+    if (panel.open) mark(last);
+  };
   document.getElementById('back').onclick=()=>seek(+scrub.value-1);
   document.getElementById('ahead').onclick=()=>seek(+scrub.value+1);
-  scrub.oninput=()=>seek(+scrub.value);
-  document.getElementById('motion').ontoggle=e=>{ if(!e.target.open) film.pause(); };
+  mirror.onclick=()=>seek(192-scrub.value);
+  scrub.oninput=()=>seek(+scrub.value,false);
+  scrub.onchange=()=>mark(+scrub.value);
+  panel.ontoggle=()=>{ if(!panel.open) film.pause(); };
+  window.addEventListener('hashchange',restoreFilm);
+  sync();
+  restoreFilm();
 }
 </script>
 </body>

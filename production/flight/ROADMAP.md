@@ -38,7 +38,7 @@ The next simulator step is the [Windows control case](FIRST_FLIGHT.md#1-establis
 
 ## Phase 4 · Live V80 control preview on Mac
 
-Open the [3D launcher](live3d/README.md) to drive a temporary V80 copy from the browser. Choose **Trailing edges** in Blender, then return to the browser and hold the pitch and roll keys. Review the [ten matched camera views](../evidence/mac-live-04/review.html), [synchronized motion](../evidence/mac-live-04/motion.mp4) and [test results](../evidence/mac-live-04/README.md). Inputs move the 3D artwork. Aircraft handling, live instrument data, viewer validation and DCS integration remain open.
+Open the [3D launcher](live3d/README.md) to drive a temporary V80 copy from the browser. Choose **Trailing edges** in Blender, then return to the browser and hold the pitch and roll keys. Review the [ten matched camera views](../evidence/mac-live-04/review.html), [synchronized motion](../evidence/mac-live-04/recheck/motion.mp4) and [test results](../evidence/mac-live-04/README.md). Inputs move the 3D artwork. Aircraft handling, live instrument data, viewer validation and DCS integration remain open.
 
 ## Phase 5 · Mac cockpit studio
 

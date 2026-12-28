@@ -1,0 +1,568 @@
+{
+  "blender": "5.1.1",
+  "checker": "8f9075efbf4f9f17ca26a066f754b071e07abd34f07fdc8fed7d483fe634e9a5",
+  "checks": {
+    "control": {
+      "captureScript": "6d194929d4c0251fe47f578820d48a72f72d83ccbe7bce3e71e40340a8b7b3a7",
+      "frames": 193,
+      "inspection": true,
+      "jpegPairs": {
+        "bay": {
+          "largestChannelChange": 0,
+          "onePair": [
+            95,
+            97
+          ],
+          "pixelsAbove40": 0
+        },
+        "canopy": {
+          "largestChannelChange": 8,
+          "onePair": [
+            45,
+            147
+          ],
+          "pixelsAbove40": 0
+        },
+        "main": {
+          "largestChannelChange": 1,
+          "onePair": [
+            6,
+            186
+          ],
+          "pixelsAbove40": 0
+        },
+        "trailing": {
+          "largestChannelChange": 2,
+          "onePair": [
+            83,
+            109
+          ],
+          "pixelsAbove40": 0
+        }
+      },
+      "matches": {
+        "bay": {
+          "flaggedPairs": 0,
+          "frames": [
+            44,
+            148
+          ],
+          "pairs": 96,
+          "peak": 2.625,
+          "topLeft": [
+            360,
+            168
+          ]
+        },
+        "canopy": {
+          "flaggedPairs": 0,
+          "frames": [
+            49,
+            143
+          ],
+          "pairs": 96,
+          "peak": 2.375,
+          "topLeft": [
+            416,
+            160
+          ]
+        },
+        "main": {
+          "flaggedPairs": 0,
+          "frames": [
+            29,
+            163
+          ],
+          "pairs": 96,
+          "peak": 2.5,
+          "topLeft": [
+            388,
+            232
+          ]
+        },
+        "trailing": {
+          "flaggedPairs": 0,
+          "frames": [
+            0,
+            192
+          ],
+          "pairs": 66,
+          "peak": 2.125,
+          "topLeft": [
+            304,
+            96
+          ]
+        }
+      },
+      "motionWithSill": "passed",
+      "movieSHA256": "44f9084a7e5289bff86d54cff910f66bd8657d652b16aea47b1b554c1ce7864e",
+      "persistentData": true,
+      "rawJpgSet": "0cb39993d2754bb82242560c18d31907b668c6066b2479745958ed8759981395",
+      "secondsToLastImage": 1600.798,
+      "sill": {
+        "below": 0,
+        "first": null,
+        "last": null,
+        "maximum": 148.0,
+        "minimum": 138.333
+      }
+    },
+    "initial": {
+      "captureScript": "6d194929d4c0251fe47f578820d48a72f72d83ccbe7bce3e71e40340a8b7b3a7",
+      "frames": 193,
+      "inspection": false,
+      "jpegPairs": {
+        "bay": {
+          "largestChannelChange": 181,
+          "onePair": [
+            9,
+            183
+          ],
+          "pixelsAbove40": 16151
+        },
+        "canopy": {
+          "largestChannelChange": 202,
+          "onePair": [
+            35,
+            157
+          ],
+          "pixelsAbove40": 149139
+        },
+        "main": {
+          "largestChannelChange": 0,
+          "onePair": [
+            95,
+            97
+          ],
+          "pixelsAbove40": 0
+        },
+        "trailing": {
+          "largestChannelChange": 181,
+          "onePair": [
+            19,
+            173
+          ],
+          "pixelsAbove40": 1001
+        }
+      },
+      "matches": {
+        "bay": {
+          "flaggedPairs": 71,
+          "frames": [
+            57,
+            135
+          ],
+          "pairs": 96,
+          "peak": 82.833,
+          "topLeft": [
+            196,
+            4
+          ]
+        },
+        "canopy": {
+          "flaggedPairs": 54,
+          "frames": [
+            51,
+            141
+          ],
+          "pairs": 96,
+          "peak": 145.188,
+          "topLeft": [
+            420,
+            220
+          ]
+        },
+        "main": {
+          "flaggedPairs": 0,
+          "frames": [
+            29,
+            163
+          ],
+          "pairs": 96,
+          "peak": 2.646,
+          "topLeft": [
+            384,
+            232
+          ]
+        },
+        "trailing": {
+          "flaggedPairs": 0,
+          "frames": [
+            32,
+            160
+          ],
+          "pairs": 66,
+          "peak": 10.958,
+          "topLeft": [
+            304,
+            8
+          ]
+        }
+      },
+      "motionWithSill": "canopy sill dark at 0 (54 frames)",
+      "movieSHA256": "e5e7fd517b87a21f68aad0a2af09b4f2b6ff367c4a642d6d28f398dca88132c7",
+      "persistentData": true,
+      "rawJpgSet": "91c9dcababbeb6e69265f5ffd76dcda1f4f2d27e23c835187c492aa8aca6ca89",
+      "sill": {
+        "below": 54,
+        "first": 0,
+        "last": 53,
+        "maximum": 147.333,
+        "minimum": 0.667
+      }
+    },
+    "original": {
+      "captureScript": "6d194929d4c0251fe47f578820d48a72f72d83ccbe7bce3e71e40340a8b7b3a7",
+      "frames": 193,
+      "inspection": false,
+      "jpegPairs": {
+        "bay": {
+          "largestChannelChange": 0,
+          "onePair": [
+            95,
+            97
+          ],
+          "pixelsAbove40": 0
+        },
+        "canopy": {
+          "largestChannelChange": 174,
+          "onePair": [
+            62,
+            130
+          ],
+          "pixelsAbove40": 35553
+        },
+        "main": {
+          "largestChannelChange": 85,
+          "onePair": [
+            60,
+            132
+          ],
+          "pixelsAbove40": 1713
+        },
+        "trailing": {
+          "largestChannelChange": 23,
+          "onePair": [
+            13,
+            179
+          ],
+          "pixelsAbove40": 0
+        }
+      },
+      "matches": {
+        "bay": {
+          "flaggedPairs": 0,
+          "frames": [
+            47,
+            145
+          ],
+          "pairs": 96,
+          "peak": 2.667,
+          "topLeft": [
+            324,
+            208
+          ]
+        },
+        "canopy": {
+          "flaggedPairs": 40,
+          "frames": [
+            77,
+            115
+          ],
+          "pairs": 96,
+          "peak": 68.875,
+          "topLeft": [
+            368,
+            228
+          ]
+        },
+        "main": {
+          "flaggedPairs": 0,
+          "frames": [
+            74,
+            118
+          ],
+          "pairs": 96,
+          "peak": 11.479,
+          "topLeft": [
+            544,
+            8
+          ]
+        },
+        "trailing": {
+          "flaggedPairs": 0,
+          "frames": [
+            0,
+            192
+          ],
+          "pairs": 66,
+          "peak": 2.354,
+          "topLeft": [
+            308,
+            96
+          ]
+        }
+      },
+      "motionWithSill": "passed",
+      "movieSHA256": "3b2d46a80ddfe44da21df6a7da1d88f9a52621b6533da644b45db220ea3b10bc",
+      "persistentData": true,
+      "rawJpgSet": "f24723da648f03c512f6920e8bc2d3284f8b5b7152aefc09c1a554cd07d500d6",
+      "sill": {
+        "below": 0,
+        "first": null,
+        "last": null,
+        "maximum": 147.0,
+        "minimum": 138.333
+      }
+    },
+    "review": {
+      "captureScript": "b5bb87b9180ea32d7e75e4f395d676b519468eb6802547dbeb8adccb77644f04",
+      "frames": 193,
+      "inspection": true,
+      "jpegPairs": {
+        "bay": {
+          "largestChannelChange": 7,
+          "onePair": [
+            47,
+            145
+          ],
+          "pixelsAbove40": 0
+        },
+        "canopy": {
+          "largestChannelChange": 8,
+          "onePair": [
+            45,
+            147
+          ],
+          "pixelsAbove40": 0
+        },
+        "main": {
+          "largestChannelChange": 5,
+          "onePair": [
+            56,
+            136
+          ],
+          "pixelsAbove40": 0
+        },
+        "trailing": {
+          "largestChannelChange": 4,
+          "onePair": [
+            74,
+            118
+          ],
+          "pixelsAbove40": 0
+        }
+      },
+      "matches": {
+        "bay": {
+          "flaggedPairs": 0,
+          "frames": [
+            16,
+            176
+          ],
+          "pairs": 96,
+          "peak": 2.75,
+          "topLeft": [
+            336,
+            136
+          ]
+        },
+        "canopy": {
+          "flaggedPairs": 0,
+          "frames": [
+            30,
+            162
+          ],
+          "pairs": 96,
+          "peak": 2.104,
+          "topLeft": [
+            320,
+            224
+          ]
+        },
+        "main": {
+          "flaggedPairs": 0,
+          "frames": [
+            31,
+            161
+          ],
+          "pairs": 96,
+          "peak": 2.354,
+          "topLeft": [
+            332,
+            248
+          ]
+        },
+        "trailing": {
+          "flaggedPairs": 0,
+          "frames": [
+            21,
+            171
+          ],
+          "pairs": 66,
+          "peak": 2.188,
+          "topLeft": [
+            400,
+            220
+          ]
+        }
+      },
+      "measurements": {
+        "bay": {
+          "maxReturnError": 0.299,
+          "quarterRGBErrors": [
+            1.241,
+            1.317,
+            1.339,
+            1.152,
+            0.946
+          ]
+        },
+        "brakeL": {
+          "darkPixelsAtEighths": [
+            0,
+            15,
+            131,
+            328,
+            498,
+            639,
+            750
+          ]
+        },
+        "brakeR": {
+          "darkPixelsAtEighths": [
+            2,
+            46,
+            179,
+            374,
+            555,
+            739,
+            832
+          ]
+        },
+        "canopy": {
+          "maxReturnError": 0.314,
+          "quarterRGBErrors": [
+            1.853,
+            1.885,
+            1.819,
+            1.878,
+            2.136
+          ]
+        },
+        "fin": {
+          "pixelCorrelation": 0.9927
+        },
+        "innerL": {
+          "pixelCorrelation": 0.9918
+        },
+        "innerR": {
+          "pixelCorrelation": 0.9868
+        },
+        "main": {
+          "maxReturnError": 0.497,
+          "quarterRGBErrors": [
+            1.604,
+            1.745,
+            1.49,
+            1.242,
+            1.239
+          ]
+        },
+        "outerL": {
+          "pixelCorrelation": 0.9588
+        },
+        "outerR": {
+          "pixelCorrelation": 0.9858
+        }
+      },
+      "motionWithSill": "passed",
+      "movieSHA256": "93f74d81290e549ba17ad776ce358f1b12da5d67bc8d4baed764ed16e8846eea",
+      "persistentData": false,
+      "rawJpgSet": "ff3ff0584988e6c3b27f3c73fdec80c233e630817a18c63ebc01e27ab9c5611d",
+      "secondsToLastImage": 4998.564,
+      "sill": {
+        "below": 0,
+        "first": null,
+        "last": null,
+        "maximum": 147.667,
+        "minimum": 138.667
+      }
+    }
+  },
+  "frames": {
+    "bay-135.jpg": {
+      "camera": "bay",
+      "index": 135,
+      "jpeg": "1ccdacd3f84bf161367187f851c5350f2cbe04f79f73caa331c375ce8fe71338",
+      "shot": "review",
+      "sourceJPEG": "14d99d3afba62cb84d8c417755befb43c0823ec4294a1d69a0aca6f6ca2ce25c"
+    },
+    "bay-trial-057.jpg": {
+      "camera": "bay",
+      "index": 57,
+      "jpeg": "5557d9d93f5f330bf1215e553806f088adfa07fd15edf3e74fc30e92f1b81ec3",
+      "shot": "initial",
+      "sourceJPEG": "5c9dbe42dd68563437adffdaf4c49ed2b6d10330c35bbf2ad3360fe6bbcd6ff9"
+    },
+    "bay-trial-135.jpg": {
+      "camera": "bay",
+      "index": 135,
+      "jpeg": "7ad93f17c5b4ffbb419b40d878166c3cb999f3a771d8be85c14bad2a456200bd",
+      "shot": "initial",
+      "sourceJPEG": "b8b6fbe3e33e3d933d61f8d1e2dea37be662c87a5116d743826dc8e4b59465e7"
+    },
+    "seat-115.jpg": {
+      "camera": "canopy",
+      "index": 115,
+      "jpeg": "8b28bc70d43cbb1beec3b3be79bfd9c952eb606650608baf1feb0c3b16e82438",
+      "shot": "review",
+      "sourceJPEG": "892eaa47ff64a9bc52d57ba941c57fe6f4b527ba7b8c11e8e34ccd0439214825"
+    },
+    "seat-old-077.jpg": {
+      "camera": "canopy",
+      "index": 77,
+      "jpeg": "38b7feea3ebcc572481cf7281f95036fbd14bbf470707974355fedbc523b62f4",
+      "shot": "original",
+      "sourceJPEG": "65d128ecc176421f49d53f7ee3673c9b030ce1bf3e93c5dc7a6aed96d38deaf9"
+    },
+    "seat-old-115.jpg": {
+      "camera": "canopy",
+      "index": 115,
+      "jpeg": "0012d926d32061b387f725b580d88815af5e677de69ddc16ad38742d1ffbea3d",
+      "shot": "original",
+      "sourceJPEG": "8f40923f52554f3ec454119a6d98823e0607bd6174b45aaf1412b41c1664e639"
+    },
+    "sill-051.jpg": {
+      "camera": "canopy",
+      "index": 51,
+      "jpeg": "c03540bba243faec8607ca3a64e160fb3c199a69173af48ae4020f3a5fe26d6e",
+      "shot": "review",
+      "sourceJPEG": "1d931360d0a37154a9705f201517ea10189ec809a01634f6f3bd35525de96087"
+    },
+    "sill-trial-051.jpg": {
+      "camera": "canopy",
+      "index": 51,
+      "jpeg": "cb23fd2ec73b489d35d9578638decdf4e0668bc776b195340384b41446d058f1",
+      "shot": "initial",
+      "sourceJPEG": "748f7ba3008c26e4db62cab3cf81978fdcf20e1311f6615595b11198ce524532"
+    },
+    "sill-trial-141.jpg": {
+      "camera": "canopy",
+      "index": 141,
+      "jpeg": "d8952389f6d3b2c129724172e1127aa7056e14844d88bf4967c5a1f1f01c67fc",
+      "shot": "initial",
+      "sourceJPEG": "48d6a4c0bf12961925caab4806ea7c00f023349b84df7bf1e9e1da5e3fbc24bb"
+    }
+  },
+  "renderScripts": {
+    "capture.py": "b5bb87b9180ea32d7e75e4f395d676b519468eb6802547dbeb8adccb77644f04",
+    "motion.command": "34ccdac33df03b5c77405cf7bc204cc48b6a29d44271f662fb88e0d0dbcb3e29",
+    "rig.py": "40dd3069bd46cfddf018e31459138d8aef348b67e8bfd24d4e5fd23e2a153831",
+    "scrub.mjs": "4167c08a27c351f23ec0620c43477db6a0f395ddb46035ae39610c98ce24f9e7",
+    "views.py": "57b692881052754357326789ca857bbc0fab13bf675e48ecaa0fed440df1a193"
+  },
+  "scope": "Mac Blender and offline playback only. Per render, 193 Lua samples in four views. Index zero is the first. Peak error is the mean absolute 8-bit RGB difference in a 16 by 16 source area after box reduction. Top left coordinates are camera-relative. See the adjacent guide for methods and limits.",
+  "sweep": "cf6a14232ae03b8b0a38fad8b137327ca82c5a319dbe93659b2575549c09313d",
+  "v80": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd"
+}

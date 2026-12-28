@@ -1,6 +1,6 @@
 # Phase 4 · V80 control preview
 
-[Launch instructions](../../flight/live3d/README.md) · [Compare 46 renders](review.html) · [Watch the four views](motion.mp4) · [Live viewport](viewport.png)
+[Launch instructions](../../flight/live3d/README.md) · [Compare 46 renders](review.html) · [Watch the rechecked film](recheck/motion.mp4) · [Compare the return](review.html#motion/077) · [Live viewport](viewport.png)
 
 The Mac cockpit now sends its Lua control state to a separate V80 Blender session. The original [V80](../../../Tejas-Mk1.blend) stays unchanged. Its [recorded digest](../mk1-exterior/log/V80.json) is checked before the session and again after exit. The source is copied locally and the control link runs in memory. The scene does not require a trusted embedded script.
 
@@ -27,6 +27,10 @@ The optional wheel loop is a constant-rate visual test. Wheel brakes hold the lo
 - The first steering test caught neutral poses at both endpoints. The corrected sampler uses frames 157 and 181 around neutral frame 169. The first viewport framing also put a wingtip under the sidebar. The current view centres the jet in the unobstructed area.
 
 A separate startup and cleanup review found that a failed server bind could strand a preview copy. The launcher now binds before copying. A simulated bind error and an interrupted startup left no session copy. A pre-existing edit remained intact. The review also found that the relay could keep a crashed browser’s last pose active. The live browser now renews a six-second session. Tests held a static pose across the timeout, suppressed updates, checked for neutral, reconnected and exercised a new command.
+
+## Motion playback on 29 December
+
+Use the [rechecked clip](recheck/README.md) for comparisons. Local changes in the port seat were visible on return in the [original clip](motion.mp4), although its movement checks passed. The new viewer uses a fresh render from the same V80 control sequence. The still images and the original recording remain available.
 
 ## Review limits
 

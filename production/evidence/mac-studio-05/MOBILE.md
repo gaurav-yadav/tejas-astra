@@ -6,9 +6,9 @@ Open in landscape for the cockpit. Tap any still for a closer look. These are ca
 
 ![Eight second loop of the four synchronized aircraft views](final/controls.gif)
 
-[Open the original eight-second MP4](../mac-live-04/motion.mp4)
+[Watch the rechecked MP4](../mac-live-04/recheck/motion.mp4) · [Original MP4](../mac-live-04/motion.mp4)
 
-This earlier Phase 4 clip shows the control animation. The remaining images show the Phase 5 cockpit and visual effects. The clip is silent.
+The GIF retains the earlier Phase 4 seat shading. Use the [new comparison](../mac-live-04/recheck/README.md) for the return pass. The remaining images show the Phase 5 cockpit and visual effects. The clip is silent.
 
 ## 2 · Take the pilot’s seat
 

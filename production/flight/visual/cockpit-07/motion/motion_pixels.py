@@ -11,9 +11,11 @@ from PIL import Image
 
 ROOT = next(p for p in Path(__file__).resolve().parents if (p/'production/flight/live3d').is_dir())
 ARCHIVE = ROOT/'production/evidence/mac-live-04'
+REVIEW = ARCHIVE/'recheck/motion.mp4'
 V80 = '09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd'
 WINGS = {'outerL': (65,172), 'innerL': (182,226), 'innerR': (412,456), 'outerR': (466,578)}
 CAMERAS = {'canopy': (640,0), 'main': (0,360), 'bay': (640,360)}
+QUADRANTS = {**CAMERAS, 'trailing': (0,0)}
 # Outbound spans with continuous, visible movement. Leave actual holds alone.
 ACTIVE = {'canopy': [(24,72)], 'main': [(12,68)], 'bay': [(12,64),(76,92)]}
 
@@ -57,7 +59,7 @@ def decode(movie):
 
 def measure(movie):
     up, down = (still('trailing-pitch'+k, (640,360)) for k in ('Up','Down'))
-    out = {k: [] for k in (*WINGS,'fin','brakeL','brakeR',*CAMERAS)}
+    out = {k: [] for k in (*WINGS,'fin','brakeL','brakeR',*QUADRANTS)}
     for frame in decode(movie):
         # Project each trailing strip onto the still-to-still image change.
         # This is a texture/silhouette score, not a linear estimate of angle.
@@ -72,7 +74,7 @@ def measure(movie):
         for k,(x1,x2) in [('brakeL',(247,291)),('brakeR',(343,393))]:
             out[k].append(np.count_nonzero(frame[102:143,x1:x2].mean(axis=2) < 100))
         image = Image.frombuffer('RGB',(1280,720),frame,'raw','RGB',0,1)
-        for k,(x,y) in CAMERAS.items():
+        for k,(x,y) in QUADRANTS.items():
             crop = image.crop((x,y,x+640,y+360))
             out[k].append(np.asarray(crop.resize((160,90),Image.Resampling.BOX)))
     return {k: np.array(values, dtype=np.float32) for k,values in out.items()}
@@ -86,7 +88,36 @@ def sill_levels(frames):
     return np.median(frames[:, y, x, :].mean(axis=2), axis=1)
 
 
-def check(data, state):
+def patch_result(frames, pairs):
+    """Largest mean absolute RGB change over 16 x 16 source pixels at matched travel."""
+    require(len(pairs) > 0, 'no paired frames')
+    # The 160 x 90 images average source pixels in 4 x 4 groups. A summed
+    # area table tests every adjacent group of four rows and four columns.
+    # Add all 48 channel differences before dividing. A float32 RGB
+    # mean per pixel can round an exact threshold case down.
+    changes = np.subtract(frames[pairs], frames[192-pairs], dtype=np.float32)
+    delta = np.abs(changes).sum(axis=3, dtype=np.float64)
+    sums = np.pad(delta, ((0,0),(1,0),(1,0))).cumsum(1, dtype=np.float64).cumsum(2)
+    total = sums[:,4:,4:] - sums[:,:-4,4:] - sums[:,4:,:-4] + sums[:,:-4,:-4]
+    require(np.isfinite(total).all(), 'non-finite patch measurement')
+    at,y,x = np.unravel_index(total.argmax(), total.shape)
+    frame = int(pairs[at])
+    return dict(pairs=len(pairs), peak=round(float(total.max()) / 48,3),
+                frames=[frame,192-frame], topLeft=[int(x)*4,int(y)*4],
+                flaggedPairs=int((total.max(axis=(1,2)) >= 32*48).sum()))
+
+
+def compare_patches(data, state):
+    full = np.arange(96)
+    brake = state['airbrakeTravel']
+    # Only the rear view contains the two asymmetric airbrake sweeps.
+    # Its other control poses match by construction in scrub.mjs.
+    rear = full[np.isclose(brake[full], brake[192-full])]
+    return {k: patch_result(data[k], rear if k=='trailing' else full)
+            for k in QUADRANTS}
+
+
+def check_motion(data, state):
     result = {}
     for k in (*WINGS,'fin'):
         values = data[k]
@@ -141,9 +172,23 @@ def check(data, state):
     return result
 
 
+def check(data, state):
+    # Include all local findings even if a separate movement or sill test fails.
+    patches = compare_patches(data, state)
+    issues = [f"{name} patch changed in {report['flaggedPairs']} pairs, "
+              f"peak {report['peak']} at {report['frames']} and {report['topLeft']}"
+              for name,report in patches.items() if report['flaggedPairs']]
+    try:
+        result = check_motion(data, state)
+    except ValueError as error:
+        raise ValueError('\n'.join([str(error), *issues])) from error
+    require(not issues, '\n'.join(issues))
+    return {**result, 'patches': patches}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('movie', nargs='?', type=Path, default=ARCHIVE/'motion.mp4')
+    parser.add_argument('movie', nargs='?', type=Path, default=REVIEW)
     args = parser.parse_args()
     require(json.loads((ARCHIVE/'verification.json').read_text())['source']==V80 and
             json.loads((ARCHIVE.parent/'mk1-exterior/log/V80.json').read_text())['saved']==V80,

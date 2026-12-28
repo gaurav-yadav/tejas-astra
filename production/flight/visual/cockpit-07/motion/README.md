@@ -31,8 +31,7 @@ FFmpeg, ffprobe, Node and Lua. Both commands are read-only.
 ```
 
 The first command prints JSON and exits nonzero on a failed check. It runs the
-local Lua sweep via `live3d/scrub.mjs` and decodes the archived Phase 4
-`mac-live-04/motion.mp4`. An optional movie argument accepts another recording
+local Lua sweep via `live3d/scrub.mjs` and decodes the [rechecked four-view film](../../../../evidence/mac-live-04/recheck/motion.mp4). An optional movie argument accepts another recording
 with the same four cameras, crop, lighting, frame order and encoding settings.
 The recorded movie digest identifies the exact file tested. The source ID is
 checked against the V80 and Phase 4 records. A replacement movie needs its own
@@ -53,10 +52,20 @@ source provenance. To make a new clip without touching the archive, follow the
   in the archive. A faulty fresh render fell below 17 throughout frames 000–053.
   The check flags values below 64 even if both directions have the same fault.
   The threshold applies only to this camera, lighting and crop.
+- Compare local regions between sample `i` and `192 − i`. Each 640 × 360 view
+  is reduced to 160 × 90 by averaging. Move a four-by-four window one reduced
+  pixel at a time. Report a mismatch if the mean absolute RGB change reaches
+  32 on the 0–255 scale. Each window covers 16 × 16 source pixels. The test
+  sums all 48 channel changes before comparing with 1,536. It checks 96 pairs
+  in the canopy and each gear view. The rear view uses the 66 pairs with equal
+  airbrake travel. Its other 30 pairs still contribute to the motion checks.
 
 The thresholds allow for image compression in this framing. Scores describe
 pixels only. They do not measure hinge angles, timing on a real aircraft,
 clearances, or whether the current Blender rig still renders these frames.
-The tests inject ten faults into measured traces in memory and allow an isolated
-dark point on the sill. The original motion checks and thresholds still apply.
-No gate is advanced.
+The [tests](test_motion.py) include an exact-threshold case, a local fault
+in each camera, simultaneous sill and bay faults, unequal brake travel and an
+isolated dark point. The original motion checks and thresholds still apply.
+The [earlier film](../../../../evidence/mac-live-04/motion.mp4) is retained
+as a negative example for the new comparison. See the [measurements and
+limits](../../../../evidence/mac-live-04/recheck/README.md). No gate is advanced.

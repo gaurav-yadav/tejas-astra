@@ -1,6 +1,6 @@
 # Tejas Mk1 · Live V80 control preview
 
-[Open the comparison viewer](../../evidence/mac-live-04/review.html) · [Review the four-camera clip](../../evidence/mac-live-04/motion.mp4) · [Checks and limits](../../evidence/mac-live-04/README.md)
+[Open the comparison viewer](../../evidence/mac-live-04/review.html) · [Review the four-camera clip](../../evidence/mac-live-04/recheck/motion.mp4) · [Checks and limits](../../evidence/mac-live-04/README.md)
 
 ## Open on the Mac
 
@@ -60,7 +60,9 @@ Use `--test --rounds=50` to repeat the complete 15-pose route and compare Blende
 
 ## Recreate the four-camera clip
 
-This optional Mac check draws 772 new images. To inspect the [existing film](../../evidence/mac-live-04/motion.mp4) without rendering, use the [playback checks](../visual/cockpit-07/motion/README.md#preview-sweep). With the existing authoring tools, run this block in zsh from the project root. Choose a new tag on each run.
+In the [local viewer](../../evidence/mac-live-04/review.html#motion/077), choose **Other pass** to compare paired Lua samples. At 077 and 115, inspect the port seat edge in the upper right. The viewer identifies the pairs where brake travel differs. These indices run from 000 through 192 and are separate from Blender's 673-frame presentation.
+
+This optional Mac check draws 772 new images. To inspect the [rechecked film](../../evidence/mac-live-04/recheck/motion.mp4) without rendering, use the [playback checks](../visual/cockpit-07/motion/README.md#preview-sweep). With the existing authoring tools, run this block in zsh from the project root. Choose a new tag on each run.
 
 ```sh
 (
@@ -83,5 +85,7 @@ This optional Mac check draws 772 new images. To inspect the [existing film](../
   "$python" -B production/flight/visual/cockpit-07/motion/motion_pixels.py "$trial/motion.mp4"
 )
 ```
+
+Each new capture runs with persistent render data disabled. Allow extra render time. The [comparison record](../../evidence/mac-live-04/recheck/README.md) explains the local dark areas seen on earlier runs and the limits of the diagnosis.
 
 [Capture](capture.py) takes the input poses, output folder, width, sample count and jobs. Use a new folder to keep earlier images. [Encoding](motion.command) requires FFmpeg, checks each camera for frames 000–192 and refuses to overwrite a clip. It writes only the local `motion.mp4` beside the `film` folder. With no argument it uses `.research/phase4/film` and `.research/phase4/motion.mp4`. The reviewed evidence stays untouched. The comparison needs FFprobe, NumPy and Pillow. Check any discrepancy against the same source, sweep and camera settings before drawing a conclusion.

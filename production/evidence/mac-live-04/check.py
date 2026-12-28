@@ -27,8 +27,21 @@ motion = read("scrub")
 require(motion["passed"] and motion["samples"] == 193 and motion["returnComparisons"] >= 14976,
         "movement sampling")
 require(max(motion["maxFixedError"], motion["maxReturnError"]) < 1e-5, "return checks")
-require(len(list((HERE / "views").glob("*.jpg"))) == 46 and (HERE / "motion.mp4").stat().st_size > 0,
-        "presentation files")
+require(len(list((HERE / "views").glob("*.jpg"))) == 46, "presentation stills")
+proof = read("recheck/measurements")
+require(proof["v80"] == source, "rechecked source")
+for label, relative in [("original", "motion.mp4"), ("review", "recheck/motion.mp4")]:
+    clip = proof["checks"][label]
+    require(clip["frames"] == 193 and
+            hashlib.sha256((HERE / relative).read_bytes()).hexdigest() == clip["movieSHA256"], relative)
+review = proof["checks"]["review"]
+require(review["inspection"] and review["motionWithSill"] == "passed", "rechecked sweep")
+require({k: v["pairs"] for k, v in review["matches"].items() if v["flaggedPairs"] == 0} ==
+        {"main": 96, "canopy": 96, "bay": 96, "trailing": 66}, "matched motion pairs")
+stills = list((HERE / "recheck/frames").glob("*.jpg"))
+require(len(stills) == 9 and {f.name for f in stills} == set(proof["frames"]), "comparison stills")
+for file in stills:
+    require(hashlib.sha256(file.read_bytes()).hexdigest() == proof["frames"][file.name]["jpeg"], file.name)
 
 
 def compare(name, runs, window=False):
@@ -45,4 +58,4 @@ def compare(name, runs, window=False):
 visible = compare("interactive", 1, True)
 for report, count in [("repeat-initial", 1600), ("repeat-final", 1200)]:
     require(visible == compare(report, count), report + " differs from visible session")
-print("PASS V80 identity, saved pose and motion tests, visible session and both repeat runs")
+print("PASS V80 identity, saved pose and motion tests, both films, comparison stills and session records")
