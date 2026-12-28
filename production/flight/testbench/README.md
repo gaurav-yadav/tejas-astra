@@ -146,6 +146,12 @@ The [Windows worksheet](WINDOWS-CHECKS.md) separates the source checks from simu
 - **Session expiry** can be tested in the cockpit with `--cockpit --expiry`, which waits 32 minutes, sends a request, checks that the stale device is disabled, then reconnects. Server expiry can also be tested separately with `node production/flight/testbench/test-server.mjs --idle`. Over 32 minutes it checks whether an idle session expires while another one retains its state.
 - **Endurance** uses the duration in seconds and an optional second argument, `lua` or `luajit`. Every eight seconds of uninterrupted playback it completes one independent 192-step exercise. It resets after each cycle and reloads the Lua device every tenth cycle, recording response time and post-collection Lua memory. These figures describe this local process only.
 
+### Repeat a browser failure
+
+Run the affected command alone and keep the original failure log. For example, use `--cockpit --endurance 10 --faults --integrated` for ten one-minute sweeps. The final `session-*.jsonl` entry in `.research/phase2-ui` should say `passed` with 10 sweeps, 10 interruptions, 2 cycles and 1,346 frame checks. Also require the command to exit successfully. The runner checks accumulated asset and browser errors after the exercise logs its last entry. An interruption counts only if the browser confirms loss of power before the nose indication reaches up, then shows it reaching up while power is off.
+
+A browser command has 12 seconds to reply. Most condition checks have a five-second deadline. A delayed response that arrives after that deadline cannot pass the condition. On a command timeout the runner reports the operation, elapsed time since the last reply, bytes received, outstanding pipe writes and unfinished message length. Those counters alone cannot tell why the browser stopped responding. Check the isolated browser, other workloads and asset errors before changing the test. A missing local image or film can fail the run even when the controls respond.
+
 ## Evidence limits
 
 The [r30 footage](../../evidence/mac-cycle-30/review.md) predates r45, H01 and V80. It illustrates the selected motion from a recorded camera. In manual mode the bench scrubs a single angle in both directions. The full cycle follows the original cuts. An archived image can show other controls in a different position. The cycle verdict checks Lua state against synthetic expectations. It cannot establish which pixels a video decoder presented or prove a combined 3D pose.

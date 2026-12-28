@@ -108,4 +108,4 @@ node production/flight/live3d/run.mjs --studio --test --browser --sound-test
 node production/flight/live3d/run.mjs --studio --test --browser --sound-test --fuel-test --minutes=5
 ```
 
-The tests mute the temporary Chrome process. The first browser run measures both offline samples and the live audio graph before Chrome output. The longer fuel exercise counts low-fuel alert attacks. Allow at least four minutes for the first full depletion. The test does not measure sound through speakers or headphones.
+The tests mute the temporary Chrome process. The first browser run measures both offline samples and the live audio graph before Chrome output. The longer fuel exercise samples the level, warning lamp and sound trigger count together. It checks for one trigger per low-fuel warning and none during the lamp test. A gap of 15 seconds without an observed fall in the level fails the check. Allow at least four minutes for the first full depletion. A successful run includes a completed shutdown and restart, even if the time expires during a second cycle. The test does not measure sound through speakers or headphones.

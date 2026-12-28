@@ -13,16 +13,23 @@ export async function endurance({click,js,until,key,call,sleep},minutes) {
   const path=root+".research/phase2-ui/session-"+Date.now()+".jsonl";
   const report=status=>appendFileSync(path,JSON.stringify({
     status,utc:new Date().toISOString(),minutes:+(elapsed()/60000).toFixed(2),
-    integrated,faults,sweeps,cycles,framesChecked:cycles*673,worstCycleSec:+(worstCycle/1000).toFixed(2),reloads
+    integrated,faults,interruptions,sweeps,cycles,framesChecked:cycles*673,worstCycleSec:+(worstCycle/1000).toFixed(2),reloads
   })+"\n");
   console.log(path);
-  let sweeps=0,cycles=0,worstCycle=0,reloads=0;
+  let sweeps=0,cycles=0,worstCycle=0,reloads=0,interruptions=0;
   await call("Emulation.setDeviceMetricsOverride",{width:1440,height:960,deviceScaleFactor:1,mobile:false});
   const init=async()=>{
     await until("document.body?.dataset.online==='true' && !document.querySelector('#cockpit').hidden");
     await js("window.q=s=>document.querySelector(s)");
     await until("q('#read-iasKt').textContent==='120' && !q('#switch-light').disabled");
   };
+  // Record raw gear state even while the instrument panel is blank.
+  const gearState=`(() => ({
+    target:q("#gear").getAttribute("aria-pressed"),
+    progress:q("#gear progress").value,
+    legs:["left","nose","right"].map(name=>q("#leg-"+name).textContent),
+    visibility:document.visibilityState, online:document.body.dataset.online
+  }))()`;
   await init();
   report("started");
   const views=["hud","left","centre","right","panel"];
@@ -78,9 +85,27 @@ export async function endurance({click,js,until,key,call,sleep},minutes) {
       await until("q('#lamp1').dataset.tone==='red' && !q('#ack').disabled");
       await click("#ack");
       await until("q('#ack').textContent==='ACK ✓'");
-      await click('[data-lab="panelPower"]');
-      await until("q('#lamp0').textContent==='Power off' && q('#testLights').disabled");
-      await until("q('#leg-nose').textContent==='up'");
+      const interrupted=await js(`(() => {
+        const state=${gearState};
+        q('[data-lab="panelPower"]').click();
+        return state;
+      })()`);
+      assert.ok(interrupted.target==="true" && interrupted.progress>0 && interrupted.progress<1,
+        "Expected power loss during gear travel: "+JSON.stringify(interrupted));
+      // The command may be queued. Sample the raw leg in the same browser
+      // evaluation that first observes loss of panel power.
+      const acknowledged=await until(
+        `q('#lamp0').textContent==='Power off' && q('#testLights').disabled && ${gearState}`);
+      assert.ok(acknowledged.target==="true" && acknowledged.progress>0 && acknowledged.progress<1 &&
+        ["down","transit"].includes(acknowledged.legs[1]),
+        "Panel power went off outside nose travel: "+JSON.stringify({interrupted,acknowledged}));
+      try {
+        await until("q('#leg-nose').textContent==='up'");
+      } catch (cause) {
+        const observed=await js(gearState).catch(error=>error.message);
+        throw Error("Nose indication after power loss: "+JSON.stringify({interrupted,acknowledged,observed}),{cause});
+      }
+      interruptions++;
       await click('[data-lab="panelPower"]');
       await until("q('#lamp1').dataset.tone==='red' && !q('#ack').disabled");
       await inject("restored");
@@ -133,5 +158,6 @@ export async function endurance({click,js,until,key,call,sleep},minutes) {
     await sleep(Math.max(0,60000*(minute+1)-elapsed()));
   }
   assert.equal(sweeps,minutes);
+  if (faults) assert.equal(interruptions,sweeps);
   report("passed");
 }

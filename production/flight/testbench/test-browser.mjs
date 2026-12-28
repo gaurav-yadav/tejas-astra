@@ -31,27 +31,37 @@ const chrome = spawn(process.env.TEJAS_CHROME || "/Applications/Google Chrome.ap
 ], { stdio:["ignore","ignore","pipe","pipe","pipe"] });
 // Chrome helpers on macOS can inherit the debugging pipe. Its last
 // descriptor may outlive this particular browser during concurrent tests.
-const exited = once(chrome,"exit");
-chrome.stdio[3].on("error",error=>{
-  if (!["EPIPE","ECONNRESET"].includes(error.code)) errors.push(error.message);
-});
 const pending = new Map(), errors = [];
-let serial = 0, sessionId, buf = "", logs = "", crashed = "";
+let serial = 0, sessionId, buf = "", logs = "", crashed = "", closing = false;
+let received = 0, lastReply = performance.now();
+const exited = once(chrome,"exit").then(([code,signal])=>{
+  if (!closing) rejectPending("Isolated browser exited during test: " + (signal ?? code));
+}, error=>rejectPending("Browser launch failed: " + error.message));
+for (const pipe of [chrome.stdio[3],chrome.stdio[4]]) {
+  pipe.on("error",error=>{
+    if (!closing) rejectPending("Browser pipe failed: " + error.message);
+  });
+  pipe.on("close",()=>{
+    if (!closing) rejectPending("Browser pipe closed during test");
+  });
+}
 function rejectPending(reason) {
   crashed ||= reason;
   for (const {fail,timer} of pending.values()) {
     clearTimeout(timer);
-    fail(Error(reason));
+    fail(Error(crashed));
   }
   pending.clear();
 }
 chrome.stderr.on("data", chunk => {logs = (logs + chunk).slice(-1500);});
 chrome.stdio[4].setEncoding("utf8").on("data", chunk => {
+  received += Buffer.byteLength(chunk);
   const parts = (buf + chunk).split("\0");
   buf = parts.pop();
   for (const part of parts) {
     const m = JSON.parse(part);
     if (pending.has(m.id)) {
+      lastReply = performance.now();
       const {done,fail,timer} = pending.get(m.id);
       pending.delete(m.id);
       clearTimeout(timer);
@@ -61,6 +71,15 @@ chrome.stdio[4].setEncoding("utf8").on("data", chunk => {
       rejectPending("Isolated browser renderer crashed: " + JSON.stringify(m.params ?? {}));
     }
     if (m.method === "Runtime.exceptionThrown") errors.push(m.params.exceptionDetails.exception?.description);
+    // A working switch can mask a missing plate, film or inventory file.
+    // Device and display responses are checked separately during fault tests.
+    if (m.method === "Network.responseReceived" && m.params.response.status >= 400) {
+      const {url,status} = m.params.response;
+      if (url.startsWith(base+"/")) {
+        const path = new URL(url).pathname;
+        if (!["/favicon.ico","/device","/displays"].includes(path)) errors.push(status + " " + path);
+      }
+    }
     if (m.method === "Network.requestWillBeSent" && /^https?:/.test(m.params.request.url) &&
         !m.params.request.url.startsWith(base + "/")) errors.push(m.params.request.url);
   }
@@ -72,7 +91,9 @@ function call(method, params={}) {
     const operation = params.expression ? " " + params.expression.slice(0,120) : "";
     const timer = setTimeout(() => {
       pending.delete(id);
-      fail(Error(method + operation + " timed out " + logs));
+      const stats={receivedBytes:received, queuedBytes:chrome.stdio[3].writableLength,
+        partialChars:buf.length, sinceReplyMs:Math.round(performance.now()-lastReply)};
+      fail(Error(method + operation + " timed out " + JSON.stringify(stats) + " " + logs));
     }, 12000);
     pending.set(id,{done,fail,timer});
     chrome.stdio[3].write(JSON.stringify({sessionId,id,method,params}) + "\0");
@@ -87,10 +108,13 @@ async function js(expression) {
 async function until(expression, ms=5000) {
   const end = performance.now()+ms;
   while (performance.now()<end) {
-    if (await js(expression)) return;
+    const ok=await js(expression);
+    if (performance.now()>end) break;
+    if (ok) return ok;
     await sleep(50);
   }
-  throw Error("Timed out " + expression + " " + JSON.stringify(errors) + " " + await js("document.body.innerText.slice(0,450)"));
+  const detail=await js("document.body.innerText.slice(0,450)").catch(error=>error.message);
+  throw Error("Timed out after " + ms + " ms " + expression + " " + JSON.stringify(errors) + " " + detail);
 }
 async function shot(name,width=1400,height=1060) {
   await call("Emulation.setDeviceMetricsOverride",{width,height,deviceScaleFactor:1,mobile:false});
@@ -103,6 +127,8 @@ const click = selector => js("document.querySelector(" + JSON.stringify(selector
 const key = (code, down) => call("Input.dispatchKeyEvent", {type:down?"keyDown":"keyUp",code,
   key:code.startsWith("Key")?code[3].toLowerCase():code});
 try {
+  // Let the launch error surface before an early write can mask it as EPIPE.
+  await once(chrome,"spawn");
   const {targetId} = await call("Target.createTarget",{url:"about:blank"});
   sessionId=(await call("Target.attachToTarget",{targetId,flatten:true})).sessionId;
   for (const api of ["Page","Inspector","Runtime"]) await call(api+".enable");
@@ -342,7 +368,9 @@ try {
   console.log("PASS keyboard, pointer, mock controller, playback, focus loss, displays, reset and responsive layouts");
   }
   }
+  if (crashed) throw Error(crashed);
 } finally {
+  closing = true;
   stop();
   // Close only the isolated browser launched above. Bound cleanup time even
   // if a renderer stalls after the final assertion or the pipe has closed.

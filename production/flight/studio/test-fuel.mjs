@@ -42,20 +42,22 @@ export async function fuelTest({js,until,click,shot,sleep},{wait,select},duratio
     await wait(s=>s.lamps.join("")==="10010");
     let fuel=100, low=false, count=0, lastDrop=performance.now();
     for(;;) {
-      const [current,phaseName,alert,online]=await js(`[parseFloat(powerFuel.textContent.replace('<','')),
+      // Sample lamp, alert count and fuel together. A warning can start
+      // between separate browser requests.
+      const [current,phaseName,alert,online,attacks]=await js(`[parseFloat(powerFuel.textContent.replace('<','')),
         powerPanel.dataset.phase,document.querySelector('[data-power-lamp=fuelLamp]').hasAttribute('data-lit'),
-        document.body.dataset.online]`);
+        document.body.dataset.online,window.alerts]`);
       assert.equal(online,"true","The bench disconnected during depletion");
       if (sound) {
-        const actual=await js("[window.alerts,document.querySelector('[data-power-lamp=fuelLamp]').hasAttribute('data-lit')]");
         // At the beginning of a fresh start the one-second lamp test has
         // already ended. A sustained warning must not generate more attacks.
-        assert.equal(actual[0],rounds+Number(actual[1]),"Low fuel must sound exactly once");
+        assert.equal(attacks,rounds+Number(alert),"Low fuel must sound exactly once");
       }
       assert.ok(current>=0 && current<=fuel,"Fuel must not increase");
       // Even the slowest synthetic rate moves one displayed tenth per second.
-      if (current<fuel) lastDrop=performance.now();
-      assert.ok(performance.now()-lastDrop<15000,"Fuel display stopped advancing");
+      const now=performance.now();
+      assert.ok(now-lastDrop<15000,"Fuel display stopped advancing");
+      if (current<fuel) lastDrop=now;
       assert.ok(++count<1400,"Depletion exceeded the sample budget");
       samples++;
       fuel=current;
