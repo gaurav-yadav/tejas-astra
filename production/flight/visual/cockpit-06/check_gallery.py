@@ -9,6 +9,7 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 from PIL import Image
+from sources import verify_capture
 
 GALLERY = Path("production/evidence/cockpit-06")
 # Match inline images and links (including linked images), and reference definitions.
@@ -88,10 +89,14 @@ def check(root):
                 issues.append(f"{label} — duplicate job {job}")
                 continue
             records[image] = row
+            try:
+                verify_capture(root, log.parent.name, row)
+            except (ValueError, OSError, AttributeError) as exc:
+                issues.append(f"{label} — {exc}")
             if image not in images:
                 issues.append(f"{label} — missing {image.name}")
             for field in ("source", "sha256", "jpegSHA256"):
-                if field in row and not HASH.fullmatch(str(row[field])):
+                if not HASH.fullmatch(str(row.get(field, ""))):
                     issues.append(f"{label} — invalid {field}")
             size = row.get("size")
             if "size" in row and not (isinstance(size, list) and len(size) == 2
@@ -101,7 +106,7 @@ def check(root):
     for image in sorted(images):
         name = image.relative_to(root)
         row = records.get(image, {})
-        if not row and image.parent / "captures.json" in files:
+        if not row:
             issues.append(f"{name} — no matching capture record")
         try:
             data = image.read_bytes()

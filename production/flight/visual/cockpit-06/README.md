@@ -108,3 +108,21 @@ renderCockpitStudy reopen DaylightProof nightcopy 1560 52 panel.night glass.nigh
 ```
 
 [check_day.py](check_day.py) requires the R3 memory, R5 markings, markedcopy and nightcopy outputs from above. It checks matching settings, source identities and decoded pixels. The [recorded run](../../../evidence/cockpit-06/day-check.json) compares the reopened daytime views with R5 and the reopened night pair with R3. Any RGB channel difference greater than one 8-bit code value triggers review. The byte digests of PNG files may differ even when their pixel arrays match.
+
+## Selected R5y · Yellow and black
+
+The selected file lives at `.research/phase6/Tejas-Cockpit-06.blend`. Keep that file with its matching JSON locally. The repository includes a [copy audit](../../../evidence/cockpit-06/selected-copy.json) and the images. The build step refuses to overwrite a file. Use the verify command directly on an existing copy.
+
+```sh
+variantCockpit build Tejas-Cockpit-06 r5y
+variantCockpit verify Tejas-Cockpit-06
+renderCockpitStudy r5y yellowdirect 816 16 warning.sun bridge.sun panel.day glass.day panel.night glass.night
+renderCockpitStudy reopen Tejas-Cockpit-06 yellowsaved 816 16 warning.sun bridge.sun panel.day glass.day panel.night glass.night
+.venv/bin/python -B production/flight/visual/cockpit-06/check_lighting.py r5y
+```
+
+The [lighting check](../../../evidence/cockpit-06/selected-check.json) verifies the study and master file hashes and the job-specific recipe. The recipe covers camera placement and lens, depth of field, world name, studio lights, colour management, illumination preset and Cycles parameters. It is recorded in new captures only. Use `proofdirect` and `proofsaved` with R5 and DaylightProof to reproduce the [earlier comparison](../../../evidence/cockpit-06/lighting-check.json). Omit the last argument to check_lighting.py for that version.
+
+The R5 and R5y graph topology matches. The verification step also rebuilds the expected node settings from the selected version, then compares the defaults, operations, attributes and Day group after reopening. The right-hand accent layer applies faint grain across its shared artwork, including areas outside the warning border. [Source checks](sources.py) associate the published folders with their expected revisions and audit files.
+
+The square close-ups use `renderCockpitStudy reopen DaylightProof full 4096 96 closeup.noon screen.noon`. Both crops exclude the changed right-hand border.

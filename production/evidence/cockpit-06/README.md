@@ -1,6 +1,6 @@
 # Tejas Mk1 · Cockpit materials
 
-**[Open the seven-page phone review](Daylight.pdf)** · [Keypad](phone/type.sun.jpg) · [Left MFD](phone/faceplate.sun.jpg) · [Warning border](amber/warning.shade.jpg)
+**[Open the seven-page phone review](Daylight.pdf)** · [4K keypad](full/closeup.noon.jpg) · [4K left MFD](full/screen.noon.jpg) · [Warning border](amber/warning.shade.jpg)
 
 [Research and photographs](RESEARCH.md) · [Render instructions](../../flight/visual/cockpit-06/README.md) · [Interactive comparisons for a local checkout](compare.html)
 
@@ -32,6 +32,12 @@ The red and white trial is retained for comparison. Yellow and black is closer t
 [Before](unmarked/caution.sun.jpg) · [Shade](markings/caution.shade.jpg) · [Lower red centre and yellow collar](markings/guard.rim.jpg) · [Left MFD context](markings/port.sun.jpg)
 
 The new pigment uses the surfaces already in the model. The amber and green panes do not emit light. The artwork does not establish warning states, button functions or exact fitment on a particular aircraft.
+
+### Full-size instrument views
+
+[Keypad](full/closeup.noon.jpg) · [MFD](full/screen.noon.jpg) · [Capture details](full/captures.json)
+
+These 4,096-pixel square close-ups show the centre and left instruments shared by both options. They were rendered from the earlier R5 study. The changed right-side border is outside both frames. In the [yellow-black copy check](selected-check.json) six pairs of direct and reopened renders matched pixel for pixel at 816 pixels across.
 
 ### Earlier red and white trial
 

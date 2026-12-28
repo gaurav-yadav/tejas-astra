@@ -7,6 +7,7 @@ import subprocess
 import sys
 import numpy as np
 from PIL import Image
+from sources import verify_capture
 
 root=Path(__file__).resolve().parents[4]
 src=root/'.research/phase6'
@@ -25,6 +26,7 @@ def publish(folder,views):
     for key in views:
         assert re.fullmatch('[A-Za-z0-9]+[.][a-z]+',key)
         data=json.loads((src/folder/(key+'.json')).read_text())
+        verify_capture(target,folder,data)
         path=src/folder/(key+'.png')
         assert data['source']==master and data['job']==key and data['sha256']==digest(path)
         with Image.open(path) as img:
