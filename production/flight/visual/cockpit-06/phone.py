@@ -84,23 +84,23 @@ def pair(title,section,items,note):
     for i,s in enumerate(note):text(19,631+16*i,s,12.5,muted)
     finish()
 
-single('Daylight keypad','01  /  Centre panel','phone/type.sun','Graphite plum  /  blue  /  green',[
+single('Daylight keypad','01  /  Centre panel','satin/closeup.noon','Graphite plum  /  blue  /  green',[
     'The number keys have a darker satin finish.',
-    'The lettering is closer to white in daylight.',
+    'Fine scuffs break up the moulded surface.',
     'All 38 keys retain their shape and spacing.'])
 pair('Number keys','02  /  Same lighting',[
-    ('Earlier finish', 'portraits/pad.sun',(.5,.51)),
-    ('Revised finish', 'phone/pad.sun',(.5,.51))],[
+    ('Earlier finish', 'phone/pad.sun',(.5,.51)),
+    ('With handling marks', 'satin/pad.sun',(.5,.51))],[
     'Compare the 4, 5 and 6 keys under the same warm light.',
-    'The thin highlight still follows the edge of each cap.'])
-single('Left display','03  /  MFD','phone/faceplate.sun','Grey inserts  /  satin edges',[
-    'The square buttons have lighter edges.',
+    'Look for short scratches and polished contact areas.'])
+single('Left display','03  /  MFD','satin/screen.noon','Grey inserts  /  satin edges',[
+    'Square buttons show wear at the edges.',
     'The dark wells and individual round controls',
     'remain visible beside the glass. The display',
     'shows a fictional test page.'])
 pair('Warning border','04  /  Selected paint',[
-    ('Yellow and black  /  in shade', 'amber/warning.shade',(.5,.49)),
-    ('Beside the right display', 'amber/station.shade',(.5,.25))],[
+    ('Yellow and black  /  in shade', 'selected/warning.shade',(.5,.49)),
+    ('Beside the right display', 'selected/plinth.warm',(.5,.25))],[
     'The diagonal border frames the divided red lens.',
     'The insert stays dark in daylight.'])
 pair('Left panel accents','05  /  Reflected light',[
@@ -114,8 +114,8 @@ pair('Night check','06  /  Existing lighting',[
     'The day tint switches off for this lighting preset.',
     'The original illumination controls remain in place.'])
 pair('In the cockpit','07  /  Full assembly',[
-    ('Upper instruments','amber/bridge.sun',(.5,.51)),
-    ('Pilot view','amber/pilot.day',(.5,.48))],[
+    ('Upper instruments','selected/row.noon',(.5,.51)),
+    ('Oblique view','selected/sweep.warm',(.5,.48))],[
     'Blender Cycles renders from a separate V80 copy.',
     'Colours are estimates. DCS appearance is unverified.'])
 pdf.save()

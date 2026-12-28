@@ -1,24 +1,34 @@
 # Tejas Mk1 · Cockpit materials
 
-**[Worn keypad](used/closeup.noon.jpg)** · [Scratch detail](used/pad.sun.jpg) · [Earlier phone proof](Daylight.pdf) · [Warning border](amber/warning.shade.jpg)
+**[Seven-page phone review](Daylight.pdf)** · [4K upper panel](final/row.noon.jpg) · [Yellow-black border](selected/warning.shade.jpg)
 
-![Fine scratches on the number keys and polished edges](used/pad.sun.jpg)
+## Daytime wear
+
+![Lighter scuffs on the number keys and polished edges](satin/pad.sun.jpg)
+
+[Whole keypad](satin/closeup.noon.jpg) · [Left MFD](satin/screen.noon.jpg) · [Button edges](satin/trim.sun.jpg) · [Earlier clean keys](phone/pad.sun.jpg) · [Lighter wear](satin/pad.sun.jpg) · [Heavier wear](used/pad.sun.jpg)
+
+The first wear trial put bright scratches on too many buttons. R6b reduces the intensity in patches and keeps the polished areas. The [night check](satin-night.json) found zero changed pixels on both instruments compared with the selected R5y study at 816 pixels across.
+
+[Reopened R6b copy](satin-copy.json) · [Lighter wear captures](satin/captures.json)
+
+### Heavier trial
 
 Compare the [same keys before wear](phone/pad.sun.jpg). The new finish uses key-specific contact masks, short scratches in two directions and small edge marks. At 816 pixels across, both [night checks](used-night.json) matched the selected yellow-black copy exactly.
 
-[Used copy audit](used-copy.json) · [Key captures](used/captures.json) · [Texture research](RESEARCH.md)
+[Used copy audit](used-copy.json) · [Key captures](used/captures.json) · [MFD detail](used/trim.sun.jpg) · [Numbers](used/digits.sun.jpg) · [Texture research](RESEARCH.md)
 
 [Research and photographs](RESEARCH.md) · [Render instructions](../../flight/visual/cockpit-06/README.md) · [Interactive comparisons for a local checkout](compare.html)
 
 ## Selected · Yellow and black
 
-The phone review combines R4 keypad, MFD and night views, an R2 key comparison, the R5 left-side details and the selected R5y warning and cockpit views.
+The phone review uses the lighter R6b keypad and MFD, R4 comparison and night frames, R5 left-side details and the selected R5y warning and cockpit views. The wider views show the paint choice before the final scratch pass.
 
 Yellow and black is the approved paint choice for the right-hand border. The divided red lens stays in place. The left panel retains yellow stripes and gains two amber panes.
 
-![The full upper instrument panel with revised keys and warning border](amber/bridge.sun.jpg)
+![The full upper instrument panel with revised keys and warning border](selected/row.noon.jpg)
 
-[Right panel](amber/station.shade.jpg) · [Pilot view](amber/pilot.day.jpg) · [Selected copy audit](selected-copy.json)
+[Portrait](selected/vertical.noon.jpg) · [Right panel](selected/plinth.warm.jpg) · [Oblique view](selected/sweep.warm.jpg) · [Pilot view](amber/pilot.day.jpg) · [Selected copy audit](selected-copy.json) · [New angles](selected/captures.json) · [4K record](final/captures.json)
 
 ### Warning markings
 
@@ -51,7 +61,7 @@ In the [reopened file check](day-check.json) four of five daytime views matched 
 
 [Saved copy audit](daylight-copy.json) · [Before](unmarked/captures.json) · [Red](markings/captures.json) · [Yellow](amber/captures.json) · [Reopened views](installed/captures.json)
 
-## R4 · Daylight colour review
+## R4 · Earlier daylight colour review
 
 Tap the pictures for detail. The new number keys use darker graphite-plum resin with less pink in the highlights. Blue, green and grey still identify the other groups. The lettering is closer to white in daylight. On the MFD the square inserts sit inside lighter grey edges.
 

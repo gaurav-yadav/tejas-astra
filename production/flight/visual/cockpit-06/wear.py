@@ -17,7 +17,7 @@ def scratches(f,scale,angle):
     line=f.noise(scale,1,.46,n.outputs[0],'Hairline cuts')
     return f.math('MULTIPLY_ADD',line,9.,-6.49,clamp=True)
 
-def apply():
+def apply(subtle=False):
     for label in [*('Window key  /  '+k for k in pigments),'Dark square insert','Grey key edging']:
         f=Finish(existing=bpy.data.materials[prefix+label])
         b=f.bsdf.inputs
@@ -41,6 +41,11 @@ def apply():
         local=f.noise(92,2.3,.57,label='Unequal handling')
         intensity=f.math('MULTIPLY_ADD',local,2.65,-.617,clamp=True)
         marks=f.add(f.mul(cuts,.625,intensity),chips,f.mul(dust,1.23))
+        if subtle:
+            # Leave quiet patches. Only isolated surfaces catch a bright scratch.
+            islands=f.math('MULTIPLY_ADD',local,5.4,-2.32,clamp=True)
+            exposure=f.ramp(islands,.135,.695)
+            marks=f.mul(marks,exposure)
         color=incoming(b['Base Color'])
         polish=f.mul(touch,f.ramp(rubbing,.23,1.28))
         faded=f.lerp(f.mul(polish,.112),color,(.19,.169,.143))

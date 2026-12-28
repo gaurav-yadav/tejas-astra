@@ -19,7 +19,7 @@ scratch=base/'.research/phase6'
 assert bpy.app.background and source.is_relative_to((base/'.research').resolve())
 assert not source.samefile(master) and sha(master)==sha(source)==expected
 mode,tag,*options=sys.argv[sys.argv.index('--')+1:]
-assert not options or (mode=='build' and options in (['r5'],['r5y'],['r6']))
+assert not options or (mode=='build' and options in (['r5'],['r5y'],['r6'],['r6b']))
 revision=options[0] if options else 'r3'
 assert mode in ('build','verify') and re.fullmatch('[A-Za-z0-9_-]+',tag)
 assert scratch.resolve()==scratch
@@ -145,9 +145,9 @@ if mode=='build':
         import daylight, accents
         daylight.apply()
         accents.apply(revision=='r5')
-        if revision=='r6':
+        if revision in ('r6','r6b'):
             import wear
-            wear.apply()
+            wear.apply(revision=='r6b')
         compare(before,snapshot())
         assert digest(slots())==audit['assignments']
         final=graphs()
@@ -171,14 +171,14 @@ else:
     compare(audit['preserved'],before)
     if 'revision' in audit:
         import accents, daylight
-        assert audit['revision'] in ('r5','r5y','r6')
+        assert audit['revision'] in ('r5','r5y','r6','r6b')
         finishes.apply('r2')
         cabin.apply()
         daylight.apply()
         accents.apply(audit['revision']=='r5')
-        if audit['revision']=='r6':
+        if audit['revision'] in ('r6','r6b'):
             import wear
-            wear.apply()
+            wear.apply(audit['revision']=='r6b')
         expected_palette=palette(audit['dayMaterials'])
         assert digest(slots())==audit['assignments'] and digest(graphs())==audit['graphs']
     bpy.ops.wm.open_mainfile(filepath=str(dest),load_ui=False,use_scripts=False)

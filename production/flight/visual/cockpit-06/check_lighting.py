@@ -26,7 +26,7 @@ def compare(root,revision='r5'):
                           maxDelta=int(delta.max()),changedPixels=int(np.any(delta,axis=2).sum()))
     return dict(study=audit['study'],width=816,samples=16,results=results)
 
-def compare_night(root):
+def compare_night(root,satin=False):
     from_file='Tejas-Cockpit-06'
     def audited(name,revision):
         data=json.loads((root/(name+'.json')).read_text())
@@ -35,11 +35,11 @@ def compare_night(root):
         assert sha256((root.parents[1]/'Tejas-Mk1.blend').read_bytes()).hexdigest()==data['source']
         return data
     start=audited(from_file,'r5y')
-    end=audited(from_file+'-Used','r6')
+    end=audited(from_file+'-Satin','r6b') if satin else audited(from_file+'-Used','r6')
     rows={}
     for job in ('panel.night','glass.night'):
         a,x=read(root/'yellowsaved'/(job+'.json'))
-        b,y=read(root/'usednight'/(job+'.json'))
+        b,y=read(root/('satinnight' if satin else 'usednight')/(job+'.json'))
         assert a['study']==start['study'] and b['study']==end['study']
         assert a['source']==start['source'] and a['job']==job
         assert all(a[k]==b[k] for k in ('source','recipe','job','size','samples','seed','engine'))
@@ -50,7 +50,10 @@ def compare_night(root):
 if __name__=='__main__':
     import sys
     path=Path('.research/phase6')
-    report=compare_night(path) if sys.argv[1:]==['night'] else compare(path,*sys.argv[1:])
+    if sys.argv[1:] in (['night'],['satinnight']):
+        report=compare_night(path,sys.argv[1]=='satinnight')
+    else:
+        report=compare(path,*sys.argv[1:])
     print(json.dumps(report,indent=2))
     if any(row['maxDelta']>1 for row in report['results'].values()):
         raise SystemExit('Review the pixel differences')

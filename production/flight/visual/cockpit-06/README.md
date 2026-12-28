@@ -141,3 +141,23 @@ renderCockpitStudy reopen Tejas-Cockpit-06 final 4096 90 row.noon plinth.warm
 ```
 
 Use review.py with the folder and view list for each published set. The captures refer to the study hash of the file used for the published run. A new build can have a different binary digest. When reproducing, use the new audit for the matching folder in an isolated checkout. Run `node production/flight/testbench/test-browser.mjs --materials` to test the local viewer and `.venv/bin/python -B production/flight/visual/cockpit-06/check_gallery.py` to verify the gallery. The optional [phone PDF generator](phone.py) uses Python with ReportLab, Pillow and pypdf, available in the existing Codex runtime.
+
+### Lighter wear trial
+
+The strong R6 treatment showed too many equally bright marks. R6b retains the yellow-black border and changes abrasion strength with a second mask. This produces isolated bright scuffs among quieter surfaces. The new finish uses no downloaded texture assets.
+
+```sh
+variantCockpit build Tejas-Cockpit-06-Satin r6b
+variantCockpit verify Tejas-Cockpit-06-Satin
+renderCockpitStudy reopen Tejas-Cockpit-06-Satin satin 1424 30 pad.sun closeup.noon screen.noon trim.sun
+.venv/bin/python -B production/flight/visual/cockpit-06/check_lighting.py night
+```
+
+The night command compares the earlier strong R6 against R5y. For manual matching in Blender set the ambient finish value to zero when using the H01 night preset. The render driver sets it per camera.
+
+For the R6b night comparison use the same command with the lighter copy.
+
+```sh
+renderCockpitStudy reopen Tejas-Cockpit-06-Satin satinnight 816 16 panel.night glass.night
+.venv/bin/python -B production/flight/visual/cockpit-06/check_lighting.py satinnight
+```
