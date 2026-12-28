@@ -1,5 +1,7 @@
 # Tejas Mk1 · Mac cockpit studio
 
+**Start with the [six-stop walkthrough](TOUR.md)** for a control check, a user-paced start, the link test and a comparison of the HUD, lighting and sounds. The [handoff audit](HANDOFF.md) explains what the Mac can verify before simulator testing.
+
 [Open Tejas Studio.command](Open%20Tejas%20Studio.command) · [Checkpoint evidence](../../evidence/mac-studio-05/README.md) · [Control list](../live3d/README.md#controls) · [Sources and design decisions](EVIDENCE.md)
 
 Double-click the launcher in Finder and leave Terminal open. The launcher uses the existing Node, Lua or LuaJIT, and Blender installation. It checks the recorded V80 hash, creates a new temporary copy under `.research/phase5`, and opens a browser and Blender. No add-on is required.
@@ -14,14 +16,19 @@ Keep a single tab open. The first tab owns the scene. An idle but responsive tab
 
 ## Local verification
 
-Run from the project root. The viewport check opens an isolated Blender window and uses a temporary Chrome profile. Leave the window visible. It writes screenshots to `.research/phase5`. The pixel test uses the project Python environment and the captured Panel, Cold and Restart images.
+Run from the project root. The [prerequisite report](doctor.mjs) lists missing tools by workflow. Studio uses Node.js, Lua or LuaJIT and Blender. Browser automation uses Chrome. Set `TEJAS_BLENDER` or `TEJAS_CHROME` to an alternate executable if needed. The full offline bench also uses Luacheck and zstd. The commands below use Node 24 on this Mac.
+
+Leave the isolated Blender window visible during each viewport check. The `--verify-pixels` option saves new screenshots in a separate `.research/phase5/pixels-*` folder and runs the matching comparison with `.venv/bin/python` or `TEJAS_PYTHON`. It needs Pillow and, for HUD comparisons, NumPy. After a clean exit and master check, the launcher writes a `report.json` with hashes and measurements. Check the command's exit status too. Standalone pixel scripts without a folder argument read earlier captures and cannot establish a new run.
 
 ```sh
+node production/flight/studio/doctor.mjs
+node production/flight/studio/test-handoff.mjs
+node production/flight/live3d/run.mjs --studio --inventory
+node production/flight/live3d/run.mjs --studio --test --browser --tour-test
 node production/flight/studio/test-views.mjs
 node production/flight/testbench/test-browser.mjs --sightlines
 node production/flight/studio/test-bridge.mjs
-node production/flight/live3d/run.mjs --studio --viewport-test --browser
-.venv/bin/python -B production/flight/studio/test-pixels.py
+node production/flight/live3d/run.mjs --studio --viewport-test --browser --verify-pixels
 node production/flight/live3d/run.mjs --studio --test --browser --minutes=5
 ```
 
@@ -49,7 +56,7 @@ node production/flight/studio/test-profile.mjs lua
 node production/flight/live3d/run.mjs --studio --test --browser --fuel-test --minutes=8
 ```
 
-Use a longer duration to observe multiple depletion cycles. The fuel run uses a background Blender copy and checks the lamp assignments on the scene along with the browser indicators.
+The two commands naming `lua` assume that executable is on PATH. With LuaJIT alone use `luajit -joff production/flight/studio/test-systems.lua` and `node production/flight/studio/test-profile.mjs luajit`. Use a longer duration to observe multiple depletion cycles. The fuel run uses a background Blender copy and checks the lamp assignments on the scene along with the browser indicators.
 
 ## Exterior study
 
@@ -64,8 +71,7 @@ The camera selector includes close views of the two wing lights, fin, paired nos
 Run the following local checks from the repository root. The pixel test expects screenshots from the viewport run. The longer test uses a separate background copy.
 
 ```sh
-node production/flight/live3d/run.mjs --studio --viewport-test --browser --effects-test
-.venv/bin/python -B production/flight/studio/test-exterior-pixels.py
+node production/flight/live3d/run.mjs --studio --viewport-test --browser --effects-test --verify-pixels
 node production/flight/live3d/run.mjs --studio --test --browser --effects-test --minutes=5
 node production/flight/testbench/test-browser.mjs --doors
 ```
@@ -81,8 +87,7 @@ The upper windows show standby attitude, the active pages or link check, and num
 The camera view draws the HUD over the H01 opening with a transparent background. It reuses the painted runway, hills and buildings in V80. The runway stays stationary as the synthetic readings change. The stock browser HUD uses its existing static runway photograph of the model. The two views share data and drawing code. They are separate compositions. No collimation, head tracking, outside flight motion or exact Tejas marks are claimed.
 
 ```sh
-node production/flight/live3d/run.mjs --studio --viewport-test --browser --glass-test
-.venv/bin/python -B production/flight/studio/test-glass-pixels.py
+node production/flight/live3d/run.mjs --studio --viewport-test --browser --glass-test --verify-pixels
 node production/flight/testbench/test-browser.mjs --compare-glass
 node production/flight/live3d/run.mjs --studio --test --browser --glass-test --minutes=5
 ```

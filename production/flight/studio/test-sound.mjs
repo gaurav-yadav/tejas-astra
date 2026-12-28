@@ -3,7 +3,7 @@ import {testSignal} from "./test-signal.mjs";
 
 // Insert a meter at the destination of this temporary, muted Chrome session.
 // This observes the game's graph without a microphone or system audio capture.
-function meter() {
+export function meter() {
   const connect=AudioNode.prototype.connect;
   window.meters=[];
   AudioNode.prototype.connect=function(target,...rest) {

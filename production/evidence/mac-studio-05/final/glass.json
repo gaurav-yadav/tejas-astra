@@ -1,0 +1,67 @@
+{
+  "suite": "glass",
+  "started": "2026-12-28T01:36:35.218Z",
+  "finished": "2026-12-28T01:37:10.496Z",
+  "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "checker": "test-glass-pixels.py",
+  "checkerSHA256": "2bb552455f60821c6609af41660dd7c1e286fe9b15a45cc90faafd48b831c2de",
+  "captures": {
+    "ClearHUD.png": "125327a52e9fc32702778d469f41c5361818d36aadb694c2b83cc5effd175445",
+    "GlassLeft.png": "a748376c006986063e49efb2febb237223feffbac19bb7d77993e414f4c5b4bd",
+    "GlassRight.png": "f8153d590046982e98025f96aa11900cca01887391d95171f0df537e916f83da",
+    "LossHUD.png": "e5eae5df423ab50d0774b0f2997ac2d903f0c7b338838915e9dd72ed75e86854",
+    "NightHUD.png": "91d5cf15de2f4d4093f99c1ec416f03585db6356a53d09cc2acace23ff2bf741",
+    "Outside.png": "9352f1c8d1a0494328975727ee8a94be16d662a0621014e0f069deedd607c617",
+    "PanelSix.png": "f0144dc43b34325e5775d577a7b2f738d0619a3391db09bec0302c1cb6f7c21d",
+    "Partial.png": "65b11eba0968e7ae9b60c4b584e085b6227306e11a4027638208795e03028332",
+    "SeatLit.png": "332d04992a0d41d0de978f2aa7d52e9c2601d4298ef0515a703769d628044cca",
+    "SixDark.png": "231dfe7205a6d9562c59f6bdc31a72f662eb4fd373c36662ec23e24ec7e1b955",
+    "SixNight.png": "2f4127c60ed6fff95f78218bc17817ee936daae4ae539e81805b517311781c51",
+    "SixRestored.png": "1bfa18d1cf9958aa2f221d98e973398088d247b419f44f36209e52eec6051c09",
+    "Upper.png": "96195ae548753bbac94479d9207d402e391dd197e5c5229676ac9a763574c5a3",
+    "UpperCheck.png": "f982a884419793235991e9f14b800e9b19a338a5cf697e80d09559b1a28ce543",
+    "UpperLost.png": "099794070e9e14c5e74ff0957e4ca52ab4d7377f241e7e63efdfd679abcd4cae",
+    "ZeroHUD.png": "c3c40f7d6760a64af4f27229e3856953f8bc33a02b5b6232fc7676b3682b20c2"
+  },
+  "metrics": {
+    "panelGreenMeanOffDayNight": {
+      "left": [
+        7.1,
+        47.46,
+        32.08
+      ],
+      "centre": [
+        6.72,
+        27.62,
+        17.11
+      ],
+      "right": [
+        7.25,
+        26.3,
+        15.72
+      ],
+      "standby": [
+        9.31,
+        54.23,
+        36.65
+      ],
+      "status": [
+        7.78,
+        34.42,
+        21.97
+      ],
+      "engine": [
+        9.7,
+        25.13,
+        13.55
+      ]
+    },
+    "localHUDPixels": 1070883,
+    "unchangedWithinFourLevels": 0.87823,
+    "greenOverBackground": 53453,
+    "amberZero": 0,
+    "amberLost": 6149,
+    "leftRightChanged": 22733,
+    "limitation": "One Mac viewport crop. No measurement of optical transparency or pilot readability."
+  }
+}

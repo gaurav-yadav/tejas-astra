@@ -25,12 +25,18 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
     const request=join(folder,"snap.json");
     writeFileSync(request,"{}");
     await wait(()=>!existsSync(request));
-    copyFileSync(join(folder,"viewport.png"),join(folder,"..",name+".png"));
+    const output=process.env.TEJAS_PIXEL_FOLDER || join(folder,"..");
+    copyFileSync(join(folder,"viewport.png"),join(output,name+".png"));
   }
   await until("document.querySelector('#studioPanel')");
   const base=await wait(s=>s.linked && new Set(s.faces).size===3);
   assert.equal(base.view,"Pilot");
   const duration=Number(process.env.TEJAS_MINUTES||0);
+  if (process.env.TEJAS_TOUR==="1") {
+    const {testTour}=await import("./test-tour.mjs");
+    const observed=()=>JSON.parse(readFileSync(join(folder,"observed.json")));
+    return testTour({js,click,until,sleep,key},{wait,read,select,observed},duration);
+  }
   if (process.env.TEJAS_SOUND==="1" && process.env.TEJAS_FUEL!=="1") {
     const {testSound}=await import("./test-sound.mjs");
     return testSound({js,click,until,sleep,key,shot},{wait,snap,read,select},duration);

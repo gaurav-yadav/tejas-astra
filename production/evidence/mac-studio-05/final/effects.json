@@ -1,0 +1,104 @@
+{
+  "suite": "effects",
+  "started": "2026-12-28T01:37:16.829Z",
+  "finished": "2026-12-28T01:38:12.701Z",
+  "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "checker": "test-exterior-pixels.py",
+  "checkerSHA256": "7de9b5826eaad1fa5d4b2919dc00df022d06d05c4b931f708bf137f4fe8520d3",
+  "captures": {
+    "DoorClosed.png": "73639c3bd206fb14d6b7ba45e017239dc482ae7af5a5f38926fe7e7f4a81d046",
+    "DoorOpen.png": "c79ed4f377183027e7c4548f01d47d05c3d8a61da38f0c094350820d31ede0fb",
+    "Dusk.png": "92ba0453ed7329754da22805c190b83de30eae40bde89aaa8d08540306d2e6e0",
+    "FinLit.png": "c38bd4fbd09d579bd5987cb573903dc0ed07975104200d10080170a4b986e509",
+    "Landing.png": "43037ad670cea9459adbc6e828fa2e27a637bfdb49e00ec8f2dde042309681b3",
+    "Night.png": "e6acba5664df0b12ce2f7b7b4462e726e99c6b85202b138dfaa082160ce5c15f",
+    "NoseDark.png": "b603a42f0baf34be47c027e6d7bf876551e675629b8c2d55f2e6f02a6515fc62",
+    "PortDark.png": "beaa97ac7621a765ae826ecff47840952edb96638587ae99fc97ede43be3ab5e",
+    "PortLit.png": "6c6c5d73edba2e2239f57da4eaf003e67122c1cfe26c5a4b54d887d3b44eda1c",
+    "RestRepeat.png": "8ffaa3dc242f9346b4ba3f78857ee2a2bf47e8ad5dc1ce73f318852ae985777f",
+    "RestThird.png": "c543014528b0d9629ef2478f13676bdae91eefa60d2b40b625e66eb36944eeb3",
+    "ReturnRepeat.png": "a1c2d74006c7f56858b07ea7b2df2bb32d364451d963b94d37ef25df8cfe392f",
+    "ReturnThird.png": "c543014528b0d9629ef2478f13676bdae91eefa60d2b40b625e66eb36944eeb3",
+    "RingRest.png": "c543014528b0d9629ef2478f13676bdae91eefa60d2b40b625e66eb36944eeb3",
+    "RingReturn.png": "c543014528b0d9629ef2478f13676bdae91eefa60d2b40b625e66eb36944eeb3",
+    "RingStudy.png": "72d4932c0cff149c342e8a29194f2aa005ba2465d2bad62c2d792eb4ce0c5218",
+    "StarboardLit.png": "03242a1abbab0546dadcbbebc78be588cdcc208c45efb607aa1c34bcddc99d95",
+    "Sunny.png": "da98dd44403a152109b85d9968c305c48cd62576081898bc0f7b944de5c9b83e",
+    "Taxi.png": "705cfd85f737132bb1b8908165fb14603f89cd25b08ee236be061960e7091a92",
+    "Warm.png": "5cd39ee2295c82c282e3e05ac4d003b74ee925196c063674dd26ade968701fbf"
+  },
+  "metrics": {
+    "sampleRGB": {
+      "PortDark": [
+        32.57,
+        1,
+        4.39
+      ],
+      "PortLit": [
+        254.11,
+        34.19,
+        27.82
+      ],
+      "StarboardLit": [
+        27.84,
+        254.11,
+        91.29
+      ],
+      "RingStudy": [
+        38.43,
+        37.7,
+        37.35
+      ],
+      "Warm": [
+        210.31,
+        109.65,
+        63.31
+      ]
+    },
+    "noseOffTaxiLanding": {
+      "0.4": [
+        48.36,
+        161.91,
+        254.99
+      ],
+      "0.6": [
+        48.58,
+        162.55,
+        255
+      ]
+    },
+    "dayDuskNight": [
+      94.56,
+      63.62,
+      37.71
+    ],
+    "ringChange": 17.40945,
+    "returnAndRepeatDifferences": {
+      "RingRest": 0,
+      "RestRepeat": 0.31764,
+      "RestThird": 0,
+      "RingReturn": 0,
+      "ReturnRepeat": 0.7398,
+      "ReturnThird": 0
+    },
+    "identicalPairs": [
+      [
+        "RingRest",
+        "RingReturn"
+      ],
+      [
+        "RingRest",
+        "ReturnThird"
+      ],
+      [
+        "RestThird",
+        "RingReturn"
+      ],
+      [
+        "RestThird",
+        "ReturnThird"
+      ]
+    ],
+    "scope": "Original Mac screenshot RGB. Mean absolute crop differences on an 8-bit scale. No real light levels."
+  }
+}

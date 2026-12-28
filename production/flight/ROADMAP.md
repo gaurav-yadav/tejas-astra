@@ -81,4 +81,4 @@ For the first build, one artist can prepare the cockpit layout and a second agen
 
 ## Phase 5 · Mac cockpit studio
 
-Use [Open Tejas Studio](studio/README.md) for the integrated 3D pilot view and browser camera controls. The [checkpoint record](../evidence/mac-studio-05/README.md) separates Mac observations from work that still needs an export and a Windows simulator run.
+Try the [six-stop walkthrough](studio/TOUR.md) in [Tejas Studio](studio/README.md) to check the 3D surfaces, user-paced start, six displays, HUD, lights and optional sound. The [Mac inventory and Windows checklist](studio/HANDOFF.md) identifies the largest collections and the evidence needed before conversion. The [checkpoint record](../evidence/mac-studio-05/README.md) separates Mac observations from work that still needs an export and a Windows simulator run.

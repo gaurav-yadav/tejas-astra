@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "clock": "24 Hz synthetic profile, accelerated",
+  "results": [
+    {
+      "runtime": "lua",
+      "report": {
+        "rows": 172800,
+        "phases": [
+          612,
+          65233,
+          1728,
+          1507,
+          101980,
+          1740
+        ],
+        "low": 77898,
+        "empty": 63985,
+        "sha256": "8d49d11f2050030fd6542689e01e03176f9362d1f5d6ac257a5227af76dd6bf5"
+      }
+    },
+    {
+      "runtime": "luajit",
+      "report": {
+        "rows": 172800,
+        "phases": [
+          612,
+          65233,
+          1728,
+          1507,
+          101980,
+          1740
+        ],
+        "low": 77898,
+        "empty": 63985,
+        "sha256": "8d49d11f2050030fd6542689e01e03176f9362d1f5d6ac257a5227af76dd6bf5"
+      }
+    }
+  ]
+}

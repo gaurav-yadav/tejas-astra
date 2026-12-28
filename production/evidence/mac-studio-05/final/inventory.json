@@ -1,0 +1,285 @@
+{
+  "actions": [
+    "AN_TJ_AirBrake_L",
+    "AN_TJ_AirBrake_R",
+    "AN_TJ_BraceSilhouette",
+    "AN_TJ_Canopy",
+    "AN_TJ_Doors_FrontDoor_L",
+    "AN_TJ_Doors_FrontDoor_R",
+    "AN_TJ_Doors_FrontLeaf_L",
+    "AN_TJ_Doors_FrontLeaf_R",
+    "AN_TJ_Doors_MainLeaf_L",
+    "AN_TJ_Doors_MainLeaf_R",
+    "AN_TJ_GearRetract_FrontSupport",
+    "AN_TJ_GearRetract_MainSupport_L",
+    "AN_TJ_GearRetract_MainSupport_R",
+    "AN_TJ_Lens",
+    "AN_TJ_NoseTurn",
+    "AN_TJ_Roll_Front_L",
+    "AN_TJ_Roll_Front_R",
+    "AN_TJ_Roll_Main_L",
+    "AN_TJ_Roll_Main_R",
+    "AN_TJ_Settle",
+    "AN_TJ_Study02_centre",
+    "AN_TJ_Study02_left",
+    "AN_TJ_Study02_right",
+    "AN_TJ_Study15_left",
+    "AN_TJ_Study15_right",
+    "AN_TJ_SurfaceReview_Fin",
+    "AN_TJ_SurfaceReview_InnerEdge_L",
+    "AN_TJ_SurfaceReview_InnerEdge_R",
+    "AN_TJ_SurfaceReview_OuterEdge_L",
+    "AN_TJ_SurfaceReview_OuterEdge_R",
+    "Review • Framing",
+    "Studio • floor follow"
+  ],
+  "blender": "5.1.1",
+  "by_collection": {
+    "01  |  Fuselage and nose": {
+      "objects": 25,
+      "triangles": 25153,
+      "without_uv": 0
+    },
+    "01  •  Tejas Mk1": {
+      "objects": 2,
+      "triangles": 592,
+      "without_uv": 0
+    },
+    "02  |  Intakes and shoulders": {
+      "objects": 46,
+      "triangles": 27150,
+      "without_uv": 2
+    },
+    "03  |  Cockpit and canopy": {
+      "objects": 67,
+      "triangles": 32680,
+      "without_uv": 0
+    },
+    "04  |  Wings and moving edges": {
+      "objects": 32,
+      "triangles": 21834,
+      "without_uv": 0
+    },
+    "05  |  Fin and rear body": {
+      "objects": 78,
+      "triangles": 51304,
+      "without_uv": 0
+    },
+    "05A · Air brakes": {
+      "objects": 18,
+      "triangles": 31360,
+      "without_uv": 0
+    },
+    "06  |  Nose gear and lights": {
+      "objects": 106,
+      "triangles": 99238,
+      "without_uv": 0
+    },
+    "07  |  Main gear • left": {
+      "objects": 65,
+      "triangles": 47846,
+      "without_uv": 1
+    },
+    "08  |  Main gear • right": {
+      "objects": 63,
+      "triangles": 46174,
+      "without_uv": 1
+    },
+    "09  |  Panels and accents": {
+      "objects": 51,
+      "triangles": 18832,
+      "without_uv": 0
+    },
+    "11A · Shroud and main panel": {
+      "objects": 15,
+      "triangles": 19828,
+      "without_uv": 15
+    },
+    "11B · Display units": {
+      "objects": 9,
+      "triangles": 4534,
+      "without_uv": 3
+    },
+    "11C · Keypad and standbys": {
+      "objects": 9,
+      "triangles": 12116,
+      "without_uv": 2
+    },
+    "11D · Consoles and grips": {
+      "objects": 22,
+      "triangles": 30536,
+      "without_uv": 20
+    },
+    "11E · Recesses and trim": {
+      "objects": 22,
+      "triangles": 27198,
+      "without_uv": 22
+    },
+    "11F · Head box and webbing": {
+      "objects": 33,
+      "triangles": 30050,
+      "without_uv": 25
+    },
+    "H01 • 01  /  Control head": {
+      "objects": 9,
+      "triangles": 161192,
+      "without_uv": 6
+    },
+    "H01 • 02  /  Display frame": {
+      "objects": 21,
+      "triangles": 351088,
+      "without_uv": 3
+    },
+    "H01 • 03  /  Sill panel": {
+      "objects": 1,
+      "triangles": 12788,
+      "without_uv": 1
+    },
+    "H01 • 04  /  Rear metal": {
+      "objects": 1,
+      "triangles": 13056,
+      "without_uv": 0
+    },
+    "Review • Horizon and fill": {
+      "objects": 8,
+      "triangles": 4474,
+      "without_uv": 8
+    }
+  },
+  "collections": 27,
+  "frame": 1,
+  "helper_candidates": {
+    "CAMERA": 2,
+    "EMPTY": 36,
+    "LIGHT": 11
+  },
+  "linked_libraries": 0,
+  "lod_named_collections": 0,
+  "missing_unpacked_paths": 0,
+  "objects_in_file": 775,
+  "packed_images": 108,
+  "render_hidden": 17,
+  "rotated": [
+    "SM_TJ_FrontBrace",
+    "SM_TJ_SeatRail_L",
+    "SM_TJ_SeatRail_R",
+    "SM_TJ_ShoulderPad_L",
+    "SM_TJ_ShoulderPad_R"
+  ],
+  "scene_object_types": {
+    "CAMERA": 2,
+    "CURVE": 208,
+    "EMPTY": 36,
+    "LIGHT": 11,
+    "MESH": 518
+  },
+  "scope": "Saved frame 1, active view layer. Includes visible cockpit and presentation geometry. No instance expansion, export, draw-call count, performance verdict or simulator test.",
+  "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "top_objects": [
+    {
+      "collection": "H01 • 01  /  Control head",
+      "name": "H01 • Surrounding 29 keys",
+      "triangles": 65944
+    },
+    {
+      "collection": "H01 • 02  /  Display frame",
+      "name": "H01 • right  /  Eight annular keys",
+      "triangles": 30624
+    },
+    {
+      "collection": "H01 • 02  /  Display frame",
+      "name": "H01 • left  /  Eight annular keys",
+      "triangles": 30624
+    },
+    {
+      "collection": "H01 • 02  /  Display frame",
+      "name": "H01 • centre  /  Eight annular keys",
+      "triangles": 30624
+    },
+    {
+      "collection": "H01 • 01  /  Control head",
+      "name": "H01 • Outer captive wells",
+      "triangles": 29244
+    },
+    {
+      "collection": "H01 • 02  /  Display frame",
+      "name": "H01 • Strip keys R",
+      "triangles": 29216
+    },
+    {
+      "collection": "H01 • 02  /  Display frame",
+      "name": "H01 • Strip keys L",
+      "triangles": 29216
+    },
+    {
+      "collection": "H01 • 02  /  Display frame",
+      "name": "H01 • right  /  Ten square keys",
+      "triangles": 27960
+    },
+    {
+      "collection": "H01 • 02  /  Display frame",
+      "name": "H01 • left  /  Ten square keys",
+      "triangles": 27960
+    },
+    {
+      "collection": "H01 • 02  /  Display frame",
+      "name": "H01 • centre  /  Ten square keys",
+      "triangles": 27960
+    },
+    {
+      "collection": "H01 • 01  /  Control head",
+      "name": "H01 • Crowned keys A",
+      "triangles": 20448
+    },
+    {
+      "collection": "H01 • 01  /  Control head",
+      "name": "H01 • Three indexed dials",
+      "triangles": 18000
+    },
+    {
+      "collection": "H01 • 02  /  Display frame",
+      "name": "H01 • right  /  Shelf and fixings",
+      "triangles": 16192
+    },
+    {
+      "collection": "H01 • 02  /  Display frame",
+      "name": "H01 • left  /  Shelf and fixings",
+      "triangles": 16192
+    },
+    {
+      "collection": "H01 • 02  /  Display frame",
+      "name": "H01 • centre  /  Shelf and fixings",
+      "triangles": 16192
+    }
+  ],
+  "triangles_by_type": {
+    "CURVE": 69984,
+    "MESH": 999039
+  },
+  "unpacked_file_images": 0,
+  "visible_material_slots_distinct": 456,
+  "visible_surface_objects": 703,
+  "visible_surface_totals": {
+    "animated_objects": 3,
+    "evaluated_triangles": 1069023,
+    "evaluated_vertices": 551449,
+    "in_multiple_collections": 0,
+    "negative_world_determinant": 0,
+    "no_uv_layer": 109,
+    "non_identity_local_rotation": 5,
+    "non_unit_local_scale": 0,
+    "render_disabled": 0
+  },
+  "visible_types": {
+    "CAMERA": 2,
+    "CURVE": 207,
+    "EMPTY": 36,
+    "LIGHT": 11,
+    "MESH": 496
+  },
+  "actionNamesMatched": 32,
+  "edmArgumentsVerified": 0,
+  "viewer": "UNVERIFIED",
+  "dcs": "UNVERIFIED",
+  "runtimeLODs": "UNVERIFIED"
+}

@@ -4,6 +4,8 @@
 
 **Open the current exterior from main.** The [root Blender file](../../Tejas-Mk1.blend) contains the exterior, seated cockpit, synthetic indications and visual animation. Begin simulator work with the separate DCS control case below. The Tejas has no validated player slot, flight model or live indications. There is no flyable package yet.
 
+**What opens on Windows** · The saved V80 file contains the authored panel graphics and visual animation. The [Mac Studio walkthrough](studio/TOUR.md) uses an isolated copy, a local browser and a relay for its live grip, six displays, HUD, sounds and camera controls. Opening the master by itself does not start that session. Review the [measured inventory and handoff checks](studio/HANDOFF.md) before planning an export copy.
+
 The [Mac input study](module/README.md) tests the device callbacks through a mock host. Its registration draft does not provide a player aircraft. Verify button delivery, release events, axis direction, device environment and any listener requirements on the separate test package before relying on these bindings.
 
 ## 1. Verify the checkout

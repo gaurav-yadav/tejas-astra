@@ -1,0 +1,50 @@
+# Tejas Mk1 · Six stops in Mac Studio
+
+Double-click [Open Tejas Studio.command](Open%20Tejas%20Studio.command) in Finder. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
+
+This is a game art preview. The readings, motion and sounds are illustrative. The runway stays fixed.
+
+## 1. Follow one movement
+
+Start in **Pilot** with **Lua inputs** selected. Hold **→** briefly, then release. Watch the stick and the attitude marks return to centre. Choose **Trailing edges** and try again to see the wings. Click the page heading after using a menu so the arrow keys reach the demo. **Option + 1** returns to Pilot and **Option + 2** selects Panel.
+
+## 2. Freeze the start animation
+
+In **Panel**, choose **Cold** in the top **Power** row. The six displays go dark. Click **Battery** and watch the lamps briefly light together. With **Review at your pace** selected, click **Starter**. Drag the slider halfway and release. The RPM display holds at **27.5%**. Choose **Finish start**.
+
+The [published accounts](RESEARCH.md#what-the-clock-measures) describe prototype checks. Production Mk1 timing remains unknown, so the player controls this interval.
+
+## 3. Check the six screens
+
+Select **Upper panel** and click **Check Blender link**. Look for **6 screens, 6 grip parts, 5 lamps**. The upper centre window mirrors the result. Choose **Close check**. Slide **Lighting → Displays** to zero, then back to 90%. This checks the visible change as well as the connection.
+
+## 4. Spot a missing reading
+
+Choose **HUD** in the camera menu. Pick a runway marking, fade **Lighting → HUD** to zero, then restore it to 85%. Can you still find the marking through the symbols? [Pilot attention research](RESEARCH.md#what-the-research-suggests-testing) inspired this comparison.
+
+Switch the browser’s **Lua inputs** menu to **Zero**, then **Signal loss**. Look for the difference between a valid zero and a dash. Restore **Lua inputs**.
+
+| Zero | Signal loss |
+| --- | --- |
+| ![HUD with valid zero readings](../../evidence/mac-studio-05/08h/ZeroHUD.jpg) | ![HUD with missing readings marked by dashes](../../evidence/mac-studio-05/08h/LossHUD.jpg) |
+
+## 5. Compare the nose lights
+
+Choose **Nose lights**, then **Night** in **Visual effects**. Turn on **Taxi**. Press **L** for the brighter landing light and press it again to see Taxi return. Turn Taxi off and restore **Day**.
+
+## 6. Listen from two places
+
+[Sound effects](../../evidence/mac-studio-05/10h/sound.jpg) start off. For an optional comparison, lower **Volume**, click **Off** to switch sound on, and leave **Auto** selected. Compare **Pilot** with **Exterior**. The outside mix is louder. Choose **Cold** in the **Power** row and wait for the engine illustration to fall silent. Press **C** to hear the canopy move and settle on its own. Turn sound off and choose **Reset** to return to the starting pose.
+
+**If you lose the view**, change cameras and back. For a fresh start, choose **Reset**. If the link drops, close the old tab and reopen the local address in Terminal. To finish, close the temporary Blender window without saving, then close the browser tab.
+
+## Run the same checks automatically
+
+From the repository root, use a background Blender copy and temporary muted Chrome session. The second command holds the start animation halfway for ten minutes, sampling every five seconds, then finishes the walkthrough. Set `--minutes` to choose a different test interval.
+
+```sh
+node production/flight/live3d/run.mjs --studio --test --browser --tour-test
+node production/flight/live3d/run.mjs --studio --test --browser --tour-test --hold-test --minutes=10
+```
+
+The automated walkthrough checks the four wing transforms, grip return, power readback, six-screen link, HUD source changes, nose light states, listening levels, canopy movement and reset. It compares generated audio before the muted browser output. For rendered appearance use the [fresh viewport comparisons](README.md#local-verification).

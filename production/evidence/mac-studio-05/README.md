@@ -1,6 +1,6 @@
 # Phase 5 · Mac studio checkpoint record
 
-[Launcher and verification steps](../../flight/studio/README.md)
+[Walkthrough](../../flight/studio/TOUR.md) · [Launcher and verification steps](../../flight/studio/README.md) · [Research](../../flight/studio/RESEARCH.md) · [Windows handoff and scene counts](../../flight/studio/HANDOFF.md) · [Final checks](#final-checks)
 
 ## 02h · Cockpit and cameras
 
@@ -113,3 +113,31 @@ In the [107-minute run](10h/endurance.json), 701 round trips cycled through the 
 | 28 December 00:02 | [14h](14h/manifest.json) | [Passed](14h/checks.json) |
 
 The three scheduled local checks covered the same 133 files. A pending source lookup delayed publication. The results are grouped in one subsequent commit. These are three checks of one revision.
+
+## Final checks
+
+**28 December 2026** · [Mac dependencies](final/doctor.json) · [Blender inventory](final/inventory.json) · [Handoff test](final/test-handoff.txt) · [Sound regression](final/sound.json)
+
+The [scene audit](../../flight/studio/HANDOFF.md) measured the saved frame separately from the live preview. All 32 action names matched. Display frames and the control head made up 47.9% of the visible triangle count. This points to a potential simplification trial on a future exterior copy. No export, reduction or edit to V80 was made.
+
+### Viewport comparisons
+
+Each command created a fresh directory, waited for the Blender copy to exit cleanly and rechecked V80 before publishing the pixel result. The reports include hashes of the original PNGs and the checker. The images below are JPEG viewing copies. The three runs produced 50 captures. Each comparison samples specific regions and states.
+
+| [14 panel and control captures](final/panel.json) | [20 exterior captures](final/effects.json) |
+| --- | --- |
+| ![Roll input seen in the preview cockpit](final/Roll.jpg) | ![Paired nose lights at landing brightness](final/Landing.jpg) |
+| [16 display and HUD captures](final/glass.json) · Valid zero | Same view with lost data |
+| ![Zero values on the HUD](final/ZeroHUD.jpg) | ![Amber dashes on the HUD](final/LossHUD.jpg) |
+
+Independent inspection of the original [six-face view](final/PanelSix.jpg), both HUD states and paired lamps confirmed the intended differences at these camera settings. Stepped shading remains visible on the nose lenses in close-up. The comparison does not establish readability from every seat position, dynamic transitions or real light output.
+
+### Clean snapshot
+
+A local Git archive of [3b185fa4](https://github.com/gaurav-yadav/tejas-astra/commit/3b185fa406baacc3263591fc3897192becdcc06a) supplied the saved blend, flight sources, V80 log and four r45 JSON fixtures. An initial subset omitted the wing fixture and correctly failed the action check. Adding the tracked `wing-check.json` to `canopy-check.json`, `scrub-clean.json` and `link-check.json` resolved that dependency. The [offline run](final/archive.json) passed 18 checks and skipped standalone LuaJIT on the normal PATH. The scheduled checks used a local adapter for an existing LuaJIT library as well as stock Lua. The adapter is local to this machine. The subset exercise covers the offline bench, excluding UI media and the uncommitted local workspace.
+
+### Closing verification
+
+The overnight pause interrupted the longer tour runs and the ten-minute starter hold. Those runs have no final verdict. After the pause a [fresh six-stop run](final/tour.json) passed, including all four wing transforms, the seat and outside sound levels, canopy motion and reset. The [accelerated profile](final/profile.json) matched over 172,800 ticks per runtime. The [closing bench check](final/checks.json) and [source manifest](final/manifest.json) were recorded on resumption. V80 retained its original digest.
+
+[Watch the earlier four-view control demonstration on mobile](final/controls.gif) · [Original MP4](../mac-live-04/motion.mp4)

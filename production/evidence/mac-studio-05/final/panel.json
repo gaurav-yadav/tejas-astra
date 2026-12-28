@@ -1,0 +1,30 @@
+{
+  "suite": "panel",
+  "started": "2026-12-28T01:38:12.988Z",
+  "finished": "2026-12-28T01:39:25.216Z",
+  "source": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "checker": "test-pixels.py",
+  "checkerSHA256": "f01c87afd21d0aa3b188f8686adfb3d32661a1de2cdc0dd0ff43bb369ac4e573",
+  "captures": {
+    "Chase.png": "cf6517a322f30c938867c701d7c8f40a95d4153e1afbd765b006899bcc2124e5",
+    "Cold.png": "426d26d5790f74208107d0c6351271f115bf09d5738dcabc9cb6e9494884dfe2",
+    "Exterior.png": "95fe5542e4b876b35fbfc3f8c4c09f3de584b9e712f5f1d0cd21834d7beadd79",
+    "FullPower.png": "2b2e34c3633ea440c1b3911bcd283c0d98277c1a30168a58743e1a53b5bdf5b2",
+    "LampTest.png": "4691f6345589478cef5b4282664e46ed3afc0c4e344c72872686b3a90deb5941",
+    "Panel.png": "24d0c50ca0ee7787631d0fef619b65cdf37c6691abefcbdba2da9e1062175982",
+    "PanelForward.png": "5122a87e4f717f8bb637da35d2d92929883b1369946c56dc5fed0944d37ded53",
+    "Pilot.png": "b796bd5ef6e7264f896835261f2989978d3fb1064c6d0dcae4e6eb2d5bf5d2e0",
+    "PilotForward.png": "ea77bf1b4919d3354a96749cce1a8913dc23860d66e5212ff10c7a539ed43fb0",
+    "Port-wing.png": "053aa197a814f9fe5b185bc252d45035ae0ab2f6f315827086faae7b166ab44c",
+    "PowerOff.png": "231dfe7205a6d9562c59f6bdc31a72f662eb4fd373c36662ec23e24ec7e1b955",
+    "Restart.png": "932d75ac48fcc6730493fe919ac35d95ddaad6fbfa580555f67d0aab34702a43",
+    "Roll.png": "c639e326f4f59bb971d2f81507663885cd09d25d9fbde6c433104d64821e473a",
+    "Starboard-wing.png": "b150974a3125ca41e3acc876f72cca5a458f1bcf3bb9f45d2ec1ba2a3735c2e3"
+  },
+  "metrics": [
+    "left green channel mean change 37.33 return error 0.29",
+    "centre green channel mean change 15.24 return error 0.45",
+    "right green channel mean change 18.16 return error 0.28",
+    "PASS Blender panel screen pixels on, dark and restored"
+  ]
+}

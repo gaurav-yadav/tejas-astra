@@ -1,0 +1,34 @@
+{
+  "platform": "darwin",
+  "tools": {
+    "node": "v24.13.1",
+    "lua": "Lua 5.5.1  Copyright (C) 1994-2026 Lua.org, PUC-Rio",
+    "luajit": null,
+    "blenderExecutable": true,
+    "chromeExecutable": true,
+    "luacheck": "Luacheck: 1.2.0",
+    "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+    "python": "Python 3.11.14",
+    "pillow": "13.0.0",
+    "numpy": "2.4.6"
+  },
+  "masterSHA256": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "matchesV80": true,
+  "candidate": {
+    "passed": true,
+    "files": 9,
+    "references": 8,
+    "installation": "BLOCKED · Input study only. Player aircraft and exported model absent.",
+    "simulator": "UNVERIFIED · DCS loading, control delivery, indications and restart require Windows."
+  },
+  "missing": {
+    "studio": [],
+    "automatedBrowser": [],
+    "viewportComparisons": [],
+    "offlineBench": [],
+    "twoLuaRuntimes": [
+      "luajit"
+    ]
+  },
+  "scope": "Prerequisites only. Empty lists do not establish runtime compatibility."
+}

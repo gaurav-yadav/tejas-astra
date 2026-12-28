@@ -63,7 +63,7 @@ function call(method, params={}) {
 }
 async function js(expression) {
   const r = await call("Runtime.evaluate",{expression,returnByValue:true,awaitPromise:true,
-    userGesture:process.env.TEJAS_SOUND==="1"});
+    userGesture:process.env.TEJAS_SOUND==="1" || process.env.TEJAS_TOUR==="1"});
   if (r.exceptionDetails) throw Error(JSON.stringify(r.exceptionDetails).slice(0,600));
   return r.result.value;
 }
