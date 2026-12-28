@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Tejas Mk1 · Cockpit materials</title>
+<style>
+:root {
+  --paper:#101416; --panel:#1a2023; --line:#353f43; --ink:#eff3f2; --dim:#acb9be;
+  --base:#efc99c; --study:#94e1d1; --mono:ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {margin:0; background:var(--paper); color:var(--ink); font:15px/1.45 system-ui,sans-serif}
+main {width:min(96%,1480px); margin:auto; padding:0 12px 16px}
+h1,h2,p {margin:0}
+h1,h2 {font-size:clamp(18px,1.7vw,24px); letter-spacing:-.03em; font-weight:600; line-height:1.15}
+header,.bar,.steps,.controls,.legend,.study {display:flex; align-items:center; gap:10px}
+header {padding:16px 0; border-bottom:1px solid var(--line); gap:13px}
+header .mark {flex:none; width:26px; height:26px; border-radius:50%; background:linear-gradient(90deg,var(--base) 45%,transparent 45% 55%,var(--study) 55%)}
+h1 span {color:var(--dim); font-weight:400}
+.study {margin-left:auto}
+.small,#index,.study label,.steps output,.legend,.light {font:500 12px/1.45 var(--mono); letter-spacing:.05em}
+.study label,.small,.light {text-transform:uppercase}
+.study label,.small,.steps output,.muted {color:var(--dim)}
+#revision,#edition {color:var(--study)}
+#edition {font:600 15px var(--mono)}
+button,select {border:1px solid var(--line); border-radius:6px; background:var(--panel); padding:8px 13px; min-height:42px; cursor:pointer; font:inherit; color:inherit}
+button:hover,select:hover {border-color:var(--dim)}
+button:active {background:#293439}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible {outline:3px solid white; outline-offset:3px}
+a {color:inherit; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px}
+a:hover {text-decoration-thickness:2px}
+.layout {display:grid; grid-template-columns:236px minmax(0,1fr); gap:clamp(18px,3vw,48px); margin-top:16px}
+aside {padding-right:18px; border-right:1px solid var(--line)}
+#views {display:grid; gap:3px}
+#views .small {padding:11px 10px 7px}
+#views .small:not(:first-child) {margin-top:12px; border-top:1px solid var(--line)}
+#views button {display:flex; gap:13px; align-items:center; padding:8px 9px; text-align:left; background:transparent; border-color:transparent; font-size:14px}
+#views button span {font:12px var(--mono); color:var(--dim)}
+#views button:hover {background:var(--panel)}
+#views button[aria-current=true] {background:#1c3431; color:var(--study); border-color:#375a55; font-weight:600}
+#views button[aria-current=true] span {color:inherit}
+aside p {border-top:1px solid var(--line); margin-top:18px; padding:15px 9px 0; color:var(--dim); font-size:13px}
+aside strong {color:var(--ink); font-weight:550}
+section {min-width:0}
+.bar {justify-content:space-between; margin-bottom:12px}
+#jump {display:none; width:100%; min-width:0; font-weight:550}
+.steps {gap:7px; flex-shrink:0}
+.steps output {white-space:nowrap; margin-right:5px}
+.light {font-size:11px; color:var(--base); border:1px solid currentColor; border-radius:4px; padding:3px 8px}
+.light.night {color:#b5cafa}
+#stage {
+  --ratio:1.2; --split:50%; width:min(100%,calc(max(320px,100vh - 262px)*var(--ratio)));
+  width:min(100%,calc(max(320px,100svh - 262px)*var(--ratio)));
+  margin:auto; aspect-ratio:var(--ratio); position:relative; background:#080b0c;
+  border-radius:5px; overflow:hidden; isolation:isolate; cursor:ew-resize;
+  user-select:none; -webkit-user-select:none; touch-action:pan-y pinch-zoom;
+}
+#images,#images img,#line,#notice {position:absolute; inset:0; pointer-events:none}
+#images img {display:block; width:100%; height:100%; object-fit:contain}
+#images img+img {clip-path:inset(0 0 0 var(--split))}
+#line {inset:0 auto 0 var(--split); width:2px; transform:translateX(-50%); background:white; box-shadow:0 0 3px #000b}
+#line::after {
+  content:"‹ ›"; display:grid; place-items:center; position:absolute; top:66%; left:50%;
+  transform:translate(-50%,-50%); width:40px; height:40px; color:white; background:#101416cf;
+  border:1px solid white; border-radius:50%; font:500 20px/1 var(--mono); white-space:pre;
+}
+#notice {display:grid; align-content:center; padding:8%; background:var(--panel); color:var(--dim); text-align:center; overflow-wrap:anywhere}
+#notice[data-error] {color:var(--base)}
+.controls,.legend,.caption {max-width:920px; margin-inline:auto}
+.legend {justify-content:space-between; margin-top:8px; letter-spacing:0}
+.legend a {padding:5px 0}
+#original {color:var(--base)}
+#candidate {color:var(--study)}
+.controls {gap:12px}
+#split {min-width:0; flex:1; height:40px; margin:0; accent-color:var(--base); cursor:ew-resize; touch-action:pan-y}
+.controls button {font:13px var(--mono); padding:7px 11px; min-height:38px}
+.controls button[aria-pressed=true] {border-color:var(--ink); background:#304044}
+#onlyBase {color:var(--base)}
+#onlyStudy {color:var(--study)}
+.caption {margin-top:10px; color:var(--dim); font-size:14px}
+.caption strong {color:var(--ink); font-weight:550}
+footer {border-top:1px solid var(--line); margin-top:18px; padding-top:12px; font-size:13px; display:flex; justify-content:space-between; gap:10px 22px; flex-wrap:wrap}
+.mobile {display:none}
+@media (max-width:930px) {
+  main {width:94%; padding-inline:0}
+  .layout {grid-template-columns:minmax(0,1fr); margin-top:12px}
+  aside,.bar h2,.light {display:none}
+  #jump,.mobile {display:block}
+  header {padding:12px 0}
+  #stage {width:min(100%,calc(max(290px,100svh - 280px)*var(--ratio)))}
+  .legend {font-size:12px}
+  footer {margin-top:12px}
+}
+@media (max-width:610px) {
+  header {gap:9px}
+  header .mark {width:21px; height:21px}
+  h1 {font-size:18px}
+  h1 span {display:block; font-size:14px; line-height:1.45; letter-spacing:0}
+  .study {gap:6px; align-items:flex-end; flex-direction:column}
+  .study label {font-size:10px}
+  .bar {display:grid; grid-template-columns:minmax(0,1fr); gap:8px; margin-bottom:9px}
+  .steps {display:grid; grid-template-columns:1fr auto auto}
+  .steps button {min-width:86px}
+  #stage {width:100%}
+  .controls {gap:7px}
+  .controls button {min-height:44px; padding:6px 9px}
+  .legend {font:13px system-ui,sans-serif; gap:5px; margin-top:4px}
+  .legend a {padding:9px 0}
+  .caption {font-size:13px}
+  #line::after {width:34px; height:34px; font-size:17px}
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="mark" aria-hidden="true"></span>
+    <h1>Tejas Mk1 <span> / Cockpit materials</span></h1>
+    <div class="study">
+      <label for="revision">Material study</label>
+      <span id="edition"></span>
+      <select id="revision" hidden></select>
+    </div>
+  </header>
+  <noscript>Enable JavaScript to compare the local renders.</noscript>
+  <div class="layout">
+    <aside>
+      <nav id="views" aria-label="Matched views"></nav>
+      <p><strong>Matched Cycles renders</strong><br>V80 is the baseline. The study changes the material finish. Display graphics are static and synthetic.</p>
+    </aside>
+    <section aria-label="Image comparison">
+      <div class="bar">
+        <h2 id="heading"></h2>
+        <span id="light" class="light"></span>
+        <select id="jump" aria-label="Choose a matched view"></select>
+        <div class="steps">
+          <output id="index" aria-live="polite" aria-atomic="true"></output>
+          <button id="prev" aria-label="Previous view" aria-keyshortcuts="ArrowLeft">← Prev</button>
+          <button id="next" aria-label="Next view" aria-keyshortcuts="ArrowRight">Next →</button>
+        </div>
+      </div>
+      <div id="stage">
+        <div id="images"></div>
+        <div id="line" aria-hidden="true"></div>
+        <div id="notice" role="status"></div>
+      </div>
+      <div class="legend">
+        <a id="original" target="_blank" rel="noopener">V80 baseline ↗</a>
+        <a id="candidate" target="_blank" rel="noopener"></a>
+      </div>
+      <div class="controls">
+        <button id="onlyBase" aria-label="Show only V80">V80</button>
+        <input id="split" type="range" min="0" max="100" step="1" value="50" aria-label="V80 share of the image" aria-describedby="help">
+        <button id="onlyStudy"></button>
+        <button id="center" aria-label="Centre the divider">50/50</button>
+      </div>
+      <p class="caption"><strong>Compare </strong><span id="cue"></span></p>
+    </section>
+  </div>
+  <footer class="muted">
+    <p id="help">Drag across the image to compare. Use ← → to change views or focus the slider to move the divider.</p>
+    <p class="mobile">Matched Cycles renders of V80 and the material study. Display graphics are static and synthetic.</p>
+    <p>Open either image link for the full size.</p>
+  </footer>
+</main>
+<script>
+"use strict";
+// To add a study, put the same ten filenames in a sibling directory and append
+// its folder and short label below. The newest entry opens by default.
+const studies = [{folder:"r1",label:"R1"}];
+const shots = [
+  ["panel.day","Control panel","the outlines of the keys and the weight of the lettering."],
+  ["glass.day","Left display","the glass reflections with the dark surround."],
+  ["keys.day","Nine-key cluster","the broad key faces with their rounded shoulders."],
+  ["bezel.day","Left bezel corner","the edges of the square buttons and the recessed fastener."],
+  ["edge.day","Panel at an angle","the highlights along the key edges and the gaps between rows."],
+  ["rake.day","Side keys at an angle","the thin rims around the side keys in grazing light."],
+  ["bFace.day","Right display","the upper button row and the strip beside the glass."],
+  ["pilot.day","Pilot’s view","the balance of the three displays and keypad from the seat."],
+  ["panel.night","Control panel","the illuminated legends against the key surfaces."],
+  ["glass.night","Left display","the illuminated bezel markings with the edge of the glass."]
+];
+const $ = id => document.getElementById(id);
+const num = n => String(n).padStart(2,"0");
+const lighting = id => id.endsWith(".night") ? "Night" : "Day";
+const stage = $("stage"), split = $("split");
+let selected=0, study=studies.at(-1), request=0;
+
+for (const item of studies) $("revision").add(new Option(item.label,item.folder));
+$("revision").hidden=studies.length===1;
+$("edition").hidden=studies.length!==1;
+$("edition").textContent=study.label;
+const choices=shots.map(([id,title],i)=>{
+  const light=lighting(id);
+  if (i===0 || light!==lighting(shots[i-1][0])) {
+    const group=document.createElement("div");
+    group.className="small";
+    group.textContent=light;
+    $("views").append(group);
+  }
+  const b=document.createElement("button");
+  const number=document.createElement("span");
+  number.textContent=num(i+1);
+  number.setAttribute("aria-hidden","true");
+  b.append(number,title);
+  b.setAttribute("aria-label",title+" · "+light);
+  b.onclick=()=>show(i);
+  $("views").append(b);
+  $("jump").add(new Option(title+" · "+light,id));
+  return b;
+});
+
+function divide(value) {
+  split.value=Math.max(0,Math.min(100,Math.round(value)));
+  const left=Number(split.value);
+  stage.style.setProperty("--split",left+"%");
+  $("line").hidden=left===0 || left===100 || !$("notice").hidden;
+  split.setAttribute("aria-valuetext",left+"% V80, "+(100-left)+"% "+study.label);
+  $("onlyBase").setAttribute("aria-pressed",String(left===100));
+  $("onlyStudy").setAttribute("aria-pressed",String(left===0));
+  $("center").setAttribute("aria-pressed",String(left===50));
+}
+
+function compare(id,title) {
+  const ticket=++request;
+  const pair=[new Image(),new Image()];
+  $("notice").hidden=false;
+  $("notice").removeAttribute("data-error");
+  $("notice").textContent="Loading matched renders…";
+  $("images").replaceChildren();
+  $("line").hidden=true;
+  function fail(text) {
+    if (ticket!==request) return;
+    $("notice").setAttribute("data-error","");
+    $("notice").textContent=text;
+  }
+  let loaded=0;
+  pair.forEach((image,i)=>{
+    const url=(i ? study.folder : "reference")+"/"+id+".jpg";
+    const link=$(i?"candidate":"original");
+    const variant=i?study.label:"V80";
+    image.draggable=false;
+    image.alt=title+" · "+lighting(id)+" · "+variant+(i?" material study":" baseline");
+    link.href=url;
+    link.setAttribute("aria-label","Open full-size "+image.alt+" in a new tab");
+    image.onerror=()=>fail("Could not open "+url+". Check the local image folder and reload.");
+    image.onload=()=>{
+      if (ticket!==request || ++loaded!==2) return;
+      const [a,b]=pair;
+      if (a.naturalWidth!==b.naturalWidth || a.naturalHeight!==b.naturalHeight) {
+        fail("The images have different dimensions. Open the originals to inspect them separately.");
+        return;
+      }
+      stage.style.setProperty("--ratio",a.naturalWidth/a.naturalHeight);
+      $("images").replaceChildren(a,b);
+      $("notice").hidden=true;
+      divide(split.value);
+    };
+    image.src=url;
+  });
+}
+
+function show(index,update=true) {
+  selected=(index+shots.length)%shots.length;
+  const [id,title,cue]=shots[selected];
+  const light=lighting(id);
+  choices.forEach((button,i)=>button.setAttribute("aria-current",String(i===selected)));
+  $("revision").value=study.folder;
+  $("jump").value=id;
+  $("heading").textContent=title;
+  $("light").textContent=light;
+  $("light").classList.toggle("night",light==="Night");
+  $("index").textContent=num(selected+1)+" / "+num(shots.length);
+  $("index").setAttribute("aria-label",title+", "+light+", "+(selected+1)+" of "+shots.length);
+  $("cue").textContent=cue;
+  $("candidate").textContent=study.label+" material study ↗";
+  $("onlyStudy").textContent=study.label;
+  $("onlyStudy").setAttribute("aria-label","Show only "+study.label);
+  document.title=title+" · "+light+" · V80 / "+study.label;
+  compare(id,title);
+  divide(split.value);
+  const hash="#"+study.folder+"/"+id;
+  if (update && location.hash!==hash) {
+    try { history.replaceState(null,"",hash); }
+    catch { location.hash=hash; }
+  }
+}
+function restore() {
+  const path=location.hash.slice(1).split("/");
+  study=studies.find(item=>item.folder===path[0]) || studies.at(-1);
+  const index=shots.findIndex(([id])=>id===path.at(-1));
+  show(index<0?0:index,false);
+}
+window.onhashchange=restore;
+$("revision").onchange=()=>{
+  study=studies[$("revision").selectedIndex];
+  show(selected);
+};
+$("jump").onchange=()=>show($("jump").selectedIndex);
+$("prev").onclick=()=>show(selected-1);
+$("next").onclick=()=>show(selected+1);
+$("onlyBase").onclick=()=>divide(100);
+$("onlyStudy").onclick=()=>divide(0);
+$("center").onclick=()=>divide(50);
+split.oninput=()=>divide(split.value);
+function drag(event) {
+  const rect=stage.getBoundingClientRect();
+  divide((event.clientX-rect.left)*100/rect.width);
+}
+stage.onpointerdown=event=>{
+  if (!event.isPrimary || event.button!==0 || !$("notice").hidden) return;
+  stage.setPointerCapture(event.pointerId);
+  drag(event);
+};
+stage.onpointermove=event=>{
+  if (event.isPrimary && stage.hasPointerCapture(event.pointerId)) drag(event);
+};
+window.onkeydown=event=>{
+  if (event.defaultPrevented || event.ctrlKey || event.altKey || event.metaKey || event.shiftKey ||
+      event.target.closest?.("input,select,textarea,[contenteditable=true]")) return;
+  if (!["ArrowRight","ArrowLeft"].includes(event.key)) return;
+  event.preventDefault();
+  show(selected+(event.key==="ArrowRight"?1:-1));
+  if (choices.includes(event.target)) choices[selected].focus();
+};
+restore();
+</script>
+</body>
+</html>

@@ -16,7 +16,8 @@ const live = process.argv.includes("--live3d");
 const panel = live || phase3 || process.argv.includes("--cockpit");
 const doors = process.argv.includes("--doors");
 const glass = process.argv.includes("--compare-glass");
-const survey = process.argv.includes("--sightlines") || doors || glass;
+const materials = process.argv.includes("--materials");
+const survey = process.argv.includes("--sightlines") || doors || glass || materials;
 const out = join(root, (live && studio) || survey ? ".research/phase5/browser" : live ? ".research/phase4/browser" : phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
 mkdirSync(out, {recursive:true});
 const profile = mkdtempSync(join(out, "chrome-"));
@@ -89,7 +90,30 @@ try {
   const {targetId} = await call("Target.createTarget",{url:"about:blank"});
   sessionId=(await call("Target.attachToTarget",{targetId,flatten:true})).sessionId;
   for (const api of ["Page","Network","Runtime"]) await call(api+".enable");
-  if (glass) {
+  if (materials) {
+    const url=pathToFileURL(join(root,"production/evidence/cockpit-06/compare.html")).href;
+    await call("Page.navigate",{url});
+    const pair="document.querySelectorAll('#images img').length===2 && document.getElementById('notice').hidden";
+    await until(pair);
+    const views=new Set();
+    for (const width of [1440,390]) {
+      await shot("materials-"+width,width,930);
+      for(let i=0;i<10;i++) {
+        await until(pair);
+        assert.ok(await js("Array.from(document.images).every(el=>el.naturalWidth===2048)"));
+        views.add(await js("document.getElementById('jump').value"));
+        for(const [button,value] of [["onlyBase",100],["onlyStudy",0],["center",50]]) {
+          await click("#"+button);
+          assert.equal(await js("document.getElementById('split').valueAsNumber"),value);
+        }
+        assert.ok(await js("document.documentElement.scrollWidth<=innerWidth+1"));
+        await click("#next");
+      }
+    }
+    assert.equal(views.size,10);
+    assert.deepEqual(errors,[]);
+    console.log("PASS ten cockpit comparisons at desktop and phone widths, both endpoints and centre");
+  } else if (glass) {
     const url=pathToFileURL(join(root,"production/evidence/mac-studio-05/08h/compare.html")).href;
     await call("Page.navigate",{url});
     await until("document.querySelectorAll('#views button').length===4 && image.naturalWidth>0");
