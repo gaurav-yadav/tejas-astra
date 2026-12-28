@@ -12,7 +12,7 @@ Use the [seven V80 pairs](../../evidence/cockpit-07/landmarks/README.md#matched-
 
 - [Gear and doors](../../evidence/mac-live-04/review.html#underside/gear100/gear0/pair) · Down at rest. Compare extended and stowed. Check that all wheels disappear and doors close.
   - [Nose](../../evidence/mac-live-04/review.html#bay/gear50/gear0/pair) · The wheel pair folds forward and up. Follow the support, brace, both doors with shared returns and separate leaves.
-  - [Mains](../../evidence/mac-live-04/review.html#main/gear50/gear0/pair) · Both supports fold aft, inward and up. Each 97 stays on its plate. Watch both leaves near closure.
+  - [Mains](../../evidence/mac-live-04/review.html#main/gear50/gear0/pair) · Both supports fold aft, inward and up. Each 97 stays on its plate. Watch both leaves near closure. A narrow seam already appears in the [Mac sweep at sample 062](../../evidence/mac-live-04/review.html#motion/062). Choose **Other pass** to compare 130. These are indices in the Lua preview. Match the door position visually in the viewer and record whether the seam changes, widens or exposes a gap.
 - [Canopy](../../evidence/mac-live-04/review.html#canopy/canopy100/canopy0/pair) · Shut at rest. Compare sealed and raised from inside and outside. Rear glass and rim lift together. Windscreen and sill stay fixed.
 
 ## Later checks if available

@@ -12,6 +12,26 @@ The [Mac input study](module/README.md) tests the device callbacks through a moc
 
 ## 1. Verify the checkout
 
+### Offline source copy
+
+If you received a `Tejas-Astra-source-<revision>.zip` and its `.zip.sha256` file from the authoring Mac, you can use them for inspection without Git. The pair is built locally from the [smaller selection](#fresh-checkout). It includes the source inputs, evidence needed by the checker, selected viewers and the cockpit assembly scripts. Git history, local experiments, installed tools and the DCS player package are absent. The ZIP itself stays outside the repository.
+
+Keep both files together. In PowerShell, supply the full path to the ZIP without surrounding quotes. Compare the checksum before extraction. This checks the transfer. Use a trusted copy of the checksum.
+
+```powershell
+& {
+    $zip = Read-Host 'Full path to the Tejas source ZIP'
+    $line = Get-Content -LiteralPath ($zip + '.sha256') -TotalCount 1 -ErrorAction Stop
+    $expected = ($line -split '\s+')[0]
+    if ($expected -notmatch '^[0-9a-f]{64}$') { throw "Check the checksum file" }
+    $actual = (Get-FileHash -LiteralPath $zip -Algorithm SHA256 -ErrorAction Stop).Hash
+    if ($actual -ne $expected) { throw "The source ZIP does not match its checksum" }
+    Write-Output "The transfer matches its checksum"
+}
+```
+
+After a match, use **Extract All** into a **new** short path outside DCS, such as `C:\Work\TejasCheck`. Open the extracted `Tejas-Astra` folder with [WINDOWS_START.md](../../WINDOWS_START.md#open-this-checkout). Run the two Python checks there. In the local worksheet note the archive name and keep the revision unconfirmed until checked against main. Use a Git checkout for changes you intend to merge. Keep local results separate.
+
 ### Existing checkout
 
 If you have a complete source copy without Git or its metadata, [run the Python checks directly](../../WINDOWS_START.md#open-this-checkout). You can still inspect V80 and use the worksheet. Confirm the revision separately before developing against that copy.
@@ -80,7 +100,7 @@ py -3 -B .\production\flight\windows\start.py
 
 Both clone options skip the old checkpoint history. To expand the smaller checkout later, run `git sparse-checkout disable` in that checkout with network access and space for the full tree. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, download the [current root file](https://github.com/gaurav-yadav/tejas-astra/blob/main/Tejas-Mk1.blend). The [exterior log](../evidence/mk1-exterior/README.md) lists the revisions. A standalone Blender download is insufficient for the source checks.
 
-**Optional visual studies.** The smaller selection includes [six matched aircraft views](../evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) and [seven pairs of V80 poses](../evidence/cockpit-07/landmarks/README.md#matched-camera-views). Open the viewers from disk. For the [distance comparison](../evidence/mac-distance-07/README.md) and earlier cockpit studies, add `git sparse-checkout add production/evidence/mac-distance-07 production/evidence/cockpit-06` from the checkout root.
+**Optional visual studies.** The smaller selection includes [six matched aircraft views](../evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) and [seven pairs of V80 poses](../evidence/cockpit-07/landmarks/README.md#matched-camera-views). It also includes the [four-view motion player](../evidence/mac-live-04/review.html#motion/077) and [frame comparisons](../evidence/mac-live-04/recheck/README.md). Open the viewers from disk. For the [distance comparison](../evidence/mac-distance-07/README.md) and earlier cockpit studies, add `git sparse-checkout add production/evidence/mac-distance-07 production/evidence/cockpit-06` from the checkout root.
 
 **Optional Mac bench assets.** The smaller selection covers the Python handoff. The archived browser replay and the bench's earlier gear footage need additional files. To reproduce those offline tests in a compatible environment, expand that checkout from its root with `git sparse-checkout add production/evidence/mac-integration-03/review-08h production/evidence/mac-cycle-30`. See [replay instructions](testbench/REPLAY.md). Node and a separate Lua runtime are unnecessary for the Windows source check or stock test.
 
