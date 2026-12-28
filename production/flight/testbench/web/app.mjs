@@ -227,12 +227,20 @@ function release() {
   selected = [];
   if (!action && connected && !cycle) action = "release";
 }
+// Do not wait for a hidden tab's next timer to centre the controls. If a
+// request is in flight, its finally block will service the remaining queue.
+function flushRelease() {
+  if (busy || !connected || cycle || (!pending.length && action !== "release")) return;
+  nextTick = 0;
+  update(performance.now()).catch(fail);
+}
 function blur() {
   if (tape?.playing()) tape.cancel();
   pad?.disable();
   release();
   if (cycle) paused = true;
   mode();
+  flushRelease();
 }
 function reset(play = false) {
   pad.disable();
@@ -268,6 +276,9 @@ async function update(time) {
   tape.tick(performance.now());
   const replay = tape.replaying();
   const draining = tape.draining();
+  // Finish accepted commands and recording deadlines without moving the
+  // aircraft through unseen poses or polling a controller in the background.
+  if (document.hidden && !action && !pending.length && !draining) return;
   if (!replay && time < nextTick) return;
   if (!replay && !draining && !pending.length && !action && paused && !step && !selected.length) return;
   if (!replay && !draining && !pending.length && !action && !cycle) pad.poll();
@@ -332,6 +343,7 @@ async function update(time) {
   } finally {
     busy = false;
     mode();
+    flushRelease();
   }
 }
 
@@ -545,13 +557,28 @@ async function connect() {
     if (location.hash === "#cockpit") document.querySelector('[data-tab="cockpit"]').click();
     mode();
     render();
+    // Drawing may stop while the tab can still post heartbeats. Keep the same
+    // serialized Lua queue available for blur releases, pending clicks and
+    // tape deadlines. update() already gates on busy, pause and the 24 Hz clock.
+    let lastPaint = performance.now();
     function loop(time) {
-      if (connected) {
-        update(time).catch(fail);
-        requestAnimationFrame(loop);
+      if (!connected) return;
+      lastPaint = performance.now();
+      update(time).catch(fail);
+      requestAnimationFrame(loop);
+    }
+    function stalled() {
+      if (!connected) return;
+      const now = performance.now();
+      if (now - lastPaint >= 150) {
+        update(now).catch(fail);
+        setTimeout(stalled, 1000 / 24);
+      } else {
+        setTimeout(stalled, 150);
       }
     }
     requestAnimationFrame(loop);
+    setTimeout(stalled, 150);
   } catch (error) { fail(error); }
 }
 connect();

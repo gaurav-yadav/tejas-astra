@@ -130,6 +130,7 @@ if (process.argv.includes("--ui")) {
   check("Local server", () => run(process.execPath, [bench + "/test-server.mjs"]));
   check("Interactive cockpit", () => run(process.execPath, [bench + "/test-browser.mjs", "--cockpit"], "", 120000));
   check("Record and replay", () => run(process.execPath, [bench + "/test-browser.mjs", "--replay"], "", 120000));
+  check("Delayed release and drawing stall", () => run(process.execPath, [bench + "/test-browser.mjs", "--stalled-frames"], "", 120000));
   check("Recording files", () => run(process.execPath, [bench + "/test-browser.mjs", "--files"], "", 120000));
   check("Display startup", () => run(process.execPath, [bench + "/test-browser.mjs", "--startup"], "", 120000));
   check("Panel hit areas", () => run(process.execPath, [bench + "/test-browser.mjs", "--clicks"], "", 120000));

@@ -40,10 +40,12 @@ export async function fuelTest({js,until,click,shot,sleep},{wait,select},duratio
     await throttle(pct);
     await phase(pct?"Running":"Idle");
     await wait(s=>s.lamps.join("")==="10010");
-    let fuel=100, low=false, count=0;
+    let fuel=100, low=false, count=0, lastDrop=performance.now();
     for(;;) {
-      const [current,phaseName,alert]=await js(`[parseFloat(powerFuel.textContent.replace('<','')),
-        powerPanel.dataset.phase,document.querySelector('[data-power-lamp=fuelLamp]').hasAttribute('data-lit')]`);
+      const [current,phaseName,alert,online]=await js(`[parseFloat(powerFuel.textContent.replace('<','')),
+        powerPanel.dataset.phase,document.querySelector('[data-power-lamp=fuelLamp]').hasAttribute('data-lit'),
+        document.body.dataset.online]`);
+      assert.equal(online,"true","The bench disconnected during depletion");
       if (sound) {
         const actual=await js("[window.alerts,document.querySelector('[data-power-lamp=fuelLamp]').hasAttribute('data-lit')]");
         // At the beginning of a fresh start the one-second lamp test has
@@ -51,7 +53,10 @@ export async function fuelTest({js,until,click,shot,sleep},{wait,select},duratio
         assert.equal(actual[0],rounds+Number(actual[1]),"Low fuel must sound exactly once");
       }
       assert.ok(current>=0 && current<=fuel,"Fuel must not increase");
-      assert.ok(++count<1400,"No progress on fuel bar");
+      // Even the slowest synthetic rate moves one displayed tenth per second.
+      if (current<fuel) lastDrop=performance.now();
+      assert.ok(performance.now()-lastDrop<15000,"Fuel display stopped advancing");
+      assert.ok(++count<1400,"Depletion exceeded the sample budget");
       samples++;
       fuel=current;
       if (alert && !low) {
@@ -62,6 +67,7 @@ export async function fuelTest({js,until,click,shot,sleep},{wait,select},duratio
       }
       if (phaseName==="Battery only") break;
       if (performance.now()>=end) {
+        assert.ok(rounds>0,"No complete depletion, shutdown and restart cycle. Check progress and the test duration.");
         console.error("PASS fuel test",rounds,"complete depletion cycles,",samples,"samples plus final partial cycle",fuel,"% remaining",Math.round(performance.now()-start),"ms");
         return;
       }
@@ -86,5 +92,6 @@ export async function fuelTest({js,until,click,shot,sleep},{wait,select},duratio
     await wait(s=>s.lamps.join("")==="10010" && new Set(s.faces).size===3);
     console.error("PASS power depletion",++rounds,"at",pct,"% throttle",samples,"samples",new Date().toISOString());
   }
+  assert.ok(rounds>0,"No complete depletion, shutdown and restart cycle.");
   console.error("PASS fuel test",rounds,"complete depletion cycles,",samples,"samples",Math.round(performance.now()-start),"ms");
 }

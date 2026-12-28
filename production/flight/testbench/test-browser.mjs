@@ -9,7 +9,7 @@ import { setTimeout as sleep } from "node:timers/promises";
 import { start } from "./serve.mjs";
 import { root } from "./channel.mjs";
 
-const feature = ["--lab","--clicks","--startup","--replay","--limit","--files"].find(flag=>process.argv.includes(flag));
+const feature = ["--lab","--clicks","--startup","--replay","--limit","--files","--stalled-frames"].find(flag=>process.argv.includes(flag));
 const phase3 = Boolean(feature);
 const studio = process.env.TEJAS_STUDIO==="1";
 const live = process.argv.includes("--live3d");
@@ -36,7 +36,15 @@ chrome.stdio[3].on("error",error=>{
   if (!["EPIPE","ECONNRESET"].includes(error.code)) errors.push(error.message);
 });
 const pending = new Map(), errors = [];
-let serial = 0, sessionId, buf = "", logs = "";
+let serial = 0, sessionId, buf = "", logs = "", crashed = "";
+function rejectPending(reason) {
+  crashed ||= reason;
+  for (const {fail,timer} of pending.values()) {
+    clearTimeout(timer);
+    fail(Error(reason));
+  }
+  pending.clear();
+}
 chrome.stderr.on("data", chunk => {logs = (logs + chunk).slice(-1500);});
 chrome.stdio[4].setEncoding("utf8").on("data", chunk => {
   const parts = (buf + chunk).split("\0");
@@ -49,6 +57,9 @@ chrome.stdio[4].setEncoding("utf8").on("data", chunk => {
       clearTimeout(timer);
       if (m.error) fail(Error(m.error.message)); else done(m.result);
     }
+    if (m.method === "Inspector.targetCrashed" || m.method === "Target.targetCrashed") {
+      rejectPending("Isolated browser renderer crashed: " + JSON.stringify(m.params ?? {}));
+    }
     if (m.method === "Runtime.exceptionThrown") errors.push(m.params.exceptionDetails.exception?.description);
     if (m.method === "Network.requestWillBeSent" && /^https?:/.test(m.params.request.url) &&
         !m.params.request.url.startsWith(base + "/")) errors.push(m.params.request.url);
@@ -56,8 +67,13 @@ chrome.stdio[4].setEncoding("utf8").on("data", chunk => {
 });
 function call(method, params={}) {
   return new Promise((done,fail) => {
+    if (crashed) return fail(Error(crashed));
     const id = ++serial;
-    const timer = setTimeout(() => fail(Error(method + " timed out " + logs)), 12000);
+    const operation = params.expression ? " " + params.expression.slice(0,120) : "";
+    const timer = setTimeout(() => {
+      pending.delete(id);
+      fail(Error(method + operation + " timed out " + logs));
+    }, 12000);
     pending.set(id,{done,fail,timer});
     chrome.stdio[3].write(JSON.stringify({sessionId,id,method,params}) + "\0");
   });
@@ -89,7 +105,10 @@ const key = (code, down) => call("Input.dispatchKeyEvent", {type:down?"keyDown":
 try {
   const {targetId} = await call("Target.createTarget",{url:"about:blank"});
   sessionId=(await call("Target.attachToTarget",{targetId,flatten:true})).sessionId;
-  for (const api of ["Page","Network","Runtime"]) await call(api+".enable");
+  for (const api of ["Page","Inspector","Runtime"]) await call(api+".enable");
+  // The host check needs URLs only. Avoid copying every 1.25 MiB display
+  // upload and Lua reply into the test runner's DevTools session.
+  await call("Network.enable",{maxPostDataSize:1,maxResourceBufferSize:1,maxTotalBufferSize:1});
   if (materials) {
     const url=pathToFileURL(join(root,"production/evidence/cockpit-06/compare.html")).href;
     await call("Page.navigate",{url});
@@ -202,7 +221,7 @@ try {
       await testLive(utils, process.env.TEJAS_OBSERVATIONS);
     } else if (phase3) {
       const name={"--lab":"calibration","--clicks":"clicks","--startup":"startup",
-        "--limit":"limit","--replay":"recording","--files":"files"}[feature];
+        "--limit":"limit","--replay":"recording","--files":"files","--stalled-frames":"stall"}[feature];
       const suite=await import("./test-"+name+".mjs");
       await suite[name](utils,Number(process.argv[process.argv.indexOf(feature)+1] ?? 0));
     } else if (process.argv.includes("--expiry")) {

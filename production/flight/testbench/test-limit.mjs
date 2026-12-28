@@ -7,10 +7,17 @@ export async function limit({click,js,until,key,sleep}) {
   const file=root+".research/phase3-ui/limit-"+Date.now()+".jsonl";
   const start=performance.now();
   console.log(file);
-  await js("window.q=s=>document.querySelector(s)");
+  await js(`(() => {
+    window.q=s=>document.querySelector(s);
+    window.paintCount=0;
+    window.timerCount=0;
+    setInterval(()=>window.timerCount++,1000);
+    requestAnimationFrame(function draw(){window.paintCount++; requestAnimationFrame(draw);});
+  })()`);
   const log=async status=>{
     const info=await js(`({phase:q("#recorder").dataset.phase,readout:q("#tapeReadout").textContent,
-      message:q("#tapeMessage").textContent,bank:q("#roll").textContent})`);
+      message:q("#tapeMessage").textContent,bank:q("#roll").textContent,
+      visibility:document.visibilityState,online:document.body.dataset.online,paintCount,timerCount})`);
     appendFileSync(file,JSON.stringify({status,utc:new Date().toISOString(),
       seconds:Math.round((performance.now()-start)/1000),...info})+"\n");
     return info;

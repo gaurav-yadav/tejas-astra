@@ -56,6 +56,8 @@ node production/flight/studio/test-profile.mjs lua
 node production/flight/live3d/run.mjs --studio --test --browser --fuel-test --minutes=8
 ```
 
+The fuel run must finish at least one depletion, shutdown and restart. A final partial cycle can extend coverage, and a run with only a partial cycle is inconclusive. These timings describe the preview script only.
+
 The two commands naming `lua` assume that executable is on PATH. With LuaJIT alone use `luajit -joff production/flight/studio/test-systems.lua` and `node production/flight/studio/test-profile.mjs luajit`. Use a longer duration to observe multiple depletion cycles. The fuel run uses a background Blender copy and checks the lamp assignments on the scene along with the browser indicators.
 
 ## Exterior study
