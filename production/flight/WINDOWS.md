@@ -1,6 +1,6 @@
 # Start DCS work on Windows
 
-[Project guide](../../README.md) · [Flight roadmap](ROADMAP.md) · [First-flight checklist](FIRST_FLIGHT.md) · [Reuse research](README.md)
+[First Windows session](../../WINDOWS_START.md) · [Project guide](../../README.md) · [Flight roadmap](ROADMAP.md) · [First-flight checklist](FIRST_FLIGHT.md) · [Reuse research](README.md)
 
 **Open the current exterior from main.** The [root Blender file](../../Tejas-Mk1.blend) contains the exterior, seated cockpit, synthetic indications and visual animation. Begin simulator work with the separate DCS control case below. The Tejas has no validated player slot, flight model or live indications. There is no flyable package yet.
 
@@ -10,27 +10,52 @@ The [Mac input study](module/README.md) tests the device callbacks through a moc
 
 ## 1. Verify the checkout
 
-In PowerShell, from a parent folder where you want to keep the project, use Git to clone the repository. Skip the clone if you already have it.
+**New checkout for testing.** In PowerShell use a short, unused local path outside the game. For the smaller option, use a Git version with partial clone and sparse checkout support. This selects the V80 master, flight sources, review records and key images. It omits most historical galleries and films. Run the complete sparse command before checking the project.
 
 ```powershell
-git clone --depth 1 --branch main https://github.com/gaurav-yadav/tejas-astra.git
-Set-Location .\tejas-astra
-git status --short --branch
-(Get-FileHash -Algorithm SHA256 .\Tejas-Mk1.blend).Hash
-py -3 -B .\production\check.py --gate 5
+& {
+    if (Test-Path -LiteralPath .\tejas-windows) { throw "Choose a parent without tejas-windows" }
+    git clone --depth 1 --filter=blob:none --sparse --branch main https://github.com/gaurav-yadav/tejas-astra.git tejas-windows
+    if ($LASTEXITCODE -ne 0) { throw "Clone failed" }
+    git -C .\tejas-windows sparse-checkout set .agents .codex/agents References production/flight production/evidence/P1-r04 production/evidence/P2-r03 production/evidence/P3-r04 production/evidence/P4-r10 production/evidence/P5-r04 production/evidence/mk1-exterior/log production/evidence/mac-studio-05/final production/evidence/mac-integration-03/review-12h production/evidence/mac-visual-r45 production/evidence/hardware-h01 production/evidence/cockpit-07 production/evidence/mac-live-04 production/evidence/mk1-exterior/frames/V79 production/evidence/mk1-exterior/frames/V80 production/evidence/mk1-exterior/comparisons/V78 production/evidence/mk1-exterior/comparisons/V80
+    if ($LASTEXITCODE -ne 0) { throw "Sparse checkout failed" }
+    Set-Location -LiteralPath .\tejas-windows -ErrorAction Stop
+}
 ```
 
-This downloads the current files without the entire checkpoint history. For an existing clean checkout of main, use `git pull --ff-only origin main`. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, download the [current root file](https://github.com/gaurav-yadav/tejas-astra/blob/main/Tejas-Mk1.blend). The [exterior log](../evidence/mk1-exterior/README.md) lists the revisions. The checks below use the full project tree.
+**Full current tree.** Use this alternative if you want all the history viewers or your client lacks sparse checkout support. Skip both clone commands when you already have a clean checkout of main.
+
+```powershell
+& {
+    if (Test-Path -LiteralPath .\tejas-astra) { throw "Choose a parent without tejas-astra" }
+    git clone --depth 1 --branch main https://github.com/gaurav-yadav/tejas-astra.git
+    if ($LASTEXITCODE -ne 0) { throw "Clone failed" }
+    Set-Location -LiteralPath .\tejas-astra -ErrorAction Stop
+    git status --short --branch
+}
+```
+
+**Verify either checkout** using the [first-session card](../../WINDOWS_START.md#open-this-checkout). For a manual hash comparison and a read-only rehearsal use
+
+```powershell
+(Get-FileHash -Algorithm SHA256 .\Tejas-Mk1.blend).Hash
+py -3 -B .\production\check.py --gate 5
+py -3 -B .\production\flight\windows\start.py
+```
+
+Both options skip the old checkpoint history. For an existing clean checkout of main, use `git pull --ff-only origin main`. To expand the smaller checkout later, run `git sparse-checkout disable` in that checkout with network access and space for the full tree. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, download the [current root file](https://github.com/gaurav-yadav/tejas-astra/blob/main/Tejas-Mk1.blend). The [exterior log](../evidence/mk1-exterior/README.md) lists the revisions. A standalone Blender download is insufficient for the source checks.
 
 The baseline SHA-256 is `09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd`. PowerShell may show uppercase letters. The checker uses standard Python 3 libraries. If your Python 3 command is `python`, substitute it for `py -3`. The original Mac virtual environment is unnecessary. Expect P5 to pass on record and P6 to have 0 of 21 groups ready. This verifies the saved review records and files.
 
 ## 2. Establish the Windows control case
 
+Start a new local record with `py -3 -B .\production\flight\windows\start.py --new`. The [worksheet](testbench/WINDOWS-CHECKS.md) lists the observations to record. The optional [evidence inventory](visual/cockpit-07/handoff/README.md) checks the supplied files without judging their contents.
+
 1. Begin with [test plan §1](FIRST_FLIGHT.md#1-establish-a-control-case). Record the actual DCS build, distribution, input device, free aircraft and mission. Launch that aircraft first in a fresh session. Check player entry, inputs, cockpit indications and external view, then reload. Keep raw game logs and personal paths local.
 2. Use a separate permitted test aircraft for [flight and avionics experiments](FIRST_FLIGHT.md#2-decide-what-to-reuse). Keep the DCS installation and the packed Tejas master intact. Check whether the chosen flight provider, player controls and live indications [work together after restart](FIRST_FLIGHT.md#integration-check-before-the-tejas-export).
 3. Only after that test passes, move to the [export-copy and viewer checks](FIRST_FLIGHT.md#4-bring-in-the-reviewed-exterior). Use the actual Windows tool versions. The first circuit and [P6 runtime acceptance](../QUALITY_GATES.md) have separate success criteria.
 
-The [Mac cockpit work](ROADMAP.md#first-build--cockpit-review-on-the-mac) is included in the current aircraft. Use the [connection map](cockpit/CONNECTIONS.md) to distinguish synthetic display artwork from the planned live instruments. The original cockpit and motion studies are available in the [archive](../history/index.html#mac).
+The master includes the H01 cockpit and r45 motion. The [approved Phase 7 finish](../evidence/cockpit-07/README.md) is separate. Use [the V80 comparisons](../evidence/mk1-exterior/comparisons/V80/index.html) for the exterior. Use the [connection map](cockpit/CONNECTIONS.md) to distinguish synthetic display artwork from the planned live instruments. The original cockpit and motion studies are available in the [archive](../history/index.html#mac).
 
 **Later cockpit framing check.** Once the reviewed Tejas cockpit can be viewed in DCS, capture level, forward, downward and zoomed views with the same seated position and known indication state. Record the actual view angles or zoom, aspect ratio and resolution. Compare full-size 1280 × 720 and 1920 × 1080 captures where available, in daylight and shade. Check the main readouts, upper faces and menu, recording frame clipping, grip overlap and text legibility separately. The [36 Blender forward view](../evidence/mac-eye-36/review.html#forward/day/1280/centre/marks), [panel view](../evidence/mac-eye-36/review.html#panel/day/1920/menu) and [comparison report](../evidence/mac-eye-36/review.md) supply examples at a fixed provisional eye. Actual in-game settings, sightlines and readable limits remain to be established.
 
@@ -38,7 +63,7 @@ The [Mac cockpit work](ROADMAP.md#first-build--cockpit-review-on-the-mac) is inc
 
 - [Tejas-Mk1.blend](../../Tejas-Mk1.blend) opens at frame 1 with 108 packed images in [V80](../evidence/mk1-exterior/log/V80.md), the seated camera, an empty seat and the tank pair hidden. See the [673-frame guide](../../README.md#open-the-aircraft), [earlier H01 reopen record](../evidence/hardware-h01/reopen.json) and [hardware controls](visual/hardware-h01/README.md#study-controls).
 - Start with the [H01 pilot view](../evidence/hardware-h01/review.html#pilot/used/original) and [night comparison](../evidence/hardware-h01/review.html#pilot/dark/low). The [r45 sightline check](../evidence/mac-visual-r45/sight.html#low) records the earlier shroud. The [motion players](MAC_MOTION.md#moving-reviews-by-source-aircraft) identify the revision used for each earlier film. The [r10 whole-aircraft viewer](../evidence/mac-visual-r10/review.html#wholeR/day/after) predates later gear, wing and canopy changes.
-- The checkout includes the DCS plans, project skills, production scripts, registry, review notes, [P5-r04 renders and pose viewer](../evidence/P5-r04/review.html#poses) and linked historical captures. Open HTML viewers locally. Earlier scripts describe individual builds and can depend on the original tools, fonts or archives. Do not rerun them to reconstruct the master.
+- The full checkout includes the DCS plans, project skills, production scripts, registry, review notes, [P5-r04 renders and pose viewer](../evidence/P5-r04/review.html#poses) and linked historical captures. Open HTML viewers locally. Earlier scripts describe individual builds and can depend on the original tools, fonts or archives. Do not rerun them to reconstruct the master.
 - The original workstation retains the reference photos and extracted video stills, nested tool checkouts, Mac configuration, scratch files, unreferenced intermediate renders, the r01 report containing local paths and the retired-build ZIP. The [photo guide](../../Tejas-Mk1-photo-guide.html), photo panes and recovery links need those local files. The [P5 review](../evidence/P5-r04/review.md), pose renders and standard production checker work without that material.
 
 Keep the project folder separate from the game installation. The first useful result is a reproducible control-case record with observed failures or successes, before any Tejas conversion.

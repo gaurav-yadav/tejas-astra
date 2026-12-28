@@ -1,0 +1,40 @@
+# Tejas Mk1 · First session on Windows
+
+Use **main**. Start with the free aircraft already installed in DCS. The goal for the first session is a repeatable test of player control, airborne flight, takeoff and restart. Record each result separately.
+
+**What's ready** · V80 is the packed aircraft for Blender. The approved cockpit finish is a separate Phase 7 study. The nine-file Lua tree is an input experiment. It does not register a player aircraft. We still need a working flight provider, live indications and an exported model. Do not install the input study as a mod.
+
+## Open this checkout
+
+Read [AGENTS.md](AGENTS.md), [production plan](production/MASTER_PLAN.md), [current progress](production/PROGRESS.md) and [Windows guide](production/flight/WINDOWS.md). If you need the files, use the [smaller checkout](production/flight/WINDOWS.md#1-verify-the-checkout) or a shallow clone of main. Leave any older checkout with local work intact. The historical Windows branch at `985a1b58` predates V80.
+
+In PowerShell, from the repository root, run
+
+```powershell
+git status --short --branch
+git rev-parse HEAD
+py -3 -B .\production\check.py --gate 5
+if ($LASTEXITCODE -ne 0) { throw "Check the recorded exterior evidence" }
+py -3 -B .\production\flight\windows\start.py --new
+if ($LASTEXITCODE -ne 0) { throw "Read the handoff error before using the source" }
+```
+
+Use `python -B` if that is your Python 3 command. The [starter](production/flight/windows/start.py) checks V80 against the saved record and compares the module with the reviewed Lua file hashes. It creates a fresh ignored `build/windows/run-…` folder with `SOURCE.json` and **RESULTS.md**. Omit `--new` for a read-only check. No game files, logs, settings or installations are touched. Check the printed commit and local changes. A missing Git revision must be recorded manually.
+
+## Work down this card
+
+| Order | Run | Evidence to keep in the local run |
+| --- | --- | --- |
+| 1 | **Stock control.** Note Windows, DCS build and distribution, active Saved Games profile, installed free aircraft, map and input device. In a new DCS process select the free aircraft first. | Mission ID, seat entry, keyboard and physical controls, live readings, external view and mission reload. Keep a baseline log. A stock failure needs diagnosis first. |
+| 2 | **Independent player test.** Use a permitted test package with a distinct ID. Follow the [provider tests](production/flight/FIRST_FLIGHT.md#2-decide-what-to-reuse). Test flight and avionics dependencies separately. | Distinguish discovery, editor placement, player entry, command delivery and actual control. Repeat after a full restart with the test aircraft first. Record the first unmet dependency. |
+| 3 | **Combined test.** Use a simple permitted exterior and the minimum live cockpit in the same test aircraft. Run the [integration check](production/flight/FIRST_FLIGHT.md#integration-check-before-the-tejas-export). | Record input press, release, axis signs, live units, zero, missing data and recovery. Check the independent aircraft on both starts. A borrowed cockpit alone cannot establish player flight. |
+| 4 | **Exporter control.** On the actual supported Windows tools, verify the matching exporter example, then a separate asymmetric sample. This tool check can run in parallel with 2–3. | Record Blender, exporter and viewer versions. Check axes, scale, ground reference, transparency and a moving child. Review [handoff risks](production/flight/studio/HANDOFF.md) and the [export guide](.agents/skills/dcs-export/SKILL.md). |
+| 5 | **Tejas load.** After the combined test and exporter control pass, work on a separate aircraft copy. Follow the [conversion checklist](production/flight/FIRST_FLIGHT.md#4-bring-in-the-reviewed-exterior). Keep the known inputs and flight provider fixed. | Verify the clean shape in the viewer, then in the test package. Select Tejas first after launch. Capture actual exterior, seated view, instrument state, motion and any new log errors. |
+| 6 | **Two starts.** Use repeatable clear-weather missions on the same map. In the air, check pitch, roll, yaw and throttle, then a controlled turn, climb, descent and level recovery. On the runway start stationary with the engine running. | Check gear travel airborne and canopy motion while stopped from both views. Record steering, braking, tyre contact, roll, liftoff and sustained controllable climb. Record circuit, landing and stop separately. Airborne spawn proves no runway behaviour. |
+| 7 | **Repeat.** Reload the missions, exit DCS and relaunch. Select Tejas first again. | Repeat both starts. Check bindings, textures, duplicate registrations and stale readings. Check clean and optional states. Have a second tester reproduce the result. Verify the stock control again after rollback. |
+
+For any permitted deployment, close DCS first. Use a new, uniquely named folder under the active Saved Games profile. Check for collisions before writing and record how to remove only the test package. Protect the DCS installation, other mods, controller profiles, source master and personal data. Never copy game assets, download unreviewed binaries or change system settings to force a result.
+
+If blocked, record what failed, the smallest reproduction and the next independent check. Preserve unobserved results as **UNVERIFIED** or **BLOCKED**. Keep dated screenshots and relevant log excerpts local. A viewer load, AI spawn or Mac demonstration cannot establish first flight. [Runtime art approval](production/QUALITY_GATES.md) also needs independent review of the LOD, reload, simulator and viewer evidence with performance measurements.
+
+After the basic cases hold, use the [instrument connection map](production/flight/cockpit/CONNECTIONS.md), [source research](production/flight/SOURCES.md), [flight checklist](production/flight/FIRST_FLIGHT.md) and [roadmap](production/flight/ROADMAP.md) for the next build. Leave advanced systems and cosmetic work for later.
