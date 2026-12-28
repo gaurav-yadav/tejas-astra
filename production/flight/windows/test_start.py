@@ -53,6 +53,26 @@ class WindowsStart(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "differently named"):
             self.inspect_files()
 
+    def test_without_git_metadata(self):
+        # A complete copy inside an unrelated checkout must not inherit its revision.
+        with patch.object(start, "ROOT", self.base), patch.object(subprocess, "run") as run:
+            self.assertEqual(start.revision(), (None, None))
+            run.assert_not_called()
+
+    def test_without_git_executable(self):
+        (self.base / ".git").mkdir()
+        with patch.object(start, "ROOT", self.base), patch.object(subprocess, "run", side_effect=FileNotFoundError):
+            commit, dirty = start.revision()
+        self.assertEqual((commit, dirty), (None, None))
+        with patch.object(start, "revision", return_value=(commit, dirty)):
+            report = start.inspect()
+            text = start.worksheet(report)
+            self.assertIn("Revision `unconfirmed`", text)
+            self.assertIn("Local changes at creation — unconfirmed", text)
+            with redirect_stdout(StringIO()) as out:
+                self.assertEqual(start.main([]), 0)
+            self.assertIn("Git revision and local changes unconfirmed", out.getvalue())
+
     def test_no_clobber(self):
         report = start.inspect()
         first = self.base / start.begin(report, self.base)

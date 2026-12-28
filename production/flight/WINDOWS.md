@@ -14,6 +14,8 @@ The [Mac input study](module/README.md) tests the device callbacks through a moc
 
 ### Existing checkout
 
+If you have a complete source copy without Git or its metadata, [run the Python checks directly](../../WINDOWS_START.md#open-this-checkout). You can still inspect V80 and use the worksheet. Confirm the revision separately before developing against that copy.
+
 First check whether you have a clean copy of `main` from [this repository](https://github.com/gaurav-yadav/tejas-astra). A matching V80 hash alone can pass on an older revision with an incomplete handoff. From the checkout root, the following PowerShell block checks the origin and branch, then advances only by fast-forward. It never switches branches or discards edits.
 
 ```powershell

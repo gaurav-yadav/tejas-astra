@@ -24,20 +24,20 @@ The next dependency is a separate, permitted test aircraft with a working player
 
 For the project checks, read [AGENTS.md](AGENTS.md), [production plan](production/MASTER_PLAN.md), [current progress](production/PROGRESS.md) and [Windows guide](production/flight/WINDOWS.md). For an [existing checkout](production/flight/WINDOWS.md#existing-checkout), confirm the remote and fast-forward clean main before checking files. For a [fresh checkout](production/flight/WINDOWS.md#fresh-checkout), choose the smaller selection or a shallow clone of main. Leave any older checkout with local work intact. The historical Windows branch at `985a1b58` predates V80.
 
-For one new local session run these commands in PowerShell from the repository root. If you already have a worksheet for this build and session, keep using it and omit `--new`. If `py -3 --version` is unavailable, use `python` if it runs Python 3, or check for [a Python executable alongside Blender](production/flight/WINDOWS.md#using-an-existing-python-executable).
+**Have a complete source copy but no Git?** Skip the checkout and update commands. Run the two Python checks below from the folder containing this file. Record the revision and local edits as **unconfirmed** until you can verify them. A match on the source files alone cannot establish that you have the tip of main.
+
+For one new local session run this block in PowerShell from the project root. If you already have a worksheet for this build and session, keep using it and omit `--new`. If `py -3 --version` is unavailable, use `python` if it runs Python 3, or check for [a Python executable alongside Blender](production/flight/WINDOWS.md#using-an-existing-python-executable).
 
 ```powershell
-git status --short --branch
-if ($LASTEXITCODE -ne 0) { throw "Check the Git checkout" }
-git rev-parse HEAD
-if ($LASTEXITCODE -ne 0) { throw "Check the current revision" }
-py -3 -B .\production\check.py --gate 5
-if ($LASTEXITCODE -ne 0) { throw "Check the recorded exterior evidence" }
-py -3 -B .\production\flight\windows\start.py --new
-if ($LASTEXITCODE -ne 0) { throw "Read the handoff error before using the source" }
+& {
+    py -3 -B .\production\check.py --gate 5
+    if ($LASTEXITCODE -ne 0) { throw "Check the recorded exterior evidence" }
+    py -3 -B .\production\flight\windows\start.py --new
+    if ($LASTEXITCODE -ne 0) { throw "Read the handoff error before using the source" }
+}
 ```
 
-The [starter](production/flight/windows/start.py) checks V80 against the saved record and compares the module with the reviewed Lua file hashes. It creates a fresh ignored `build/windows/run-…` folder with `SOURCE.json` and **RESULTS.md**. Omit `--new` for a read-only check. No game files, logs, settings or installations are touched. Check the printed commit and local changes. A missing Git revision must be recorded manually.
+The [starter](production/flight/windows/start.py) checks V80 against the saved record and compares the module with the reviewed Lua file hashes. It creates a fresh ignored `build/windows/run-…` folder with `SOURCE.json` and **RESULTS.md**. Omit `--new` for a read-only check. No game files, logs, settings or installations are touched. Check the printed commit and local changes against your intended build. If either is unconfirmed, note the source of the copy in the worksheet and leave the commit unconfirmed.
 
 **Optional Blender test.** Follow the [installed Blender check](production/flight/WINDOWS.md#check-v80-in-the-installed-blender) to compare frame 1 with the Mac inventory on a temporary V80 copy. Record the version and result. Skip this step for the stock flight.
 

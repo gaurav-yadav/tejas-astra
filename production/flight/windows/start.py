@@ -150,12 +150,12 @@ def worksheet(report):
     form = runpy.run_path(str(PREFLIGHT))["blank_session"](text)
     # The session lives in build/windows/<run>, three levels below the root.
     checks = form.replace("](../", "](../../../production/flight/")
-    changes = {True: "yes", False: "no", None: "unknown"}[report["local_changes"]]
+    changes = {True: "yes", False: "no", None: "unconfirmed"}[report["local_changes"]]
     return f"""# Tejas Mk1 · Local run
 
 [Start guide](../../../WINDOWS_START.md) · [Source record](SOURCE.json)
 
-Created {report['utc']} on {report['host']}. Revision `{report['revision'] or 'unknown'}`.
+Created {report['utc']} on {report['host']}. Revision `{report['revision'] or 'unconfirmed'}`.
 Local changes at creation — {changes}.
 V80 SHA-256 `{report['source']['v80']['sha256']}`.
 
@@ -202,7 +202,10 @@ def main(argv=None):
     source = report["source"]
     print(f"V80 {source['v80']['sha256']} | P5 on record")
     print(f"Module matches {len(report['module']['files'])} Lua files in the Mac input study")
-    print("Revision", report["revision"] or "unknown", "| local changes", report["local_changes"])
+    if report["revision"] is None:
+        print("Git revision and local changes unconfirmed. Record the source of the copy in the worksheet.")
+    else:
+        print("Revision", report["revision"], "| local changes", report["local_changes"])
     if "blender" in report:
         info = report["blender"]
         print(f"Blender {info['version']} | matched frame {info['frame']} | "
