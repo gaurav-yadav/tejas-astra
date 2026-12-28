@@ -2,6 +2,7 @@
 from contextlib import redirect_stderr, redirect_stdout
 from io import StringIO
 import json
+import re
 from pathlib import Path
 import shutil
 import tempfile
@@ -58,6 +59,14 @@ class WindowsStart(unittest.TestCase):
         text = results.read_text(encoding="utf-8")
         self.assertIn("Runway", text)
         self.assertIn("Process restart", text)
+        self.assertIn("windows/MOTION.md", text)
+        # Resolve from a generated run, not the testbench template's folder.
+        run = start.ROOT / "build/windows/run-test"
+        for ref in re.findall(r"\]\(([^)#]+)(?:#[^)]*)?\)", text):
+            if ref == "SOURCE.json":
+                continue
+            target = (run / ref).resolve()
+            self.assertTrue(target.is_relative_to(start.ROOT) and target.is_file(), ref)
         self.assertNotIn("| PASS |", text)
         self.assertNotIn(str(start.ROOT), text)
         self.assertNotIn(str(start.ROOT), json.dumps(report))

@@ -62,7 +62,7 @@ Run only the rows whose prerequisites are present. The [combined control test](.
 | --- | --- | --- | --- |
 | Independent flying example | Fresh process, player in control with live cues, units, missing-data behaviour, reload and restart | UNVERIFIED | — |
 | Exporter sample | Known sample opens, scale and axes checked, glass and one moving child verified on an asymmetric test | UNVERIFIED | — |
-| Tejas in viewer | Source and derivative hashes, orientation, scale, ground contact, materials, arguments, rest and combined poses | BLOCKED pending conversion | — |
+| Tejas in viewer | Source and derivative hashes, orientation, scale, ground contact, materials, [arguments, rest and combined poses](../../../production/flight/windows/MOTION.md) | BLOCKED pending conversion | — |
 | Tejas load | Selected first after launch, editor, actual player seat, recognisable V80 exterior and cockpit view | BLOCKED pending package | — |
 | Airborne | Powered start, four controls tested separately, turn, climb, descent, level recovery, gear travel and corresponding indications inside and outside | BLOCKED pending player control | — |
 | Runway | Powered start, inside and outside canopy movement while stopped, tyre contact, braking, steering, roll, liftoff and controllable climb | BLOCKED pending player control | — |
