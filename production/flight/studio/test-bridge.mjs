@@ -6,7 +6,7 @@ import {request} from "node:http";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
 import {startPreview} from "../live3d/stream.mjs";
-import {views,c08Views,c09Views,c10Views,c12Views,detailViews} from "../testbench/web/studio.mjs";
+import {views,c08Views,c09Views,c10Views,c12Views,c14Views,detailViews} from "../testbench/web/studio.mjs";
 
 // Distinguish all seven tiles in the five-square RGBA atlas, including all bytes.
 const size = 5 * 256 * 256 * 4;
@@ -28,7 +28,7 @@ async function exercise(enabled,revision) {
     const {base} = preview;
     assert.match(base,/^http:\/\/127\.0\.0\.1:\d+$/);
     // The full browser run also checks the active image dimensions and decode.
-    for(const id of ["V81","V82","V83","V84"]) {
+    for(const id of ["V81","V82","V83","V84","V85"]) {
       const endpoint=base+"/pilot-"+id.toLowerCase()+".webp";
       if(id!==revision) assert.equal((await fetch(endpoint,{method:"HEAD"})).status,404);
     }
@@ -110,7 +110,8 @@ async function exercise(enabled,revision) {
     const expected = new Map([
       ["V81",c08Views],["V82",[...c08Views,...c09Views]],
       ["V83",[...c08Views,...c09Views,...c10Views]],
-      ["V84",[...c08Views,...c09Views,...c10Views,...c12Views]]
+      ["V84",[...c08Views,...c09Views,...c10Views,...c12Views]],
+      ["V85",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views]]
     ]);
     for (const name of detailViews) {
       const allowed = expected.get(revision)?.includes(name);
@@ -205,6 +206,7 @@ await exercise(true,"V81");
 await exercise(true,"V82");
 await exercise(true,"V83");
 await exercise(true,"V84");
+await exercise(true,"V85");
 await exercise(false);
-console.log("PASS studio HTTP · " + views.length + " cameras plus "+ c08Views.length +" on V81 and "+c09Views.length+" more on V82 and "+c10Views.length+" on V83 and "+c12Views.length+" on V84, exact RGBA bytes, malformed requests, origin, " +
+console.log("PASS studio HTTP · " + views.length + " cameras plus "+ c08Views.length +" on V81 and "+c09Views.length+" more on V82 and "+c10Views.length+" on V83 and "+c12Views.length+" on V84 and "+c14Views.length+" on V85, exact RGBA bytes, malformed requests, origin, " +
   "tab isolation, stale upload, fresh owner and ordinary preview");

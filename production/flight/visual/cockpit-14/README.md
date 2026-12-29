@@ -81,3 +81,27 @@ done
 ```
 
 To verify the committed evidence run `"$PY" -B "$O/station_gallery.py"`. The optional `--renders "$D/pairs"` **publishes into the tracked gallery**. Use only in a working copy intended to replace the review evidence.
+
+## Studio and browser
+
+[Open Tejas Cockpit](../../studio/Open%20Tejas%20Cockpit.command) launches V85 in a fresh copy. Choose [one of four new angles](../../studio/detail85_views.py) in the Blender camera selector. From the repository root, verify the published framing and selections with these two commands.
+
+```sh
+.venv/bin/python -B production/flight/visual/cockpit-14/detail_studio.py
+.venv/bin/python -B production/flight/studio/check_selection.py V85
+```
+
+The blank display apertures use the [H01 pilot projection](../hardware-h01/photo.py) on the V85 copy at 1552 × 873, 56 samples, `pilot.off`. [The saved recipe](../../../evidence/cockpit-14/studio/pilot.off.json) records that background. The six browser canvases are placed over it. Do not move this eye to compose an inspection view.
+
+To regenerate the inspections **and replace the checked-in Studio evidence**, use a clean work area and the published master. The browser test writes its own selection screenshots under `.research/v85/studio-ui`. The selection checker expects the corresponding two launcher logs in `.research/v85/qa`.
+
+```sh
+set -eu
+g="$PWD/.research/v85"
+mkdir -p "$g/qa"
+d=$(mktemp -d "$g/camera-XXXXXX")
+.venv/bin/python -B production/flight/visual/cockpit-14/detail_studio.py --capture "$d/workbench"
+TMPDIR="$d" "production/flight/studio/Open Tejas Studio.command" --v85 --test --browser \
+  > "$g/qa/launcher.out" 2> "$g/qa/launcher.err"
+.venv/bin/python -B production/flight/studio/check_selection.py V85 --capture "$g/qa"
+```

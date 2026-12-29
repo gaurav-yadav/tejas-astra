@@ -67,7 +67,7 @@ The checks protect the source and identify changes. Judge the shape and surface 
 
 ## Studio inspection
 
-Open [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) from Finder. The [walkthrough](../../flight/studio/TOUR.md) explains how to switch cameras and operate the local preview. Watch Blender for the selected view. The browser uses a [fixed front plate](studio/pilot.off.webp) with six screen overlays.
+Open [Tejas V84](../../flight/studio/Open%20Tejas%20V84.command) from Finder. The [walkthrough](../../flight/studio/TOUR.md) explains how to switch cameras and operate the local preview. Watch Blender for the selected view. The browser uses a [fixed front plate](studio/pilot.off.webp) with six screen overlays.
 
 | Blender camera | Selection in the browser | Inspect |
 | --- | --- | --- |

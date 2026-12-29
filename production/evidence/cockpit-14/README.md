@@ -18,3 +18,16 @@ The V85 insert under the right display is lower so the rocker below the bezel st
 - **Movement.** The [motion comparison](motion.json) covers 673 frames. The separate input replay sampled 33 cases, six screens plus HUD and five lamp regions. Additional checks sampled 225 centre positions, 111 throttle positions and 97 canopy poses. The documented Mac procedure reproduced both JSON records byte for byte.
 
 The art still needs conversion, viewing, simulator captures, a reload and a runtime test on Windows. These checks cannot establish DCS compatibility, performance or visual fidelity on their own.
+
+## Studio inspection
+
+From Finder, use [Open Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) to launch V85. [Open Tejas V84](../../flight/studio/Open%20Tejas%20V84.command) keeps the previous pilot station. Choose **Blender camera** in the [Mac walkthrough](../../flight/studio/TOUR.md).
+
+| Blender inspection | Browser selection | Look for |
+| --- | --- | --- |
+| [Throttle shell](studio/throttle-shell.webp) | [Select](studio/selected-throttle-shell.webp) | Mould split, thumb wheel and red switch |
+| [Right dials](studio/right-dials.webp) | [Select](studio/selected-right-dials.webp) | Tapered plate edge and index direction |
+| [Right pedal](studio/right-pedal.webp) | [Select](studio/selected-right-pedal.webp) | Recessed face and collars below the display |
+| [Boot folds](studio/boot-folds.webp) | [Select](studio/selected-boot-folds.webp) | Gathered folds beneath the stick collar |
+
+The [Workbench record](studio/workbench.json) covers 23 inspection positions and a separate full-travel pose at the throttle slot camera. The [browser record](studio/browser.json) verifies 16 selections against actual Blender replies. The local V85 run exercised 46 camera presets, stick movement and return, display changes, power and shutdown. Workbench establishes framing. Use Cycles for the surface comparison. [Repeat these checks](../../flight/visual/cockpit-14/README.md#studio-and-browser).

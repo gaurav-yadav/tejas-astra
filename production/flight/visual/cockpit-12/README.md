@@ -79,7 +79,7 @@ done
 
 ## Studio captures
 
-The [V84 launcher](../../studio/Open%20Tejas%20Cockpit.command) opens a copy with the [four additional cameras](../../studio/station_views.py). Run the saved record checks from the repository root.
+The [V84 launcher](../../studio/Open%20Tejas%20V84.command) opens a copy with the [four additional cameras](../../studio/station_views.py). Run the saved record checks from the repository root.
 
 ```sh
 .venv/bin/python -B production/flight/visual/cockpit-12/station_studio.py

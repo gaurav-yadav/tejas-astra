@@ -1,8 +1,10 @@
 # Tejas Mk1 · Six stops in Mac Studio
 
-Double-click [Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) in Finder for the V84 pilot station. [V83](Open%20Tejas%20V83.command), [V82](Open%20Tejas%20V82.command), [V81](Open%20Tejas%20V81.command) and the [original V80 walkthrough](Open%20Tejas%20Studio.command) remain available. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
+Double-click [Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) in Finder for the V85 cockpit. [V84](Open%20Tejas%20V84.command), [V83](Open%20Tejas%20V83.command), [V82](Open%20Tejas%20V82.command), [V81](Open%20Tejas%20V81.command) and the [original V80 walkthrough](Open%20Tejas%20Studio.command) remain available. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
 
 This is a game art preview. The readings, motion and sounds are illustrative. The runway stays fixed.
+
+**Inspect the V85 controls.** Move the lever through its range in **Throttle slot** to see the shoe travel. Then inspect the moulded grip in **Throttle shell**. At idle that close view crops out the shoe. Switch to **Right dials** for the stepped panel and the short sleeve beside the seat. **Right pedal** and the earlier **Pedal face** show the two pads at rest. Use **Boot folds** to look down past the stick collar. The boot and pedals stay fixed. See the [saved views](../../evidence/cockpit-14/README.md#studio-inspection).
 
 **Inspect the V84 pilot station.** Start in **Look down**. Check the two stepped console tops in **Left keys** and **Right lenses**. The windows on the right are a static finish study. **Pedal face** shows the worn pad under the display. **Grip back** looks toward the seat, across the new crown. Compare the [saved Blender and browser views](../../evidence/cockpit-12/README.md#studio-inspection). The frontal **Pilot** camera stays in its original position.
 
@@ -48,9 +50,10 @@ Choose **Nose lights**, then **Night** in **Visual effects**. Turn on **Taxi**. 
 
 ## Run the same checks automatically
 
-From the repository root, use a background Blender copy and temporary muted Chrome session. The first four commands exercise V84, V83, V82 and V81. The last two use the V80 baseline. The optional hold test is available on V80 only. It holds the start animation halfway for ten minutes, sampling every five seconds before finishing the walkthrough. Set `--minutes` to choose a different test interval.
+From the repository root, use a background Blender copy and temporary muted Chrome session. The first five commands exercise V85, V84, V83, V82 and V81. The last two use the V80 baseline. The optional hold test is available on V80 only. It holds the start animation halfway for ten minutes, sampling every five seconds before finishing the walkthrough. Set `--minutes` to choose a different test interval.
 
 ```sh
+node production/flight/live3d/run.mjs --studio --v85 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v84 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v83 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v82 --test --browser --tour-test
