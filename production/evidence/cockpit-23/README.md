@@ -24,3 +24,18 @@ The [reopened file](manifest.json) retains all 118 packed images. The 50-row Win
 The grip check used 225 positions, the throttle 111, and the canopy 97 opening positions with a separate check at full throttle. The Mac replay included 33 input cases. Two extra samples hit the right bank in the Right rail view. That count only identifies a small shift in the outline. The [673-frame check](motion.json) compares the authored animation with the V80 source. A new Windows conversion, viewer inspection, in-game captures and reload remain open.
 
 **Carry-over.** V89 still has the [V87 fitting over the left keys](../cockpit-19/README.md#review-decision). Keep this version as an intermediate art study.
+
+## Studio inspection
+
+In [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) choose **Blender camera**. The Workbench images check the view and pose. Use the Cycles pairs for the final lighting and materials.
+
+| Blender view | Browser | What to look for |
+| --- | --- | --- |
+| [Tray return](studio/tray-return.webp) | [Selection](studio/selected-tray-return.webp) | Inspect the pale folded edge and both dark heads |
+| [Right plates](studio/right-plates.webp) | [Selection](studio/selected-right-plates.webp) | Inspect the broken edges around the rotary controls |
+| [Left joint](studio/left-joint.webp) | [Selection](studio/selected-left-joint.webp) | Check the left pan seam and dark heads beside the heel insert |
+| [Right joint](studio/right-joint.webp) | [Selection](studio/selected-right-joint.webp) | Compare the opposite pan beside the right pedal |
+
+The [Workbench record](studio/workbench.json) covers 39 inspection positions plus a second pose at full throttle. The [browser record](studio/browser.json) covers 32 choices with matching Blender replies. The isolated V89 test checked 62 cameras, controls, startup and shutdown. [Repeat the checks](../../flight/visual/cockpit-23/README.md#studio-and-browser).
+
+During the V88 replay the automated tour timed out at **Close check**. A delayed response reproduced the problem. The success label can appear while the previous command still holds the button disabled. [The tour test](../../flight/studio/test-tour.mjs) now checks the label and enabled state before each press, then confirms that the link result remains visible. Both six-stop tours passed with the existing time limits. The control itself is unchanged.

@@ -2,7 +2,7 @@
 
 **Start with the [six-stop walkthrough](TOUR.md)** for a control check, a user-paced start, the link test and a comparison of the HUD, lighting and sounds. The [handoff audit](HANDOFF.md) explains what the Mac can verify before simulator testing.
 
-**Double-click [Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) for V88.** The launcher checks the source, opens an isolated copy in `.research/phase5` and uses the existing Node, Lua or LuaJIT and Blender installation. Leave Terminal open.
+**Double-click [Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) for V89.** The launcher checks the source, opens an isolated copy in `.research/phase5` and uses the existing Node, Lua or LuaJIT and Blender installation. Leave Terminal open.
 
 ## Choose a version
 
@@ -10,7 +10,8 @@ Each newer aircraft includes the earlier inspection cameras. Pick a previous lau
 
 | Open in Finder | Visual evidence | Added camera positions |
 | --- | --- | --- |
-| [V88](Open%20Tejas%20Cockpit.command) | [Lap webbing, cushion and footwells](../../evidence/cockpit-21/README.md#studio-inspection) | Low strap, Over keeper, Pan cover, Heel plates |
+| [V89](Open%20Tejas%20Cockpit.command) | [Right controls and floor pans](../../evidence/cockpit-23/README.md#studio-inspection) | Tray return, Right plates, Left joint, Right joint |
+| [V88](Open%20Tejas%20V88.command) | [Lap webbing, cushion and footwells](../../evidence/cockpit-21/README.md#studio-inspection) | Low strap, Over keeper, Pan cover, Heel plates |
 | [V87](Open%20Tejas%20V87.command) | [Sidewalls and display corners](../../evidence/cockpit-19/README.md#studio-inspection) | Left liner, Right liner, Left corner, Right corner |
 | [V86](Open%20Tejas%20V86.command) | [Seat and consoles](../../evidence/cockpit-17/README.md#studio-inspection) | Tray edge, Left shelf, Left bolster, Right bolster |
 | [V85](Open%20Tejas%20V85.command) | [Throttle and fabric](../../evidence/cockpit-14/README.md#studio-inspection) | Throttle shell, Right dials, Right pedal, Boot folds |
@@ -26,7 +27,7 @@ Each newer aircraft includes the earlier inspection cameras. Pick a previous lau
 
 1. Arrange both windows so the 3D view is visible. Use the **Cockpit** tab in the browser for input. If the browser does not open automatically, follow the local address printed in Terminal.
 2. Choose **Pilot** or **Panel**. With the browser focused, hold an arrow key. Watch the stick and attitude display. Choose **Trailing edges** and repeat to see the wings. The throttle slider moves the left power grip.
-3. Choose a camera with the selector. For V88, start with **Low strap** or **Over keeper**. Option + 1 through 5 select Pilot, Panel, Chase, Port wing and Starboard wing outside text and form controls. After orbiting manually, switch cameras and back.
+3. Choose a camera with the selector. For V89, start with **Tray return** or **Right plates**. Option + 1 through 5 select Pilot, Panel, Chase, Port wing and Starboard wing outside text and form controls. After orbiting manually, switch cameras and back.
 4. Use the browser cockpit to change the display pages or brightness. **Cold** in the display test darkens the six screens. **Start** or **Restart** plays the panel test and restores the readings. The browser supplies synthetic data. Choose **Upper panel** to inspect the smaller displays. Select **HUD** to see the marks against the runway.
 5. Close the isolated Blender window when finished and discard the temporary changes. Close the browser tab too. The launcher deletes only a byte-identical session copy and its known temporary files. It checks the original again on exit.
 
@@ -61,6 +62,9 @@ node production/flight/live3d/run.mjs --studio --v87 --test --browser --tour-tes
 node production/flight/live3d/run.mjs --studio --v88 --test --browser
 node production/flight/live3d/run.mjs --studio --v88 --test --browser --tour-test
 .venv/bin/python -B production/flight/studio/check_selection.py V88
+node production/flight/live3d/run.mjs --studio --v89 --test --browser
+node production/flight/live3d/run.mjs --studio --v89 --test --browser --tour-test
+.venv/bin/python -B production/flight/studio/check_selection.py V89
 node production/flight/studio/doctor.mjs
 node production/flight/studio/test-handoff.mjs
 node production/flight/live3d/run.mjs --studio --inventory

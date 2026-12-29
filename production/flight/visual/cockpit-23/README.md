@@ -56,3 +56,27 @@ Replace the line that copies the V89 aircraft to `trial.blend` with the two comm
 ```
 
 [Repacking](../cockpit-19/compact.py) checks the decoded bytes of each compressed block using the existing `zstd` executable. The published Blender aircraft opens directly. The [Windows inventory](transfer_relief.py) checks all four replaced rows against the saved meshes and recovers the same ten packed texture maps as V88. The [tests](test_transfer.py) check that replacing a C08 mesh cannot silently change the ownership of the seat and boot artwork.
+
+## Studio and browser
+
+[Open Tejas Cockpit](../../studio/Open%20Tejas%20Cockpit.command) opens V89 on its own copy. The [four new inspection views](../../studio/relief89_views.py) inherit the same Studio cameras and controls as V88. The [pilot background](../../../evidence/cockpit-23/studio/pilot.off.webp) uses the same [H01 pilot projection](../hardware-h01/photo.py) and six display positions. The [recorded recipe](../../../evidence/cockpit-23/studio/pilot.off.json) uses `pilot.off`, 1552 × 873, 56 samples. Keep that camera fixed when making new inspection views.
+
+From the repository root, verify the committed framing and selections with these commands.
+
+```sh
+.venv/bin/python -B production/flight/visual/cockpit-23/relief_studio.py
+.venv/bin/python -B production/flight/studio/check_selection.py V89
+```
+
+To regenerate these captures **and replace the tracked Studio evidence**, use a dedicated working copy. The browser writes local screenshots under `.research/v89/studio-ui`. Its checker also uses the two launcher logs in `.research/v89/qa`.
+
+```sh
+set -eu
+g="$PWD/.research/v89"
+mkdir -p "$g/qa"
+d=$(mktemp -d "$g/camera-XXXXXX")
+.venv/bin/python -B production/flight/visual/cockpit-23/relief_studio.py --capture "$d/workbench"
+TMPDIR="$d" "production/flight/studio/Open Tejas Studio.command" --v89 --test --browser \
+  > "$g/qa/launcher.out" 2> "$g/qa/launcher.err"
+.venv/bin/python -B production/flight/studio/check_selection.py V89 --capture "$g/qa"
+```

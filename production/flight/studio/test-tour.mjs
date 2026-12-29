@@ -68,13 +68,17 @@ export async function testTour({js,click,until,sleep,key},{wait,read,select,obse
         Math.round(performance.now()-began),"ms");
     } else await sleep(3200);
     assert.equal(await js("powerRPM.textContent"),"27.5%");
+    await until("!startCue.hidden && !startCue.disabled && startCue.textContent==='Finish start'");
     await click("#startCue");
     await wait(s=>s.lamps.join("")==="10010" && allLit(s));
     await select("Upper panel");
+    await until("!startCue.hidden && !startCue.disabled && startCue.textContent==='Check Blender link'");
     await click("#startCue");
-    await until("checkStage.textContent.includes('6 screens, 6 grip parts, 5 lamps linked')",8500);
+    // The link reply can be painted while the command still holds the button disabled.
+    const linked="checkStage.textContent.includes('6 screens, 6 grip parts, 5 lamps linked')";
+    await until(linked+" && !startCue.hidden && !startCue.disabled && startCue.textContent==='Close check'",8500);
     await click("#startCue");
-    await until("startCue.hidden");
+    await until(linked+" && startCue.hidden");
     await slider("pitBrt",0);
     await wait(s=>new Set(s.faces).size===1 && new Set(s.upper).size===1 && s.marks>0);
     await slider("pitBrt",90);

@@ -20,9 +20,10 @@ export const c14Views = Object.freeze(["Throttle shell","Right dials","Right ped
 export const c17Views = Object.freeze(["Tray edge","Left shelf","Left bolster","Right bolster"]);
 export const c19Views = Object.freeze(["Left liner","Right liner","Left corner","Right corner"]);
 export const c21Views = Object.freeze(["Low strap","Over keeper","Pan cover","Heel plates"]);
+export const c23Views = Object.freeze(["Tray return","Right plates","Left joint","Right joint"]);
 const groups = new Map([["V81",c08Views],["V82",c09Views],["V83",c10Views],
   ["V84",c12Views],["V85",c14Views],["V86",c17Views],
-  ["V87",c19Views],["V88",c21Views]]);
+  ["V87",c19Views],["V88",c21Views],["V89",c23Views]]);
 export const detailViews = Object.freeze([...groups.values()].flat());
 
 export function cameraNames(revision) {
