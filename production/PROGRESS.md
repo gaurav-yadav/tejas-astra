@@ -1,6 +1,8 @@
 # Tejas Mk1 · Current state and revision history
 
-[Project guide](../README.md) · [V82 aircraft](art/Tejas-Mk1/Tejas-Mk1-V82.blend) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+[Project guide](../README.md) · [V83 aircraft](art/Tejas-Mk1/Tejas-Mk1-V83.blend) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+
+**30 December 2026 · V83 seat and cockpit edges.** [Compare V82 and V83](evidence/cockpit-10/review.html#seat/day/two) at the head pad, shoulder web, folded lap strap ends and fixed inner ledges. [Review notes](evidence/cockpit-10/README.md#review-decision) record the remaining shadow and fabric issues. The V82 reverse grip highlight persists in this revision. The independent review covers the changed areas. The [Windows source check](flight/visual/cockpit-11/WINDOWS.md) keeps the V80 R3 game package separate.
 
 **29 December 2026 · V82 pilot station.** The [V82 comparisons](evidence/cockpit-09/README.md) show changes to the seat, lap fittings, centre grip, gaiter and side returns. [Studio](flight/studio/TOUR.md) adds four cameras. The [travel viewer](evidence/cockpit-09/travel.html) shows five moving parts at 25 distinct positions on two cameras. Keep R3 as the game baseline during the [next Windows transfer](flight/visual/cockpit-09/WINDOWS.md). The [reverse grip finish](evidence/cockpit-09/README.md#review-decision) is on hold pending a curved return and review.
 

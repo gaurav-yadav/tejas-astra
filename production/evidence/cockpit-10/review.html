@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Tejas Mk1 · V83 seat and sill review</title>
+<style>
+:root {
+  color-scheme:dark;
+  --line:#2d3941;
+  --low:#abbcc5;
+  --mint:#9ce5d2;
+  --warm:#f1c890;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:#0b1014;
+  color:#edf3f5;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body,h1,p,figure {margin:0}
+main,header>div {width:min(96%,1840px);margin:auto}
+header {background:#10171c;border-bottom:1px solid var(--line)}
+.row,nav,.group {display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.row {justify-content:space-between;gap:10px;padding:12px 0}
+.brand {display:flex;align-items:center;gap:10px;font-weight:650;font-size:17px}
+svg,a {color:var(--mint)}
+small,summary,.tag,#count {font:12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+small {color:var(--low);padding-left:12px;border-left:1px solid #45525c}
+#count,summary,#notice {color:var(--warm)}
+button,select {
+  background:transparent;color:var(--low);line-height:1.3;
+  font-family:inherit;font-size:14px;font-weight:550;
+  border:1px solid transparent;border-radius:6px;padding:8px 12px;cursor:pointer;
+}
+button:hover,select:hover {background:#223139;color:white}
+select,.group {background:#131b21;border:1px solid var(--line);border-radius:8px}
+.group {gap:2px;padding:3px}
+#angles {display:flex;gap:4px;flex-wrap:wrap}
+#angles button {padding:5px 10px}
+#light:disabled {display:none}
+#note {line-height:1.55;color:#d8e4ea}
+#source {color:var(--mint)}
+a {text-underline-offset:.21em;text-decoration-thickness:1px}
+#source:hover,summary:hover {color:white}
+
+#origin {color:#edf3f5}
+#versions strong {color:var(--mint)}
+
+#main-meta {gap:9px}
+#main-meta select {margin-right:4px}
+figcaption {border-bottom:1px solid var(--line)}
+#notice:empty {display:none}
+#game[aria-pressed="true"] {color:var(--warm);background:#382d21;border-color:#705438}
+[aria-pressed=true] {background:#1c3633;color:var(--mint);border-color:#355651}
+:focus-visible {outline:3px solid var(--warm);outline-offset:2px}
+nav {padding:12px 0;border-bottom:1px solid var(--line);gap:3px}
+h1 {font-size:clamp(21px,2vw,30px);letter-spacing:-.035em;line-height:1.2}
+#count {margin-right:6px}
+.tools {gap:12px}
+#stage {
+  display:flex;justify-content:center;align-items:center;gap:2px;
+  background:#05090c;border:1px solid var(--line);border-radius:10px;
+  overflow:auto;min-height:180px;
+}
+.pane {position:relative;min-width:0;max-width:100%}
+img {display:block;max-width:100%;height:auto}
+.pane img {width:auto;max-height:max(48svh,calc(100svh - 240px));margin:auto}
+#stage[data-mode="two"] .pane {flex:1}
+#stage:is([data-mode="split"],[data-mode="game"]) #after {position:absolute;inset:0;width:100%;height:100%;object-fit:contain;clip-path:inset(0 0 0 var(--cut))}
+.tag {
+  position:absolute;top:12px;left:12px;background:#0b1014df;padding:5px 9px;
+  border:1px solid #ffffff36;border-radius:5px;pointer-events:none;
+}
+.end {left:auto;right:12px;color:var(--mint)}
+#seam {position:absolute;inset:0 auto 0 var(--cut);width:2px;background:var(--mint);box-shadow:0 0 4px #000;pointer-events:none;transform:translateX(-50%)}
+#seam::after {
+  content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  background:var(--mint);color:#102224;border-radius:24px;padding:4px 9px;white-space:nowrap;font-weight:bold;
+}
+#wipe {position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.pane:has(input:focus-visible) {outline:3px solid var(--warm);outline-offset:-3px}
+#stage.large {display:block;max-height:80svh}
+#stage.large .pane {width:max(150%,1200px);max-width:none}
+#stage.large img {width:100%;max-height:none}
+#stage.large[data-mode="two"] {display:flex;align-items:flex-start;justify-content:flex-start}
+#stage.large[data-mode="two"] .pane {flex:none;width:max(85%,800px)}
+footer,figcaption,details {font-size:14px;color:var(--low)}
+figcaption.row {padding:9px 0}
+strong {color:#edf3f5}
+footer {border-top:1px solid var(--line);padding-bottom:24px}
+details {margin:8px 0 18px}
+summary {cursor:pointer;width:fit-content;padding:6px 0}
+details img {max-height:75svh;margin-top:10px}
+#notice {padding:10px 0;overflow-wrap:anywhere}
+@media(max-width:760px) {
+  main,header>div {width:94%}
+  nav {padding:8px 0}
+  nav button {flex:none}
+  button,select {padding:9px 8px}
+  .tools {gap:6px}
+  .group {flex:1 1 auto;min-width:0;max-width:100%}
+  #angles {flex-basis:100%}
+  .group button {flex:auto;white-space:nowrap;padding:7px}
+  .tools {min-width:0}
+  #views button[aria-pressed=true] {border-color:var(--mint)}
+  #angles button {padding:7px 6px}
+  #stage[data-mode="two"]:not(.large) {flex-direction:column}
+  #stage[data-mode="two"]:not(.large) .pane {flex:none}
+  #stage[data-mode="two"]:not(.large) img {max-height:42svh}
+  .tag {top:5px;left:5px;font-size:10px}
+  .end {left:auto;right:5px}
+  .keys {display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 42 40" aria-hidden="true">
+        <path d="M21 1L41 36 25 31 21 39 17 31 1 36Z" fill="currentColor"/>
+        <path d="M21 10V35M8 31L21 24 34 31" stroke="#101c28" stroke-width="2"/>
+      </svg>
+      Tejas Mk1 <small>C10 + C11 &nbsp; / &nbsp; V83</small>
+    </div>
+    <div class="row tools">
+      <a href="README.md">V83 notes</a>
+      <a href="../cockpit-09/review.html">C09 review</a>
+    </div>
+  </div>
+</header>
+<main>
+  <noscript>Enable JavaScript to compare local renders.</noscript>
+  <nav id="views" aria-label="Subject"></nav>
+  <div class="row">
+    <div class="row" id="main-meta" style="padding:0">
+      <span id="count"></span>
+      <h1 id="title" aria-live="polite"></h1>
+      <select id="light" aria-label="Lighting"></select>
+      <div id="angles" class="group" role="group" aria-label="Detail or pose" hidden></div>
+    </div>
+    <div class="row tools" style="padding:0">
+      <div class="group" role="group" aria-label="Comparison">
+        <button data-mode="after">After</button>
+        <button data-mode="before">Before</button>
+        <button data-mode="split">Split</button>
+        <button data-mode="two">Two-up</button>
+        <button data-mode="game" id="game" hidden>R3 ↔ V83</button>
+      </div>
+      <button id="zoom" aria-pressed="false">Enlarge</button>
+    </div>
+  </div>
+  <p id="notice" role="status"></p>
+  <figure>
+    <div id="stage" tabindex="0" role="group" aria-label="Blender cockpit studies">
+      <div class="pane" id="primary">
+        <img id="base" alt="">
+        <img id="after" alt="" hidden>
+        <span class="tag" id="label"></span>
+        <span class="tag end" id="rightLabel" hidden>After · V83</span>
+        <div id="seam" hidden></div>
+        <input id="wipe" type="range" min="0" max="100" value="50" aria-label="Before image percentage" hidden>
+      </div>
+      <div class="pane" id="secondary" hidden>
+        <img id="pair" alt="">
+        <span class="tag end">After · V83</span>
+      </div>
+    </div>
+    <figcaption class="row">
+      <span id="note"></span>
+      <a id="source" href="frames/lap.day.after.webp" target="_blank" rel="noopener">Full image ↗</a>
+    </figcaption>
+  </figure>
+  <div class="row" id="versions" style="font-size:14px;color:var(--low)">
+      <span id="origin"></span>
+      <span><strong>After</strong> &nbsp; V83 · C10 + C11 Blender study</span>
+  </div>
+  <details id="reference" hidden>
+    <summary>R3 game reference</summary>
+    <p>The Blender views estimate the camera angle and lens from the game shot. Lighting and display content differ.
+      <a href="../dcs-v80-phase7-r3/cockpit/05-stick.jpg" target="_blank" rel="noopener">Open R3 original ↗</a>
+    </p>
+    <img id="shot" alt="">
+  </details>
+  <footer class="row">
+    <p>Blender studies · Seat folds and fixed sill profiles are visual estimates.</p>
+    <span class="keys">← → Views &nbsp; 1 After &nbsp; 2 Before &nbsp; S Split &nbsp; T Two-up &nbsp; G Game &nbsp; Z Enlarge / fit</span>
+  </footer>
+</main>
+<script>
+"use strict";
+// Capture order from cockpit-11/stills.py
+const jobs = [
+  "lap.day", "pilot.day", "left.day", "right.day",
+  "seat.day", "front.day", "diagonal.day", "web.day",
+  "upperL.day", "upperR.day", "hardware.day", "slider.day",
+  "strap.day", "hip.day", "lowL.day", "lowR.day", "pad.day",
+  "linerL.day", "linerR.day", "outerL.day", "outerR.day",
+  "portIdle.day", "portFull.day", "starboardBank.day",
+  "softSeat.day", "softL.day", "softR.day",
+  "lap.night", "linerL.night", "linerR.night", "seat.night",
+  "crewL.day", "crewR.day", "capL.day", "capR.day",
+  "aboveL.day", "aboveR.day", "parked.day", "farSide.day"
+];
+const names = {
+  lap:"Pilot", seat:"Seat", web:"Straps", linerL:"Fixed ledges", crewL:"Exterior"
+};
+const details = {
+  lap:{lap:"Look down", pilot:"Forward", left:"Look left", right:"Look right"},
+  seat:{seat:"Overview", front:"Front", diagonal:"Diagonal", upperL:"Upper left", upperR:"Upper right",
+    pad:"Cushion", softSeat:"In shade"},
+  web:{web:"Shoulders", hardware:"Fittings", slider:"Slider", strap:"Lap strap", hip:"Hip",
+    lowL:"Low left", lowR:"Low right"},
+  linerL:{linerL:"Left liner", linerR:"Right liner", outerL:"Left edge", outerR:"Right edge",
+    portIdle:"Left · idle", portFull:"Left · full", starboardBank:"Right · bank",
+    softL:"Left in shade", softR:"Right in shade"},
+  crewL:{crewL:"Left side", crewR:"Right side", capL:"Left cap", capR:"Right cap",
+    aboveL:"Above left", aboveR:"Above right", parked:"Parked", farSide:"Far side"}
+};
+const notes = {
+  lap:"Compare the cushion edge and lap straps below the grip. Check how much of each ledge the pilot can see.",
+  pilot:"Use the display corners to orient yourself. The ledges sit near the edges of this forward view.",
+  left:"Follow the left liner past the console and compare its shadow with the seat edge.",
+  right:"Trace the right sill above the switches and look for the bend in the liner.",
+  seat:"Compare the outline of the head pad and the way the shoulder straps rest on the backrest.",
+  front:"Follow the folds near the neck from the centre of the pad out to each shoulder.",
+  diagonal:"Look across the backrest to judge the depth of the padding behind the straps.",
+  upperL:"Trace the left shoulder seam around the edge of the pad.",
+  upperR:"Check how the right shoulder trim meets the head pad.",
+  softSeat:"Use the softer light to distinguish the folds in the cover from shadows cast by the straps.",
+  pad:"Compare the texture on the cushion with the raised edge beside the belt.",
+  web:"Follow both straps down the backrest and check where the webbing turns back on itself.",
+  hardware:"Compare the edges of the fittings with the layers of cloth passing beneath them.",
+  slider:"Inspect the fold where the strap doubles back around the slider.",
+  strap:"Follow the lap strap across the cushion and compare the thickness at the end.",
+  hip:"Check the shadow where the tab meets the raised side of the cushion.",
+  lowL:"Look beneath the left strap end for a gap between the fitting and the cloth.",
+  lowR:"Compare the right strap edge with the cushion in this low view.",
+  linerL:"Trace the rolled edge of the left liner above the folded side panel.",
+  linerR:"Follow the right liner through the bend and compare it with the ledge below.",
+  outerL:"Look across the left ledge at the step between the outer lip and the inner panel.",
+  outerR:"Compare the right outer lip with the panel where it turns down into the cockpit.",
+  portIdle:"Check the outline of the fixed left ledge behind the lever in the idle pose.",
+  portFull:"Compare the same ledge with the lever at the other end of its travel.",
+  starboardBank:"Check the gap between the right seat edge and the ledge in the bank pose.",
+  softL:"Look for the fold under the left liner as the highlight moves off the lip.",
+  softR:"Check whether the right liner and the panel below it stay distinct in shade.",
+  crewL:"Look through the glass at the left shoulder and the top of the ledge. Reflections can hide the seam.",
+  crewR:"Compare the right side of the head pad with the sill through the glass.",
+  capL:"Trace the left sill past the seat and check the exposed upper edge.",
+  capR:"Follow the right rim around the seat and compare the width of the visible trim.",
+  aboveL:"From above the left side, compare the seat outline with the two ledges.",
+  aboveR:"Look down from the right at the space between the backrest and the rim.",
+  parked:"At aircraft scale, check how much of the seat shows through the closed canopy.",
+  farSide:"From the far side, compare the seat silhouette above the sill. Fine stitching is hard to resolve here."
+};
+const nightNotes = {
+  seat:"Inspection exposure +3 EV. Look for the shoulder fittings and the strap ends. The head pad stays in shadow.",
+  lap:"Check the cushion outline below the lit panel. Night lighting is illustrative.",
+  linerL:"Inspection exposure +1.5 EV. Look for a break in the left rim highlight above the darker panel.",
+  linerR:"Inspection exposure +1.5 EV. Check whether the right ledge stays distinct from the console in low light."
+};
+const owner = view => Object.keys(details).find(group => Object.hasOwn(details[group], view));
+const shots = {lap:"05-stick", pilot:"01-forward", left:"02-left", right:"03-right"};
+const r3 = view => "../dcs-v80-phase7-r3/cockpit/" + shots[view] + ".jpg";
+const gameAvailable = job => job.endsWith(".day") && Object.hasOwn(shots, job.split(".")[0]);
+const lights = {day:"Day", night:"Night"};
+const byId = id => document.getElementById(id);
+const stage = byId("stage");
+const light = byId("light");
+const wipe = byId("wipe");
+const reference = byId("reference");
+const modes = [...document.querySelectorAll("[data-mode]")];
+let index = 0;
+let mode = "after";
+
+function navigate(job, comparison = mode) {
+  if (comparison === "game" && !gameAvailable(job)) comparison = "after";
+  location.hash = job.replace(".", "/") + "/" + comparison;
+}
+
+for (const [view, name] of Object.entries(names)) {
+  const button = document.createElement("button");
+  button.textContent = name;
+  button.dataset.view = view;
+  button.onclick = () => {
+    const job = view + "." + light.value;
+    navigate(jobs.includes(job) ? job : view + ".day");
+  };
+  byId("views").append(button);
+}
+for (const button of modes) {
+  button.onclick = () => navigate(jobs[index], button.dataset.mode);
+}
+light.onchange = () => navigate(jobs[index].split(".")[0] + "." + light.value);
+
+function positionDivider() {
+  stage.style.setProperty("--cut", wipe.value + "%");
+  byId("label").hidden = ["split","game"].includes(mode) && wipe.valueAsNumber < 25;
+  byId("rightLabel").hidden = !["split","game"].includes(mode) || wipe.valueAsNumber > 75;
+}
+wipe.oninput = positionDivider;
+
+function updateReference() {
+  const view = jobs[index].split(".")[0];
+  const shot = byId("shot");
+  if (reference.open && gameAvailable(jobs[index])) {
+    shot.src = r3(view);
+    shot.alt = details.lap[view] + " · R3 original game shot";
+  } else {
+    shot.removeAttribute("src");
+  }
+}
+reference.ontoggle = updateReference;
+
+function render() {
+  const [camera, look, requested] = location.hash.slice(1).split("/");
+  index = Math.max(0, jobs.indexOf(camera + "." + look));
+  mode = modes.some(button => button.dataset.mode === requested) ? requested : "after";
+  const job = jobs[index];
+  const [view, lighting] = job.split(".");
+  const section = owner(view);
+  const group = details[section];
+  const angles = byId("angles");
+  const focusedDetail = angles.contains(document.activeElement);
+  angles.replaceChildren();
+  angles.hidden = !group;
+  if (group) {
+    for (const [id, label] of Object.entries(group)) {
+      const choice = document.createElement("button");
+      choice.dataset.detail = id;
+      choice.textContent = label;
+      choice.setAttribute("aria-pressed", id === view);
+      choice.onclick = () => navigate(jobs.includes(id+"."+lighting) ? id+"."+lighting : id+".day");
+      angles.append(choice);
+      if (focusedDetail && id === view) choice.focus({preventScroll:true});
+    }
+  }
+  const available = gameAvailable(job);
+  byId("game").hidden = !available;
+  if (mode === "game" && !available) mode = "after";
+  const game = mode === "game";
+  const split = mode === "split" || game;
+  const two = mode === "two";
+  byId("count").textContent = String(index + 1).padStart(2, "0") + " / " + jobs.length;
+  byId("title").textContent = [names[section], group?.[view]].filter(Boolean).join(" · ");
+  byId("source").href = "frames/" + job + "." + (mode === "before" ? "before" : "after") + ".webp";
+  byId("source").textContent = (mode === "before" ? "Full V82" : "Full V83") + " ↗";
+  byId("origin").textContent = game ? "Left · DCS R3 game capture" : "Before · V82 · C09 Blender study";
+  byId("versions").hidden = !split && !two;
+  byId("note").textContent = game
+    ? "Drag to compare R3 with V83. The Blender camera angle and lens are estimates. Lighting and displays differ."
+    : lighting === "night" ? nightNotes[view] : notes[view];
+  for (const button of byId("views").children) {
+    const active = button.dataset.view === section;
+    button.setAttribute("aria-pressed", active);
+    if (active && button.parentElement.scrollWidth > button.parentElement.clientWidth) {
+      button.scrollIntoView({block:"nearest", inline:"nearest"});
+    }
+  }
+  light.replaceChildren();
+  for (const [key, label] of Object.entries(lights)) {
+    if (jobs.includes(view + "." + key)) light.add(new Option(label, key));
+  }
+  light.value = lighting;
+  light.disabled = light.length === 1;
+  for (const button of modes) button.setAttribute("aria-pressed", button.dataset.mode === mode);
+  stage.dataset.mode = mode;
+  byId("secondary").hidden = !two;
+  byId("after").hidden = !split;
+  byId("seam").hidden = wipe.hidden = !split;
+  byId("label").textContent = game ? "DCS · R3" : mode === "after" ? "After · V83" : "Before · V82";
+  wipe.setAttribute("aria-label",game ? "R3 game image percentage" : "Before image percentage");
+  positionDivider();
+  reference.hidden = !available;
+  if (available) reference.querySelector("a").href = r3(view);
+  if (reference.hidden) reference.open = false;
+  updateReference();
+
+  const notice = byId("notice");
+  const missing = [];
+  notice.textContent = "";
+  function load(id, version) {
+    const image = document.createElement("img");
+    const path = version === "game" ? r3(view) : "frames/" + job + "." + version + ".webp";
+    image.id = id;
+    image.alt = [names[section],group?.[view],lights[lighting],version].filter(Boolean).join(" · ");
+    image.onerror = () => {
+      if (!image.isConnected) return;
+      missing.push(path);
+      notice.textContent = "Unavailable locally · " + missing.join(" · ");
+      if (split) byId("primary").hidden = true;
+    };
+    byId(id).replaceWith(image);
+    image.src = path;
+  }
+  byId("primary").hidden = false;
+  load("base", game ? "game" : mode === "after" ? "after" : "before");
+  if (split) load("after", "after");
+  if (two) load("pair", "after");
+}
+
+byId("zoom").onclick = () => {
+  const enlarged = stage.classList.toggle("large");
+  byId("zoom").textContent = enlarged ? "Fit" : "Enlarge";
+  byId("zoom").setAttribute("aria-pressed", enlarged);
+  stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2;
+  stage.scrollTop = (stage.scrollHeight - stage.clientHeight) / 2;
+};
+const shortcuts = {"1":"after", "2":"before", s:"split", t:"two", g:"game"};
+document.addEventListener("keydown", event => {
+  if (event.ctrlKey || event.metaKey || event.altKey || event.target === light) return;
+  const key = event.key.toLowerCase();
+  if (key === "arrowleft" || key === "arrowright") {
+    if (event.target === wipe || (event.target === stage && stage.classList.contains("large"))) return;
+    const step = key === "arrowleft" ? -1 : 1;
+    navigate(jobs[(index + step + jobs.length) % jobs.length]);
+  } else if (Object.hasOwn(shortcuts, key)) {
+    if (key === "g" && !gameAvailable(jobs[index])) return;
+    navigate(jobs[index], shortcuts[key]);
+  } else if (key === "z" && !event.repeat) {
+    byId("zoom").click();
+  } else return;
+  event.preventDefault();
+});
+window.addEventListener("hashchange", render);
+render();
+</script>
+</body>
+</html>

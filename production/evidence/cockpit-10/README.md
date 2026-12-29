@@ -2,7 +2,27 @@
 
 [Complete aircraft](../../art/Tejas-Mk1/Tejas-Mk1-V83.blend) · [Seat artwork](../../flight/visual/cockpit-10/README.md) · [Build and verify](../../flight/visual/cockpit-11/README.md) · [Windows transfer](../../flight/visual/cockpit-11/WINDOWS.md) · [V82 parent](../cockpit-09/README.md)
 
-**Source checkpoint** · The reopened Blender file, source checks and local material extraction are ready. Matched visual review is in progress. The playable Windows version remains [V80 Phase 7 R3](../../flight/windows/phase7/README.md). The [V82 grip highlight](../cockpit-09/README.md#review-decision) is still present. Hold main integration until that separate shading problem is resolved.
+[**Open the V82 to V83 comparison**](review.html#seat/day/two) · [Seated view against R3](review.html#lap/day/game) · [Camera and image records](captures.json)
+
+[![V83 vacant seat with folded strap ends and dark head pad](frames/seat.day.after.webp)](review.html#seat/day/split)
+
+The artwork in this checkpoint is the complete aircraft. The playable Windows version remains [V80 Phase 7 R3](../../flight/windows/phase7/README.md). The [V82 grip highlight](../cockpit-09/README.md#review-decision) is still present on this version. Keep this comparison as the record of the seat and sill changes.
+
+## Inspect the changes
+
+| Question | Compare V82 and V83 |
+| --- | --- |
+| How does the web sit? | [Shoulder](review.html#web/day/two) · [Upper fittings](review.html#hardware/day/two) · [Slider](review.html#slider/day/split) · [At the hip](review.html#hip/day/two) |
+| What happens at the ends? | [Low left](review.html#lowL/day/split) · [Low right](review.html#lowR/day/split) · [Upholstery](review.html#pad/day/two) |
+| Do both ledges read from the seat? | [Idle](review.html#portIdle/day/two) · [Full](review.html#portFull/day/two) · [Right controls](review.html#starboardBank/day/split) |
+| Which highlights depend on the light? | [Left in shade](review.html#softL/day/split) · [Right in shade](review.html#softR/day/split) · [Upholstery](review.html#softSeat/day/two) |
+| Can you see it through the canopy? | [Closed left](review.html#capL/day/two) · [Closed right](review.html#capR/day/two) · [Raised](review.html#crewR/day/two) · [Whole aircraft](review.html#parked/day/split) |
+
+The 39 pairs use the same camera, pose, device and lighting within a pair. **Game** places a V80 R3 screenshot beside the newer Blender render at four fitted daylight angles. Display content, optics and backgrounds differ. These are visual landmarks. There is no new game capture here. The [night view from the seat](review.html#lap/night/two) keeps the ordinary exposure. The [left](review.html#linerL/night/two) and [right](review.html#linerR/night/two) liner checks add 1.5 stops. [Seat at night](review.html#seat/night/two) adds three stops. Compare the two sides of a pair at the same exposure.
+
+## Review decision
+
+Independent reviewers inspected the seat, lap ends, instrument sightlines, liners and exterior glass on this saved revision. The fixed lips follow the lower seals and the new shapes clear the display faces. A narrow strip of daylight under the hanging shoulder web remains in the [oblique view](review.html#diagonal/day/two). The folded lap ends still have a small angular notch in the low views. The two strap edges also turn quite abruptly under the [left](review.html#upperL/day/two) and [right](review.html#upperR/day/two) upper buckles. The rollers and end collars read as connected in the fitting close-ups. The upper throttle contour merges into the ledge shadow near the top of the full-travel crop. The right buckle loses some separation from the head pad in the lifted night exposure. The upholstery has an even mottled finish. In shade the left and right ledge joints still separate from the side walls. The fasteners remain simpler than the adjacent controls. These are open polish notes. The earlier reverse grip issue still prevents selecting V83 as the final source.
 
 ## What changed
 

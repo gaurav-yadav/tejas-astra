@@ -60,7 +60,11 @@ def check_job(job,pair):
     if view in stills.study.seated_angles.ANGLES:
         c08.check_eye(settings)
     if view in ('pilot','left','right','lap'):
-        require(settings['size']==[3440,1440],job+' game framing')
+        # Only the daylight comparison shares the R3 raster. Lap at night
+        # uses the night group's width and the same 43:18 camera.
+        require(settings['size']==[width,round(width*1440/3440)],job+' image aspect')
+        if job.endswith('.day'):
+            require(settings['size']==[3440,1440],job+' game framing')
         prev = read(c08.REVIEW/'captures.json')['pairs'][view+'.day']['settings']
         require(prev['pose']==settings['pose'] and prev['lens']==settings['lens'],job+' framing')
 
