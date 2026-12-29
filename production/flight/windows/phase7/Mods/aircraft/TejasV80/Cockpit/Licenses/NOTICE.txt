@@ -1,0 +1,18 @@
+TejasV80 pilot cockpit integration
+Original R3 pilot geometry, textures, Lua and view definitions by Gaurav Yadav and Tejas DCS contributors.
+Source https://github.com/gaurav-yadav/tejas-dcs
+Local source mod/flight-probe-r3/Mods/aircraft/Tejas from the R3 Windows publication worktree.
+Legacy DDS textures are omitted. The artwork is adapted, CC BY-NC 4.0. See CC-BY-NC-4.0.txt and LICENSE.
+Original Lua and documentation are MIT licensed. See MIT.txt.
+
+V80 local test adaptations
+The pilot mount and initial snap view reflect the provisional V80 integration. The Lua readouts and sensor controllers add pitch, bank, fuel, missing-data handling and a discrete climb trend. Surface animation uses the separate V80 runtime argument map. These are simulator test visuals only. No flight provider, commercial rights, or authentic aircraft specifications are supplied by this overlay.
+
+V80 cockpit infill variant
+The adapted cockpit geometry adds original side liners, coaming rails, fascia and lower console and footwell detail to the R3 pilot model under the same CC BY-NC 4.0 license. These provisional additions are visual approximations.
+
+V80 flight HUD adaptation
+Adds three cockpit markers based on the original R3 flight HUD survey and adapts the local R3 flight indicator registration for passive reference data. The same artwork and Lua licensing terms above apply.
+
+H01 integration supersedes the earlier geometry descriptions above. Both EDM models now use the Tejas Astra V80 Blender artwork, including the pilot view. Visual test screens have been replaced by passive DCS indicators. The R3 attribution applies to the adapted software and retained legacy files only.
+Phase 7 finish derived from the approved Tejas Astra cockpit-07 assembly. The working flight pages are adaptations for DCS.
