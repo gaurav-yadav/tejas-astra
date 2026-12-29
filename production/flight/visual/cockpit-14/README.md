@@ -86,7 +86,7 @@ To verify the committed evidence run `"$PY" -B "$O/station_gallery.py"`. The opt
 
 ## Studio and browser
 
-[Open Tejas Cockpit](../../studio/Open%20Tejas%20Cockpit.command) launches V85 in a fresh copy. Choose [one of four new angles](../../studio/detail85_views.py) in the Blender camera selector. From the repository root, verify the published framing and selections with these two commands.
+[Open Tejas V85](../../studio/Open%20Tejas%20V85.command) launches V85 in a fresh copy. Choose [one of four new angles](../../studio/detail85_views.py) in the Blender camera selector. From the repository root, verify the published framing and selections with these two commands.
 
 ```sh
 .venv/bin/python -B production/flight/visual/cockpit-14/detail_studio.py

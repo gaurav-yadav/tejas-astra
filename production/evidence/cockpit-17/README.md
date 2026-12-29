@@ -31,3 +31,16 @@ To check the seat profile, the same camera rays were sampled every six pixels. E
 | Vacant photo study | Right | 280 | 610 | 2,591 |
 
 The projection and visibility checks describe this artwork. Visual acceptance needs the images. Performance, simulator fit and the actual control bindings still need Windows evidence.
+
+## Studio inspection
+
+Open [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) and use **Blender camera** in the [walkthrough](../../flight/studio/TOUR.md). The Workbench images below check framing and pose. The adjacent browser screenshots document the selected camera.
+
+| Blender view | Browser | What to look for |
+| --- | --- | --- |
+| [Tray edge](studio/tray-edge.webp) | [Selection](studio/selected-tray-edge.webp) | Recess under the upper lip, beyond the switches |
+| [Left shelf](studio/left-shelf.webp) | [Selection](studio/selected-left-shelf.webp) | The narrow space beneath the rocker |
+| [Left bolster](studio/left-bolster.webp) | [Selection](studio/selected-left-bolster.webp) | Exposed control row alongside the cushion |
+| [Right bolster](studio/right-bolster.webp) | [Selection](studio/selected-right-bolster.webp) | Taper below the inner console edge |
+
+The [Workbench record](studio/workbench.json) covers 27 inspection positions and a second pose at full throttle. The [browser record](studio/browser.json) covers 20 selections with Blender readback. The Mac launch checked all 50 camera presets, input replay, display surfaces, start, shutdown and return to idle. The walkthrough and browser checks also passed on V80 through V85. [Repeat the checks](../../flight/visual/cockpit-17/README.md#studio-and-browser).

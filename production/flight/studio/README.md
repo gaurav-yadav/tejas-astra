@@ -2,7 +2,9 @@
 
 **Start with the [six-stop walkthrough](TOUR.md)** for a control check, a user-paced start, the link test and a comparison of the HUD, lighting and sounds. The [handoff audit](HANDOFF.md) explains what the Mac can verify before simulator testing.
 
-[Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) · [V85 controls and fabric](../../evidence/cockpit-14/README.md) · [Camera comparison](../../evidence/cockpit-14/README.md#studio-inspection)
+[Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) · [V86 seat and consoles](../../evidence/cockpit-17/README.md) · [Camera comparison](../../evidence/cockpit-17/README.md#studio-inspection)
+
+[Open Tejas V85.command](Open%20Tejas%20V85.command) · [V85 controls and fabric](../../evidence/cockpit-14/README.md) · [Camera comparison](../../evidence/cockpit-14/README.md#studio-inspection)
 
 [V84 pilot station](../../evidence/cockpit-12/README.md) · [Camera comparison](../../evidence/cockpit-12/README.md#studio-inspection)
 
@@ -12,11 +14,11 @@
 
 [Open Tejas V81.command](Open%20Tejas%20V81.command) · [Original V80 launcher](Open%20Tejas%20Studio.command) · [V81 comparisons](../../evidence/cockpit-08/README.md) · [V80 evidence](../../evidence/mac-studio-05/README.md) · [Control list](../live3d/README.md#controls) · [Sources](EVIDENCE.md)
 
-Double-click **Open Tejas Cockpit.command** for V85. **Open Tejas V84.command** retains the previous pilot station. **Open Tejas V83.command** opens the earlier cabin. **Open Tejas V82.command** keeps the earlier seat and centre stick. **Open Tejas V81.command** selects the earlier control study. **Open Tejas Studio.command** selects V80. Each launcher uses the existing Node, Lua or LuaJIT and Blender installation, checks the selected source hash and opens a temporary copy under `.research/phase5`. Leave Terminal open.
+Double-click **Open Tejas Cockpit.command** for V86. **Open Tejas V85.command** retains the intermediate seat and tray study. **Open Tejas V84.command** opens the earlier pilot station. **Open Tejas V83.command** opens the earlier cabin. **Open Tejas V82.command** keeps the earlier seat and centre stick. **Open Tejas V81.command** selects the earlier control study. **Open Tejas Studio.command** selects V80. Each launcher uses the existing Node, Lua or LuaJIT and Blender installation, checks the selected source hash and opens a temporary copy under `.research/phase5`. Leave Terminal open.
 
 1. Arrange both windows so the 3D view is visible. Use the **Cockpit** tab in the browser for input. If the browser does not open automatically, follow the local address printed in Terminal.
 2. Choose **Pilot** or **Panel**. With the browser focused, hold an arrow key. Watch the stick and attitude display. Choose **Trailing edges** and repeat to see the wings. The throttle slider moves the left power grip.
-3. Choose a camera with the selector. V85 adds **Throttle shell**, **Right dials**, **Right pedal** and **Boot folds** to the 42 V84 views. V84 adds **Pedal face**, **Left keys**, **Right lenses** and **Grip back**. On V83 try **Head pad**, **Shoulder web**, **Left ledge** and **Right ledge**. V82 adds **Centre grip**, **Stick travel**, **Lap straps** and **Vacant seat** to the 30 V81 cameras. V81 added **Look down**, **Throttle grip**, **Throttle slot**, **Footwells**, **Left console**, **Right console** and **Right rail**. Option + 1 through 5 select Pilot, Panel, Chase, Port wing and Starboard wing outside text and form controls. After orbiting manually, switch cameras and back.
+3. Choose a camera with the selector. V86 adds **Tray edge**, **Left shelf**, **Left bolster** and **Right bolster** to the 46 V85 views. V85 adds **Throttle shell**, **Right dials**, **Right pedal** and **Boot folds** to the 42 V84 views. V84 adds **Pedal face**, **Left keys**, **Right lenses** and **Grip back**. On V83 try **Head pad**, **Shoulder web**, **Left ledge** and **Right ledge**. V82 adds **Centre grip**, **Stick travel**, **Lap straps** and **Vacant seat** to the 30 V81 cameras. V81 added **Look down**, **Throttle grip**, **Throttle slot**, **Footwells**, **Left console**, **Right console** and **Right rail**. Option + 1 through 5 select Pilot, Panel, Chase, Port wing and Starboard wing outside text and form controls. After orbiting manually, switch cameras and back.
 4. Use the browser cockpit to change the display pages or brightness. **Cold** in the display test darkens the six screens. **Start** or **Restart** plays the panel test and restores the readings. The browser supplies synthetic data. Choose **Upper panel** to inspect the smaller displays. Select **HUD** to see the marks against the runway.
 5. Close the isolated Blender window when finished and discard the temporary changes. Close the browser tab too. The launcher deletes only a byte-identical session copy and its known temporary files. It checks the original again on exit.
 
@@ -42,6 +44,9 @@ node production/flight/live3d/run.mjs --studio --v84 --test --browser --tour-tes
 node production/flight/live3d/run.mjs --studio --v85 --test --browser
 node production/flight/live3d/run.mjs --studio --v85 --test --browser --tour-test
 .venv/bin/python -B production/flight/studio/check_selection.py V85
+node production/flight/live3d/run.mjs --studio --v86 --test --browser
+node production/flight/live3d/run.mjs --studio --v86 --test --browser --tour-test
+.venv/bin/python -B production/flight/studio/check_selection.py V86
 node production/flight/studio/doctor.mjs
 node production/flight/studio/test-handoff.mjs
 node production/flight/live3d/run.mjs --studio --inventory

@@ -1,6 +1,6 @@
 // Standalone Node interaction checks for the browser camera strip.
 import assert from "node:assert/strict";
-import {studio, views, c08Views, c09Views, c10Views, c12Views, c14Views, detailViews} from "../testbench/web/studio.mjs";
+import {studio, views, c08Views, c09Views, c10Views, c12Views, c14Views, c17Views, detailViews} from "../testbench/web/studio.mjs";
 
 const expected = [
   "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
@@ -167,7 +167,9 @@ cockpit.children = [layout];
 assert.deepEqual(c12Views,["Pedal face","Left keys","Right lenses","Grip back"]);
 assert.deepEqual(c14Views,["Throttle shell","Right dials","Right pedal","Boot folds"]);
 const through84=[...c08Views,...c09Views,...c10Views,...c12Views];
-assert.deepEqual(detailViews,[...through84,...c14Views]);
+assert.deepEqual(c17Views,["Tray edge","Left shelf","Left bolster","Right bolster"]);
+const through85=[...through84,...c14Views];
+assert.deepEqual(detailViews,[...through85,...c17Views]);
 assert.equal(new Set(detailViews).size,detailViews.length);
 studio({revision:"V84",sendView:async name=>sent.push(name)});
 const station=byId("studioView");
@@ -180,10 +182,19 @@ for (const name of c12Views) {
 cockpit.children = [layout];
 studio({revision:"V85",sendView:async name=>sent.push(name)});
 const detailed=byId("studioView");
-assert.deepEqual(detailed.children.map(item=>item.value),[...expected,...detailViews]);
+assert.deepEqual(detailed.children.map(item=>item.value),[...expected,...through85]);
 for (const name of c14Views) {
   detailed.value=name;
   await detailed.onchange();
   assert.equal(sent.at(-1),name);
 }
-console.log("PASS studio · 23 V80, 30 V81, 34 V82, 38 V83, 42 V84 and 46 V85 views, 5 shortcuts, focus guards, pending, failure and retry");
+cockpit.children = [layout];
+studio({revision:"V86",sendView:async name=>sent.push(name)});
+const edges=byId("studioView");
+assert.deepEqual(edges.children.map(item=>item.value),[...expected,...detailViews]);
+for (const name of c17Views) {
+  edges.value=name;
+  await edges.onchange();
+  assert.equal(sent.at(-1),name);
+}
+console.log("PASS studio · 23 V80, 30 V81, 34 V82, 38 V83, 42 V84, 46 V85 and 50 V86 views, 5 shortcuts, focus guards, pending, failure and retry");

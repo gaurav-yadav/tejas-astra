@@ -39,7 +39,7 @@ The art still needs conversion, viewing, simulator captures, a reload and a runt
 
 ## Studio inspection
 
-From Finder, use [Open Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) to launch V85. [Open Tejas V84](../../flight/studio/Open%20Tejas%20V84.command) keeps the previous pilot station. Choose **Blender camera** in the [Mac walkthrough](../../flight/studio/TOUR.md).
+From Finder, use [Open Tejas V85](../../flight/studio/Open%20Tejas%20V85.command) to launch V85. [Open Tejas V84](../../flight/studio/Open%20Tejas%20V84.command) keeps the previous pilot station. Choose **Blender camera** in the [Mac walkthrough](../../flight/studio/TOUR.md).
 
 | Blender inspection | Browser selection | Look for |
 | --- | --- | --- |

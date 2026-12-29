@@ -54,3 +54,27 @@ The two `cmp` lines check the published aircraft with the same tools. For a new 
 - [Historical inventory](cabin_parts.py) walks the aircraft releases in order. The V83 lap details still use the C09 atlas. Keep the ten final V86 sheets together, plus both curved piping details in the full aircraft.
 
 The saved-art checks exercise the Mac rig. They cannot answer how a new conversion looks or performs in DCS.
+
+## Studio and browser
+
+[Open Tejas Cockpit](../../studio/Open%20Tejas%20Cockpit.command) opens V86 on its own copy. The [four new inspection views](../../studio/edge86_views.py) inherit the same Studio cameras and controls as V85. The [pilot background](../../../evidence/cockpit-17/studio/pilot.off.webp) uses the same [H01 pilot projection](../hardware-h01/photo.py) and six display positions. The [recorded recipe](../../../evidence/cockpit-17/studio/pilot.off.json) uses `pilot.off`, 1552 × 873, 56 samples. Keep that camera fixed when making new inspection views.
+
+From the repository root, verify the committed framing and selections with these commands.
+
+```sh
+.venv/bin/python -B production/flight/visual/cockpit-17/edge_studio.py
+.venv/bin/python -B production/flight/studio/check_selection.py V86
+```
+
+To regenerate these captures **and replace the tracked Studio evidence**, use a dedicated working copy. The browser writes local screenshots under `.research/v86/studio-ui`. Its checker also uses the two launcher logs in `.research/v86/qa`.
+
+```sh
+set -eu
+g="$PWD/.research/v86"
+mkdir -p "$g/qa"
+d=$(mktemp -d "$g/camera-XXXXXX")
+.venv/bin/python -B production/flight/visual/cockpit-17/edge_studio.py --capture "$d/workbench"
+TMPDIR="$d" "production/flight/studio/Open Tejas Studio.command" --v86 --test --browser \
+  > "$g/qa/launcher.out" 2> "$g/qa/launcher.err"
+.venv/bin/python -B production/flight/studio/check_selection.py V86 --capture "$g/qa"
+```
