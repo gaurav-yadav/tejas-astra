@@ -1,0 +1,51 @@
+"""Read-only art extraction from the published V88. No live scene or simulator access."""
+from pathlib import Path
+import sys
+
+import bpy
+
+HERE=Path(__file__).resolve().parent
+sys.path.insert(0,str(HERE))
+import vacant as spec
+from vacant import ROOT,require
+import transfer_cabin as cabin
+
+SOURCE=ROOT/'production/art/Tejas-Mk1/Tejas-Mk1-V88.blend'
+
+
+def main():
+    require(bpy.app.background and {'--factory-startup','--disable-autoexec'}<=set(sys.argv)
+            and not {'-y','--enable-autoexec'}.intersection(sys.argv)
+            and not bpy.data.filepath,'Start in an empty background process')
+    base,forms,geometry,rim=cabin.modules()
+    require(spec.prior.previous.station.forms is forms and spec.prior.previous.station.geometry is geometry,'module paths')
+    base.require=require
+    base.OUTPUT=ROOT/'build/Tejas-Mk1-V88'
+    records=[base.receipt(f'cockpit-{n:02d}') for n in (8,9,10,12,14,17,19,21)]
+    for record in records:
+        cabin.check_counts(record,forms.PREFIX)
+    control,lower,interior=spec.resolve(records,rim)
+    now=records[-1]
+    require(base.digest(ROOT/'Tejas-Mk1.blend')==now['v80'],'V80')
+    require(base.digest(SOURCE)==now['aircraft_sha256'],SOURCE)
+    result=bpy.ops.wm.open_mainfile(filepath=str(SOURCE),load_ui=False,use_scripts=False)
+    require(result=={'FINISHED'} and Path(bpy.data.filepath)==SOURCE and not bpy.data.libraries,SOURCE)
+    scene=bpy.context.scene
+    for version,labels in enumerate((('C08',),('C09',),('C10','C11'),('C12','C13'),
+                                     ('C14','C15'),('C17','C18'),('C19','C20'),('C21','C22')),start=81):
+        parent=now['phase7'] if version==81 else now[f'v{version-1}']
+        for label in labels:
+            require(scene.get(label+' revision')==f'V{version}' and
+                    scene.get(label+' parent')==parent,label)
+    for key in spec.prior.previous.PIPING:
+        data=scene.objects[key].data
+        require(len(data.splines)==1 and len(data.splines[0].points)==3 and
+                abs(data.splines[0].points[1].radius-spec.prior.previous.TAPER)<1.e-6,key)
+    table=cabin.inventory(base,scene,forms,geometry,rim,control,lower,interior)
+    files=cabin.extract(base,control,lower,interior)
+    require(base.digest(SOURCE)==now['aircraft_sha256'],SOURCE)
+    base.publish(table,files)
+
+
+if __name__=='__main__':
+    main()

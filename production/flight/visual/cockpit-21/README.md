@@ -1,0 +1,59 @@
+# V88 · Seat and footwells
+
+[Full V88 aircraft](../../../art/Tejas-Mk1/Tejas-Mk1-V88.blend) · [Review](../../../evidence/cockpit-21/README.md) · [V87 parent](../cockpit-19/README.md) · [C22 surfaces](../cockpit-22/README.md) · [Windows](WINDOWS.md)
+
+The complete V87 file supplies the exterior, cockpit, lighting and animation. [Assembly](build_seat.py) changes two fixed C09 meshes and four C08 and C09 images in a new copy. The modelling, texture adjustments and comparisons are scripted. The choice of profile and finish came from visual checks at the same angles. No live Blender edits were made.
+
+## How to inspect the differences
+
+- [Lap fold](keeper.py) adds a doubled end to the pilot's left webbing and a dark support under the circular fitting. Keep the existing web and clamp. The support settles into the seat and meets the strap end. Inspect the curl and the line where the upper ply returns onto the strap. Take particular care to compare both edges at low angles.
+- [Stick gaiter](drape.py) presses down six of the free rings on the V85 loft. The boot stays fixed around the existing moving band. The settled folds converge unevenly around the front and rear. Three render studies informed that choice. A zero blend retains the reference mesh. The shape at full blend is an artist's interpretation.
+- [The 2019 empty seat](https://x.com/delhidefence/status/1088737396886302725) shows diagonal bunching and overlapping webbing near the round release. The centre stick hides part of the gaiter. The high camera and hard highlights limit estimates of thickness and colour. The two footwells show more muted centres and clearer rims than the earlier paint study. The configuration, exact mounting and age of the fittings are uncertain.
+- [Wear](seat_wear.py) uses the V87 extraction. The [surface notes](../cockpit-22/README.md) describe which colour, height and roughness channels changed. No light, new click target, moving pedal, strap behaviour or interactive release was added.
+
+## Repeat the saved-file checks
+
+Use zsh at the project root with the existing Blender 5.1.1 and project Python. The first extraction produces the V87 inputs needed by the wear tests. Repeating it checks any existing output. Preserve a divergent build separately if the check fails.
+
+```sh
+set -eu
+B=/Applications/Blender.app/Contents/MacOS/Blender
+PY=.venv/bin/python
+F=production/flight/visual
+P="$F/cockpit-08"
+O="$F/cockpit-19"
+V="$F/cockpit-21"
+ART=production/art/Tejas-Mk1
+E=production/evidence/cockpit-21
+"$PY" -B production/check.py --gate 5
+mkdir -p .research
+D=$(mktemp -d "$PWD/.research/c21-XXXXXX")
+echo "Using $D"
+cp Tejas-Mk1.blend "$D/V80.blend"
+cp "$ART/Tejas-Mk1-V87.blend" "$D/V87.blend"
+"$B" -b --factory-startup --disable-autoexec -t 2 --python-exit-code 1 -P "$O/transfer_flanks.py"
+"$PY" -B -m unittest discover -s "$V"
+"$PY" -B "$V/seat_wear.py" "$D/maps"
+lua "$P/r3_probe.lua" > "$D/input.csv"
+cp "$ART/Tejas-Mk1-V88.blend" "$D/trial.blend"
+"$B" -b --factory-startup --disable-autoexec "$D/V80.blend" -t 2 --python-exit-code 1 \
+  -P "$V/check_seat.py" -- "$D/trial.blend" "$D/maps" "$D/input.csv" "$D/audit.json"
+"$B" -b --factory-startup --disable-autoexec "$D/V80.blend" -t 2 --python-exit-code 1 \
+  -P "$P/motion.py" -- "$D/trial.blend" "$D/motion.json"
+cmp "$D/audit.json" "$E/manifest.json"
+cmp "$D/motion.json" "$E/motion.json"
+"$B" -b --factory-startup --disable-autoexec -t 2 --python-exit-code 1 -P "$V/transfer_seat.py"
+```
+
+The two `cmp` checks compare the published aircraft against the checked-in manifests. [Saved-file verification](check_seat.py) checks protected pixels and channels, original objects and curves, UVs, winding, shading, contact with the seat, canopy poses and moving controls. [Additional contact checks](support.py) distinguish the two added shells. The separate timeline comparison uses every authored frame. The image hashes and input trace apply to the exact saved file.
+
+## Make a fresh trial
+
+In a new run, replace the command that copies V88 to `trial.blend` with these two lines. Use the same checks on that trial. Omit both `cmp` lines and the final V88 extraction. Blender saves can have different hashes.
+
+```sh
+"$B" -b --factory-startup --disable-autoexec "$D/V87.blend" -t 2 --python-exit-code 1 -P "$V/build_seat.py" -- "$D/maps" "$D/raw.blend"
+"$PY" -B "$O/compact.py" "$D/raw.blend" "$D/trial.blend"
+```
+
+[Lossless repacking](../cockpit-19/compact.py) uses the existing local `zstd` tool. The published Blender file opens directly. It preserves the 160 decoded blocks of the original save, including the preview and mesh data. [Transfer](transfer_seat.py) lists 50 moving and fixed meshes and writes ten verified maps. [Inventory resolution](vacant.py) follows the seat's history. The boot belongs to the earlier lower assembly. The lap tab is specified by the later upper seat record even though both use C09.
