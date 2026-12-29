@@ -16,9 +16,9 @@ If the stock aircraft fails, record the exact step and diagnose that before attr
 
 ## What the project provides
 
-The next dependency is a separate, permitted test aircraft with a working player slot. This checkout supplies neither that package nor test missions. If you have no suitable example, record the missing dependency at step 2. You can still test installed exporter tools with their own samples at step 4. Tejas flight and takeoff come later.
+After the stock check, open the [Phase 7 R3 installation guide](production/flight/windows/phase7/README.md). With DCS closed, check for existing TejasV80 folders before copying the supplied module and missions into Saved Games. Start with the runway mission, then try the air start and approach. Close DCS between builds to release the GPU and preserve each log before relaunching.
 
-**What's ready** · V80 is the packed aircraft for Blender. The [complete Phase 7 preview](production/evidence/cockpit-07/ASSEMBLY.md) reproduces the approved cockpit on a V80 copy. It is optional for inspection. Skip it for the stock test. The nine-file Lua tree is an input experiment. It does not register a player aircraft. We still need a working flight provider, live indications and an exported model. Do not install the input study as a mod.
+The player package includes both exported models, live displays and the provisional DCS simple flight model. The [Blender assembly](production/evidence/cockpit-07/ASSEMBLY.md) is optional. Keep the earlier nine-file input experiment out of the installed module.
 
 ## Open this checkout
 
@@ -42,6 +42,8 @@ The [starter](production/flight/windows/start.py) checks V80 against the saved r
 **Optional Blender test.** Follow the [installed Blender check](production/flight/WINDOWS.md#check-v80-in-the-installed-blender) to compare frame 1 with the Mac inventory on a temporary V80 copy. Record the version and result. Skip this step for the stock flight.
 
 ## Work down this card
+
+For an existing R3 installation, repeat steps 1, 6 and 7. Use steps 2–5 to isolate a regression or validate a new export. Record physical inputs separately from the [scripted tests](production/flight/windows/phase7/README.md#r3-handling-checks).
 
 | Order | Run | Evidence to keep in the local run |
 | --- | --- | --- |

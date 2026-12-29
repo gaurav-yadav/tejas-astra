@@ -2,13 +2,13 @@
 
 **[Start on Windows](WINDOWS_START.md)** · [Blender master](Tejas-Mk1.blend) · [Complete Phase 7 preview](production/evidence/cockpit-07/ASSEMBLY.md) · [Mac Studio](production/flight/studio/TOUR.md) · [Checks and limits](production/flight/MAC_CLOSEOUT.md)
 
-**LA-5097** is a fictional single-seat Indian Air Force Tejas Mk1 for visual development. This repository contains the packed Blender aircraft, cockpit studies and an offline control preview. The first Windows task is a stock DCS test. A flyable Tejas package, exported model and live simulator instruments are still missing.
+**LA-5097** is a fictional single-seat Indian Air Force Tejas Mk1. The [Phase 7 R3 single-player build](production/flight/windows/phase7/README.md) includes the V80 exterior, pilot cockpit, live instruments and three Caucasus missions. The packed Blender master and offline previews remain available separately.
 
 [![LA-5097 parked with canopy shut and tanks hidden](production/evidence/cockpit-07/aircraft/frames/parked.saved.webp)](production/evidence/cockpit-07/aircraft/frames/parked.saved.webp)
 
 | What you want to see | Start here |
 | --- | --- |
-| First Windows session | Use [main and the session card](WINDOWS_START.md). The stock test can begin with DCS alone. For source checks, use the [smaller checkout](production/flight/WINDOWS.md#fresh-checkout) or the [offline source ZIP](production/flight/WINDOWS.md#offline-source-copy) from the Mac. |
+| Fly in DCS | Start with the [Windows checks](WINDOWS_START.md), then follow the [installation and mission guide](production/flight/windows/phase7/README.md). See the [handling results and lessons](production/flight/windows/phase7/README.md#r3-handling-checks) before testing a controller. |
 | Aircraft and authored animation | Open [Tejas-Mk1.blend](Tejas-Mk1.blend). V80 is the only master. It includes the H01 cockpit and synthetic displays. |
 | Approved cockpit on the whole aircraft | Follow the [assembly instructions](production/evidence/cockpit-07/ASSEMBLY.md#make-the-copy). The builder reproduces the selected finish from `6f1636a3` on a separate V80 copy. The local output stays out of Git. |
 | Interactive walkthrough | Follow [six stops in Mac Studio](production/flight/studio/TOUR.md). It connects a browser and Lua to a temporary V80 copy. The screen readings and grip motion belong to this local demonstration. |
@@ -19,7 +19,7 @@
 
 **Exterior revision** · 25 December 2026 · [Compare V79 and V80](production/evidence/mk1-exterior/review.html#V80/low37/pair) · [Evidence and limits](production/evidence/mk1-exterior/log/V80.md) · [Full-size still](production/evidence/mk1-exterior/frames/V80/low37.webp)
 
-<!-- Summary --> Both closed cover halves now have a longer lower edge and a softer turn into the rear split. The lower tab still appears farther forward in the port view. The 16 matched pairs include the unmodified open option. The fictional IAF aircraft **LA-5097** retains the H01 cockpit and illustrative motion. DCS export and first flight remain open.
+<!-- Summary --> Both closed cover halves now have a longer lower edge and a softer turn into the rear split. The lower tab still appears farther forward in the port view. The 16 matched pairs include the unmodified open option. The fictional IAF aircraft **LA-5097** retains the H01 cockpit and illustrative motion. The Windows build adds a playable export. Runway takeoff and a complete pilot-flown circuit still need verification.
 
 ## Open the aircraft
 

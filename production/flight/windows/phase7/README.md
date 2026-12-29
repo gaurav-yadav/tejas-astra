@@ -37,3 +37,13 @@ With the same revised pitch settings, a 40% to 72.5% throttle step produced 95.9
 The scripted approach test reached ground contact at 58.05 s and zero ground speed at 78.05 s with unchanged DCS life (16). The retraction command at 85 s left all three legs extended. Automated controls were confined to a separate test installation.
 
 For an offline regression check, run `lua production/flight/windows/phase7/test_controls.lua` from the repository root with Lua 5.1 or replace `lua` with the DCS Lua interpreter. It exercises the live display controller with synthetic sensor values, including simultaneous pitch and roll.
+
+## Lessons for the next build
+
+- **Measure at release and after settling.** Doubling `kjz` from 0.00125 had no measurable effect in the eight-pulse comparison, so R3 keeps the original value. Changing `Mzalfa` from 4 to 8 and `Mzalfadt` from 0.7 to 1.25 improved separation between quarter and half stick near 240 kt. Retest both inputs at the same higher speed and trim before changing pitch again.
+- **Check roll stopping distance in degrees.** Increasing `kjx` from 2.5 to 7.5 put more of the bank change inside the commanded interval. The final bank angle alone would have hidden the improvement.
+- **Check the input and the moving parts separately.** On this DCS profile, `getStickRollPosition` supplied pitch and `getStickPitchPosition` supplied roll. Verify both signs after a DCS update. Compare surface travel to the starting trim, which can be nonzero. All 64 surface checks passed across eight pulses, four elevons and two speed ranges. The move from 20 to 50 Hz reduced observed surface delay from 80 to 40 ms.
+- **Separate power mapping from engine timing.** R3 moves `MaksRUD` from 0.85 to 0.80 and `ForsRUD` from 0.90 to 0.88. The measured throttle step ended below both thresholds. Test the upper range separately and record lever position, indicated RPM and speed together.
+- **Verify a clean package before launch.** Removing unused DDS files exposed a copy step that depended on an existing texture directory. Create `Textures` explicitly and check for 40 PNGs, two EDM models and 35 Lua files. The player build contains 84 module files and three missions. Exclude the temporary `qa_axes.lua` controller and its registration. Launch the runway mission once more after removing automation and compare the log against the stock run.
+
+For the next manual run, record the physical controller, bindings, axis curves and trim. Compare F1 stick movement and F2 elevon direction on each axis, then check release and centring. Record runway takeoff, sustained climb, circuit, touchdown and full stop in one flight. Keep raw logs and screenshots local and close DCS when testing ends.
