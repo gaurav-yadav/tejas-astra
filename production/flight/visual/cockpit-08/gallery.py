@@ -100,7 +100,7 @@ def preview(src, dst, size):
     return digest
 
 
-def plate(src, out):
+def plate(src, out, asset=ASSET):
     """Use the H01 projection so all six browser overlays still land on the glass."""
     folder = out / 'studio'
     dest = folder / 'pilot.off.webp'
@@ -108,7 +108,7 @@ def plate(src, out):
     recipe = REVIEW.parent / 'hardware-h01/study.json'
     original = json.loads(recipe.read_text(encoding='utf-8'))['capture_recipes']['pilot/day']
     info = json.loads((src.with_suffix('.json') if src else index).read_text(encoding='utf-8'))
-    require(info['source'] == sha(ASSET) and info['style'] == 'off' and info['view'] == 'pilot',
+    require(info['source'] == sha(asset) and info['style'] == 'off' and info['view'] == 'pilot',
             'Wrong browser image')
     expected = dict(original, samples=info['recipe']['samples'])
     require(info['recipe'] == expected and expected['size'] == [1552, 873], 'Wrong browser camera')
@@ -120,7 +120,7 @@ def plate(src, out):
     with Image.open(dest) as im:
         require(im.size == tuple(expected['size']) and sha(dest) == info['webp'], dest)
         im.load()
-    print('PASS V81 Studio screen background at H01 projection')
+    print('PASS', asset.stem, 'Studio screen background at H01 projection')
 
 
 def studio(src, out):

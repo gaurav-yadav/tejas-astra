@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Tejas Mk1 · V82 grip travel</title>
+<style>
+:root {
+  color-scheme:dark;
+  --line:#2d3941;
+  --low:#abbcc5;
+  --mint:#9ce5d2;
+  --warm:#f1c890;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:#0b1014;
+  color:#edf3f5;
+}
+* {box-sizing:border-box}
+body,h1,p,figure {margin:0}
+main,header>div {width:min(96%,1840px);margin:auto}
+header {background:#10171c;border-bottom:1px solid var(--line)}
+.row,nav,.group,.brand,figcaption {display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.row,figcaption {justify-content:space-between;padding:12px 0}
+.brand {font-weight:650;font-size:17px}
+svg,a {color:var(--mint)}
+a {text-underline-offset:.21em;text-decoration-thickness:1px}
+a:hover {color:white}
+small,#index,figcaption {font:12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+small {color:var(--low);padding-left:12px;border-left:1px solid #45525c}
+#index,#notice {color:var(--warm)}
+h1 {font-size:clamp(21px,2vw,30px);letter-spacing:-.035em;line-height:1.2}
+button,.group {background:#131b21;border:1px solid var(--line);border-radius:8px}
+.group {gap:2px;padding:3px}
+button {color:var(--low);font:inherit;font-size:14px;font-weight:550;padding:9px 12px;cursor:pointer}
+.group button {border-color:transparent;border-radius:6px}
+button:hover {background:#223139;color:white}
+.group [aria-pressed=true] {background:#1c3633;color:var(--mint);border-color:#355651}
+:focus-visible {outline:3px solid var(--warm);outline-offset:2px}
+#pose {font:14px var(--mono);color:var(--mint)}
+.scrub {display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;border-block:1px solid var(--line);padding:10px 0}
+input {width:100%;margin:0;height:34px;accent-color:var(--mint);cursor:ew-resize}
+#stage {display:grid;grid-template-columns:1fr 1fr;gap:12px;position:relative}
+figure {min-width:0}
+.view {aspect-ratio:16/9;background:#05090c;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+img {display:block;width:100%;height:100%;object-fit:contain}
+#notice {position:absolute;inset:44px 0 0;display:grid;place-content:center;text-align:center;pointer-events:none}
+#notice:empty {display:none}
+footer {color:var(--low);font-size:14px}
+footer p {margin-top:10px}
+@media (max-width:800px) {
+  #stage {grid-template-columns:1fr;gap:0}
+  .scrub {gap:5px}
+  button {padding:9px}
+  #notice {inset:0;margin:auto;height:fit-content;background:#10171c;padding:8px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 42 40" aria-hidden="true">
+        <path d="M21 1L41 36 25 31 21 39 17 31 1 36Z" fill="currentColor"/>
+        <path d="M21 10V35M8 31L21 24 34 31" stroke="#101c28" stroke-width="2"/>
+      </svg>
+      Tejas Mk1 <small>C09 &nbsp; / &nbsp; V82</small>
+    </div>
+    <nav><a href="studio/stick-travel.webp">Neutral view ↗</a><a href="README.md">README</a></nav>
+  </div>
+</header>
+<main>
+  <div class="row">
+    <h1>Centre grip travel</h1>
+    <div class="group" role="group" aria-label="Pose path">
+      <button data-path="pitch" aria-pressed="true">Pitch</button>
+      <button data-path="left" aria-pressed="false">Pull + left roll</button>
+      <button data-path="right" aria-pressed="false">Pull + right roll</button>
+    </div>
+  </div>
+  <div class="scrub">
+    <button id="prev" aria-label="Previous pose">←</button>
+    <input id="travel" type="range" min="0" max="8" step="1" value="4" aria-label="Art pose index">
+    <button id="next" aria-label="Next pose">→</button>
+  </div>
+  <div class="row">
+    <div class="group" role="group" aria-label="Jump to pose">
+      <button id="start">Full push</button>
+      <button id="neutral">Neutral</button>
+      <button id="end">Full pull</button>
+    </div>
+    <div class="row"><span id="index"></span><output id="pose" for="travel"></output></div>
+  </div>
+  <section id="stage" aria-label="Fixed cameras">
+    <figure>
+      <figcaption>Side <a target="_blank" rel="noopener" aria-label="Side at full size">Full size ↗</a></figcaption>
+      <div class="view"></div>
+    </figure>
+    <figure>
+      <figcaption>Elevated <a target="_blank" rel="noopener" aria-label="Elevated at full size">Full size ↗</a></figcaption>
+      <div class="view"></div>
+    </figure>
+    <p id="notice" role="status"></p>
+  </section>
+  <footer>
+    <div class="row">
+      <p>Follow the five grip parts past the centre display and striped loop. Check the lower collar against the fixed gaiter.</p>
+      <p>← → Step &nbsp; · &nbsp; Home / End &nbsp; Endpoints &nbsp; · &nbsp; N &nbsp; Neutral</p>
+    </div>
+    <p>Percentages show normalized art poses. Negative pitch pushes forward and positive pitch pulls back. Negative roll goes left and positive roll goes right.</p>
+    <p>Cold Workbench stills cover nine poses per path. DCS behaviour and contact between samples remain unverified.</p>
+  </footer>
+</main>
+<script>
+const slider = document.querySelector('#travel')
+const paths = document.querySelectorAll('[data-path]')
+const views = document.querySelectorAll('.view')
+const links = document.querySelectorAll('figure a')
+const notice = document.querySelector('#notice')
+const start = document.querySelector('#start')
+const end = document.querySelector('#end')
+let path = 'pitch'
+let revision = 0
+
+function percent(value) {
+  return (value > 0 ? '+' : '') + value + '%'
+}
+
+async function show(index) {
+  slider.value = index
+  index = slider.valueAsNumber
+  const request = ++revision
+  const pitch = path === 'pitch' ? (index - 4) * 25 : index * 12.5
+  const roll = path === 'pitch' ? 0 : path === 'left' ? -pitch : pitch
+  const label = 'Pitch ' + percent(pitch) + ' · Roll ' + percent(roll)
+  document.querySelector('#index').textContent = 'Index ' + index + ' / 8'
+  document.querySelector('#pose').textContent = label
+  slider.setAttribute('aria-valuetext', 'Index ' + index + ', ' + label)
+
+  views.forEach(view => view.replaceChildren())
+  links.forEach(link => link.removeAttribute('href'))
+  notice.textContent = 'Loading both views…'
+  const images = ['side', 'high'].map(angle => {
+    const image = new Image()
+    image.alt = (angle === 'side' ? 'Side' : 'Elevated') + ' view · ' + label
+    image.src = './travel/' + angle + '-' + path + '-' + index + '.webp'
+    return image
+  })
+  const results = await Promise.allSettled(images.map(image => image.decode()))
+  if (request !== revision) return
+
+  const missing = images.filter((image, i) => results[i].status === 'rejected')
+  if (missing.length) {
+    notice.textContent = 'Unavailable · ' + missing.map(image => image.getAttribute('src').split('/').pop()).join(' · ')
+    return
+  }
+  notice.textContent = ''
+  images.forEach((image, i) => {
+    views[i].replaceChildren(image)
+    links[i].href = image.getAttribute('src')
+  })
+}
+
+function neutral() {
+  show(path === 'pitch' ? 4 : 0)
+}
+
+for (const button of paths) {
+  button.onclick = () => {
+    path = button.dataset.path
+    paths.forEach(item => item.setAttribute('aria-pressed', item === button))
+    start.hidden = path !== 'pitch'
+    end.textContent = path === 'pitch' ? 'Full pull' : 'Full pull + ' + path + ' roll'
+    neutral()
+  }
+}
+slider.oninput = () => show(slider.valueAsNumber)
+document.querySelector('#prev').onclick = () => show(slider.valueAsNumber - 1)
+document.querySelector('#next').onclick = () => show(slider.valueAsNumber + 1)
+document.querySelector('#neutral').onclick = neutral
+start.onclick = () => show(0)
+end.onclick = () => show(8)
+document.addEventListener('keydown', event => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
+  switch (event.key.toLowerCase()) {
+    case 'arrowleft': show(slider.valueAsNumber - 1); break
+    case 'arrowright': show(slider.valueAsNumber + 1); break
+    case 'home': show(0); break
+    case 'end': show(8); break
+    case 'n': neutral(); break
+    default: return
+  }
+  event.preventDefault()
+})
+neutral()
+</script>
+</body>
+</html>

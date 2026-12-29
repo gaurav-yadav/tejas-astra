@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {join} from "node:path";
 import {existsSync,writeFileSync,readFileSync,copyFileSync} from "node:fs";
-import {views,c08Views} from "../testbench/web/studio.mjs";
+import {views,cameraNames,c09Views} from "../testbench/web/studio.mjs";
 
 export async function testLive({js,click,until,shot,sleep,key},folder) {
   const file=join(folder,"studio.json");
@@ -29,12 +29,13 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
     copyFileSync(join(folder,"viewport.png"),join(output,name+".png"));
   }
   await until("document.querySelector('#studioPanel')");
-  const v81 = process.env.TEJAS_V81 === "1";
+  const revision = process.env.TEJAS_AIRCRAFT;
+  const art = ["V81","V82"].includes(revision);
   await until("document.querySelector('.pitPhoto').naturalWidth === 1552");
   assert.deepEqual(await js(`(() => {
     const image = document.querySelector(".pitPhoto");
     return [new URL(image.currentSrc).pathname, image.naturalHeight, document.querySelector("#aircraftName").textContent];
-  })()`),[v81 ? "/pilot-v81.webp" : "/pilot.webp",873,v81 ? "LA-5097 · V81" : "LA-5097"]);
+  })()`),[art ? `/pilot-${revision.toLowerCase()}.webp` : "/pilot.webp",873,art ? `LA-5097 · ${revision}` : "LA-5097"]);
   const base=await wait(s=>s.linked && new Set(s.faces).size===3);
   assert.equal(base.view,"Pilot");
   const duration=Number(process.env.TEJAS_MINUTES||0);
@@ -95,16 +96,24 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
   }
   await shot("camera",1400,1080);
   await snap("Pilot");
-  const cameras=v81 ? [...views,...c08Views] : views;
+  const cameras=cameraNames(revision);
   assert.deepEqual(await js("[...studioView.options].map(o=>o.value)"),cameras);
   const eyes=new Set();
   for (const name of cameras.slice(1)) {
     await select(name);
-    if (c08Views.includes(name)) {
+    if (!views.includes(name)) {
       const {lens,clip,eye}=read().c08;
-      assert.ok(clip>0 && clip<.002 && lens>=13 && lens<=41);
+      assert.ok(clip>0 && clip<.002 && lens>=(name==="Vacant seat"?8:13) && lens<=41);
       assert.ok(eye.length===3 && eye.every(Number.isFinite));
       eyes.add(eye.join(","));
+      if (c09Views.includes(name)) {
+        const selected=await js("studioView.value");
+        assert.equal(selected,name);
+        const data=read();
+        assert.equal(data.view,selected);
+        await shot("selected-"+name.toLowerCase().replaceAll(" ","-"),1400,1080);
+        console.error("STUDIO ANGLE",JSON.stringify({revision,selected,view:data.view,eye,clip,lens}));
+      }
     } else if (views.indexOf(name)<6) await snap(name.replaceAll(" ","-"));
   }
   assert.equal(eyes.size,cameras.length-views.length);

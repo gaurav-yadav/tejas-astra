@@ -47,6 +47,19 @@ cp "$A/Tejas-Mk1-V82.blend" "$D/trial.blend"
 
 Both checks start from an isolated V80 copy to satisfy the inherited baseline guard. The C09 parent comparison opens V81, then the candidate. The timeline check samples every authored frame against V80. A new Blender save can have different bytes. The recipe checks the reopened data of a trial, while the [manifest](../../../evidence/cockpit-09/manifest.json) and [timeline](../../../evidence/cockpit-09/motion.json) identify one specific saved file. Recreate the images when changing the input. A different image writer or font rasterizer can change packed hashes.
 
+## Studio on the saved release
+
+Use the [V82 launcher](../../studio/Open%20Tejas%20V82.command) or the [walkthrough](../../studio/TOUR.md). A temporary copy carries the live displays and control movement. The launcher validates the named release and its copy. If a session copy changes, it is left in place. The same commands with `--v81` or with no version flag select the earlier V81 or V80 respectively.
+
+```sh
+node production/flight/live3d/run.mjs --studio --v82 --test --browser
+node production/flight/live3d/run.mjs --studio --v82 --test --browser --tour-test
+"$PY" -B "$Q/preview.py"
+"$PY" -B "$Q/sweep.py"
+```
+
+The last two commands check the [Workbench captures](../../../evidence/cockpit-09/studio/workbench.json) and [travel pairs](../../../evidence/cockpit-09/travel.json) without launching Blender. The `--capture` option takes a new scratch folder and republishes the corresponding images beside those records. Use that option only to refresh the release. The full browser test records the four added camera selections and Blender positions under `.research/v82/studio-ui/` and in the test output. The [browser record](../../../evidence/cockpit-09/studio/browser.json) pairs those readings with the four selection images.
+
 ## Capture a visual comparison
 
 [study.py](study.py) extends the C08 renderer. Its jobs are grouped by subject. Run identical arguments in a new background process for each aircraft. A small local example follows.

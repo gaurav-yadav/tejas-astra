@@ -9,6 +9,14 @@ export const c08Views = Object.freeze([
   "Look down", "Throttle grip", "Throttle slot", "Footwells", "Left console", "Right console", "Right rail"
 ]);
 
+export const c09Views = Object.freeze(["Centre grip","Stick travel","Lap straps","Vacant seat"]);
+
+export function cameraNames(revision) {
+  if (revision === "V82") return [...views,...c08Views,...c09Views];
+  if (revision === "V81") return [...views,...c08Views];
+  return views;
+}
+
 function element(tag, id, text) {
   const node = document.createElement(tag);
   if (id) node.id = id;
@@ -16,8 +24,8 @@ function element(tag, id, text) {
   return node;
 }
 
-export function studio({sendView, v81=false}) {
-  const options = v81 === true ? [...views, ...c08Views] : views;
+export function studio({sendView, revision}) {
+  const options = cameraNames(revision);
   const cockpit = document.getElementById("cockpit");
   const panel = element("section", "studioPanel");
   const controls = element("div", "studioControls");

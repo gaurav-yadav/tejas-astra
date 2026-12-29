@@ -6,7 +6,7 @@ import {request} from "node:http";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
 import {startPreview} from "../live3d/stream.mjs";
-import {views,c08Views} from "../testbench/web/studio.mjs";
+import {views,c08Views,c09Views} from "../testbench/web/studio.mjs";
 
 // Distinguish all seven tiles in the five-square RGBA atlas, including all bytes.
 const size = 5 * 256 * 256 * 4;
@@ -16,7 +16,7 @@ const b = Buffer.from(a);
 b[0] ^= 255;
 b[size-1] ^= 255;
 
-async function exercise(enabled,v81=false) {
+async function exercise(enabled,revision) {
   const dir = mkdtempSync(join(tmpdir(),"tejas-studio-http-"));
   const path = name => join(dir,name);
   const json = name => JSON.parse(readFileSync(path(name),"utf8"));
@@ -24,11 +24,14 @@ async function exercise(enabled,v81=false) {
   const checkScreen = expected => assert.ok(screen().equals(expected), "Unexpected display bytes");
   let preview, upload;
   try {
-    preview = await startPreview(dir, undefined, enabled, v81);
+    preview = await startPreview(dir, undefined, enabled, revision);
     const {base} = preview;
     assert.match(base,/^http:\/\/127\.0\.0\.1:\d+$/);
-    // The real V81 browser test checks the image. A V80-only checkout can omit it.
-    if (!v81) assert.equal((await fetch(base + "/pilot-v81.webp", {method:"HEAD"})).status,404);
+    // The full browser run also checks the active image dimensions and decode.
+    for(const id of ["V81","V82"]) {
+      const endpoint=base+"/pilot-"+id.toLowerCase()+".webp";
+      if(id!==revision) assert.equal((await fetch(endpoint,{method:"HEAD"})).status,404);
+    }
     async function post(route, body, headers, status) {
       const response = await fetch(base + route, {
         method:"POST", body, headers:{Origin:base,...headers},
@@ -99,14 +102,15 @@ async function exercise(enabled,v81=false) {
     assert.notEqual(first.id,second.id);
     assert.equal(first.studio,true);
     assert.equal(second.studio,false);
-    assert.equal(first.v81,v81 ? true : undefined);
-    assert.equal(second.v81,undefined);
+    assert.equal(first.revision,revision);
+    assert.equal(second.revision,undefined);
     assert.equal((await step(second.id,-1)).roll,-1);
     assert.equal(json("pose.json").state.roll,0.5);
     let serial=0;
-    for (const name of c08Views) {
-      await view(first.id,name,v81 ? 200 : 400);
-      if (v81) assert.deepEqual(json("camera.json"),{view:name,serial:++serial});
+    for (const name of [...c08Views,...c09Views]) {
+      const allowed = revision && (c08Views.includes(name) || revision==="V82");
+      await view(first.id,name,allowed ? 200 : 400);
+      if (allowed) assert.deepEqual(json("camera.json"),{view:name,serial:++serial});
       await view(second.id,name,400);
     }
     for (const name of views) {
@@ -192,7 +196,8 @@ async function exercise(enabled,v81=false) {
 }
 
 await exercise(true);
-await exercise(true,true);
+await exercise(true,"V81");
+await exercise(true,"V82");
 await exercise(false);
-console.log("PASS studio HTTP · " + views.length + " cameras plus "+ c08Views.length +" on V81, exact RGBA bytes, malformed requests, origin, " +
+console.log("PASS studio HTTP · " + views.length + " cameras plus "+ c08Views.length +" on V81 and "+c09Views.length+" more on V82, exact RGBA bytes, malformed requests, origin, " +
   "tab isolation, stale upload, fresh owner and ordinary preview");

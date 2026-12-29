@@ -27,20 +27,25 @@ def check_copy():
     path = Path(bpy.data.filepath).resolve()
     root = Path(__file__).resolve().parents[3]
     args = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
-    if "--v81" in args or path.name == "V81-live.blend":
-        original = root / "production/art/Tejas-Mk1/Tejas-Mk1-V81.blend"
-        manifest = root / "production/evidence/cockpit-08/manifest.json"
-        if (args[1:] not in (["--studio", "--v81"], ["--studio", "--v81", "--observe"])
-                or path != Path(args[0]) / "V81-live.blend"
+    releases = {"V81": "cockpit-08", "V82": "cockpit-09"}
+    revision = path.name.removesuffix("-live.blend")
+    if revision in releases or any(arg.startswith("--v8") for arg in args):
+        if revision not in releases:
+            raise RuntimeError("Studio aircraft does not match the requested revision.")
+        flag = "--" + revision.lower()
+        original = root / f"production/art/Tejas-Mk1/Tejas-Mk1-{revision}.blend"
+        manifest = root / "production/evidence" / releases[revision] / "manifest.json"
+        if (args[1:] not in (["--studio", flag], ["--studio", flag, "--observe"])
+                or path != Path(args[0]) / f"{revision}-live.blend"
                 or path.parent.parent != root / ".research/phase5"
                 or not path.parent.name.startswith("session-")
                 or any(p.resolve() != p or not p.is_file() or p.stat().st_nlink != 1
                        for p in (Path(bpy.data.filepath), original, manifest))
                 or path.samefile(original) or path.samefile(root / "Tejas-Mk1.blend")):
-            raise RuntimeError("Expected an isolated V81 Studio copy.")
+            raise RuntimeError(f"Expected an isolated {revision} Studio copy.")
         expected = json.loads(manifest.read_text())["aircraft_sha256"]
         if not (sha256(path.read_bytes()).hexdigest() == expected == sha256(original.read_bytes()).hexdigest()):
-            raise RuntimeError("V81 aircraft or copy differs from the cockpit-08 manifest.")
+            raise RuntimeError(f"{revision} aircraft or copy differs from the {releases[revision]} manifest.")
         return path
     if (path.name != "V80-live.blend" or not any(path.is_relative_to(root / ".research" / p)
             for p in ("phase4","phase5"))

@@ -2,7 +2,22 @@
 
 [Full V82 aircraft](../../art/Tejas-Mk1/Tejas-Mk1-V82.blend) · [Rebuild](../../flight/visual/cockpit-09/README.md) · [Windows transfer](../../flight/visual/cockpit-09/WINDOWS.md) · [V81 parent](../cockpit-08/README.md) · [Original DCS views](../dcs-v80-phase7-r3/README.md)
 
-**Branch checkpoint** · Saved Blender artwork and offline checks. Matched rendering and visual review are in progress. The game module remains R3.
+**Branch checkpoint** · Saved aircraft, [Studio](../../flight/studio/TOUR.md) and [paired travel viewer](travel.html). The high-resolution Cycles comparison is in progress. The game module remains R3.
+
+## Studio and motion
+
+Open [Centre grip travel](travel.html) in a browser. Pitch has nine stops from full push to full pull. Pull with roll has nine stops on each side, including neutral. The two cameras share the same five moving transforms at each stop. Three paths yield 25 distinct poses because neutral repeats. [Travel record](travel.json).
+
+The Mac launcher offers 34 cameras. The four new ones use art inspection positions. **Vacant seat** uses a wide lens to include the headrest and cushion. For proportions use the seated angle in the Cycles gallery. The browser plate stays still as the browser canvases update. The Blender grip responds to inputs.
+
+| Camera | Browser selection | Cold Blender view |
+| --- | --- | --- |
+| Centre grip | [Selected](studio/selected-centre-grip.webp) | [Switch face](studio/centre-grip.webp) |
+| Stick travel | [Selected](studio/selected-stick-travel.webp) | [Neutral](studio/stick-travel.webp) |
+| Lap straps | [Selected](studio/selected-lap-straps.webp) | [Pan and fittings](studio/lap-straps.webp) |
+| Vacant seat | [Selected](studio/selected-vacant-seat.webp) | [Full seat](studio/vacant-seat.webp) |
+
+The [browser selections](studio/browser.json) and [Workbench captures](studio/workbench.json) came from separate sessions on the same saved aircraft. The four camera names, lens settings, near clips and eye positions match. Cold Workbench stills show solid shading with textures and unpowered displays. The [browser plate](studio/pilot.off.webp) keeps the established front-panel projection.
 
 ## What to look for
 

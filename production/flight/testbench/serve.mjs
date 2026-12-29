@@ -7,6 +7,11 @@ import { pathToFileURL } from "node:url";
 import { openChannel } from "./channel.mjs";
 import { archive } from "./archive.mjs";
 
+const plates = new Map([
+  ["V81", ["/pilot-v81.webp","../../evidence/cockpit-08/studio/pilot.off.webp"]],
+  ["V82", ["/pilot-v82.webp","../../evidence/cockpit-09/studio/pilot.off.webp"]]
+]);
+
 const files = new Map([
   ["/sound-controls.css", ["web/sound-controls.css", "text/css"]],
   ["/sound-controls.mjs", ["web/sound-controls.mjs", "text/javascript"]],
@@ -119,8 +124,9 @@ export async function start(lua = runtime(), {onState, onClose, leaseMs, studio}
     }
     if ("http://" + req.headers.host !== base) return send(403, "Local requests only");
     if (req.method === "GET" && req.url === "/archive.json") return send(200, archive());
-    if (studio?.v81 && req.url === "/pilot-v81.webp" && ["GET", "HEAD"].includes(req.method)) {
-      return asset(req, res, ["../../evidence/cockpit-08/studio/pilot.off.webp", "image/webp"]);
+    const plate = plates.get(studio?.revision);
+    if (plate && req.url === plate[0] && ["GET", "HEAD"].includes(req.method)) {
+      return asset(req, res, [plate[1], "image/webp"]);
     }
     if (["GET", "HEAD"].includes(req.method) && files.has(req.url)) {
       return asset(req, res, files.get(req.url));
@@ -167,7 +173,7 @@ export async function start(lua = runtime(), {onState, onClose, leaseMs, studio}
         session.busy = false;
         const linked = studio?.owns(id);
         return send(200, { id, catalog, panel, version: lua.version, state, leaseMs, studio:linked,
-          ...(linked && studio.v81 ? {v81:true} : {}) });
+          ...(linked && plate ? {revision:studio.revision} : {}) });
       } catch (error) {
         remove(id);
         throw error;

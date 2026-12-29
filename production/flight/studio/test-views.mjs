@@ -1,6 +1,6 @@
 // Standalone Node interaction checks for the browser camera strip.
 import assert from "node:assert/strict";
-import {studio, views, c08Views} from "../testbench/web/studio.mjs";
+import {studio, views, c08Views, c09Views} from "../testbench/web/studio.mjs";
 
 const expected = [
   "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
@@ -134,7 +134,7 @@ for (const name of expected.slice(5)) {
 assert.ok(Object.isFrozen(c08Views));
 assert.deepEqual(c08Views,["Look down","Throttle grip","Throttle slot","Footwells","Left console","Right console","Right rail"]);
 cockpit.children = [layout];
-studio({v81:true, sendView:async name=>sent.push(name)});
+studio({revision:"V81", sendView:async name=>sent.push(name)});
 const extended = byId("studioView");
 assert.deepEqual(extended.children.map(item=>item.value),[...expected,...c08Views]);
 assert.deepEqual(byId("studioQuick").children.map(b=>b.dataset.studioView),expected.slice(0,5));
@@ -143,4 +143,15 @@ for (const name of c08Views) {
   await extended.onchange();
   assert.equal(sent.at(-1),name);
 }
-console.log("PASS studio · 23 V80 and 30 V81 views, 5 shortcuts, focus guards, pending, failure and retry");
+cockpit.children = [layout];
+assert.ok(Object.isFrozen(c09Views));
+assert.deepEqual(c09Views,["Centre grip","Stick travel","Lap straps","Vacant seat"]);
+studio({revision:"V82",sendView:async name=>sent.push(name)});
+const newer=byId("studioView");
+assert.deepEqual(newer.children.map(item=>item.value),[...expected,...c08Views,...c09Views]);
+for (const name of c09Views) {
+  newer.value=name;
+  await newer.onchange();
+  assert.equal(sent.at(-1),name);
+}
+console.log("PASS studio · 23 V80, 30 V81 and 34 V82 views, 5 shortcuts, focus guards, pending, failure and retry");

@@ -17,7 +17,7 @@ folder = Path(args[0]).resolve()
 rig = Rig()
 assert rig.path.parent == folder
 reader = Receiver(rig, folder, '--observe' in args)
-revision = 'V81' if '--v81' in args else 'V80'
+revision = rig.path.name.removesuffix('-live.blend')
 
 
 class TJ_OT_Frame(bpy.types.Operator):
@@ -80,6 +80,9 @@ studio = None
 if '--studio' in args:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'studio'))
     from viewport import Studio
+    if revision == "V82":
+        from seat_views import register
+        register(rig)
     studio = Studio(rig, reader, areas)
 
 

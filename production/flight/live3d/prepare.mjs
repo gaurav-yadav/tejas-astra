@@ -11,57 +11,63 @@ function isolatedFile(path) {
   assert.ok(stat.isFile() && stat.nlink===1,"Expected an unaliased regular file");
 }
 
+const approved = new Map([["V81","cockpit-08"],["V82","cockpit-09"]]);
+
 export function aircraft(root,args) {
-  if (!args.includes("--v81")) {
+  const model=args.find(arg=>/^--v\d+$/i.test(arg));
+  if (!model) {
     const log=join(root,"production/evidence/mk1-exterior/log/V80.json");
     return {original:join(root,"Tejas-Mk1.blend"),source:JSON.parse(readFileSync(log)).saved};
   }
+  const revision=model.slice(2).toUpperCase();
+  assert.ok(approved.has(revision) && model===model.toLowerCase(),"Unknown Studio aircraft");
   const flags=new Set(args);
-  const permitted=new Set(["--studio","--v81","--test","--browser","--tour-test"]);
+  const permitted=new Set(["--studio",model,"--test","--browser","--tour-test"]);
   assert.ok(flags.has("--studio") && args.length===flags.size && args.every(k=>permitted.has(k))
     && (!flags.has("--browser") || flags.has("--test"))
     && (!flags.has("--tour-test") || flags.has("--browser")),
-    "Use --studio --v81, optionally with --test, --test --browser or --test --browser --tour-test");
-  const original=join(root,"production/art/Tejas-Mk1/Tejas-Mk1-V81.blend");
-  const manifest=join(root,"production/evidence/cockpit-08/manifest.json");
+    `Use --studio ${model}, optionally with --test, --test --browser or --test --browser --tour-test`);
+  const original=join(root,`production/art/Tejas-Mk1/Tejas-Mk1-${revision}.blend`);
+  const manifest=join(root,"production/evidence",approved.get(revision),"manifest.json");
   for (const path of [original,manifest]) {
     isolatedFile(path);
-    assert.equal(realpathSync(path),path,"Aliased V81 input");
+    assert.equal(realpathSync(path),path,`Aliased ${revision} input`);
   }
   const source=JSON.parse(readFileSync(manifest)).aircraft_sha256;
   assert.equal(typeof source,"string");
   assert.match(source,/^[a-f0-9]{64}$/);
-  return {original,source,v81:true};
+  return {original,source,revision};
 }
 
-export function unchanged(copy,source,v81) {
-  if (v81) isolatedFile(copy);
+export function unchanged(copy,source,revision) {
+  if (revision) isolatedFile(copy);
   return hash(copy)===source;
 }
 
-export async function prepare(base,original,source,startPreview,signal,v81=false) {
-  if (v81) {
-    assert.equal(original,join(base,"../../production/art/Tejas-Mk1/Tejas-Mk1-V81.blend"));
+export async function prepare(base,original,source,startPreview,signal,revision=undefined) {
+  if (revision) {
+    assert.ok(approved.has(revision),"Unknown Studio aircraft");
+    assert.equal(original,join(base,`../../production/art/Tejas-Mk1/Tejas-Mk1-${revision}.blend`));
     assert.ok(base.endsWith("/.research/phase5"),"Expected Studio folder");
     assert.equal(realpathSync(base),base,"Aliased Studio folder");
     isolatedFile(original);
   }
-  assert.equal(hash(original),source,v81?"Aircraft differs from C08 manifest":"Master differs from the V80 log");
+  assert.equal(hash(original),source,revision?`Aircraft differs from ${approved.get(revision)} manifest`:"Master differs from the V80 log");
   const dir=mkdtempSync(join(base,"session-"));
-  const copy=join(dir,v81?"V81-live.blend":"V80-live.blend");
+  const copy=join(dir,`${revision || "V80"}-live.blend`);
   let preview;
   let created=false;
   try {
     preview=await startPreview(dir);
     signal.throwIfAborted();
-    if (v81) isolatedFile(original);
+    if (revision) isolatedFile(original);
     copyFileSync(original,copy,constants.COPYFILE_EXCL);
     created=true;
-    assert.ok(unchanged(copy,source,v81),"The preview copy differs from the approved aircraft");
+    assert.ok(unchanged(copy,source,revision),"The preview copy differs from the approved aircraft");
     return {dir,copy,preview};
   } catch (error) {
     try {preview?.stop();} finally {
-      if (created && existsSync(copy) && unchanged(copy,source,v81)) unlinkSync(copy);
+      if (created && existsSync(copy) && unchanged(copy,source,revision)) unlinkSync(copy);
       const pose=join(dir,"pose.json");
       if(existsSync(pose)) unlinkSync(pose);
       try {rmdirSync(dir);} catch {console.warn("Saved other files in",dir);}

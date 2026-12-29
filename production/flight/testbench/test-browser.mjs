@@ -18,8 +18,9 @@ const doors = process.argv.includes("--doors");
 const glass = process.argv.includes("--compare-glass");
 const materials = process.argv.includes("--materials");
 const survey = process.argv.includes("--sightlines") || doors || glass || materials;
-const v81 = live && studio && process.env.TEJAS_V81==="1";
-const out = join(root, v81 ? ".research/v81/studio-ui" :
+const revision = process.env.TEJAS_AIRCRAFT;
+const art = live && studio && ["V81","V82"].includes(revision);
+const out = join(root, art ? `.research/${revision.toLowerCase()}/studio-ui` :
   (live && studio) || survey ? ".research/phase5/browser" : live ? ".research/phase4/browser" :
     phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
 mkdirSync(out, {recursive:true});

@@ -30,6 +30,8 @@ try {
   },new AbortController().signal),{code:"EEXIST"});
   assert.ok(existsSync(other));
   assert.equal(hash(original),source);
+  assert.throws(()=>aircraft(folder,["--studio","--v9000"]),/Unknown/);
+  assert.throws(()=>aircraft(folder,["--studio","--v81","--v82"]),/Use --studio/);
   const flags=["--studio","--v81"];
   for (const args of [["--v81"],[...flags,"--inventory"],[...flags,"--browser"],
                       [...flags,"--test","--tour-test"],[...flags,"--v81"]]) {
@@ -59,25 +61,43 @@ try {
   }
   const signal=new AbortController().signal;
   const start=async ()=>({stop(){}});
-  await assert.rejects(prepare(folder,model,input.source,start,signal,true));
+  await assert.rejects(prepare(folder,model,input.source,start,signal,input.revision));
   writeFileSync(model,"changed");
-  await assert.rejects(prepare(base,model,input.source,start,signal,true),/manifest/);
+  await assert.rejects(prepare(base,model,input.source,start,signal,input.revision),/manifest/);
   writeFileSync(model,"fixture");
   assert.deepEqual(readdirSync(base),[]);
-  const {copy,dir}=await prepare(base,input.original,input.source,start,signal,input.v81);
+  const {copy,dir}=await prepare(base,input.original,input.source,start,signal,input.revision);
   assert.ok(dir.startsWith(join(base,"session-")));
   assert.equal(copy,join(dir,"V81-live.blend"));
-  assert.ok(unchanged(copy,source,true));
+  assert.ok(unchanged(copy,source,input.revision));
   writeFileSync(copy,"edit");
-  assert.equal(unchanged(copy,source,true),false);
+  assert.equal(unchanged(copy,source,input.revision),false);
   assert.equal(hash(model),source);
   for (const alias of [linkSync,symlinkSync]) {
     rmSync(copy);
     alias(model,copy);
-    assert.throws(()=>unchanged(copy,source,true),/unaliased/);
+    assert.throws(()=>unchanged(copy,source,input.revision),/unaliased/);
   }
+  const newer=join(plane,"Tejas-Mk1-V82.blend");
+  const receipt=join(folder,"production/evidence/cockpit-09");
+  const opts=["--studio","--v82"];
+  assert.throws(()=>aircraft(folder,opts),{code:"ENOENT"});
+  mkdirSync(receipt);
+  writeFileSync(newer,"unique aircraft");
+  const digest=hash(newer);
+  writeFileSync(join(receipt,"manifest.json"),JSON.stringify({aircraft_sha256:digest}));
+  assert.throws(()=>aircraft(folder,["--v82"]),/Use --studio --v82/);
+  assert.throws(()=>aircraft(folder,[...opts,"--inventory"]),/Use --studio --v82/);
+  assert.deepEqual(aircraft(folder,opts),{original:newer,source:digest,revision:"V82"});
+  await assert.rejects(prepare(base,newer,digest,start,signal,"V81"));
+  await assert.rejects(prepare(base,newer,source,start,signal,"V82"),/manifest/);
+  const current=await prepare(base,newer,digest,start,signal,"V82");
+  assert.equal(current.copy,join(current.dir,"V82-live.blend"));
+  assert.ok(unchanged(current.copy,digest,"V82"));
+  assert.notEqual(current.dir,dir);
+  assert.ok(!unchanged(current.copy,source,"V82"));
   linkSync(model,join(folder,"alias"));
   assert.throws(()=>aircraft(folder,flags),/unaliased/);
-  console.log("PASS V81 Studio flags, manifest, isolation, aliases and edits");
+  console.log("PASS V81 and V82 Studio flags, manifest, isolation, aliases and edits");
   console.log("PASS rejected start, interrupted start, preserved edit and unchanged original");
 } finally {rmSync(folder,{recursive:true,force:true});}
