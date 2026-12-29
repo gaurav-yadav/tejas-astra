@@ -2,6 +2,8 @@
 
 [Whole aircraft](../../../art/Tejas-Mk1/Tejas-Mk1-V85.blend) · [Evidence](../../../evidence/cockpit-14/README.md) · [V84 source](../cockpit-12/README.md) · [Right deck and fabric](../cockpit-15/README.md) · [Windows](WINDOWS.md)
 
+**Visual hold.** The [tray edge](../../../evidence/cockpit-14/review.html#edgeBank/day/split) and [lower edge](../../../evidence/cockpit-14/review.html#skirtR/day/split) show a shading defect at the right skirt. The [cushion](../../../evidence/cockpit-14/review.html#pad/day/split) also shows coarse ripples. Keep this revision for comparison. The optional [pilot-only extraction](../cockpit-16/README.md) inherits it.
+
 This revision starts with the complete V84. The geometry and textures were generated with Python, then reviewed in Blender renders. All dimensions here refer to the local artwork. Control functions, panel labels and physical dimensions cannot be inferred from the model.
 
 ## Areas to inspect
@@ -61,7 +63,7 @@ For a fresh trial, substitute the following for the line copying V85 to `trial.b
 
 ## Matched pairs
 
-[Camera groups](station_views.py) reuse eight V84 groups and add six. V84 already supplies 44 correctly framed, full-resolution originals from the previous comparison. Its compressed previews alone cannot recover the original PNGs. Use the following to recapture both sides locally, running each group in a separate Blender process. Both jobs in a pair should use the same rendering device. The review used Metal for the eight common groups. The commands below use CPU.
+[Camera groups](station_views.py) reuse eight V84 groups and add six. V84 already supplies 44 correctly framed, full-resolution originals from the previous comparison. Its compressed previews alone cannot recover the original PNGs. Use the following to recapture both sides locally, running each group in a separate Blender process. Both jobs in a pair should use the same rendering device. The review used Metal for the eight common groups, cloth, outside and shade. Guide, dials and toes used CPU. The example recaptures on CPU for local inspection. To republish the original comparison, match the recorded devices and use the published V85.
 
 ```sh
 mkdir -p "$D/pairs/before" "$D/pairs/after"
