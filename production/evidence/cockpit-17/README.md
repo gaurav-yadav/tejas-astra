@@ -54,7 +54,7 @@ The projection and visibility checks describe this artwork. Visual acceptance ne
 
 ## Studio inspection
 
-Open [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) and use **Blender camera** in the [walkthrough](../../flight/studio/TOUR.md). The Workbench images below check framing and pose. The adjacent browser screenshots document the selected camera.
+Open [Tejas V86](../../flight/studio/Open%20Tejas%20V86.command) and use **Blender camera** in the [walkthrough](../../flight/studio/TOUR.md). The Workbench images below check framing and pose. The adjacent browser screenshots document the selected camera.
 
 | Blender view | Browser | What to look for |
 | --- | --- | --- |

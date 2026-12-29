@@ -18,8 +18,10 @@ export const c12Views = Object.freeze(["Pedal face","Left keys","Right lenses","
 // Detail groups are additive. A release can use only its own angles and earlier groups.
 export const c14Views = Object.freeze(["Throttle shell","Right dials","Right pedal","Boot folds"]);
 export const c17Views = Object.freeze(["Tray edge","Left shelf","Left bolster","Right bolster"]);
+export const c19Views = Object.freeze(["Left liner","Right liner","Left corner","Right corner"]);
 const groups = new Map([["V81",c08Views],["V82",c09Views],["V83",c10Views],
-  ["V84",c12Views],["V85",c14Views],["V86",c17Views]]);
+  ["V84",c12Views],["V85",c14Views],["V86",c17Views],
+  ["V87",c19Views]]);
 export const detailViews = Object.freeze([...groups.values()].flat());
 
 export function cameraNames(revision) {

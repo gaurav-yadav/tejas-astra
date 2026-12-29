@@ -60,3 +60,27 @@ In the same command sequence, substitute these two commands for the line that co
 The native trial exceeded the repository file limit. [Repacking](compact.py) uses the local `zstd` executable for the Mac build only. It preserves Blender’s preview and all 160 block boundaries. It decodes and compares every block of the new and original saves. The published file shrank from 105,083,572 to 104,115,856 bytes. There is no reduction in polygon count or texture resolution. Reading the checked-in file and extracting its artwork need no separate compression tool.
 
 [Verification](check_flanks.py) reopens the aircraft and checks exact paint and geometry, protected atlas regions, original data, motion, neighbours and sampled sightlines. [Transfer](transfer_flanks.py) resolves every change through V86 first and then updates four mesh records and three maps. Use the current ten maps together.
+
+## Studio and browser
+
+[Open Tejas Cockpit](../../studio/Open%20Tejas%20Cockpit.command) opens V87 on its own copy. The [four new inspection views](../../studio/flank87_views.py) inherit the same Studio cameras and controls as V86. The [pilot background](../../../evidence/cockpit-19/studio/pilot.off.webp) uses the same [H01 pilot projection](../hardware-h01/photo.py) and six display positions. The [recorded recipe](../../../evidence/cockpit-19/studio/pilot.off.json) uses `pilot.off`, 1552 × 873, 56 samples. Keep that camera fixed when making new inspection views.
+
+From the repository root, verify the committed framing and selections with these commands.
+
+```sh
+.venv/bin/python -B production/flight/visual/cockpit-19/flank_studio.py
+.venv/bin/python -B production/flight/studio/check_selection.py V87
+```
+
+To regenerate these captures **and replace the tracked Studio evidence**, use a dedicated working copy. The browser writes local screenshots under `.research/v87/studio-ui`. Its checker also uses the two launcher logs in `.research/v87/qa`.
+
+```sh
+set -eu
+g="$PWD/.research/v87"
+mkdir -p "$g/qa"
+d=$(mktemp -d "$g/camera-XXXXXX")
+.venv/bin/python -B production/flight/visual/cockpit-19/flank_studio.py --capture "$d/workbench"
+TMPDIR="$d" "production/flight/studio/Open Tejas Studio.command" --v87 --test --browser \
+  > "$g/qa/launcher.out" 2> "$g/qa/launcher.err"
+.venv/bin/python -B production/flight/studio/check_selection.py V87 --capture "$g/qa"
+```

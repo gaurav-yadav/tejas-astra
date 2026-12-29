@@ -95,6 +95,9 @@ if '--studio' in args:
     elif revision == "V86":
         from edge86_views import register
         register(rig)
+    elif revision == "V87":
+        from flank87_views import register
+        register(rig)
     studio = Studio(rig, reader, areas)
 
 

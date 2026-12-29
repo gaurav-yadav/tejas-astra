@@ -1,8 +1,13 @@
 # Tejas Mk1 · Six stops in Mac Studio
 
-Double-click [Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) in Finder for the V86 cockpit. [V85](Open%20Tejas%20V85.command), [V84](Open%20Tejas%20V84.command), [V83](Open%20Tejas%20V83.command), [V82](Open%20Tejas%20V82.command), [V81](Open%20Tejas%20V81.command) and the [original V80 walkthrough](Open%20Tejas%20Studio.command) remain available. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
+Double-click [Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) in Finder for V87. The [version table](README.md#choose-a-version) lists the earlier launchers. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
 
 This is a game art preview. The readings, motion and sounds are illustrative. The runway stays fixed.
+
+**Inspect the V87 views.** Compare **Left liner** with **Right liner**. Move the throttle and note how it covers the lower upright. Switch to **Left corner** and **Right corner** for the short steps below the displays. [Four matched camera selections](../../evidence/cockpit-19/README.md#studio-inspection) show what to expect.
+
+<details>
+<summary>Earlier camera studies</summary>
 
 **Inspect the V86 finish.** Use **Tray edge** to look beneath the right-hand lip. **Left shelf** shows the gap under the display rocker. Compare **Left bolster** and **Right bolster** to see how much of each bank is visible. [Four inspection views](../../evidence/cockpit-17/README.md#studio-inspection) show the same framing.
 
@@ -15,6 +20,8 @@ This is a game art preview. The readings, motion and sounds are illustrative. Th
 **Inspect the seat and centre stick on V82.** Start at **Vacant seat** for the entire harness. **Lap straps** looks down at the loose ends and **Centre grip** shows the switch face. Pick **Stick travel**, move the browser stick through a diagonal pull and release it. The collar moves while the base and striped loop stay still. Compare the [side and elevated views](../../evidence/cockpit-09/travel.html) at the same input. The browser uses a [V82 background](../../evidence/cockpit-09/studio/pilot.off.webp) with six live overlays. Only Blender shows the grip moving.
 
 **Inspect the new controls on V81.** Choose **Look down** first. In **Throttle slot**, move the browser throttle from one end to the other. The shoe slides along the guide while the keys stay still. Use **Throttle grip** and **Left console** to inspect the two surfaces separately. Choose **Footwells** for the fixed toe pads, **Right console** for the lower switches and **Right rail** for the narrow bank beside the seat. The browser uses a [static V81 panel](../../evidence/cockpit-08/studio/pilot.off.webp) under its six moving screen images. Watch the actual grip motion in Blender. The [paired Cycles renders](../../evidence/cockpit-08/README.md) show the full material finish.
+
+</details>
 
 ## 1. Follow one movement
 
@@ -52,9 +59,10 @@ Choose **Nose lights**, then **Night** in **Visual effects**. Turn on **Taxi**. 
 
 ## Run the same checks automatically
 
-From the repository root, use a background Blender copy and temporary muted Chrome session. The first six commands exercise V86, V85, V84, V83, V82 and V81. The last two use the V80 baseline. The optional hold test is available on V80 only. It holds the start animation halfway for ten minutes, sampling every five seconds before finishing the walkthrough. Set `--minutes` to choose a different test interval.
+From the repository root, use a background Blender copy and temporary muted Chrome session. The first group exercises V87 through V81. The last two use the V80 baseline. The optional hold test is available on V80 only. It holds the start animation halfway for ten minutes, sampling every five seconds before finishing the walkthrough. Set `--minutes` to choose a different test interval.
 
 ```sh
+node production/flight/live3d/run.mjs --studio --v87 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v86 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v85 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v84 --test --browser --tour-test

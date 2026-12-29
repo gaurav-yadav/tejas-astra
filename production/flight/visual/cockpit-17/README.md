@@ -57,7 +57,7 @@ The saved-art checks exercise the Mac rig. They cannot answer how a new conversi
 
 ## Studio and browser
 
-[Open Tejas Cockpit](../../studio/Open%20Tejas%20Cockpit.command) opens V86 on its own copy. The [four new inspection views](../../studio/edge86_views.py) inherit the same Studio cameras and controls as V85. The [pilot background](../../../evidence/cockpit-17/studio/pilot.off.webp) uses the same [H01 pilot projection](../hardware-h01/photo.py) and six display positions. The [recorded recipe](../../../evidence/cockpit-17/studio/pilot.off.json) uses `pilot.off`, 1552 × 873, 56 samples. Keep that camera fixed when making new inspection views.
+[Open Tejas V86](../../studio/Open%20Tejas%20V86.command) opens V86 on its own copy. The [four new inspection views](../../studio/edge86_views.py) inherit the same Studio cameras and controls as V85. The [pilot background](../../../evidence/cockpit-17/studio/pilot.off.webp) uses the same [H01 pilot projection](../hardware-h01/photo.py) and six display positions. The [recorded recipe](../../../evidence/cockpit-17/studio/pilot.off.json) uses `pilot.off`, 1552 × 873, 56 samples. Keep that camera fixed when making new inspection views.
 
 From the repository root, verify the committed framing and selections with these commands.
 
