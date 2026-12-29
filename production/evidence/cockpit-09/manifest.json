@@ -1,0 +1,616 @@
+{
+  "aircraft_sha256": "b38bb963119a77ff51ad691a08cd0f0469d582611ef7b1998bacd4862a21bfcf",
+  "approval": "6f1636a3dbb1178c903f386054362571816509d8",
+  "blender": "5.1.1",
+  "centre": {
+    "boot_interface": {
+      "SM_TJ_In_BootBand": {
+        "boot_rings": [
+          10,
+          16
+        ],
+        "rest_triangle_z_mm": [
+          2221.09,
+          2241.47
+        ]
+      },
+      "SM_TJ_In_CentreGrip": {
+        "boot_rings": [
+          14,
+          16
+        ],
+        "rest_triangle_z_mm": [
+          2229.0,
+          2240.03
+        ]
+      }
+    },
+    "contacts": {
+      "SM_TJ_In_Boot": 225
+    },
+    "contacts_per_part": {
+      "SM_TJ_In_BootBand": {
+        "SM_TJ_In_Boot": 225
+      },
+      "SM_TJ_In_CentreGrip": {
+        "SM_TJ_In_Boot": 225
+      },
+      "SM_TJ_In_GripCap": {},
+      "SM_TJ_In_GripCrown": {},
+      "SM_TJ_In_ThumbRest": {}
+    },
+    "first_contact": {
+      "SM_TJ_In_Boot": [
+        -1.0,
+        -1.0
+      ]
+    },
+    "frame": 241,
+    "grid": [
+      15,
+      15
+    ],
+    "neighbors": [
+      "Backdrop \u00b7 Ridge 0",
+      "Backdrop \u00b7 Ridge 1",
+      "Backdrop \u00b7 Ridge 2",
+      "H01 \u2022 centre  /  BRT wheel",
+      "H01 \u2022 centre  /  Eight annular keys",
+      "H01 \u2022 centre  /  Shelf and fixings",
+      "H01 \u2022 centre  /  Ten square keys",
+      "H01 \u2022 centre  /  Three rockers",
+      "H01 \u2022 centre  /  optical flange",
+      "H01 \u2022 left  /  Eight annular keys",
+      "H01 \u2022 left  /  Shelf and fixings",
+      "H01 \u2022 left  /  Ten square keys",
+      "H01 \u2022 left  /  Three rockers",
+      "H01 \u2022 left  /  optical flange",
+      "H01 \u2022 right  /  Eight annular keys",
+      "H01 \u2022 right  /  Shelf and fixings",
+      "H01 \u2022 right  /  Ten square keys",
+      "H01 \u2022 right  /  Three rockers",
+      "H01 \u2022 right  /  optical flange",
+      "SM_TJ_Body",
+      "SM_TJ_Canopy",
+      "SM_TJ_Cushion",
+      "SM_TJ_In_Boot",
+      "SM_TJ_In_Carrier",
+      "SM_TJ_In_CentreReturn",
+      "SM_TJ_In_CushionSeam",
+      "SM_TJ_In_Display_centre",
+      "SM_TJ_In_Display_left",
+      "SM_TJ_In_Display_right",
+      "SM_TJ_In_Fascia",
+      "SM_TJ_In_Footwell_L",
+      "SM_TJ_In_Footwell_R",
+      "SM_TJ_In_Frame_centre",
+      "SM_TJ_In_Frame_left",
+      "SM_TJ_In_Frame_right",
+      "SM_TJ_In_GlassEdge_L",
+      "SM_TJ_In_GlassEdge_R",
+      "SM_TJ_In_GripPlinth",
+      "SM_TJ_In_LowerReturn",
+      "SM_TJ_In_PanLoop",
+      "SM_TJ_In_Shade",
+      "SM_TJ_In_ShoulderKeys_L",
+      "SM_TJ_In_ShoulderKeys_R",
+      "SM_TJ_In_ToePad_L",
+      "SM_TJ_In_ToePad_R",
+      "SM_TJ_Sill_L",
+      "SM_TJ_Sill_R",
+      "SM_TJ_Tub"
+    ],
+    "samples": 225
+  },
+  "connected_solids": {
+    "centre": 52,
+    "pad": 19,
+    "side_L": 3,
+    "side_R": 3,
+    "strap_L": 4,
+    "strap_R": 4
+  },
+  "inherited": {
+    "actions": 32,
+    "anchors": {
+      "camera": "Review \u2022 Eye",
+      "display_anchors": 6,
+      "required_objects": 19,
+      "windows": 5
+    },
+    "camera_estimates": {
+      "instruments": {
+        "max_px": 8.341906194083263,
+        "rms_px": 4.624484085384542
+      },
+      "lap": {
+        "max_px": 9.290276299818215,
+        "rms_px": 5.817280998575565
+      },
+      "left": {
+        "max_px": 16.0996435421208,
+        "rms_px": 10.667319382569518
+      },
+      "pilot": {
+        "max_px": 9.285292004765136,
+        "rms_px": 6.2570453236677395
+      },
+      "right": {
+        "max_px": 17.303181262230886,
+        "rms_px": 8.776095344100325
+      }
+    },
+    "geometry_uv": "e376f76c93413eec8e29a6e4155f772138f7668fc119c3c3a91f07e8f60b832b",
+    "hierarchy": "033623bbda97f43d56298697d67986c1e36f53ad9890d47889b94ef22f03a812",
+    "images": 112,
+    "keys": "e14afe8ed756c798cbd9eb3466b0f7caa0f02a73af1b8777fbef45cba758d1d9",
+    "meshes": 493,
+    "objects": 775,
+    "packed": "507a293a3cfe808f815d37e3e3fb0b750d1d9e4c9c8c3b43579153031bcadc4a",
+    "poses": {
+      "1": "a38cf419ed5fa878881f037cb5a7435ebb3db0ba06f0305e147d703234bd1bb5",
+      "25": "d27ce38605500055d7e846b65d5a5cfc0d797dcd903955c11c888e9a5fda31e6",
+      "73": "d18a230b9c41965b6b0dfc5f0b6417a954182d8bfa6775a986d2f847e5173344",
+      "97": "a3ad5768d0408d9ac99906ab48602cbb88f7f0f050e2ec7a1ee613ca95c304fa",
+      "145": "19cb9b964d77f04a84fb56f079eeec399b7cd68add2947b703929cc1d6f843ba",
+      "220": "090e5d914d379d9a4ae72d34e7a5bd98dbdb5964c31dfc547e0eb38f1ec2ca79",
+      "241": "84d9f510dafac9c58cdea45b280a392cf71f7cf5adfef3d138d8fedebff58ac7",
+      "289": "bc4a4682bac1b356f0d49af57dcd95c97d9a89b3676ab41bcb8f457d764d8cbf",
+      "337": "cc5416dd9bf0fa4df9b6ee59227e4e14a4fbd749a65b85e94ed54c6bd05bb471",
+      "373": "5b66eeb9cac2a27240d767765ad007b4b2428ad9221028d2cd96996dc2589e8f",
+      "425": "166a1bea982d54747107c734908d5d61ef658d8fd66ad8dc6eb07a89e9ca4d67",
+      "469": "ef99d8af3b502c68625b90631dadd92a42b30f4b6f58743d1c57bf3c9bd6e6d1",
+      "517": "09d50290ed5778ea25516913ba1ec33dca722077b17244ac37a9cbff99391aad",
+      "565": "3f542b018f27c87e9debf1bdb032dab7415c05185e69eb62caf85e556bd52388",
+      "577": "dcccc97291c0c2d26f71b9dbdd8b68d4f5152db152bf64f12dacee26d92e45f6",
+      "601": "0d1103aaddbf53eb2e7fac9eeec1de20996900b07126502e09fef5a1ff7cbf55",
+      "625": "1a6d14686a5439c7d1632f23839ff5bc55e41ddd0ad1363c6bd1a712ae10f027",
+      "657": "6918b384bd3c6b7e709762df2bfe7d824b2cfc0bac916fc09742a4f0fcb25233",
+      "673": "6918b384bd3c6b7e709762df2bfe7d824b2cfc0bac916fc09742a4f0fcb25233"
+    },
+    "slots": "c5eecc893ad400ac28ca647d3fc773de1b852199410b88a6b2b6b7272b3dc2a1",
+    "timeline": [
+      1,
+      673,
+      "Review \u2022 Eye",
+      "Review \u2022 Sea haze",
+      "CYCLES"
+    ]
+  },
+  "maps": {
+    "tj_c09_seat": "cace9aaa565eb915ac265fb63727ca1d7e48945d989038b36abd2147a5752d80",
+    "tj_c09_surface": "054c61f75c8d0fec172c9b31958f9a0c6aabe32b56c37d372a1bbc0c2e334d9c"
+  },
+  "parts": {
+    "SM_TJ_Bolster_L": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 3450,
+      "loops": 13908,
+      "motion": "fixed",
+      "solids": 3,
+      "triangles": 7008,
+      "vertices": 3510
+    },
+    "SM_TJ_Bolster_R": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 3450,
+      "loops": 13908,
+      "motion": "fixed",
+      "solids": 3,
+      "triangles": 7008,
+      "vertices": 3510
+    },
+    "SM_TJ_Cushion": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 4930,
+      "loops": 19888,
+      "motion": "fixed",
+      "solids": 1,
+      "triangles": 10028,
+      "vertices": 5016
+    },
+    "SM_TJ_In_Boot": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 1026,
+      "loops": 4224,
+      "motion": "fixed",
+      "solids": 1,
+      "triangles": 2172,
+      "vertices": 1088
+    },
+    "SM_TJ_In_BootBand": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 510,
+      "loops": 2232,
+      "motion": "centre",
+      "solids": 3,
+      "triangles": 1212,
+      "vertices": 612
+    },
+    "SM_TJ_In_CentreGrip": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 804,
+      "loops": 3360,
+      "motion": "centre",
+      "solids": 2,
+      "triangles": 1752,
+      "vertices": 880
+    },
+    "SM_TJ_In_ConsoleReturn_L": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 326,
+      "loops": 1400,
+      "motion": "fixed",
+      "solids": 3,
+      "triangles": 748,
+      "vertices": 380
+    },
+    "SM_TJ_In_ConsoleReturn_R": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 326,
+      "loops": 1400,
+      "motion": "fixed",
+      "solids": 3,
+      "triangles": 748,
+      "vertices": 380
+    },
+    "SM_TJ_In_CushionSeam": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 2060,
+      "loops": 8288,
+      "motion": "fixed",
+      "solids": 6,
+      "triangles": 4168,
+      "vertices": 2096
+    },
+    "SM_TJ_In_GripCap": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 1294,
+      "loops": 5304,
+      "motion": "centre",
+      "solids": 1,
+      "triangles": 2716,
+      "vertices": 1360
+    },
+    "SM_TJ_In_GripCrown": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 948,
+      "loops": 4256,
+      "motion": "centre",
+      "solids": 18,
+      "triangles": 2360,
+      "vertices": 1216
+    },
+    "SM_TJ_In_GripPlinth": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 504,
+      "loops": 2240,
+      "motion": "fixed",
+      "solids": 12,
+      "triangles": 1232,
+      "vertices": 640
+    },
+    "SM_TJ_In_LapEdge_L": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 1424,
+      "loops": 5704,
+      "motion": "fixed",
+      "solids": 1,
+      "triangles": 2856,
+      "vertices": 1430
+    },
+    "SM_TJ_In_LapEdge_R": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 1424,
+      "loops": 5704,
+      "motion": "fixed",
+      "solids": 1,
+      "triangles": 2856,
+      "vertices": 1430
+    },
+    "SM_TJ_In_LapTab_L": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 1182,
+      "loops": 4912,
+      "motion": "fixed",
+      "solids": 3,
+      "triangles": 2548,
+      "vertices": 1280
+    },
+    "SM_TJ_In_LapTab_R": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 724,
+      "loops": 2960,
+      "motion": "fixed",
+      "solids": 3,
+      "triangles": 1512,
+      "vertices": 760
+    },
+    "SM_TJ_In_PanLoop": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 1888,
+      "loops": 7632,
+      "motion": "fixed",
+      "solids": 2,
+      "triangles": 3856,
+      "vertices": 1932
+    },
+    "SM_TJ_In_ShoulderWeb_L": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 1292,
+      "loops": 5190,
+      "motion": "fixed",
+      "solids": 1,
+      "triangles": 2606,
+      "vertices": 1305
+    },
+    "SM_TJ_In_ShoulderWeb_R": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 1157,
+      "loops": 4650,
+      "motion": "fixed",
+      "solids": 1,
+      "triangles": 2336,
+      "vertices": 1170
+    },
+    "SM_TJ_In_SideHem_L": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 1083,
+      "loops": 4370,
+      "motion": "fixed",
+      "solids": 1,
+      "triangles": 2204,
+      "vertices": 1104
+    },
+    "SM_TJ_In_SideHem_R": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 1083,
+      "loops": 4370,
+      "motion": "fixed",
+      "solids": 1,
+      "triangles": 2204,
+      "vertices": 1104
+    },
+    "SM_TJ_In_ThumbRest": {
+      "disjoint_triangle_crossings_within_shell": 0,
+      "faces": 2762,
+      "loops": 11736,
+      "motion": "centre",
+      "solids": 15,
+      "triangles": 6212,
+      "vertices": 3136
+    }
+  },
+  "phase7": "53ee8bd1932329d49e91776b8a08bf069629109ec8a340dae23d202054c12b07",
+  "shaders": {
+    "groups": 4,
+    "materials": 522,
+    "sha256": "2449e71d6db512bcaef9fc071fb75b7e5115b738d0ce420c3b3868594db3c59d",
+    "trees": 522
+  },
+  "studio": {
+    "arguments": [
+      601,
+      602,
+      603
+    ],
+    "axes": {
+      "pitch": [
+        "BootBand",
+        "CentreGrip",
+        "GripCap",
+        "GripCrown",
+        "ThumbRest"
+      ],
+      "roll": [
+        "BootBand",
+        "CentreGrip",
+        "GripCap",
+        "GripCrown",
+        "ThumbRest"
+      ],
+      "throttle": [
+        "PowerGrip"
+      ]
+    },
+    "buffers": [
+      [
+        256,
+        256
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        256,
+        256
+      ]
+    ],
+    "cases": 33,
+    "fixed": 10,
+    "framing": {
+      "first_hits": {
+        "Footwells": {
+          "Footwell_L": 320,
+          "Footwell_R": 330,
+          "ToePad_L": 153,
+          "ToePad_R": 153
+        },
+        "Left console": {
+          "AftBank_L": 102,
+          "SidePanel_L": 472
+        },
+        "Look down": {
+          "PowerGrip": 22,
+          "RailInsert_L": 72,
+          "RailInsert_R": 75,
+          "ToePad_L": 9,
+          "ToePad_R": 9
+        },
+        "Right console": {
+          "RailInsert_R": 378,
+          "SidePanel_R": 602
+        },
+        "Right rail": {
+          "AftBank_R": 273,
+          "RailInsert_R": 484
+        },
+        "Throttle grip": {
+          "PowerGrip": 330,
+          "SidePanel_L": 194
+        },
+        "Throttle slot": {
+          "AftBank_L": 113,
+          "PowerGrip": 204
+        },
+        "Throttle slot full": {
+          "AftBank_L": 165,
+          "PowerGrip": 186
+        }
+      },
+      "grid": [
+        80,
+        45
+      ]
+    },
+    "input_sha256": "7912e697450ff38980a2b04a62553a970d2bda9f70dea946bdee7aa54b8b30b3",
+    "lamps": [
+      "battery",
+      "cautionLamp",
+      "starterLamp",
+      "runningLamp",
+      "fuelLamp"
+    ],
+    "positions_model_mm": {
+      "before_loss": 41.25,
+      "maximum": 55.0,
+      "minimum": 0.0,
+      "mixed": 39.875,
+      "mixed_limit": 39.875,
+      "neutral": 0.0,
+      "pedal_only": 0.0,
+      "pitch_partial": 22.0,
+      "release": 22.0,
+      "return-to-centre": 55.0,
+      "reverse_0": 0.0,
+      "reverse_10": 5.5,
+      "reverse_20": 11.0,
+      "reverse_30": 16.5,
+      "reverse_40": 22.0,
+      "reverse_50": 27.5,
+      "reverse_60": 33.0,
+      "reverse_70": 38.5,
+      "reverse_80": 44.0,
+      "reverse_90": 49.5,
+      "roll_partial": 22.0,
+      "sensor_loss": 0.0,
+      "throttle_0": 0.0,
+      "throttle_10": 5.5,
+      "throttle_100": 55.0,
+      "throttle_20": 11.0,
+      "throttle_30": 16.5,
+      "throttle_40": 22.0,
+      "throttle_50": 27.5,
+      "throttle_60": 33.0,
+      "throttle_70": 38.5,
+      "throttle_80": 44.0,
+      "throttle_90": 49.5
+    }
+  },
+  "throttle": {
+    "intersections": 0,
+    "neighbors": [
+      "Backdrop \u00b7 Ridge 0",
+      "Backdrop \u00b7 Ridge 1",
+      "Backdrop \u00b7 Ridge 2",
+      "SM_TJ_Body",
+      "SM_TJ_CabinSide_L",
+      "SM_TJ_Canopy",
+      "SM_TJ_In_AftBank_L",
+      "SM_TJ_In_ConsoleRail_L",
+      "SM_TJ_In_ConsoleReturn_L",
+      "SM_TJ_In_SidePanel_L",
+      "SM_TJ_Sill_L",
+      "SM_TJ_TubSide_L"
+    ],
+    "samples": 111,
+    "travel_model_mm": 55.0
+  },
+  "triangles": {
+    "after": {
+      "parts": {
+        "Boot": 2172,
+        "BootBand": 1212,
+        "CentreGrip": 1752,
+        "ConsoleReturn_L": 748,
+        "ConsoleReturn_R": 748,
+        "CushionSeam": 4168,
+        "GripCap": 2716,
+        "GripCrown": 2360,
+        "GripPlinth": 1232,
+        "LapEdge_L": 2856,
+        "LapEdge_R": 2856,
+        "LapTab_L": 2548,
+        "LapTab_R": 1512,
+        "PanLoop": 3856,
+        "SM_TJ_Bolster_L": 7008,
+        "SM_TJ_Bolster_R": 7008,
+        "SM_TJ_Cushion": 10028,
+        "ShoulderWeb_L": 2606,
+        "ShoulderWeb_R": 2336,
+        "SideHem_L": 2204,
+        "SideHem_R": 2204,
+        "ThumbRest": 6212
+      },
+      "scene_mesh_sum": 1129943,
+      "stations": 70342
+    },
+    "before": {
+      "parts": {
+        "Boot": 500,
+        "BootBand": 376,
+        "CentreGrip": 668,
+        "ConsoleReturn_L": 648,
+        "ConsoleReturn_R": 648,
+        "CushionSeam": 552,
+        "GripCap": 716,
+        "GripCrown": 1228,
+        "GripPlinth": 1200,
+        "LapEdge_L": 836,
+        "LapEdge_R": 716,
+        "LapTab_L": 772,
+        "LapTab_R": 1012,
+        "PanLoop": 3688,
+        "SM_TJ_Bolster_L": 588,
+        "SM_TJ_Bolster_R": 588,
+        "SM_TJ_Cushion": 972,
+        "ShoulderWeb_L": 1826,
+        "ShoulderWeb_R": 1676,
+        "SideHem_L": 368,
+        "SideHem_R": 368,
+        "ThumbRest": 2804
+      },
+      "scene_mesh_sum": 1082351,
+      "stations": 22750
+    }
+  },
+  "v80": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd",
+  "v81": "2970cdb0fb44ee9822fd3e8918f89e071c492b4e1b280af6cf7059e94fa21d5c"
+}
