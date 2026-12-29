@@ -22,6 +22,8 @@ The 39 pairs use the same camera, pose, device and lighting within a pair. **Gam
 
 ## Review decision
 
+**Follow-up.** Independent review cleared the earlier grip highlight on [V84](../cockpit-12/README.md#review-decision). The notes below describe this historical revision.
+
 Independent reviewers inspected the seat, lap ends, instrument sightlines, liners and exterior glass on this saved revision. The fixed lips follow the lower seals and the new shapes clear the display faces. A narrow strip of daylight under the hanging shoulder web remains in the [oblique view](review.html#diagonal/day/two). The folded lap ends still have a small angular notch in the low views. The two strap edges also turn quite abruptly under the [left](review.html#upperL/day/two) and [right](review.html#upperR/day/two) upper buckles. The rollers and end collars read as connected in the fitting close-ups. The upper throttle contour merges into the ledge shadow near the top of the full-travel crop. The right buckle loses some separation from the head pad in the lifted night exposure. The upholstery has an even mottled finish. In shade the left and right ledge joints still separate from the side walls. The fasteners remain simpler than the adjacent controls. These are open polish notes. The earlier reverse grip issue still prevents selecting V83 as the final source.
 
 ## What changed

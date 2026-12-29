@@ -86,12 +86,15 @@ The [V84 launcher](../../studio/Open%20Tejas%20Cockpit.command) opens a copy wit
 .venv/bin/python -B production/flight/studio/check_selection.py V84
 ```
 
-To replace the published inspections on a verified V84, run both captures in sequence. Choose a fresh output directory. The [browser checker](../../studio/check_selection.py) reads the matching launcher logs. For the six live displays, keep the [plate](../../../evidence/cockpit-12/studio/pilot.off.json) at the inherited H01 projection.
+To replace the published inspections on a verified V84, run both captures in sequence. Both capture steps replace published evidence. Workbench needs a fresh directory. The browser writes to `.research/v84/studio-ui` and the two launcher logs must be in `.research/v84/qa`. The [browser checker](../../studio/check_selection.py) reads the matching launcher logs. For the six live displays, keep the [plate](../../../evidence/cockpit-12/studio/pilot.off.json) at the inherited H01 projection.
 
 ```sh
-g=$(mktemp -d "$PWD/.research/station-XXXXXX")
+set -eu
+g="$PWD/.research/v84"
 mkdir -p "$g/qa"
-.venv/bin/python -B production/flight/visual/cockpit-12/station_studio.py --capture "$g/workbench"
-"production/flight/studio/Open Tejas Cockpit.command" --test --browser >"$g/qa/launcher.out" 2>"$g/qa/launcher.err"
+d=$(mktemp -d "$g/station-XXXXXX")
+.venv/bin/python -B production/flight/visual/cockpit-12/station_studio.py --capture "$d/workbench"
+TMPDIR="$d" "production/flight/studio/Open Tejas Studio.command" --v84 --test --browser \
+  >"$g/qa/launcher.out" 2>"$g/qa/launcher.err"
 .venv/bin/python -B production/flight/studio/check_selection.py V84 --capture "$g/qa"
 ```

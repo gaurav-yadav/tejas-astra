@@ -2,7 +2,40 @@
 
 [Complete aircraft](../../art/Tejas-Mk1/Tejas-Mk1-V84.blend) · [V83 parent](../cockpit-10/README.md) · [Build and verification](../../flight/visual/cockpit-12/README.md) · [Side console design](../../flight/visual/cockpit-13/README.md) · [Windows handoff](../../flight/visual/cockpit-12/WINDOWS.md)
 
-**Source checkpoint.** The saved V84 is ready for comparison. Final light and angle review is in progress. Keep the [R3 single-player package](../../flight/windows/phase7/README.md) available as the Windows control case.
+[**Compare V83 and V84**](review.html#lap/day/two) · [V80 R3 game capture beside V84](review.html#instruments/day/game) · [Camera and render records](captures.json)
+
+[![Daylight view of the V84 grip and lower panels](frames/lap.day.after.webp)](review.html#lap/day/split)
+
+The saved full aircraft inherits the V83 upper seat and ledges. Keep the [R3 single-player package](../../flight/windows/phase7/README.md) as the Windows control case. All V84 images here were made on Mac.
+
+## Review decision
+
+**The V84 grip clears the V82 review hold.** Independent review covered all eleven [rear and neutral-light pairs](review.html#reverse/day/two). The sharp crescent that carried over to V83 is gone under the original lamp. A broad reflection still travels around the crown. The [neutral return](review.html#return/day/two) and [profile](review.html#profile/day/split) show the shape without the dark rubber finish. Slight faceting at the stem, an abrupt left fold on the boot and small notches in the folded webbing remain visible.
+
+The [five matched seated views](review.html#pilot/day/game) retain the original eye positions. The [grip](review.html#lap/day/split) still overlaps the bottom of the centre screen in projection. The striped loop covers part of the boot. On the [instrument view](review.html#instruments/day/two) the inclined right plate covers the lower edge of the right display's minus rocker. An independent reviewer estimated 14 pixels at 3440 × 1440. Projecting the evaluated triangles gives about 15 pixels there and four from the pilot eye. The minus symbol and the display remain visible. The next art study should lower the lip while keeping the eye fixed.
+
+Independent review of the [seated controls](review.html#portIdle/day/two) and [five footwell comparisons](review.html#feet/day/two) found no blocking changes. The rear shoe is partly hidden at idle. At full travel the grip blocks part of the left key bank. The right well loses contrast under the grazing lamp. The [seat-edge view](review.html#limitDown/day/two) looks down 80° with the grip at rest.
+
+The [left upper bank](review.html#trim/day/two) separates the six keys more clearly, although its corners look slightly faceted. The [throttle head](review.html#head/day/two) retains the V83 profile. The two ends of travel and the narrow highlights on its housing were checked independently. Both [sides of the ledge](review.html#railLeft/day/two) retain the V83 rails. A small triangular highlight below the right rail persists. The [right bank](review.html#raised/day/two) fills the gap below the display, but its upper edge hides the minus mark at this low inspection angle and in [the side view](review.html#skirtR/day/two). The five seated angles have a different sightline.
+
+All seven [centre-control pairs](review.html#boot/day/two) were checked against the saved models. The grip, cap and controls stay coherent through [push](review.html#push/day/two), [pull](review.html#pull/day/two) and both roll limits. A dark triangular crease low on the boot is more pronounced than in V83. At full push the grip still obscures part of the display from this eye.
+
+Independent review passed the six final lighting pairs. The raised 15-window bank holds its shape under [grazing light](review.html#bank/rake/two). Its passive amber markings nearly disappear at night. The illuminated legends and the raised left keys are still distinguishable. The [high seat study](review.html#seatGuide/day/two) shows the same partly covered right rocker. The tilt remains an artistic estimate.
+
+## Compare the details
+
+| Area | Matched views |
+| --- | --- |
+| Lower controls | [Pedal faces](review.html#feet/day/two) · [Left pad](review.html#toeL/day/two) · [Right pad](review.html#toeR/day/two) · [Grazing light](review.html#feet/rake/split) |
+| Left side | [Keys](review.html#closeL/day/two) · [Guide at idle](review.html#idle/day/split) · [Full travel](review.html#slot/day/split) |
+| Right side | [Angled bank](review.html#closeR/day/two) · [Window detail](review.html#raised/day/two) · [Upper edge](review.html#edgeBank/day/split) |
+| Centre stick | [Under the grip](review.html#under/day/two) · [Soft light](review.html#softGrip/day/two) · [Neutral surface](review.html#corner/day/split) · [Boot](review.html#boot/day/split) |
+| Movement | [Pull](review.html#pull/day/two) · [Push](review.html#push/day/two) · [Left](review.html#rollL/day/split) · [Right](review.html#rollR/day/split) |
+| Light and framing | [Seat guide](review.html#seatGuide/day/two) · [Night](review.html#lap/night/split) · [Right bank at night](review.html#bank/night/two) |
+
+All 55 pairs passed the saved frame and camera checks. The first 44 pairs in the viewer used Metal at 36 or 40 samples. The seven rear and four neutral-material pairs used CPU at 32. An initial Metal launch ended before its first frame. Only the completed rerun is included. The offline browser opened all comparison modes and checked the wipe, lights, zoom and narrow layouts down to 320 px.
+
+The comparison holds camera, pose, device and light fixed within each pair. Five daylight angles can also show an [original V80 R3 screenshot](../dcs-v80-phase7-r3/README.md#from-the-pilot-seat). Viewpoint, lighting, background and rendered display pages differ from the game. Use those angles for placement. The independent grip review covers the pictured poses. It does not establish the hidden geometry of a real installation.
 
 ## Read the shapes
 

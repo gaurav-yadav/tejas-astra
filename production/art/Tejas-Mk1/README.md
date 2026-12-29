@@ -1,5 +1,9 @@
 # Tejas Mk1 · Aircraft and finish sources
 
+[Tejas-Mk1-V84.blend](Tejas-Mk1-V84.blend) carries the revised pilot station and the complete exterior. [Review V84](../../evidence/cockpit-12/README.md), [check a copy](../../flight/visual/cockpit-12/README.md) or [prepare the Windows transfer](../../flight/visual/cockpit-12/WINDOWS.md).
+
+[Tejas-Mk1-V83.blend](Tejas-Mk1-V83.blend) adds the upper harness, head pad and fixed ledge returns. [Compare the V83 seat](../../evidence/cockpit-10/README.md).
+
 [Tejas-Mk1-V82.blend](Tejas-Mk1-V82.blend) combines the complete aircraft with the revised centre grip, seat and webbing. [Compare the changes](../../evidence/cockpit-09/README.md), [verify a new copy](../../flight/visual/cockpit-09/README.md) or [prepare Windows materials](../../flight/visual/cockpit-09/WINDOWS.md).
 
 [Tejas-Mk1-V81.blend](Tejas-Mk1-V81.blend) is the complete V81 art file. [Compare the controls](../../evidence/cockpit-08/README.md), [verify a new copy](../../flight/visual/cockpit-08/README.md) or [prepare Windows materials](../../flight/visual/cockpit-08/WINDOWS.md). Its packed images already include the selected finish. Keep the sources below for earlier paint studies.

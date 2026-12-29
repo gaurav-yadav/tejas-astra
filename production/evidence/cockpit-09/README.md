@@ -6,6 +6,8 @@
 
 ## Review decision
 
+**Follow-up.** Independent review cleared the earlier grip highlight on [V84](../cockpit-12/README.md#review-decision). The notes below describe this historical revision.
+
 **Hold the reverse grip finish.** Independent review of the saved V82 found a conspicuous pale crescent at the cap-to-stem join in the [reverse pair](review.html#reverse/day/two). The [original inspection light](grip-light/lit.webp) reproduces it. [Turning one bounce lamp away](grip-light/noCard.webp) removes it. [C09 colour without shading](grip-light/flat.webp) shows the dark texture underneath. The [three quick tests](grip-light/inspection.json) use the same lens and pose as the reverse view at smaller resolution. The flat closing face catches light differently from the moulded wall. Keep the original comparison intact and check a curved return under the same lamp on the next geometry revision.
 
 The separate control review passed the sampled side and overhead travel, pilot view, side returns and handoff notes. The low views show both lap fittings resting on the cushion. Regular fabric repetition and dark night visibility remain minor concerns. V82 is a reproducible intermediate checkpoint.

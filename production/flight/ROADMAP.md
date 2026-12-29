@@ -8,7 +8,7 @@
 
 **Current Windows position.** Start with the [stock control case](testbench/WINDOWS-CHECKS.md#stock-control). Use the [existing R3 aircraft and three missions](windows/phase7/README.md) for the player test. A manual circuit and game tests of a [new cockpit export](visual/cockpit-08/WINDOWS.md) remain open.
 
-See the [Mac verification record](MAC_CLOSEOUT.md) and [V82 art guide](../evidence/cockpit-09/README.md). The [authored presentation](../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) and [interactive preview](studio/TOUR.md) have different inputs. The following feasibility plan predates the Windows module.
+See the [Mac verification record](MAC_CLOSEOUT.md) and [V84 art guide](../evidence/cockpit-12/README.md). The [authored presentation](../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) and [interactive preview](studio/TOUR.md) have different inputs. The following feasibility plan predates the Windows module.
 
 The [V80 file](../../Tejas-Mk1.blend) carries the P5-derived exterior and [H01 cockpit](../evidence/hardware-h01/README.md) with synthetic graphics. The flight versions below are proposed milestones. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
 
