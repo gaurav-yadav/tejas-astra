@@ -1,0 +1,123 @@
+{
+  "basename_collisions": [],
+  "clickable_reference": "TEJAS_DISPLAY_TEST_BUTTON",
+  "edm_sha256": {
+    "Cockpit/Shapes/Cockpit_Tejas.edm": "87acb4b32adeb1b91f18e188e249ef1bba4cfcb31543e734339cd189495d6015",
+    "Shapes/Tejas-Mk1.edm": "141b519b6d2c20076c9798dd49212b1f44b1d46a710d2c73afac22864d1d3733"
+  },
+  "indicators": [
+    {
+      "init": "Cockpit/Scripts/ufc-init.lua",
+      "triplet": [
+        "TEJAS_UFC_CENTER",
+        "TEJAS_UFC_DOWN",
+        "TEJAS_UFC_RIGHT"
+      ]
+    },
+    {
+      "init": "Cockpit/Scripts/rsby-init.lua",
+      "triplet": [
+        "TEJAS_RSBY_CENTER",
+        "TEJAS_RSBY_DOWN",
+        "TEJAS_RSBY_RIGHT"
+      ]
+    },
+    {
+      "init": "Cockpit/Scripts/lsby-init.lua",
+      "triplet": [
+        "TEJAS_LSBY_CENTER",
+        "TEJAS_LSBY_DOWN",
+        "TEJAS_LSBY_RIGHT"
+      ]
+    },
+    {
+      "init": "Cockpit/Scripts/center_init.lua",
+      "triplet": [
+        "TEJAS_CDISP_CENTER",
+        "TEJAS_CDISP_DOWN",
+        "TEJAS_CDISP_RIGHT"
+      ]
+    },
+    {
+      "init": "Cockpit/Scripts/display_init.lua",
+      "triplet": [
+        "TEJAS_DISP_CENTER",
+        "TEJAS_DISP_DOWN",
+        "TEJAS_DISP_RIGHT"
+      ]
+    },
+    {
+      "init": "Cockpit/Scripts/right_display_init.lua",
+      "triplet": [
+        "TEJAS_RDISP_CENTER",
+        "TEJAS_RDISP_DOWN",
+        "TEJAS_RDISP_RIGHT"
+      ]
+    },
+    {
+      "init": "Cockpit/Scripts/hud_init.lua",
+      "triplet": [
+        "TEJAS_HUD_CENTER",
+        "TEJAS_HUD_DOWN",
+        "TEJAS_HUD_RIGHT"
+      ]
+    }
+  ],
+  "lua_sha256_lf": {
+    "Cockpit/Scripts/center_init.lua": "d025884603af2b483dfed3abf665ff05e35ac4b37b8bce55a2ef05301c48d8e7",
+    "Cockpit/Scripts/clickabledata.lua": "45d6ae68161fe09caee0b30cf0b0afbb8a776f4000a9b9d1025e38d5face9884",
+    "Cockpit/Scripts/device_init.lua": "e77dd3239ec1f6eee18aeb68c5530f466feccc775928f70c6f2033ff6753616a",
+    "Cockpit/Scripts/display_config.lua": "5e8f45c40fb3eff3f0986da7946c28afe9c2a68ccc5927686c6de17948d858f9",
+    "Cockpit/Scripts/display_init.lua": "16ea9230c4359dc6f18dcde10cbade4f39372da331de1f4e5e28d3ca6ba25d3f",
+    "Cockpit/Scripts/flight_data.lua": "0b99b8848aae9bc23ed5ac525af602f23b5092e725abb6c6b33d9e7cb2004703",
+    "Cockpit/Scripts/hud_init.lua": "8a19347c96097abcd169075c9f99b40a94381fc55eb94b7801a9dac63a48f1d5",
+    "Cockpit/Scripts/lsby-init.lua": "144257341eafa188cd7d7bcc6a3a4dd78183d3bfbbeda9b62452fca623179a93",
+    "Cockpit/Scripts/mainpanel_init.lua": "06d15f8825318cedde59e1410cdee96e699b6fa30e6e67ea1a04a63781bea4ab",
+    "Cockpit/Scripts/right_display_init.lua": "9204aebd1cd5eee2784cbcf842e1447446ac582ed8c3d048d1a68c91fad0c8b6",
+    "Cockpit/Scripts/rsby-init.lua": "06b164711e3c7deb5c4ba1c2730a81d07bdfc8f1f3ab999ad1597c8ac3734ea6",
+    "Cockpit/Scripts/ufc-init.lua": "c50740805adf1f8ea761fd4261f9c27fd23afcd5ce8a6cdb7d90b6fe3d4d1269",
+    "Views.lua": "92728603e75117e11ac5574e4237bbb192ff046d59652c2e245191d19d65f7a6",
+    "entry.lua": "d53471c99e852606e08cec9e98c89a15ceebaf298d9b5653fe7d65b9f816fc5f"
+  },
+  "module": "production/flight/windows/phase7/Mods/aircraft/TejasV80",
+  "not_proven": "EDM connector presence or placement, V85 export, texture binding, Windows installation, DCS rendering, click behavior or runtime acceptance.",
+  "r3_captures": {
+    "instruments": {
+      "file": "04-instruments.jpg",
+      "sha256": "23d2c8f9787a5314a5138be0feeb6d631b338db6a99ce135923a952af6a72d4d"
+    },
+    "lap": {
+      "file": "05-stick.jpg",
+      "sha256": "a96af9bf5ce60f9fa350ae3f9f966f0000ac3b7890a547e4920772846e3704b5"
+    },
+    "left": {
+      "file": "02-left.jpg",
+      "sha256": "dc10fcb2a5cd2a971c909dd0a6f3e84b4d70a252e792c994d1a943bdcc7dee6f"
+    },
+    "pilot": {
+      "file": "01-forward.jpg",
+      "sha256": "2f235bda3bb696cd7113d0a98358ec39e2b3228ca0868f2e98c8798cacde195d"
+    },
+    "right": {
+      "file": "03-right.jpg",
+      "sha256": "8ef4d8b5fa74e3a501e3249e9ff4a7fa7ac2d025056542916be9335374faa425"
+    }
+  },
+  "r3_manifest_sha256": "de4eb0ef2d51047102a9e01192e36a34de510dbb672fc09535a83a7f1d29ffa8",
+  "textures": {
+    "count": 40,
+    "manifest_sha256": "6a42c49ead1bb3d099df4f31cab06a2bcc5e3c5ee13b39f0f795fd21aecf9c98"
+  },
+  "v85_sheets": [
+    "tj_c08_controls",
+    "tj_c08_height",
+    "tj_c08_light",
+    "tj_c08_rm",
+    "tj_c09_seat",
+    "tj_c09_surface",
+    "tj_c10_back",
+    "tj_c10_surface",
+    "tj_c11_surface",
+    "tj_c11_trim"
+  ]
+}

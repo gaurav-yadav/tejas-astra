@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Tejas Mk1 · V85 pilot study</title>
+<style>
+:root{color-scheme:dark;--ink:#f0f4f5;--low:#aec0c8;--mint:#a5f2db;--edge:#354652;--cut:50%}
+*{box-sizing:border-box}
+body{font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:auto;max-width:1820px;background:#0b131a;color:var(--ink);padding:clamp(12px,2.5vw,42px)}
+header,nav,footer,.modes,.controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,footer,.controls{justify-content:space-between}
+header{border-bottom:1px solid var(--edge);padding-bottom:14px}
+a{color:var(--mint);text-underline-offset:4px}
+h1{margin:0;font-size:clamp(21px,2.2vw,36px);font-weight:620;letter-spacing:-.03em}
+p{margin:10px 0;color:var(--low)}
+small,.label{letter-spacing:.12em;font-size:11px;font-weight:700;text-transform:uppercase;color:var(--mint)}
+nav{margin:18px 0}
+button{color:inherit;font:inherit;font-weight:500;border:1px solid var(--edge);border-radius:6px;background:#14202a;padding:6px 13px;min-height:38px;cursor:pointer}
+button:hover{border-color:var(--mint)}
+button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#072c25}
+button:focus-visible,input:focus-visible{outline:3px solid #edca79;outline-offset:3px}
+h2{font-size:19px;line-height:1.25;margin:6px 0}
+input{accent-color:var(--mint);flex:1;min-width:50px;cursor:ew-resize}
+.controls{margin:10px 0}
+.compare{margin:0 auto;position:relative;width:min(100%,147svh);aspect-ratio:43/18;overflow:hidden;background:#19222c}
+.compare img,.compare i{position:absolute;inset:0;width:100%;height:100%}
+.compare #pilot{clip-path:inset(0 0 0 var(--cut))}
+.compare i{left:var(--cut);width:1px;background:white;box-shadow:0 0 2px #000b}
+.compare[aria-busy=true] img{visibility:hidden}
+.compare[aria-busy=true] i,.compare.edges i{display:none}
+label.slider{display:flex;align-items:center;gap:12px;max-width:147svh;margin:12px auto}
+footer{font-size:14px;border-top:1px solid var(--edge);padding-top:14px}
+footer p{margin:0}
+main p{max-width:104ch}
+#error{color:#ffc798}
+@media(max-width:660px){body{font-size:14px}nav{gap:5px}button{padding:6px 10px}h2{font-size:17px}.label{font-size:10px}label.slider{gap:7px}}
+</style>
+<header>
+<div><small>Tejas Mk1 · V85 / 16 paired views</small><h1>What stays in the pilot copy</h1></div>
+<a href="isolation.json" target="_blank" rel="noopener">Pilot inventory ↗</a>
+</header>
+<nav id="views" aria-label="Choose the camera"></nav>
+<main>
+<div class="controls">
+<h2 id="title"></h2>
+<div class="modes" aria-label="Choose a comparison">
+<button id="a">Whole</button><button id="both">Split</button><button id="b">Pilot only</button>
+</div>
+</div>
+<div class="compare" id="frame" aria-busy="true">
+<img id="whole" alt="V85 full aircraft"><img id="pilot" alt="V85 pilot copy"><i></i>
+</div>
+<label class="slider"><span class="label">Whole</span><input id="wipe" type="range" value="50" min="0" max="100" aria-label="Percentage of whole aircraft"><span class="label">Pilot only</span></label>
+<p role="alert" id="error" hidden></p>
+<p id="note"></p>
+</main>
+<footer>
+<p>Mac · Cycles · 1720 × 720 · 20 samples · identical eye within each pair</p>
+<div><a id="full" target="_blank" rel="noopener">Whole ↗</a> &nbsp; <a id="cut" target="_blank" rel="noopener">Pilot ↗</a> &nbsp; <a href="captures.json">Records</a></div>
+</footer>
+<p>Use ← → to change view. The slider compares the complete aircraft with an isolated copy of its cockpit. Removing exterior surfaces also changes shadows and reflected light. Neither image is a game capture.</p>
+<script>
+"use strict";
+const frames=[
+ ["pilot.day","Forward","Compare the instrument surround and the view ahead. The exterior is absent from the pilot copy."],
+ ["snap.day","Wide forward","The projecting tube beyond the glass belongs to the exterior. Check the retained canopy frame and display edges."],
+ ["lap.day","Lap","Follow the webbing, striped loop, stick, footwells and console edges."],
+ ["left.day","Left","Compare the left eyebrow, sloping bank, throttle and wall."],
+ ["right.day","Right","Inspect the right console and the lower edge of the display."],
+ ["instruments.day","Instruments","Check framing on the six display surfaces, keypad and bezel fasteners."],
+ ["limitDown.day","Seat edge","The eye looks down 80°. The controls are at rest."],
+ ["portIdle.day","Idle","Low throttle position. Use the next view to see it travel on the guide."],
+ ["portFull.day","Full","The lever moves while the guide remains fixed. It obscures part of the key bank."],
+ ["starboardBank.day","Right deck","The sleeve, printed dial indices and sloping front panel should remain in the same place."],
+ ["lookOverL.day","Rear left","Inspect the head pad, shoulder webbing and visible left canopy structure."],
+ ["lookOverR.day","Rear right","Check the other shoulder and upper trim. The aft view beyond the cockpit is intentionally empty in the pilot copy."],
+ ["openPort.day","Open left","The canopy is raised at frame 73. Compare against Idle for the closed pose."],
+ ["openRight.day","Open right","The canopy is raised at frame 73. Compare against Right deck for the closed pose."],
+ ["lap.night","Lap at night","Observe the display reflections and the strap edges in low light."],
+ ["starboardBank.night","Right at night","Check the edges of the lamps and the darker side of the deck."]
+];
+const el=id=>document.getElementById(id);
+const row=el("views"), range=el("wipe"), stage=el("frame"), modes=["a","both","b"];
+let index=0, ticket=0;
+function wipe(p){
+ range.value=p;
+ stage.style.setProperty("--cut",p+"%");
+ stage.classList.toggle("edges",p===0||p===100);
+ for(const id of modes) el(id).setAttribute("aria-pressed",id===(p===0?"b":p===100?"a":"both"));
+}
+async function show(){
+ const id=++ticket;
+ index=Math.max(0,frames.findIndex(f=>f[0]===location.hash.slice(1)));
+ const [job,label,note]=frames[index];
+ Array.from(row.children).forEach((button,i)=>button.setAttribute("aria-pressed",i===index));
+ el("title").textContent=String(index+1).padStart(2,"0")+" / "+label;
+ el("note").textContent=note;
+ el("error").hidden=true;
+ stage.setAttribute("aria-busy","true");
+ el("full").href=el("whole").src="frames/"+job+".whole.webp";
+ el("cut").href=el("pilot").src="frames/"+job+".cabin.webp";
+ try{
+   await Promise.all([el("whole").decode(),el("pilot").decode()]);
+   if(id===ticket)stage.setAttribute("aria-busy","false");
+ }catch(e){
+   if(id===ticket){el("error").hidden=false;el("error").textContent="Missing image. Keep the frames directory beside this file.";}
+ }
+}
+for(const [job,label] of frames){
+ const button=document.createElement("button");button.textContent=label;
+ button.onclick=()=>location.hash=job;
+ row.append(button);
+}
+range.oninput=()=>wipe(range.valueAsNumber);
+modes.forEach((id,i)=>el(id).onclick=()=>wipe(100-50*i));
+window.addEventListener("keydown",e=>{
+ if(e.target===range||e.altKey||e.ctrlKey||e.metaKey)return;
+ const dir=e.key==="ArrowLeft"?-1:e.key==="ArrowRight"?1:0;
+ if(dir){e.preventDefault();location.hash=frames[(index+dir+frames.length)%frames.length][0];}
+});
+window.addEventListener("hashchange",show);
+wipe(50);show();
+</script>
+</html>

@@ -1,0 +1,681 @@
+{
+  "animated_materials": {
+    "H01 \u2022 Zone Display  /  optical cover/nodes": "AN_TJ_Study02_left",
+    "H01 \u2022 Zone Study15_left/nodes": "AN_TJ_Study15_left",
+    "H01 \u2022 Zone Study15_right/nodes": "AN_TJ_Study15_right",
+    "H01 \u2022 Zone V21_Display_centre/nodes": "AN_TJ_Study02_centre",
+    "H01 \u2022 Zone V21_Display_right/nodes": "AN_TJ_Study02_right"
+  },
+  "bevel_uv_layers": 43,
+  "bevel_uv_limit": 2e-06,
+  "bindings": {
+    "camera": "Review \u2022 Eye",
+    "display_anchors": 6,
+    "required_objects": 19,
+    "windows": 5
+  },
+  "blender": "5.1.1",
+  "bytes": 34155489,
+  "evaluated_triangles": 780026,
+  "images": {
+    "H01 \u2022 key-moulds.png": {
+      "sha256": "5ffc44673b9311527d2a148ab4f31a223185ee4bbf2f1909870f493da197d18f",
+      "size": [
+        3168,
+        2464
+      ],
+      "space": "Non-Color"
+    },
+    "H01 \u2022 light-guide.png": {
+      "sha256": "8e3e7df4517527af397462619f23058515e68d1c76c0deb48232558d375dd05a",
+      "size": [
+        3168,
+        2464
+      ],
+      "space": "Non-Color"
+    },
+    "H01 \u2022 lightplate.png": {
+      "sha256": "f41d967ddeae061f0296a2e57d0fd548aeaf3a8124c9ed2f57140f5cf4fa2574",
+      "size": [
+        3072,
+        3072
+      ],
+      "space": "Non-Color"
+    },
+    "H01 \u2022 lower-type.png": {
+      "sha256": "ea7615eb4c7c256d024a2bb1e530578fcd435a0ca0c7def9ce80a5915ec5464a",
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "Non-Color"
+    },
+    "H01 \u2022 optical-edge.png": {
+      "sha256": "d24fd107db90f3424ab2052535dc85594432f84388a2e277cbd7515c269e02d1",
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "Non-Color"
+    },
+    "H01 \u2022 surround.png": {
+      "sha256": "a24c92f7ec81969b60a4b5bddf48e06db6d7221e91fcc3f32a9b1498ae7cc86a",
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "Non-Color"
+    },
+    "H01 \u2022 switches.png": {
+      "sha256": "3de0bb2b62a3dd0e4e10f2982885b06354c4bc184cd69ca47519ad3b8b47a679",
+      "size": [
+        384,
+        384
+      ],
+      "space": "Non-Color"
+    },
+    "H01 \u2022 test-centre.png": {
+      "sha256": "98d1cb5019ece3c7d832c5564a49e75ca95405131324bfc104f3cb8e54f727e1",
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "Non-Color"
+    },
+    "H01 \u2022 test-left.png": {
+      "sha256": "36d656824b78a0a6f738fa1d0aa7cf455ae6bdf6d9dbe139dedc687751c5a9cf",
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "Non-Color"
+    },
+    "H01 \u2022 test-right.png": {
+      "sha256": "64c6bf8e94f6d38e70046a0aaa7633949236a0ee892fdcfdd8cb75564c2cbff7",
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "Non-Color"
+    },
+    "TEST DATA \u00b7 centre": {
+      "sha256": "f72c90367f5093c9440bd009f63fb7b3274eea65eb8f9ea3df578593bb9b7c07",
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "sRGB"
+    },
+    "TEST DATA \u00b7 left": {
+      "sha256": "7e4c6ea4f2b6f940075b01995d039ec65bc4957b3306966fdb46c0bda7aaba6b",
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "sRGB"
+    },
+    "TEST DATA \u00b7 right": {
+      "sha256": "b567f5f583cd4710342fa5392b9a88fd59e42c06de47cb4c686cff09c1ff27c2",
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "sRGB"
+    },
+    "TEST FLIGHT \u2022 centre": {
+      "sha256": "adc1cbbf8abf95af1e857c71a7612e138feeea73d9ff36ca7d29c98d5a1d4fd5",
+      "size": [
+        2800,
+        2400
+      ],
+      "space": "sRGB"
+    },
+    "TEST FLIGHT \u2022 left": {
+      "sha256": "f1ab4ef6cf5f072be4e90f15b7119b5f57095bba79999281b23300bce5ba4027",
+      "size": [
+        4032,
+        3744
+      ],
+      "space": "sRGB"
+    },
+    "TEST FLIGHT \u2022 right": {
+      "sha256": "c9b1691915c0d89b0fab455e6d0e431c8dfcb52e0752f4d7703603f346623640",
+      "size": [
+        4056,
+        4056
+      ],
+      "space": "sRGB"
+    },
+    "TJ \u2022 V04 \u2022 Bezel details": {
+      "sha256": "bee68a3295c9e1e70241a5410481acafe8d0a1601470ad1948e8a7a538fc753e",
+      "size": [
+        1536,
+        1536
+      ],
+      "space": "Non-Color"
+    },
+    "TJ \u2022 V21 \u2022 Menu test": {
+      "sha256": "91ad046b472a973fd9e233062b4878957f53e7ac92b5e3f534b743e5a8bc22cc",
+      "size": [
+        268,
+        268
+      ],
+      "space": "sRGB"
+    },
+    "TJ \u2022 V26 \u2022 Upper right test": {
+      "sha256": "23759a1abec1ed27f27a1338dc1d9c436e6aadbe83177174bdc80dd48a474250",
+      "size": [
+        1680,
+        1512
+      ],
+      "space": "sRGB"
+    },
+    "TJ \u2022 V27 \u2022 Right surround": {
+      "sha256": "499aacc198fc2cd25bb2cb66c0335b5800fb91e93f22ae46b59710d078f305d6",
+      "size": [
+        768,
+        384
+      ],
+      "space": "sRGB"
+    },
+    "TJ \u2022 V31 \u2022 Seat cheek": {
+      "sha256": "352c30e38bd4aadb96f4a1631e834804be4281a9b8f26000305a4b3c9fc0b05e",
+      "size": [
+        512,
+        704
+      ],
+      "space": "Non-Color"
+    },
+    "TJ \u2022 V32 \u2022 Bow finish": {
+      "sha256": "2805dcab77412c1e1da05649a4b5cf546575ddf33de1718bd0f2389ca6dde058",
+      "size": [
+        2048,
+        128
+      ],
+      "space": "Non-Color"
+    },
+    "TJ_V19_Crown_RG": {
+      "sha256": "bea4eba18bdff1d3e701bb6ce51bd72167c863b827d619eef95a746e8b4ca062",
+      "size": [
+        4096,
+        512
+      ],
+      "space": "Non-Color"
+    },
+    "TJ_V19_OpticEdge": {
+      "sha256": "2f11c6a2e12489783469a41bedaaf48a5f45627794a9ccbc745a35549c09cc5d",
+      "size": [
+        512,
+        512
+      ],
+      "space": "Non-Color"
+    },
+    "UPPER TEST \u2022 left": {
+      "sha256": "4f2315536012b33cd46c38b14184d146a4f52f4782a4abfab9897f58716929b2",
+      "size": [
+        2016,
+        1872
+      ],
+      "space": "sRGB"
+    },
+    "UPPER TEST \u2022 strip": {
+      "sha256": "c7d6d6beb987a1176d3561429bf2cde7f7366db6639558f4f662036ae219c9a7",
+      "size": [
+        104,
+        104
+      ],
+      "space": "sRGB"
+    },
+    "tj_c08_controls.png": {
+      "sha256": "155fd5ff014bda466ec845e2963df6edcc939a643bc90b440b9925b040be4680",
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "sRGB"
+    },
+    "tj_c08_height.png": {
+      "sha256": "6d411f27bb07211b9fd0ad438c3030ab6417ccd4207c66c95a2ba6a3a4bcc856",
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "Non-Color"
+    },
+    "tj_c08_light.png": {
+      "sha256": "35b21da06f6c2b0224a01acce749397a48da38ae7b09a59fea979c2343d37896",
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "Non-Color"
+    },
+    "tj_c08_rm.png": {
+      "sha256": "a6c14de804abbb3607fe2f3579da1fd35ae5faee477930fdff75246a84258e32",
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "Non-Color"
+    },
+    "tj_c09_seat.png": {
+      "sha256": "ebcee05e4b7fedd5d88c8e91e7b44ee9c596ba21e5d9ffb2166f0a5564e08f42",
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "sRGB"
+    },
+    "tj_c09_surface.png": {
+      "sha256": "7cd8c5554f24163d1455e9ac7296ecfe2c1c44e31585eb4bc64f0e0b5ce1cea8",
+      "size": [
+        2048,
+        2048
+      ],
+      "space": "Non-Color"
+    },
+    "tj_c10_back.png": {
+      "sha256": "7f0abebf68678207ad1c5cf0dd7897afa681edf122bca3c3ef3a88d38ab4e816",
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "sRGB"
+    },
+    "tj_c10_surface.png": {
+      "sha256": "c6a60a5bc315806a5cdace5d5a3834c9e7f7f35f838e4cd6a227f69ffe4d2cdf",
+      "size": [
+        1024,
+        1024
+      ],
+      "space": "Non-Color"
+    },
+    "tj_c11_surface.png": {
+      "sha256": "757619b20eca13d1b3fa2826c097f6064ed613c72058d80b0b8ed88de6509152",
+      "size": [
+        640,
+        640
+      ],
+      "space": "Non-Color"
+    },
+    "tj_c11_trim.png": {
+      "sha256": "b975e140885ee7a24fdd4364d0964c99638f94117b3b129b108a83e601962a3a",
+      "size": [
+        640,
+        640
+      ],
+      "space": "sRGB"
+    }
+  },
+  "layout": "92ca042159381f4073351ea8def2e5e6088283fe84720aeab13480caf9ce8110",
+  "materials": {
+    "count": 143,
+    "sha256": "9c40e6b26ef451ccc79bac3a4c9a26d46de8a2765294f6061d5cfac6d80322ee"
+  },
+  "members": [
+    "CTRL_TJ_Canopy",
+    "H01 \u2022 Control head fixings",
+    "H01 \u2022 Crowned keys A",
+    "H01 \u2022 Five split windows",
+    "H01 \u2022 Outer captive wells",
+    "H01 \u2022 Recessed optical mask",
+    "H01 \u2022 Recesses and retainers",
+    "H01 \u2022 Reeded test lens",
+    "H01 \u2022 Short controls and bushings",
+    "H01 \u2022 Strip keys L",
+    "H01 \u2022 Strip keys R",
+    "H01 \u2022 Surrounding 29 keys",
+    "H01 \u2022 Three indexed dials",
+    "H01 \u2022 centre  /  BRT wheel",
+    "H01 \u2022 centre  /  Eight annular keys",
+    "H01 \u2022 centre  /  Shelf and fixings",
+    "H01 \u2022 centre  /  Ten square keys",
+    "H01 \u2022 centre  /  Three rockers",
+    "H01 \u2022 centre  /  optical flange",
+    "H01 \u2022 left  /  BRT wheel",
+    "H01 \u2022 left  /  Eight annular keys",
+    "H01 \u2022 left  /  Shelf and fixings",
+    "H01 \u2022 left  /  Ten square keys",
+    "H01 \u2022 left  /  Three rockers",
+    "H01 \u2022 left  /  optical flange",
+    "H01 \u2022 right  /  BRT wheel",
+    "H01 \u2022 right  /  Eight annular keys",
+    "H01 \u2022 right  /  Shelf and fixings",
+    "H01 \u2022 right  /  Ten square keys",
+    "H01 \u2022 right  /  Three rockers",
+    "H01 \u2022 right  /  optical flange",
+    "Review \u2022 Eye",
+    "SM_TJ_AftCoaming",
+    "SM_TJ_AftDeck",
+    "SM_TJ_AftFrame",
+    "SM_TJ_AftFrameSeal",
+    "SM_TJ_Backrest",
+    "SM_TJ_Bolster_L",
+    "SM_TJ_Bolster_R",
+    "SM_TJ_Bow",
+    "SM_TJ_BowSeal",
+    "SM_TJ_Brow",
+    "SM_TJ_CabinAftLayer_L",
+    "SM_TJ_CabinAftLayer_R",
+    "SM_TJ_CabinGlassEdge",
+    "SM_TJ_CabinSide_L",
+    "SM_TJ_CabinSide_R",
+    "SM_TJ_Canopy",
+    "SM_TJ_CanopyArch",
+    "SM_TJ_CanopyArchLiner",
+    "SM_TJ_CanopyFlange_L",
+    "SM_TJ_CanopyFlange_R",
+    "SM_TJ_CanopyInnerBead",
+    "SM_TJ_CanopyLiner_L",
+    "SM_TJ_CanopyLiner_R",
+    "SM_TJ_CanopyRail_L",
+    "SM_TJ_CanopyRail_R",
+    "SM_TJ_CapEdgeDetails_L",
+    "SM_TJ_CapRim_L",
+    "SM_TJ_CapRim_R",
+    "SM_TJ_Coaming",
+    "SM_TJ_Cushion",
+    "SM_TJ_DeckTrim_L",
+    "SM_TJ_DeckTrim_R",
+    "SM_TJ_GlareShield",
+    "SM_TJ_HeadPad",
+    "SM_TJ_Headrest",
+    "SM_TJ_In_Adjuster_L",
+    "SM_TJ_In_Adjuster_R",
+    "SM_TJ_In_AftBank_L",
+    "SM_TJ_In_AftBank_R",
+    "SM_TJ_In_ArchFixings",
+    "SM_TJ_In_Boot",
+    "SM_TJ_In_BootBand",
+    "SM_TJ_In_BraceFlanges_L",
+    "SM_TJ_In_BraceFlanges_R",
+    "SM_TJ_In_Brace_L",
+    "SM_TJ_In_Brace_R",
+    "SM_TJ_In_Carrier",
+    "SM_TJ_In_CentreGrip",
+    "SM_TJ_In_CentreReturn",
+    "SM_TJ_In_CombinerFoot",
+    "SM_TJ_In_ConsoleRail_L",
+    "SM_TJ_In_ConsoleRail_R",
+    "SM_TJ_In_ConsoleReturn_L",
+    "SM_TJ_In_ConsoleReturn_R",
+    "SM_TJ_In_Crest",
+    "SM_TJ_In_CrownBushing_L",
+    "SM_TJ_In_CrownBushing_R",
+    "SM_TJ_In_CrownLink",
+    "SM_TJ_In_CrownUpright_L",
+    "SM_TJ_In_CrownUpright_R",
+    "SM_TJ_In_CushionBacking",
+    "SM_TJ_In_CushionSeam",
+    "SM_TJ_In_Display_centre",
+    "SM_TJ_In_Display_left",
+    "SM_TJ_In_Display_right",
+    "SM_TJ_In_Fascia",
+    "SM_TJ_In_Footwell_L",
+    "SM_TJ_In_Footwell_R",
+    "SM_TJ_In_Frame_centre",
+    "SM_TJ_In_Frame_left",
+    "SM_TJ_In_Frame_right",
+    "SM_TJ_In_GlassEdge_L",
+    "SM_TJ_In_GlassEdge_R",
+    "SM_TJ_In_GripCap",
+    "SM_TJ_In_GripCrown",
+    "SM_TJ_In_GripPlinth",
+    "SM_TJ_In_HeadBorder",
+    "SM_TJ_In_HeadCheek_L",
+    "SM_TJ_In_HeadCheek_R",
+    "SM_TJ_In_HeadCorners",
+    "SM_TJ_In_HousingSide_L",
+    "SM_TJ_In_HousingSide_R",
+    "SM_TJ_In_InnerRail_L",
+    "SM_TJ_In_InnerRail_R",
+    "SM_TJ_In_KeypadHousing",
+    "SM_TJ_In_LapEdge_L",
+    "SM_TJ_In_LapEdge_R",
+    "SM_TJ_In_LapTab_L",
+    "SM_TJ_In_LapTab_R",
+    "SM_TJ_In_Lip",
+    "SM_TJ_In_LowerBead",
+    "SM_TJ_In_LowerReturn",
+    "SM_TJ_In_NeckFold_L",
+    "SM_TJ_In_NeckFold_R",
+    "SM_TJ_In_PadBinding",
+    "SM_TJ_In_PanLoop",
+    "SM_TJ_In_PowerGrip",
+    "SM_TJ_In_Projector",
+    "SM_TJ_In_RailInsert_L",
+    "SM_TJ_In_RailInsert_R",
+    "SM_TJ_In_RearCover",
+    "SM_TJ_In_RearFront",
+    "SM_TJ_In_RearInset_L",
+    "SM_TJ_In_RearInset_R",
+    "SM_TJ_In_RearReturn_L",
+    "SM_TJ_In_RearReturn_R",
+    "SM_TJ_In_RearRuns_L",
+    "SM_TJ_In_RearRuns_R",
+    "SM_TJ_In_RearTop",
+    "SM_TJ_In_Shade",
+    "SM_TJ_In_ShoulderKeys_L",
+    "SM_TJ_In_ShoulderKeys_R",
+    "SM_TJ_In_ShoulderRail_L",
+    "SM_TJ_In_ShoulderRail_R",
+    "SM_TJ_In_ShoulderTrim_L",
+    "SM_TJ_In_ShoulderTrim_R",
+    "SM_TJ_In_ShoulderWeb_L",
+    "SM_TJ_In_ShoulderWeb_R",
+    "SM_TJ_In_SideHem_L",
+    "SM_TJ_In_SideHem_R",
+    "SM_TJ_In_SidePanel_L",
+    "SM_TJ_In_SidePanel_R",
+    "SM_TJ_In_Sidebox_L",
+    "SM_TJ_In_Sidebox_R",
+    "SM_TJ_In_SillLiner_L",
+    "SM_TJ_In_SillLiner_R",
+    "SM_TJ_In_StandbyReturns_L",
+    "SM_TJ_In_Standby_L",
+    "SM_TJ_In_Standby_R",
+    "SM_TJ_In_ThumbRest",
+    "SM_TJ_In_ToePad_L",
+    "SM_TJ_In_ToePad_R",
+    "SM_TJ_In_TopRails",
+    "SM_TJ_In_TrimPanel_L",
+    "SM_TJ_In_TrimPanel_R",
+    "SM_TJ_In_VisorMount_C",
+    "SM_TJ_In_VisorMount_L",
+    "SM_TJ_In_VisorMount_R",
+    "SM_TJ_In_Visor_C",
+    "SM_TJ_In_Visor_L",
+    "SM_TJ_In_Visor_R",
+    "SM_TJ_In_WebSlider_L",
+    "SM_TJ_In_WebSlider_R",
+    "SM_TJ_In_WindowStrip_L",
+    "SM_TJ_In_WindowStrip_R",
+    "SM_TJ_Lining0_L",
+    "SM_TJ_Lining0_R",
+    "SM_TJ_Lining1_L",
+    "SM_TJ_Lining1_R",
+    "SM_TJ_Lining2_L",
+    "SM_TJ_Lining2_R",
+    "SM_TJ_Lining3_L",
+    "SM_TJ_Lining3_R",
+    "SM_TJ_RearCushionEdge_L",
+    "SM_TJ_RearCushionEdge_R",
+    "SM_TJ_Screen",
+    "SM_TJ_ScreenToe",
+    "SM_TJ_Seat",
+    "SM_TJ_SeatRail_L",
+    "SM_TJ_SeatRail_R",
+    "SM_TJ_SeatSide_L",
+    "SM_TJ_SeatSide_R",
+    "SM_TJ_ShelfBreak0",
+    "SM_TJ_ShelfBreak1",
+    "SM_TJ_ShelfBreak2",
+    "SM_TJ_ShoulderPad_L",
+    "SM_TJ_ShoulderPad_R",
+    "SM_TJ_SillJoint_L",
+    "SM_TJ_SillJoint_R",
+    "SM_TJ_SillPad0",
+    "SM_TJ_SillPad1",
+    "SM_TJ_Sill_L",
+    "SM_TJ_Sill_R",
+    "SM_TJ_Tub",
+    "SM_TJ_TubEdge_L",
+    "SM_TJ_TubEdge_R",
+    "SM_TJ_TubSide_L",
+    "SM_TJ_TubSide_R",
+    "SM_TJ_V1_SillBreaks_R",
+    "TJ \u2022 Root"
+  ],
+  "moving_canopy": [
+    "SM_TJ_AftFrame",
+    "SM_TJ_AftFrameSeal",
+    "SM_TJ_Canopy",
+    "SM_TJ_CanopyArch",
+    "SM_TJ_CanopyArchLiner",
+    "SM_TJ_CanopyFlange_L",
+    "SM_TJ_CanopyFlange_R",
+    "SM_TJ_CanopyInnerBead",
+    "SM_TJ_CanopyLiner_L",
+    "SM_TJ_CanopyLiner_R",
+    "SM_TJ_CanopyRail_L",
+    "SM_TJ_CanopyRail_R",
+    "SM_TJ_CapEdgeDetails_L",
+    "SM_TJ_CapRim_L",
+    "SM_TJ_CapRim_R",
+    "SM_TJ_In_ArchFixings",
+    "SM_TJ_In_VisorMount_C",
+    "SM_TJ_In_VisorMount_L",
+    "SM_TJ_In_VisorMount_R",
+    "SM_TJ_In_Visor_C",
+    "SM_TJ_In_Visor_L",
+    "SM_TJ_In_Visor_R",
+    "SM_TJ_V1_SillBreaks_R"
+  ],
+  "packed_images": 36,
+  "poses": {
+    "1": "93d8acc11c062e1ebcd53dfcbaa7516049fd2fda2567650502bef91b8ea1f145",
+    "145": "93d8acc11c062e1ebcd53dfcbaa7516049fd2fda2567650502bef91b8ea1f145",
+    "220": "d64b2846b30aedf66eebfd20b7bbe54f07fa69bdc97a6f0874725dd7462d3f41",
+    "241": "d64b2846b30aedf66eebfd20b7bbe54f07fa69bdc97a6f0874725dd7462d3f41",
+    "25": "93d8acc11c062e1ebcd53dfcbaa7516049fd2fda2567650502bef91b8ea1f145",
+    "25.5": "823db3cf7311b4c1799338c6a3621039d32016c9e7eab9a889589f7879ebfd41",
+    "26": "0ddfbe9e0a0277e8c7586f4a6537910e332b52b08d4b849535a6f7ebae4d6bf2",
+    "26.5": "3c66768f63533339f26243e0afa59818e3da56fc3e5921573c99a155ce8dd67e",
+    "27": "eb4b5a949d4804d0de9fc19589e3df72fb351c55426b7d531667c50ff2328b00",
+    "27.5": "5d809f4b3b89c13bad5e7521085b5e22587f5bf9d4908d0cce938277293a290e",
+    "28": "fbf03b47e28a1d0ccf3e70f17db46f4427f0557c9f3d6a3058a2b9c70de90a75",
+    "28.5": "2a684274c28d21ce2fc407fb762ad17acf914e3800a8620f391e94a59052502f",
+    "289": "d64b2846b30aedf66eebfd20b7bbe54f07fa69bdc97a6f0874725dd7462d3f41",
+    "29": "da3e431907f4bd8cab4a3a46e3cefffe156dee022e490ba47d62f12894baf21a",
+    "29.5": "01fbf2a0530402c588b6a0d7dfb889b4b762e1a6591dceab5dd8883c42fc085f",
+    "30": "eae8b01af9f75681c0e5288993250632a17ea3804a4095ce77c8d5c9c8701de4",
+    "30.5": "b367e4b27c9edb7c507835d600b67d02f0a759916a8e911effd32e7b22bbc498",
+    "31": "888c347895a2c1c62cf2328b9b081ce2f67860f55983e2b78b13a849b8598f79",
+    "31.5": "faa8d8d79ff92de170165532d39b2d2c82b93399e56909f406298642490f08ad",
+    "32": "24ef81ce8caf9f92ce21eb04fa64db1c146d68df21c186d5e0d3f520d9c2408e",
+    "32.5": "c39f747e843d8ee14c52e964b3186a66cec7ea1a83d64c6e5b0e9301eb256377",
+    "33": "969ff7b3956d5b6cb801775bc9c4a444390f8c9afce144fa6465fcedcdf820a8",
+    "33.5": "ec443865e49d7a07690a3ba363c926cd7c8f177487e306e3103d9d7409e87489",
+    "337": "d64b2846b30aedf66eebfd20b7bbe54f07fa69bdc97a6f0874725dd7462d3f41",
+    "34": "2dabbb3b00f7dd6e5ee6fe9439e2e4e5d37d36fa819c1c53987cd0e20cbd4210",
+    "34.5": "e48728516da8a2feb857de2f93d47f38d1f9f519fa0f0cb366da180f76223e18",
+    "35": "99a8f06fc294ec010b31b9dd6915272a8f2de5c90c482c36116107e9caa3ea3b",
+    "35.5": "169d174fecf350e0a1bbde54944efae0ceb8b9765bece8f7155236e7d9812cc6",
+    "36": "72f7e0b471ad6886038b85855522bcf829d1254b65b6dbea3e04220675e0399b",
+    "36.5": "b3b4f85c41fedd4cd16419547af1ba32dbd908d634f4c919ff3a59604a65f0c7",
+    "37": "c7732edd264ba6532a5858989f55797c4ce447d63b1b10e83eb2dc1a42d287d0",
+    "37.5": "0bdb9c5f493b5ac0f5fff70689ce1fc6c51d2d8c093d2f33277a6535215e69b9",
+    "373": "d64b2846b30aedf66eebfd20b7bbe54f07fa69bdc97a6f0874725dd7462d3f41",
+    "38": "2072aa55bd7a903d0e765d4b08f31e0643a7086ae2f4e571018ea0dbc94b9237",
+    "38.5": "04723c5f0e3a57c03a0cb01d4f8d25374ae9e866680658254f470dac146f891d",
+    "39": "95c0a55aef2f27a6e3b2d85595aadd3df48d9cec8b82ad1e27bf8ad89a98e805",
+    "39.5": "9e128d5f26e389e1d95384afea49d62b874ecfd7542ced708b553670e31ecefa",
+    "40": "395e157bddab961d072c03a18d54f05dacccabbff50bec60b0d597f3382ff371",
+    "40.5": "d04166d7b969ef5c5c9e9e0b378ced3b1c357fd9c4bdcfd5f1aae4b6bb174772",
+    "41": "0a691929072852e7fec4a93e765d87a353cb9dbf7206198e8ff4f8aa552477d9",
+    "41.5": "1254cc0de4b56e50b97ce4c0f623c641cbfca50dcfab45a1cb8216d37fc58426",
+    "42": "0150a77f79f40a637bbcd564f073e2bca972fa501bced4a8390dd556683f929e",
+    "42.5": "6c6c910db3ada463325203668818e06770709b982fa39a9542daf828e130fd14",
+    "425": "d64b2846b30aedf66eebfd20b7bbe54f07fa69bdc97a6f0874725dd7462d3f41",
+    "43": "390eff08e241c91735f0f9535bac6aea239f1f6a575b669bfdb5b8c578abc664",
+    "43.5": "55e1340d1ae68ad241409b0d571cb260ec7c232ded39cd930dffcc26394ae505",
+    "44": "289c5facee775aff59c188566e6642c1164c6cb3d11a1ec882f542007c24c4dd",
+    "44.5": "eedbbf3ac70e5bf0638b57179d61cbfe61c628f9d93eb4491a0ce0dbe233d327",
+    "45": "8cf636d6b3f0c06115afe12098de03472d3e73b2fd935cf98f850115babbc821",
+    "45.5": "a78fbd62d68b2759154f1cee1e3a1b32672c67c03935cfdfa0dfd86475f6c787",
+    "46": "3e2781c38ea8e82a3bed078cf6495f278cfdc5051b6de7dd0695ee619dfd1187",
+    "46.5": "81c51148ed420a6674b0b78fe836728daab7ded2db3c0e22f49b0e8497c5b613",
+    "469": "d64b2846b30aedf66eebfd20b7bbe54f07fa69bdc97a6f0874725dd7462d3f41",
+    "47": "4662a07d88ad4f4792426907398dfc1f5e4e4b14026361e5fb587bd301753338",
+    "47.5": "0b6665a46748ba07aa564d6c5d2067b8d5be1f6934c99de2d4e0b8fd1b595ec8",
+    "48": "5fa33a806db9b30e5d8418562853112778cdbe5d85375a4253be69ff1b922295",
+    "48.5": "aeb547d92adb3e3197d3b0ba2a022f62e0157033ea4100f4354e3f8cb7b8f454",
+    "49": "502856cc456d053dd02f6aca2f1813ee0832274be53c6e3d8c629618b24fd664",
+    "49.5": "920b8043ef59366191cfd26696d625f96cf84976f0f5ddfd12a8be4c6f281d8a",
+    "50": "e26da4dbf23f7a838a55c6d3a9ee72af0a19ec0a07b89e023bd54701efb4c4dd",
+    "50.5": "a20154796171d4f1dc41b39f3f9b0a9044df55171fe7184af702546559ac2265",
+    "51": "2cd8283dcfaba2fb989a09d589fe4fb98dd3d431af039aaf0bf547c5f995be51",
+    "51.5": "500f913d2cb6abddd156d909287c07a1c12aa8c3ed623201d8169bb705ff414e",
+    "517": "d64b2846b30aedf66eebfd20b7bbe54f07fa69bdc97a6f0874725dd7462d3f41",
+    "52": "279092d55fe5e2ddf2b12d82c24a054c0011d9b5f6afc49de8d0d9560d238257",
+    "52.5": "d85c17d2437371779725294508f189f81e957805f121a707d62b79616376469d",
+    "53": "c06611feac2b06506fa7f63f75ae91f7910bafd2d63572a35660d369ec2776db",
+    "53.5": "f42e2669dd6095aa85736f3957f617adaab1d0fce834c8bb6e75810e775de8f6",
+    "54": "7e4083887b932a5f6d295a9c0ae5aa8b06623cd9d0f86b858a96d7a29c0ff0aa",
+    "54.5": "141be42c143aa1d261351a869a2bbfb39852d08fd61f4382d9ace54e9bc5c52f",
+    "55": "ea814f2b37b6adfc50852a1df34bf931904c8b3ff5e34b2d92f652db1dcdb172",
+    "55.5": "3d0a054e46d2c7a1bf4a777554fa6750078ae2890de8513e50572a897de5e63b",
+    "56": "782be751e03ac6557676b39924aaa012522f07c93b50d77c1a6a2486a1564a14",
+    "56.5": "1f7a5108e09a3c12f2fa2a375369e0d1e033b9b09a20ee671ce33434ec4fd056",
+    "565": "d64b2846b30aedf66eebfd20b7bbe54f07fa69bdc97a6f0874725dd7462d3f41",
+    "57": "8bbbdfab4de91cb9e1a3374e0a297df7808bed66944841e685d933b64408159d",
+    "57.5": "b5406866442ad45dfff9b50b9df681397f9541ddd4beb98148e3a9fed8962efa",
+    "577": "d64b2846b30aedf66eebfd20b7bbe54f07fa69bdc97a6f0874725dd7462d3f41",
+    "58": "06d49efbfde7fc1f8db2cfc512e41fdc8330ec65e12f489c961cf0464b90126e",
+    "58.5": "395047be9cb343fca55738044bbd805f913ba44e9064739870656bc37ac9d594",
+    "59": "cc154f30d1474d46cbd6dd5e15b28e46dac5be0eeb3b59de7c0e5a37a95cd9f0",
+    "59.5": "29b384779cad1a49580fee43e57e6e67f6488c22da44e339056737a6426c36ca",
+    "60": "9563e4cb6a1f612aea94d697cf41a4b96d27de74f574646ce9db27b645298a66",
+    "60.5": "d9fd4ea4c7f67d832132c224d48062674c94be68adf4956f8fd0ce59e32a55ef",
+    "601": "93d8acc11c062e1ebcd53dfcbaa7516049fd2fda2567650502bef91b8ea1f145",
+    "61": "66588ce1579d4bee012cc3abf297ff705442be72241bda83d8c592b4477a31c4",
+    "61.5": "3bac1e0934760b098235cded3f9490bc064e3424cbfde8630664d906f56bd772",
+    "62": "852dd99820e7328b72f6fdd70c43b331ee65c9d3410aa3d3cbde5030248f66ac",
+    "62.5": "62e96ce46f701880868f365b2a8eacf1db6b9de3dc8c917224d85fdd8171ff99",
+    "625": "93d8acc11c062e1ebcd53dfcbaa7516049fd2fda2567650502bef91b8ea1f145",
+    "63": "134025c25c8f19ca727ad6c7428263f69c673c38b9ee8cab79ed2982971ab831",
+    "63.5": "519da8ba73ad1f9f180f7a3c6b991d858bd9fdb828603d73cae4f717710882ea",
+    "64": "bea0d4ee1f6ad2a3189a64759c4e34bd8a8620e305e2f5743f3bd16ad454fd30",
+    "64.5": "8aff620d710f9be5c587034e31ab72beef5a7072ce0507b97d963fb81db30e91",
+    "65": "753515dc08fdf445f3e51fd6fe8e30efb86627a1fd1b0b5ceb4cf0218552a0b9",
+    "65.5": "b58cba65d66886fcb24ac0f657bae4676fb40076e31babdafd66893ab443f34d",
+    "657": "93d8acc11c062e1ebcd53dfcbaa7516049fd2fda2567650502bef91b8ea1f145",
+    "66": "0af4f6040efc637ce4fb28ef74830403897b564e3b55c1523acd84117a2bdce8",
+    "66.5": "7b178b1a47c1b870ff72e11dcacb440600c2bf70e3d54febb326ff78fb1ff2b8",
+    "67": "e43be3a4be3ff022ef9e07e7441a7bca6266181d8cb47bd19b14a09319799076",
+    "67.5": "325093fa50cea96eb1aea79286cc53a13b76fe4a9cc2032b17e7953d46474429",
+    "673": "93d8acc11c062e1ebcd53dfcbaa7516049fd2fda2567650502bef91b8ea1f145",
+    "68": "64caa5b771df24994c826f2388764c22e20a15d879224d52e9e5b8ab7dc52423",
+    "68.5": "06619003b9b7fb8d034c1f38cc45a65bbad566c10b998af736bca386bf8ff9a9",
+    "69": "d04b2120c4be70e33a236dd5d8936c1be698c0f6f0837b7f58965663634e9b9f",
+    "69.5": "6fbc756240a9c8e3ebd59be73366bf25b051694816e603f0d6ff9cdbb75de226",
+    "70": "0982290f456a2f6a5070ec4384cdfa7650f42b5c2464eaeb297e46e6e174aeb7",
+    "70.5": "0df9b2f54834d8b7099485934918ff079db5e9e7eaa8ebbd14856983481ce425",
+    "71": "5b95340a3e44e956b2e68744ff4b4a1644a85f4050988208f8bc8e2f4855d60a",
+    "71.5": "a3990c86ce7cbcd17388c86c8ae925a189a05328fed3c45cb44d037d899887b2",
+    "72": "d58addb2766c5b9c97fe402389cb9de57ff35c4ec5a802fc5abc2179fa77a95d",
+    "72.5": "30d3539316503cfdffe0d90cde8f1b079ac7c6388f2e18f073df2b48b155cf71",
+    "73": "f68463467341e544bab261e1c1d15e36297371ae64c5cbaf30abcca909bfa522",
+    "97": "f68463467341e544bab261e1c1d15e36297371ae64c5cbaf30abcca909bfa522"
+  },
+  "source": "aafbb00e8b1af02cceb84a56c1f1b602c9c5b2cffbb49fc70669ccaa5bbf1cf7",
+  "station_meshes": 50,
+  "station_triangles": 162532,
+  "study": "6828aaceb26fac7d317d450922acb971d8547578f53739a7f0a938cb8b6c3fb1",
+  "types": {
+    "CAMERA": 1,
+    "CURVE": 25,
+    "EMPTY": 2,
+    "MESH": 184
+  }
+}
