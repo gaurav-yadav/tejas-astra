@@ -210,7 +210,7 @@ def main(argv=None):
         info = report["blender"]
         print(f"Blender {info['version']} | matched frame {info['frame']} | "
               f"{info['surfaces']} visible surfaces | {info['triangles']} evaluated triangles")
-    print("No DCS or exporter test performed. No flyable module is included.")
+    print("No DCS or exporter test performed. Check the separate Phase 7 R3 package on Windows.")
     if dest:
         print("Local run:", (dest / "RESULTS.md").as_posix())
     print("Next: follow WINDOWS_START.md. Use one local record for the session and stock-aircraft test.")

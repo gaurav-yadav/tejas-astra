@@ -37,7 +37,7 @@ For one new local session run this block in PowerShell from the project root. If
 }
 ```
 
-The [starter](production/flight/windows/start.py) checks V80 against the saved record and compares the module with the reviewed Lua file hashes. It creates a fresh ignored `build/windows/run-…` folder with `SOURCE.json` and **RESULTS.md**. Omit `--new` for a read-only check. No game files, logs, settings or installations are touched. Check the printed commit and local changes against your intended build. If either is unconfirmed, note the source of the copy in the worksheet and leave the commit unconfirmed.
+The [starter](production/flight/windows/start.py) checks V80 and nine Lua files against the archived Mac Phase 3 record. Verify the [separate Phase 7 R3 package](production/flight/windows/phase7/README.md) on Windows with the runway and airborne missions. It creates a fresh ignored `build/windows/run-…` folder with `SOURCE.json` and **RESULTS.md**. Omit `--new` for a read-only check. No game files, logs, settings or installations are touched. Check the printed commit and local changes against your intended build. If either is unconfirmed, note the source of the copy in the worksheet and leave the commit unconfirmed.
 
 **Optional Blender test.** Follow the [installed Blender check](production/flight/WINDOWS.md#check-v80-in-the-installed-blender) to compare frame 1 with the Mac inventory on a temporary V80 copy. Record the version and result. Skip this step for the stock flight.
 

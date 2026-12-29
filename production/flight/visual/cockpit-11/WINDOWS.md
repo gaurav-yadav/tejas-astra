@@ -23,7 +23,7 @@ if ((Get-FileHash -Algorithm SHA256 $art).Hash -ne $proof.aircraft_sha256) {
 py -3 -B production/check.py
 if ($LASTEXITCODE -ne 0) { throw "Check the production record" }
 py -3 -B production/flight/windows/start.py
-if ($LASTEXITCODE -ne 0) { throw "Check the R3 control case" }
+if ($LASTEXITCODE -ne 0) { throw "Check V80 and the archived Mac Lua files" }
 & $blender --background --factory-startup --disable-autoexec --python-exit-code 1 -P production/flight/visual/cockpit-11/transfer_cabin.py
 if ($LASTEXITCODE -ne 0) { throw "Check the V83 extraction" }
 $parts = Import-Csv -Encoding UTF8 build/Tejas-Mk1-V83/controls.csv

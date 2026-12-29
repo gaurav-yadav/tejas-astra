@@ -27,7 +27,7 @@ if ((Get-FileHash -Algorithm SHA256 $art).Hash -ne $receipt.aircraft_sha256) {
 py -3 -B production/check.py
 if ($LASTEXITCODE -ne 0) { throw "Check production records" }
 py -3 -B production/flight/windows/start.py
-if ($LASTEXITCODE -ne 0) { throw "Check the Windows control case" }
+if ($LASTEXITCODE -ne 0) { throw "Check V80 and the archived Mac Lua files" }
 & $blender --background --factory-startup --disable-autoexec --python-exit-code 1 -P production/flight/visual/cockpit-09/transfer.py
 if ($LASTEXITCODE -ne 0) { throw "Review V82 inventory error" }
 $parts = Import-Csv -Encoding UTF8 build/Tejas-Mk1-V82/controls.csv
