@@ -1,0 +1,34 @@
+# V83 · Seat, harness and cockpit edges
+
+[Complete aircraft](../../art/Tejas-Mk1/Tejas-Mk1-V83.blend) · [Seat artwork](../../flight/visual/cockpit-10/README.md) · [Build and verify](../../flight/visual/cockpit-11/README.md) · [Windows transfer](../../flight/visual/cockpit-11/WINDOWS.md) · [V82 parent](../cockpit-09/README.md)
+
+**Source checkpoint** · The reopened Blender file, source checks and local material extraction are ready. Matched visual review is in progress. The playable Windows version remains [V80 Phase 7 R3](../../flight/windows/phase7/README.md). The [V82 grip highlight](../cockpit-09/README.md#review-decision) is still present. Hold main integration until that separate shading problem is resolved.
+
+## What changed
+
+- **Seat.** Follow the darker centre of the backrest into the smaller side pads. The head pad has a bound edge, separate surround and shallow creases. The shoulder fittings catch softer highlights. The headrest warning plates and original instrument panel remain in place.
+- **Straps.** The pilot’s left lap end meets the round fitting and the right meets the open tab. Both cloth tips now curl down into their keepers. The three cushion and bolster regions have a short, irregular nap in place of the regular V82 pattern. Other parts of the V82 grip and seat sheets keep their original pixels.
+- **Sills.** Narrow painted returns follow the fixed inner seals on both sides. The two panel breaks differ between left and right. A small row of exposed heads gives the forward cheek a highlight. The upper crown follows the existing station points. The left grab travels with the canopy and the lower trim stays with the cockpit.
+
+## How much to trust the references
+
+[Martin-Baker notice 7719](https://martin-baker.com/notice/7719/) identifies an IN16G in an Indian Air Force Tejas. The [IAF shoulder view at 00:32.8](https://www.youtube.com/watch?v=J8nTa081Ot8&t=32s) supports the raked head pad, dark side case and overlapping web and metal at the shoulder. The pilot obscures much of the seat. A vacant seat has different drape and compression.
+
+The [vacant cockpit photo published in 2019](https://x.com/delhidefence/status/1088737396886302725) shows loose web ends, a dark cushion, small projecting cheeks, bright fixing heads and a break in the sidewall. It does not identify the exact airframe, fit or exposure date. The [2016 Udayblr view](https://commons.wikimedia.org/wiki/File:Tejas_Cockpit_image_1.jpg) gives another view of the surrounding edges on an uncertain fit. [LIMA footage at 03:36](https://www.youtube.com/watch?v=osG6GuHuBPg&t=216s) offers a partial interior view near the bow. See the [local source index](../../../References/Cockpit-19/README.md) and numbered photo 17 in the [research guide](../../../Tejas-Mk1-photo-guide.html) for the raised canopy.
+
+The precise web path, crease shape, lip depth, seam positions, fastener spacing, sheen and colour are artistic estimates. No image has been used as a texture. The photos cannot settle a precise variant match.
+
+## Checks on the saved file
+
+The [manifest](manifest.json) identifies the 103,800,782-byte aircraft by SHA-256 `8e5bc74389cab8ff5dce7edcaed2b9d28ecde004bc029c252285a43133f112e2`. Its parent is the saved V82. The [timeline check](motion.json) compared the original V80 presentation and all 673 authored frames after reopening.
+
+| Check | Result and limits |
+| --- | --- |
+| Inherited scene | 775 objects, 32 actions and 118 packed images. The audit checks outside geometry and UVs, shader graphs, sampled poses, anchors and source textures. |
+| Edited meshes | 15 upper seat parts, two lap ends and two fixed sill liners. All 75 new or retained solid shells in these objects connect to the checked support surfaces. Deliberate overlaps join separate shells. |
+| Painted areas | Two upper seat maps, two inner trim maps and three revised swatches in the paired V82 maps. Each V82 map retains 2,878,032 pixels outside the upholstery and its padding. |
+| Clearance | Across 97 sampled canopy poses from frame 25 to 73 the 14 visible moving descendants showed no triangle crossings with the 19 edited meshes. The centre grip ran through 225 sampled inputs, the throttle through 111 and the local input replay through 33 cases. Sampling leaves gaps between poses. |
+| Art cost | The evaluated scene mesh sum rose from 1,129,943 to 1,164,097 triangles. The 19 edited objects account for 48,264 triangles, previously 14,110. These totals include hidden authoring content. |
+| Windows | Local extraction checked 50 cockpit objects and ten image files. EDM material conversion, live connectors, game lighting, runtime cost, LODs, reload and the pilot-flown circuit require Windows evidence. |
+
+These checks establish which file was tested and which data survived. Judge the proportions, highlights, overlap and sightlines from the pictures.
