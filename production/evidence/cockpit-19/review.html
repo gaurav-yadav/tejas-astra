@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Tejas Mk1 · V87 folded sidewalls and display corners</title>
+<style>
+:root {
+  color-scheme:dark;
+  --line:#2d3941;
+  --low:#abbcc5;
+  --mint:#9ce5d2;
+  --warm:#f1c890;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:#0b1014;
+  color:#edf3f5;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body,h1,p,figure {margin:0}
+main,header>div {width:min(96%,1840px);margin:auto}
+header {background:#10171c;border-bottom:1px solid var(--line)}
+.row,nav,.group {display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.row {justify-content:space-between;gap:10px;padding:12px 0}
+.brand {display:flex;align-items:center;gap:10px;font-weight:650;font-size:17px}
+svg,a {color:var(--mint)}
+small,summary,.tag,#count {font:12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+small {color:var(--low);padding-left:12px;border-left:1px solid #45525c}
+#count,summary,#notice {color:var(--warm)}
+button,select {
+  background:transparent;color:var(--low);line-height:1.3;
+  font-family:inherit;font-size:14px;font-weight:550;
+  border:1px solid transparent;border-radius:6px;padding:8px 12px;cursor:pointer;
+}
+button:hover,select:hover {background:#223139;color:white}
+select,.group {background:#131b21;border:1px solid var(--line);border-radius:8px}
+.group {gap:2px;padding:3px}
+#angles {display:flex;gap:4px;flex-wrap:wrap}
+#angles button {padding:5px 10px}
+#light:disabled {display:none}
+#note {line-height:1.55;color:#d8e4ea}
+#source {color:var(--mint)}
+a {text-underline-offset:.21em;text-decoration-thickness:1px}
+#source:hover,summary:hover {color:white}
+
+#origin {color:#edf3f5}
+#versions strong {color:var(--mint)}
+
+#main-meta {gap:9px}
+#main-meta select {margin-right:4px}
+figcaption {border-bottom:1px solid var(--line)}
+#notice:empty {display:none}
+#game[aria-pressed="true"] {color:var(--warm);background:#382d21;border-color:#705438}
+[aria-pressed=true] {background:#1c3633;color:var(--mint);border-color:#355651}
+:focus-visible {outline:3px solid var(--warm);outline-offset:2px}
+nav {padding:12px 0;border-bottom:1px solid var(--line);gap:3px}
+h1 {font-size:clamp(21px,2vw,30px);letter-spacing:-.035em;line-height:1.2}
+#count {margin-right:6px}
+.tools {gap:12px}
+#stage {
+  display:flex;justify-content:center;align-items:center;gap:2px;
+  background:#05090c;border:1px solid var(--line);border-radius:10px;
+  overflow:auto;min-height:180px;
+}
+.pane {position:relative;min-width:0;max-width:100%}
+img {display:block;max-width:100%;height:auto}
+.pane img {width:auto;max-height:max(48svh,calc(100svh - 240px));margin:auto}
+#stage[data-mode="two"] .pane {flex:1}
+#stage:is([data-mode="split"],[data-mode="game"],[data-mode="start"]) #after {position:absolute;inset:0;width:100%;height:100%;object-fit:contain;clip-path:inset(0 0 0 var(--cut))}
+.tag {
+  position:absolute;top:12px;left:12px;background:#0b1014df;padding:5px 9px;
+  border:1px solid #ffffff36;border-radius:5px;pointer-events:none;
+}
+.end {left:auto;right:12px;color:var(--mint)}
+#seam {position:absolute;inset:0 auto 0 var(--cut);width:2px;background:var(--mint);box-shadow:0 0 4px #000;pointer-events:none;transform:translateX(-50%)}
+#seam::after {
+  content:"‹ ›";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  background:var(--mint);color:#102224;border-radius:24px;padding:4px 9px;white-space:nowrap;font-weight:bold;
+}
+#wipe {position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.pane:has(input:focus-visible) {outline:3px solid var(--warm);outline-offset:-3px}
+#stage.large {display:block;max-height:80svh}
+#stage.large .pane {width:max(150%,1200px);max-width:none}
+#stage.large img {width:100%;max-height:none}
+#stage.large[data-mode="two"] {display:flex;align-items:flex-start;justify-content:flex-start}
+#stage.large[data-mode="two"] .pane {flex:none;width:max(85%,800px)}
+footer,figcaption,details {font-size:14px;color:var(--low)}
+figcaption.row {padding:9px 0}
+strong {color:#edf3f5}
+footer {border-top:1px solid var(--line);padding-bottom:24px}
+details {margin:8px 0 18px}
+summary {cursor:pointer;width:fit-content;padding:6px 0}
+details img {max-height:75svh;margin-top:10px}
+#notice {padding:10px 0;overflow-wrap:anywhere}
+@media(max-width:760px) {
+  main,header>div {width:94%}
+  nav {padding:8px 0}
+  nav button {flex:none}
+  button,select {padding:9px 8px}
+  .tools {gap:6px}
+  .group {flex:1 1 auto;min-width:0;max-width:100%}
+  #angles {flex-basis:100%}
+  .group button {flex:auto;white-space:nowrap;padding:7px}
+  .tools {min-width:0}
+  #views button[aria-pressed=true] {border-color:var(--mint)}
+  #angles button {padding:7px 6px}
+  #stage[data-mode="two"]:not(.large) {flex-direction:column}
+  #stage[data-mode="two"]:not(.large) .pane {flex:none}
+  #stage[data-mode="two"]:not(.large) img {max-height:42svh}
+  .tag {top:5px;left:5px;font-size:10px}
+  .end {left:auto;right:5px}
+  .keys {display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="row">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 42 40" aria-hidden="true">
+        <path d="M21 1L41 36 25 31 21 39 17 31 1 36Z" fill="currentColor"/>
+        <path d="M21 10V35M8 31L21 24 34 31" stroke="#101c28" stroke-width="2"/>
+      </svg>
+      Tejas Mk1 <small>C19 + C20 &nbsp; / &nbsp; V87</small>
+    </div>
+    <div class="row tools">
+      <a href="README.md">V87 notes</a>
+      <a href="../cockpit-17/review.html">V86 review</a>
+    </div>
+  </div>
+</header>
+<main>
+  <noscript>Enable JavaScript to compare local renders.</noscript>
+  <nav id="views" aria-label="Subject"></nav>
+  <div class="row">
+    <div class="row" id="main-meta" style="padding:0">
+      <span id="count"></span>
+      <h1 id="title" aria-live="polite"></h1>
+      <select id="light" aria-label="Lighting"></select>
+      <div id="angles" class="group" role="group" aria-label="Detail or pose" hidden></div>
+    </div>
+    <div class="row tools" style="padding:0">
+      <div class="group" role="group" aria-label="Comparison">
+        <button data-mode="after">After</button>
+        <button data-mode="before">Before</button>
+        <button data-mode="split">Split</button>
+        <button data-mode="two">Two-up</button>
+        <button data-mode="start" id="start" hidden>Phase 7 ↔ V87</button>
+        <button data-mode="game" id="game" hidden>R3 ↔ V87</button>
+      </div>
+      <button id="zoom" aria-pressed="false">Enlarge</button>
+    </div>
+  </div>
+  <p id="notice" role="status"></p>
+  <figure>
+    <div id="stage" tabindex="0" role="group" aria-label="Blender cockpit studies">
+      <div class="pane" id="primary">
+        <img id="base" alt="">
+        <img id="after" alt="" hidden>
+        <span class="tag" id="label"></span>
+        <span class="tag end" id="rightLabel" hidden>After · V87</span>
+        <div id="seam" hidden></div>
+        <input id="wipe" type="range" min="0" max="100" value="50" aria-label="Before image percentage" hidden>
+      </div>
+      <div class="pane" id="secondary" hidden>
+        <img id="pair" alt="">
+        <span class="tag end">After · V87</span>
+      </div>
+    </div>
+    <figcaption class="row">
+      <span id="note"></span>
+      <a id="source" href="frames/lap.day.after.webp" target="_blank" rel="noopener">Full image ↗</a>
+    </figcaption>
+  </figure>
+  <div class="row" id="versions" style="font-size:14px;color:var(--low)">
+      <span id="origin"></span>
+      <span><strong>After</strong> &nbsp; V87 · C19 + C20 Blender study</span>
+  </div>
+  <details id="reference" hidden>
+    <summary>R3 game reference</summary>
+    <p>The Blender views estimate the camera angle and lens from the game shot. Lighting and display content differ.
+      <a href="../dcs-v80-phase7-r3/cockpit/05-stick.jpg" target="_blank" rel="noopener">Open R3 original ↗</a>
+    </p>
+    <img id="shot" alt="">
+  </details>
+  <footer class="row">
+    <p>Blender studies · The upright, folded metal and finish are estimates. The game shots show the earlier R3 build.</p>
+    <span class="keys">← → Views &nbsp; 1 After &nbsp; 2 Before &nbsp; S Split &nbsp; T Two-up &nbsp; G Game &nbsp; P Phase 7 &nbsp; Z Enlarge / fit</span>
+  </footer>
+</main>
+<script>
+"use strict";
+// Capture order from cockpit-19/flank_views.py
+const jobs = [
+  "lap.day", "pilot.day", "left.day", "right.day", "instruments.day",
+  "portIdle.day", "portFull.day", "starboardBank.day", "stick.day", "limitDown.day",
+  "closeR.day", "raised.day", "frontBank.day", "edgeBank.day", "rightTop.day",
+  "closeL.day", "trim.day", "skirtL.day", "skirtR.day", "railLeft.day", "railRight.day",
+  "lap.night", "bank.day", "bank.night", "bank.rake", "grip.night", "seatGuide.day",
+  "stick.night", "starboardBank.night", "portIdle.night", "portFull.night",
+  "lidL.day", "lidR.day", "glassL.day", "glassR.day",
+  "mould.day", "mouldHi.day", "runL.day", "linL.day", "linR.day", "mid.day",
+  "lipL.day", "lipR.day", "cutL.day", "cutR.day",
+  "shelfL.day", "shelfR.day", "shelfL.night", "shelfR.night",
+  "elbowL.day", "wallL.day", "wallFull.day", "postL.day", "postR.day",
+  "braceL.day", "braceR.day", "wallR.day", "postL.night", "postR.night"
+];
+const localPairs = ["elbowL.day", "wallL.day", "wallFull.day", "postL.day", "postR.day", "braceL.day", "braceR.day", "wallR.day", "postL.night", "postR.night"];
+const names = {
+  lap:"Pilot", wallL:"Left upright", braceL:"Folded walls", postL:"Display corners",
+  closeL:"Left console", closeR:"Right console", mould:"Throttle", lidL:"Canopy"
+};
+const details = {
+  lap:{lap:"Look down",pilot:"Forward",left:"Look left",right:"Look right",instruments:"Instruments",
+       stick:"Grip",limitDown:"Seat edge",seatGuide:"Photo study"},
+  wallL:{wallL:"Grip at idle",wallFull:"Grip forward",elbowL:"Rounded end"},
+  braceL:{braceL:"Left",braceR:"Right",wallR:"Facing forward",linL:"Left rail",linR:"Right rail",
+          railLeft:"Left sill",railRight:"Right sill"},
+  postL:{postL:"Left step",postR:"Right step",shelfL:"Left rocker",shelfR:"Right rocker",
+         lipL:"Left return",lipR:"Right return",cutL:"Left fold",cutR:"Right fold"},
+  closeL:{closeL:"Overview",trim:"Raised keys",runL:"Track end",skirtL:"From below"},
+  closeR:{closeR:"Overview",starboardBank:"From seat",raised:"Rocker gap",bank:"Lenses",
+          frontBank:"Switches",rightTop:"Top",edgeBank:"Tray edge",skirtR:"From below"},
+  mould:{mould:"Grip seam",mouldHi:"From above",mid:"Half travel",grip:"Night",portIdle:"Seated at idle",portFull:"Seated forward"},
+  lidL:{lidL:"Open left",lidR:"Open right",glassL:"Closed left",glassR:"Closed right"}
+};
+const notes = {
+  lap:"Check the two display corners and the pale upright ahead of the throttle. Select Phase 7 to compare the original cockpit.",
+  pilot:"The front panel stays fixed. Compare the outer edges at the bottom of the frame.",
+  left:"Follow the lower bend of the wall below the upper ledge to the forward deck.",
+  right:"Look for the overlap and the different screw pattern on the right.",
+  instruments:"Compare the unchanged display surrounds with the small steps beyond the outer lower corners.",
+  stick:"The centre grip, collar and seat retain V86 geometry.",
+  limitDown:"At the lower limit of this camera study, compare how far the sidewalls extend alongside the cushion.",
+  seatGuide:"The vacant cockpit study uses a high camera and the open canopy. Compare the silhouettes, allowing for a different lens and light.",
+  wallL:"Follow the pale stem past the near grip. Its hidden attachment is estimated.",
+  wallFull:"The same camera with the throttle fully forward. The grip can hide the stem and much of its top.",
+  elbowL:"Compare the folded liner with the new pale upright. The rounded tip projects towards the pilot.",
+  braceL:"The left overlap meets the longer pressed lip. Check the shadow at its end.",
+  braceR:"Check the right overlap, fasteners and the short rubbed edges beneath the ledge.",
+  wallR:"Look towards the forward end of the right liner. There is no matching upright on this side.",
+  linL:"Follow the left shelf and its lower return behind the moving grip.",
+  linR:"Look along the right liner beneath the existing fixed ledge.",
+  railLeft:"Check the bend and interruptions in the long left highlight.",
+  railRight:"Check the same area on the opposite side. The mounting pattern differs.",
+  postL:"Look beyond the left keys, just below the round yellow and black fitting.",
+  postR:"Look behind the indicator panel for the short step under the lower right trim.",
+  shelfL:"The pale return sits outside the left rocker. The margin changes with camera position.",
+  shelfR:"The right corner is close to the angled plate. Compare the edge with the rocker.",
+  lipL:"Trace the top of the left deck below the display.",
+  lipR:"Trace the top of the right indicator plate to the small step.",
+  cutL:"Inspect the recessed left return and the space under the rocker.",
+  cutR:"Inspect the right return just behind the forward plate.",
+  closeL:"Compare the height of the upright with the throttle head and the lower display corner.",
+  trim:"Check the six keys and the left end of the ledge above the forward panel.",
+  runL:"Inspect the raised end of the guide and the clearance beside the upright.",
+  skirtL:"Follow the front insert and the forward end of the left wall.",
+  closeR:"Separate the fixed display step from the angled indicator panel and the longer wall behind it.",
+  starboardBank:"Follow the folded edge alongside the switch bank to the right display corner.",
+  raised:"Check that the new detail leaves the rocker face visible.",
+  bank:"The switch plate and its markings retain the V86 finish.",
+  frontBank:"Follow the join along the wall behind the toggles.",
+  rightTop:"Compare the line behind both switch rows from above.",
+  edgeBank:"The tray recess from V86 is unchanged. Look beyond the tray at the liner.",
+  skirtR:"Check the underside of the tray from the opposite angle.",
+  mould:"The grip keeps its mould seam. Check the pale detail beyond the red button.",
+  mouldHi:"The pale end reaches over L and most of DAY. Compare the clear key faces on V86.",
+  mid:"At half travel the fixed upright covers L and C. The grip itself hides part of the lower row on both versions.",
+  portIdle:"Use this seated view to judge the exposed stem at idle.",
+  portFull:"At full travel, the nearer grip can obscure most of the pale stem.",
+  lidL:"Through the open left side, compare the lower ledge against the cockpit opening.",
+  lidR:"From the right, check the folded metal against the bank and sill.",
+  glassL:"The same view with the canopy closed. Glare can obscure detail under the rail.",
+  glassR:"Compare the closed canopy on the right. The bright reflection limits the comparison."
+};
+const nightNotes = {
+  lap:"Use night lighting to judge the relative brightness of the new details.",
+  stick:"The grip and gaiter retain the V86 materials under low light.",
+  bank:"The new liner uses no emissive map. Compare it with the illuminated dial marks.",
+  grip:"Check the grip silhouette against the lower fold in the wall.",
+  mould:"The pale upright should pick up soft spill from nearby controls.",
+  starboardBank:"Look beyond the seat towards the shadow below the right ledge.",
+  portIdle:"Check for a pale edge ahead of the grip without a self-lit patch.",
+  portFull:"At full travel the pale detail falls partly behind the moving grip.",
+  shelfL:"Compare the new left corner step with the display surround.",
+  shelfR:"Check the short return behind the right lenses in low light.",
+  postL:"Look for the short step below the left fitting and reflected light on the upright.",
+  postR:"Compare the right step near the indicator block. No additional lamps are fitted."
+};
+const rakeNotes = {
+  bank:"Check how the long highlight breaks up along the right wall."
+};
+const framePath = (job, version) => version === "before" && !localPairs.includes(job)
+  ? "../cockpit-17/frames/" + job + ".after.webp" : "frames/" + job + "." + version + ".webp";
+const lit = (view, light) => jobs.includes(view+"."+light) ? view+"."+light : jobs.find(key=>key.startsWith(view+"."));
+
+
+const owner = view => Object.keys(details).find(group => Object.hasOwn(details[group], view));
+const shots = {lap:"05-stick", pilot:"01-forward", left:"02-left", right:"03-right", instruments:"04-instruments"};
+const r3 = view => "../dcs-v80-phase7-r3/cockpit/" + shots[view] + ".jpg";
+const start = job => "../cockpit-08/frames/" + job + ".before.webp";
+const gameAvailable = job => job.endsWith(".day") && Object.hasOwn(shots, job.split(".")[0]);
+const lights = {day:"Day", night:"Night", rake:"Grazing"};
+const byId = id => document.getElementById(id);
+const stage = byId("stage");
+const light = byId("light");
+const wipe = byId("wipe");
+const reference = byId("reference");
+const modes = [...document.querySelectorAll("[data-mode]")];
+let index = 0;
+let mode = "after";
+
+function navigate(job, comparison = mode) {
+  if (["start","game"].includes(comparison) && !gameAvailable(job)) comparison = "after";
+  location.hash = job.replace(".", "/") + "/" + comparison;
+}
+
+for (const [view, name] of Object.entries(names)) {
+  const button = document.createElement("button");
+  button.textContent = name;
+  button.dataset.view = view;
+  button.onclick = () => {
+    navigate(lit(view,light.value));
+  };
+  byId("views").append(button);
+}
+for (const button of modes) {
+  button.onclick = () => navigate(jobs[index], button.dataset.mode);
+}
+light.onchange = () => navigate(jobs[index].split(".")[0] + "." + light.value);
+
+function positionDivider() {
+  stage.style.setProperty("--cut", wipe.value + "%");
+  byId("label").hidden = ["split","game","start"].includes(mode) && wipe.valueAsNumber < 25;
+  byId("rightLabel").hidden = !["split","game","start"].includes(mode) || wipe.valueAsNumber > 75;
+}
+wipe.oninput = positionDivider;
+
+function updateReference() {
+  const view = jobs[index].split(".")[0];
+  const shot = byId("shot");
+  if (reference.open && gameAvailable(jobs[index])) {
+    shot.src = r3(view);
+    shot.alt = details.lap[view] + " · R3 original game shot";
+  } else {
+    shot.removeAttribute("src");
+  }
+}
+reference.ontoggle = updateReference;
+
+function render() {
+  const [camera, look, requested] = location.hash.slice(1).split("/");
+  index = Math.max(0, jobs.indexOf(camera + "." + look));
+  mode = modes.some(button => button.dataset.mode === requested) ? requested : "after";
+  const job = jobs[index];
+  const [view, lighting] = job.split(".");
+  const section = owner(view);
+  const group = details[section];
+  const angles = byId("angles");
+  const focusedDetail = angles.contains(document.activeElement);
+  angles.replaceChildren();
+  angles.hidden = !group;
+  if (group) {
+    for (const [id, label] of Object.entries(group)) {
+      const choice = document.createElement("button");
+      choice.dataset.detail = id;
+      choice.textContent = label;
+      choice.setAttribute("aria-pressed", id === view);
+      choice.onclick = () => navigate(lit(id, lighting));
+      angles.append(choice);
+      if (focusedDetail && id === view) choice.focus({preventScroll:true});
+    }
+  }
+  const available = gameAvailable(job);
+  byId("game").hidden = !available;
+  byId("start").hidden = !available;
+  if (["game","start"].includes(mode) && !available) mode = "after";
+  const game = mode === "game";
+  const original = mode === "start";
+  const split = mode === "split" || game || original;
+  const two = mode === "two";
+  byId("count").textContent = String(index + 1).padStart(2, "0") + " / " + jobs.length;
+  byId("title").textContent = [names[section], group?.[view]].filter(Boolean).join(" · ");
+  byId("source").href = framePath(job,mode === "before" ? "before" : "after");
+  byId("source").textContent = (mode === "before" ? "Full V86" : "Full V87") + " ↗";
+  byId("origin").textContent = game ? "Left · DCS R3 game capture" : original ? "Left · V80 with Phase 7 cockpit" : "Before · V86 · C17 + C18 Blender study";
+  byId("versions").hidden = !split && !two;
+  byId("note").textContent = game
+    ? "Drag to compare R3 with V87. The Blender camera angle and lens are estimates. Lighting and displays differ."
+    : original ? "Drag from the V80 aircraft with the selected Phase 7 finish to V87. Camera and lens match. Lighting differs at the floor."
+    : lighting === "night" ? nightNotes[view] : lighting === "rake" ? rakeNotes[view] : notes[view];
+  for (const button of byId("views").children) {
+    const active = button.dataset.view === section;
+    button.setAttribute("aria-pressed", active);
+    if (active && button.parentElement.scrollWidth > button.parentElement.clientWidth) {
+      button.scrollIntoView({block:"nearest", inline:"nearest"});
+    }
+  }
+  light.replaceChildren();
+  for (const [key, label] of Object.entries(lights)) {
+    if (jobs.includes(view + "." + key)) light.add(new Option(label, key));
+  }
+  light.value = lighting;
+  light.disabled = light.length === 1;
+  for (const button of modes) button.setAttribute("aria-pressed", button.dataset.mode === mode);
+  stage.dataset.mode = mode;
+  byId("secondary").hidden = !two;
+  byId("after").hidden = !split;
+  byId("seam").hidden = wipe.hidden = !split;
+  byId("label").textContent = game ? "DCS · R3" : original ? "V80 · Phase 7" : mode === "after" ? "After · V87" : "Before · V86";
+  wipe.setAttribute("aria-label",game ? "R3 game image percentage" : original ? "Phase 7 image percentage" : "Before image percentage");
+  positionDivider();
+  reference.hidden = !available;
+  if (available) reference.querySelector("a").href = r3(view);
+  if (reference.hidden) reference.open = false;
+  updateReference();
+
+  const notice = byId("notice");
+  const missing = [];
+  notice.textContent = "";
+  function load(id, version) {
+    const image = document.createElement("img");
+    const path = version === "game" ? r3(view) : version === "start" ? start(job) : framePath(job,version);
+    image.id = id;
+    image.alt = [names[section],group?.[view],lights[lighting],version].filter(Boolean).join(" · ");
+    image.onerror = () => {
+      if (!image.isConnected) return;
+      missing.push(path);
+      notice.textContent = "Unavailable locally · " + missing.join(" · ");
+      if (split) byId("primary").hidden = true;
+    };
+    byId(id).replaceWith(image);
+    image.src = path;
+  }
+  byId("primary").hidden = false;
+  load("base", game ? "game" : original ? "start" : mode === "after" ? "after" : "before");
+  if (split) load("after", "after");
+  if (two) load("pair", "after");
+}
+
+byId("zoom").onclick = () => {
+  const enlarged = stage.classList.toggle("large");
+  byId("zoom").textContent = enlarged ? "Fit" : "Enlarge";
+  byId("zoom").setAttribute("aria-pressed", enlarged);
+  stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2;
+  stage.scrollTop = (stage.scrollHeight - stage.clientHeight) / 2;
+};
+const shortcuts = {"1":"after", "2":"before", s:"split", t:"two", g:"game", p:"start"};
+document.addEventListener("keydown", event => {
+  if (event.ctrlKey || event.metaKey || event.altKey || event.target === light) return;
+  const key = event.key.toLowerCase();
+  if (key === "arrowleft" || key === "arrowright") {
+    if (event.target === wipe || (event.target === stage && stage.classList.contains("large"))) return;
+    const step = key === "arrowleft" ? -1 : 1;
+    navigate(jobs[(index + step + jobs.length) % jobs.length]);
+  } else if (Object.hasOwn(shortcuts, key)) {
+    if (["p","g"].includes(key) && !gameAvailable(jobs[index])) return;
+    navigate(jobs[index], shortcuts[key]);
+  } else if (key === "z" && !event.repeat) {
+    byId("zoom").click();
+  } else return;
+  event.preventDefault();
+});
+window.addEventListener("hashchange", render);
+render();
+</script>
+</body>
+</html>

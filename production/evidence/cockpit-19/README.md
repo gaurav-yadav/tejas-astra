@@ -4,6 +4,8 @@
 
 The outer display ends and upper sills still left a long dark recess in V86. The new copy adds a folded liner and a short overlapping plate on each side, a small step below each outer display corner and a pale upright on the left. The approved front panel, six displays, grip travel, seat, exterior and saved action remain as before.
 
+**Held for correction.** [From above](review.html#mouldHi/day/split) and [at half travel](review.html#mid/day/split), the pale end passes over previously visible display keys. [V86](../cockpit-17/README.md) is the last clear comparison for this group.
+
 ## Visual evidence
 
 The [2019 vacant cockpit](https://x.com/delhidefence/status/1088737396886302725) shows a more pronounced fold and a clearer left upright than the first study. The lower part is hard to separate from the neighbouring equipment. The high camera, strong left-side glare and different grip position affect the comparison. The [other photographs](../../flight/visual/cockpit-19/README.md#what-to-compare) offer context from different angles and potentially different aircraft. Infer the visual grouping only. The upright's mounting, surface wear and proportions are estimates.
@@ -35,3 +37,13 @@ In [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) choose **
 | [Right corner](studio/right-corner.webp) | [Selection](studio/selected-right-corner.webp) | Check the ledge between the indicator panel and the lower rocker |
 
 The [Workbench record](studio/workbench.json) covers 31 inspection positions plus a second pose at full throttle. The [browser record](studio/browser.json) covers 24 choices with matching Blender replies. The isolated V87 test checked 54 cameras, controls, startup and shutdown. [Repeat the checks](../../flight/visual/cockpit-19/README.md#studio-and-browser).
+
+## Review decision
+
+Independent visual review examined all [59 matched pairs](captures.json). The two new bends and both corner steps can stay. Shorten or redirect the left projection before selecting a successor for Windows.
+
+- **Daylight.** The [left wall](review.html#wallL/day/two) and [right wall](review.html#wallR/day/two) break up the empty strips along both decks. The right toggle tip approaches the liner seam in [the oblique view](review.html#edgeBank/day/split). From the [high rear view](review.html#seatGuide/day/after), the cap covers part of the top edge of the L key. The letter remains visible. Both photographed shoulders appear broader.
+- **Left console.** In [the closer high view](review.html#mouldHi/day/split), the end hides L and most of DAY. At [half travel](review.html#mid/day/two) it hides L and C. It also touches the outline of the yellow ring in [the grip view](review.html#mould/day/two). In the [other direction](review.html#runL/day/after) the reader can see all six keys. At [full travel](review.html#wallFull/day/after) the grip masks most of the cap. The obstruction depends on viewpoint and persists despite a clear mesh sweep.
+- **Light and glass.** The rocker edges and both console steps stay separate in [left](review.html#shelfL/night/split) and [right](review.html#shelfR/night/split) views. The right indicators have little contrast at night. From outside, glass reflections hide some detail. The right ledge approaches the lower ring in projection.
+
+[Open the comparison](review.html#lap/day/split) and drag the split or choose two full frames. The viewer uses 49 direct V86 frames and 10 newly captured V86 views, each with its own V87 match. Five additional game comparisons use V80 Phase 7 R3. The fitted eye, lens and light differ from the game. No simulator test was performed on this version. The offline browser test covered all pairs, night and grazing light, zoom, narrow layouts and local links. [Repeat the capture](../../flight/visual/cockpit-19/README.md#matched-cycles-comparison).

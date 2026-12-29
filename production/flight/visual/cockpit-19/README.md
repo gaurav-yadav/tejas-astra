@@ -84,3 +84,34 @@ TMPDIR="$d" "production/flight/studio/Open Tejas Studio.command" --v87 --test --
   > "$g/qa/launcher.out" 2> "$g/qa/launcher.err"
 .venv/bin/python -B production/flight/studio/check_selection.py V87 --capture "$g/qa"
 ```
+
+## Matched Cycles comparison
+
+[Camera groups](flank_views.py) define 59 pairs. [Verify the saved gallery](flank_gallery.py) with the first command below after the saved-file checks above. The viewer links 49 before images directly to the V86 gallery. The 10 other comparisons have new originals for both versions. The five simulator views all use the same fitted eye, with different view directions and fields of view. The framing is approximate.
+
+The rest of this example recaptures a group of pairs from the published artwork, using a fresh folder and one background Blender session per aircraft. Run the existing shell setup first. Set `group` to one of the keys in `GROUPS`. The published Metal groups are `pilot seated bank left light outside shade`. The CPU groups are `guide lip shelf junction lining`.
+
+```sh
+"$PY" -B "$V/flank_gallery.py"
+group=junction
+output=$(mktemp -d "$D/flank-XXXXXX")
+args=("${(@f)$("$PY" -B -c 'import sys;sys.path.insert(0,sys.argv[1]);import flank_views as v;w,n,j=v.GROUPS[sys.argv[2]];print(w,n,*j,sep="\n")' "$V" "$group")}")
+driver="$F/cockpit-12/art_views.py"
+case "$group" in
+  junction|lining) driver="$V/flank_views.py";;
+  lip|shelf) driver="$F/cockpit-17/edge_views.py";;
+  guide|outside|shade) driver="$F/cockpit-14/station_views.py";;
+esac
+device=()
+case "$group" in
+  pilot|seated|bank|left|light|outside|shade) device=(--cycles-device METAL);;
+esac
+for side in before after; do
+  src="$D/V86.blend"
+  if [ "$side" = after ]; then src="$D/trial.blend"; fi
+  "$B" -b --factory-startup --disable-autoexec "$src" -t 3 --python-exit-code 1 \
+    -P "$driver" -- "$output/$side" $args $device
+done
+```
+
+For each pair open the two PNGs and check the corresponding JSON records for source, pose, lighting and sample count. A fresh render can differ from a historical capture. The optional `--renders` argument of [the gallery checker](flank_gallery.py) takes a **complete** folder of original captures and replaces tracked evidence. Only use it in a dedicated working copy when publishing a new comparison.
