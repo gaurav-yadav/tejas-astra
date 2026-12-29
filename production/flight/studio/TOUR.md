@@ -1,13 +1,17 @@
 # Tejas Mk1 · Six stops in Mac Studio
 
-Double-click [Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) in Finder for V87. The [version table](README.md#choose-a-version) lists the earlier launchers. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
+Double-click [Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) in Finder for V88. The [version table](README.md#choose-a-version) lists the earlier launchers. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
 
 This is a game art preview. The readings, motion and sounds are illustrative. The runway stays fixed.
 
-**Inspect the V87 views.** Compare **Left liner** with **Right liner**. Move the throttle and note how it covers the lower upright. Switch to **Left corner** and **Right corner** for the short steps below the displays. [Four matched camera selections](../../evidence/cockpit-19/README.md#studio-inspection) show what to expect.
+**Inspect the V88 views.** Use **Over keeper** and **Low strap** to follow the belt around the fitting. Switch between **Pan cover** and **Heel plates** for the seat and pedal area. [Four matched camera selections](../../evidence/cockpit-21/README.md#studio-inspection) show what to expect.
 
 <details>
 <summary>Earlier camera studies</summary>
+
+**Inspect the V87 views.** Compare **Left liner** with **Right liner**. Move the throttle and note how it covers the lower upright. Switch to **Left corner** and **Right corner** for the short steps below the displays. [Four matched camera selections](../../evidence/cockpit-19/README.md#studio-inspection) show what to expect.
+
+
 
 **Inspect the V86 finish.** Use **Tray edge** to look beneath the right-hand lip. **Left shelf** shows the gap under the display rocker. Compare **Left bolster** and **Right bolster** to see how much of each bank is visible. [Four inspection views](../../evidence/cockpit-17/README.md#studio-inspection) show the same framing.
 
@@ -59,9 +63,10 @@ Choose **Nose lights**, then **Night** in **Visual effects**. Turn on **Taxi**. 
 
 ## Run the same checks automatically
 
-From the repository root, use a background Blender copy and temporary muted Chrome session. The first group exercises V87 through V81. The last two use the V80 baseline. The optional hold test is available on V80 only. It holds the start animation halfway for ten minutes, sampling every five seconds before finishing the walkthrough. Set `--minutes` to choose a different test interval.
+From the repository root, use a background Blender copy and temporary muted Chrome session. The first group exercises V88 through V81. The last two use the V80 baseline. The optional hold test is available on V80 only. It holds the start animation halfway for ten minutes, sampling every five seconds before finishing the walkthrough. Set `--minutes` to choose a different test interval.
 
 ```sh
+node production/flight/live3d/run.mjs --studio --v88 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v87 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v86 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v85 --test --browser --tour-test

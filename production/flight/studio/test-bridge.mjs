@@ -6,7 +6,7 @@ import {request} from "node:http";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
 import {startPreview} from "../live3d/stream.mjs";
-import {views,c08Views,c09Views,c10Views,c12Views,c14Views,c17Views,c19Views,detailViews} from "../testbench/web/studio.mjs";
+import {views,c08Views,c09Views,c10Views,c12Views,c14Views,c17Views,c19Views,c21Views,detailViews} from "../testbench/web/studio.mjs";
 
 // Distinguish all seven tiles in the five-square RGBA atlas, including all bytes.
 const size = 5 * 256 * 256 * 4;
@@ -28,7 +28,7 @@ async function exercise(enabled,revision) {
     const {base} = preview;
     assert.match(base,/^http:\/\/127\.0\.0\.1:\d+$/);
     // The full browser run also checks the active image dimensions and decode.
-    for(const id of ["V81","V82","V83","V84","V85","V86","V87"]) {
+    for(const id of ["V81","V82","V83","V84","V85","V86","V87","V88"]) {
       const endpoint=base+"/pilot-"+id.toLowerCase()+".webp";
       if(id!==revision) assert.equal((await fetch(endpoint,{method:"HEAD"})).status,404);
     }
@@ -113,7 +113,8 @@ async function exercise(enabled,revision) {
       ["V84",[...c08Views,...c09Views,...c10Views,...c12Views]],
       ["V85",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views]],
       ["V86",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views,...c17Views]],
-      ["V87",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views,...c17Views,...c19Views]]
+      ["V87",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views,...c17Views,...c19Views]],
+      ["V88",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views,...c17Views,...c19Views,...c21Views]]
     ]);
     for (const name of detailViews) {
       const allowed = expected.get(revision)?.includes(name);
@@ -211,6 +212,7 @@ await exercise(true,"V84");
 await exercise(true,"V85");
 await exercise(true,"V86");
 await exercise(true,"V87");
+await exercise(true,"V88");
 await exercise(false);
-console.log("PASS studio HTTP · " + views.length + " cameras plus "+ c08Views.length +" on V81 and "+c09Views.length+" more on V82 and "+c10Views.length+" on V83 and "+c12Views.length+" on V84 and "+c14Views.length+" on V85 and "+c17Views.length+" on V86 and "+c19Views.length+" on V87, exact RGBA bytes, malformed requests, origin, " +
+console.log("PASS studio HTTP · " + views.length + " cameras plus "+ c08Views.length +" on V81 and "+c09Views.length+" more on V82 and "+c10Views.length+" on V83 and "+c12Views.length+" on V84 and "+c14Views.length+" on V85 and "+c17Views.length+" on V86 and "+c19Views.length+" on V87 and "+c21Views.length+" on V88, exact RGBA bytes, malformed requests, origin, " +
   "tab isolation, stale upload, fresh owner and ordinary preview");

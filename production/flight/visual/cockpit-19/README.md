@@ -63,7 +63,7 @@ The native trial exceeded the repository file limit. [Repacking](compact.py) use
 
 ## Studio and browser
 
-[Open Tejas Cockpit](../../studio/Open%20Tejas%20Cockpit.command) opens V87 on its own copy. The [four new inspection views](../../studio/flank87_views.py) inherit the same Studio cameras and controls as V86. The [pilot background](../../../evidence/cockpit-19/studio/pilot.off.webp) uses the same [H01 pilot projection](../hardware-h01/photo.py) and six display positions. The [recorded recipe](../../../evidence/cockpit-19/studio/pilot.off.json) uses `pilot.off`, 1552 × 873, 56 samples. Keep that camera fixed when making new inspection views.
+[Open Tejas V87](../../studio/Open%20Tejas%20V87.command) opens V87 on its own copy. The [four new inspection views](../../studio/flank87_views.py) inherit the same Studio cameras and controls as V86. The [pilot background](../../../evidence/cockpit-19/studio/pilot.off.webp) uses the same [H01 pilot projection](../hardware-h01/photo.py) and six display positions. The [recorded recipe](../../../evidence/cockpit-19/studio/pilot.off.json) uses `pilot.off`, 1552 × 873, 56 samples. Keep that camera fixed when making new inspection views.
 
 From the repository root, verify the committed framing and selections with these commands.
 

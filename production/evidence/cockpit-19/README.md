@@ -27,7 +27,7 @@ The [motion check](motion.json) compared all 673 frames with V80. The Mac replay
 
 ## Studio inspection
 
-In [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) choose **Blender camera**. The Workbench images check the view and pose. Use the Cycles pairs for the final lighting and materials.
+In [Tejas V87](../../flight/studio/Open%20Tejas%20V87.command) choose **Blender camera**. The Workbench images check the view and pose. Use the Cycles pairs for the final lighting and materials.
 
 | Blender view | Browser | What to look for |
 | --- | --- | --- |
