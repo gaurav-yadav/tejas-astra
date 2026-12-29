@@ -1,6 +1,8 @@
 # Tejas Mk1 · Current state and revision history
 
-[Project guide](../README.md) · [V81 aircraft](art/Tejas-Mk1/Tejas-Mk1-V81.blend) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+[Project guide](../README.md) · [V82 aircraft](art/Tejas-Mk1/Tejas-Mk1-V82.blend) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+
+**29 December 2026 · V82 pilot station.** The [V82 comparisons](evidence/cockpit-09/README.md) show changes to the seat, lap fittings, centre grip, gaiter and side returns. [Studio](flight/studio/TOUR.md) adds four cameras. The [travel viewer](evidence/cockpit-09/travel.html) shows five moving parts at 25 distinct positions on two cameras. Keep R3 as the game baseline during the [next Windows transfer](flight/visual/cockpit-09/WINDOWS.md). The [reverse grip finish](evidence/cockpit-09/README.md#review-decision) is on hold pending a curved return and review.
 
 **29 December 2026 · V81 cockpit controls.** The [V81 comparison](evidence/cockpit-08/README.md) pairs the complete approved Phase 7 assembly with a new grip, track, fixed consoles, rail inserts and footwells. [Studio](flight/studio/TOUR.md) can open a V81 copy with seven extra camera positions. Five R3 game shots informed the Blender framing. Keep the [root V80](../Tejas-Mk1.blend) and the R3 game build intact. The [V81 Windows transfer](flight/visual/cockpit-08/WINDOWS.md) still needs a cockpit export and fresh game evidence.
 

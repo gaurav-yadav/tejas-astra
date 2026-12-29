@@ -1,22 +1,26 @@
-# Tejas Mk1 · V81 cockpit
+# Tejas Mk1 · V82 cockpit
 
-**[Fly R3 on Windows](WINDOWS_START.md)** · [Open the V81 aircraft](production/art/Tejas-Mk1/Tejas-Mk1-V81.blend) · [V81 comparisons](production/evidence/cockpit-08/README.md) · [Mac Studio](production/flight/studio/TOUR.md) · [Checks and limits](production/flight/MAC_CLOSEOUT.md)
+**[Fly R3 on Windows](WINDOWS_START.md)** · [Open V82 in Blender](production/art/Tejas-Mk1/Tejas-Mk1-V82.blend) · [V82 comparisons](production/evidence/cockpit-09/README.md) · [Mac Studio](production/flight/studio/TOUR.md) · [Checks and limits](production/flight/MAC_CLOSEOUT.md)
 
-**LA-5097** is a fictional single-seat Indian Air Force Tejas Mk1. The latest art file **V81** combines the V80 exterior, the selected Phase 7 front panel and new throttle, side controls and footwells. The [playable DCS package](production/flight/windows/phase7/README.md) remains **V80 Phase 7 R3** with three Caucasus missions. V81 requires a separate Windows export and game check.
+**LA-5097** is a fictional single-seat Indian Air Force Tejas Mk1. The complete **V82** aircraft combines the V80 exterior, selected Phase 7 front panel and V81 throttle, side controls and footwells with a new centre grip, seat pan and harness. The [playable DCS package](production/flight/windows/phase7/README.md) remains **V80 Phase 7 R3** with three Caucasus missions. V82 still needs Windows conversion and fresh game captures.
 
-[![V81 seated view with the grip, both consoles, footwells and approved front panel](production/evidence/cockpit-08/frames/lap.day.after.webp)](production/evidence/cockpit-08/frames/lap.day.after.webp)
+**V82 review hold** · A side light reveals a flat end on the [back of the centre grip](production/evidence/cockpit-09/README.md#review-decision). Keep V81 as the reviewed art baseline while the next cockpit revision addresses it.
+
+[![V82 pilot view with both consoles, centre grip and loose lap straps](production/evidence/cockpit-09/frames/lap.day.after.webp)](production/evidence/cockpit-09/frames/lap.day.after.webp)
 
 | What you want to see | Start here |
 | --- | --- |
 | DCS screenshots | [Browse 5 cockpit views and 15 exterior views](production/evidence/dcs-v80-phase7-r3/README.md) from the runway, flight and touchdown at Kutaisi. |
 | Fly in DCS | Start with the [Windows checks](WINDOWS_START.md), then follow the [installation and mission guide](production/flight/windows/phase7/README.md). See the [handling results and lessons](production/flight/windows/phase7/README.md#r3-handling-checks) before testing a controller. |
-| Latest aircraft and authored animation | Open [Tejas-Mk1-V81.blend](production/art/Tejas-Mk1/Tejas-Mk1-V81.blend). [Look down from the pilot eye](production/evidence/cockpit-08/review.html#lap/day/game) to compare with the Windows R3 capture. The camera match is approximate. |
-| Earlier sources | [Tejas-Mk1.blend](Tejas-Mk1.blend) is the frozen V80 exterior and H01 cockpit. The [Phase 7 builder](production/evidence/cockpit-07/ASSEMBLY.md#make-the-copy) adds the selected finish from `6f1636a3` on a local copy. V81 starts from that verified assembly. |
-| Interactive walkthrough | Double-click [Open Tejas V81.command](production/flight/studio/Open%20Tejas%20V81.command) on Mac. Follow the [Studio walkthrough](production/flight/studio/TOUR.md). The browser and Lua drive a disposable copy. |
+| Latest aircraft and authored animation | Open [Tejas-Mk1-V82.blend](production/art/Tejas-Mk1/Tejas-Mk1-V82.blend). [Look down from the pilot eye](production/evidence/cockpit-09/review.html#lap/day/game) for a comparison with the older Windows R3 capture. The camera match is approximate. |
+| Earlier sources | [V81](production/art/Tejas-Mk1/Tejas-Mk1-V81.blend) carries the [Phase 7 finish](production/evidence/cockpit-07/ASSEMBLY.md#make-the-copy) selected at `6f1636a3`. The preserved [root model](Tejas-Mk1.blend) is V80 with the H01 cockpit. |
+| Interactive walkthrough | Double-click [Open Tejas V82.command](production/flight/studio/Open%20Tejas%20V82.command) on Mac. Follow the [Studio walkthrough](production/flight/studio/TOUR.md) or open the [paired travel viewer](production/evidence/cockpit-09/travel.html) locally. |
 
-[![LA-5097 parked with canopy shut and tanks hidden in V81](production/evidence/cockpit-08/frames/parked.day.after.webp)](production/evidence/cockpit-08/frames/parked.day.after.webp)
+[![LA-5097 parked with canopy shut and tanks hidden in V82](production/evidence/cockpit-09/frames/parked.day.after.webp)](production/evidence/cockpit-09/frames/parked.day.after.webp)
 
-[Throttle](production/evidence/cockpit-08/frames/grip.day.after.webp) · [Right console](production/evidence/cockpit-08/frames/bank.day.after.webp) · [Footwells](production/evidence/cockpit-08/frames/feet.day.after.webp) · [Night legends](production/evidence/cockpit-08/frames/bank.night.after.webp) · [Front panel research](production/evidence/cockpit-07/RESEARCH.md)
+[Centre grip](production/evidence/cockpit-09/frames/face.day.after.webp) · [Seat](production/evidence/cockpit-09/frames/seat.day.after.webp) · [Straps](production/evidence/cockpit-09/frames/web.day.after.webp) · [Night](production/evidence/cockpit-09/frames/lap.night.after.webp)
+
+**From V81** · [Throttle](production/evidence/cockpit-08/frames/grip.day.after.webp) · [Right console](production/evidence/cockpit-08/frames/bank.day.after.webp) · [Footwells](production/evidence/cockpit-08/frames/feet.day.after.webp) · [Night legends](production/evidence/cockpit-08/frames/bank.night.after.webp) · [Front panel research](production/evidence/cockpit-07/RESEARCH.md)
 
 **Exterior revision** · 25 December 2026 · [Compare V79 and V80](production/evidence/mk1-exterior/review.html#V80/low37/pair) · [Evidence and limits](production/evidence/mk1-exterior/log/V80.md) · [Full-size still](production/evidence/mk1-exterior/frames/V80/low37.webp)
 
@@ -24,7 +28,7 @@
 
 ## Open the aircraft
 
-1. Open [V81](production/art/Tejas-Mk1/Tejas-Mk1-V81.blend) in Blender. The checked file used **5.1.1**, 112 packed images and no linked libraries. Frame 1 is parked with the canopy closed and paired tanks hidden.
+1. Open [V82](production/art/Tejas-Mk1/Tejas-Mk1-V82.blend) in Blender. The checked file used **5.1.1**, 114 packed images and no linked libraries. Frame 1 is parked with the canopy closed and paired tanks hidden.
 2. Press **Numpad 0** for the seated camera, `Review • Eye`. Use Material Preview or Rendered view to see the displays. Orbit out of the camera for the exterior. The text blocks **MAC • Seated review**, **MAC • Motion review** and **MAC • Flight displays** describe the inherited r45 presentation. The [H01 material controls](production/flight/visual/hardware-h01/README.md#study-controls) cover the six lighting channels, surface wear and test chart. **START HERE • Tejas Mk1** describes the earlier P5 exterior.
 3. For the optional pair, expand **01 • Tejas Mk1** and tick **10 | Tank pair** in the Outliner. Both appearances use the same aircraft.
 4. Scrub frames **1–673 at 24 fps**. These are presentation poses. The display values and motion timings are illustrative.
@@ -42,10 +46,11 @@
 
 Open the HTML viewers **from a local checkout** with their neighbouring files. For GitHub or a phone, use the linked stills and Markdown guides. The original photographic research and source footage stay on the research Mac.
 
-The [smaller Windows selection](production/flight/WINDOWS.md#fresh-checkout) keeps the original V80 checks. [Add the V81 folders](production/flight/visual/cockpit-08/WINDOWS.md) for the art file and comparisons. Older source ZIPs and sparse copies may omit these folders and the R3 package.
+The [smaller Windows selection](production/flight/WINDOWS.md#fresh-checkout) keeps the original V80 checks. [Add the V82 folders](production/flight/visual/cockpit-09/WINDOWS.md#add-the-source-and-evidence) for the complete V81 and V82 files and comparisons. Older source ZIPs and sparse copies may omit the art or R3 package.
 
 | Inspect | Evidence |
 | --- | --- |
+| V82 cockpit | [Review notes and stills](production/evidence/cockpit-09/README.md) · [Matched slider](production/evidence/cockpit-09/review.html#lap/day/split) · [Two views of stick motion](production/evidence/cockpit-09/travel.html) |
 | V81 cockpit | [Review notes and stills](production/evidence/cockpit-08/README.md) · [Matched before and after](production/evidence/cockpit-08/review.html#lap/day/split) · [Five Windows comparisons](production/evidence/cockpit-08/review.html#pilot/day/game) |
 | Phase 7 assembly | [Six matched views](production/evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) · [Local slider](production/evidence/cockpit-07/aircraft/index.html#sill/source/split/detail) · [Cockpit close-ups](production/evidence/cockpit-07/README.md) |
 | Size and movement | [Seven pose pairs](production/evidence/cockpit-07/landmarks/README.md#matched-camera-views) · [Local slider](production/evidence/cockpit-07/landmarks/index.html#travel/second/split) · [Full presentation check](production/evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) · [193-sample Lua sweep](production/evidence/mac-live-04/recheck/motion.mp4) · [Compare both passes](production/evidence/mac-live-04/review.html#motion/077) |
@@ -64,7 +69,7 @@ The [motion guide](production/flight/MAC_MOTION.md) identifies the aircraft used
 
 ## Continue from the current aircraft
 
-Branch new art from an isolated copy of the [verified V81 file](production/art/Tejas-Mk1/Tejas-Mk1-V81.blend). Preserve the separate V80, [selected Phase 7 sources](production/evidence/cockpit-07/ASSEMBLY.md) and [C08 control meshes and maps](production/flight/visual/cockpit-08/README.md). Keep optimisation on a separate export copy. Preserve the hidden cockpit cutter, the rig under `TJ • Root`, the paired tank instances and the matching fin and cover numbers. The studio, horizon and review cameras are for presentation. Earlier build scripts expect particular parents and can discard later work.
+Start any new art on a separate copy of the [verified V82 aircraft](production/art/Tejas-Mk1/Tejas-Mk1-V82.blend). Keep the V80, [Phase 7](production/evidence/cockpit-07/ASSEMBLY.md), [C08](production/flight/visual/cockpit-08/README.md) and [C09](production/flight/visual/cockpit-09/README.md) sources. Preserve the hidden cockpit cutter, the rig under `TJ • Root`, the paired tank instances and the matching fin and cover numbers. Prepare a separate export copy. The studio, horizon and review cameras serve the art presentation. Earlier builders expect particular parents and can discard later work.
 
 - **Visual work** · [Current state](production/PROGRESS.md) · [Production plan](production/MASTER_PLAN.md) · [Mac results](production/flight/MAC_CLOSEOUT.md) · [Earlier art checklist](production/flight/MAC_TODO.md) · [Cockpit research](production/flight/cockpit/RESEARCH.md) · [Instrument lab](production/flight/cockpit/instruments/index.html)
 - **References** · [Visual specification](Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md) · [Accessories and movement](Tejas-Mk1-accessories-and-animation.md) · [Numbered photos on the research Mac](Tejas-Mk1-photo-guide.html) · [Gear](References/Gear-17/README.md) · [Intakes](References/Intakes-20/README.md)
@@ -75,10 +80,10 @@ The [registry](production/COMPONENT_REGISTRY.json) records P5-r04 as the last ex
 
 ## File identity and recovery
 
-Check the [V81 manifest](production/evidence/cockpit-08/manifest.json) against the file on disk. On macOS use `shasum -a 256 production/art/Tejas-Mk1/Tejas-Mk1-V81.blend`. On Windows use [these PowerShell steps](production/flight/visual/cockpit-08/WINDOWS.md).
+Check the [V82 manifest](production/evidence/cockpit-09/manifest.json) against the file on disk. On macOS use `shasum -a 256 production/art/Tejas-Mk1/Tejas-Mk1-V82.blend`. On Windows use [these PowerShell steps](production/flight/visual/cockpit-09/WINDOWS.md).
 
 ```text
-2970cdb0fb44ee9822fd3e8918f89e071c492b4e1b280af6cf7059e94fa21d5c
+b38bb963119a77ff51ad691a08cd0f0469d582611ef7b1998bacd4862a21bfcf
 ```
 
 The [exterior log](production/evidence/mk1-exterior/README.md) tracks **V80** and earlier versions. Check the protected root file separately with `shasum -a 256 Tejas-Mk1.blend` or `(Get-FileHash -Algorithm SHA256 .\Tejas-Mk1.blend).Hash` in PowerShell. The [reviewed H01](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) is the original cockpit and film baseline.

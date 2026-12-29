@@ -1,5 +1,7 @@
 # Tejas Mk1 · Aircraft and finish sources
 
+[Tejas-Mk1-V82.blend](Tejas-Mk1-V82.blend) combines the complete aircraft with the revised centre grip, seat and webbing. [Compare the changes](../../evidence/cockpit-09/README.md), [verify a new copy](../../flight/visual/cockpit-09/README.md) or [prepare Windows materials](../../flight/visual/cockpit-09/WINDOWS.md).
+
 [Tejas-Mk1-V81.blend](Tejas-Mk1-V81.blend) is the complete V81 art file. [Compare the controls](../../evidence/cockpit-08/README.md), [verify a new copy](../../flight/visual/cockpit-08/README.md) or [prepare Windows materials](../../flight/visual/cockpit-08/WINDOWS.md). Its packed images already include the selected finish. Keep the sources below for earlier paint studies.
 
 ## T01 paint and finish sources

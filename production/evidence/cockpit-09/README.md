@@ -2,7 +2,28 @@
 
 [Full V82 aircraft](../../art/Tejas-Mk1/Tejas-Mk1-V82.blend) · [Rebuild](../../flight/visual/cockpit-09/README.md) · [Windows transfer](../../flight/visual/cockpit-09/WINDOWS.md) · [V81 parent](../cockpit-08/README.md) · [Original DCS views](../dcs-v80-phase7-r3/README.md)
 
-**Branch checkpoint** · Saved aircraft, [Studio](../../flight/studio/TOUR.md) and [paired travel viewer](travel.html). The high-resolution Cycles comparison is in progress. The game module remains R3.
+[Open the comparison](review.html#lap/day/game) · [Check grip travel](travel.html) · [Use Studio](../../flight/studio/TOUR.md) · [Capture record](captures.json)
+
+## Review decision
+
+**Hold the reverse grip finish.** Independent review of the saved V82 found a conspicuous pale crescent at the cap-to-stem join in the [reverse pair](review.html#reverse/day/two). The [original inspection light](grip-light/lit.webp) reproduces it. [Turning one bounce lamp away](grip-light/noCard.webp) removes it. [C09 colour without shading](grip-light/flat.webp) shows the dark texture underneath. The [three quick tests](grip-light/inspection.json) use the same lens and pose as the reverse view at smaller resolution. The flat closing face catches light differently from the moulded wall. Keep the original comparison intact and check a curved return under the same lamp on the next geometry revision.
+
+The separate control review passed the sampled side and overhead travel, pilot view, side returns and handoff notes. The low views show both lap fittings resting on the cushion. Regular fabric repetition and dark night visibility remain minor concerns. V82 is a reproducible intermediate checkpoint.
+
+## Compare the aircraft
+
+The gallery has 40 pairs from V81 and V82, including the earlier [R3 look-down screenshot](../dcs-v80-phase7-r3/cockpit/05-stick.jpg) as a third source for the seated view. Drag the vertical line in **Split** or **R3 ↔ V82**. **Two-up** shows the whole frame from each Blender aircraft. Press **Z** for a larger view. For offline use keep the adjacent frames and original R3 folders in place.
+
+| Question | Matched views |
+| --- | --- |
+| What changed at the pilot eye? | [Look down](review.html#lap/day/split) · [Stick](review.html#stick/day/split) · [Down limit](review.html#limitDown/day/two) · [Night](review.html#lap/night/two) |
+| Does the grip read in three dimensions? | [Front](review.html#face/day/two) · [Opposite side](review.html#reverse/day/two) · [Underside](review.html#under/day/split) · [Rear collar](review.html#rearBoot/day/two) · [In shade](review.html#softGrip/day/two) |
+| Does the stick stay clear? | [Seven poses](review.html#clearance/day/two) · [Opposite angle](review.html#across/day/two) · [Scrub both cameras](travel.html) |
+| Do the web ends sit on the seat? | [Seat](review.html#seat/day/split) · [Left fitting](review.html#lowL/day/two) · [Right tab](review.html#lowR/day/two) · [Softer light](review.html#softSeat/day/two) |
+| What happens around the edges? | [Left sill](review.html#sillL/day/split) · [Right console](review.html#edgeR/day/two) · [Left skirt](review.html#skirtL/day/two) · [Right skirt](review.html#skirtR/day/two) |
+| Is the change visible from outside? | [Canopy](review.html#open/day/split) · [Left side](review.html#parked/day/split) · [Right side](review.html#farSide/day/split) |
+
+Each pair shares the camera, frame, lamps, gesture and grade. The rear and low angles move the eye to see obscured joins. Softer light brings out surface changes without changing the material. At normal night exposure much of the lap and grip disappears into shadow. The day view shows a pronounced regular weave in the cushion. Neither distant exterior shot resolves individual web ends.
 
 ## Studio and motion
 

@@ -2,7 +2,13 @@
 
 [Accepted exterior](evidence/P5-r04/review.md) · [Mac cockpit study](evidence/mac-cockpit-r04/review.md) · [Mac visual reviews](flight/MAC_TODO.md#review-log) · [Revision history](PROGRESS.md) · [Decision log](DECISIONS.md) · [Acceptance rules](QUALITY_GATES.md) · [Registry](COMPONENT_REGISTRY.json)
 
-**How to read this record.** Reviews describe the evidence available at the time. P4-r08 was reopened after user feedback. P4-r10 superseded it. P5-r02 passed the earlier scope. P5-r04 passed the expanded exterior review. The user selected [H01](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) as the baseline for the [current exterior](evidence/mk1-exterior/README.md). No runtime or [first-flight test](flight/FIRST_FLIGHT.md) has passed.
+**How to read this record.** Reviews describe the evidence available at the time. P4-r08 was reopened after user feedback. P4-r10 superseded it. P5-r02 passed the earlier scope. P5-r04 passed the expanded exterior review. The user selected [H01](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) as the baseline for the [current exterior](evidence/mk1-exterior/README.md). The [Windows R3 session](flight/windows/phase7/README.md) later recorded scripted flight and a full-stop landing. A player-flown [first flight](flight/FIRST_FLIGHT.md) and P6 acceptance remain open.
+
+**29 December 2026 · V82 seat and centre grip.** [40 matched pairs](evidence/cockpit-09/review.html#lap/day/game) · [25 travel positions](evidence/cockpit-09/travel.html) · [Check record](evidence/cockpit-09/README.md#review-decision)
+
+Two independent reviewers examined the saved V82. The sampled grip travel, both consoles, seat attachments and Windows preparation passed their bounded reviews. The [reverse grip](evidence/cockpit-09/review.html#reverse/day/two) remains on hold. One close side light reveals the planar end of the cap as a pale crescent. A separate [lighting test](evidence/cockpit-09/grip-light/inspection.json) reproduced the issue and isolated the reflection. The regular weave and low night separation are smaller concerns. Keep the checkpoint for comparison and require another review after the surface changes.
+
+Mac checks covered 40 before/after pairs, 27 paired travel states with repeated neutral, the complete 673-frame timeline, the browser, 34 Studio cameras and the local extraction. The player build remains R3. No cockpit EDM or new DCS evaluation is included.
 
 **29 December 2026 · V81 pilot controls.** [Side-by-side gallery](evidence/cockpit-08/review.html#lap/day/game) · [Verification record](evidence/cockpit-08/README.md) · [Windows transfer](flight/visual/cockpit-08/WINDOWS.md)
 

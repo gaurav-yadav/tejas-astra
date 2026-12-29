@@ -4,6 +4,16 @@
 
 V82 is a complete Blender aircraft. R3 still supplies the playable module and the earlier cockpit EDM. Keep the working R3 player installation and test controls intact. Use a separate conversion copy and a separate test location for any new shape or texture.
 
+## Add the source and evidence
+
+For a [smaller checkout](../../WINDOWS.md#fresh-checkout) already using cone-mode sparse checkout, add these folders from the repository root. A full checkout already includes them.
+
+```powershell
+git sparse-checkout add production/art/Tejas-Mk1 production/flight production/evidence/cockpit-08 production/evidence/cockpit-09 production/evidence/dcs-v80-phase7-r3
+```
+
+This selection includes both complete Blender files, the original V81 controls, the V82 comparisons, the R3 captures and the transfer scripts. Reserve space for the checkout, the extracted maps and a separate conversion copy. The photos and videos used for research stay on the art machine.
+
 ## Identify the input
 
 From the project root in PowerShell, with `$blender` pointing to the existing Blender executable, run the checks below. The Mac verified the source with Blender 5.1.1. If the Python launcher is absent use the [existing Python instructions](../../WINDOWS.md#using-an-existing-python-executable).
@@ -45,7 +55,7 @@ The two red channels serve different purposes. Neither material supplies baked a
 2. Convert one still seat part and the five moving grip parts in a test shape. Inspect them in the viewer. Keep the upper face upright, smooth the rubber and cloth without blurring hard edges and compare a close shot and a normal pilot view. Look for missing textures, inside-out surfaces, flickering joins and duplicate old parts. Retain the six dynamic screen surfaces and HUD. The Blender displays are illustrative.
 3. Use `controls.csv` to **replace** the 33 source objects if the conversion preserves their names. If it merged them, reconstruct the grouping on a copy and document the mapping. The expected groups are 27 fixed, five centre and one power. The five `SM_TJ_In_` objects `CentreGrip`, `GripCap`, `GripCrown`, `ThumbRest` and `BootBand` form one moving centre group. `Boot` and `GripPlinth` stay fixed. Keep `PowerGrip` separate from its fixed guide in `AftBank_L`. The two footwells remain static.
 4. Inspect [mainpanel_init.lua](../../windows/phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/mainpanel_init.lua), [flight_data.lua](../../windows/phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/flight_data.lua) and [Views.lua](../../windows/phase7/Mods/aircraft/TejasV80/Views.lua). R3 uses 601 and 602 for the stick and 603 for the throttle. The Windows work recorded crossed getter names. Test pitch alone, roll alone, both diagonals, release, power increase and return independently of trim. Derive the signs and travel from the exported shape and actual inputs. Keep the working Lua unchanged until that evidence exists.
-5. Repeat the [R3 seated views](../../../evidence/dcs-v80-phase7-r3/README.md#from-the-pilot-seat) at 3440 × 1440 where possible. Match by MFD corners, eye offset, lens, trim and control position. Compare pilot centre, down limit, left and right, canopy open and shut, F1/F2 return, night lighting and reload. Check the web ends, circle on the right lap tab and grip outline against the V82 pictures. A hidden lap fitting at the normal eye is different from a missing mesh.
+5. Repeat the [R3 seated views](../../../evidence/dcs-v80-phase7-r3/README.md#from-the-pilot-seat) at 3440 × 1440 where possible. Match by MFD corners, eye offset, lens, trim and control position. Compare pilot centre, down limit, left and right, canopy open and shut, F1/F2 return, night lighting and reload. Check the web ends, round fitting on the pilot’s left, open tab on the right and grip outline against the V82 pictures. A hidden lap fitting at the normal eye is different from a missing mesh.
 6. Archive before and after images, camera and exporter settings, source SHA, material mapping, viewer result, flight inputs and log. Recheck the [R3 deployment lessons](../../windows/phase7/README.md#lessons-for-the-next-build), including the original 40 PNGs and two models. Keep temporary drivers out of the player copy. A viewer check and the older scripted R3 landing leave pilot-flown takeoff, circuit, landing, reload and performance open for the new shape.
 
 The Mac checks cover object bindings and sampled visual travel. They cannot establish the exported cockpit origin, DCS lighting, framerate, clickability, input direction or pilot-flown behaviour.

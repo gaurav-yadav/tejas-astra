@@ -74,4 +74,30 @@ do
 done
 ```
 
-The motion set uses a common camera and applies the Studio preview gesture at frame 241 in the parked frame. The local angle and pivot are part of the artwork. Full-resolution release pairs must agree on aircraft hash, camera, light, settings, input and moving-object transforms. [publish.py](publish.py) checks those fields and the earlier R3 image. The original PNGs stay in the local study folder. The motion samples support a visual inspection. They do not certify DCS behaviour.
+The release uses three scripts with different subjects. Each row is one batch per aircraft. Use a new destination for each aircraft and group the two versions in adjacent `before` and `after` directories. The frame reviewer checks settings and file hashes.
+
+| Script | Width | Samples | Jobs |
+| --- | ---: | ---: | --- |
+| study | 3440 | 44 | `lap.day` |
+| study | 2144 | 48 | `face.day centre.day knuckle.day boot.day` |
+| study | 1856 | 36 | `clearance.day pull.day push.day rollL.day rollR.day` |
+| study | 2048 | 44 | `pad.day strap.day hip.day web.day seat.day` |
+| study | 1984 | 40 | `sillL.day sillR.day edgeL.day edgeR.day skirtL.day skirtR.day` |
+| study | 2368 | 44 | `stick.day limitDown.day stick.night lap.night` |
+| study | 2560 | 40 | `open.day` |
+| [context](context.py) | 2136 | 32 | `parked.day farSide.day` |
+| context | 1670 | 33 | `halfPull.day halfPush.day across.day acrossLeft.day acrossRight.day` |
+| [reverse](reverse.py) | 1512 | 32 | `reverse.day under.day rearBoot.day lowL.day lowR.day softSeat.day softGrip.day` |
+
+Use `$D/pairs` for study, `$D/context` for context and `$D/reverse` for reverse. The original study used CPU for the 1856-wide travel views, context and reverse batches. It used Metal for the other study batches. Preserve the same device for both sides of each pair.
+
+```sh
+# Check the existing 40 release pairs without rewriting them.
+"$PY" -B "$Q/publish.py"
+
+# For a release refresh only, after recording all three groups and a cold plate
+# "$PY" -B "$Q/publish.py" --plate "$D/pilot.off.png"
+# "$PY" -B "$Q/publish.py" --renders "$D/pairs" --context "$D/context" --reverse "$D/reverse"
+```
+
+The primary motion set uses a common camera and applies the Studio preview gesture at frame 241 in the parked frame. The local angle and pivot are part of the artwork. Full-resolution release pairs must agree on aircraft hash, camera, light, settings, input and moving-object transforms. [publish.py](publish.py) checks those fields and the earlier R3 image. The original PNGs stay in the local study folder. The motion samples support a visual inspection. They do not certify DCS behaviour.
