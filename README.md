@@ -8,6 +8,7 @@
 
 | What you want to see | Start here |
 | --- | --- |
+| DCS screenshots | [Browse 5 cockpit views and 15 exterior views](production/evidence/dcs-v80-phase7-r3/README.md) from the runway, flight and touchdown at Kutaisi. |
 | Fly in DCS | Start with the [Windows checks](WINDOWS_START.md), then follow the [installation and mission guide](production/flight/windows/phase7/README.md). See the [handling results and lessons](production/flight/windows/phase7/README.md#r3-handling-checks) before testing a controller. |
 | Aircraft and authored animation | Open [Tejas-Mk1.blend](Tejas-Mk1.blend). V80 is the only master. It includes the H01 cockpit and synthetic displays. |
 | Approved cockpit on the whole aircraft | Follow the [assembly instructions](production/evidence/cockpit-07/ASSEMBLY.md#make-the-copy). The builder reproduces the selected finish from `6f1636a3` on a separate V80 copy. The local output stays out of Git. |
