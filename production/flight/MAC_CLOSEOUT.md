@@ -1,14 +1,14 @@
 # Mac verification and Windows handoff · 29 December 2026
 
-[First Windows session](../../WINDOWS_START.md) · [V84 art](../art/Tejas-Mk1/Tejas-Mk1-V84.blend) · [Flight roadmap](ROADMAP.md) · [Mac walkthrough](studio/TOUR.md) · [Exterior gate](../QUALITY_GATES.md)
+[First Windows session](../../WINDOWS_START.md) · [V86 art](../art/Tejas-Mk1/Tejas-Mk1-V86.blend) · [Flight roadmap](ROADMAP.md) · [Mac walkthrough](studio/TOUR.md) · [Exterior gate](../QUALITY_GATES.md)
 
-**Use main.** [Windows R3](windows/phase7/README.md) adds a playable package and [in-game screenshots](../evidence/dcs-v80-phase7-r3/README.md). [V81 controls](../evidence/cockpit-08/README.md), the [V82 seat and grip](../evidence/cockpit-09/README.md), [V83 harness](../evidence/cockpit-10/README.md) and [V84 pilot station](../evidence/cockpit-12/README.md) are Mac art milestones. The earlier V80 checks below remain useful for the [next Windows export](visual/cockpit-12/WINDOWS.md).
+**Use main.** [Windows R3](windows/phase7/README.md) adds a playable package and [in-game screenshots](../evidence/dcs-v80-phase7-r3/README.md). [V81 controls](../evidence/cockpit-08/README.md), the [V82 seat and grip](../evidence/cockpit-09/README.md), [V83 harness](../evidence/cockpit-10/README.md), [V84 pilot station](../evidence/cockpit-12/README.md), [V85 console study](../evidence/cockpit-14/README.md) and [V86 seat and tray](../evidence/cockpit-17/README.md) are Mac art milestones. The earlier V80 checks below remain useful for the [next Windows export](visual/cockpit-17/WINDOWS.md).
 
 ## Choose the right file
 
 | Purpose | File or command | What it contains |
 | --- | --- | --- |
-| Current visual build | [V84](../art/Tejas-Mk1/Tejas-Mk1-V84.blend) and [Open Tejas Cockpit.command](studio/Open%20Tejas%20Cockpit.command) | Curved grip, revised toe pads and side panels. 42 Studio cameras. |
+| Current visual build | [V86](../art/Tejas-Mk1/Tejas-Mk1-V86.blend) and [Open Tejas Cockpit.command](studio/Open%20Tejas%20Cockpit.command) | Tapered seat edges, revised console returns and more exposed switches. 50 Studio cameras. |
 | V83 parent | [V83](../art/Tejas-Mk1/Tejas-Mk1-V83.blend) and [Open Tejas V83.command](studio/Open%20Tejas%20V83.command) | Harness, head pad and fixed ledges. 38 Studio cameras. |
 | V82 parent | [V82](../art/Tejas-Mk1/Tejas-Mk1-V82.blend) and [Open Tejas V82.command](studio/Open%20Tejas%20V82.command) | V81 controls, revised grip, harness and seat. 34 Studio cameras. |
 | V81 parent | [V81](../art/Tejas-Mk1/Tejas-Mk1-V81.blend) and [Open Tejas V81.command](studio/Open%20Tejas%20V81.command) | Selected Phase 7 finish, new throttle, side controls, rails and footwells. 30 Studio cameras. |

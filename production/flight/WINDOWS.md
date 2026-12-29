@@ -4,7 +4,7 @@
 
 **Use main for Windows testing.** The [Phase 7 R3 package](windows/phase7/README.md) contains the playable module and three missions. The [test results](windows/phase7/README.md#r3-handling-checks) cover scripted inputs and a full-stop landing on DCS 2.9.28.26385. Record your installed version before comparing results. The [R3 screenshots](../evidence/dcs-v80-phase7-r3/README.md) show the actual build.
 
-**V84 visual work.** [V84](../art/Tejas-Mk1/Tejas-Mk1-V84.blend) includes the selected front panel, throttle, side controls, footwells, centre grip and seat. Use the [transfer guide](visual/cockpit-12/WINDOWS.md) for the optional sparse folders, material extraction, visual motion and fresh game evidence. The [V80 root](../../Tejas-Mk1.blend) stays pinned for the control case. The [Studio walkthrough](studio/TOUR.md) uses an isolated Mac copy. V84 has yet to be tested in DCS.
+**V86 visual work.** [V86](../art/Tejas-Mk1/Tejas-Mk1-V86.blend) includes the selected front panel, throttle, side controls, footwells, centre grip and seat. Use the [transfer guide](visual/cockpit-17/WINDOWS.md) for the optional sparse folders, material extraction, visual motion and fresh game evidence. The [V80 root](../../Tejas-Mk1.blend) stays pinned for the control case. The [Studio walkthrough](studio/TOUR.md) uses an isolated Mac copy. V86 has yet to be tested in DCS.
 
 The [Mac input study](module/README.md) tests the device callbacks through a mock host. Its registration draft does not provide a player aircraft. Verify button delivery, release events, axis direction, device environment and any listener requirements on the separate test package before relying on these bindings.
 

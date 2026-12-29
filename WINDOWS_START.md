@@ -1,6 +1,6 @@
 # Tejas Mk1 · First session on Windows
 
-Use **main**. Check the installed game with a stock aircraft and save the result. The [playable package](production/flight/windows/phase7/README.md) is **V80 Phase 7 R3**. The [V84 Blender aircraft](production/art/Tejas-Mk1/Tejas-Mk1-V84.blend) carries revised pilot controls and seat artwork. It has yet to be seen in DCS. Follow the [transfer guide](production/flight/visual/cockpit-12/WINDOWS.md) on a separate export copy after the control case. Keep the working R3 installation intact.
+Use **main**. Check the installed game with a stock aircraft and save the result. The [playable package](production/flight/windows/phase7/README.md) is **V80 Phase 7 R3**. The [V86 Blender aircraft](production/art/Tejas-Mk1/Tejas-Mk1-V86.blend) carries revised pilot controls and seat artwork. It has yet to be seen in DCS. Follow the [transfer guide](production/flight/visual/cockpit-17/WINDOWS.md) on a separate export copy after the control case. Keep the working R3 installation intact.
 
 ## Start with DCS alone
 

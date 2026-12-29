@@ -1,6 +1,10 @@
 # Tejas Mk1 · Current state and revision history
 
-[Project guide](../README.md) · [V84 aircraft](art/Tejas-Mk1/Tejas-Mk1-V84.blend) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+[Project guide](../README.md) · [V86 aircraft](art/Tejas-Mk1/Tejas-Mk1-V86.blend) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+
+**30 December 2026 · V86 seat and switches.** The [right tray edge](evidence/cockpit-17/review.html#edgeBank/day/split) is recessed. Both console returns sit below the display controls in the five matched views. [Review the cockpit](evidence/cockpit-17/README.md) or inspect the bolsters in [Studio](flight/studio/TOUR.md). The pilot study still differs from the photos in the aft switch coverage and seat texture. The [Windows check](flight/visual/cockpit-17/WINDOWS.md) starts with the working R3 installation.
+
+**30 December 2026 · V85 throttle, footwells and bank.** [V85](evidence/cockpit-14/README.md) revised the throttle, pedals, switch ranks and centre boot. The right display rocker cleared its earlier overlap. A black wedge beneath the lower tray and heavy bands on the cushion led to a hold on this study. [Sixteen matched pairs](evidence/cockpit-16/README.md) document the trade-offs in a separate pilot-only copy.
 
 **30 December 2026 · V84 pilot station.** [Inspect the console returns and pedals](evidence/cockpit-12/README.md). The [rear grip under the inspection lamp](evidence/cockpit-12/review.html#reverse/day/two) now has a curved return. Independent review cleared the earlier highlight issue on this saved aircraft. A small overlap at the bottom of the right display rocker still needs attention. [Mac Studio](flight/studio/TOUR.md) opens V84 with 42 views. [Windows transfer](flight/visual/cockpit-12/WINDOWS.md) remains open. Keep V80 Phase 7 R3 for the playable check.
 

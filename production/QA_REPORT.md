@@ -4,6 +4,10 @@
 
 **How to read this record.** Reviews describe the evidence available at the time. P4-r08 was reopened after user feedback. P4-r10 superseded it. P5-r02 passed the earlier scope. P5-r04 passed the expanded exterior review. The user selected [H01](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) as the baseline for the [current exterior](evidence/mk1-exterior/README.md). The [Windows R3 session](flight/windows/phase7/README.md) later recorded scripted flight and a full-stop landing. A player-flown [first flight](flight/FIRST_FLIGHT.md) and P6 acceptance remain open.
 
+**30 December 2026 · V85 and V86 cockpit.** [V85 review hold](evidence/cockpit-14/README.md) · [V86 review](evidence/cockpit-17/README.md#review-decision) · [Instruments next to R3](evidence/cockpit-17/review.html#instruments/day/game)
+
+The V85 tray wedge cleared in V86 in the corner, underside and grazing views. Both rocker margins are positive at the sampled angles. The smaller shelf margins are close to a pixel, so camera changes can still hide an edge. [Studio checks](evidence/cockpit-17/README.md#studio-inspection) cover 50 camera presets. [Mac isolation](evidence/cockpit-16/README.md#review-decision) uses V85 only. No new simulator run.
+
 **30 December 2026 · V84 grip and pilot station.** [Inspection record](evidence/cockpit-12/README.md#review-decision) · [Matched reverse view](evidence/cockpit-12/review.html#reverse/day/two) · [Frontal camera](evidence/cockpit-12/review.html#instruments/day/game)
 
 The curved rear grip cleared independent review under the original lamp and a neutral material. The front edge of the right console still projects slightly over the bottom of a rocker at the instrument angle. The display and minus symbol remain visible. The [Studio check](evidence/cockpit-12/README.md#studio-inspection) covers the V80–84 launchers. DCS playback of V84 remains open.

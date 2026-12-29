@@ -4,6 +4,26 @@
 
 This revision starts with the full V85. The two main questions are whether the right-hand tray reads cleanly where its support meets the lid and whether the seat leaves enough of both consoles in view. The [actual simulator captures](../dcs-v80-phase7-r3/README.md#from-the-pilot-seat) still show V80 Phase 7 R3.
 
+[**Compare V85 with V86**](review.html#lap/day/split) · [Matched pair records](captures.json) · [R3 beside V86](review.html#instruments/day/game) · [Earlier Phase 7 panel](review.html#pilot/day/start)
+
+[![Seated view of the V86 flight deck, both consoles, pedal wells and cushion](frames/lap.day.after.webp)](review.html#lap/day/two)
+
+## Review decision
+
+**The two V85 concerns cleared in targeted review.** The [right tray](review.html#edgeBank/day/split) no longer produces the triangular black wedge. The [lower view](review.html#skirtR/day/split) and [grazing reflection](review.html#bank/rake/split) corroborate the change. [Bolsters and pan](review.html#pad/day/split) show quieter bands at normal viewing distance. The central cushion still looks coarser than the photograph around and above the buckle.
+
+Independent reviewers inspected all 63 pairs. Fifty-one reuse the preceding gallery’s full-size V85 preview directly. Twelve use new V85 and V86 captures. Reviewers checked the original Cycles PNGs and their separate records. Camera, lighting, input, seed, device and samples match within each pair. The five seated comparisons to R3 use one estimated eye position with different orientations and fields of view. Their display-fit errors range from about 5 to 11 pixels. The forward bow in the Mac rendering sits roughly 20 pixels higher. The Phase 7 Mac comparison retains a different fill light placement in the footwells.
+
+| Check | Evidence and limits |
+| --- | --- |
+| [Front panel](review.html#instruments/day/split) · [View over the lap](review.html#lap/day/two) | Review found no visible shift in the approved display frames. Both rocker margins remain narrow. The shoulder web still shows two tiny bright gaps in the lateral views. |
+| [Left throttle](review.html#portIdle/day/split) · [Forward limit](review.html#portFull/night/split) | More shoe, slot markings and adjacent keys read around the seat. Full travel hides part of a dial. A few slivers of highlight remain near the ends of the guide. |
+| [Switches](review.html#starboardBank/night/split) · [Dials](review.html#keyRows/night/split) | Both switch ranks and nine bases are visible. The fine marks on the rear dials are easier to read at close range. Far switch legends and the upper indicators remain faint at night. |
+| [Left shelf](review.html#shelfL/day/split) · [Right at night](review.html#shelfR/night/split) | The lowered return reveals the fixing edge. Six left keys and both rockers stay clear. The right fixing seam is narrow and both tips catch small glints. The upper markings on the right are still faint. |
+| [Recess on the left](review.html#cutL/day/split) · [Right](review.html#cutR/day/split) | The end seams close against the surrounding trim. Some flat highlights remain, more strongly on the left. |
+| [Seat profile](review.html#seatGuide/day/two) · [Right seat edge](review.html#trackR/day/split) | Both sides show more controls, though the right bolster still hides more of the aft dials than the high-angle photograph. Lens, fit and glare differ. |
+| [Open](review.html#lidL/day/two) · [Closed](review.html#glassR/day/two) · [Covers](review.html#caseR/day/two) | The visible harness, canopy rim and exterior markings stay consistent. Reflections obscure parts of the harness, especially on the right. |
+
 ## Where to look
 
 | Area | Change | Limit of the evidence |

@@ -1,5 +1,9 @@
 # Tejas Mk1 · Aircraft and finish sources
 
+[Tejas-Mk1-V86.blend](Tejas-Mk1-V86.blend) is the complete aircraft with revised seat edges, ledges and switch visibility. [V86 review](../../evidence/cockpit-17/README.md) · [Check a copy](../../flight/visual/cockpit-17/README.md) · [Windows materials](../../flight/visual/cockpit-17/WINDOWS.md)
+
+[Tejas-Mk1-V85.blend](Tejas-Mk1-V85.blend) is a [held comparison](../../evidence/cockpit-14/README.md). The [pilot-only inspection](../../evidence/cockpit-16/README.md) documents the same revision in isolation.
+
 [Tejas-Mk1-V84.blend](Tejas-Mk1-V84.blend) carries the revised pilot station and the complete exterior. [Review V84](../../evidence/cockpit-12/README.md), [check a copy](../../flight/visual/cockpit-12/README.md) or [prepare the Windows transfer](../../flight/visual/cockpit-12/WINDOWS.md).
 
 [Tejas-Mk1-V83.blend](Tejas-Mk1-V83.blend) adds the upper harness, head pad and fixed ledge returns. [Compare the V83 seat](../../evidence/cockpit-10/README.md).

@@ -2,6 +2,8 @@
 
 [Full aircraft](../../art/Tejas-Mk1/Tejas-Mk1-V85.blend) · [V84 comparison](../cockpit-12/README.md) · [Build](../../flight/visual/cockpit-14/README.md) · [Materials and fit](../../flight/visual/cockpit-15/README.md) · [Windows handoff](../../flight/visual/cockpit-14/WINDOWS.md)
 
+**Follow-up.** [V86](../cockpit-17/README.md#review-decision) revisits both problems. The hold below belongs to this saved V85 study.
+
 **Held for correction.** The [matched gallery](review.html#lap/day/split) shows an unintended black wedge under the right tray. See the [tray edge](review.html#edgeBank/day/split) and [underside](review.html#skirtR/day/split). The tray and its skirt share part of a plane. Two visual reviews independently flagged the same defect. A separate review flagged exaggerated fabric ripples on the [seat](review.html#pad/day/split) and [inner bolsters](review.html#trackR/day/split). V85 stays available for comparison. Use V84 until a checked successor is available.
 
 The V85 Blender source keeps the V80 exterior and Phase 7 front-panel finish. It revises the lower controls, both side consoles, the footwells and the seat front in a copy of V84. The [R3 game captures](../dcs-v80-phase7-r3/README.md#from-the-pilot-seat) still show the earlier Windows package.

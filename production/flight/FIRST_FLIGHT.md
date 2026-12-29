@@ -1,6 +1,6 @@
 # First flyable version · Test plan
 
-**v0.1 test plan.** The [R3 results](windows/phase7/README.md#r3-handling-checks) cover a scripted landing and control checks. A pilot-flown circuit, clean reload and [V84 art transfer](visual/cockpit-12/WINDOWS.md) need separate evidence.
+**v0.1 test plan.** The [R3 results](windows/phase7/README.md#r3-handling-checks) cover a scripted landing and control checks. A pilot-flown circuit, clean reload and [V86 art transfer](visual/cockpit-17/WINDOWS.md) need separate evidence.
 
 [Build order](ROADMAP.md) · [Reuse decisions](README.md) · [Code and licence references](SOURCES.md) · [V80 handoff](../../WINDOWS_START.md)
 

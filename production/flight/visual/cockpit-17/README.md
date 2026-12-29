@@ -78,3 +78,33 @@ TMPDIR="$d" "production/flight/studio/Open Tejas Studio.command" --v86 --test --
   > "$g/qa/launcher.out" 2> "$g/qa/launcher.err"
 .venv/bin/python -B production/flight/studio/check_selection.py V86 --capture "$g/qa"
 ```
+
+## Matched Cycles comparison
+
+[Camera groups](edge_views.py) define 63 pairs. [Verify the saved gallery](edge_gallery.py) with the first command below after the saved-file checks above. The viewer links 51 before images directly to the V85 gallery. The 12 other comparisons have new originals for both versions. The five simulator views all use the same fitted eye, with different view directions and fields of view. The framing is approximate.
+
+The rest of this example recaptures a group of pairs from the published artwork, using a fresh folder and one background Blender session per aircraft. Run the existing shell setup first. Set `group` to one of the keys in `GROUPS`. The published Metal groups are `pilot seated bank left light cloth outside shade`. The CPU groups are `guide dials lip shelf case`.
+
+```sh
+"$PY" -B "$V/edge_gallery.py"
+group=lip
+output=$(mktemp -d "$D/edge-XXXXXX")
+args=("${(@f)$("$PY" -B -c 'import sys;sys.path.insert(0,sys.argv[1]);import edge_views as v;w,n,j=v.GROUPS[sys.argv[2]];print(w,n,*j,sep="\n")' "$V" "$group")}")
+driver="$F/cockpit-12/art_views.py"
+case "$group" in
+  lip|shelf|case) driver="$V/edge_views.py";;
+  guide|dials|cloth|outside|shade) driver="$F/cockpit-14/station_views.py";;
+esac
+device=()
+case "$group" in
+  pilot|seated|bank|left|light|cloth|outside|shade) device=(--cycles-device METAL);;
+esac
+for side in before after; do
+  src="$D/V85.blend"
+  if [ "$side" = after ]; then src="$D/trial.blend"; fi
+  "$B" -b --factory-startup --disable-autoexec "$src" -t 3 --python-exit-code 1 \
+    -P "$driver" -- "$output/$side" $args $device
+done
+```
+
+For each pair open the two PNGs and check the corresponding JSON records for source, pose, lighting and sample count. A fresh render can differ from a historical capture. The optional `--renders` argument of [the gallery checker](edge_gallery.py) takes a **complete** folder of original captures and replaces tracked evidence. Only use it in a dedicated working copy when publishing a new comparison.
