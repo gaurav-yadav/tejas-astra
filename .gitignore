@@ -28,9 +28,10 @@ Desktop.ini
 .idea/
 .vscode/
 
-# The single packed master is tracked. Keep trial saves and backups local.
+# The active aircraft and the pinned V80 rebuild source. Trial saves stay local.
 *.blend
 !/Tejas-Mk1.blend
+!/production/art/Tejas-Mk1/Tejas-Mk1-V81.blend
 *.blend[0-9]*
 *.blend@
 *.blend~

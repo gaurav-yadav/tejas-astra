@@ -1,6 +1,6 @@
 // Standalone Node interaction checks for the browser camera strip.
 import assert from "node:assert/strict";
-import {studio, views} from "../testbench/web/studio.mjs";
+import {studio, views, c08Views} from "../testbench/web/studio.mjs";
 
 const expected = [
   "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
@@ -109,7 +109,7 @@ assert.equal(panel.dataset.phase,"ready");
 assert.equal(select.value,"Nose bay");
 assert.ok(quick.every(b=>b.attributes["aria-pressed"]==="false"));
 const count = sent.length;
-select.value = "Unknown";
+select.value = c08Views[0];
 await select.onchange();
 assert.equal(sent.length,count);
 assert.equal(select.value,"Nose bay");
@@ -130,4 +130,17 @@ for (const name of expected.slice(5)) {
   await change;
   assert.equal(status.textContent,name+" selected");
 }
-console.log("PASS studio · 23 views, 5 shortcuts, focus guards, pending, failure and retry");
+
+assert.ok(Object.isFrozen(c08Views));
+assert.deepEqual(c08Views,["Look down","Throttle grip","Throttle slot","Footwells","Left console","Right console","Right rail"]);
+cockpit.children = [layout];
+studio({v81:true, sendView:async name=>sent.push(name)});
+const extended = byId("studioView");
+assert.deepEqual(extended.children.map(item=>item.value),[...expected,...c08Views]);
+assert.deepEqual(byId("studioQuick").children.map(b=>b.dataset.studioView),expected.slice(0,5));
+for (const name of c08Views) {
+  extended.value = name;
+  await extended.onchange();
+  assert.equal(sent.at(-1),name);
+}
+console.log("PASS studio · 23 V80 and 30 V81 views, 5 shortcuts, focus guards, pending, failure and retry");

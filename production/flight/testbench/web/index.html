@@ -42,7 +42,7 @@
 <main class="inner">
   <div id="failure" role="alert" hidden><span></span><button id="retry">Reconnect</button></div>
   <div class="title">
-    <div><div class="eyebrow">LA-5097 <em>/</em> Local test data</div><h2 id="title">Input bench</h2></div>
+    <div><div class="eyebrow"><span id="aircraftName">LA-5097</span> <em>/</em> Local test data</div><h2 id="title">Input bench</h2></div>
     <div class="actions">
       <button id="tapeLive" title="Show the session recorder" hidden></button>
       <button id="pause" class="outline">Pause</button>
@@ -227,7 +227,7 @@
       <progress id="tapeProgress" value="0" max="1" hidden aria-label="Session progress"></progress>
       <p class="tapeInfo">Record and Replay reset the panel. Save your session before recording again or leaving this tab.</p>
     </section>
-    <p class="pitNote">H01 cockpit study · Synthetic readings only. The sliders and stick sweep the instruments. Gear follows Lua when a signal is available. ACK clears the red light until the missing data changes.</p>
+    <p class="pitNote"><span id="panelVersion">H01 cockpit study</span> · Synthetic readings only. The sliders and stick sweep the instruments. Gear follows Lua when a signal is available. ACK clears the red light until the missing data changes.</p>
   </section>
   <section id="displays" class="view" hidden>
     <div class="card">

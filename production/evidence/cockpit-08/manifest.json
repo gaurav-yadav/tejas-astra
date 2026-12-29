@@ -1,0 +1,366 @@
+{
+  "aircraft_sha256": "2970cdb0fb44ee9822fd3e8918f89e071c492b4e1b280af6cf7059e94fa21d5c",
+  "approval": "6f1636a3dbb1178c903f386054362571816509d8",
+  "blender": "5.1.1",
+  "inherited": {
+    "actions": 32,
+    "anchors": {
+      "camera": "Review \u2022 Eye",
+      "display_anchors": 6,
+      "required_objects": 19,
+      "windows": 5
+    },
+    "camera_estimates": {
+      "instruments": {
+        "max_px": 8.341906194083263,
+        "rms_px": 4.624484085384542
+      },
+      "lap": {
+        "max_px": 9.290276299818215,
+        "rms_px": 5.817280998575565
+      },
+      "left": {
+        "max_px": 16.0996435421208,
+        "rms_px": 10.667319382569518
+      },
+      "pilot": {
+        "max_px": 9.285292004765136,
+        "rms_px": 6.2570453236677395
+      },
+      "right": {
+        "max_px": 17.303181262230886,
+        "rms_px": 8.776095344100325
+      }
+    },
+    "geometry_uv": "53b6b0917761cf2ef78a57ad647a098e32c2680f4d560ff3f3091243a2648c74",
+    "hierarchy": "033623bbda97f43d56298697d67986c1e36f53ad9890d47889b94ef22f03a812",
+    "images": 108,
+    "keys": "e14afe8ed756c798cbd9eb3466b0f7caa0f02a73af1b8777fbef45cba758d1d9",
+    "meshes": 504,
+    "objects": 775,
+    "packed": "eec16bcac8c1932a821d622904ebff007e39e990565845836ecd085a3ba8e500",
+    "poses": {
+      "1": "a38cf419ed5fa878881f037cb5a7435ebb3db0ba06f0305e147d703234bd1bb5",
+      "25": "d27ce38605500055d7e846b65d5a5cfc0d797dcd903955c11c888e9a5fda31e6",
+      "73": "d18a230b9c41965b6b0dfc5f0b6417a954182d8bfa6775a986d2f847e5173344",
+      "97": "a3ad5768d0408d9ac99906ab48602cbb88f7f0f050e2ec7a1ee613ca95c304fa",
+      "145": "19cb9b964d77f04a84fb56f079eeec399b7cd68add2947b703929cc1d6f843ba",
+      "220": "090e5d914d379d9a4ae72d34e7a5bd98dbdb5964c31dfc547e0eb38f1ec2ca79",
+      "241": "84d9f510dafac9c58cdea45b280a392cf71f7cf5adfef3d138d8fedebff58ac7",
+      "289": "bc4a4682bac1b356f0d49af57dcd95c97d9a89b3676ab41bcb8f457d764d8cbf",
+      "337": "cc5416dd9bf0fa4df9b6ee59227e4e14a4fbd749a65b85e94ed54c6bd05bb471",
+      "373": "5b66eeb9cac2a27240d767765ad007b4b2428ad9221028d2cd96996dc2589e8f",
+      "425": "166a1bea982d54747107c734908d5d61ef658d8fd66ad8dc6eb07a89e9ca4d67",
+      "469": "ef99d8af3b502c68625b90631dadd92a42b30f4b6f58743d1c57bf3c9bd6e6d1",
+      "517": "09d50290ed5778ea25516913ba1ec33dca722077b17244ac37a9cbff99391aad",
+      "565": "3f542b018f27c87e9debf1bdb032dab7415c05185e69eb62caf85e556bd52388",
+      "577": "dcccc97291c0c2d26f71b9dbdd8b68d4f5152db152bf64f12dacee26d92e45f6",
+      "601": "0d1103aaddbf53eb2e7fac9eeec1de20996900b07126502e09fef5a1ff7cbf55",
+      "625": "1a6d14686a5439c7d1632f23839ff5bc55e41ddd0ad1363c6bd1a712ae10f027",
+      "657": "6918b384bd3c6b7e709762df2bfe7d824b2cfc0bac916fc09742a4f0fcb25233",
+      "673": "6918b384bd3c6b7e709762df2bfe7d824b2cfc0bac916fc09742a4f0fcb25233"
+    },
+    "slots": "57b3aabbf9a8ca0f7e8b96d757310a68d14080ab466b834b713bf9a7d7cb21cb",
+    "timeline": [
+      1,
+      673,
+      "Review \u2022 Eye",
+      "Review \u2022 Sea haze",
+      "CYCLES"
+    ]
+  },
+  "maps": {
+    "tj_c08_controls": "9c11037ceed0d9ed54a09894299fe576751a9d4877048f5c64e418b8f5de5236",
+    "tj_c08_height": "39879d78cb97a6ac78792f4d24a5e3d858af9d12e78e9889e3f5547ad2becd36",
+    "tj_c08_light": "35b21da06f6c2b0224a01acce749397a48da38ae7b09a59fea979c2343d37896",
+    "tj_c08_rm": "6233de83c63282c9d427cc8dfa59fef7e9e30779aa35853361e9ce4a3e5e0769"
+  },
+  "parts": {
+    "AftBank_L": {
+      "faces": 846,
+      "loops": 3752,
+      "shells": 21,
+      "triangles": 2060,
+      "vertices": 1072
+    },
+    "AftBank_R": {
+      "faces": 2396,
+      "loops": 10692,
+      "shells": 61,
+      "triangles": 5900,
+      "vertices": 3072
+    },
+    "Footwell_L": {
+      "faces": 1262,
+      "loops": 5600,
+      "shells": 31,
+      "triangles": 3076,
+      "vertices": 1600
+    },
+    "Footwell_R": {
+      "faces": 1262,
+      "loops": 5600,
+      "shells": 31,
+      "triangles": 3076,
+      "vertices": 1600
+    },
+    "PowerGrip": {
+      "faces": 3622,
+      "loops": 15976,
+      "shells": 51,
+      "triangles": 8732,
+      "vertices": 4468
+    },
+    "RailInsert_L": {
+      "faces": 2640,
+      "loops": 11716,
+      "shells": 69,
+      "triangles": 6436,
+      "vertices": 3356
+    },
+    "RailInsert_R": {
+      "faces": 3598,
+      "loops": 15916,
+      "shells": 98,
+      "triangles": 8720,
+      "vertices": 4556
+    },
+    "SidePanel_L": {
+      "faces": 1998,
+      "loops": 8928,
+      "shells": 51,
+      "triangles": 4932,
+      "vertices": 2568
+    },
+    "SidePanel_R": {
+      "faces": 3556,
+      "loops": 15848,
+      "shells": 90,
+      "triangles": 8736,
+      "vertices": 4548
+    },
+    "ToePad_L": {
+      "faces": 486,
+      "loops": 2112,
+      "shells": 3,
+      "triangles": 1140,
+      "vertices": 576
+    },
+    "ToePad_R": {
+      "faces": 486,
+      "loops": 2112,
+      "shells": 3,
+      "triangles": 1140,
+      "vertices": 576
+    }
+  },
+  "phase7": "53ee8bd1932329d49e91776b8a08bf069629109ec8a340dae23d202054c12b07",
+  "shaders": {
+    "groups": 4,
+    "materials": 534,
+    "sha256": "1aff1dd0f68a106109d68e539542b39d82238105b76ced4d4e96311c24ec98c4",
+    "trees": 534
+  },
+  "studio": {
+    "arguments": [
+      601,
+      602,
+      603
+    ],
+    "axes": {
+      "pitch": [
+        "BootBand",
+        "CentreGrip",
+        "GripCap",
+        "GripCrown",
+        "ThumbRest"
+      ],
+      "roll": [
+        "BootBand",
+        "CentreGrip",
+        "GripCap",
+        "GripCrown",
+        "ThumbRest"
+      ],
+      "throttle": [
+        "PowerGrip"
+      ]
+    },
+    "buffers": [
+      [
+        256,
+        256
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        128,
+        128
+      ],
+      [
+        256,
+        256
+      ]
+    ],
+    "cases": 33,
+    "fixed": 10,
+    "framing": {
+      "first_hits": {
+        "Footwells": {
+          "Footwell_L": 366,
+          "Footwell_R": 373,
+          "ToePad_L": 153,
+          "ToePad_R": 153
+        },
+        "Left console": {
+          "AftBank_L": 102,
+          "SidePanel_L": 499
+        },
+        "Look down": {
+          "PowerGrip": 20,
+          "RailInsert_L": 72,
+          "RailInsert_R": 75,
+          "ToePad_L": 9,
+          "ToePad_R": 9
+        },
+        "Right console": {
+          "RailInsert_R": 378,
+          "SidePanel_R": 615
+        },
+        "Right rail": {
+          "AftBank_R": 261,
+          "RailInsert_R": 484
+        },
+        "Throttle grip": {
+          "PowerGrip": 330,
+          "SidePanel_L": 203
+        },
+        "Throttle slot": {
+          "AftBank_L": 113,
+          "PowerGrip": 204
+        },
+        "Throttle slot full": {
+          "AftBank_L": 165,
+          "PowerGrip": 186
+        }
+      },
+      "grid": [
+        80,
+        45
+      ]
+    },
+    "input_sha256": "7912e697450ff38980a2b04a62553a970d2bda9f70dea946bdee7aa54b8b30b3",
+    "lamps": [
+      "battery",
+      "cautionLamp",
+      "starterLamp",
+      "runningLamp",
+      "fuelLamp"
+    ],
+    "positions_model_mm": {
+      "before_loss": 41.25,
+      "maximum": 55.0,
+      "minimum": 0.0,
+      "mixed": 39.875,
+      "mixed_limit": 39.875,
+      "neutral": 0.0,
+      "pedal_only": 0.0,
+      "pitch_partial": 22.0,
+      "release": 22.0,
+      "return-to-centre": 55.0,
+      "reverse_0": 0.0,
+      "reverse_10": 5.5,
+      "reverse_20": 11.0,
+      "reverse_30": 16.5,
+      "reverse_40": 22.0,
+      "reverse_50": 27.5,
+      "reverse_60": 33.0,
+      "reverse_70": 38.5,
+      "reverse_80": 44.0,
+      "reverse_90": 49.5,
+      "roll_partial": 22.0,
+      "sensor_loss": 0.0,
+      "throttle_0": 0.0,
+      "throttle_10": 5.5,
+      "throttle_100": 55.0,
+      "throttle_20": 11.0,
+      "throttle_30": 16.5,
+      "throttle_40": 22.0,
+      "throttle_50": 27.5,
+      "throttle_60": 33.0,
+      "throttle_70": 38.5,
+      "throttle_80": 44.0,
+      "throttle_90": 49.5
+    }
+  },
+  "sweep": {
+    "intersections": 0,
+    "neighbors": [
+      "Backdrop \u00b7 Ridge 0",
+      "Backdrop \u00b7 Ridge 1",
+      "Backdrop \u00b7 Ridge 2",
+      "SM_TJ_Body",
+      "SM_TJ_CabinSide_L",
+      "SM_TJ_Canopy",
+      "SM_TJ_In_AftBank_L",
+      "SM_TJ_In_ConsoleRail_L",
+      "SM_TJ_In_ConsoleReturn_L",
+      "SM_TJ_In_SidePanel_L",
+      "SM_TJ_Sill_L",
+      "SM_TJ_TubSide_L"
+    ],
+    "samples": 111,
+    "travel_model_mm": 55.0
+  },
+  "triangles": {
+    "after": {
+      "parts": {
+        "AftBank_L": 2060,
+        "AftBank_R": 5900,
+        "Footwell_L": 3076,
+        "Footwell_R": 3076,
+        "PowerGrip": 8732,
+        "RailInsert_L": 6436,
+        "RailInsert_R": 8720,
+        "SidePanel_L": 4932,
+        "SidePanel_R": 8736,
+        "ToePad_L": 1140,
+        "ToePad_R": 1140
+      },
+      "scene_mesh_sum": 1082351,
+      "stations": 53948
+    },
+    "before": {
+      "parts": {
+        "AftBank_L": 276,
+        "AftBank_R": 3532,
+        "Footwell_L": 440,
+        "Footwell_R": 440,
+        "PowerGrip": 1116,
+        "RailInsert_L": 3608,
+        "RailInsert_R": 4276,
+        "SidePanel_L": 3044,
+        "SidePanel_R": 2852,
+        "ToePad_L": 260,
+        "ToePad_R": 260
+      },
+      "scene_mesh_sum": 1048507,
+      "stations": 20104
+    }
+  },
+  "v80": "09a1efb917f54a9d3ef37ce353ba898576f469ca8cb1d5eb27523da11dc327dd"
+}

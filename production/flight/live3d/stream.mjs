@@ -9,12 +9,12 @@ const neutral = Object.freeze({
   gearTravel:0, canopyTravel:0, airbrakeTravel:0, light:0
 });
 
-export async function startPreview(directory, startServer=start, enableStudio=false) {
+export async function startPreview(directory, startServer=start, enableStudio=false, v81=false) {
   const relay = createRelay(directory);
   const retired = new Set();
   let server, owner = null, stopped = false;
 
-  const studio = enableStudio ? bridge(directory,id=>!stopped && id!=null && id===owner) : undefined;
+  const studio = enableStudio ? bridge(directory,id=>!stopped && id!=null && id===owner,v81) : undefined;
   function onState(id, state, opening=false) {
     // A studio tab without the camera and texture UI stays independent.
     // Only a new connection can acquire all three live channels together.

@@ -1,4 +1,4 @@
-// Launch an isolated V80 copy. The original file is never passed to Blender.
+// Launch an isolated copy. The original file is never passed to Blender.
 import {spawn} from "node:child_process";
 import {createHash} from "node:crypto";
 import {accessSync, constants,copyFileSync,existsSync,mkdirSync,readFileSync,writeFileSync,unlinkSync,rmdirSync} from "node:fs";
@@ -6,7 +6,7 @@ import {join} from "node:path";
 import {fileURLToPath} from "node:url";
 import {setTimeout as sleep} from "node:timers/promises";
 import {once} from "node:events";
-import {hash,prepare} from "./prepare.mjs";
+import {aircraft,hash,prepare,unchanged} from "./prepare.mjs";
 import {startPreview} from "./stream.mjs";
 import {drive} from "./drive.mjs";
 import assert from "node:assert/strict";
@@ -15,10 +15,9 @@ const here=fileURLToPath(new URL(".",import.meta.url));
 const root=fileURLToPath(new URL("../../../",import.meta.url));
 const studio=process.argv.includes("--studio");
 const base=join(root,".research",studio?"phase5":"phase4");
-const original=join(root,"Tejas-Mk1.blend");
-const source=JSON.parse(readFileSync(join(root,"production/evidence/mk1-exterior/log/V80.json"))).saved;
-const executable=process.env.TEJAS_BLENDER || "/Applications/Blender.app/Contents/MacOS/Blender";
 const args=process.argv.slice(2);
+const {original,source,v81}=aircraft(root,args);
+const executable=process.env.TEJAS_BLENDER || "/Applications/Blender.app/Contents/MacOS/Blender";
 const test=args.includes("--test") || args.includes("--viewport-test");
 const background=args.includes("--test");
 const minutes=Number(args.find(arg=>arg.startsWith("--minutes="))?.split("=")[1]||0);
@@ -64,7 +63,7 @@ const startup=new AbortController();
 const cancel=()=>startup.abort();
 process.once("SIGINT",cancel);
 process.once("SIGTERM",cancel);
-const {dir,copy,preview}=await prepare(base,original,source,dir=>startPreview(dir,undefined,studio),startup.signal);
+const {dir,copy,preview}=await prepare(base,original,source,dir=>startPreview(dir,undefined,studio,v81),startup.signal,v81);
 process.off("SIGINT",cancel);
 process.off("SIGTERM",cancel);
 let stopped=false, report;
@@ -75,7 +74,7 @@ function stop() {
 }
 const child=spawn(executable,[...(background?["--background"]:[]),
   "--factory-startup","--disable-autoexec",copy,"--python-exit-code","1","--python",
-  join(here,"session.py"),"--",dir,...(studio?["--studio"]:[]),...(test?["--observe"]:[])],
+  join(here,"session.py"),"--",dir,...(studio?["--studio"]:[]),...(v81?["--v81"]:[]),...(test?["--observe"]:[])],
   {stdio:["ignore",2,2],cwd:root,env:{...process.env,TMPDIR:dir+"/"}});
 const exited=once(child,"exit");
 process.once("SIGINT",stop);
@@ -115,6 +114,7 @@ try {
         env:{
           ...process.env,TEJAS_LOCAL_TEST:preview.base,TEJAS_OBSERVATIONS:dir,
           TEJAS_PIXEL_FOLDER:pixels?.folder || "",TEJAS_STUDIO:studio?"1":"0",
+          TEJAS_V81:v81?"1":"0",
           TEJAS_HOLD:args.includes("--hold-test")?"1":"0",
           TEJAS_MINUTES:String(minutes),TEJAS_TOUR:args.includes("--tour-test")?"1":"0",
           TEJAS_SOUND:args.includes("--sound-test")?"1":"0",
@@ -151,8 +151,9 @@ try {
     await exited.finally(()=>clearTimeout(timeout));
   }
   // Remove only a known unchanged temporary copy, never a user's saved edit.
-  if(child.exitCode!==null && existsSync(copy) && hash(copy)===source) {
-    for(const file of ["pose.json","effects.json","power.json","receipt.json","camera.json","displays.rgba","studio.json","snap.json","observed.json","ready","viewport.png","V80-live.blend"]) {
+  if(child.exitCode!==null && existsSync(copy) && unchanged(copy,source,v81)) {
+    unlinkSync(copy);
+    for(const file of ["pose.json","effects.json","power.json","receipt.json","camera.json","displays.rgba","studio.json","snap.json","observed.json","ready","viewport.png"]) {
       if(existsSync(join(dir,file))) unlinkSync(join(dir,file));
     }
     if(test && existsSync(join(dir,"quit.blend"))) unlinkSync(join(dir,"quit.blend"));

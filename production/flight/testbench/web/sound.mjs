@@ -1,3 +1,4 @@
+import {c08Views} from "./studio.mjs";
 import {soundControls} from "./sound-controls.mjs";
 
 // Original, illustrative noise and motor sounds. All continuous voices are
@@ -92,7 +93,7 @@ export function synth(context) {
   };
 }
 
-const seat=new Set(["Pilot","Panel","Upper panel","HUD"]);
+const seat=new Set(["Pilot","Panel","Upper panel","HUD",...c08Views]);
 const travel=["gearTravel","canopyTravel","airbrakeTravel"];
 const inTransit=value=>value>0 && value<1;
 export function cues(device,power,camera,position,previous) {

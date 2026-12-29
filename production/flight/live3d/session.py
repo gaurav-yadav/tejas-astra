@@ -17,11 +17,12 @@ folder = Path(args[0]).resolve()
 rig = Rig()
 assert rig.path.parent == folder
 reader = Receiver(rig, folder, '--observe' in args)
+revision = 'V81' if '--v81' in args else 'V80'
 
 
 class TJ_OT_Frame(bpy.types.Operator):
     bl_idname = 'tj.frame'
-    bl_label = 'Frame V80'
+    bl_label = 'Frame ' + revision
     preset: bpy.props.StringProperty()
 
     def execute(self, context):
@@ -43,7 +44,7 @@ class TJ_PT_Preview(bpy.types.Panel):
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
     bl_category = 'Tejas'
-    bl_label = 'V80   /   Visual preview'
+    bl_label = revision + '   /   Visual preview'
 
     def draw(self, context):
         layout = self.layout

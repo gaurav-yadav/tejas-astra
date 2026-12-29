@@ -2,9 +2,10 @@
 // Only the session driving the mechanical pose can update either.
 import {join} from "node:path";
 import {readFileSync,renameSync,writeFileSync,unlinkSync} from "node:fs";
-import {views} from "../testbench/web/studio.mjs";
+import {views,c08Views} from "../testbench/web/studio.mjs";
 
-export function bridge(dir,owns) {
+export function bridge(dir,owns,v81=false) {
+  const cameras = v81 ? [...views,...c08Views] : views;
   const panel=join(dir,"displays.rgba"), camera=join(dir,"camera.json");
   const power=join(dir,"power.json");
   const receipt=join(dir,"receipt.json");
@@ -21,9 +22,9 @@ export function bridge(dir,owns) {
     replace(camera,JSON.stringify({view,serial:++serial}));
   }
   return {
-    owns,bytes:5*256*256*4,
+    owns,v81,bytes:5*256*256*4,
     select(id,view) {
-      if (!owns(id) || !views.includes(view)) return false;
+      if (!owns(id) || !cameras.includes(view)) return false;
       choose(view);
       return true;
     },

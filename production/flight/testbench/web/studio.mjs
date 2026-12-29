@@ -5,6 +5,10 @@ export const views = Object.freeze([
   "Port light", "Starboard light", "Fin lights", "Nose lights", "Rear rim", "Door edges", "HUD", "Upper panel"
 ]);
 
+export const c08Views = Object.freeze([
+  "Look down", "Throttle grip", "Throttle slot", "Footwells", "Left console", "Right console", "Right rail"
+]);
+
 function element(tag, id, text) {
   const node = document.createElement(tag);
   if (id) node.id = id;
@@ -12,7 +16,8 @@ function element(tag, id, text) {
   return node;
 }
 
-export function studio({sendView}) {
+export function studio({sendView, v81=false}) {
+  const options = v81 === true ? [...views, ...c08Views] : views;
   const cockpit = document.getElementById("cockpit");
   const panel = element("section", "studioPanel");
   const controls = element("div", "studioControls");
@@ -20,7 +25,7 @@ export function studio({sendView}) {
   label.htmlFor = "studioView";
   panel.setAttribute("aria-label", "Blender preview");
   const select = element("select", "studioView");
-  for (const name of views) {
+  for (const name of options) {
     const option = element("option", null, name);
     option.value = name;
     select.append(option);
@@ -69,7 +74,7 @@ export function studio({sendView}) {
     status.textContent = pending ? "Selecting " + pending + "…" : error || current + " selected";
   }
   async function choose(name) {
-    if (pending || !views.includes(name)) {
+    if (pending || !options.includes(name)) {
       select.value = pending || current;
       return;
     }

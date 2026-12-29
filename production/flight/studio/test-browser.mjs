@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {join} from "node:path";
 import {existsSync,writeFileSync,readFileSync,copyFileSync} from "node:fs";
-import {views} from "../testbench/web/studio.mjs";
+import {views,c08Views} from "../testbench/web/studio.mjs";
 
 export async function testLive({js,click,until,shot,sleep,key},folder) {
   const file=join(folder,"studio.json");
@@ -29,6 +29,12 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
     copyFileSync(join(folder,"viewport.png"),join(output,name+".png"));
   }
   await until("document.querySelector('#studioPanel')");
+  const v81 = process.env.TEJAS_V81 === "1";
+  await until("document.querySelector('.pitPhoto').naturalWidth === 1552");
+  assert.deepEqual(await js(`(() => {
+    const image = document.querySelector(".pitPhoto");
+    return [new URL(image.currentSrc).pathname, image.naturalHeight, document.querySelector("#aircraftName").textContent];
+  })()`),[v81 ? "/pilot-v81.webp" : "/pilot.webp",873,v81 ? "LA-5097 · V81" : "LA-5097"]);
   const base=await wait(s=>s.linked && new Set(s.faces).size===3);
   assert.equal(base.view,"Pilot");
   const duration=Number(process.env.TEJAS_MINUTES||0);
@@ -89,10 +95,19 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
   }
   await shot("camera",1400,1080);
   await snap("Pilot");
-  for (const name of views.slice(1)) {
+  const cameras=v81 ? [...views,...c08Views] : views;
+  assert.deepEqual(await js("[...studioView.options].map(o=>o.value)"),cameras);
+  const eyes=new Set();
+  for (const name of cameras.slice(1)) {
     await select(name);
-    if (views.indexOf(name)<6) await snap(name.replaceAll(" ","-"));
+    if (c08Views.includes(name)) {
+      const {lens,clip,eye}=read().c08;
+      assert.ok(clip>0 && clip<.002 && lens>=13 && lens<=41);
+      assert.ok(eye.length===3 && eye.every(Number.isFinite));
+      eyes.add(eye.join(","));
+    } else if (views.indexOf(name)<6) await snap(name.replaceAll(" ","-"));
   }
+  assert.equal(eyes.size,cameras.length-views.length);
   await select("Panel");
   await key("ArrowRight",true);
   await wait(s=>s.grips.GripCap[1]<base.grips.GripCap[1]-.01);
@@ -117,5 +132,5 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
   await shot("narrow",390,920);
   const {testPower}=await import("./test-power-browser.mjs");
   await testPower({js,click,until,shot,sleep,key},{snap,wait,read,select});
-  console.error("PASS 23 camera presets, three distinct Blender textures, stick motion and return, cold and start");
+  console.error("PASS "+cameras.length+" camera presets, three distinct Blender textures, stick motion and return, cold and start");
 }

@@ -30,6 +30,17 @@ EXTRA = {
 SIDES = ('left', 'centre', 'right')
 UPPER = ('standby','status','engine')
 SEATED = ('Pilot','HUD','Upper panel','Panel')
+# C08 angles in aircraft coordinates, with a little extra space for the
+# 16:9 preview. The captured Windows views have a wider aspect ratio.
+C08 = {
+    'Look down': ((2.875,0,2.656),(3.375,0,2.221),13.52),
+    'Throttle grip': ((3.065,.067,2.529),(3.221,.222,2.350),34),
+    'Throttle slot': ((3.107,.268,2.615),(3.235,.231,2.320),27.5),
+    'Footwells': ((3.021,0,2.462),(3.387,0,2.174),35),
+    'Left console': ((3.197,.203,2.570),(3.330,.191,2.283),39),
+    'Right console': ((3.171,-.184,2.562),(3.312,-.227,2.276),40),
+    'Right rail': ((3.087,-.213,2.576),(3.124,-.272,2.301),29),
+}
 
 
 class Studio:
@@ -62,6 +73,8 @@ class Studio:
         self.camera.data.show_passepartout = True
         self.camera.data.shift_x = self.camera.data.shift_y = 0
         self.camera.data.sensor_width = 36
+        self.default_clip = self.camera.data.clip_start
+        self.presets = {**EXTRA, **C08} if rig.scene.get('C08 revision')=='V81' else EXTRA
         rig.scene.collection.objects.link(self.camera)
         rig.scene.render.resolution_x, rig.scene.render.resolution_y = 1600, 900
         rig.scene.camera = self.camera
@@ -117,23 +130,30 @@ class Studio:
             obj.matrix_world = motion @ rest
         return True
 
-    def frame(self, area):
-        space = area.spaces.active
-        space.show_region_ui = False
-        space.shading.color_type = 'TEXTURE' if self.view in SEATED else 'MATERIAL'
-        for obj in self.scenery:
-            obj.hide_set(self.view not in ('Pilot','HUD'))
-        self.sky(area)
-        if self.view not in EXTRA:
-            view(area,self.view)
-            return
-        eye, focus, lens = EXTRA[self.view]
+    def place_camera(self):
+        eye, focus, lens = self.presets[self.view]
         cam = self.camera
+        if self.view in C08:
+            root = self.rig.scene.objects['TJ • Root'].matrix_world
+            eye, focus = root @ Vector(eye), root @ Vector(focus)
         cam.location = eye
         cam.rotation_euler = (Vector(focus)-Vector(eye)).to_track_quat('-Z','Y').to_euler()
         cam.data.lens = lens
+        cam.data.clip_start = .0017 if self.view in C08 else self.default_clip
         cam.data.clip_end = 1600
-        space.camera = cam
+
+    def frame(self, area):
+        space = area.spaces.active
+        space.show_region_ui = False
+        space.shading.color_type = 'TEXTURE' if self.view in SEATED or self.view in C08 else 'MATERIAL'
+        for obj in self.scenery:
+            obj.hide_set(self.view not in ('Pilot','HUD'))
+        self.sky(area)
+        if self.view not in self.presets:
+            view(area,self.view)
+            return
+        self.place_camera()
+        space.camera = self.camera
         region = space.region_3d
         region.view_camera_offset = (0,0)
         region.view_camera_zoom = 29.29
@@ -217,8 +237,10 @@ class Studio:
         if path.exists():
             data = json.loads(path.read_bytes())
             name = data['view']
-            if data['serial']>self.serial and (name in EXTRA or name in VIEWS):
+            if data['serial']>self.serial and (name in self.presets or name in VIEWS):
                 self.view,self.serial = name,data['serial']
+                if bpy.app.background and name in self.presets:
+                    self.place_camera()
                 for area in self.areas():
                     self.frame(area)
                 changed = True
@@ -244,6 +266,9 @@ class Studio:
                                effects=self.exterior.report(),
                                linked=bool(self.stamp),lamps=self.indicators.lamps,grips={name:list(obj.matrix_world.translation)
                                for name,(obj,rest) in self.grips.items()})
+                if self.view in C08:
+                    message['c08'] = dict(eye=list(self.camera.location),lens=self.camera.data.lens,
+                                          clip=self.camera.data.clip_start)
                 temp = self.folder/'studio.tmp'
                 temp.write_text(json.dumps(message))
                 temp.replace(self.folder/'studio.json')

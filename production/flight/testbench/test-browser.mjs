@@ -18,7 +18,10 @@ const doors = process.argv.includes("--doors");
 const glass = process.argv.includes("--compare-glass");
 const materials = process.argv.includes("--materials");
 const survey = process.argv.includes("--sightlines") || doors || glass || materials;
-const out = join(root, (live && studio) || survey ? ".research/phase5/browser" : live ? ".research/phase4/browser" : phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
+const v81 = live && studio && process.env.TEJAS_V81==="1";
+const out = join(root, v81 ? ".research/v81/studio-ui" :
+  (live && studio) || survey ? ".research/phase5/browser" : live ? ".research/phase4/browser" :
+    phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");
 mkdirSync(out, {recursive:true});
 const profile = mkdtempSync(join(out, "chrome-"));
 const {base, stop} = live ? {base:process.env.TEJAS_LOCAL_TEST, stop:()=>{}} : await start();
