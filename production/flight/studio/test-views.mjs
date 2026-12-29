@@ -1,6 +1,6 @@
 // Standalone Node interaction checks for the browser camera strip.
 import assert from "node:assert/strict";
-import {studio, views, c08Views, c09Views, c10Views} from "../testbench/web/studio.mjs";
+import {studio, views, c08Views, c09Views, c10Views, c12Views, detailViews} from "../testbench/web/studio.mjs";
 
 const expected = [
   "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
@@ -163,4 +163,16 @@ for (const name of c10Views) {
   await cabin.onchange();
   assert.equal(sent.at(-1),name);
 }
-console.log("PASS studio · 23 V80, 30 V81, 34 V82 and 38 V83 views, 5 shortcuts, focus guards, pending, failure and retry");
+cockpit.children = [layout];
+assert.deepEqual(c12Views,["Pedal face","Left keys","Right lenses","Grip back"]);
+assert.deepEqual(detailViews,[...c08Views,...c09Views,...c10Views,...c12Views]);
+assert.equal(new Set(detailViews).size,detailViews.length);
+studio({revision:"V84",sendView:async name=>sent.push(name)});
+const station=byId("studioView");
+assert.deepEqual(station.children.map(item=>item.value),[...expected,...detailViews]);
+for (const name of c12Views) {
+  station.value=name;
+  await station.onchange();
+  assert.equal(sent.at(-1),name);
+}
+console.log("PASS studio · 23 V80, 30 V81, 34 V82, 38 V83 and 42 V84 views, 5 shortcuts, focus guards, pending, failure and retry");

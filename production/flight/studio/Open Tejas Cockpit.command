@@ -1,3 +1,3 @@
 #!/bin/zsh
 set -eu
-exec "${0:A:h}/Open Tejas Studio.command" --v83 "$@"
+exec "${0:A:h}/Open Tejas Studio.command" --v84 "$@"

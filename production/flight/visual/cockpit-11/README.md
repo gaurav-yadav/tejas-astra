@@ -59,7 +59,7 @@ Raw sources stay local. The gallery publisher writes the review set when invoked
 
 ## Studio captures
 
-The [Mac launcher](../../studio/Open%20Tejas%20Cockpit.command) selects V83 on an isolated copy. The [Workbench check](cabin_studio.py) compares the 11 older inspection cameras with V82 before adding four new positions. The [browser check](../../studio/check_selection.py) ties camera selection to Blender readback and the saved framing. The screen with the camera menu and the camera view itself are separate images.
+The [Mac launcher](../../studio/Open%20Tejas%20V83.command) selects V83 on an isolated copy. The [Workbench check](cabin_studio.py) compares the 11 older inspection cameras with V82 before adding four new positions. The [browser check](../../studio/check_selection.py) ties camera selection to Blender readback and the saved framing. The screen with the camera menu and the camera view itself are separate images.
 
 To verify the saved evidence without opening a scene, run the following commands from the project root.
 
@@ -74,7 +74,7 @@ To publish replacement captures from a verified release, choose a fresh Workbenc
 g=.research/v83
 mkdir -p "$g/qa"
 .venv/bin/python -B production/flight/visual/cockpit-11/cabin_studio.py --capture "$g/new-workbench"
-"production/flight/studio/Open Tejas Cockpit.command" --test --browser >"$g/qa/launcher.out" 2>"$g/qa/launcher.err"
+"production/flight/studio/Open Tejas V83.command" --test --browser >"$g/qa/launcher.out" 2>"$g/qa/launcher.err"
 .venv/bin/python -B production/flight/studio/check_selection.py V83 --capture "$g/qa"
 ```
 

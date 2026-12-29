@@ -31,3 +31,18 @@ The [manifest](manifest.json) identifies the full 103,987,567-byte aircraft by S
 | Transfer | Two local runs agreed on 50 inventoried objects and ten PNG files. There is no new EDM, simulator lighting, runtime cost or pilot circuit result for this checkpoint. |
 
 The checks protect the source and identify changes. Judge the shape and surface response in the pictures.
+
+## Studio inspection
+
+Open [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) from Finder. The [walkthrough](../../flight/studio/TOUR.md) explains how to switch cameras and operate the local preview. Watch Blender for the selected view. The browser uses a [fixed front plate](studio/pilot.off.webp) with six screen overlays.
+
+| Blender camera | Selection in the browser | Inspect |
+| --- | --- | --- |
+| [Grip back](studio/grip-back.webp) | [Grip back selected](studio/selected-grip-back.webp) | Crown behind the thumb switches |
+| [Left keys](studio/left-keys.webp) | [Left keys selected](studio/selected-left-keys.webp) | Six keys and angled cheek |
+| [Right lenses](studio/right-lenses.webp) | [Right lenses selected](studio/selected-right-lenses.webp) | Glazing, dividing lips and apron |
+| [Pedal face](studio/pedal-face.webp) | [Pedal face selected](studio/selected-pedal-face.webp) | Rim and position relative to the display |
+
+V84 has 42 selectable cameras. The [Workbench check](studio/workbench.json) includes 19 inspection positions plus [full throttle](studio/throttle-slot-full.webp) at the [same viewing angle as idle](studio/throttle-slot.webp). The [browser record](studio/browser.json) checks 12 selections against eye position, lens and clipping distance in the isolated scene. Workbench shading is useful for placement. Judge the finish under the matched Cycles lighting. [Reproduce the checks](../../flight/visual/cockpit-12/README.md#studio-captures).
+
+**Mac regression, 30 December IST.** Both the camera test and the six-stop walkthrough completed on every release from V80 through V84. That is ten isolated browser and Blender runs. The 17 offline checks passed and the R3 input replay produced the same control samples. These checks leave the simulator test open.

@@ -76,3 +76,22 @@ done
 ```
 
 [review_revised.py](review_revised.py) verifies the published gallery when run with no arguments. Its `--renders "$D/pairs"` option writes release evidence for the pinned files. Use a separate review folder for unpublished studies and retain their original PNGs locally.
+
+## Studio captures
+
+The [V84 launcher](../../studio/Open%20Tejas%20Cockpit.command) opens a copy with the [four additional cameras](../../studio/station_views.py). Run the saved record checks from the repository root.
+
+```sh
+.venv/bin/python -B production/flight/visual/cockpit-12/station_studio.py
+.venv/bin/python -B production/flight/studio/check_selection.py V84
+```
+
+To replace the published inspections on a verified V84, run both captures in sequence. Choose a fresh output directory. The [browser checker](../../studio/check_selection.py) reads the matching launcher logs. For the six live displays, keep the [plate](../../../evidence/cockpit-12/studio/pilot.off.json) at the inherited H01 projection.
+
+```sh
+g=$(mktemp -d "$PWD/.research/station-XXXXXX")
+mkdir -p "$g/qa"
+.venv/bin/python -B production/flight/visual/cockpit-12/station_studio.py --capture "$g/workbench"
+"production/flight/studio/Open Tejas Cockpit.command" --test --browser >"$g/qa/launcher.out" 2>"$g/qa/launcher.err"
+.venv/bin/python -B production/flight/studio/check_selection.py V84 --capture "$g/qa"
+```

@@ -55,7 +55,7 @@ These checks establish which file was tested and which data survived. Judge the 
 
 ## Studio inspection
 
-Run [Open Tejas Cockpit.command](../../flight/studio/Open%20Tejas%20Cockpit.command) in Finder on the Mac. Choose a **Blender camera** from the browser. The selector changes the 3D view in Blender. The browser keeps a [fixed background](studio/pilot.off.webp) underneath the live displays. These images show whether the chosen camera reaches the expected part. Workbench lighting does not reproduce the full Cycles finish.
+Run [Open Tejas V83.command](../../flight/studio/Open%20Tejas%20V83.command) in Finder on the Mac. Choose a **Blender camera** from the browser. The selector changes the 3D view in Blender. The browser keeps a [fixed background](studio/pilot.off.webp) underneath the live displays. These images show whether the chosen camera reaches the expected part. Workbench lighting does not reproduce the full Cycles finish.
 
 | Browser selection | Workbench capture | Check |
 | --- | --- | --- |

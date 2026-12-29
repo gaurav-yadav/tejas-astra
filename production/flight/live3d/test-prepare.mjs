@@ -127,10 +127,37 @@ try {
   assert.throws(()=>checkPanel(folder,digest,"V83"),/panel source/);
   writeFileSync(plate,"V82 panel");
   assert.throws(()=>checkPanel(folder,newerDigest,"V83"),/panel image/);
+  const revision="V84";
+  const station=join(plane,"Tejas-Mk1-V84.blend");
+  const stationReceipt=join(folder,"production/evidence/cockpit-12");
+  const v84=["--studio","--v84"];
+  assert.throws(()=>aircraft(folder,v84),{code:"ENOENT"});
+  mkdirSync(stationReceipt);
+  writeFileSync(station,"revised control groups");
+  const stationDigest=hash(station);
+  writeFileSync(join(stationReceipt,"manifest.json"),JSON.stringify({aircraft_sha256:stationDigest}));
+  assert.throws(()=>aircraft(folder,["--v84"]),/Use --studio/);
+  assert.throws(()=>aircraft(folder,[...v84,"--v83"]),/Use --studio/);
+  assert.deepEqual(aircraft(folder,[...v84,"--test","--browser","--tour-test"]),
+    {original:station,source:stationDigest,revision});
+  await assert.rejects(prepare(base,station,newerDigest,start,signal,revision),/manifest/);
+  const latestCopy=await prepare(base,station,stationDigest,start,signal,revision);
+  assert.equal(latestCopy.copy,join(latestCopy.dir,"V84-live.blend"));
+  assert.ok(unchanged(latestCopy.copy,stationDigest,revision));
+  assert.ok(!unchanged(latestCopy.copy,newerDigest,revision));
+  const frames=join(stationReceipt,"studio");
+  mkdirSync(frames);
+  const image=join(frames,"pilot.off.webp");
+  writeFileSync(image,"V84 panel");
+  writeFileSync(join(frames,"pilot.off.json"),JSON.stringify({
+    source:stationDigest,style:"off",view:"pilot",webp:hash(image)
+  }));
+  checkPanel(folder,stationDigest,revision);
+  assert.throws(()=>checkPanel(folder,newerDigest,revision),/panel source/);
   linkSync(record,join(folder,"alias-manifest"));
   assert.throws(()=>aircraft(folder,latest),/unaliased/);
   linkSync(model,join(folder,"alias"));
   assert.throws(()=>aircraft(folder,flags),/unaliased/);
-  console.log("PASS V81, V82 and V83 Studio flags, manifest, isolation, aliases and edits");
+  console.log("PASS V81, V82, V83 and V84 Studio flags, manifest, isolation, aliases and edits");
   console.log("PASS rejected start, interrupted start, preserved edit and unchanged original");
 } finally {rmSync(folder,{recursive:true,force:true});}
