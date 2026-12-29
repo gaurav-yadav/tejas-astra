@@ -1,6 +1,8 @@
 # Tejas Mk1 · Current state and revision history
 
-[Project guide](../README.md) · [Working aircraft](../Tejas-Mk1.blend) · [H01 comparisons](evidence/hardware-h01/review.html#pilot/used/original) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+[Project guide](../README.md) · [V81 aircraft](art/Tejas-Mk1/Tejas-Mk1-V81.blend) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+
+**29 December 2026 · V81 cockpit controls.** The [V81 comparison](evidence/cockpit-08/README.md) pairs the complete approved Phase 7 assembly with a new grip, track, fixed consoles, rail inserts and footwells. [Studio](flight/studio/TOUR.md) can open a V81 copy with seven extra camera positions. Five R3 game shots informed the Blender framing. Keep the [root V80](../Tejas-Mk1.blend) and the R3 game build intact. The [V81 Windows transfer](flight/visual/cockpit-08/WINDOWS.md) still needs a cockpit export and fresh game evidence.
 
 **29 December 2026 · Windows Phase 7 R3.** Build `d7c93b67` adds the [single-player module and missions](flight/windows/phase7/README.md). Scripted flight tests covered pitch, roll, throttle, all four elevons and a full-stop landing. The final runway launch used the player build with automation removed. [Remaining checks](flight/windows/phase7/README.md#lessons-for-the-next-build) include physical controls, high-speed pitch response and a pilot-flown circuit. Exterior acceptance remains at P5-r04.
 

@@ -6,9 +6,9 @@
 
 **Read the [research brief](studio/RESEARCH.md)** for the timing evidence, international cockpit comparison, sources and annotated findings from the Mac preview. The [evidence map](studio/EVIDENCE.md) separates observations from the authored parts of the demo.
 
-**Start the [stock control test](testbench/WINDOWS-CHECKS.md#stock-control) on Windows.** The separate test aircraft and test missions are still needed. Use the existing Mac views for reference.
+**Current Windows position.** Start with the [stock control case](testbench/WINDOWS-CHECKS.md#stock-control). Use the [existing R3 aircraft and three missions](windows/phase7/README.md) for the player test. A manual circuit and game tests of a [new cockpit export](visual/cockpit-08/WINDOWS.md) remain open.
 
-Use the [Mac verification record](MAC_CLOSEOUT.md) for the current files and limits. The [authored presentation](../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) and the [interactive preview](studio/TOUR.md) have different inputs. Prove the player slot and controls on a separate test aircraft before importing the Tejas.
+See the [Mac verification record](MAC_CLOSEOUT.md) and [V81 art guide](../evidence/cockpit-08/README.md). The [authored presentation](../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) and [interactive preview](studio/TOUR.md) have different inputs. The following feasibility plan predates the Windows module.
 
 The [V80 file](../../Tejas-Mk1.blend) carries the P5-derived exterior and [H01 cockpit](../evidence/hardware-h01/README.md) with synthetic graphics. The flight versions below are proposed milestones. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
 

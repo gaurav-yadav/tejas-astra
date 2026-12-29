@@ -2,13 +2,13 @@
 
 **Start with the [six-stop walkthrough](TOUR.md)** for a control check, a user-paced start, the link test and a comparison of the HUD, lighting and sounds. The [handoff audit](HANDOFF.md) explains what the Mac can verify before simulator testing.
 
-[Open Tejas Studio.command](Open%20Tejas%20Studio.command) · [Checkpoint evidence](../../evidence/mac-studio-05/README.md) · [Control list](../live3d/README.md#controls) · [Sources and design decisions](EVIDENCE.md)
+[Open Tejas V81.command](Open%20Tejas%20V81.command) · [Original V80 launcher](Open%20Tejas%20Studio.command) · [V81 comparisons](../../evidence/cockpit-08/README.md) · [V80 evidence](../../evidence/mac-studio-05/README.md) · [Control list](../live3d/README.md#controls) · [Sources](EVIDENCE.md)
 
-Double-click the launcher in Finder and leave Terminal open. The launcher uses the existing Node, Lua or LuaJIT, and Blender installation. It checks the recorded V80 hash, creates a new temporary copy under `.research/phase5`, and opens a browser and Blender. No add-on is required.
+Double-click **Open Tejas V81.command** in Finder for the updated controls. **Open Tejas Studio.command** still selects V80. Both launchers use the existing Node, Lua or LuaJIT and Blender installation. They check the selected source hash, create a temporary copy under `.research/phase5` and open a browser and Blender. Leave Terminal open.
 
 1. Arrange both windows so the 3D view is visible. Use the **Cockpit** tab in the browser for input. If the browser does not open automatically, follow the local address printed in Terminal.
 2. Choose **Pilot** or **Panel**. With the browser focused, hold an arrow key. Watch the stick and attitude display. Choose **Trailing edges** and repeat to see the wings. The throttle slider moves the left power grip.
-3. Choose any of the 23 camera positions with the selector. Option + 1 through 5 select Pilot, Panel, Chase, Port wing and Starboard wing outside text and form controls. After orbiting manually, switch to another camera and back to restore the view.
+3. Choose a camera with the selector. V81 adds **Look down**, **Throttle grip**, **Throttle slot**, **Footwells**, **Left console**, **Right console** and **Right rail** to the original 23. Option + 1 through 5 still select Pilot, Panel, Chase, Port wing and Starboard wing outside text and form controls. After orbiting manually, switch cameras and back.
 4. Use the browser cockpit to change the display pages or brightness. **Cold** in the display test darkens the six screens. **Start** or **Restart** plays the panel test and restores the readings. The browser supplies synthetic data. Choose **Upper panel** to inspect the smaller displays. Select **HUD** to see the marks against the runway.
 5. Close the isolated Blender window when finished and discard the temporary changes. Close the browser tab too. The launcher deletes only a byte-identical session copy and its known temporary files. It checks the original again on exit.
 
@@ -21,6 +21,8 @@ Run from the project root. The [prerequisite report](doctor.mjs) lists missing t
 Leave the isolated Blender window visible during each viewport check. The `--verify-pixels` option saves new screenshots in a separate `.research/phase5/pixels-*` folder and runs the matching comparison with `.venv/bin/python` or `TEJAS_PYTHON`. It needs Pillow and, for HUD comparisons, NumPy. After a clean exit and master check, the launcher writes a `report.json` with hashes and measurements. Check the command's exit status too. Standalone pixel scripts without a folder argument read earlier captures and cannot establish a new run.
 
 ```sh
+node production/flight/live3d/run.mjs --studio --v81 --test --browser
+node production/flight/live3d/run.mjs --studio --v81 --test --browser --tour-test
 node production/flight/studio/doctor.mjs
 node production/flight/studio/test-handoff.mjs
 node production/flight/live3d/run.mjs --studio --inventory

@@ -1,6 +1,6 @@
 # Tejas Mk1 · First session on Windows
 
-Use **main**. First check the installed game with a stock aircraft. Save the result even if that is all you can run. The [Mac handoff](production/flight/MAC_CLOSEOUT.md) identifies the master, approved finish and verified checks.
+Use **main**. Check the installed game with a stock aircraft and save the result. The [playable package](production/flight/windows/phase7/README.md) is **V80 Phase 7 R3**. The [V81 Blender aircraft](production/art/Tejas-Mk1/Tejas-Mk1-V81.blend) adds new pilot controls. Follow the [art transfer notes](production/flight/visual/cockpit-08/WINDOWS.md) on a separate export copy after the control case. Keep the working R3 installation intact.
 
 ## Start with DCS alone
 
@@ -18,7 +18,7 @@ If the stock aircraft fails, record the exact step and diagnose that before attr
 
 After the stock check, open the [Phase 7 R3 installation guide](production/flight/windows/phase7/README.md). With DCS closed, check for existing TejasV80 folders before copying the supplied module and missions into Saved Games. Start with the runway mission, then try the air start and approach. Close DCS between builds to release the GPU and preserve each log before relaunching.
 
-The player package includes both exported models, live displays and the provisional DCS simple flight model. The [Blender assembly](production/evidence/cockpit-07/ASSEMBLY.md) is optional. Keep the earlier nine-file input experiment out of the installed module.
+The player package includes both R3 exported models, live displays and the provisional DCS simple flight model. The [earlier Phase 7 Blender assembly](production/evidence/cockpit-07/ASSEMBLY.md) is optional. Keep the earlier nine-file input experiment out of the installed module.
 
 ## Open this checkout
 

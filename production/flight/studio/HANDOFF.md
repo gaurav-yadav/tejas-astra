@@ -1,6 +1,6 @@
 # What can we carry into DCS?
 
-**The Mac can prove that the controls reach a copy of V80. The next simulator decision needs a Windows control case.** The project has 32 named animation actions, a local input device and a cockpit preview. It has no verified EDM argument mapping, player slot or flight behaviour.
+**Scope of this earlier audit.** The Mac proved that controls reach a copy of V80. Windows subsequently added the [R3 single-player build and handling evidence](../windows/phase7/README.md). Use the [V81 transfer notes](../visual/cockpit-08/WINDOWS.md) for the new cockpit controls. The findings below describe the original Mac study.
 
 [Try the six-stop review](TOUR.md) · [Measured source inventory](../../evidence/mac-studio-05/final/inventory.json) · [Input profiles](../module/README.md) · [Windows worksheet](../testbench/WINDOWS-CHECKS.md)
 
@@ -50,7 +50,7 @@ See the [prerequisites](README.md#local-verification) and [sample report](../../
 
 ## Windows and viewer checklist
 
-The [Eagle Dynamics exporter guide](https://github.com/EagleDynamics/Blender-EDM-Exporter#readme) lists the Blender 5.1 family among supported versions. The [platform selector](https://github.com/EagleDynamics/Blender-EDM-Exporter/blob/8562a71d07707a3194ddee4ad1fcf8e4a44ab50b/io_scene_edm/pyedm_platform_selector.py#L7-L20) uses native bindings on supported Windows builds and the [export guard](https://github.com/EagleDynamics/Blender-EDM-Exporter/blob/8562a71d07707a3194ddee4ad1fcf8e4a44ab50b/io_scene_edm/__init__.py#L540-L546) requires those bindings. Record the release tested on Windows. No Windows host, exporter release or DCS build has been demonstrated for this aircraft.
+The [Eagle Dynamics exporter guide](https://github.com/EagleDynamics/Blender-EDM-Exporter#readme) lists the Blender 5.1 family among supported versions. The [platform selector](https://github.com/EagleDynamics/Blender-EDM-Exporter/blob/8562a71d07707a3194ddee4ad1fcf8e4a44ab50b/io_scene_edm/pyedm_platform_selector.py#L7-L20) uses native bindings on supported Windows builds and the [export guard](https://github.com/EagleDynamics/Blender-EDM-Exporter/blob/8562a71d07707a3194ddee4ad1fcf8e4a44ab50b/io_scene_edm/__init__.py#L540-L546) requires those bindings. Record the release tested on Windows. At the time of this Mac audit the Windows tests were pending. The subsequent [Windows R3 record](../windows/phase7/README.md) documents the earlier aircraft in DCS. The V81 cockpit still needs its own export, viewer checks and game captures.
 
 1. **Control case** · Record the actual host, game version, distribution and controller. Test an unmodified free aircraft first, then a separate permitted test package. Confirm player entry, inputs, indications, reload and restart. Use the [first-flight plan](../FIRST_FLIGHT.md).
 2. **Exporter and viewer** · Independently of the player package, verify the matching exporter sample and an asymmetric test object with transparency and one moving child. Record orientation, dimensions, ground reference, materials and motion. Keep the original separate.

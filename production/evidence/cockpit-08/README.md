@@ -1,5 +1,7 @@
 # V81 · Pilot controls
 
+[**Open the comparison viewer**](review.html#lap/day/game) · [Capture records](captures.json) · [Build and checks](../../flight/visual/cockpit-08/README.md)
+
 [Complete aircraft](../../art/Tejas-Mk1/Tejas-Mk1-V81.blend) · [Mac launcher](../../flight/studio/Open%20Tejas%20V81.command) · [Original Windows captures](../dcs-v80-phase7-r3/README.md) · [Verified assembly](manifest.json)
 
 [![V81, looking down at the panel and seat](frames/lap.day.after.webp)](frames/lap.day.after.webp)
@@ -16,6 +18,19 @@ V81 puts the rounded throttle, fixed switch banks and recessed footwells on the 
 | Throttle | | [Before](frames/grip.day.before.webp) | [After](frames/grip.day.after.webp) |
 | Right console | | [Before](frames/bank.day.before.webp) | [After](frames/bank.day.after.webp) |
 | Toe pads and heel trays | | [Before](frames/feet.day.before.webp) | [After](frames/feet.day.after.webp) |
+
+## Review the 30 comparisons
+
+Open the local HTML after checkout. Use **Split** to drag between matched Blender renders, **Two-up** for side-by-side details, or **R3 ↔ V81** on the five corresponding game frames. The game views use a fitted camera. They do not show this release running in DCS.
+
+| Inspect | Start here |
+| --- | --- |
+| Seated framing | [Look down](review.html#lap/day/game) · [Forward](review.html#pilot/day/game) · [Left](review.html#left/day/game) · [Right](review.html#right/day/game) · [Panel](review.html#instruments/day/game) |
+| Fixed eye from the R3 view file | [Snap 13](review.html#snap/day/split) · [Idle](review.html#portIdle/day/split) · [Full](review.html#portFull/day/split) · [Right bank](review.html#starboardBank/day/split) · [20°](review.html#limitTight/day/split) · [140°](review.html#limitWide/day/split) · [Down 80°](review.html#limitDown/day/split) |
+| Moved inspection cameras | [Grip](review.html#grip/day/split) · [Guide at mid travel](review.html#mid/day/split) · [Left foot](review.html#heel/day/split) · [Right foot](review.html#starboard/day/split) · [Right rail](review.html#rail/day/split) |
+| Finish and context | [Grazing light](review.html#feet/rake/split) · [Lit legends](review.html#bank/night/split) · [Night](review.html#lap/night/split) · [Open canopy](review.html#open/day/two) · [Parked](review.html#parked/day/two) |
+
+The [seven diagnostic views](../../flight/visual/cockpit-08/seated_angles.py) hold the R3 pilot eye at the same art position. Field of view is interpreted as horizontal. The five image fits and the seven diagnostic views share that origin. Other detail cameras move to reveal occluded surfaces. There is no head tracking in the renders.
 
 ## What changed
 
@@ -40,5 +55,9 @@ The five 3440 × 1440 game frames arrived at `f18694de` and show the module buil
 The [reopen report](manifest.json) covers the V81 hash, protected geometry, existing material graphs, 32 inherited actions and the 11 replaced meshes. The lever shoe initially intersected the old return halfway through its travel. After the guide was raised, 111 sampled positions along the illustrative 55 mm stroke had no detected triangle intersections with the checked neighbours. That sampled result establishes neither continuous clearance nor real travel.
 
 The [full presentation check](motion.json) compared V80 and V81 at all 673 integer frames. The 775 world transforms, visibility, active camera and bound values matched numerically at each sample. The two raw frame digests differ because 193 values changed the sign of zero. Between-frame motion and runtime performance are outside that check.
+
+**Independent visual review · pass for this Blender checkpoint.** The reviewer verified the aircraft hash and inspected representative matched day, night, raking, idle, full, pedal, open-canopy and parked views against the earlier assembly, the five R3 frames and Studio stills. No blocking defect was visible. The pale console borders carry more contrast than needed in the port view. The [capture record](captures.json) identifies all 60 comparison frames. Desktop and phone layout checks passed offline.
+
+Independent seated review compared all seven fixed-eye pairs, all eight cold Workbench stills and the five Windows frames. The grip reads at both endpoints. The seat masks part of the lower track. The down-limit view looks into the seat and the moved footwell view shows both faces. Reach and continuous motion through unobserved positions remain open. The 140° view compresses small details.
 
 Studio's control test used 33 synthetic cases from the [actual R3 Lua scripts](../../flight/visual/cockpit-08/r3_probe.lua), six moving grip parts, ten fixed control objects, six display buffers, HUD and five lamp windows. The browser test exercised 30 cameras. Repeat the [Windows viewer and game checks](../../flight/visual/cockpit-08/WINDOWS.md) on a separate export before drawing conclusions about DCS.

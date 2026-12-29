@@ -1,6 +1,7 @@
 # First flyable version · Test plan
 
-**v0.1 proposal · All simulator checks are outstanding.**  
+**v0.1 test plan.** The [R3 results](windows/phase7/README.md#r3-handling-checks) cover a scripted landing and control checks. A pilot-flown circuit, clean reload and [V81 art transfer](visual/cockpit-08/WINDOWS.md) need separate evidence.
+
 [Build order](ROADMAP.md) · [Reuse decisions](README.md) · [Code and licence references](SOURCES.md) · [V80 handoff](../../WINDOWS_START.md)
 
 The first demonstration should let a player select a clean Tejas from a fresh DCS session, see through a usable cockpit, control the aircraft, complete a circuit, land, stop and reload. A second person should be able to repeat that result using only declared dependencies. Handling is provisional. No pilot model, tank option, targeting, multiplayer or full cockpit simulation is needed for this demonstration.

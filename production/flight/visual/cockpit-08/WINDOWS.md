@@ -36,7 +36,7 @@ if ($LASTEXITCODE -ne 0) { throw "Inspect the V81 extraction error" }
 Import-Csv -Encoding UTF8 build/Tejas-Mk1-V81/C08.csv | Format-Table
 ```
 
-The [extractor](extract.py) checks the saved aircraft hash, 11 mesh bindings, UV layer, image nodes and packed bytes. It creates `build/Tejas-Mk1-V81/C08.csv` and four 2048² PNGs in `build/Tejas-Mk1-V81/Textures/`. A repeat checks the files and refuses divergent content. Preserve any edits elsewhere and use an empty output location for a fresh extraction. This small set supplements the existing cockpit art.
+The [extractor](extract.py) checks the saved aircraft hash, 11 mesh bindings, UV layer, image nodes and packed bytes. It creates `build/Tejas-Mk1-V81/C08.csv` and four 2048² PNGs in `build/Tejas-Mk1-V81/Textures/`. A repeat checks the files and refuses divergent content. For a fresh extraction, first move any divergent `build/Tejas-Mk1-V81` folder intact to a safe location in the project. The extractor uses that fixed output path. This small set supplements the existing cockpit art.
 
 | Packed image | Meaning in the Blender master | Transfer check |
 | --- | --- | --- |

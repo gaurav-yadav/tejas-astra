@@ -1,13 +1,14 @@
 # Mac verification and Windows handoff · 29 December 2026
 
-[First Windows session](../../WINDOWS_START.md) · [Current aircraft](../../Tejas-Mk1.blend) · [Flight roadmap](ROADMAP.md) · [Mac walkthrough](studio/TOUR.md) · [Exterior gate](../QUALITY_GATES.md)
+[First Windows session](../../WINDOWS_START.md) · [V81 art](../art/Tejas-Mk1/Tejas-Mk1-V81.blend) · [Flight roadmap](ROADMAP.md) · [Mac walkthrough](studio/TOUR.md) · [Exterior gate](../QUALITY_GATES.md)
 
-**Use main.** The earlier Windows checklist is integrated. A clean checkout contains the inputs for the Mac preview, the approved appearance, the offline tests and the Windows source check. It does not include an installable aircraft. The first Windows result to collect is a stock DCS control test. Capture the player seat, keyboard response, changing indication and reload in the [local worksheet](testbench/WINDOWS-CHECKS.md#stock-control).
+**Use main.** The later [Windows R3 build](windows/phase7/README.md) adds a playable package and [in-game screenshots](../evidence/dcs-v80-phase7-r3/README.md). The [V81 control update](../evidence/cockpit-08/README.md) is a separate Mac art milestone. The record below describes the earlier V80 checks. Preserve R3 for comparison during the [next Windows export](visual/cockpit-08/WINDOWS.md).
 
 ## Choose the right file
 
 | Purpose | File or command | What it contains |
 | --- | --- | --- |
+| Current visual build | [V81](../art/Tejas-Mk1/Tejas-Mk1-V81.blend) and [Open Tejas V81.command](studio/Open%20Tejas%20V81.command) | Selected Phase 7 finish, new grip, side controls, rails and footwells. Seven additional Studio views. |
 | Exterior master and Windows baseline | [Tejas-Mk1.blend](../../Tejas-Mk1.blend) | V80 with the H01 cockpit, 108 packed images and the authored 673-frame presentation. Open at frame 1. |
 | See the selected finish on the aircraft | [Build and verify](../evidence/cockpit-07/ASSEMBLY.md#make-the-copy) | A local `build/Tejas-Mk1-Phase7/Tejas-Mk1-Phase7.blend` with the finish selected at [6f1636a3](https://github.com/gaurav-yadav/tejas-astra/commit/6f1636a3dbb1178c903f386054362571816509d8). Each build has its own hash. |
 | Interact with the controls | [Open Tejas Studio.command](studio/Open%20Tejas%20Studio.command) on the Mac | A fresh V80 session with local Lua input, preview displays and the six-stop tour. The optional assembled file and [trimmed pilot study](../evidence/cockpit-07/SPLIT.md) do not replace that input. |
@@ -65,7 +66,7 @@ node production/flight/visual/cockpit-07/lanes/run.mjs
 
 The Windows handoff uses standard Python 3. The Mac image checks use the additional packages documented in the [study guide](visual/cockpit-07/README.md). Local verification used Blender 5.1.1, Node 24.13.1, Lua 5.5.1 and Python 3.11.14. There was no standalone LuaJIT here. The [Windows commands](WINDOWS.md) have been rehearsed as source checks on macOS. Native PowerShell, Windows Blender, the exporter, ModelViewer and DCS need testing on the target machine.
 
-**Next decision.** Prove the [independent player aircraft and combined cockpit](FIRST_FLIGHT.md) after the stock DCS test. Test exporter samples separately. The [preflight](visual/cockpit-07/handoff/README.md) correctly reported all five missing runtime inputs. Viewer, simulator, reload and LOD captures plus a performance log are still needed. The registry remains at [P5-r04](../evidence/P5-r04/review.md).
+**Next decision.** Record a pilot-flown R3 circuit and verify any new cockpit export independently. Use the [R3 lessons](windows/phase7/README.md#lessons-for-the-next-build) to check stick axes, control return, lever motion and texture packaging.
 
 ## Retained history
 

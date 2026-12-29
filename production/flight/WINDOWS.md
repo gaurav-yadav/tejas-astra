@@ -2,9 +2,9 @@
 
 [First Windows session](../../WINDOWS_START.md) · [Project guide](../../README.md) · [Flight roadmap](ROADMAP.md) · [First-flight checklist](FIRST_FLIGHT.md) · [Reuse research](README.md)
 
-**Use main for Windows testing.** The [Phase 7 R3 package](windows/phase7/README.md) contains the playable module and three missions. The [Blender master](../../Tejas-Mk1.blend) remains the source for the exterior. The [test results](windows/phase7/README.md#r3-handling-checks) cover scripted inputs and a full-stop landing on DCS 2.9.28.26385. Record your installed version before comparing results.
+**Use main for Windows testing.** The [Phase 7 R3 package](windows/phase7/README.md) contains the playable module and three missions. The [test results](windows/phase7/README.md#r3-handling-checks) cover scripted inputs and a full-stop landing on DCS 2.9.28.26385. Record your installed version before comparing results. The [R3 screenshots](../evidence/dcs-v80-phase7-r3/README.md) show the actual build.
 
-**What to inspect in Blender** · The saved V80 file contains the authored panel graphics and visual animation. The [Mac Studio walkthrough](studio/TOUR.md) uses an isolated copy, a local browser and a relay for its live grip, six displays, HUD, sounds and camera controls. Opening the master by itself does not start that session. Use the [Mac verification record](MAC_CLOSEOUT.md) for scope. Review the [measured inventory and handoff checks](studio/HANDOFF.md) before planning an export copy.
+**V81 visual work.** [V81](../art/Tejas-Mk1/Tejas-Mk1-V81.blend) includes the selected front panel and revised cockpit controls. The [transfer guide](visual/cockpit-08/WINDOWS.md) covers the optional sparse folders, material extraction, visual arguments and fresh Windows evidence. The [V80 root](../../Tejas-Mk1.blend) stays pinned for the existing checks. The [Studio walkthrough](studio/TOUR.md) uses an isolated Mac copy for live grips and screen updates. Opening either file alone shows the authored presentation.
 
 The [Mac input study](module/README.md) tests the device callbacks through a mock host. Its registration draft does not provide a player aircraft. Verify button delivery, release events, axis direction, device environment and any listener requirements on the separate test package before relying on these bindings.
 

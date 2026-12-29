@@ -1,6 +1,6 @@
 # Tejas Mk1 · Production desk
 
-**Working baseline.** Branch an isolated copy of the [current aircraft](../Tejas-Mk1.blend) after matching its SHA-256 to the [exterior log](evidence/mk1-exterior/README.md). See the [project guide](../README.md), [historical H01 findings](evidence/hardware-h01/QA.md) and [archive](history/index.html#mac). The user requested a reviewed change on main at each exterior checkpoint. The recorded P5 and P6 gates are separate.
+**Working baseline.** For new whole-aircraft art, match [V81](art/Tejas-Mk1/Tejas-Mk1-V81.blend) to its [manifest](evidence/cockpit-08/manifest.json) and work on a separate copy. Keep [V80](../Tejas-Mk1.blend) pinned for the [exterior log](evidence/mk1-exterior/README.md), earlier builders and Windows checks. The [game module](flight/windows/phase7/README.md) is R3. See the [project guide](../README.md), [C08 evidence](evidence/cockpit-08/README.md) and [archive](history/index.html#mac). The user requested a reviewed change on main at each milestone.
 
 **What the passes mean.** The single-seat exterior passed P5. P6 remains open for runtime evidence, including LODs, reloads, viewer and simulator checks. P7 covers selective polish. The [flight roadmap](flight/ROADMAP.md) proposes a separate series of playable versions starting at v0.1. Neither a plan nor a cockpit preview advances an exterior gate. Follow the [project rules](../AGENTS.md) and work only within the requested scope.
 
@@ -18,7 +18,7 @@ The main session normally performs the director's duties. Only it may integrate 
 
 ## Operating cycle
 
-1. Check the current request, [progress](PROGRESS.md) and registry. Planning and documentation leave Blender and production state untouched. When the user requests scene work, branch from the current root file in an isolated project folder. Read the relevant local skills and specification sections.
+1. Check the current request, [progress](PROGRESS.md) and registry. Planning and documentation leave Blender and production state untouched. When the user requests scene work, branch from the verified parent for that revision in an isolated project folder. Read the relevant local skills and specification sections.
 2. Identify the requested revision and its applicable gate. Give each active ID a proxy or a documented gap before a second refinement. Work in a maximum of two parallel packets plus the coordinator. A single bounded task needs no extra agent.
 3. Issue each packet with **pass, revision, IDs, allowed files, source views, expected result, stop condition and verification**. Never give workers overlapping write paths. A missing write scope means read-only. Use a first sweep of at most 20 minutes per group as a planning target. Park minor issues after one correction cycle.
 4. Artist and reviewer can prepare independent work concurrently, for example an isolated appearance plan and a photo evidence audit. The coordinator reconciles results into one revision. Final QA comes after integration, from a reviewer who did not author that revision.

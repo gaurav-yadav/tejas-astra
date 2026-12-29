@@ -1,8 +1,10 @@
 # Tejas Mk1 · Six stops in Mac Studio
 
-Double-click [Open Tejas Studio.command](Open%20Tejas%20Studio.command) in Finder. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
+Double-click [Open Tejas V81.command](Open%20Tejas%20V81.command) in Finder for the current cockpit, or [Open Tejas Studio.command](Open%20Tejas%20Studio.command) for the original V80 walkthrough. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
 
 This is a game art preview. The readings, motion and sounds are illustrative. The runway stays fixed.
+
+**Inspect the new controls on V81.** Choose **Look down** first. In **Throttle slot**, move the browser throttle from one end to the other. The shoe slides along the guide while the keys stay still. Use **Throttle grip** and **Left console** to inspect the two surfaces separately. Choose **Footwells** for the fixed toe pads, **Right console** for the lower switches and **Right rail** for the narrow bank beside the seat. The browser uses a [static V81 panel](../../evidence/cockpit-08/studio/pilot.off.webp) under its six moving screen images. Watch the actual grip motion in Blender. The [paired Cycles renders](../../evidence/cockpit-08/README.md) show the full material finish.
 
 ## 1. Follow one movement
 
@@ -40,9 +42,10 @@ Choose **Nose lights**, then **Night** in **Visual effects**. Turn on **Taxi**. 
 
 ## Run the same checks automatically
 
-From the repository root, use a background Blender copy and temporary muted Chrome session. The second command holds the start animation halfway for ten minutes, sampling every five seconds, then finishes the walkthrough. Set `--minutes` to choose a different test interval.
+From the repository root, use a background Blender copy and temporary muted Chrome session. The first command tests V81. The other two use the V80 baseline. The optional hold test is available on V80 only. It holds the start animation halfway for ten minutes, sampling every five seconds before finishing the walkthrough. Set `--minutes` to choose a different test interval.
 
 ```sh
+node production/flight/live3d/run.mjs --studio --v81 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --test --browser --tour-test --hold-test --minutes=10
 ```
