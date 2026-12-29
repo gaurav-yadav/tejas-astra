@@ -1,5 +1,6 @@
 """Visual pose sampler. No physics, simulator arguments or new hinge locations."""
 import json
+import re
 import sys
 from hashlib import sha256
 from math import isfinite, tau
@@ -34,7 +35,9 @@ def check_copy():
                 and folder.startswith('cockpit-') and len(folder)==10 and folder[8:].isdigit()):
             raise RuntimeError('Invalid Studio release')
     revision = path.name.removesuffix("-live.blend")
-    if revision in releases or any(arg.startswith("--v8") for arg in args):
+    # Match prepare.mjs even for unknown revisions. Never silently show the V80 copy.
+    requested = any(re.match(r"^--v(?:$|[0-9=.-])", arg, re.I) for arg in args)
+    if revision in releases or requested:
         if revision not in releases:
             raise RuntimeError("Studio aircraft does not match the requested revision.")
         flag = "--" + revision.lower()

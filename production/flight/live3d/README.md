@@ -45,6 +45,7 @@ Run from the project root. The viewport test opens and closes a separate Blender
 
 ```sh
 node production/flight/live3d/test-prepare.mjs
+.venv/bin/python -B production/flight/live3d/test-revision.py
 node production/flight/live3d/test-relay.mjs
 node production/flight/live3d/test-stream.mjs --real
 node production/flight/live3d/test-drive.mjs
