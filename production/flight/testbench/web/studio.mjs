@@ -11,7 +11,10 @@ export const c08Views = Object.freeze([
 
 export const c09Views = Object.freeze(["Centre grip","Stick travel","Lap straps","Vacant seat"]);
 
+export const c10Views = Object.freeze(["Head pad","Shoulder web","Left ledge","Right ledge"]);
+
 export function cameraNames(revision) {
+  if (revision === "V83") return [...views,...c08Views,...c09Views,...c10Views];
   if (revision === "V82") return [...views,...c08Views,...c09Views];
   if (revision === "V81") return [...views,...c08Views];
   return views;

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import {join} from "node:path";
 import {tmpdir} from "node:os";
 import {linkSync,mkdirSync,mkdtempSync,realpathSync,symlinkSync,writeFileSync,readdirSync,rmSync,existsSync} from "node:fs";
-import {aircraft,prepare,hash,unchanged} from "./prepare.mjs";
+import {aircraft,checkPanel,prepare,hash,unchanged} from "./prepare.mjs";
 
 const folder=mkdtempSync(join(realpathSync(tmpdir()),"preview-prepare-"));
 try {
@@ -30,7 +30,9 @@ try {
   },new AbortController().signal),{code:"EEXIST"});
   assert.ok(existsSync(other));
   assert.equal(hash(original),source);
-  assert.throws(()=>aircraft(folder,["--studio","--v9000"]),/Unknown/);
+  for (const model of ["--v9000","--v83x","--v82.1","--V83","--v","--v=83"]) {
+    assert.throws(()=>aircraft(folder,["--studio",model]),/Unknown/);
+  }
   assert.throws(()=>aircraft(folder,["--studio","--v81","--v82"]),/Use --studio/);
   const flags=["--studio","--v81"];
   for (const args of [["--v81"],[...flags,"--inventory"],[...flags,"--browser"],
@@ -96,8 +98,39 @@ try {
   assert.ok(unchanged(current.copy,digest,"V82"));
   assert.notEqual(current.dir,dir);
   assert.ok(!unchanged(current.copy,source,"V82"));
+  const cabin=join(plane,"Tejas-Mk1-V83.blend");
+  const cabinReceipt=join(folder,"production/evidence/cockpit-10");
+  const latest=["--studio","--v83"];
+  assert.throws(()=>aircraft(folder,latest),{code:"ENOENT"});
+  mkdirSync(cabinReceipt);
+  writeFileSync(cabin,"cabin model");
+  const newerDigest=hash(cabin);
+  const record=join(cabinReceipt,"manifest.json");
+  writeFileSync(record,JSON.stringify({aircraft_sha256:newerDigest}));
+  assert.throws(()=>aircraft(folder,[...latest,"--v82"]),/Use --studio/);
+  assert.throws(()=>aircraft(folder,["--v83"]),/Use --studio/);
+  assert.throws(()=>aircraft(folder,[...latest,"--tour-test"]),/Use --studio/);
+  assert.deepEqual(aircraft(folder,latest),{original:cabin,source:newerDigest,revision:"V83"});
+  await assert.rejects(prepare(base,cabin,digest,start,signal,"V83"),/manifest/);
+  await assert.rejects(prepare(base,newer,newerDigest,start,signal,"V83"));
+  const preview=await prepare(base,cabin,newerDigest,start,signal,"V83");
+  assert.equal(preview.copy,join(preview.dir,"V83-live.blend"));
+  assert.ok(unchanged(preview.copy,newerDigest,"V83"));
+  assert.ok(!unchanged(preview.copy,digest,"V83"));
+  const panelDir=join(cabinReceipt,"studio");
+  mkdirSync(panelDir);
+  const plate=join(panelDir,"pilot.off.webp");
+  const meta=join(panelDir,"pilot.off.json");
+  writeFileSync(plate,"V83 panel");
+  writeFileSync(meta,JSON.stringify({source:newerDigest,style:"off",view:"pilot",webp:hash(plate)}));
+  checkPanel(folder,newerDigest,"V83");
+  assert.throws(()=>checkPanel(folder,digest,"V83"),/panel source/);
+  writeFileSync(plate,"V82 panel");
+  assert.throws(()=>checkPanel(folder,newerDigest,"V83"),/panel image/);
+  linkSync(record,join(folder,"alias-manifest"));
+  assert.throws(()=>aircraft(folder,latest),/unaliased/);
   linkSync(model,join(folder,"alias"));
   assert.throws(()=>aircraft(folder,flags),/unaliased/);
-  console.log("PASS V81 and V82 Studio flags, manifest, isolation, aliases and edits");
+  console.log("PASS V81, V82 and V83 Studio flags, manifest, isolation, aliases and edits");
   console.log("PASS rejected start, interrupted start, preserved edit and unchanged original");
 } finally {rmSync(folder,{recursive:true,force:true});}

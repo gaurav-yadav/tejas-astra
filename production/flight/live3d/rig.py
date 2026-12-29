@@ -27,7 +27,12 @@ def check_copy():
     path = Path(bpy.data.filepath).resolve()
     root = Path(__file__).resolve().parents[3]
     args = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
-    releases = {"V81": "cockpit-08", "V82": "cockpit-09"}
+    registry = Path(__file__).resolve().parents[1] / 'studio/aircraft.json'
+    releases = json.loads(registry.read_text(encoding='utf8'))
+    for key, folder in releases.items():
+        if not (key.startswith('V') and 3 <= len(key) <= 4 and key[1:].isdigit()
+                and folder.startswith('cockpit-') and len(folder)==10 and folder[8:].isdigit()):
+            raise RuntimeError('Invalid Studio release')
     revision = path.name.removesuffix("-live.blend")
     if revision in releases or any(arg.startswith("--v8") for arg in args):
         if revision not in releases:

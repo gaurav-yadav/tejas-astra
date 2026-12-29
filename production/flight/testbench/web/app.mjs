@@ -508,7 +508,7 @@ async function connect() {
     byKey = Object.fromEntries(complete.filter(row => row.key).map(row =>
       [keys[row.key] ?? (row.key.length === 1 ? "Key" + row.key : row.key), row]));
     initPanelKeys(data.panel);
-    if (data.studio && ["V81","V82"].includes(data.revision)) {
+    if (data.studio && /^V[0-9]{2,3}$/.test(data.revision)) {
       const {revision}=data;
       // The browser overlays six canvases on a still. Grip travel is shown in Blender.
       const image = document.querySelector("#pitPlate .pitPhoto");
@@ -519,8 +519,8 @@ async function connect() {
         throw Error(`${revision} panel has the wrong size for the display overlays`);
       }
       el("aircraftName").textContent = `LA-5097 · ${revision}`;
-      el("panelVersion").textContent = revision === "V82"
-        ? "V82 · Choose Stick travel or Throttle slot in Blender camera to watch the controls move"
+      el("panelVersion").textContent = revision !== "V81"
+        ? `${revision} · Choose Stick travel or Throttle slot in Blender camera to watch the controls move`
         : "V81 · To see the grip move, select Throttle slot in Blender camera";
     }
     pit = cockpit({

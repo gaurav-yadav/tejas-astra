@@ -1,8 +1,10 @@
 # Tejas Mk1 · Six stops in Mac Studio
 
-Double-click [Open Tejas V82.command](Open%20Tejas%20V82.command) in Finder for the revised seat and controls. [V81](Open%20Tejas%20V81.command) and the [original V80 walkthrough](Open%20Tejas%20Studio.command) remain available. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
+Double-click [Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) in Finder for the V83 cabin. [V82](Open%20Tejas%20V82.command), [V81](Open%20Tejas%20V81.command) and the [original V80 walkthrough](Open%20Tejas%20Studio.command) remain available. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
 
 This is a game art preview. The readings, motion and sounds are illustrative. The runway stays fixed.
+
+**Inspect the V83 cabin.** Use **Head pad** to see the edge binding above the backrest. **Shoulder web** shows the strap passing through its two adjusters. Switch between **Left ledge** and **Right ledge**, then open the canopy. The trim below the seal stays down. Compare the [saved camera views](../../evidence/cockpit-10/README.md#studio-inspection). The instrument screen in the browser has a fixed background. Watch the camera change in Blender.
 
 **Inspect the seat and centre stick on V82.** Start at **Vacant seat** for the entire harness. **Lap straps** looks down at the loose ends and **Centre grip** shows the switch face. Pick **Stick travel**, move the browser stick through a diagonal pull and release it. The collar moves while the base and striped loop stay still. Compare the [side and elevated views](../../evidence/cockpit-09/travel.html) at the same input. The browser uses a [V82 background](../../evidence/cockpit-09/studio/pilot.off.webp) with six live overlays. Only Blender shows the grip moving.
 
@@ -44,9 +46,10 @@ Choose **Nose lights**, then **Night** in **Visual effects**. Turn on **Taxi**. 
 
 ## Run the same checks automatically
 
-From the repository root, use a background Blender copy and temporary muted Chrome session. The first two commands exercise V82 and V81, respectively. The other two use the V80 baseline. The optional hold test is available on V80 only. It holds the start animation halfway for ten minutes, sampling every five seconds before finishing the walkthrough. Set `--minutes` to choose a different test interval.
+From the repository root, use a background Blender copy and temporary muted Chrome session. The first three commands exercise V83, V82 and V81. The last two use the V80 baseline. The optional hold test is available on V80 only. It holds the start animation halfway for ten minutes, sampling every five seconds before finishing the walkthrough. Set `--minutes` to choose a different test interval.
 
 ```sh
+node production/flight/live3d/run.mjs --studio --v83 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v82 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v81 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --test --browser --tour-test

@@ -56,3 +56,26 @@ done
 Use `GROUPS` for the remaining width, sample count and view names. The seat, rim and side detail cameras move off the pilot eye. The pilot retains ordinary night exposure. The two night liner inspections use +1.5 EV and the night seat uses +3 EV on both aircraft. These are diagnostic brackets. The rendered cameras record the lights, pose, lens, grade, input and source. The [comparison check](cabin_gallery.py) also verifies the fitted pilot framing against the earlier C08 records.
 
 Raw sources stay local. The gallery publisher writes the review set when invoked with `--renders`. Its default mode only checks published material. Run `"$PY" -B "$J/cabin_gallery.py"` after the complete set is present.
+
+## Studio captures
+
+The [Mac launcher](../../studio/Open%20Tejas%20Cockpit.command) selects V83 on an isolated copy. The [Workbench check](cabin_studio.py) compares the 11 older inspection cameras with V82 before adding four new positions. The [browser check](../../studio/check_selection.py) ties camera selection to Blender readback and the saved framing. The screen with the camera menu and the camera view itself are separate images.
+
+To verify the saved evidence without opening a scene, run the following commands from the project root.
+
+```sh
+.venv/bin/python -B production/flight/visual/cockpit-11/cabin_studio.py
+.venv/bin/python -B production/flight/studio/check_selection.py V83
+```
+
+To publish replacement captures from a verified release, choose a fresh Workbench folder. These commands update the V83 evidence. Keep the panel plate at the H01 projection so the six screen overlays register correctly.
+
+```sh
+g=.research/v83
+mkdir -p "$g/qa"
+.venv/bin/python -B production/flight/visual/cockpit-11/cabin_studio.py --capture "$g/new-workbench"
+"production/flight/studio/Open Tejas Cockpit.command" --test --browser >"$g/qa/launcher.out" 2>"$g/qa/launcher.err"
+.venv/bin/python -B production/flight/studio/check_selection.py V83 --capture "$g/qa"
+```
+
+A browser session uses a short connection lease. If a busy machine drops the local session, treat that run as failed and rerun it before reporting a pass.

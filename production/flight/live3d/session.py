@@ -83,6 +83,9 @@ if '--studio' in args:
     if revision == "V82":
         from seat_views import register
         register(rig)
+    elif revision == "V83":
+        from cabin_views import register
+        register(rig)
     studio = Studio(rig, reader, areas)
 
 

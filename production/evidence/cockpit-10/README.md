@@ -32,3 +32,18 @@ The [manifest](manifest.json) identifies the 103,800,782-byte aircraft by SHA-25
 | Windows | Local extraction checked 50 cockpit objects and ten image files. EDM material conversion, live connectors, game lighting, runtime cost, LODs, reload and the pilot-flown circuit require Windows evidence. |
 
 These checks establish which file was tested and which data survived. Judge the proportions, highlights, overlap and sightlines from the pictures.
+
+## Studio inspection
+
+Run [Open Tejas Cockpit.command](../../flight/studio/Open%20Tejas%20Cockpit.command) in Finder on the Mac. Choose a **Blender camera** from the browser. The selector changes the 3D view in Blender. The browser keeps a [fixed background](studio/pilot.off.webp) underneath the live displays. These images show whether the chosen camera reaches the expected part. Workbench lighting does not reproduce the full Cycles finish.
+
+| Browser selection | Workbench capture | Check |
+| --- | --- | --- |
+| [Head pad](studio/selected-head-pad.webp) | [Headrest and case](studio/head-pad.webp) | Edge binding, dark shoulder and case clearance |
+| [Shoulder web](studio/selected-shoulder-web.webp) | [Strap and adjusters](studio/shoulder-web.webp) | Both fittings in the frame |
+| [Left ledge](studio/selected-left-ledge.webp) | [Left trim](studio/left-ledge.webp) | Inner roll beside the throttle |
+| [Right ledge](studio/selected-right-ledge.webp) | [Right trim](studio/right-ledge.webp) | Panel breaks beside the right bank |
+
+The launcher exposes 38 cameras. The [viewport record](studio/workbench.json) samples 15 distinct camera positions and a second throttle pose at frame 241. The [browser record](studio/browser.json) checks all eight seat and trim camera selections against their returned eye, lens and clipping distance. See the [walkthrough](../../flight/studio/TOUR.md) for the earlier views and the [capture instructions](../../flight/visual/cockpit-11/README.md#studio-captures) for reproduction.
+
+**Mac test record, 30 December IST.** The first V83 walkthrough lost the local browser session while several renders were active. The failure occurred at the Pilot selection during the listening check. A fresh retry passed. A second sequence ran both the camera test and six-stop walkthrough on V80, V81, V82 and V83, and all eight runs passed with the original timeout. The cause of the disconnect is unresolved. These tests use isolated background Blender and a muted browser. They cannot establish DCS camera behaviour.

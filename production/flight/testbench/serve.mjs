@@ -7,10 +7,11 @@ import { pathToFileURL } from "node:url";
 import { openChannel } from "./channel.mjs";
 import { archive } from "./archive.mjs";
 
-const plates = new Map([
-  ["V81", ["/pilot-v81.webp","../../evidence/cockpit-08/studio/pilot.off.webp"]],
-  ["V82", ["/pilot-v82.webp","../../evidence/cockpit-09/studio/pilot.off.webp"]]
-]);
+import {releases} from "../studio/aircraft.mjs";
+
+const plates = new Map(Object.entries(releases).map(([id,folder])=>[
+  id,[`/pilot-${id.toLowerCase()}.webp`,`../../evidence/${folder}/studio/pilot.off.webp`]
+]));
 
 const files = new Map([
   ["/sound-controls.css", ["web/sound-controls.css", "text/css"]],

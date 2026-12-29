@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {join} from "node:path";
 import {existsSync,writeFileSync,readFileSync,copyFileSync} from "node:fs";
-import {views,cameraNames,c09Views} from "../testbench/web/studio.mjs";
+import {views,cameraNames,c09Views,c10Views} from "../testbench/web/studio.mjs";
 
 export async function testLive({js,click,until,shot,sleep,key},folder) {
   const file=join(folder,"studio.json");
@@ -30,7 +30,7 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
   }
   await until("document.querySelector('#studioPanel')");
   const revision = process.env.TEJAS_AIRCRAFT;
-  const art = ["V81","V82"].includes(revision);
+  const art = cameraNames(revision).length > views.length;
   await until("document.querySelector('.pitPhoto').naturalWidth === 1552");
   assert.deepEqual(await js(`(() => {
     const image = document.querySelector(".pitPhoto");
@@ -106,7 +106,7 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
       assert.ok(clip>0 && clip<.002 && lens>=(name==="Vacant seat"?8:13) && lens<=41);
       assert.ok(eye.length===3 && eye.every(Number.isFinite));
       eyes.add(eye.join(","));
-      if (c09Views.includes(name)) {
+      if (c09Views.includes(name) || c10Views.includes(name)) {
         const selected=await js("studioView.value");
         assert.equal(selected,name);
         const data=read();

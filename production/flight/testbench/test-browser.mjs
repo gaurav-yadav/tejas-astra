@@ -19,7 +19,8 @@ const glass = process.argv.includes("--compare-glass");
 const materials = process.argv.includes("--materials");
 const survey = process.argv.includes("--sightlines") || doors || glass || materials;
 const revision = process.env.TEJAS_AIRCRAFT;
-const art = live && studio && ["V81","V82"].includes(revision);
+import {releases} from "../studio/aircraft.mjs";
+const art = live && studio && Object.hasOwn(releases,revision);
 const out = join(root, art ? `.research/${revision.toLowerCase()}/studio-ui` :
   (live && studio) || survey ? ".research/phase5/browser" : live ? ".research/phase4/browser" :
     phase3 ? ".research/phase3-ui" : panel ? ".research/phase2-ui" : ".research/phase1-ui");

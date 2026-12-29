@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {createHash} from "node:crypto";
 import {constants,copyFileSync,existsSync,lstatSync,mkdtempSync,readFileSync,realpathSync,rmdirSync,unlinkSync} from "node:fs";
 import {join} from "node:path";
+import {releases} from "../studio/aircraft.mjs";
 
 export const hash=path=>createHash("sha256").update(readFileSync(path)).digest("hex");
 
@@ -11,10 +12,11 @@ function isolatedFile(path) {
   assert.ok(stat.isFile() && stat.nlink===1,"Expected an unaliased regular file");
 }
 
-const approved = new Map([["V81","cockpit-08"],["V82","cockpit-09"]]);
+const approved = new Map(Object.entries(releases));
 
 export function aircraft(root,args) {
-  const model=args.find(arg=>/^--v\d+$/i.test(arg));
+  // A mistyped release must never fall through to the V80 camera set.
+  const model=args.find(arg=>/^--v(?:$|[\d=.-])/i.test(arg));
   if (!model) {
     const log=join(root,"production/evidence/mk1-exterior/log/V80.json");
     return {original:join(root,"Tejas-Mk1.blend"),source:JSON.parse(readFileSync(log)).saved};
@@ -37,6 +39,21 @@ export function aircraft(root,args) {
   assert.equal(typeof source,"string");
   assert.match(source,/^[a-f0-9]{64}$/);
   return {original,source,revision};
+}
+
+export function checkPanel(root,source,revision) {
+  assert.ok(approved.has(revision),"Unknown Studio aircraft");
+  const folder=join(root,"production/evidence",approved.get(revision),"studio");
+  const receipt=join(folder,"pilot.off.json");
+  const image=join(folder,"pilot.off.webp");
+  for (const file of [receipt,image]) {
+    isolatedFile(file);
+    assert.equal(realpathSync(file),file,"Aliased Studio panel");
+  }
+  const panel=JSON.parse(readFileSync(receipt));
+  assert.ok(panel.source===source && panel.style==="off" && panel.view==="pilot",
+    "Wrong "+revision+" panel source");
+  assert.equal(hash(image),panel.webp,"Wrong "+revision+" panel image");
 }
 
 export function unchanged(copy,source,revision) {

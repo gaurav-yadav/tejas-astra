@@ -1,6 +1,6 @@
 // Standalone Node interaction checks for the browser camera strip.
 import assert from "node:assert/strict";
-import {studio, views, c08Views, c09Views} from "../testbench/web/studio.mjs";
+import {studio, views, c08Views, c09Views, c10Views} from "../testbench/web/studio.mjs";
 
 const expected = [
   "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
@@ -154,4 +154,13 @@ for (const name of c09Views) {
   await newer.onchange();
   assert.equal(sent.at(-1),name);
 }
-console.log("PASS studio · 23 V80, 30 V81 and 34 V82 views, 5 shortcuts, focus guards, pending, failure and retry");
+assert.deepEqual(c10Views,["Head pad","Shoulder web","Left ledge","Right ledge"]);
+studio({revision:"V83",sendView:async name=>sent.push(name)});
+const cabin=byId("studioView");
+assert.deepEqual(cabin.children.map(item=>item.value),[...expected,...c08Views,...c09Views,...c10Views]);
+for (const name of c10Views) {
+  cabin.value=name;
+  await cabin.onchange();
+  assert.equal(sent.at(-1),name);
+}
+console.log("PASS studio · 23 V80, 30 V81, 34 V82 and 38 V83 views, 5 shortcuts, focus guards, pending, failure and retry");
