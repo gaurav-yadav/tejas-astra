@@ -1,0 +1,58 @@
+# V89 · Floor joints and right console
+
+[Complete aircraft](../../../art/Tejas-Mk1/Tejas-Mk1-V89.blend) · [Evidence](../../../evidence/cockpit-23/README.md) · [Tray and plates](../cockpit-24/README.md) · [Windows](WINDOWS.md)
+
+The parent is the complete [V88](../../../evidence/cockpit-21/README.md). Four fixed meshes change. [The two pan joints](pan_joint.py) sit in the area between the heel inserts and pedal faces. [The right console](../cockpit-24/README.md) gains a folded edge and a few shallow recesses. All edits use Python in an isolated Blender copy. Visual comparison determined the outlines and which of three edge trials to keep.
+
+## What the photographs support
+
+In the [2019 empty cockpit](https://x.com/delhidefence/status/1088737396886302725) follow the faint transverse line and dark points between the left pedal and the near edge of the floor. The stick and seat hide the centre of the pan. The [older photo](https://commons.wikimedia.org/wiki/File:Tejas_Cockpit_image_1.jpg) shows a similarly broad clear region but the finish and other details differ. The two pans in this model share a profile. Their hardware count, depth and symmetry are provisional. The broad tread faces, wear and rounded rims come from earlier passes.
+
+The [assembly](build_relief.py) uses the existing C08 mesh builders and [recorded UV layout](controls_uv.json). [The four replacements](recesses.py) need no extra swatches, letters, lamps or controls. The lower and upper seat pieces retain the V88 versions. Check the approved Phase 7 instrument cluster in the same seated framing before accepting changes around its edges.
+
+## Repeat the saved-file checks
+
+Use zsh at the project root with the installed Mac environment. These commands create a new research folder. Each extractor writes an ignored build folder on first use and verifies its existing files on a repeat run. Preserve a folder if it fails verification.
+
+```sh
+set -eu
+B=/Applications/Blender.app/Contents/MacOS/Blender
+PY=.venv/bin/python
+F=production/flight/visual
+P="$F/cockpit-08"
+O="$F/cockpit-21"
+V="$F/cockpit-23"
+ART=production/art/Tejas-Mk1
+E=production/evidence/cockpit-23
+"$PY" -B production/check.py --gate 5
+mkdir -p .research
+D=$(mktemp -d "$PWD/.research/c23-XXXXXX")
+echo "Using $D"
+cp Tejas-Mk1.blend "$D/V80.blend"
+cp "$ART/Tejas-Mk1-V88.blend" "$D/V88.blend"
+"$B" -b --factory-startup --disable-autoexec -t 2 --python-exit-code 1 -P "$O/transfer_seat.py"
+"$PY" -B -m unittest discover -s "$V"
+"$PY" -B -m unittest discover -s "$F/cockpit-24"
+lua "$P/r3_probe.lua" > "$D/input.csv"
+cp "$ART/Tejas-Mk1-V89.blend" "$D/trial.blend"
+"$B" -b --factory-startup --disable-autoexec "$D/V80.blend" -t 2 --python-exit-code 1 \
+  -P "$V/check_relief.py" -- "$D/trial.blend" "$D/input.csv" "$D/audit.json"
+"$B" -b --factory-startup --disable-autoexec "$D/V80.blend" -t 2 --python-exit-code 1 \
+  -P "$P/motion.py" -- "$D/trial.blend" "$D/motion.json"
+cmp "$D/audit.json" "$E/manifest.json"
+cmp "$D/motion.json" "$E/motion.json"
+"$B" -b --factory-startup --disable-autoexec -t 2 --python-exit-code 1 -P "$V/transfer_relief.py"
+```
+
+[The saved-file audit](check_relief.py) checks shapes and UVs against the art modules, the four edited surfaces against nearby geometry, the inherited appearance and the movement of the grips and canopy. It also checks the five pilot views and repeats the local R3 input trace. [The motion comparison](../cockpit-08/motion.py) is a separate check on the 673 authored frames. The two `cmp` commands compare the results with the reports from the exact saved aircraft.
+
+## Make a new trial
+
+Replace the line that copies the V89 aircraft to `trial.blend` with the two commands below in a fresh run. Omit both `cmp` lines and the final extraction. A separate save can have a different hash.
+
+```sh
+"$B" -b --factory-startup --disable-autoexec "$D/V88.blend" -t 2 --python-exit-code 1 -P "$V/build_relief.py" -- "$D/raw.blend"
+"$PY" -B "$F/cockpit-19/compact.py" "$D/raw.blend" "$D/trial.blend"
+```
+
+[Repacking](../cockpit-19/compact.py) checks the decoded bytes of each compressed block using the existing `zstd` executable. The published Blender aircraft opens directly. The [Windows inventory](transfer_relief.py) checks all four replaced rows against the saved meshes and recovers the same ten packed texture maps as V88. The [tests](test_transfer.py) check that replacing a C08 mesh cannot silently change the ownership of the seat and boot artwork.
