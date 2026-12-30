@@ -23,10 +23,11 @@ export const c21Views = Object.freeze(["Low strap","Over keeper","Pan cover","He
 export const c23Views = Object.freeze(["Tray return","Right plates","Left joint","Right joint"]);
 export const c25Views = Object.freeze(["Right fitting","Upper return","Below mirror","Across frame"]);
 export const c27Views = Object.freeze(["Dial clearance","Crown seam","Left pedal fold","Right pedal fold"]);
+export const c29Views = Object.freeze(["Key clearance","Left end","Front inserts","Rear inserts"]);
 const groups = new Map([["V81",c08Views],["V82",c09Views],["V83",c10Views],
   ["V84",c12Views],["V85",c14Views],["V86",c17Views],
   ["V87",c19Views],["V88",c21Views],["V89",c23Views],
-  ["V90",c25Views],["V91",c27Views]]);
+  ["V90",c25Views],["V91",c27Views],["V92",c29Views]]);
 export const detailViews = Object.freeze([...groups.values()].flat());
 
 export function cameraNames(revision) {
@@ -38,6 +39,28 @@ export function cameraNames(revision) {
   }
   return names;
 }
+
+// Keep the existing wire identifiers and the five shortcut keys. Only the
+// V92 menu is grouped by area. Earlier editions keep their original ordering.
+const inspectionAreas = [
+  ["Pilot and displays", ["Pilot", "Look down", "Panel", "Upper panel", "HUD"]],
+  ["Throttle and left console", ["Throttle grip", "Throttle shell", "Throttle slot", "Left console", "Left keys",
+    "Key clearance", "Left end", "Left shelf", "Left corner"]],
+  ["Centre stick and pedals", ["Centre grip", "Grip back", "Stick travel", "Boot folds", "Footwells",
+    "Pedal face", "Right pedal", "Left pedal fold", "Right pedal fold", "Heel plates",
+    "Left joint", "Right joint"]],
+  ["Right console", ["Right console", "Front inserts", "Rear inserts", "Right lenses", "Right plates",
+    "Right dials", "Dial clearance", "Tray edge", "Tray return", "Right corner",
+    "Right rail"]],
+  ["Seat and harness", ["Vacant seat", "Head pad", "Shoulder web", "Lap straps", "Low strap",
+    "Over keeper", "Pan cover", "Left bolster", "Right bolster", "Crown seam"]],
+  ["Sills and canopy", ["Left ledge", "Right ledge", "Left liner", "Right liner", "Across frame",
+    "Upper return", "Below mirror", "Right fitting", "Canopy", "Canopy hinge"]],
+  ["Airframe", ["Chase", "Exterior", "Port wing", "Starboard wing", "Trailing edges",
+    "Tail", "Underside", "Air brakes", "Rear rim"]],
+  ["Landing gear", ["Nose wheels", "Main wheels", "Nose bay", "Door edges"]],
+  ["Exterior lights", ["Port light", "Starboard light", "Fin lights", "Nose lights"]]
+];
 
 function element(tag, id, text) {
   const node = document.createElement(tag);
@@ -55,10 +78,18 @@ export function studio({sendView, revision}) {
   label.htmlFor = "studioView";
   panel.setAttribute("aria-label", "Blender preview");
   const select = element("select", "studioView");
-  for (const name of options) {
-    const option = element("option", null, name);
-    option.value = name;
-    select.append(option);
+  const areas = revision==="V92" ? inspectionAreas : [[null, options]];
+  for (const [area, names] of areas) {
+    const parent = area ? element("optgroup") : select;
+    if (area) {
+      parent.label = area;
+      select.append(parent);
+    }
+    for (const name of names) {
+      const option = element("option", null, name);
+      option.value = name;
+      parent.append(option);
+    }
   }
   const quick = element("div", "studioQuick");
   quick.setAttribute("role", "group");

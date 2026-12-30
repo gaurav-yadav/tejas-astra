@@ -6,7 +6,7 @@ import {request} from "node:http";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
 import {startPreview} from "../live3d/stream.mjs";
-import {views,c08Views,c09Views,c10Views,c12Views,c14Views,c17Views,c19Views,c21Views,c23Views,c25Views,c27Views,detailViews} from "../testbench/web/studio.mjs";
+import {views,c08Views,c09Views,c10Views,c12Views,c14Views,c17Views,c19Views,c21Views,c23Views,c25Views,c27Views,c29Views,detailViews} from "../testbench/web/studio.mjs";
 
 // Distinguish all seven tiles in the five-square RGBA atlas, including all bytes.
 const size = 5 * 256 * 256 * 4;
@@ -28,7 +28,7 @@ async function exercise(enabled,revision) {
     const {base} = preview;
     assert.match(base,/^http:\/\/127\.0\.0\.1:\d+$/);
     // The full browser run also checks the active image dimensions and decode.
-    for(const id of ["V81","V82","V83","V84","V85","V86","V87","V88","V89","V90","V91"]) {
+    for(const id of ["V81","V82","V83","V84","V85","V86","V87","V88","V89","V90","V91","V92"]) {
       const endpoint=base+"/pilot-"+id.toLowerCase()+".webp";
       if(id!==revision) assert.equal((await fetch(endpoint,{method:"HEAD"})).status,404);
     }
@@ -117,7 +117,8 @@ async function exercise(enabled,revision) {
       ["V88",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views,...c17Views,...c19Views,...c21Views]],
       ["V89",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views,...c17Views,...c19Views,...c21Views,...c23Views]],
       ["V90",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views,...c17Views,...c19Views,...c21Views,...c23Views,...c25Views]],
-      ["V91",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views,...c17Views,...c19Views,...c21Views,...c23Views,...c25Views,...c27Views]]
+      ["V91",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views,...c17Views,...c19Views,...c21Views,...c23Views,...c25Views,...c27Views]],
+      ["V92",[...c08Views,...c09Views,...c10Views,...c12Views,...c14Views,...c17Views,...c19Views,...c21Views,...c23Views,...c25Views,...c27Views,...c29Views]]
     ]);
     for (const name of detailViews) {
       const allowed = expected.get(revision)?.includes(name);
@@ -219,6 +220,7 @@ await exercise(true,"V88");
 await exercise(true,"V89");
 await exercise(true,"V90");
 await exercise(true,"V91");
+await exercise(true,"V92");
 await exercise(false);
-console.log("PASS studio HTTP · " + views.length + " cameras plus "+ c08Views.length +" on V81 and "+c09Views.length+" more on V82 and "+c10Views.length+" on V83 and "+c12Views.length+" on V84 and "+c14Views.length+" on V85 and "+c17Views.length+" on V86 and "+c19Views.length+" on V87 and "+c21Views.length+" on V88 and "+c23Views.length+" on V89 and "+c25Views.length+" on V90 and "+c27Views.length+" on V91, exact RGBA bytes, malformed requests, origin, " +
+console.log("PASS studio HTTP · " + views.length + " cameras plus "+ c08Views.length +" on V81 and "+c09Views.length+" more on V82 and "+c10Views.length+" on V83 and "+c12Views.length+" on V84 and "+c14Views.length+" on V85 and "+c17Views.length+" on V86 and "+c19Views.length+" on V87 and "+c21Views.length+" on V88 and "+c23Views.length+" on V89 and "+c25Views.length+" on V90 and "+c27Views.length+" on V91 and "+c29Views.length+" on V92, exact RGBA bytes, malformed requests, origin, " +
   "tab isolation, stale upload, fresh owner and ordinary preview");

@@ -127,7 +127,7 @@ try {
   assert.throws(()=>checkPanel(folder,digest,"V83"),/panel source/);
   writeFileSync(plate,"V82 panel");
   assert.throws(()=>checkPanel(folder,newerDigest,"V83"),/panel image/);
-  for (const [revision,folderName,prior] of [["V84","cockpit-12","v83"],["V85","cockpit-14","v84"],["V86","cockpit-17","v85"],["V87","cockpit-19","v86"],["V88","cockpit-21","v87"],["V89","cockpit-23","v88"],["V90","cockpit-25","v89"],["V91","cockpit-27","v90"]]) {
+  for (const [revision,folderName,prior] of [["V84","cockpit-12","v83"],["V85","cockpit-14","v84"],["V86","cockpit-17","v85"],["V87","cockpit-19","v86"],["V88","cockpit-21","v87"],["V89","cockpit-23","v88"],["V90","cockpit-25","v89"],["V91","cockpit-27","v90"],["V92","cockpit-29","v91"]]) {
     const station=join(plane,"Tejas-Mk1-"+revision+".blend");
     const stationReceipt=join(folder,"production/evidence",folderName);
     const chosen=["--studio","--"+revision.toLowerCase()];
@@ -159,6 +159,6 @@ try {
   assert.throws(()=>aircraft(folder,latest),/unaliased/);
   linkSync(model,join(folder,"alias"));
   assert.throws(()=>aircraft(folder,flags),/unaliased/);
-  console.log("PASS V81, V82, V83, V84, V85, V86, V87, V88, V89, V90 and V91 Studio flags, manifest, isolation, aliases and edits");
+  console.log("PASS V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91 and V92 Studio flags, manifest, isolation, aliases and edits");
   console.log("PASS rejected start, interrupted start, preserved edit and unchanged original");
 } finally {rmSync(folder,{recursive:true,force:true});}

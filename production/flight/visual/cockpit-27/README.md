@@ -59,7 +59,7 @@ To make an additional editable trial after the commands above, give the script a
 
 ## Studio and browser
 
-[Open Tejas Cockpit](../../studio/Open%20Tejas%20Cockpit.command) opens V91 on its own copy. The [four new inspection views](../../studio/sight91_views.py) inherit the same Studio cameras and controls as V90. The [pilot background](../../../evidence/cockpit-27/studio/pilot.off.webp) uses the same [H01 pilot projection](../hardware-h01/photo.py) and six display positions. The [recorded recipe](../../../evidence/cockpit-27/studio/pilot.off.json) uses `pilot.off`, 1552 × 873, 56 samples. Keep that camera fixed when making new inspection views.
+[Open Tejas V91](../../studio/Open%20Tejas%20V91.command) opens V91 on its own copy. The [four new inspection views](../../studio/sight91_views.py) inherit the same Studio cameras and controls as V90. The [pilot background](../../../evidence/cockpit-27/studio/pilot.off.webp) uses the same [H01 pilot projection](../hardware-h01/photo.py) and six display positions. The [recorded recipe](../../../evidence/cockpit-27/studio/pilot.off.json) uses `pilot.off`, 1552 × 873, 56 samples. Keep that camera fixed when making new inspection views.
 
 From the repository root, verify the committed framing and selections with these commands.
 
