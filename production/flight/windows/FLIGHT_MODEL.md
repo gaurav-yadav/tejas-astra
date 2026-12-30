@@ -17,7 +17,7 @@ The package calls this a provisional Standard Flight Model (SFM). [Eagle Dynamic
 
 ## Mass and fuel
 
-All three [R3 missions](phase7/Missions/TejasV80) specify `fuel = 2400`. R3 uses `M_empty = 6560`, `M_nominal = 9800`, `M_max = 13500` and `M_fuel_max = 2400` in kilograms. Only the first three have [published reference points](AIRCRAFT_REFERENCE.md#published-figures-and-decisions).
+All three [R3 missions](phase7/Missions/TejasV80) specify `fuel = 2400`. R3 uses `M_empty = 6560`, `M_nominal = 9800`, `M_max = 13500` and `M_fuel_max = 2400` in kilograms. The [published Mk1 figures](AIRCRAFT_REFERENCE.md#published-figures-and-decisions) support 13,500 kg as a stated maximum. Two reports give 2,400 and 2,458 kg of internal fuel. The match to one report leaves the original source of the provisional Lua setting unknown.
 
 **6,560 + 2,400 = 8,960 kg**, 840 kg below the nominal entry. This is arithmetic on two inputs. The package does not establish what DCS includes in gross mass or how it uses `M_nominal`. The [two archived cockpit frames](WINDOWS_LESSONS.md#two-readings-from-the-actual-windows-cockpit) show fuel only. Record the mission fuel, first valid `FUEL KG` indication and any separately identified total-mass reading with its source. If total mass is unavailable, mark it unknown. Do not add ballast or change fuel to make the numbers match.
 

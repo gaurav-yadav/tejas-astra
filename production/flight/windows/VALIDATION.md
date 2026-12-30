@@ -7,7 +7,7 @@
 ## First session
 
 1. Follow the [stock control](../../../WINDOWS_START.md#start-with-dcs-alone). Keep its log and reload result. Resolve a stock failure before diagnosing Tejas. If a controller is missing, mark that input **BLOCKED** and try the keyboard separately.
-2. Use the existing [local worksheet](../../../WINDOWS_START.md#open-this-checkout) or a local note. Create a worksheet with `--new` only once per build and session. Append [one entry](#local-entry) per attempt. The Python checks cover the exterior record, root V80 and earlier Mac inputs. Verify the [R3 contents](WINDOWS_LESSONS.md#regressions-to-catch-before-changing-handling) separately.
+2. Use the existing [local worksheet](../../../WINDOWS_START.md#open-this-checkout) or a local note. Create a worksheet with `--new` only once per build and session. Append [one entry](#local-entry) per attempt. The starter covers root V80 and the earlier Mac inputs. [Verify the R3 player copy](LOG_CHECK.md#verify-the-two-r3-folders) separately.
 3. Open the [three R3 missions](phase7/Missions/TejasV80) by filename. Give each launch or reload its own ID. Capture the first valid flight readings and gear state. The earlier tests used DCS 2.9.28.26385 on Caucasus. A different game version needs a fresh R3 baseline.
 
 | Run | What to observe | What would hold the result |
@@ -38,11 +38,13 @@ After closing DCS, preserve the matching [dcs.log](https://www.digitalcombatsimu
 
 Use the [offline reader](LOG_CHECK.md) to list starts, [check a runway sequence](LOG_CHECK.md#check-a-full-runway-attempt) or [compare two attempts](LOG_CHECK.md#compare-two-attempts). Keep the original notes. The reader cannot recover the pilot's inputs or establish which route was flown.
 
-| File in the R3 [mission folder](phase7/Missions/TejasV80) | Observer case | SHA-256 prefix for identification |
-| --- | --- | --- |
-| `TejasV80-runway.miz` | `runway` | `9bb6ebb12207` |
-| `TejasV80-air.miz` | `air` | `d06806736340` |
-| `TejasV80-approach.miz` | `air` | `7704cc96d86e` |
+| File in the R3 [mission folder](phase7/Missions/TejasV80) | Observer case | Mission player altitude entry (`BARO`, m) | SHA-256 prefix for identification |
+| --- | --- | ---: | --- |
+| `TejasV80-runway.miz` | `runway` | 45 | `9bb6ebb12207` |
+| `TejasV80-air.miz` | `air` | 1,500 | `d06806736340` |
+| `TejasV80-approach.miz` | `air` | 250 | `7704cc96d86e` |
+
+These values are the player unit's `alt` entries inside the mission archives. Use them to spot a possible mix-up. Actual starting readings can differ. Verify the filename and hash separately.
 
 The prefixes identify the files inspected at `d7c93b67`. Compare full SHA-256 values for the checkout and installed copy when diagnosing a mismatch. In PowerShell use `Get-FileHash -Algorithm SHA256 -LiteralPath 'path-to-file'` for each copy. Include [TejasV80.lua](phase7/Mods/aircraft/TejasV80/TejasV80.lua) if handling differs.
 

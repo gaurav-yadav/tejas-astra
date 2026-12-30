@@ -1,13 +1,29 @@
-# Read a saved V80 R3 flight log
+# Check a V80 R3 player copy and read saved logs
 
 [Windows start](../../../WINDOWS_START.md) · [Flight tests](VALIDATION.md) · [Earlier R3 results](WINDOWS_LESSONS.md) · [Reader](compare_logs.py) · [Tests](test_compare_logs.py)
 
-Use this after a [player test](VALIDATION.md#first-session). The reader looks for missed observations, changes between runs and signs of a possible regression. It cannot establish a successful flight, who flew it or how closely it matches a real aircraft.
+**Before the [player test](VALIDATION.md#first-session)**, confirm the package. **After the flight**, [read the saved log](#one-flight) to find missed observations and changes between runs. These checks cannot establish a successful flight, who flew it or how closely it matches a real aircraft.
+
+## Verify the two R3 folders
+
+Use this optional check on the unmodified R3 control. Both [Git checkout options](../WINDOWS.md#fresh-checkout) include the package. The earlier offline source ZIP omits it. Close DCS. Run the first line in PowerShell at the repository root for the source alone. Run the last two lines for a local [player copy](phase7/README.md). Paste the full path to the active profile, such as `C:\Users\YourName\Saved Games\DCS`, without surrounding quotes. Choose the parent of `Mods` and `Missions`.
+
+```powershell
+py -3 -B .\production\flight\windows\verify_r3.py
+$dcsRoot = Read-Host 'Full path to active Saved Games DCS profile'
+py -3 -B .\production\flight\windows\verify_r3.py --profile "$dcsRoot"
+```
+
+The [checker](verify_r3.py) verifies the source against the fingerprint of the original R3 files in `d7c93b67`. It then compares **`Mods\aircraft\TejasV80`** and **`Missions\TejasV80`** under the selected profile. Expect `87/87 identical` and no extra entries. A match confirms the selected files only. Verify the loaded aircraft in DCS.
+
+- `0` means the selected check matched. Without `--profile` this covers the repository files alone.
+- `1` identifies a difference. Review listed paths and extra entries, including custom additions or old test scripts. Even line-ending changes count. Preserve local work.
+- `2` means the reference or path is unusable. Check for a partial checkout, access errors or redirected folders. The checker refuses linked package paths, opens no unexpected installed files and makes no repairs.
 
 ## One flight
 
 1. Note the exact `.miz` filename and whether this was a fresh launch or a reload. After closing DCS, save a local copy of [`dcs.log`](https://www.digitalcombatsimulator.com/en/support/faq/support_ticket/) **before relaunching**. Use a different filename for each launch. Keep logs in a local run folder such as the existing ignored `build/windows/run-…`. Never commit them.
-2. In PowerShell at the repository root, run the first two lines below. At the prompt paste the full path to the **saved file**, without surrounding quotes. Read the list of observer starts in file order.
+2. Run the first two lines in PowerShell at the repository root. Paste the full path to the **saved file**, without surrounding quotes. The list shows observer starts in file order. Use your notes to identify a reload.
 3. For one runway start, run the last line. Replace `runway` with `air` or `approach` to match the [mission actually flown](VALIDATION.md#read-the-right-evidence). Both airborne missions log `case=air`. If you cannot recover the filename, leave the comparison open.
 
 ```powershell
@@ -16,7 +32,9 @@ py -3 -B .\production\flight\windows\compare_logs.py --list "$a"
 py -3 -B .\production\flight\windows\compare_logs.py --mission runway "$a"
 ```
 
-Use [an existing Python 3](../WINDOWS.md#using-an-existing-python-executable) with the standard library. The reader opens only the supplied files, runs no Lua and writes the report to the terminal. It has no game connection. No observer start means **unusable for this check**. Check the [build](WINDOWS_LESSONS.md#which-r3-did-you-test), log and mission. The stock control log has no Tejas observer.
+**Multiple starts in A?** Append `--run 2` for the second start, or use the number you recorded. The same selection applies to `--circuit`. Use `--other-run` for B. Without a selection the reader exits 2. With a selection it returns the observer report and exits 1 because cockpit ticks cannot be assigned reliably. See the [reload example](#compare-two-attempts).
+
+Use [an existing Python 3](../WINDOWS.md#using-an-existing-python-executable) with the standard library. The reader opens only the supplied files, runs no Lua and writes the report to the terminal. It has no game connection. No observer start means **unusable for this check**. Check the [build](WINDOWS_LESSONS.md#which-r3-did-you-test), log and mission. The stock control log has no Tejas observer. Keep launches separate. Multiple or late DCS launch headers make the input unusable.
 
 ## Check a full runway attempt
 
@@ -30,7 +48,7 @@ Use `--circuit` when you intended one continuous departure and landing. Omit it 
 | --- | --- |
 | Start and roll | First occupied sample on the ground at zero recorded ground speed, then a positive reading before flight. |
 | Flight | Airborne flag, all three visible legs up, then all three down while still airborne. |
-| Return | Ground flag, positive ground speed during rollout, then a recorded zero. Check the three leg positions at the first ground sample. |
+| Return | Ground flag, positive ground speed before the first recorded zero, then zero. Later taxi movement cannot substitute for rollout. Check all three visible legs through ground travel. |
 
 The sequence is withheld for a late or interrupted start, missing occupancy or air flag, a timing gap or extra air/ground transitions. Review the individual observations for a possible bounce. A missing observation can mean the event fell between samples or outside the recording. Keep player input, sustained climb, the turn back to the runway, braking and a stable stop on the [manual test card](VALIDATION.md#first-session).
 
@@ -49,7 +67,9 @@ py -3 -B .\production\flight\windows\compare_logs.py --mission runway --circuit 
 py -3 -B .\production\flight\windows\compare_logs.py --mission runway "$a" "$a" --run 1 --other-run 2
 ```
 
-The report flags changed start or end states, shorter coverage, changes in transition counts and a previously moving surface that stayed flat. Compare both sets of ranges against the actual inputs. It withholds pairwise comparisons without matching DCS headers and occupied samples.
+The report compares the initial air flag and life, initial and final gear, zero versus nonzero endpoint ground speeds, coverage, transition counts and previously moving surfaces that stayed flat. Compare the actual speed, life and movement ranges yourself. For differences in coverage it ignores endpoint timing jitter up to 0.01 s.
+
+The reader withholds comparisons without matching DCS headers or occupied samples, and for identical file copies with the same run number. It also holds pairs whose initial world altitudes differ by at least 625 m. That warning threshold is half the separation of the two airborne mission entries. It is a local check for swapped files. Neither altitude nor a file difference establishes that two matching attempts were flown.
 
 **Cockpit deltas** are B minus A, only for the same device, tick and valid reading. Bank and heading use the shorter signed angular difference. Startup ticks from the two devices and the mission observer use separate clocks. Multiple starts, repeated sequences or stray observer rows can make cockpit attribution ambiguous. Use a fresh launch per file for this comparison. Neither the delta nor a changed final bank angle measures input delay.
 
@@ -67,4 +87,8 @@ The report flags changed start or end states, shorter coverage, changes in trans
 
 **Exit codes** are available in `$LASTEXITCODE`. `0` means a listing or no automated flags, `1` means review the report and `2` means unusable input or selection. Add `--json` for structured output. A zero exit code never awards a flight pass. Append the file IDs, selected starts, observed intervals and next manual check to the [local entry](VALIDATION.md#local-entry). Keep original captures and logs local.
 
-The [parser](r3_log.py) was checked offline against synthetic logs and the shipped R3 scripts exercised with simulated inputs. Compatibility with a fresh Windows log remains to be confirmed. If the reader disagrees with the original log, preserve the original locally and record the discrepancy.
+## Reproduce the offline check
+
+Run `py -3 -B -m unittest discover -s production/flight/windows` from the root. [`test_documented_contact_example`](test_compare_logs.py) builds both 381-sample traces in temporary files. It checks the same interval, legs and reported life as the example above. The [package tests](test_verify_r3.py) use a temporary profile. They never edit the player copy.
+
+A separate Mac experiment exercised the shipped Lua with simulated inputs. The automated tests inspect the mission text and test the [parser](r3_log.py) with synthetic data. Compatibility with a fresh Windows log remains to be confirmed. If the reader disagrees with the original log, preserve the original locally and record the discrepancy.

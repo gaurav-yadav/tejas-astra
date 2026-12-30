@@ -14,7 +14,7 @@ Use **main**. Check the installed game with a stock aircraft and save the result
 | 4 · [Mk1 aircraft reference](production/flight/windows/AIRCRAFT_REFERENCE.md) | Which figures have public support, where the sources disagree and which depend on the variant. |
 | 5 · [Other fighters](production/flight/windows/COMPARATIVE_RESEARCH.md) | Optional comparisons with the Mirage 2000C, Gripen C, F-16C and FA-50. Use them to choose observations. Keep their numbers out of the Tejas tables. |
 
-**After each R3 launch**, save the log locally before restarting DCS. The [offline log reader](production/flight/windows/LOG_CHECK.md) lists reloads and compares two saved runs. For a continuous runway attempt use [`--circuit`](production/flight/windows/LOG_CHECK.md#check-a-full-runway-attempt). Confirm player inputs, the circuit and the stop from your own observations.
+**Before testing R3**, [verify the 84 player files and three missions](production/flight/windows/LOG_CHECK.md#verify-the-two-r3-folders). After closing DCS, save the log locally before the next launch. The [offline reader](production/flight/windows/LOG_CHECK.md#one-flight) lists observer starts and compares two saved runs. For a continuous runway attempt use [`--circuit`](production/flight/windows/LOG_CHECK.md#check-a-full-runway-attempt). Confirm player input, the circuit and the stop from your own observations.
 
 ## V93 artwork on Windows
 

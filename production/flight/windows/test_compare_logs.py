@@ -45,6 +45,23 @@ def sample(*rows):
     return r3.summarize(r3.scan([BANNER, START, *rows, *cockpit()]), "runway")
 
 
+def runway_trace(fault=None):
+    """Synthetic logger cadence for the two contact examples in LOG_CHECK.md."""
+    lines = [BANNER, START]
+    times = [.05 + i / 5 for i in range(101)] + [.05 + i for i in range(21, 301)]
+    for t in times:
+        gear = min(1, max(0, (14 - t) / 4, (t - 16) / 4))
+        if (fault == "up_at_contact" and t >= 10) or (fault == "up_in_roll" and 26 <= t < 45):
+            gear = 0
+        moving = 4 <= t < 42
+        if fault == "taxi" and 22 <= t < 28:
+            moving = False
+        lines.append(row(t, 8 <= t < 22, ground_mps=10 if moving else 0,
+                         life=13 if fault == "up_at_contact" and t > 24 else 16,
+                         a0=round(gear, 4), a3=round(gear, 4), a5=round(gear, 4)))
+    return "\n".join([*lines, *cockpit()])
+
+
 class PassiveLog(unittest.TestCase):
     def test_mission_contract(self):
         root = Path(__file__).parent / "phase7/Missions/TejasV80"
@@ -57,6 +74,10 @@ class PassiveLog(unittest.TestCase):
                 self.assertIn("TEJAS_V80_OBS case=", code)
                 self.assertIn('tag .. " start"', code)
                 self.assertIn("0,3,5,11,12,13,14,15,16,17,21,38", code)
+                if name in r3.AIR_STARTS_M:
+                    unit = re.search(r'\["alt"\] = ([\d.]+),\s+\["alt_type"\] = "BARO",'
+                                     r'\s+\["skill"\] = "Player",', mission)
+                    self.assertEqual(float(unit[1]), r3.AIR_STARTS_M[name])
 
     def test_separate_clocks_and_units(self):
         data = sample(row(.05, ground_mps=5), row(.25))
@@ -133,6 +154,15 @@ class PassiveLog(unittest.TestCase):
         self.assertIsNone(data["first"]["ground_mps"])
         json.dumps(data, allow_nan=False)
 
+    def test_bad_number_cannot_establish_a_stop(self):
+        for bad in ("1e-999", "0.00001", "0e10"):
+            data = sample(row(.05), row(.25, True), row(.45, ground_mps=bad))
+            self.assertIsNone(data["last"]["ground_mps"])
+            self.assertEqual(data["events"][-1]["kind"], "contact")
+        self.assertIsNone(r3.number("1e-999"))
+        self.assertEqual(r3.number("-0.0e+30"), 0)
+        self.assertEqual(r3.number("1.5e-2"), .015)
+
     def test_life_and_surface_disagreement(self):
         data = sample(row(.05, a12=-.2, a16=-.2), row(.25, a11=.3, life=14))
         self.assertEqual(data["min_life"], 14)
@@ -152,7 +182,7 @@ class PassiveLog(unittest.TestCase):
         data = r3.scan([BANNER, START, row(.05), *cockpit(), "CHAT: " + START,
                         "CHAT: " + BANNER, "CHAT: " + cockpit()[0]])
         self.assertEqual(len(data.runs), 1)
-        self.assertEqual(len(data.versions), 1)
+        self.assertEqual(data.version, "2.9.28.26385")
         self.assertFalse(data.ambiguous_panel)
         self.assertIn("No time history", str(r3.summarize(data, "runway")["issues"]))
         with self.assertRaisesRegex(r3.LogError, "Damaged"):
@@ -164,11 +194,17 @@ class PassiveLog(unittest.TestCase):
                 sample(row(.05), row(.25), row(end))
 
     def test_ambiguous_panel(self):
-        for extra in [START, BANNER, *cockpit(), PANEL + "left tick=6"]:
+        for extra in [START, *cockpit(), PANEL + "left tick=6"]:
             log = r3.scan([BANNER, START, row(.05), *cockpit(), extra])
             data = r3.summarize(log, "runway", 1)
             self.assertEqual(data["cockpit"], {})
             self.assertIn("attribution", str(data["issues"]))
+
+    def test_reject_launch_header_after_observations(self):
+        for bad in ([BANNER, BANNER, START], [START, row(.05), BANNER, *cockpit()],
+                    [cockpit()[0], BANNER, START], [BANNER, START, row(.05), BANNER, row(.25)]):
+            with self.assertRaisesRegex(r3.LogError, "launch headers"):
+                r3.scan(bad)
 
     def test_single_launch_early_cockpit_and_invalid_values(self):
         early = cockpit()[0].replace("ias_ms=100", "ias_ms=nil").replace("fuel=2398", "fuel=0")
@@ -210,6 +246,7 @@ class CommandLine(unittest.TestCase):
         return text
 
     def test_full_match_and_no_side_effects(self):
+        self.b.write_bytes("\r\n".join(self.lines).replace("00:00:00", "00:15:00").encode("utf-8-sig"))
         before = {x: x.read_bytes() for x in self.a.parent.iterdir()}
         data = json.loads(self.call("--mission", "runway", self.a, self.b, "--json"))
         self.assertEqual(data["runs"]["A"], data["runs"]["B"])
@@ -217,6 +254,27 @@ class CommandLine(unittest.TestCase):
         self.assertFalse(data["needs_review"])
         self.assertTrue(all(d == 0 for row in data["cockpit_deltas"] for d in row["b_minus_a"].values()))
         self.assertEqual(before, {x: x.read_bytes() for x in self.a.parent.iterdir()})
+
+    def test_duplicate_copy_and_argument_order(self):
+        data = json.loads(self.call("--mission", "runway", self.a, "--run", 1, self.b,
+                                    "--other-run", 1, "--json", code=1))
+        self.assertIn("Byte-identical", str(data["review"]))
+        self.assertFalse(data["cockpit_deltas"])
+        self.call("--mission", "runway", self.a, self.b, self.a, code=2)
+        self.call("--mission", self.a, code=2)
+        self.call("--list", self.a, "--run", self.a, code=2)
+
+    def test_small_jitter_is_different_from_missed_coverage(self):
+        self.b.write_text("\n".join(self.lines).replace("0.0500", "0.0501").replace("0.2500", "0.2499"))
+        text = self.call("--mission", "runway", self.a, self.b)
+        self.assertNotIn("starts later", text)
+        self.assertNotIn("ends earlier", text)
+
+    def test_constant_life_difference_and_motion_against_a_stop(self):
+        self.b.write_text("\n".join(self.lines).replace("life=16", "life=12").replace("ground_mps=0", "ground_mps=5"))
+        out = self.call("--mission", "runway", self.a, self.b, code=1)
+        self.assertIn("Initial life", out)
+        self.assertIn("last ground speed", out)
 
     def test_other_run_must_be_real_and_distinct(self):
         for args in ((self.a, self.a), (self.a, "--other-run", 1), (self.a, "--run", 0),
@@ -226,17 +284,22 @@ class CommandLine(unittest.TestCase):
         self.call(self.a, code=2)
 
     def test_case_air_is_a_declaration_only(self):
-        self.a.write_text("\n".join([BANNER, OBSERVER + "air start",
-                                     row(.05, True, a0=0, a3=0, a5=0).replace("case=runway", "case=air"),
-                                     row(.25, True, a0=0, a3=0, a5=0).replace("case=runway", "case=air"),
-                                     *cockpit()]))
+        def trace(height):
+            samples = [row(t, True, a0=0, a3=0, a5=0, alt_m=height) for t in (.05, .25)]
+            return "\n".join([BANNER, OBSERVER + "air start", *samples, *cockpit()]).replace("case=runway", "case=air")
+        self.a.write_text(trace(1500))
         self.call("--mission", "runway", self.a, code=2)
         self.call("--mission", "air", self.a, self.b, code=2)
         air = json.loads(self.call("--mission", "air", self.a, "--json"))
-        approach = json.loads(self.call("--mission", "approach", self.a, "--json"))
+        approach = json.loads(self.call("--mission", "approach", self.a, "--json", code=1))
         self.assertNotEqual(air["declared_mission"], approach["declared_mission"])
-        self.assertEqual(air["runs"], approach["runs"])
-        self.assertIn("shared", self.call("--mission", "approach", self.a))
+        self.assertEqual(air["runs"]["A"]["case"], approach["runs"]["A"]["case"])
+        self.assertIn("world altitude", str(approach["runs"]["A"]["issues"]))
+        self.b.write_text(trace(250))
+        self.assertIn("shared", self.call("--mission", "approach", self.b))
+        mixed = json.loads(self.call("--mission", "air", self.a, self.b, "--json", code=1))
+        self.assertIn("Initial altitudes", str(mixed["review"]))
+        self.assertFalse(mixed["cockpit_deltas"])
 
     def test_multiple_starts_and_explicit_reload(self):
         self.a.write_text("\n".join(self.lines + [START, row(.05, life=15), *cockpit()]))
@@ -310,6 +373,34 @@ class CommandLine(unittest.TestCase):
         for field in ("gear_down_in_air", "moving_after", "zero_after_roll"):
             self.assertIsNone(run["circuit_samples_s"][field])
         self.assertEqual(run["events"][-1]["kind"], "ground_zero")
+
+    def test_documented_contact_example(self):
+        self.a.write_text(runway_trace())
+        self.b.write_text(runway_trace("up_at_contact"))
+        args = ["--mission", "runway", "--circuit", self.a]
+        self.assertIn("contact observed [21.05, 22.05] s | gear down 1/1/1", self.call(*args))
+        pair = json.loads(self.call(*args, self.b, "--json", code=1))
+        for run in pair["runs"].values():
+            self.assertEqual(run["occupied"], 381)
+            touch = run["events"][1]
+            self.assertEqual((touch["kind"], touch["from_s"], touch["to_s"]), ("contact", 21.05, 22.05))
+        self.assertEqual(pair["runs"]["B"]["events"][1]["legs"], [0, 0, 0])
+        self.assertEqual(pair["runs"]["B"]["min_life"], 13)
+        self.assertIn("life decreased", str(pair["runs"]["B"]["issues"]))
+
+    def test_gear_up_during_roll_and_later_taxi(self):
+        self.a.write_text(runway_trace())
+        args = ["--mission", "runway", "--circuit", self.a, self.b, "--json"]
+        self.b.write_text(runway_trace("up_in_roll"))
+        b = json.loads(self.call(*args, code=1))["runs"]["B"]
+        self.assertIn("on ground at 26.0500", str(b["issues"]))
+        self.assertEqual(b["events"][1]["gear"], "down")
+        self.assertEqual(b["last"]["gear"], "down")
+        self.b.write_text(runway_trace("taxi"))
+        b = json.loads(self.call(*args, code=1))["runs"]["B"]
+        self.assertEqual(b["events"][2]["to_s"], 22.05)
+        self.assertIsNone(b["circuit_samples_s"]["moving_after"])
+        self.assertIsNone(b["circuit_samples_s"]["zero_after_roll"])
 
     def test_no_cross_version_deltas(self):
         for header in ("", BANNER.replace("2.9", "3.0")):

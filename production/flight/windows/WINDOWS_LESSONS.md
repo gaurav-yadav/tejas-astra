@@ -15,7 +15,7 @@ The [flight software notice](phase7/Mods/aircraft/TejasV80/NOTICE-flight.txt) cr
 | An airborne start or a screenshot just after loading | Observe the runway start long enough to check tyre contact, motion, braking and damage. Test departure and the return to ground in one session. |
 | A log with no `TEJAS_V80_OBS` start | Verify the [mission and launch order](VALIDATION.md#read-the-right-evidence) before using the [saved log reader](LOG_CHECK.md). A missing observer leaves the run unclassified. |
 
-The historical Windows checklist at `985a1b58` predates this package. Start from [current main](../../../WINDOWS_START.md). A successful [source check](start.py) covers the earlier Mac inputs and V80 file. Verify the actual player files separately.
+The historical Windows checklist at `985a1b58` predates this package. Start from [current main](../../../WINDOWS_START.md). A successful [source check](start.py) covers the earlier Mac inputs and V80 file. [Verify the actual player files](LOG_CHECK.md#verify-the-two-r3-folders) separately.
 
 ## Two readings from the actual Windows cockpit
 

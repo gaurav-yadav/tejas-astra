@@ -15,6 +15,9 @@ class LogError(ValueError):
 
 
 CASES = {"runway": "runway", "air": "air", "approach": "air"}
+# Player-unit alt fields in the two .miz files. Only a check for swapped runs.
+AIR_STARTS_M = {"air": 1500, "approach": 250}
+AIR_START_SEPARATION_M = AIR_STARTS_M["air"] - AIR_STARTS_M["approach"]
 TICKS = {"left": (1, 250, 500, 750), "right": (1, 100, 300)}
 SURFACES = ("a11", "a12", "a15", "a16", "a17")
 LEGS = ("a0", "a3", "a5")
@@ -27,13 +30,16 @@ VERSION = re.compile(PREFIX + r"(?:APP|DCS)" + THREAD + r":\s*DCS/([0-9]+(?:\.[0
 OBS = re.compile(PREFIX + r"(?:(?i:scripting)" + THREAD + r":\s*)?TEJAS_V80_OBS\b(.*)")
 SCENARIO = re.compile(r"\s+case=(runway|air)\s+(.+)")
 PANEL = re.compile(PREFIX + r"TEJAS_V80_COCKPIT" + THREAD + r":?\s+(left|right)\s+(.+)")
-NUMBER = re.compile(r"[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?")
+NUMBER = re.compile(r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?")
+OBS_NUMBER = re.compile(r"-?[0-9]+(?:\.[0-9]{1,4})?")
 
 
 def number(token, low=-math.inf, high=math.inf):
     if not token or len(token) > 48 or not NUMBER.fullmatch(token):
         return None
     value = float(token)
+    if value == 0 and re.search("[1-9]", token.lower().partition("e")[0]):
+        return None  # Underflow cannot establish a real zero.
     if math.isfinite(value) and low <= value <= high:
         return value
     return None
@@ -47,6 +53,14 @@ def fields(payload):
             return {}
         data[key] = value
     return data
+
+
+def observation(token, low=-math.inf, high=math.inf):
+    # The mission prints fixed-point numbers to four places. Only the cockpit
+    # devices use tostring(), which can legitimately emit scientific notation.
+    if token and len(token) <= 48 and OBS_NUMBER.fullmatch(token):
+        return number(token, low, high)
+    return None
 
 
 def gear_state(positions):
@@ -72,7 +86,7 @@ class Run:
             self.rows.append(None)
             return
         data = fields(payload)
-        t = number(data.get("t"), 0)
+        t = observation(data.get("t"), 0)
         if t is None:
             self.issues.add("Unreadable observer sample or missing time.")
             self.rows.append(None)
@@ -86,15 +100,15 @@ class Run:
             self.issues.add("Some samples lack a confirmed occupied seat.")
             return
         row["air"] = {"true": True, "false": False}.get(data.get("air"))
-        row["life"] = number(data.get("life"), 0)
-        row["ground_mps"] = number(data.get("ground_mps"), 0)
-        row["climb_mps"] = number(data.get("climb_mps"))
-        row["world_alt_m"] = number(data.get("alt_m"))
-        row["agl_m"] = number(data.get("agl_m"))
-        row["legs"] = [number(data.get(key), 0, 1) for key in LEGS]
+        row["life"] = observation(data.get("life"), 0)
+        row["ground_mps"] = observation(data.get("ground_mps"), 0)
+        row["climb_mps"] = observation(data.get("climb_mps"))
+        row["world_alt_m"] = observation(data.get("alt_m"))
+        row["agl_m"] = observation(data.get("agl_m"))
+        row["legs"] = [observation(data.get(key), 0, 1) for key in LEGS]
         row["gear"] = gear_state(row["legs"])
         for key in SURFACES:
-            row[key] = number(data.get(key), -1, 1)
+            row[key] = observation(data.get(key), -1, 1)
 
     def identity(self, index):
         times = [row["t"] for row in self.rows if row]
@@ -124,7 +138,7 @@ CHANNELS = {
 @dataclass
 class Log:
     runs: list = field(default_factory=list)
-    versions: list = field(default_factory=list)
+    version: str = None
     panel: dict = field(default_factory=dict)
     orphan: bool = False
     ambiguous_panel: bool = False
@@ -150,7 +164,7 @@ class Log:
     def cockpit(self, issues):
         # A cockpit may log before the mission script starts. The device ticks
         # include no run identifier, so never splice them at observer markers.
-        if len(self.runs) != 1 or len(self.versions) > 1 or self.orphan or self.ambiguous_panel:
+        if len(self.runs) != 1 or self.orphan or self.ambiguous_panel:
             issues.add("Cockpit attribution ambiguous. Use one fresh launch per log.")
             return {}
         for side, ticks in TICKS.items():
@@ -171,7 +185,9 @@ def scan(lines):
         if "DCS/" in line:
             version = VERSION.match(line.strip())
             if version:
-                log.versions.append(version[1])
+                if log.version or log.runs or log.panel or log.orphan:
+                    raise LogError("Multiple or late DCS launch headers. Use one original log per launch.")
+                log.version = version[1]
         if "TEJAS_V80_" not in line:
             continue
         line = line.strip()
@@ -226,7 +242,12 @@ def circuit_samples(rows, occupied, gaps, issues):
 
     stationary = before[0]["t"] if before[0]["ground_mps"] == 0 else None
     up = first(flying, "gear", lambda g: g == "up")
+    # Movement after the first recorded zero could be a later taxi, never
+    # substitute it for the missing landing roll.
     rollout = first(after, "ground_mps", lambda v: v > 0)
+    stop = first(after, "ground_mps", lambda v: v == 0)
+    if rollout is None or (stop is not None and rollout > stop):
+        rollout = stop = None
     evidence = dict(
         initial_zero=stationary,
         moving_before=first(before, "ground_mps", lambda v: v > 0, stationary),
@@ -235,7 +256,7 @@ def circuit_samples(rows, occupied, gaps, issues):
         gear_down_in_air=first(flying, "gear", lambda g: g == "down", up) if up is not None else None,
         ground_again=after[0]["t"] if after else None,
         moving_after=rollout,
-        zero_after_roll=first(after, "ground_mps", lambda v: v == 0, rollout) if rollout is not None else None,
+        zero_after_roll=stop,
     )
     missing = [name for name, t in evidence.items() if t is None]
     if missing:
@@ -259,11 +280,9 @@ def summarize(log, mission, index=None, circuit=False):
     issues = run.issues.copy()
     if log.orphan:
         issues.add("Unassigned observer rows before the first start.")
-    if not log.versions:
+    if not log.version:
         issues.add("DCS launch header missing. Verify the version manually.")
-    elif len(log.versions) > 1:
-        issues.add("Multiple DCS launch headers. Use separate logs.")
-    result["dcs"] = log.versions[0] if len(log.versions) == 1 else None
+    result["dcs"] = log.version
     result["cockpit"] = log.cockpit(issues)
     events, states, occupied = [], [], []
     gaps = []
@@ -318,6 +337,13 @@ def summarize(log, mission, index=None, circuit=False):
             issues.add("First airborne flag differs from the declared start.")
         if occupied[0]["gear"] != ("down" if mission == "runway" else "up"):
             issues.add("First visible gear state differs from the declared start.")
+        height = occupied[0]["world_alt_m"]
+        if mission in AIR_STARTS_M and height is not None:
+            if abs(height - AIR_STARTS_M[mission]) >= AIR_START_SEPARATION_M / 2:
+                issues.add("Initial world altitude far from the declared air start. Check the mission file.")
+    raised = next((r for r in occupied if r["air"] is False and r["gear"] in ("up", "transit")), None)
+    if raised:
+        issues.add(f'Visible gear not fully down on ground at {raised["t"]:.4f} s. Review ground travel.')
     if gaps:
         issues.add("Observer cadence gap. Review the missing interval.")
     if len(occupied) == 1:

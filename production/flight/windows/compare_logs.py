@@ -1,5 +1,6 @@
 """Offline evidence check for one or two saved TejasV80 R3 DCS logs."""
 import argparse
+import filecmp
 import json
 from pathlib import Path
 import sys
@@ -14,6 +15,12 @@ LIMITS = ("Manual review still required for pilot inputs, a continuous circuit a
           "Cockpit ticks and observer times are separate.")
 
 
+class Parser(argparse.ArgumentParser):
+    def error(self, message):
+        # Default argparse diagnostics may include users' full Saved Games paths.
+        raise r3.LogError("Invalid arguments. Use --help for missions, options and file order.")
+
+
 def differences(a, b):
     """Return review cues, never a score or an aircraft performance verdict."""
     notes, deltas = [], []
@@ -21,16 +28,25 @@ def differences(a, b):
         return ["Comparison withheld. Both runs need occupied samples."], deltas
     if a["dcs"] != b["dcs"] or not a["dcs"]:
         return ["Comparison withheld. Verify matching DCS versions."], deltas
-    if b["last"]["t"] < a["last"]["t"]:
+    if a["last"]["t"] - b["last"]["t"] > 0.01:
         notes.append("B ends earlier. Check coverage before comparing events.")
-    if b["first"]["t"] > a["first"]["t"]:
+    if b["first"]["t"] - a["first"]["t"] > 0.01:
         notes.append("B starts later. Compare the first occupied samples.")
+    alt_a, alt_b = a["first"]["world_alt_m"], b["first"]["world_alt_m"]
+    if None not in (alt_a, alt_b) and abs(alt_a - alt_b) >= r3.AIR_START_SEPARATION_M / 2:
+        return ["Comparison withheld. Initial altitudes differ widely. Verify both mission files."], deltas
     if b["first"]["air"] != a["first"]["air"]:
         notes.append("Initial airborne flags differ. Check mission identity.")
     if b["first"]["gear"] != a["first"]["gear"]:
         notes.append("Initial gear states differ.")
     if b["last"]["gear"] != a["last"]["gear"]:
         notes.append("Final gear states differ. Check the end of each observation window.")
+    if b["first"]["life"] != a["first"]["life"]:
+        notes.append("Initial life values differ. Check both starting states.")
+    for when in ("first", "last"):
+        sa, sb = a[when]["ground_mps"], b[when]["ground_mps"]
+        if None not in (sa, sb) and (sa == 0) != (sb == 0):
+            notes.append(f"Only one {when} ground speed reads zero. Check coverage and motion.")
     for kind in ("airborne", "contact", "ground_zero"):
         observed_a = sum(e["kind"] == kind for e in a["events"])
         observed_b = sum(e["kind"] == kind for e in b["events"])
@@ -95,7 +111,14 @@ def report(args):
         if same and a["run"] == b["run"]:
             raise r3.LogError("Both selections refer to the same run.")
         runs["B"] = b
-        notes, deltas = differences(a, b)
+        try:
+            duplicate = a["run"] == b["run"] and filecmp.cmp(args.log, args.other, shallow=False)
+        except OSError:
+            raise r3.LogError("Cannot compare both saved files.") from None
+        if duplicate:
+            notes.append("Comparison withheld. Byte-identical copies of the same selected run.")
+        else:
+            notes, deltas = differences(a, b)
     return dict(declared_mission=f"TejasV80-{args.mission}.miz", runs=runs,
                 review=notes, cockpit_deltas=deltas, limits=LIMITS,
                 needs_review=bool(notes or any(r["issues"] for r in runs.values())))
@@ -165,7 +188,7 @@ def text_report(data):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+    parser = Parser(description=__doc__, allow_abbrev=False)
     parser.add_argument("log", type=Path, help="local copy of dcs.log (A)")
     parser.add_argument("other", type=Path, nargs="?", help="optional second log (B)")
     parser.add_argument("--list", action="store_true", help="show observer starts in one file")
@@ -174,8 +197,8 @@ def main(argv=None):
     parser.add_argument("--run", type=int, help="observer start in A, counting from 1")
     parser.add_argument("--other-run", type=int, help="observer start in B, counting from 1")
     parser.add_argument("--json", action="store_true", help="print structured data only")
-    args = parser.parse_args(argv)
     try:
+        args = parser.parse_intermixed_args(argv)
         data = report(args)
     except r3.LogError as exc:
         print("Log check:", exc, file=sys.stderr)
