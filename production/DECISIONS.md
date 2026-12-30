@@ -2,7 +2,7 @@
 
 [Project guide](../README.md) · [Current status and chronology](PROGRESS.md) · [Registry](COMPONENT_REGISTRY.json) · [QA record](QA_REPORT.md)
 
-Read these decisions in date order. Later decisions supersede earlier scope and approval statements. The working file is [V80](../Tejas-Mk1.blend). P5-r04 is the last exterior pass on record. Runtime acceptance is open.
+Read these decisions in date order. Later decisions supersede earlier scope and approval statements. See the [production plan](MASTER_PLAN.md) for the current art parent and Windows control. P5-r04 is the last exterior pass on record. Runtime acceptance is open.
 
 ## Original setup · 16 December 2026
 
@@ -74,3 +74,7 @@ The [T01 finish study](evidence/texture-t01/README.md) shares the r45 parent. It
 The [V80 record](evidence/mk1-exterior/log/V80.md) identifies the one packed master. [H01 and V1c](evidence/mk1-exterior/BASE.md) are comparison points. The optional [complete aircraft preview](evidence/cockpit-07/ASSEMBLY.md) reproduces the 28 December cockpit at `6f1636a3` on an isolated copy. Keep the exterior and Studio bound to V80. Stronger wear tests remain outside the selected appearance.
 
 Start [Windows work](../WINDOWS_START.md) on main. Test the stock control first. Keep the separate player, export and first-flight checks open until each has direct evidence. The Mac preview provides no simulator result.
+
+## 30 December 2026 · Separate the V93 artwork and V80 control
+
+Use the [complete V93 aircraft](flight/visual/cockpit-31/README.md) for new art and the [current Studio walkthrough](flight/studio/TOUR.md). This supersedes the earlier Studio instruction. Preserve the root V80 and the [V80 Phase 7 R3](flight/windows/phase7/README.md) player package for comparison. Reviewers identify the source revision of each image. A V92 control view or an R3 screenshot cannot verify a V93 conversion.

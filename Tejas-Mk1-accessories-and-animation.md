@@ -4,7 +4,7 @@
 
 [Project guide](README.md) · [Main visual specification](Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md) · [Numbered photo guide](Tejas-Mk1-photo-guide.html) · [P5 poses](production/evidence/P5-r04/review.html#poses) · [Review findings](production/evidence/P5-r04/review.md)
 
-**Working aircraft.** [V80](Tejas-Mk1.blend) retains the [32 named actions](production/flight/windows/MOTION.md) and the 673-frame [presentation](README.md#open-the-aircraft). The [motion record](production/flight/MAC_MOTION.md) covers the later gear and canopy changes, moving upper brakes, cockpit test screens and outer wing tips. On rollout the plates rise at 577–601, hold through 625 and close by 657. The final parked frame is 673.
+**Motion baseline.** [V80](Tejas-Mk1.blend) retains the [32 named actions](production/flight/windows/MOTION.md) and the 673-frame [presentation](README.md#open-the-aircraft). The [motion record](production/flight/MAC_MOTION.md) covers the later gear and canopy changes, moving upper brakes, cockpit test screens and outer wing tips. On rollout the plates rise at 577–601, hold through 625 and close by 657. The final parked frame is 673. For new art follow the [current parent and review process](production/MASTER_PLAN.md).
 
 **P5 archive.** P5-r04 has a 601-frame visual study at 24 fps. The tank pair is hidden by default. The empty seat remains visible through the glass. Frame numbers describe this presentation. They give no real aircraft timings or simulator argument values.
 

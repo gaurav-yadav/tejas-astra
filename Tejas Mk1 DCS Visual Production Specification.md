@@ -10,7 +10,7 @@ This is the working visual brief for the single-seat Mk1 seen from outside. The 
 
 **Saved appearance.** Frame 1 is parked, wheels down, glass closed and seat empty. The canopy is open at 73. Frame 337 shows the gear stowed. “Clean” means the optional tank pair is off, independently of gear position. The angled projection beside the windscreen stays on the clean aircraft. Obscured lower surfaces remain interpretations. The [H01 cockpit](production/evidence/hardware-h01/review.html#pilot/used/original) uses synthetic indications. Its [DCS connections](production/flight/cockpit/CONNECTIONS.md) remain untested. Pilot artwork, weapons and internal engineering are outside this brief.
 
-**Working aircraft.** [V80](Tejas-Mk1.blend) is the packed exterior source. Compare the [latest revisions](production/evidence/mk1-exterior/README.md) and [optional Phase 7 finish](production/evidence/cockpit-07/ASSEMBLY.md) separately from the P5 review.
+**Artwork and control.** Start authorized changes on a copy of the [current integrated aircraft](production/MASTER_PLAN.md). [V80](Tejas-Mk1.blend) remains the pinned exterior and Windows control. Compare the [exterior revisions](production/evidence/mk1-exterior/README.md) and [Phase 7 finish](production/evidence/cockpit-07/ASSEMBLY.md) separately from the P5 review.
 
 **20 December · Historical selection.** [H01](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) adds the [service panel and metal finish](production/evidence/hardware-h01/QA.md#secondary-exterior-samples) to r45 and retains the [landing evidence](References/Airbrakes-19/README.md). Both perforated upper air brakes open on rollout and return flush at frame 657. The [timeline](README.md#open-the-aircraft) covers the full 673-frame presentation. The P5 comparisons below record an earlier exterior.
 
@@ -145,7 +145,7 @@ Judge a neutral daylight master against A and C, then use B and D to test the sa
 
 ## 5 · Object organisation and movement studies
 
-Follow the project-local [vehicle](.agents/skills/vehicle-artist/SKILL.md), [hard-surface](.agents/skills/hard-surface/SKILL.md), [Blender](.agents/skills/blender-modeler/SKILL.md), [retopology](.agents/skills/retopology/SKILL.md) and [QA](.agents/skills/qa-review/SKILL.md) guidance. The [CAD skill](.agents/skills/cad/SKILL.md) covers a separate modelling workflow. Only its discipline of keeping disputed dimensions explicit is relevant.
+Use the [project task guide](production/MASTER_PLAN.md#local-guidance-by-task) and [review rules](production/QUALITY_GATES.md). The imported [vehicle](.agents/skills/vehicle-artist/SKILL.md), [hard-surface](.agents/skills/hard-surface/SKILL.md), [Blender](.agents/skills/blender-modeler/SKILL.md), [retopology](.agents/skills/retopology/SKILL.md) and [QA](.agents/skills/qa-review/SKILL.md) guides supply optional techniques. Their tool setup and verdicts do not govern this project. From the [CAD guide](.agents/skills/cad/SKILL.md) use only the convention of marking disputed dimensions explicitly.
 
 - Keep references, approved blockout, editable geometry, cutters, review cameras and export copies separate. Example names are `SM_TJ_Body`, `SM_TJ_Canopy`, `SM_TJ_Wing_L`, `SM_TJ_GearMain_R` and `M_TJ_Paint`. Use side suffixes consistently. Preserve a revision before applying modifiers.
 - Mirror primary masses early. Protect the root, lip, glazing and rim with deliberate contour loops. Use local bevels where an edge catches a real highlight. Keep cutters live and out of export. Check weighted normals on flat hard panels and continuous shading on the compound shell.
@@ -204,7 +204,7 @@ Review captures at approximately 1200, 600, 250 and 100 pixels of projected airc
 
 ## 8 · Review gates and outstanding decisions
 
-**Current verdict.** P5-r04 passed independent exterior review and was selected as the working file. Motion was reviewed as a visual study. [Formal production gates](production/QUALITY_GATES.md), [registered reviews](production/COMPONENT_REGISTRY.json) and the [current findings](production/evidence/P5-r04/review.md) govern acceptance. The prompts below help examine a revision. The runtime checks still need evidence.
+**Exterior record.** P5-r04 is the last accepted exterior pass. Motion was reviewed as a visual study. [Formal production gates](production/QUALITY_GATES.md), [registered reviews](production/COMPONENT_REGISTRY.json) and the [P5 findings](production/evidence/P5-r04/review.md) govern acceptance. The prompts below help examine a revision. The runtime checks still need evidence.
 
 | Review area | Evidence to examine |
 |---|---|
