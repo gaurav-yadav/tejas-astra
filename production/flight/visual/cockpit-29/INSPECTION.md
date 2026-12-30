@@ -76,3 +76,7 @@ tejas_v92_capture power "$V/power_views.py" 1700 36 slot{0..3}.day slot{5..8}.da
 ```
 
 For a release, first inspect the new PNGs and corresponding JSON files. In a separate publication checkout, passing `--renders "$D/extra"` to `inspection.py` or `--renders "$D/power"` to `power_gallery.py` updates the relevant images and receipt. A freshly rendered frame can differ from an earlier one. Keep original evidence intact when making a new study.
+
+## Presentation renders
+
+The [six V92 portraits](../../../evidence/cockpit-29/portraits/README.md) show the approved cockpit studies in warm daylight with the canopy open. Use the [photo viewer](../../../evidence/cockpit-29/portraits/index.html#quarter) for a tour or the [render instructions](../../../evidence/cockpit-29/portraits/README.md#how-the-views-were-made) to reproduce the views on a separate copy.

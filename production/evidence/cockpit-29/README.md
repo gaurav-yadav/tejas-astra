@@ -84,3 +84,9 @@ The [fit](../../flight/visual/cockpit-08/cameras.py) used the four corners of ea
 **Throttle travel.** Move the slider or use the arrow keys to step between nine visual positions. Three of the eighteen images come from the main comparison. Fifteen were captured for this check. The [seated angle](travel.html#4) keeps all six key legends readable in the original images at every stop. The grip increasingly hides the pale end and is partly cropped toward full travel. From above, the grip hides the lower row at intermediate positions and all six legends by [three quarters](travel.html#6/keys). The cameras and original scale matter. The sweep illustrates visibility along the model track. It does not calibrate an input axis or establish an aircraft dimension.
 
 The controls, both footwells, belt, sidewalls and arch were independently reviewed in the extra views. Daylight and raking light help distinguish folds from painted wear. The fit to the real aircraft remains approximate.
+
+## Cockpit portraits
+
+[Six stills in warm sun](portraits/README.md) · [Open the interactive viewer](portraits/index.html#quarter)
+
+All six images use this V92 aircraft with the canopy up. The overview shows the seat and both decks at once. Choose **Show pins** to step into the panel, throttle, switches, footwells or harness. These views use different light and lenses from the matched comparisons.
