@@ -80,3 +80,35 @@ TMPDIR="$d" "production/flight/studio/Open Tejas Studio.command" --v91 --test --
   > "$g/qa/launcher.out" 2> "$g/qa/launcher.err"
 .venv/bin/python -B production/flight/studio/check_selection.py V91 --capture "$g/qa"
 ```
+
+## Matched Cycles comparison
+
+[Camera groups](sight_views.py) define 41 comparisons. 17 before images come directly from the V90 comparison. The other 24 views require new renders of both files. Each pair uses the same camera, lighting and sampling. The seven new detail captures must match the full pose, output size and focal length of the declared camera. Day and night images must retain the same camera with different lighting, including the panel.
+
+The five R3 comparisons use a fitted viewpoint and different look directions. The game lens and lighting remain approximate. The simulator captures show V80 Phase 7.
+
+After the saved-file checks, run the first line below to verify the [published gallery](sight_gallery.py). The remaining lines recapture one group from the same aircraft in a new directory. Metal groups are `pilot seated outside light shade bank right feet cloth`. CPU groups are `reveal bolster hood toes`. Use the same device for both sides of each pair.
+
+```sh
+"$PY" -B "$V/sight_gallery.py"
+group=hood
+output=$(mktemp -d "$D/sight-XXXXXX")
+args=("${(@f)$("$PY" -B -c 'import sys;sys.path.insert(0,sys.argv[1]);import sight_views as v;w,n,j=v.GROUPS[sys.argv[2]];print(w,n,*j,sep="\n")' "$V" "$group")}")
+driver="$F/cockpit-12/art_views.py"
+case "$group" in
+  reveal|bolster|hood) driver="$V/sight_views.py";;
+  toes|outside|shade|right|cloth) driver="$F/cockpit-14/station_views.py";;
+esac
+device=()
+case "$group" in
+  pilot|seated|outside|light|shade|bank|right|feet|cloth) device=(--cycles-device METAL);;
+esac
+for side in before after; do
+  src="$D/V90.blend"
+  if [ "$side" = after ]; then src="$D/trial.blend"; fi
+  "$B" -b --factory-startup --disable-autoexec "$src" -t 3 --python-exit-code 1 \
+    -P "$driver" -- "$output/$side" $args $device
+done
+```
+
+For each pair open the two PNGs and check the corresponding JSON records for source, pose, lighting and sample count. A fresh render can differ from a historical capture. The optional `--renders` argument of [the gallery checker](sight_gallery.py) takes a **complete** folder of original captures and replaces tracked evidence. Only use it in a dedicated working copy when publishing a new comparison.
