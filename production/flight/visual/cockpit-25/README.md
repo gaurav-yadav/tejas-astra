@@ -86,3 +86,36 @@ TMPDIR="$d" "production/flight/studio/Open Tejas Studio.command" --v90 --test --
   > "$g/qa/launcher.out" 2> "$g/qa/launcher.err"
 .venv/bin/python -B production/flight/studio/check_selection.py V90 --capture "$g/qa"
 ```
+
+## Matched Cycles comparison
+
+[Camera groups](arch_views.py) define 37 pairs. [Verify the saved gallery](arch_gallery.py) with the first command below after the saved-file checks above. The viewer links 17 before images directly to the V89 gallery. The 20 other comparisons have new originals for both versions. The five simulator views all use the same fitted eye, with different view directions and fields of view. The framing is approximate.
+
+The two high views reuse the [R32 camera record](../../../evidence/mac-visual-r32/captures.json). Its positions are relative to the aircraft. The [C08 renderer](../cockpit-08/render.py) stores the camera in world space. In both saved aircraft the root at frame 1 has identity axes and a Z translation of −0.266 in model units. An early check compared the two coordinate systems directly. Applying the parked transform gives a maximum matrix element difference below 0.00000013 for A2 and A3, with equal focal lengths. This tests the Blender cameras only. The source optics remain estimates.
+
+The rest of this example recaptures a group of pairs from the published artwork, using a fresh folder and one background Blender session per aircraft. Run the existing shell setup first. Set `group` to one of the keys in `GROUPS`. The published Metal groups are `pilot seated outside light shade offset travel`. The CPU groups are `elbow lining follow`.
+
+```sh
+"$PY" -B "$V/arch_gallery.py"
+"$PY" -B -m unittest discover -s "$V" -p test_arch_gallery.py
+group=elbow
+output=$(mktemp -d "$D/arch-XXXXXX")
+args=("${(@f)$("$PY" -B -c 'import sys;sys.path.insert(0,sys.argv[1]);import arch_views as v;w,n,j=v.GROUPS[sys.argv[2]];print(w,n,*j,sep="\n")' "$V" "$group")}")
+driver="$F/cockpit-12/art_views.py"
+case "$group" in
+  offset|elbow|lining|travel|follow) driver="$V/arch_views.py";;
+  outside|shade) driver="$F/cockpit-14/station_views.py";;
+esac
+device=()
+case "$group" in
+  pilot|seated|outside|light|shade|offset|travel) device=(--cycles-device METAL);;
+esac
+for side in before after; do
+  src="$D/V89.blend"
+  if [ "$side" = after ]; then src="$D/trial.blend"; fi
+  "$B" -b --factory-startup --disable-autoexec "$src" -t 3 --python-exit-code 1 \
+    -P "$driver" -- "$output/$side" $args $device
+done
+```
+
+For each pair open the two PNGs and check the corresponding JSON records for source, pose, lighting and sample count. A fresh render can differ from a historical capture. The optional `--renders` argument of [the gallery checker](arch_gallery.py) takes a **complete** folder of original captures and replaces tracked evidence. Only use it in a dedicated working copy when publishing a new comparison.
