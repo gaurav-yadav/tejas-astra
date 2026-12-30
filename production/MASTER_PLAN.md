@@ -1,6 +1,6 @@
 # Tejas Mk1 · Production desk
 
-**Working baseline.** Match the complete [V93](art/Tejas-Mk1/Tejas-Mk1-V93.blend) to its [manifest](evidence/cockpit-31/manifest.json) before starting new artwork on a separate copy. Keep [V80](../Tejas-Mk1.blend) pinned for the [exterior log](evidence/mk1-exterior/README.md), earlier builders and Windows control case. The [game module](flight/windows/phase7/README.md) is R3. See the [project guide](../README.md), [V93 comparisons](evidence/cockpit-31/README.md) and [archive](history/index.html#mac). The user requested a reviewed change on main at each milestone.
+**Working baseline.** Match the complete [V93](art/Tejas-Mk1/Tejas-Mk1-V93.blend) to its [manifest](evidence/cockpit-31/manifest.json) before starting new artwork on a separate copy. Keep [V80](../Tejas-Mk1.blend) pinned for the [exterior log](evidence/mk1-exterior/README.md), earlier builders and Windows control case. The [game module](flight/windows/phase7/README.md) is V80 Phase 7 R3. See the [project guide](../README.md), [V93 comparisons](evidence/cockpit-31/README.md) and [archive](history/index.html#mac).
 
 **What the passes mean.** The single-seat exterior passed P5. P6 remains open for runtime evidence, including LODs, reloads, viewer and simulator checks. P7 covers selective polish. The [flight roadmap](flight/ROADMAP.md) proposes a separate series of playable versions starting at v0.1. Neither a plan nor a cockpit preview advances an exterior gate. Follow the [project rules](../AGENTS.md) and work only within the requested scope.
 
@@ -8,38 +8,55 @@ From the project root run `.venv/bin/python -B production/check.py` on the origi
 
 ## Three roles, one scene owner
 
-| Project agent | Default | Assignment |
+| Project agent | Default | Responsibility |
 |---|---|---|
-| `aircraft_director` | Astra 6.3 High | Coverage, shared visual choices, risk triage and pass recommendations |
-| `aircraft_artist` | Sol 6.2 High | Bounded art tasks and isolated deliverables, including materials and movement plans |
-| `aircraft_reviewer` | Terra 6.1 High | Local photo comparisons and independent review of integrated captures |
+| [aircraft_director](../.codex/agents/aircraft_director.toml) | Astra 6.3 High | Advise on scope, dependencies, conflicting evidence and readiness |
+| [aircraft_artist](../.codex/agents/aircraft_artist.toml) | Sol 6.2 High | Prepare a visual proposal or code in assigned isolated files |
+| [aircraft_reviewer](../.codex/agents/aircraft_reviewer.toml) | Terra 6.1 High | Audit sources or independently inspect the candidate, package or saved runs |
 
-The main session normally performs the director's duties. Only it may integrate into Blender after the user authorizes scene work. A delegated director advises only. Agent instructions are conventions, not technical locks. Custom profiles under `.codex/agents/` configure delegated roles and do not switch the main chat model. If role discovery is unavailable, the coordinator can read the profiles and follow the same workflow. Label solo checks as self-review, never independent approval.
+The main session normally directs, resolves conflicts and integrates. Only it handles shared records, Git writes and authorized Blender work. A delegated director advises only. Profiles configure delegates without switching the main chat model. These rules rely on the people and agents following them.
+
+If a role or skill is missing from discovery, open its linked file and give an available agent the same bounded assignment. Identify the actual reviewer. A solo check is self-review. An agent that helped make the candidate cannot give independent approval.
 
 ## Operating cycle
 
-1. Check the current request, [progress](PROGRESS.md) and registry. Planning and documentation leave Blender and production state untouched. When the user requests scene work, branch from the verified parent for that revision in an isolated project folder. Read the relevant local skills and specification sections.
-2. Identify the requested revision and its applicable gate. Give each active ID a proxy or a documented gap before a second refinement. Work in a maximum of two parallel packets plus the coordinator. A single bounded task needs no extra agent.
-3. Issue each packet with **pass, revision, IDs, allowed files, source views, expected result, stop condition and verification**. Never give workers overlapping write paths. A missing write scope means read-only. Use a first sweep of at most 20 minutes per group as a planning target. Park minor issues after one correction cycle.
-4. Artist and reviewer can prepare independent work concurrently, for example an isolated appearance plan and a photo evidence audit. The coordinator reconciles results into one revision. Final QA comes after integration, from a reviewer who did not author that revision.
-5. Run the checker, inspect actual evidence, record the verdict and reconcile the progress note. Carry major gaps into the next correction cycle in the same pass. Defer minor issues to the polish backlog. No autonomous passage beyond the user’s current scope.
+1. **Identify the decision.** Read the current request and relevant [progress entry](PROGRESS.md). Pin the input and protect other revisions. Run the production checker before assigning exterior work. For a whole pass cover every due ID before polishing one area.
+2. **Split only independent work.** Use up to two concurrent assignments plus the coordinator. A single bounded task often needs no delegate. Prefer an economical reviewer for source triage or an offline check. An artist can work on a separate, already specified part meanwhile. Resolve material evidence gaps before dependent edits.
+3. **Give each assignment a short brief.** Use the fields below. Write paths must be disjoint. Return early if a missing input prevents a reliable answer. Respect the user's time limit and review stops. Report actual elapsed time once for parallel work.
+4. **Integrate and verify.** Recheck the parent before integration. Freeze the candidate, then have an independent reviewer inspect that version. Recheck affected evidence after a change. Store only project-owned results in Git. Keep local references, private logs and scratch files out.
+5. **Close the requested task.** Name the actual changes, evidence, remaining gaps and next decisive check. For an exterior gate follow [the recording rules](QUALITY_GATES.md#recording-a-pass). Other work leaves the registry alone. For authorized milestones, inspect the staged diff, describe the change in the commit, integrate the reviewed revision and verify the remote tip after pushing.
+
+### Assignment and return
+
+- **Question and target** — Decision, component IDs or scenario, file path and revision. For artwork identify the binary by its manifest or SHA-256. For a log identify the build, mission file and run.
+- **Scope** — Read-only by default. Name any allowed output files, protected parts, source views, expected result, checks and stop condition.
+- **Return** — Cite the artifact inspected, observed difference and uncertainty. Report changed files and method, tests run and skipped, and the smallest useful fix or retest. Identify each capture's actual revision and view. Inherited images give context only.
 
 ## Prompt examples
 
-- “Use $aircraft-director to compare the P5-r04 runway and climb evidence. Have aircraft_reviewer identify camera and variant limits. No Blender or file edits.”
-- “Plan the seated cockpit review against the flight roadmap. Have aircraft_artist identify the visible gaps and aircraft_reviewer audit the reference views. Return a brief only.”
-- “Use $aircraft-qa to review the latest integrated revision against the current gate. Return missing evidence and the three highest-impact fixes.”
+- “Check the seated view and both sill ends on V93. Identify what the supplied views establish about the side controls. Read-only.”
+- “Audit the published figure against its original source and the game setting. Preserve variant and configuration limits.”
+- “Check the R3 repository copy and list the runs in the supplied log. Say what remains unknown before a reload test. Keep all logs local.”
 
 ## Local guidance by task
 
-Use [aircraft-director](../.agents/skills/aircraft-director/SKILL.md) for planning and pass transitions, [reference-analyst](../.agents/skills/reference-analyst/SKILL.md) for evidence gaps and [aircraft-qa](../.agents/skills/aircraft-qa/SKILL.md) for review. Include the handoff fields above in each assignment.
+Start with [aircraft-director](../.agents/skills/aircraft-director/SKILL.md) for planning or a pass decision. Choose the guide for the actual question. Imported art guides supply techniques only. Follow project review criteria and scope throughout.
 
-| Pass | Guide | Project reference |
+| Question | Project skill | Start here |
+| --- | --- | --- |
+| Which source supports this claim? | [reference-analyst](../.agents/skills/reference-analyst/SKILL.md) | [Photo guide](../Tejas-Mk1-photo-guide.html) · [Published figures, pilot accounts and game settings](../WINDOWS_START.md#flight-research-and-tests) |
+| What can the seated pilot see? | [aircraft-cockpit](../.agents/skills/aircraft-cockpit/SKILL.md) | [Integrated cockpit](flight/visual/cockpit-31/README.md) · [Preserve the complete cockpit](flight/visual/cockpit-31/WINDOWS.md#preserve-the-complete-cockpit) |
+| What changed in the saved artwork? | [aircraft-qa](../.agents/skills/aircraft-qa/SKILL.md) | [Visual gates](QUALITY_GATES.md) · [Current captures](evidence/cockpit-31/README.md) |
+| Does the R3 copy match? What does the log show? | [dcs-evidence](../.agents/skills/dcs-evidence/SKILL.md) | [Package and log checks](flight/windows/LOG_CHECK.md) · [Windows test card](flight/windows/VALIDATION.md) |
+
+| Exterior pass | Project skill | Start here |
 | --- | --- | --- |
 | P1–P2 · Silhouette and primary forms | [aircraft-modeler](../.agents/skills/aircraft-modeler/SKILL.md) | [Scale and proportions](../Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md#2--scale-proportions-and-shape-approval) |
 | P3 · Secondary forms | [aircraft-detailing](../.agents/skills/aircraft-detailing/SKILL.md) | [Exterior part sheets](../Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md#3--exterior-part-sheets) |
 | P4 · Motion | [aircraft-animation](../.agents/skills/aircraft-animation/SKILL.md) | [Accessories and poses](../Tejas-Mk1-accessories-and-animation.md) |
 | P5 · Materials and complete exterior | [aircraft-materials](../.agents/skills/aircraft-materials/SKILL.md) | [Surface plan](../Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md#4--surface-colour-and-texture-plan) · [P5 findings](evidence/P5-r04/review.md) |
-| P6 · Runtime | [dcs-export](../.agents/skills/dcs-export/SKILL.md) | [LOD trials](../Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md#6--lod-and-performance-trials) · [Handoff and verification](../Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md#7--dcs-handoff-and-verification) |
+| P6 · Runtime art | [dcs-export](../.agents/skills/dcs-export/SKILL.md) | [LOD trials](../Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md#6--lod-and-performance-trials) · [Handoff and verification](../Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md#7--dcs-handoff-and-verification) |
 
 For P7 use only the guide needed to resolve an approved finding.
+
+Both Windows Git selections include the profiles and skills. See [flight testing](flight/WINDOWS.md#fresh-checkout) and [V93 artwork](flight/visual/cockpit-31/WINDOWS.md#choose-the-right-checkout) for what each omits. Some links require the [optional images](flight/visual/cockpit-31/WINDOWS.md#optional-review-images), full checkout or original research Mac. A missing local copy cannot support a visual verdict.

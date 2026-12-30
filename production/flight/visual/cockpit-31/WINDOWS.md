@@ -10,7 +10,7 @@ For an existing **clean main** use `git status --short --branch` followed by `gi
 
 If you only need the Blender file, use the [single download](https://github.com/gaurav-yadav/tejas-astra/blob/main/production/art/Tejas-Mk1/Tejas-Mk1-V93.blend). It has 118 packed images and no linked libraries. The control case and extraction need the additional files below.
 
-For a **new art-only checkout**, start in an unused parent folder outside DCS in PowerShell. The [selection](art-files.txt) keeps V80, V93, the flight sources and required records. It skips all twelve intermediate aircraft, V81 through V92. Git history and downloads can differ from working tree size.
+For a **new art checkout**, start in an unused parent folder outside DCS in PowerShell. The [selection](art-files.txt) includes V80, V93, flight sources, required records, [project agents and skills](../../../MASTER_PLAN.md#local-guidance-by-task), visual specifications and reference indexes. It skips V81 through V92. The [cockpit comparison images](#optional-review-images) are optional. Original research frames stay on the Mac. Git history and downloads can differ from working tree size.
 
 ```powershell
 & {

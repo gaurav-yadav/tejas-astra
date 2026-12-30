@@ -77,13 +77,13 @@ Use the [numbered guide](Tejas-Mk1-photo-guide.html) and [source credits](Refere
 1. **Pick a visible decision.** Start with a complete aircraft at normal viewing size. Choose up to three changes that matter in a ramp, flyby or chase view. If only an extreme close-up shows the problem, give the larger shapes priority.
 2. **Write the brief before editing.** Give each change a reference, a landmark, an uncertainty, a protected feature and a view that would make us reject it. The [exterior brief](production/exterior/BUILD_SPEC.md) is a worked example. An uncertain feature can stay provisional.
 3. **Split independent work.** Use an economical agent for source selection or one isolated part. In the last pass Fermat supplied cabin folds and Kant supplied tank artwork. The coordinator owned the existing surfaces, shared joins and integration. Pascal reviewed the integrated result. Two artists changing the same shoulder would have made comparison and ownership much harder.
-4. **Make a small comparison first.** Work from the root master in an isolated copy. Use matching lens, framing, lighting and pose for before and after. Check side, top, front, both quarters and the underside where relevant. Add a grazing pass for highlights. Do a reduced-size check before spending time on fine markings.
+4. **Make a small comparison first.** Make an isolated copy of the [current verified art parent](production/MASTER_PLAN.md). Keep the root V80 control intact. Use matching lens, framing, lighting and pose for before and after. Check side, top, front, both quarters and the underside where relevant. Add a grazing pass for highlights. Do a reduced-size check before spending time on fine markings.
 5. **Verify the saved result.** Reopen it in a separate background process. Check dependencies, artwork, hierarchy, optional states and any affected poses. Give the reviewer the actual saved revision, the matched views and the protected features. A blocked view needs a better capture. A wrong silhouette needs a geometry change.
 6. **Keep one working file.** Record what changed, how it was made, remaining uncertainty and the reviewer’s decision. Promote the reviewed bytes only after checking that the original master has not changed under the work. Retire temporary copies and retain the evidence. The [revision index](production/history/index.html#P5-r04) preserves the handoff.
 
 ### Backlog · Recheck the main stance when better evidence arrives
 
-The [proposed next build](production/flight/ROADMAP.md) starts with a seated cockpit review. The following exterior question can wait for stronger photographs. See [progress](production/PROGRESS.md) for the accepted revision and open findings.
+This question was deferred during the exterior pass. See [progress](production/PROGRESS.md) for subsequent cockpit work and the current findings. Revisit the stance only with stronger photographs.
 
 **Question** — Is the apparent rear stance error caused by wheel diameter, hub position, ground attitude or the camera fit?
 

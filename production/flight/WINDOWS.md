@@ -67,7 +67,7 @@ On success reopen the updated [session card](../../WINDOWS_START.md#open-this-ch
 
 ### Fresh checkout
 
-**New checkout for testing.** In PowerShell use a short, unused local path outside the game. For the smaller option, use a Git version with partial clone and sparse checkout support. This selects V80, the R3 package, all five flight guides, review records and key images. It omits V93 artwork, the R3 screenshot gallery and most historical galleries and films. Run the complete sparse command before checking the project. For the V93 source use the [art checkout](visual/cockpit-31/WINDOWS.md#choose-the-right-checkout), which also includes R3 and the guides.
+**New checkout for testing.** In PowerShell use a short, unused local path outside the game. For the smaller option, use a Git version with partial clone and sparse checkout support. This selects V80, the R3 package, all five flight guides, review records and key images. It omits V93 artwork, the R3 screenshot gallery and most historical galleries and films. Run the complete sparse command before checking the project. For the V93 source use the [art checkout](visual/cockpit-31/WINDOWS.md#choose-the-right-checkout), which also includes R3 and the guides. Both selections carry the [project agents and skills](../MASTER_PLAN.md#local-guidance-by-task).
 
 ```powershell
 & {

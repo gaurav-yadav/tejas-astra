@@ -87,6 +87,8 @@ The [motion guide](production/flight/MAC_MOTION.md) identifies the aircraft used
 
 ## Continue from the current aircraft
 
+For a new agent session, read [project rules](AGENTS.md) and choose the [task and skill guide](production/MASTER_PLAN.md#local-guidance-by-task). The [assignment format](production/MASTER_PLAN.md#assignment-and-return) keeps the aircraft version, allowed changes and evidence together.
+
 Start any new art on a separate copy of the [verified V93 aircraft](production/art/Tejas-Mk1/Tejas-Mk1-V93.blend). Keep the original V80 and all source revisions. Preserve the hidden cockpit cutter, the rig under `TJ • Root`, the paired tank instances and the matching fin and cover numbers. Prepare a separate export copy. The studio, horizon and review cameras serve the art presentation. Earlier builders expect particular parents and can discard later work.
 
 - **Visual work** · [Current state](production/PROGRESS.md) · [Production plan](production/MASTER_PLAN.md) · [Mac results](production/flight/MAC_CLOSEOUT.md) · [Earlier art checklist](production/flight/MAC_TODO.md) · [Cockpit research](production/flight/cockpit/RESEARCH.md) · [Instrument lab](production/flight/cockpit/instruments/index.html)

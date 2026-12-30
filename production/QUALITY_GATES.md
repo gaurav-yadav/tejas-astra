@@ -2,7 +2,7 @@
 
 [Production plan](MASTER_PLAN.md) · [Progress](PROGRESS.md) · [Registry](COMPONENT_REGISTRY.json) · [Review history](QA_REPORT.md)
 
-**Current application.** P5-r04 passed the exterior review. The current [V80 master](../Tejas-Mk1.blend) and its [optional Phase 7 preview](evidence/cockpit-07/ASSEMBLY.md) preserve that historical review status. P6 remains open across all 21 required groups. Its two additional groups cover profiled LODs and viewer/simulator acceptance. A [first-flight demonstration](flight/FIRST_FLIGHT.md) would test playability separately. Neither a cockpit mock-up nor a successful circuit satisfies P6 by itself.
+**Current application.** P5-r04 passed the exterior review. Keep [V80](../Tejas-Mk1.blend) as the pinned control. The [current Blender artwork](MASTER_PLAN.md) and the [Windows player package](flight/windows/phase7/README.md) have separate evidence. P6 remains open across all 21 required groups. Its two additional groups cover profiled LODs and viewer/simulator acceptance. A [first-flight demonstration](flight/FIRST_FLIGHT.md) tests playability separately. Neither a cockpit mock-up nor a successful circuit satisfies P6 by itself.
 
 The percentages describe artistic intent. They do not measure accuracy. The registry defines the required groups from their first pass onward. Count a group only when **all** its named parts and sides are present at the required fidelity. Optional items never hide gaps in baseline coverage. If scope expands, add the new group to the registry before work begins.
 
