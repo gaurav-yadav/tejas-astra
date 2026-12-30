@@ -1,0 +1,64 @@
+# V90 · The right canopy arch
+
+[Complete aircraft](../../../art/Tejas-Mk1/Tejas-Mk1-V90.blend) · [Evidence](../../../evidence/cockpit-25/README.md) · [Profiles](../cockpit-26/README.md) · [Windows](WINDOWS.md)
+
+V90 starts with the complete [V89](../../../evidence/cockpit-23/README.md) and extends **one existing moving mesh**, `SM_TJ_In_ArchFixings`. Its object, canopy parent, three material overrides, modifier stack and original fasteners remain. The local forms use artist coordinates. No new input or action drives them.
+
+## How to find the features
+
+Use the main view in the Indian Air Force [LIMA 2019 recording](https://www.youtube.com/watch?v=osG6GuHuBPg&t=185s). The inset uses a different camera.
+
+- Around [03:05.5](https://www.youtube.com/watch?v=osG6GuHuBPg&t=185s) follow the inside of the curved rail from the top insert toward the right mirror. A short divider crosses the two fields. At [03:18](https://www.youtube.com/watch?v=osG6GuHuBPg&t=198s) the narrow lower edge is easier to distinguish from the adjacent reflections.
+- Around [03:07.5](https://www.youtube.com/watch?v=osG6GuHuBPg&t=187s) and [03:08.5](https://www.youtube.com/watch?v=osG6GuHuBPg&t=188s) look below the right mirror for a curved dark projection, a short shelf breaking the edge silhouette and bright points at the corners. Use [03:36](https://www.youtube.com/watch?v=osG6GuHuBPg&t=216s) as a wider check on how little of this enters the forward view.
+
+These are nearby frames of a single recording. The rear camera is high and offset to the right. The occupant, glare and wide lens obscure parts of the arch. A specific serial and a match to every Mk1 variant cannot be established from this view. The moving attachment, exact shape, fastener count and finish are provisional. The selected placement keeps the trim on the same inner assembly as the mirrors in this model. The left side and the space below the shelf stay as they were.
+
+## Repeat the saved-file checks
+
+From the full checkout on the research Mac, run the following with zsh and the installed Blender and Python environment. The extractor makes a separate ignored build folder or verifies an existing one. Preserve any local content that fails comparison. The checks run against copies under `.research`.
+
+```sh
+set -eu
+B=/Applications/Blender.app/Contents/MacOS/Blender
+PY=.venv/bin/python
+F=production/flight/visual
+P="$F/cockpit-08"
+O="$F/cockpit-23"
+V="$F/cockpit-25"
+ART=production/art/Tejas-Mk1
+E=production/evidence/cockpit-25
+"$PY" -B production/check.py --gate 5
+mkdir -p .research
+D=$(mktemp -d "$PWD/.research/c25-XXXXXX")
+echo "Using $D"
+cp Tejas-Mk1.blend "$D/V80.blend"
+cp "$ART/Tejas-Mk1-V89.blend" "$D/V89.blend"
+"$B" -b --factory-startup --disable-autoexec -t 2 --python-exit-code 1 -P "$O/transfer_relief.py"
+"$PY" -B -m unittest discover -s "$V"
+"$PY" -B -m unittest discover -s "$F/cockpit-26"
+lua "$P/r3_probe.lua" > "$D/input.csv"
+cp "$ART/Tejas-Mk1-V90.blend" "$D/trial.blend"
+"$B" -b --factory-startup --disable-autoexec "$D/V80.blend" -t 2 --python-exit-code 1 \
+  -P "$V/check_arch.py" -- "$D/trial.blend" "$D/input.csv" "$D/audit.json"
+"$B" -b --factory-startup --disable-autoexec "$D/V80.blend" -t 2 --python-exit-code 1 \
+  -P "$P/motion.py" -- "$D/trial.blend" "$D/motion.json"
+cmp "$D/audit.json" "$E/manifest.json"
+cmp "$D/motion.json" "$E/motion.json"
+"$B" -b --factory-startup --disable-autoexec -t 2 --python-exit-code 1 -P "$V/transfer_arch.py"
+diff -qr build/Tejas-Mk1-V89 build/Tejas-Mk1-V90
+```
+
+[Saved-file checks](check_arch.py) compare the archive with V89, verify the original and added surfaces, and repeat the existing control checks. [The canopy audit](trim_audit.py) separates the evaluated islands, checks the attachment of each group to the liner and looks for unintended contact. It samples both opening and closing, including the hold. It checks visible fixed neighbours whose bounds come near the added surfaces. Sparse sampling can miss contact between poses. The two `cmp` lines are for the published save.
+
+## Make a new trial
+
+In a fresh run, replace the command copying V90 to `trial.blend` with these two lines. Leave out both `cmp` lines, the final V90 extraction and the folder comparison. A new save can have a different hash.
+
+```sh
+"$B" -b --factory-startup --disable-autoexec "$D/V89.blend" -t 2 --python-exit-code 1 -P "$V/build_arch.py" -- "$D/raw.blend"
+"$PY" -B "$F/cockpit-19/compact.py" "$D/raw.blend" "$D/trial.blend"
+```
+
+[Assembly](build_arch.py) runs in Python on an isolated copy. The [surface mapping](arch.py) follows the existing liner loops and keeps the original order of the material slots. [Repacking](../cockpit-19/compact.py) verifies the decoded bytes with the existing `zstd` executable. Opening the published master does not require the repacker.
+
+The [transfer reader](transfer_arch.py) checks the moving arch separately. Its three material overrides are outside the four UV atlases. The 50-row control inventory and ten extracted maps should be identical to V89. Carry the moving geometry and its parent from the full master. The [Windows guide](WINDOWS.md) distinguishes the original mesh count from the evaluated silhouette.

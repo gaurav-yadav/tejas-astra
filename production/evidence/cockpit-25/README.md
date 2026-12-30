@@ -1,0 +1,25 @@
+# V90 · Inside the canopy
+
+[Complete aircraft](../../art/Tejas-Mk1/Tejas-Mk1-V90.blend) · [V89](../cockpit-23/README.md) · [Sources and reproduction](../../flight/visual/cockpit-25/README.md) · [Shape studies](../../flight/visual/cockpit-26/README.md) · [Windows](../../flight/visual/cockpit-25/WINDOWS.md)
+
+Look along the canopy above the right display. The first new detail sits below the right mirror. The second follows the frame between the right and centre mirrors. Both belong to one existing arch mesh. The visor faces, glazing, exterior, front panel and control artwork retain their V89 appearance.
+
+## Why the profile changed
+
+Use the Indian Air Force [LIMA recording at 03:07](https://www.youtube.com/watch?v=osG6GuHuBPg&t=187s) for the curved fitting and the [view at 03:18](https://www.youtube.com/watch?v=osG6GuHuBPg&t=198s) for the channel. These nearby frames are one source. The high camera, reflections and occupant change how much of the right arch is visible. The R32 views revisit [two camera estimates](../mac-visual-r32/captures.json) for comparison. They do not identify an exact camera, aircraft or configuration.
+
+| Area | What was selected | What remains uncertain |
+| --- | --- | --- |
+| Upper channel | Two shallow fields, a single rib and a narrow edge running across both. The first trial omitted that continuous edge. | Depth, highlights and the precise break around the original heads. |
+| Curved fitting | A plate with a bent support and a short shelf. The revised shelf reaches inward past the edge of the frame. The nearest head was moved clear. | Exact cross section and fastener pattern. The lower, obscured area was left alone. |
+| Attachment | The fitting and channel follow the mirrors on this model. | The recording shows the closed canopy. The real moving boundary and any opposite-side fitting remain unresolved. |
+
+An independent reviewer inspected seven low-sample views of the selected trial against the earlier shapes. The last revision makes the shelf easier to find and keeps the head clear in both close views. The two fields separate without adding a second cross rib. The [R3 cockpit captures](../dcs-v80-phase7-r3/README.md#from-the-pilot-seat) remain an earlier game baseline.
+
+## Saved-file evidence
+
+The [reopened V90 report](manifest.json) records 39 original shells and 18 additions. Each old shell retained its evaluated vertex positions and triangles. The arch goes from 1,092 to 2,986 base triangles and from 3,588 to 7,670 with modifiers. It has three object-linked materials. Keep it with the canopy during transfer. It sits outside the 50-row mapped control inventory. All ten extracted PNGs and the 118 packed images match V89.
+
+The new trim showed no intersections with sampled fixed neighbours across 241 half-frame positions from frame 25 to 145. The relative transforms of 23 canopy descendants were checked throughout. These samples cannot establish continuous clearance or the actual attachment on a service aircraft. The [motion comparison](motion.json) covers all 673 authored frames against V80. The Mac input replay retained its 33 control cases, display buffers and lamp results. The DCS viewer, in-game behaviour and reload still need Windows evidence.
+
+**Carry-over.** V90 still has the [V87 fitting over the left keys](../cockpit-19/README.md#review-decision). Keep this version as an intermediate art study.
