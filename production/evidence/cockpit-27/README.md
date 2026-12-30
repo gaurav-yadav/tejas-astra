@@ -23,3 +23,18 @@ The [2019 vacant seat](https://x.com/delhidefence/status/1088737396886302725) is
 A tilted pad trial produced two extra contacts at the seam cord. The selected roll keeps the lower seam and drops the upper rings without that tilt. The pedal trials compared both sides and a low light. Only the two pad layers and two footwells change. The two extra shells add 352 triangles in total. The scene mesh sum rises from 1,174,563 to 1,174,915. All 118 images remain packed. The ten extracted images match V90. The [motion record](motion.json) covers all 673 timeline frames. Six screen buffers and the HUD are checked separately from their appearance under light.
 
 The left display upright still masks part of the key group. V91 remains an intermediate study until that obstruction is addressed. The Windows viewer and simulator have not been tested with this artwork.
+
+## Studio inspection
+
+In [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) choose **Blender camera**. The Workbench images check the view and pose. Use the Cycles pairs for the final lighting and materials.
+
+| Blender view | Browser | What to look for |
+| --- | --- | --- |
+| [Dial clearance](studio/dial-clearance.webp) | [Selection](studio/selected-dial-clearance.webp) | Compare the main dial with the upper edge of the right seat pad |
+| [Crown seam](studio/crown-seam.webp) | [Selection](studio/selected-crown-seam.webp) | Follow the binding down towards the tray |
+| [Left pedal fold](studio/left-pedal-fold.webp) | [Selection](studio/selected-left-pedal-fold.webp) | Check the narrow shoulder behind the left tread |
+| [Right pedal fold](studio/right-pedal-fold.webp) | [Selection](studio/selected-right-pedal-fold.webp) | Compare the opposite return in the shadow of the pad |
+
+The [Workbench record](studio/workbench.json) covers 47 inspection positions plus a second pose at full throttle. The [browser record](studio/browser.json) covers 40 choices with matching Blender replies. The isolated V91 test checked 70 cameras, controls, startup and shutdown. [Repeat the checks](../../flight/visual/cockpit-27/README.md#studio-and-browser).
+
+The first Studio close-ups stopped at the pedal tabs. We tried ten framings on both sides, including five wider lenses with the original aim. The selected views use a 22.6 mm virtual lens and look slightly lower and inboard. Both include the upper fold, slotted head and light spacer. The other 46 Workbench images retained identical pixels. These inspection angles are separate from the seated and matched Cycles cameras.

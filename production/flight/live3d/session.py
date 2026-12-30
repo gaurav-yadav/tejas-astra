@@ -107,6 +107,9 @@ if '--studio' in args:
     elif revision == "V90":
         from arch90_views import register
         register(rig)
+    elif revision == "V91":
+        from sight91_views import register
+        register(rig)
     studio = Studio(rig, reader, areas)
 
 

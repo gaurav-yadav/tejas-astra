@@ -26,7 +26,7 @@ The new trim showed no intersections with sampled fixed neighbours across 241 ha
 
 ## Studio inspection
 
-In [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) choose **Blender camera**. The Workbench images check the view and pose. Use the Cycles pairs for the final lighting and materials.
+In [Tejas V90](../../flight/studio/Open%20Tejas%20V90.command) choose **Blender camera**. The Workbench images check the view and pose. Use the Cycles pairs for the final lighting and materials.
 
 | Blender view | Browser | What to look for |
 | --- | --- | --- |
