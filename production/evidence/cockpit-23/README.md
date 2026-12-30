@@ -27,7 +27,7 @@ The grip check used 225 positions, the throttle 111, and the canopy 97 opening p
 
 ## Studio inspection
 
-In [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) choose **Blender camera**. The Workbench images check the view and pose. Use the Cycles pairs for the final lighting and materials.
+In [Tejas V89](../../flight/studio/Open%20Tejas%20V89.command) choose **Blender camera**. The Workbench images check the view and pose. Use the Cycles pairs for the final lighting and materials.
 
 | Blender view | Browser | What to look for |
 | --- | --- | --- |

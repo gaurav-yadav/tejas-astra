@@ -23,3 +23,18 @@ The [reopened V90 report](manifest.json) records 39 original shells and 18 addit
 The new trim showed no intersections with sampled fixed neighbours across 241 half-frame positions from frame 25 to 145. The relative transforms of 23 canopy descendants were checked throughout. These samples cannot establish continuous clearance or the actual attachment on a service aircraft. The [motion comparison](motion.json) covers all 673 authored frames against V80. The Mac input replay retained its 33 control cases, display buffers and lamp results. The DCS viewer, in-game behaviour and reload still need Windows evidence.
 
 **Carry-over.** V90 still has the [V87 fitting over the left keys](../cockpit-19/README.md#review-decision). Keep this version as an intermediate art study.
+
+## Studio inspection
+
+In [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) choose **Blender camera**. The Workbench images check the view and pose. Use the Cycles pairs for the final lighting and materials.
+
+| Blender view | Browser | What to look for |
+| --- | --- | --- |
+| [Right fitting](studio/right-fitting.webp) | [Selection](studio/selected-right-fitting.webp) | Check the short elbow below the right mirror |
+| [Upper return](studio/upper-return.webp) | [Selection](studio/selected-upper-return.webp) | Compare the raised rib with the two sections beside it |
+| [Below mirror](studio/below-mirror.webp) | [Selection](studio/selected-below-mirror.webp) | Look across the shoulder of the lower fitting |
+| [Across frame](studio/across-frame.webp) | [Selection](studio/selected-across-frame.webp) | Check the three mirrors and the complete arch against the right fitting |
+
+The [Workbench record](studio/workbench.json) covers 43 inspection positions plus a second pose at full throttle. The [browser record](studio/browser.json) covers 36 choices with matching Blender replies. The isolated V90 test checked 66 cameras, controls, startup and shutdown. [Repeat the checks](../../flight/visual/cockpit-25/README.md#studio-and-browser).
+
+The first **Across frame** camera reused the eye position of **Look down**. Both the [browser check](../../flight/studio/test-browser.mjs) and the [Workbench check](../../flight/visual/cockpit-25/arch_studio.py) caught the duplicate. The upper mirror was cropped. After inspecting twenty trial views we centred the overview slightly farther forward and lower. The whole arch, three mirrors, channel and right fitting are now together. The remaining 43 images retained identical pixels. The V89 and V90 six-stop walkthroughs both passed.

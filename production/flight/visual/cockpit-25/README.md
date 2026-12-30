@@ -62,3 +62,27 @@ In a fresh run, replace the command copying V90 to `trial.blend` with these two 
 [Assembly](build_arch.py) runs in Python on an isolated copy. The [surface mapping](arch.py) follows the existing liner loops and keeps the original order of the material slots. [Repacking](../cockpit-19/compact.py) verifies the decoded bytes with the existing `zstd` executable. Opening the published master does not require the repacker.
 
 The [transfer reader](transfer_arch.py) checks the moving arch separately. Its three material overrides are outside the four UV atlases. The 50-row control inventory and ten extracted maps should be identical to V89. Carry the moving geometry and its parent from the full master. The [Windows guide](WINDOWS.md) distinguishes the original mesh count from the evaluated silhouette.
+
+## Studio and browser
+
+[Open Tejas Cockpit](../../studio/Open%20Tejas%20Cockpit.command) opens V90 on its own copy. The [four new inspection views](../../studio/arch90_views.py) inherit the same Studio cameras and controls as V89. The [pilot background](../../../evidence/cockpit-25/studio/pilot.off.webp) uses the same [H01 pilot projection](../hardware-h01/photo.py) and six display positions. The [recorded recipe](../../../evidence/cockpit-25/studio/pilot.off.json) uses `pilot.off`, 1552 × 873, 56 samples. Keep that camera fixed when making new inspection views.
+
+From the repository root, verify the committed framing and selections with these commands.
+
+```sh
+.venv/bin/python -B production/flight/visual/cockpit-25/arch_studio.py
+.venv/bin/python -B production/flight/studio/check_selection.py V90
+```
+
+To regenerate these captures **and replace the tracked Studio evidence**, use a dedicated working copy. The browser writes local screenshots under `.research/v90/studio-ui`. Its checker also uses the two launcher logs in `.research/v90/qa`.
+
+```sh
+set -eu
+g="$PWD/.research/v90"
+mkdir -p "$g/qa"
+d=$(mktemp -d "$g/camera-XXXXXX")
+.venv/bin/python -B production/flight/visual/cockpit-25/arch_studio.py --capture "$d/workbench"
+TMPDIR="$d" "production/flight/studio/Open Tejas Studio.command" --v90 --test --browser \
+  > "$g/qa/launcher.out" 2> "$g/qa/launcher.err"
+.venv/bin/python -B production/flight/studio/check_selection.py V90 --capture "$g/qa"
+```

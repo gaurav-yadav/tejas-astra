@@ -1,6 +1,6 @@
 // Standalone Node interaction checks for the browser camera strip.
 import assert from "node:assert/strict";
-import {studio, views, c08Views, c09Views, c10Views, c12Views, c14Views, c17Views, c19Views, c21Views, c23Views, detailViews} from "../testbench/web/studio.mjs";
+import {studio, views, c08Views, c09Views, c10Views, c12Views, c14Views, c17Views, c19Views, c21Views, c23Views, c25Views, detailViews} from "../testbench/web/studio.mjs";
 
 const expected = [
   "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
@@ -175,7 +175,9 @@ const through87=[...through86,...c19Views];
 assert.deepEqual(c21Views,["Low strap","Over keeper","Pan cover","Heel plates"]);
 const through88=[...through87,...c21Views];
 assert.deepEqual(c23Views,["Tray return","Right plates","Left joint","Right joint"]);
-assert.deepEqual(detailViews,[...through88,...c23Views]);
+const through89=[...through88,...c23Views];
+assert.deepEqual(c25Views,["Right fitting","Upper return","Below mirror","Across frame"]);
+assert.deepEqual(detailViews,[...through89,...c25Views]);
 assert.equal(new Set(detailViews).size,detailViews.length);
 studio({revision:"V84",sendView:async name=>sent.push(name)});
 const station=byId("studioView");
@@ -224,10 +226,19 @@ for (const name of c21Views) {
 cockpit.children = [layout];
 studio({revision:"V89",sendView:async name=>sent.push(name)});
 const menu89=byId("studioView");
-assert.deepEqual(menu89.children.map(item=>item.value),[...expected,...detailViews]);
+assert.deepEqual(menu89.children.map(item=>item.value),[...expected,...through89]);
 for (const name of c23Views) {
   menu89.value=name;
   await menu89.onchange();
   assert.equal(sent.at(-1),name);
 }
-console.log("PASS studio · 23 V80, 30 V81, 34 V82, 38 V83, 42 V84, 46 V85, 50 V86, 54 V87, 58 V88 and 62 V89 views, 5 shortcuts, focus guards, pending, failure and retry");
+cockpit.children = [layout];
+studio({revision:"V90",sendView:async name=>sent.push(name)});
+const menu90=byId("studioView");
+assert.deepEqual(menu90.children.map(item=>item.value),[...expected,...detailViews]);
+for (const name of c25Views) {
+  menu90.value=name;
+  await menu90.onchange();
+  assert.equal(sent.at(-1),name);
+}
+console.log("PASS studio · 23 V80, 30 V81, 34 V82, 38 V83, 42 V84, 46 V85, 50 V86, 54 V87, 58 V88, 62 V89 and 66 V90 views, 5 shortcuts, focus guards, pending, failure and retry");
