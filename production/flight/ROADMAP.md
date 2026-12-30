@@ -6,11 +6,11 @@
 
 **Read the [research brief](studio/RESEARCH.md)** for the timing evidence, international cockpit comparison, sources and annotated findings from the Mac preview. The [evidence map](studio/EVIDENCE.md) separates observations from the authored parts of the demo.
 
-**Current Windows position.** Start with the [stock control case](testbench/WINDOWS-CHECKS.md#stock-control). Use the [existing R3 aircraft and three missions](windows/phase7/README.md) for the player test. A manual circuit and game tests of a [V93 cockpit transfer](visual/cockpit-31/WINDOWS.md) remain open.
+**Current Windows position.** Start with the [stock control case](testbench/WINDOWS-CHECKS.md#stock-control). Use the [existing R3 aircraft and three missions](windows/phase7/README.md) for the [player test](windows/VALIDATION.md). A manual circuit and game tests of a [V93 cockpit transfer](visual/cockpit-31/WINDOWS.md) remain open. See [the current settings and research](../../WINDOWS_START.md#flight-research-and-tests) before investigating handling.
 
 See the [Mac verification record](MAC_CLOSEOUT.md) and [V93 art guide](../evidence/cockpit-31/README.md). The [authored presentation](../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) and [interactive preview](studio/TOUR.md) have different inputs. The following feasibility plan predates the Windows module.
 
-The [V80 file](../../Tejas-Mk1.blend) carries the P5-derived exterior and [H01 cockpit](../evidence/hardware-h01/README.md) with synthetic graphics. The flight versions below are proposed milestones. Simulator tests and export have yet to start. The working assumption is a clean, single-player aircraft with no paid dependencies.
+The [V80 file](../../Tejas-Mk1.blend) carries the P5-derived exterior and [H01 cockpit](../evidence/hardware-h01/README.md) with synthetic graphics. The flight versions below were proposed before the first simulator tests and export. The working assumption is a clean, single-player aircraft with no paid dependencies.
 
 ## Phase 1 · Mac validation
 
@@ -31,10 +31,10 @@ Start with the [Mac launcher](testbench/README.md#open-the-bench). In **Cockpit*
 | 3C · Panel restart | A synthetic display test covers startup, shutdown and interruption. | [Display test](testbench/README.md#try-a-display-restart) |
 | 3D · Controls | Keyboard and simulated controller tests cover calibration, mapping and disconnect. | [Try a physical device](testbench/CONTROLLER.md) |
 | 3E · Recordings | Browser and command-line playback compare device outputs. | [Replay a saved file](testbench/REPLAY.md) |
-| 3F · Package checks | The nine-file source inventory passes. A playable package is still missing. | [Windows worksheet](testbench/WINDOWS-CHECKS.md) |
+| 3F · Package checks | The nine-file source inventory passes. The Mac study has no player package. | [Windows worksheet](testbench/WINDOWS-CHECKS.md) |
 | 3G · Integration | The offline tests compare browser sessions and separate Lua processes. | [Reproduce the checks](testbench/README.md#run-the-checks) |
 
-The next simulator step is the [Windows control case](FIRST_FLIGHT.md#1-establish-a-control-case). No DCS cockpit connector, installed module, working player slot or simulator startup has been verified. The V80 master stays separate from these tests.
+Phase 3 ended before the [Windows control case](FIRST_FLIGHT.md#1-establish-a-control-case). Its checks cover the Mac experiment only. The [later Windows results](windows/WINDOWS_LESSONS.md) apply to the separate R3 module. The V80 master stays separate from these tests.
 
 ## Phase 4 · Live V80 control preview on Mac
 

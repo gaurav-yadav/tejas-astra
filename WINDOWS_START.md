@@ -2,6 +2,18 @@
 
 Use **main**. Check the installed game with a stock aircraft and save the result. The [playable package](production/flight/windows/phase7/README.md) is **V80 Phase 7 R3**. The [V93 Blender aircraft](production/art/Tejas-Mk1/Tejas-Mk1-V93.blend) carries revised pilot controls, seat and inner canopy trim. It has yet to be seen in DCS. Follow the [transfer guide](production/flight/visual/cockpit-31/WINDOWS.md) on a separate export copy after the control case. Keep the working R3 installation intact.
 
+## Flight research and tests
+
+**For the next Windows session**, run the [stock check](#start-with-dcs-alone), then [R3](production/flight/windows/phase7/README.md) with the [test card](production/flight/windows/VALIDATION.md#first-session). Record a player-flown circuit and repeat after reload and restart. Hold the [current flight settings](production/flight/windows/phase7/Mods/aircraft/TejasV80/TejasV80.lua) fixed through the first V93 comparison. Investigate handling separately.
+
+| Read in order | Use it to decide |
+| --- | --- |
+| 1 · [Previous Windows runs](production/flight/windows/WINDOWS_LESSONS.md) | What R3 changed, which tests used automation and why a final bank angle can hide a control problem. |
+| 2 · [Validation and local record](production/flight/windows/VALIDATION.md) | Which mission to run, what to capture and what is still unverified. **Record the filename.** Both airborne missions log `case=air`. |
+| 3 · [Flight model in this build](production/flight/windows/FLIGHT_MODEL.md) | Where to check bindings, display and surface motion, mission fuel and provisional game settings. |
+| 4 · [Mk1 aircraft reference](production/flight/windows/AIRCRAFT_REFERENCE.md) | Which figures have public support, where the sources disagree and which depend on the variant. |
+| 5 · [Other fighters](production/flight/windows/COMPARATIVE_RESEARCH.md) | Optional comparisons with the Mirage 2000C, Gripen C, F-16C and FA-50. Use them to choose observations. Keep their numbers out of the Tejas tables. |
+
 ## V93 artwork on Windows
 
 1. Verify you are on the updated `main`. For the complete aircraft use [`production/art/Tejas-Mk1/Tejas-Mk1-V93.blend`](production/art/Tejas-Mk1/Tejas-Mk1-V93.blend) with SHA-256 `1e1bc0a5880d66cd48444bf840cfe3c07412469267b93189e86c2033f2792f47`. [Get only the files needed for art](production/flight/visual/cockpit-31/WINDOWS.md#choose-the-right-checkout) if the full clone is impractical.
@@ -44,7 +56,7 @@ For one new local session run this block in PowerShell from the project root. If
 }
 ```
 
-The [starter](production/flight/windows/start.py) checks V80 and nine Lua files against the archived Mac Phase 3 record. Verify the [separate Phase 7 R3 package](production/flight/windows/phase7/README.md) on Windows with the runway and airborne missions. It creates a fresh ignored `build/windows/run-…` folder with `SOURCE.json` and **RESULTS.md**. Omit `--new` for a read-only check. No game files, logs, settings or installations are touched. Check the printed commit and local changes against your intended build. If either is unconfirmed, note the source of the copy in the worksheet and leave the commit unconfirmed.
+The [starter](production/flight/windows/start.py) checks V80 and nine Lua files against the archived Mac Phase 3 record. With `--new` it creates an ignored `build/windows/run-…` folder with `SOURCE.json` and **RESULTS.md**. Append the [flight observations](production/flight/windows/VALIDATION.md#local-entry) to that local record. Omit `--new` for a read-only check. No game files, logs, settings or installations are touched. Verify the [separate Phase 7 R3 package](production/flight/windows/phase7/README.md) on Windows. Check the printed commit and local changes against your intended build. If either is unconfirmed, note the source of the copy in the worksheet and leave the commit unconfirmed.
 
 **Optional Blender test.** Follow the [installed Blender check](production/flight/WINDOWS.md#check-v80-in-the-installed-blender) to compare frame 1 with the Mac inventory on a temporary V80 copy. Record the version and result. Skip this step for the stock flight.
 

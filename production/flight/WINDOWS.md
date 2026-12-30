@@ -4,6 +4,8 @@
 
 **Use main for Windows testing.** The [Phase 7 R3 package](windows/phase7/README.md) contains the playable module and three missions. The [test results](windows/phase7/README.md#r3-handling-checks) cover scripted inputs and a full-stop landing on DCS 2.9.28.26385. Record your installed version before comparing results. The [R3 screenshots](../evidence/dcs-v80-phase7-r3/README.md) show the actual build.
 
+**For a flight test**, read the [R3 lessons](windows/WINDOWS_LESSONS.md) and use the [validation card](windows/VALIDATION.md). The [research index](../../WINDOWS_START.md#flight-research-and-tests) links the Mk1 sources, comparisons and current Lua settings. Keep the R3 settings fixed for the first artwork comparison.
+
 **V93 visual work.** [V93](../art/Tejas-Mk1/Tejas-Mk1-V93.blend) includes the selected front panel, throttle, side controls, footwells, centre grip, seat and inner canopy trim. Use the [transfer guide](visual/cockpit-31/WINDOWS.md) for the optional sparse folders, material extraction, visual motion and fresh game evidence. The [V80 root](../../Tejas-Mk1.blend) stays pinned for the control case. The [Studio walkthrough](studio/TOUR.md) uses an isolated Mac copy. V93 has yet to be tested in DCS.
 
 The [Mac input study](module/README.md) tests the device callbacks through a mock host. Its registration draft does not provide a player aircraft. Verify button delivery, release events, axis direction, device environment and any listener requirements on the separate test package before relying on these bindings.
@@ -65,7 +67,7 @@ On success reopen the updated [session card](../../WINDOWS_START.md#open-this-ch
 
 ### Fresh checkout
 
-**New checkout for testing.** In PowerShell use a short, unused local path outside the game. For the smaller option, use a Git version with partial clone and sparse checkout support. This selects the V80 master, flight sources, review records and key images. It omits most historical galleries and films. Run the complete sparse command before checking the project.
+**New checkout for testing.** In PowerShell use a short, unused local path outside the game. For the smaller option, use a Git version with partial clone and sparse checkout support. This selects V80, the R3 package, all five flight guides, review records and key images. It omits V93 artwork, the R3 screenshot gallery and most historical galleries and films. Run the complete sparse command before checking the project. For the V93 source use the [art checkout](visual/cockpit-31/WINDOWS.md#choose-the-right-checkout), which also includes R3 and the guides.
 
 ```powershell
 & {
