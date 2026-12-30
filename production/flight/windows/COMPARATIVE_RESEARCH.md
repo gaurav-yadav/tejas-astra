@@ -6,7 +6,7 @@ After the stock check, use [V80 Phase 7 R3](phase7/README.md) and `TejasV80-air.
 
 ## Mirage 2000C · What keeps moving after release?
 
-The [DCS 2.7.18.30348 Open Beta notes](https://www.digitalcombatsimulator.com/en/news/changelog/openbeta/2.7.18.30348/) describe independent inner and outer elevons on RAZBAM’s M-2000C. [R3’s scripted tests](phase7/README.md#r3-handling-checks) recorded further bank change after the roll input ended.
+The [DCS 2.7.18.30348 Open Beta notes](https://www.digitalcombatsimulator.com/en/news/changelog/openbeta/2.7.18.30348/) describe independent inner and outer elevons on RAZBAM’s M-2000C. The [R3 report](phase7/README.md#r3-handling-checks) records further bank change after the roll input ended. Its raw trace is absent from this checkout.
 
 **In R3**, watch the stick and bank reading in cockpit view (F1) as you release a roll input. Repeat in exterior view (F2) and check whether each elevon returns to its starting position. Continued bank change alone cannot prove a stuck input. Leave Mirage travel and timing out of the comparison.
 
@@ -15,6 +15,8 @@ The [DCS 2.7.18.30348 Open Beta notes](https://www.digitalcombatsimulator.com/en
 [Saab’s Gripen C sheet, p. 2, item 15](https://www.saab.com/globalassets/products/aeronautics/gripen-c-series/gripen_c_factsheet.pdf#page=2) shows a canard ahead of the wing. [DRDO’s Tejas overview, p. 22](https://www.drdo.gov.in/drdo/sites/default/files/schemes_services/DRDO-Product-for-Export-2021_web.pdf#page=22) describes a tailless compound delta. Shape alone cannot predict pitch response in DCS.
 
 **In R3**, use a pitch axis if available. Compare a small input and a larger one of equal duration at matching speed and trim. Does the nose move farther by release, only later, or neither? The [earlier high-speed comparison](phase7/README.md#lessons-for-the-next-build) used different starting speeds.
+
+The [Community JAS-39C maintainers](https://github.com/whisky-actual/Community-JAS-39-C/blob/be0739d9c7d3905306b92551bc68dccd5d509552/README.md#L55-L60) separately reported ground and low-speed limitations in their DCS mod. That experience makes a useful case for keeping the [R3 runway and approach tests](VALIDATION.md#first-session) even when the air start works. It establishes no fault in Tejas.
 
 ## F-16C · Does the visible response match the input?
 
@@ -30,4 +32,4 @@ The [DCS Viper guide, p. 2](https://www.digitalcombatsimulator.com/upload/iblock
 
 **Source limits**
 
-Eagle Dynamics publishes both DCS references. Saab and DRDO independently describe their own aircraft. Both engine labels come from one GE list. None of these sources documents Gripen or FA-50 handling in DCS. Keep R3 observations local and derive no tuning values from these comparisons.
+Eagle Dynamics publishes the Mirage notes and Viper guide. The Gripen mod report concerns that release only. Saab and DRDO describe aircraft layouts. Both engine labels come from one GE list. Keep R3 observations local and derive no tuning values from these comparisons.

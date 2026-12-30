@@ -4,6 +4,17 @@
 
 **Keep the working R3 installation intact.** Repeat the stock check and R3 on the installed DCS build. Preserve the inputs and flight model for a separate V93 conversion. [Exterior approval](../../PROGRESS.md) stands at P5-r04. V93 game checks and P6 remain open.
 
+## Two readings from the actual Windows cockpit
+
+These separate captures from 29 December show where to look after an artwork transfer. In a full checkout the originals are in `production/evidence/dcs-v80-phase7-r3/cockpit/`. The links open the archived frames online.
+
+| R3 frame | What is visible | Useful comparison |
+| --- | --- | --- |
+| [04 · Ground instruments](https://github.com/gaurav-yadav/tejas-astra/blob/f18694de2cc94af74414db786e015ab498c4fddf/production/evidence/dcs-v80-phase7-r3/cockpit/04-instruments.jpg) | IAS 0 kt, pitch +2°, bank 0°, all three legs DOWN. Both engine displays show 65% RPM and 2,398 kg fuel. | Check that zero remains readable and that both displays agree during an update. The 2,400 kg mission request and this later reading alone cannot establish a fuel burn rate. |
+| [01 · Airborne pilot view](https://github.com/gaurav-yadav/tejas-astra/blob/f18694de2cc94af74414db786e015ab498c4fddf/production/evidence/dcs-v80-phase7-r3/cockpit/01-forward.jpg) | HUD shows 067° magnetic, 247 kt IAS and 4,854 ft. The panels agree. All legs show UP. The right display shows 72% RPM and 2,400 kg fuel. | Compare the HUD and panel in the same frame. The airborne session used scripted power. Its readings do not establish the starting state of a manual run. |
+
+The [HUD](phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/hud_page.lua) and [panel](phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/instruments.lua) share the same heading, airspeed and barometric altitude channels. Agreement checks presentation. To catch frozen data, capture a second frame in the same run after a visible change. The two archived frames cannot establish a time history.
+
 ## What changed from R2
 
 The [Windows report](phase7/README.md#r3-handling-checks) covers the 29 December 2026 single-player tests on Caucasus in DCS 2.9.28.26385. The tracked package starts with R3 at `d7c93b67`. Only the reported measurements are available for R2. The player copy omits the automated test device and raw logs.
