@@ -86,3 +86,57 @@ TMPDIR="$d" "production/flight/studio/Open Tejas Studio.command" --v92 --test --
   > "$g/qa/launcher.out" 2> "$g/qa/launcher.err"
 .venv/bin/python -B production/flight/studio/check_selection.py V92 --capture "$g/qa"
 ```
+
+## Matched Cycles comparison
+
+[Camera groups](deck_views.py) define 43 comparisons. 25 before images come directly from the V91 comparison. The other 18 views require new renders of both files. Each pair uses the same camera, lighting and sampling. The left track camera must match the original V86 capture. Five comparisons at three wall angles use the C19 camera rig. The right LOCAL keys and throttle views use the C14 rig. Use `clearL` in C29 for the left DISPLAY panel. The checker also verifies the full pose, output dimensions and focal length of each new camera.
+
+The five R3 comparisons use a fitted viewpoint and different look directions. The game lens and lighting remain approximate. The simulator captures show V80 Phase 7.
+
+After the saved-file checks, run the first line below to verify the [published gallery](deck_gallery.py). The remaining lines recapture one group from the same aircraft in a new directory. Metal groups are `pilot seated outside light shade bank right cloth rows`. CPU groups are `reveal guide upright leftDark legends catches`. Use the same device for both sides of each pair.
+
+```sh
+"$PY" -B "$V/deck_gallery.py"
+group=legends
+output=$(mktemp -d "$D/deck-XXXXXX")
+args=("${(@f)$("$PY" -B -c 'import sys;sys.path.insert(0,sys.argv[1]);import deck_views as v;w,n,j=v.GROUPS[sys.argv[2]];print(w,n,*j,sep="\n")' "$V" "$group")}")
+driver="$F/cockpit-12/art_views.py"
+case "$group" in
+  legends|catches) driver="$V/deck_views.py";;
+  guide|outside|shade|right|rows|cloth) driver="$F/cockpit-14/station_views.py";;
+  upright|leftDark) driver="$F/cockpit-19/flank_views.py";;
+  reveal) driver="$F/cockpit-27/sight_views.py";;
+esac
+device=()
+case "$group" in
+  pilot|seated|outside|light|shade|bank|right|cloth|rows) device=(--cycles-device METAL);;
+esac
+for side in before after; do
+  src="$D/V91.blend"
+  if [ "$side" = after ]; then src="$D/trial.blend"; fi
+  "$B" -b --factory-startup --disable-autoexec "$src" -t 3 --python-exit-code 1 \
+    -P "$driver" -- "$output/$side" $args $device
+done
+```
+
+For each pair open the two PNGs and check the corresponding JSON records for source, pose, lighting and sample count. A fresh render can differ from a historical capture. The optional `--renders` argument of [the gallery checker](deck_gallery.py) takes a **complete** folder of original captures and replaces tracked evidence. Only use it in a dedicated working copy when publishing a new comparison.
+
+### Recheck the display corners
+
+With the V92 copy from the saved-file check and the published captures, run the [display check](check_fit.py). It compares the positions of ten vertices per view with the markers in the local viewer and checks all five source images. The [fit table](../../../evidence/cockpit-29/README.md#how-the-game-camera-was-fitted) explains how to read these marks.
+
+```sh
+"$B" -b --factory-startup --disable-autoexec "$D/trial.blend" -t 2 --python-exit-code 1 -P "$V/check_fit.py"
+```
+
+### The saved pilot view
+
+The saved [V92 aircraft](../../../art/Tejas-Mk1/Tejas-Mk1-V92.blend) uses **Layout**, **Material Preview** and **Camera Perspective**. With its own screen layout loaded, the model opens on `Review • Eye`. If you are outside the camera, press **Numpad 0** or choose **View → Cameras → Active Camera**. Press **F12** on frame 1 to see the saved Cycles lighting. The [original frame](../../../evidence/cockpit-29/open.png) deliberately retains the stored 20-sample ceiling, 1920 × 1080 output and closed canopy.
+
+To reproduce that view on a fresh copy, use the same zsh variables as the saved-file check. The output path is the only render override. The following command writes the new image under the temporary review directory.
+
+```sh
+"$B" -b --factory-startup --disable-autoexec "$D/trial.blend" -t 2 -o "$D/open-####" -f 1
+```
+
+The default camera differs from both the fitted game angles and the Studio inspection views. Material Preview can also look different from the saved render under Cycles.

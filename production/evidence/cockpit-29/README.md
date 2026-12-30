@@ -25,7 +25,7 @@ The nine light stripes now fade into a darker end at slightly different lengths.
 
 Independent inspection of the two Blender files found 880 changed vertices on the left upright, with 40 sharp-edge flags recalculated on that fitting under the existing rule. Polygon smoothing, topology and UVs on the left are unchanged. The right mesh retains its shape and changes UVs on 18 faces. Three of the ten extracted images differ in one 144 × 144 area each. The light map is unchanged. The inventory still has the same 50 rows. The CSV alone cannot identify this revision.
 
-Both files have 118 packed images and a stored scene mesh sum of 1,174,915 triangles. The [timeline check](motion.json) compares each revision against V80 across 673 frames. Both versions retain the same 32 actions, 35 bindings and 6,601 keys. Both comparisons record the same 193 signed-zero differences. The six screen buffers and HUD retain their Mac preview behaviour. The [simulator captures](../dcs-v80-phase7-r3/README.md) are V80 Phase 7 R3. The fitted viewpoints and lighting differ from the simulator. V92 has no Windows rendering, control or performance result.
+Both files have 118 packed images and an evaluated scene mesh sum of 1,174,915 triangles. The [timeline check](motion.json) compares each revision against V80 across 673 frames. Both versions retain the same 32 actions, 35 bindings and 6,601 keys. Both comparisons record the same 193 signed-zero differences. The six screen buffers and HUD retain their Mac preview behaviour. The [simulator captures](../dcs-v80-phase7-r3/README.md) are V80 Phase 7 R3. The fitted viewpoints and lighting differ from the simulator. V92 has no Windows rendering, control or performance result.
 
 ## Studio inspection
 
@@ -41,3 +41,36 @@ In [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) choose **
 The [Workbench record](studio/workbench.json) covers 51 inspection positions plus a second pose at full throttle. The [browser record](studio/browser.json) covers 44 choices with matching Blender replies. The isolated V92 test checked 74 cameras, controls, startup and shutdown. [Repeat the checks](../../flight/visual/cockpit-29/README.md#studio-and-browser).
 
 **Choosing a sightline.** At nine grip positions from idle to full, the Studio **Key clearance** camera kept all 735 sample points on the six caps and title in view. The grip stays out of frame at idle and halfway. At full travel it enters on the left. **Left end** looks along the fitting instead. Thirteen points were obscured by other surfaces of the left deck in each pose. These cameras are for close inspection and differ from the seated pilot view.
+
+## Review decision
+
+[Compare V91 and V92](review.html#mid/day/split) · [All 43 pairs](captures.json) · [Reproduce this comparison](../../flight/visual/cockpit-29/README.md#matched-cycles-comparison)
+
+**Accepted for the cockpit controls.** Independent inspection covered 43 matched pairs from the full aircraft. The two versions share the same camera, input state and lighting within each pair. Twenty-five earlier frames come from V91. The other eighteen pairs use fresh captures of each version. The five game comparisons use the Windows R3 pictures as a separate reference.
+
+- **Left deck** · In the [high view](review.html#mouldHi/day/split), L and DAY are clear of the fixed pale end. At [half travel](review.html#mid/day/split) the end clears L and C. The moving grip still hides DAY and DIM lettering and clips TEST from above. [Over the track](review.html#trackL/day/two) some caps fall outside the crop. The change recovered 641 sampled points with no new losses in the thirteen tested projections.
+- **Right deck** · [Day](review.html#tips/day/split) and [night](review.html#tips/night/split) show nine shorter markings with the crowns, collars and lighting retained. At the [low angle](review.html#glints/day/two) five marks read fully, the top of a sixth shows and three disappear behind neighbouring paddles. The [overhead angle](review.html#shadowR/day/two) shows all nine changes.
+- **Viewing distance** · The broad face beneath each mark spans about 1.7–2.0 pixels in the fitted right view and 3.2–3.4 pixels looking down at 3440 × 1440. This estimate uses two cross-sections on each face. The lit portion can be smaller. Inspect the palette and silhouette at seat distance and use a close view for paint wear.
+- **Surroundings** · The raised right frame masks the near bank. The dark handle and rim mask some left keys through the closed canopy. A separate bright opening remained under the [left sill](review.html#elbowL/day/two). It is easiest to see above the rolled end. The seat, moving controls, opposite deck and raised arch show no unintended change in the reviewed pairs.
+
+## The saved pilot view
+
+[![V92 at frame 1 using its saved seated camera and lights](open.png)](open.png)
+
+[Open at 1920 × 1080](open.png) · [Camera and image record](open.json) · [Repeat this view](../../flight/visual/cockpit-29/README.md#the-saved-pilot-view)
+
+This is frame 1 in the complete V92 file with its saved `Review • Eye` camera, lights and Cycles settings. All six displays show synthetic data. There is no visible HUD symbology in this saved frame. The grip and side consoles extend past the lower edge. For a wider view, use the fitted R3 comparison. The game shots are from the Windows R3 build.
+
+### How the game camera was fitted
+
+Choose **R3 ↔ V92** on any of the [five daylight pilot views](review.html#lap/day/game), then **Display corners**. The amber rings show points picked by hand on the original game frame. The mint crosses show the corresponding vertices from this V92 aircraft. Both sets remain visible while the divider moves. The measurements below use the original 3440 × 1440 pixels, independent of the size of the browser window.
+
+| View | Root mean square separation | Largest separation |
+| --- | ---: | ---: |
+| [Forward](review.html#pilot/day/game) | 6.3 px | 9.3 px |
+| [Left](review.html#left/day/game) | 10.7 px | 16.1 px |
+| [Right](review.html#right/day/game) | 8.8 px | 17.3 px |
+| [Instruments](review.html#instruments/day/game) | 4.6 px | 8.3 px |
+| [Look down](review.html#lap/day/game) | 5.8 px | 9.3 px |
+
+The [fit](../../flight/visual/cockpit-08/cameras.py) used the four corners of each outer display and the top two corners of the lower centre display. These same points guided the camera fit. Some oblique picks land on the bezel around the opening, particularly the lower left corner of the left display when looking left and the upper right corner of the lower display when looking right. The gaps include that uncertainty. The [projection check](../../flight/visual/cockpit-29/check_fit.py) establishes how closely the panel lines up in the two images. The seat, sills and pedals sit at different depths. Positions there can diverge even with a close panel match. The comparison cannot establish real cockpit dimensions or the exact viewpoint used by DCS.
