@@ -142,6 +142,7 @@ class Log:
     panel: dict = field(default_factory=dict)
     orphan: bool = False
     ambiguous_panel: bool = False
+    synthetic: bool = False
 
     def add_panel(self, side, payload):
         data = fields(payload)
@@ -182,6 +183,8 @@ class Log:
 def scan(lines):
     log = Log()
     for n, line in enumerate(lines, 1):
+        if line.startswith("SYNTHETIC LOG - NO DCS EXECUTION."):
+            log.synthetic = True
         if "DCS/" in line:
             version = VERSION.match(line.strip())
             if version:
@@ -264,7 +267,7 @@ def circuit_samples(rows, occupied, gaps, issues):
     return evidence
 
 
-def summarize(log, mission, index=None, circuit=False):
+def summarize(log, mission, index=None, circuit=False, trace=False):
     """Describe recorded evidence. Never assign a flight pass or a real event time."""
     if index is None:
         if len(log.runs) != 1:
@@ -277,6 +280,9 @@ def summarize(log, mission, index=None, circuit=False):
         raise LogError("Mission declaration conflicts with the selected observer case.")
 
     result = run.identity(index)
+    result["synthetic"] = log.synthetic
+    if trace:
+        result["trace"] = []
     issues = run.issues.copy()
     if log.orphan:
         issues.add("Unassigned observer rows before the first start.")
@@ -307,6 +313,14 @@ def summarize(log, mission, index=None, circuit=False):
             previous = None
             continue
         occupied.append(row)
+        if trace:
+            # Show only occupied samples. Never draw through a gap or interpret
+            # a missing reading as a zero. Only whitelisted numbers leave here.
+            point = {key: row[key] for key in ("t", "air", "world_alt_m", "ground_mps",
+                                               "climb_mps", "life", *SURFACES)}
+            point.update(zip(LEGS, row["legs"]))
+            point["break_before"] = (previous is None or previous["air"] is None or row["air"] is None)
+            result["trace"].append(point)
         missing.update(k for k, v in row.items() if v in (None, "unknown"))
         if previous is None:
             after_contact = False
@@ -328,6 +342,7 @@ def summarize(log, mission, index=None, circuit=False):
             states.append(dict(t_s=t, gear=row["gear"]))
         previous = row
 
+    result["check_air_start"] = False
     if not occupied:
         issues.add("No occupied TejasV80 samples.")
     elif occupied[0]["t"] > 0.25:
@@ -340,6 +355,7 @@ def summarize(log, mission, index=None, circuit=False):
         height = occupied[0]["world_alt_m"]
         if mission in AIR_STARTS_M and height is not None:
             if abs(height - AIR_STARTS_M[mission]) >= AIR_START_SEPARATION_M / 2:
+                result["check_air_start"] = True
                 issues.add("Initial world altitude far from the declared air start. Check the mission file.")
     raised = next((r for r in occupied if r["air"] is False and r["gear"] in ("up", "transit")), None)
     if raised:
@@ -357,6 +373,12 @@ def summarize(log, mission, index=None, circuit=False):
         issues.add("Reported life reached zero.")
     if any(b < a for a, b in zip(life, life[1:])):
         issues.add("Reported life decreased. Review the flight and contact evidence.")
+    result["in_air"] = {}
+    for key in ("world_alt_m", "ground_mps", "climb_mps"):
+        observed = [r for r in occupied if r["air"] and r[key] is not None]
+        if observed:
+            low, high = (func(observed, key=lambda r: r[key]) for func in (min, max))
+            result["in_air"][key] = dict(low=low[key], low_s=low["t"], high=high[key], high_s=high["t"])
     spans = {}
     for arg in SURFACES:
         samples = [row[arg] for row in occupied if row[arg] is not None]

@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Flight observations · Tejas Astra</title>
+<style>
+:root{color-scheme:dark;--ink:#ecf4f8;--sub:#a6bcc9;--rule:#2b424f;--bg:#0b151e;--panel:#111f2b;--a:#6be4d1;--b:#ffc677;--warn:#ffac94}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1390px;margin:auto;padding:26px 4vw 36px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(26px,3vw,39px);letter-spacing:-.035em;line-height:1.18;margin:12px 0 6px}
+h2{font-size:19px;line-height:1.3;letter-spacing:-.01em}
+small,.sub,footer{color:var(--sub);font-size:13px}
+header,.row,.toolbar,.tabs,.cursor,.label,.legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.toolbar,.cursor,.label,.legend{justify-content:space-between}
+.eyebrow,.badge,th{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.11em}
+.eyebrow{color:var(--a);font-size:12px}
+.badge{display:inline-block;border:1px solid var(--rule);border-radius:5px;padding:5px 9px;color:var(--sub)}
+#synthetic{color:var(--b);background:#342919;border-color:#765637}
+[hidden]{display:none!important}
+section,.summary,details{border:1px solid var(--rule);border-radius:11px;background:var(--panel);margin-top:18px}
+.summary{overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap;font-size:14px}
+th,td{padding:10px 16px;border-bottom:1px solid var(--rule)}
+th{color:var(--sub);font-weight:600;padding-top:12px;padding-bottom:8px;letter-spacing:.06em}
+tr:last-child td{border:0}
+td small{display:block;font-size:12px}
+button,select{color:var(--sub);font:inherit;font-size:13px;line-height:1.4;background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:7px 12px;cursor:pointer}
+button:hover,select:hover{color:var(--ink);border-color:#70a6b7}
+button[aria-pressed=true]{color:#052f32;background:var(--a);border-color:var(--a);font-weight:600}
+:focus-visible{outline:2px solid var(--b);outline-offset:2px}
+button.event{border:none;background:transparent;padding:0;color:var(--ink);font:inherit;border-radius:0;border-bottom:1px dotted #86a3b2}
+button.event:hover{color:var(--a)}
+.A{color:var(--a)}.B{color:var(--b)}.warn{color:var(--warn)}
+.line{display:inline-block;width:18px;margin-right:7px;border-bottom:2px solid currentColor;vertical-align:middle}
+.B .line{border-bottom-style:dashed}
+.toolbar{padding:15px 18px}
+.tabs{gap:6px}
+.legend{gap:18px;font-size:13px}
+#status{font-size:14px;max-width:530px}
+#hold{padding:12px 18px;background:#332823;color:var(--warn);border-radius:10px 10px 0 0}
+#graphs{padding:0 26px 0 18px;--width:206px}
+.strip{border-top:1px solid var(--rule);display:grid;grid-template-columns:var(--width) 1fr;align-items:center}
+.caption{font-size:14px;line-height:1.45}
+.caption small{margin-left:4px}
+.reading{display:flex;gap:14px;font-weight:600;margin-top:5px}
+.reading span{min-width:58px}
+.plot{height:92px;position:relative;cursor:crosshair;touch-action:pan-y}
+.plot svg{height:100%;width:100%;display:block;overflow:visible}
+.extreme{position:absolute;left:-56px;width:49px;text-align:right;color:var(--sub);font-size:11px;line-height:1;pointer-events:none}
+.max{top:7px}.min{bottom:7px}
+#ruler{margin-left:var(--width);height:26px;position:relative;color:var(--sub);font-size:11px}
+#ruler span{position:absolute;transform:translateX(-50%);top:3px;white-space:nowrap}
+.cursor{border-top:1px solid var(--rule);padding:10px 18px;background:#0e1c26;border-radius:0 0 10px 10px}
+input[type=range]{flex:1;min-width:90px;accent-color:var(--a);cursor:ew-resize}
+output{font-weight:650;min-width:80px}
+#empty{padding:26px 18px}
+.note{font-size:13px;margin:8px 2px;color:var(--sub)}
+#review,details{padding:18px}
+.issues{display:grid;gap:6px;margin-top:12px}
+.issues p{color:#cedde6;font-size:14px;margin:0}
+.issues b{display:inline-block;min-width:48px}
+summary{font-weight:600;cursor:pointer}
+details p{margin:7px 0 14px}
+.scroll{overflow:auto}
+footer{padding:18px 2px}
+@media(max-width:960px){
+.summary thead{display:none}.summary table,.summary tbody{display:block}
+.summary tr{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));padding:8px}
+.summary tr+tr{border-top:1px solid var(--rule)}
+.summary td{grid-column:span 3;white-space:normal;padding:4px 6px;border:0;font-size:13px}
+.summary td::before{display:block;content:attr(data-label);color:var(--sub);font-size:10px;letter-spacing:.04em;text-transform:uppercase}
+.summary td:nth-child(n+3):nth-child(-n+5){grid-column:span 4;order:1}
+.summary td small{font-size:11px}
+}
+@media(max-width:760px){
+main{padding:18px 12px}.toolbar,.cursor,#review,details{padding:12px}button,select{padding:7px 9px}
+#graphs{--width:146px;padding:0 20px 0 12px}.caption{font-size:13px}.caption small{display:block;margin:0;font-size:11px}
+.reading{display:block;margin-top:2px;font-size:12px}.reading span{display:block}
+.plot{height:108px}.extreme{font-size:10px}.legend{gap:10px}.cursor small{width:100%}th,td{padding:9px 12px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="row eyebrow"><svg width="28" height="22" viewBox="0 0 28 22" aria-hidden="true"><path d="M14 2 26 20 14 15 2 20Z M14 2V15" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" fill="none"/></svg>Tejas Astra <span class="sub">/</span> V80 P7 R3</div>
+<div class="row"><span class="badge" id="synthetic" hidden>Synthetic example · No DCS flight</span><span class="badge">Local review</span></div>
+</header>
+<h1 id="title">Flight observations</h1>
+<div class="row label"><p class="sub" id="mission"></p><p id="status"></p></div>
+<div class="summary">
+<table aria-label="Selected run observations">
+<thead><tr><th>Run</th><th>Occupied</th><th>Airborne · s</th><th>Contact · s</th><th>First zero · s</th><th>Min. life</th><th>Gaps</th></tr></thead>
+<tbody id="runs"></tbody>
+</table>
+</div>
+<section aria-label="Recorded samples">
+<p id="hold" hidden></p>
+<div class="toolbar">
+<div class="tabs" id="views"></div>
+<div class="row">
+<select aria-label="Visible runs" id="active"></select>
+<select aria-label="Time window" id="window"></select>
+</div>
+</div>
+<div id="empty" hidden>No occupied observations in this window.</div>
+<div id="graphs"><div id="plots"></div><div id="ruler"></div></div>
+<div class="cursor">
+<output id="time" for="seek"></output><input type="range" value="0" min="0" max="0" step="0.0001" id="seek" aria-label="Choose recorded observer time">
+<div class="legend" id="legend"></div>
+</div>
+</section>
+<p class="note">Click a time above to inspect the first observation after a transition. Move across the chart or use the slider and arrow keys. Time follows each mission observer in seconds.</p>
+<p class="note">Lines join adjacent recorded points. A break marks a gap or missing data. A dash means no sample at that exact time. Gear positions run from 0 up to 1 down. A recorded zero speed cannot establish a full stop.</p>
+<section id="review"><h2>What to check</h2><div id="flags" class="issues"></div></section>
+<details id="cockpit"><summary>Cockpit startup readings</summary><p class="sub">Each device has its own clock. Only compare the same device and tick across matching runs. The readings below use converted units before display rounding.</p><div id="devices"></div></details>
+<footer id="limits"></footer>
+</main>
+<script type="application/json" id="observations">@@REPORT@@</script>
+<script>
+'use strict';
+const data = JSON.parse(document.getElementById('observations').textContent);
+const el = id => document.getElementById(id);
+const all = Object.keys(data.runs);
+const run = key => data.runs[key];
+const names = {runway:'Runway',air:'Air start',approach:'Approach'};
+const mission = data.declared_mission.split('-')[1].split('.')[0];
+const fmt = n => n == null ? '—' : Number(n.toFixed(4)).toString();
+const stamp = n => fmt(n) + ' s';
+const windows = [['All samples', 0, Math.max(1, ...all.map(k => run(k).last_s || 0))]];
+const captions = {airborne:'Airborne', contact:'Contact', ground_zero:'Ground zero'};
+const tabs = {
+  Flight: [['world_alt_m','World altitude','m'], ['ground_mps','Ground speed','m/s'],
+           ['climb_mps','Vertical speed','m/s'], ['life','Reported life','']],
+  'Landing gear': [['a0','Nose leg','0–1'], ['a3','Right leg','0–1'], ['a5','Left leg','0–1'], ['life','Reported life','']],
+  Surfaces: [['a11','Right elevon','11'], ['a15','Right elevon','15'], ['a12','Left elevon','12'],
+             ['a16','Left elevon','16'], ['a17','Rudder','17']]
+};
+let view = 'Flight', times = [], tracks = [], keys = [], start = 0, end = 1, cursor = null;
+function add(parent, tag, text = '', cls = '') {
+  const item = document.createElement(tag);
+  item.className = cls;
+  item.textContent = text;
+  parent.append(item);
+  return item;
+}
+function choice(parent, label, value) {
+  const item = add(parent,'option',label);
+  item.value = value;
+}
+function flag(label, message, cls) {
+  const p = add(el('flags'),'p');
+  add(p,'b',label,cls);
+  p.append(message.replaceAll('_',' '));
+}
+function focusEvent(key, index, time, kind) {
+  if (!data.can_overlay || el('active').value !== 'both') el('active').value = key;
+  if (kind === 'contact') view = 'Landing gear';
+  el('window').value = index;
+  cursor = time;
+  redraw();
+}
+function describeRun(k) {
+  const r = run(k), row = add(el('runs'),'tr');
+  const name = add(row,'td');
+  add(name,'strong',k+' · Start '+r.run,k);
+  add(name,'small',r.synthetic ? 'Generated test' : 'DCS '+(r.dcs || 'unconfirmed'));
+  add(row,'td',r.occupied+' / '+r.rows);
+  for (const [kind, label] of Object.entries(captions)) {
+    const cell = add(row,'td');
+    const events = r.events.filter(e => e.kind === kind);
+    if (!events.length) add(cell,'span','—','sub');
+    events.forEach((e,i) => {
+      if (i) add(cell,'br');
+      const index = windows.length;
+      const t = e.to_s;
+      windows.push([k+' · '+label+' '+stamp(t), Math.max(0, e.from_s-6), Math.min(windows[0][2],t+8)]);
+      const when = e.from_s === t ? fmt(t) : fmt(e.from_s)+'–'+fmt(t);
+      const btn = add(cell,'button',when,'event');
+      btn.onclick = () => focusEvent(k,index,t,kind);
+      const bad = kind === 'contact' && e.gear !== 'down';
+      add(cell,'small','Gear '+e.gear+' · '+fmt(e.ground_mps)+' m/s',bad ? 'warn':'');
+    });
+  }
+  add(row,'td',fmt(r.min_life));
+  add(row,'td',String(r.gaps),r.gaps ? 'warn':'');
+  const cells = row.closest('table').tHead.rows[0].cells;
+  [...row.cells].forEach((cell,i)=>cell.dataset.label=cells[i].textContent);
+  for (const msg of r.issues) flag(k,msg,k);
+  for (const [lo,hi] of r.gap_windows_s) flag(k,'Missing observer interval '+fmt(lo)+'–'+stamp(hi),k);
+}
+function recordDevices() {
+  const columns = {
+    left:{ias_kt:'IAS · kt',baro_ft:'Baro · ft',rpm_pct:'RPM · %',fuel_kg:'Fuel · kg',gear:'Gear'},
+    right:{vs_fpm:'VS · ft/min',mag_deg:'Mag · °',pitch_deg:'Pitch · °',bank_deg:'Bank · °',radar_ft:'RH · ft'}
+  };
+  const box = el('devices');
+  box.replaceChildren();
+  for (const [device, labels] of Object.entries(columns)) {
+    const wrap = add(box,'div','','scroll'), table = add(wrap,'table');
+    const head = add(add(table,'thead'),'tr');
+    for (const key of [device, 'Tick', ...Object.values(labels)]) add(head,'th',key);
+    const body = add(table,'tbody');
+    for (const k of keys) for (const [tick, row] of Object.entries(run(k).cockpit[device] || {})) {
+      const tr = add(body,'tr');
+      add(tr,'td',k,k);
+      add(tr,'td',tick);
+      for (const key of Object.keys(labels)) add(tr,'td',key === 'gear' ? row[key] : fmt(row[key]));
+    }
+    if (!body.children.length) wrap.remove();
+  }
+  if (!box.children.length) add(box,'p','No startup samples could be assigned.','sub');
+}
+function nearest(t) {
+  let i=0;
+  while (i+1 < times.length && Math.abs(times[i+1]-t) < Math.abs(times[i]-t)) ++i;
+  return i;
+}
+function inspect(index) {
+  if (!times.length) return;
+  cursor = times[index];
+  el('seek').value = cursor;
+  el('seek').setAttribute('aria-valuetext',stamp(cursor));
+  el('time').textContent = stamp(cursor);
+  const fraction = (cursor-start)/(end-start);
+  for (const layer of tracks) {
+    layer.bar.setAttribute('transform','translate('+(fraction*1000)+' 0)');
+    for (const k of keys) {
+      const value = points[k].get(cursor)?.[layer.field];
+      layer.labels[k].textContent = k+'  '+fmt(value);
+      const dot = layer.dots[k];
+      dot.style.display = value == null ? 'none' : '';
+      if (value != null) dot.setAttribute('cy',layer.y(value));
+    }
+  }
+}
+const colors = {A:'#6be4d1', B:'#ffc677'};
+const points = Object.fromEntries(all.map(k => [k,new Map(run(k).trace.map(r=>[r.t,r]))]));
+function svg(parent,name,attrs) {
+  const tag = document.createElementNS('http://www.w3.org/2000/svg',name);
+  for (const [key,value] of Object.entries(attrs)) tag.setAttribute(key,value);
+  parent.append(tag);
+  return tag;
+}
+function axis(field) {
+  if (view === 'Landing gear' && field !== 'life') return [0,1];
+  if (view === 'Surfaces') return [-1,1];
+  const samples = keys.flatMap(k=>run(k).trace.filter(r=>r.t>=start && r.t<=end && r[field]!=null).map(r=>r[field]));
+  if (!samples.length) return [0,1];
+  let lo=Math.min(...samples), hi=Math.max(...samples);
+  if (field==='ground_mps' || field==='climb_mps') {
+    lo = Math.min(lo,0);
+    hi = Math.max(hi,0);
+  }
+  if (lo===hi) return [lo-1,hi+1];
+  return [lo,hi];
+}
+function buildStrip([field,title,unit],steps) {
+  const row = add(el('plots'),'div','','strip');
+  const caption = add(row,'div','','caption');
+  add(caption,'strong',title);
+  add(caption,'small',unit);
+  const values = add(caption,'div','','reading');
+  const labels = {}, dots = {};
+  const plot = add(row,'div','','plot');
+  const graph = svg(plot,'svg',{viewBox:'0 0 1000 92',preserveAspectRatio:'none','aria-hidden':'true'});
+  const [lo,hi]=axis(field);
+  const x=t=>1000*(t-start)/(end-start), y=v=>80-68*(v-lo)/(hi-lo);
+  const tick=v=>Number(v.toPrecision(4)).toString();
+  add(plot,'span',tick(hi),'extreme max');
+  add(plot,'span',tick(lo),'extreme min');
+  for (let i=0;i<=steps;i++) {
+    const xx=1000*i/steps;
+    svg(graph,'line',{x1:xx,x2:xx,y1:0,y2:92,stroke:'#243946','vector-effect':'non-scaling-stroke'});
+  }
+  if (lo<0 && hi>0) svg(graph,'path',{d:'M0 '+y(0)+'H1000',stroke:'#597180','stroke-dasharray':'3 5'});
+  for (const k of keys) {
+    labels[k] = add(values,'span','',k);
+    let path='', connected=false;
+    for (const r of run(k).trace) {
+      if (r.t<start || r.t>end) continue;
+      const v = r[field];
+      if (v==null) { connected=false; continue; }
+      const move = !connected || r.break_before;
+      path += (move ? 'M':'L')+x(r.t).toFixed(3)+' '+y(v).toFixed(2);
+      if (move) path += 'h0.01';
+      connected=true;
+    }
+    svg(graph,'path',{d:path,stroke:colors[k],fill:'none','stroke-width':2,'stroke-linejoin':'round',
+      'stroke-linecap':'round','stroke-dasharray':k==='B' && keys.length>1 ? '6 5':'none',
+      'vector-effect':'non-scaling-stroke'});
+  }
+  const bar = svg(graph,'g',{});
+  svg(bar,'line',{x1:0,x2:0,y1:0,y2:92,stroke:'#dbeef6','stroke-width':1.2});
+  for (const k of keys) dots[k] = svg(bar,'circle',{cx:0,r:4,fill:colors[k],stroke:'#0b151e','stroke-width':1.3});
+  tracks.push({bar,field,y,dots,labels});
+  plot.onpointerdown = plot.onpointermove = e => {
+    const rect = plot.getBoundingClientRect();
+    inspect(nearest(start+(end-start)*(e.clientX-rect.left)/rect.width));
+  };
+}
+function redraw() {
+  const current = el('active').value;
+  keys = current === 'both' ? all : [current];
+  [,start,end] = windows[Number(el('window').value)];
+  const samples = keys.flatMap(k=>run(k).trace.map(r=>r.t).filter(t=>t>=start && t<=end));
+  times = [...new Set(samples)].sort((a,b)=>a-b);
+  for (const btn of el('views').children) btn.setAttribute('aria-pressed',String(btn.textContent===view));
+  el('legend').replaceChildren();
+  for (const k of keys) {
+    const tag = add(el('legend'),'span','',k);
+    add(tag,'i','','line');
+    tag.append(k+' · Start '+run(k).run);
+  }
+  recordDevices();
+  el('plots').replaceChildren();
+  el('ruler').replaceChildren();
+  tracks=[];
+  el('seek').disabled=times.length===0;
+  el('seek').min=start;
+  el('seek').max=end;
+  el('empty').hidden=times.length>0;
+  el('graphs').hidden=times.length===0;
+  if (!times.length) {el('time').textContent='—';return;}
+  const steps = window.innerWidth < 700 ? 2 : 6;
+  for (const def of tabs[view]) buildStrip(def,steps);
+  for (let i=0;i<=steps;i++) {
+    const t=start+(end-start)*i/steps;
+    const precision = i===0 || i===steps ? 4 : end-start >= 100 ? 0 : 2;
+    add(el('ruler'),'span',stamp(Number(t.toFixed(precision)))).style.left = (100*i/steps)+'%';
+  }
+  const target = cursor == null || cursor<start || cursor>end ? start : cursor;
+  inspect(nearest(target));
+}
+document.title = names[mission]+' observations · Tejas Astra';
+el('title').textContent = names[mission]+' observations';
+el('mission').textContent = 'Declared mission · '+data.declared_mission+(mission==='runway'?'':' · Shared air tag. Verify the filename.');
+el('synthetic').hidden = !all.some(k=>run(k).synthetic);
+el('status').textContent = data.needs_review ? 'Observations need review' : 'No automated flags · Manual check needed';
+if (data.needs_review) el('status').classList.add('warn');
+el('limits').textContent = data.limits;
+if (data.can_overlay) choice(el('active'),'Compare A + B','both');
+if (all.length>1 && !data.can_overlay) {
+  el('hold').textContent = data.review[0]+' Inspect one run at a time.';
+  el('hold').hidden = false;
+}
+if (windows[0][2] > 20) windows.push(['First 20 seconds',0,20]);
+const demo = all.every(k=>run(k).synthetic) && windows[0][2] > 45;
+if (demo) windows.push(['Example · first 45 s',0,45]);
+for (const k of all) {
+  describeRun(k);
+  choice(el('active'),'Run '+k,k);
+}
+el('active').hidden = all.length===1;
+for (const msg of data.review) flag('A/B',msg,'sub');
+if (!el('flags').children.length) flag('Next','Confirm control inputs, flight path and the stop against the player notes.','A');
+for (const name of Object.keys(tabs)) {
+  const btn = add(el('views'),'button',name);
+  btn.onclick = () => { view=name; redraw(); };
+}
+windows.forEach(([label],i)=>choice(el('window'),label,i));
+if (demo) el('window').value='2';
+el('active').onchange = el('window').onchange = redraw;
+el('seek').oninput=()=>inspect(nearest(Number(el('seek').value)));
+el('seek').onkeydown=e=>{
+  const steps={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1};
+  if (!steps[e.key] || !times.length) return;
+  e.preventDefault();
+  inspect(Math.max(0,Math.min(times.length-1,nearest(cursor)+steps[e.key])));
+};
+const firstEvent = run('A').events.find(e=>e.kind==='contact') || run('A').events[0];
+if (all.some(k=>run(k).events.some(e=>e.kind==='contact' && e.gear!=='down'))) view='Landing gear';
+cursor=firstEvent?.to_s ?? null;
+redraw();
+</script>
+</body>
+</html>

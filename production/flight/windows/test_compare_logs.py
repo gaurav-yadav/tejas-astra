@@ -11,55 +11,18 @@ import zipfile
 
 if __package__:
     from . import compare_logs as cli, r3_log as r3
+    from .r3_example import BANNER, OBSERVER, PANEL, PREFIX, START, cockpit, row, runway_trace
 else:
     import compare_logs as cli
     import r3_log as r3
+    from r3_example import BANNER, OBSERVER, PANEL, PREFIX, START, cockpit, row, runway_trace
 
 
-PREFIX = "2026-12-30 00:00:00.000 INFO    "
-BANNER = PREFIX + "APP (Main): DCS/2.9.28.26385 (test)"
-OBSERVER = PREFIX + "Scripting (Main): TEJAS_V80_OBS case="
-PANEL = PREFIX + "TEJAS_V80_COCKPIT (Main): "
-START = OBSERVER + "runway start"
 PRIVATE = "PRIVATE_TEST_ONLY"
-
-
-def row(t, flight=False, **values):
-    args = dict(unit="TejasV80", occupied="true", life=16, air=str(flight).lower(),
-                alt_m=20, agl_m=4, ground_mps=0, climb_mps=0, nose_y=0, right_y=0,
-                a0=1, a3=1, a5=1, a11=0, a12=0, a15=0, a16=0, a17=0)
-    args.update(values)
-    return OBSERVER + f"runway t={t:.4f} " + " ".join(f"{k}={v}" for k, v in args.items())
-
-
-def cockpit():
-    return [
-        *(PANEL + f"left tick={n} ias_ms=100 alt_m=30 rpm=65 fuel=2398 gear=2"
-          for n in (1, 250, 500, 750)),
-        *(PANEL + f"right tick={n} vertical_ms=5 mag_rad=-0.1 pitch_rad=0 bank_rad=0 radar_m=10"
-          for n in (1, 100, 300)),
-    ]
 
 
 def sample(*rows):
     return r3.summarize(r3.scan([BANNER, START, *rows, *cockpit()]), "runway")
-
-
-def runway_trace(fault=None):
-    """Synthetic logger cadence for the two contact examples in LOG_CHECK.md."""
-    lines = [BANNER, START]
-    times = [.05 + i / 5 for i in range(101)] + [.05 + i for i in range(21, 301)]
-    for t in times:
-        gear = min(1, max(0, (14 - t) / 4, (t - 16) / 4))
-        if (fault == "up_at_contact" and t >= 10) or (fault == "up_in_roll" and 26 <= t < 45):
-            gear = 0
-        moving = 4 <= t < 42
-        if fault == "taxi" and 22 <= t < 28:
-            moving = False
-        lines.append(row(t, 8 <= t < 22, ground_mps=10 if moving else 0,
-                         life=13 if fault == "up_at_contact" and t > 24 else 16,
-                         a0=round(gear, 4), a3=round(gear, 4), a5=round(gear, 4)))
-    return "\n".join([*lines, *cockpit()])
 
 
 class PassiveLog(unittest.TestCase):
@@ -171,6 +134,16 @@ class PassiveLog(unittest.TestCase):
         self.assertNotIn("a12/a16", str(data["issues"]))
         self.assertIn("decreased", str(data["issues"]))
 
+    def test_airborne_ranges_exclude_ground_and_absent_occupant(self):
+        data = sample(row(.05, alt_m=900), row(.25, True, alt_m=100, ground_mps=11, climb_mps=3),
+                      row(.45, True, occupied="false", ground_mps=120, climb_mps=-90),
+                      row(.65, True, alt_m=90, ground_mps=12, climb_mps=-1))
+        self.assertEqual(data["in_air"]["world_alt_m"], dict(low=90, low_s=.65, high=100, high_s=.25))
+        self.assertEqual(data["in_air"]["ground_mps"]["high"], 12)
+        self.assertEqual(data["in_air"]["climb_mps"]["low"], -1)
+        self.assertNotIn("trace", data)
+        self.assertEqual(sample(row(.05))["in_air"], {})
+
     def test_missing_observer(self):
         for lines in ([], cockpit(), [row(.05)], [PREFIX + "CHAT (Main): TEJAS_V80_OBS case=air start"],
                       [PREFIX + "CHAT (Main): Scripting: TEJAS_V80_OBS case=air start"],
@@ -265,10 +238,13 @@ class CommandLine(unittest.TestCase):
         self.call("--list", self.a, "--run", self.a, code=2)
 
     def test_small_jitter_is_different_from_missed_coverage(self):
-        self.b.write_text("\n".join(self.lines).replace("0.0500", "0.0501").replace("0.2500", "0.2499"))
-        text = self.call("--mission", "runway", self.a, self.b)
-        self.assertNotIn("starts later", text)
-        self.assertNotIn("ends earlier", text)
+        for first, last in [("0.0501", "0.2499"), ("0.0600", "0.2400")]:
+            self.b.write_text("\n".join(self.lines).replace("0.0500", first).replace("0.2500", last))
+            text = self.call("--mission", "runway", self.a, self.b)
+            self.assertNotIn("starts later", text)
+            self.assertNotIn("ends earlier", text)
+        self.b.write_text("\n".join(self.lines).replace("0.2500", "0.2399"))
+        self.assertIn("ends earlier", self.call("--mission", "runway", self.a, self.b, code=1))
 
     def test_constant_life_difference_and_motion_against_a_stop(self):
         self.b.write_text("\n".join(self.lines).replace("life=16", "life=12").replace("ground_mps=0", "ground_mps=5"))
@@ -300,6 +276,75 @@ class CommandLine(unittest.TestCase):
         mixed = json.loads(self.call("--mission", "air", self.a, self.b, "--json", code=1))
         self.assertIn("Initial altitudes", str(mixed["review"]))
         self.assertFalse(mixed["cockpit_deltas"])
+        self.b.write_text(trace(1499))
+        wrong = json.loads(self.call("--mission", "approach", self.a, self.b, "--json", code=1))
+        self.assertFalse(wrong["can_overlay"])
+        self.assertFalse(wrong["cockpit_deltas"])
+
+    @staticmethod
+    def chart_data(path):
+        page = path.read_text(encoding="utf-8")
+        data = re.search('<script type="application/json" id="observations">(.+?)</script>', page)
+        return json.loads(data[1])
+
+    def test_local_chart_has_no_raw_paths_or_log_lines(self):
+        target = self.a.with_suffix(".html")
+        self.a.write_text(PRIVATE + "\n" + runway_trace())
+        self.b.write_text(runway_trace("up_at_contact"))
+        args = ["--mission", "runway", "--circuit", self.a, self.b, "--html", target]
+        self.call(*args, code=1)
+        page = target.read_text(encoding="utf-8")
+        for token in (PRIVATE, str(self.a), str(self.b), "Scripting (Main)", "@@REPORT@@", "src=", "fetch("):
+            self.assertNotIn(token, page)
+        self.assertIn("default-src 'none'", page)
+        result = self.chart_data(target)
+        self.assertTrue(result["can_overlay"])
+        self.assertEqual(len(result["runs"]["A"]["trace"]), 381)
+        self.assertEqual(result["runs"]["B"]["trace"][-1]["a3"], 0)
+        self.call(*args, code=2)
+        self.assertEqual(target.read_text(encoding="utf-8"), page)
+
+    def test_chart_does_not_bridge_missing_occupancy_or_time(self):
+        target = self.a.with_suffix(".html")
+        self.a.write_text("\n".join([BANNER, START, row(.05), row(.25), row(.45, occupied="false"),
+                                     row(.65), row(1.05), row(1.25, a3="na"), *cockpit()]))
+        self.call("--mission", "runway", self.a, "--html", target, code=1)
+        trace = self.chart_data(target)["runs"]["A"]["trace"]
+        self.assertEqual([p["t"] for p in trace], [.05, .25, .65, 1.05, 1.25])
+        self.assertEqual([p["break_before"] for p in trace], [True, False, True, True, False])
+        self.assertIsNone(trace[-1]["a3"])
+
+    def test_unusable_selection_cannot_create_chart(self):
+        target = self.a.with_suffix(".html")
+        self.call("--mission", "air", self.a, "--html", target, code=2)
+        self.call("--mission", "runway", self.a, "--json", "--html", target, code=2)
+        self.call("--list", self.a, "--html", target, code=2)
+        self.call("--mission", "runway", self.a, "--html", self.a, code=2)
+        self.assertFalse(target.exists())
+
+    def test_cannot_compare_marked_synthetic_with_unmarked(self):
+        self.a.write_text("SYNTHETIC LOG - NO DCS EXECUTION.\n" + "\n".join(self.lines))
+        path = self.a.with_suffix(".html")
+        text = self.call("--mission", "runway", self.a, self.b, "--html", path, code=1)
+        data = self.chart_data(path)
+        self.assertIn("SYNTHETIC EXAMPLE", text)
+        self.assertTrue(data["runs"]["A"]["synthetic"])
+        self.assertFalse(data["can_overlay"])
+        self.assertFalse(data["cockpit_deltas"])
+
+    def test_example_cannot_read_real_inputs(self):
+        path = self.a.with_suffix(".html")
+        for args in ((self.a,), ("--mission", "runway"), ("--list",), ("--run", 1), ("--circuit",)):
+            self.call("--example", *args, "--html", path, code=2)
+            self.assertFalse(path.exists())
+        self.call("--example", "--html", path, code=1)
+        example = self.chart_data(path)
+        self.assertTrue(example["can_overlay"])
+        self.assertTrue(example["needs_review"])
+        for run in example["runs"].values():
+            self.assertTrue(run["synthetic"])
+            self.assertEqual(len(run["trace"]), 381)
+        self.assertEqual(example["runs"]["B"]["events"][1]["gear"], "up")
 
     def test_multiple_starts_and_explicit_reload(self):
         self.a.write_text("\n".join(self.lines + [START, row(.05, life=15), *cockpit()]))

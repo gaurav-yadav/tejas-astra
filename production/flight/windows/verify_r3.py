@@ -73,8 +73,8 @@ def verify(profile=None):
     if profile is None:
         print("Source only. No installed files checked.")
         return 0
-    if profile.samefile(SOURCE):
-        print("Select the active Saved Games profile, not the source.", file=sys.stderr)
+    if not stat.S_ISDIR(file_type(profile)) or profile.samefile(SOURCE):
+        print("Select the active Saved Games profile directory.", file=sys.stderr)
         return 2
     installed, extra = inventory(profile, reference)
     missing = sorted(reference.keys() - installed.keys())

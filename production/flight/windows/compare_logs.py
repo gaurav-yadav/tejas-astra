@@ -13,6 +13,7 @@ else:
 
 LIMITS = ("Manual review still required for pilot inputs, a continuous circuit and a full stop. "
           "Cockpit ticks and observer times are separate.")
+WITHHELD = "Comparison withheld. "
 
 
 class Parser(argparse.ArgumentParser):
@@ -24,17 +25,21 @@ class Parser(argparse.ArgumentParser):
 def differences(a, b):
     """Return review cues, never a score or an aircraft performance verdict."""
     notes, deltas = [], []
+    if a["synthetic"] != b["synthetic"]:
+        return [WITHHELD + "A synthetic example is mixed with an unmarked log."], deltas
     if not a["first"] or not b["first"]:
-        return ["Comparison withheld. Both runs need occupied samples."], deltas
+        return [WITHHELD + "Both runs need occupied samples."], deltas
     if a["dcs"] != b["dcs"] or not a["dcs"]:
-        return ["Comparison withheld. Verify matching DCS versions."], deltas
-    if a["last"]["t"] - b["last"]["t"] > 0.01:
+        return [WITHHELD + "Verify matching DCS versions."], deltas
+    if round(a["last"]["t"] - b["last"]["t"], 4) > 0.01:
         notes.append("B ends earlier. Check coverage before comparing events.")
-    if b["first"]["t"] - a["first"]["t"] > 0.01:
+    if round(b["first"]["t"] - a["first"]["t"], 4) > 0.01:
         notes.append("B starts later. Compare the first occupied samples.")
     alt_a, alt_b = a["first"]["world_alt_m"], b["first"]["world_alt_m"]
     if None not in (alt_a, alt_b) and abs(alt_a - alt_b) >= r3.AIR_START_SEPARATION_M / 2:
-        return ["Comparison withheld. Initial altitudes differ widely. Verify both mission files."], deltas
+        return [WITHHELD + "Initial altitudes differ widely. Verify both mission files."], deltas
+    if a["check_air_start"] or b["check_air_start"]:
+        return [WITHHELD + "Verify the declared airborne mission against the original filenames."], deltas
     if b["first"]["air"] != a["first"]["air"]:
         notes.append("Initial airborne flags differ. Check mission identity.")
     if b["first"]["gear"] != a["first"]["gear"]:
@@ -84,8 +89,35 @@ def differences(a, b):
     return notes, deltas
 
 
+def comparison(mission, runs, duplicate=False):
+    notes, deltas = [], []
+    if duplicate:
+        notes.append(WITHHELD + "Byte-identical copies of the same selected run.")
+    elif "B" in runs:
+        notes, deltas = differences(runs["A"], runs["B"])
+    return dict(declared_mission=f"TejasV80-{mission}.miz", runs=runs,
+                review=notes, cockpit_deltas=deltas, limits=LIMITS,
+                can_overlay=len(runs) == 2 and not any(n.startswith(WITHHELD) for n in notes),
+                needs_review=bool(notes or any(r["issues"] for r in runs.values())))
+
+
 def report(args):
-    if args.list and (args.other or args.mission or args.circuit or args.run is not None
+    if args.example:
+        if (args.log or args.mission or args.list or args.circuit or args.run is not None
+                or args.other_run is not None):
+            raise r3.LogError("Use --example alone or with one output option.")
+        if __package__:
+            from .r3_example import runway_trace
+        else:
+            from r3_example import runway_trace
+        runs = {}
+        for label, fault in (("A", None), ("B", "up_at_contact")):
+            source = r3.scan(runway_trace(fault).splitlines())
+            runs[label] = r3.summarize(source, "runway", circuit=True, trace=bool(args.html))
+        return comparison("runway", runs)
+    if not args.log:
+        raise r3.LogError("Supply a saved log or use --example.")
+    if args.list and (args.other or args.mission or args.circuit or args.html or args.run is not None
                       or args.other_run is not None):
         raise r3.LogError("Use --list with one saved log and no run or mission selection.")
     if not args.list and not args.mission:
@@ -98,16 +130,16 @@ def report(args):
     if args.list:
         return {"starts": [run.identity(i) for i, run in enumerate(source.runs, 1)]}
 
-    a = r3.summarize(source, args.mission, args.run, args.circuit)
+    a = r3.summarize(source, args.mission, args.run, args.circuit, trace=bool(args.html))
     runs = {"A": a}
-    notes, deltas = [], []
+    duplicate = False
     if args.other:
         try:
             same = args.log.samefile(args.other)
         except OSError:
             raise r3.LogError("Cannot identify the second saved log.") from None
         second = source if same else r3.read(args.other)
-        b = r3.summarize(second, args.mission, args.other_run, args.circuit)
+        b = r3.summarize(second, args.mission, args.other_run, args.circuit, trace=bool(args.html))
         if same and a["run"] == b["run"]:
             raise r3.LogError("Both selections refer to the same run.")
         runs["B"] = b
@@ -115,13 +147,7 @@ def report(args):
             duplicate = a["run"] == b["run"] and filecmp.cmp(args.log, args.other, shallow=False)
         except OSError:
             raise r3.LogError("Cannot compare both saved files.") from None
-        if duplicate:
-            notes.append("Comparison withheld. Byte-identical copies of the same selected run.")
-        else:
-            notes, deltas = differences(a, b)
-    return dict(declared_mission=f"TejasV80-{args.mission}.miz", runs=runs,
-                review=notes, cockpit_deltas=deltas, limits=LIMITS,
-                needs_review=bool(notes or any(r["issues"] for r in runs.values())))
+    return comparison(args.mission, runs, duplicate)
 
 
 def fmt(value):
@@ -149,7 +175,8 @@ def text_report(data):
     if data["declared_mission"] != "TejasV80-runway.miz":
         print("case=air is shared. Verify each filename from your run notes.")
     for key, run in data["runs"].items():
-        print(f"\n{key} | DCS {run['dcs'] or 'unconfirmed'} | run {run['run']} at line {run['line']}")
+        label = "SYNTHETIC EXAMPLE | No simulator execution" if run["synthetic"] else "DCS " + (run["dcs"] or "unconfirmed")
+        print(f"\n{key} | {label} | run {run['run']} at line {run['line']}")
         print(f"  Occupied {run['occupied']}/{run['rows']} | air {run['air_samples']} | "
               f"ground {run['ground_samples']} | gaps {run['gaps']} | minimum life {fmt(run['min_life'])}")
         for start, end in run["gap_windows_s"]:
@@ -160,13 +187,17 @@ def text_report(data):
                 print(" ", when, describe({k: v for k, v in row.items() if k not in r3.SURFACES}))
         if run["missing"]:
             print("  Missing samples by field", describe(run["missing"]))
+        for name, span in run["in_air"].items():
+            print(f"  Airborne samples {name} | low {fmt(span['low'])} at {fmt(span['low_s'])} s"
+                  f" | high {fmt(span['high'])} at {fmt(span['high_s'])} s")
         if not run["events"]:
             print("  No air/ground transition observed.")
         for event in run["events"]:
             interval = f"[{fmt(event['from_s'])}, {fmt(event['to_s'])}]"
             if event["kind"] == "ground_zero":
                 interval = fmt(event["to_s"])
-            print(f"  {event['kind']} observed {interval} s | gear {event['gear']} {fmt(event['legs'])}")
+            print(f"  {event['kind']} observed {interval} s | gear {event['gear']} {fmt(event['legs'])}"
+                  f" | ground_mps={fmt(event['ground_mps'])}")
         if run.get("circuit_samples_s"):
             print("  Runway samples (s)", describe(run["circuit_samples_s"]))
         if run["occupied"]:
@@ -187,19 +218,42 @@ def text_report(data):
     print("\n" + data["limits"])
 
 
+def write_chart(target, data):
+    """Write a self-contained report only when the destination is new."""
+    if target.suffix.lower() != ".html":
+        raise r3.LogError("Choose a new .html file for the local report.")
+    try:
+        template = Path(__file__).with_name("r3_review.html.in").read_text(encoding="utf-8")
+        payload = json.dumps(data, separators=(",", ":"), allow_nan=False).replace("<", r"\u003c")
+        if template.count("@@REPORT@@") != 1:
+            raise r3.LogError("Check the local HTML template.")
+        page = template.replace("@@REPORT@@", payload)
+        with target.open("x", encoding="utf-8") as output:
+            output.write(page)
+    except FileExistsError:
+        raise r3.LogError("Report already exists. Choose a new .html filename.") from None
+    except (OSError, UnicodeError):
+        raise r3.LogError("Check the HTML template and output folder access.") from None
+
+
 def main(argv=None):
     parser = Parser(description=__doc__, allow_abbrev=False)
-    parser.add_argument("log", type=Path, help="local copy of dcs.log (A)")
+    parser.add_argument("log", type=Path, nargs="?", help="local copy of dcs.log (A)")
     parser.add_argument("other", type=Path, nargs="?", help="optional second log (B)")
     parser.add_argument("--list", action="store_true", help="show observer starts in one file")
+    parser.add_argument("--example", action="store_true", help="compare two synthetic traces with a known fault")
     parser.add_argument("--mission", choices=r3.CASES, help="confirm the same mission for all inputs")
     parser.add_argument("--circuit", action="store_true", help="look for a full runway flight sequence")
     parser.add_argument("--run", type=int, help="observer start in A, counting from 1")
     parser.add_argument("--other-run", type=int, help="observer start in B, counting from 1")
-    parser.add_argument("--json", action="store_true", help="print structured data only")
+    output = parser.add_mutually_exclusive_group()
+    output.add_argument("--json", action="store_true", help="print structured data only")
+    output.add_argument("--html", type=Path, help="also create a new, self-contained local HTML chart")
     try:
         args = parser.parse_intermixed_args(argv)
         data = report(args)
+        if args.html:
+            write_chart(args.html, data)
     except r3.LogError as exc:
         print("Log check:", exc, file=sys.stderr)
         return 2
@@ -207,6 +261,8 @@ def main(argv=None):
         print(json.dumps(data, indent=2, allow_nan=False))
     else:
         text_report(data)
+        if args.html:
+            print("Created the local HTML chart.")
     return int(data.get("needs_review", False))
 
 

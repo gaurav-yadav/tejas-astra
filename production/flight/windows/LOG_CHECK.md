@@ -4,6 +4,8 @@
 
 **Before the [player test](VALIDATION.md#first-session)**, confirm the package. **After the flight**, [read the saved log](#one-flight) to find missed observations and changes between runs. These checks cannot establish a successful flight, who flew it or how closely it matches a real aircraft.
 
+**No logs yet?** Try the [interactive example](#interactive-chart). It runs entirely offline.
+
 ## Verify the two R3 folders
 
 Use this optional check on the unmodified R3 control. Both [Git checkout options](../WINDOWS.md#fresh-checkout) include the package. The earlier offline source ZIP omits it. Close DCS. Run the first line in PowerShell at the repository root for the source alone. Run the last two lines for a local [player copy](phase7/README.md). Paste the full path to the active profile, such as `C:\Users\YourName\Saved Games\DCS`, without surrounding quotes. Choose the parent of `Mods` and `Missions`.
@@ -18,7 +20,7 @@ The [checker](verify_r3.py) verifies the source against the fingerprint of the o
 
 - `0` means the selected check matched. Without `--profile` this covers the repository files alone.
 - `1` identifies a difference. Review listed paths and extra entries, including custom additions or old test scripts. Even line-ending changes count. Preserve local work.
-- `2` means the reference or path is unusable. Check for a partial checkout, access errors or redirected folders. The checker refuses linked package paths, opens no unexpected installed files and makes no repairs.
+- `2` means the reference or path is unusable. Check for a partial checkout, access errors or redirected folders. Use a trusted profile path. The checker rejects a linked profile directory and linked components within the two package paths. It does not audit the profile's ancestors. Windows can resolve differences in the root folder names' capitalisation. The checker opens no unexpected installed files and makes no repairs.
 
 ## One flight
 
@@ -34,7 +36,7 @@ py -3 -B .\production\flight\windows\compare_logs.py --mission runway "$a"
 
 **Multiple starts in A?** Append `--run 2` for the second start, or use the number you recorded. The same selection applies to `--circuit`. Use `--other-run` for B. Without a selection the reader exits 2. With a selection it returns the observer report and exits 1 because cockpit ticks cannot be assigned reliably. See the [reload example](#compare-two-attempts).
 
-Use [an existing Python 3](../WINDOWS.md#using-an-existing-python-executable) with the standard library. The reader opens only the supplied files, runs no Lua and writes the report to the terminal. It has no game connection. No observer start means **unusable for this check**. Check the [build](WINDOWS_LESSONS.md#which-r3-did-you-test), log and mission. The stock control log has no Tejas observer. Keep launches separate. Multiple or late DCS launch headers make the input unusable.
+Use [an existing Python 3](../WINDOWS.md#using-an-existing-python-executable) with the standard library. The reader runs no Lua and has no game connection. By default it reports to the terminal. Only [`--html`](#interactive-chart) saves a file. No observer start means **unusable for this check**. Check the [build](WINDOWS_LESSONS.md#which-r3-did-you-test), log and mission. The stock control log has no Tejas observer. Keep launches separate. Multiple or late DCS launch headers make the input unusable.
 
 ## Check a full runway attempt
 
@@ -69,9 +71,32 @@ py -3 -B .\production\flight\windows\compare_logs.py --mission runway "$a" "$a" 
 
 The report compares the initial air flag and life, initial and final gear, zero versus nonzero endpoint ground speeds, coverage, transition counts and previously moving surfaces that stayed flat. Compare the actual speed, life and movement ranges yourself. For differences in coverage it ignores endpoint timing jitter up to 0.01 s.
 
-The reader withholds comparisons without matching DCS headers or occupied samples, and for identical file copies with the same run number. It also holds pairs whose initial world altitudes differ by at least 625 m. That warning threshold is half the separation of the two airborne mission entries. It is a local check for swapped files. Neither altitude nor a file difference establishes that two matching attempts were flown.
+The reader withholds a comparison when the DCS versions are missing or different, either run lacks occupied samples, the same start is selected from identical file copies or only one file carries the synthetic example label. It also holds pairs whose first world altitudes differ by at least 625 m. The same warning applies if either airborne start has an early reading that far from the declared mission's altitude entry. That threshold is half the separation of the two [airborne mission entries](VALIDATION.md#read-the-right-evidence). It is a local check for swapped files. Altitude alone cannot establish which mission ran.
 
 **Cockpit deltas** are B minus A, only for the same device, tick and valid reading. Bank and heading use the shorter signed angular difference. Startup ticks from the two devices and the mission observer use separate clocks. Multiple starts, repeated sequences or stray observer rows can make cockpit attribution ambiguous. Use a fresh launch per file for this comparison. Neither the delta nor a changed final bank angle measures input delay.
+
+## Interactive chart
+
+Use an existing local folder for the output. If you already created a [worksheet](../../../WINDOWS_START.md#open-this-checkout), `build\windows` exists. Otherwise the first line below creates just the ignored folder. Run from the repository root in PowerShell.
+
+```powershell
+if (-not (Test-Path -LiteralPath .\build\windows)) { New-Item -ItemType Directory -Path .\build\windows | Out-Null }
+py -3 -B .\production\flight\windows\compare_logs.py --example --html .\build\windows\r3-example.html
+```
+
+Open `build\windows\r3-example.html` locally. **Exit 1 is expected for this example.** It contains [synthetic signals](r3_example.py) with deliberate faults. No DCS session took place. Select the underlined contact interval in B and compare all three legs. Switch to **Surfaces** and choose **First 20 seconds** to see the flat left-side readings in B. These signals only exercise the reader.
+
+For your own [saved runs A and B](#compare-two-attempts), use a fresh filename for each report. Omit `"$b"` to inspect one run.
+
+```powershell
+py -3 -B .\production\flight\windows\compare_logs.py --mission runway --circuit "$a" "$b" --html .\build\windows\runway-01.html
+```
+
+The [viewer](r3_review.html.in) is embedded in the new file with selected readings, no raw log lines or source paths. It uses no external resources. It refuses an existing file. Keep the report local alongside the evidence.
+
+- **Flight** shows world altitude, horizontal ground speed, vertical speed and reported life. The text report gives the low and high airborne samples with their first observed times. They describe this capture only.
+- **Landing gear** separates the nose, right and left positions. **Surfaces** shows the four elevon arguments and rudder. Lines connect adjacent readings. Use the slider or arrow keys for actual sample values. A dash means there was no valid reading there.
+- A shared time axis measures elapsed observer time per mission. It does not synchronise pilot actions. The viewer disables overlays for [withheld comparisons](#compare-two-attempts). Expand the separate startup table for the two cockpit devices.
 
 ## Interpret the report
 
