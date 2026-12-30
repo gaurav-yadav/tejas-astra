@@ -16,13 +16,13 @@ From the project root run `.venv/bin/python -B production/check.py` on the origi
 
 The main session normally directs, resolves conflicts and integrates. Only it handles shared records, Git writes and authorized Blender work. A delegated director advises only. Profiles configure delegates without switching the main chat model. These rules rely on the people and agents following them.
 
-If a role or skill is missing from discovery, open its linked file and give an available agent the same bounded assignment. Identify the actual reviewer. A solo check is self-review. An agent that helped make the candidate cannot give independent approval.
+If discovery misses a profile or skill, read its linked file. Give the same bounded assignment to an available delegate and identify who actually reviewed it. If no independent reviewer is available, label any solo check as self-review and leave approval open. Anyone who helped make the candidate is ineligible to approve it.
 
 ## Operating cycle
 
 1. **Identify the decision.** Read the current request and relevant [progress entry](PROGRESS.md). Pin the input and protect other revisions. Run the production checker before assigning exterior work. For a whole pass cover every due ID before polishing one area.
 2. **Split only independent work.** Use up to two concurrent assignments plus the coordinator. A single bounded task often needs no delegate. Prefer an economical reviewer for source triage or an offline check. An artist can work on a separate, already specified part meanwhile. Resolve material evidence gaps before dependent edits.
-3. **Give each assignment a short brief.** Use the fields below. Write paths must be disjoint. Return early if a missing input prevents a reliable answer. Respect the user's time limit and review stops. Report actual elapsed time once for parallel work.
+3. **Give each assignment a short brief.** Use the fields below. Write paths must be disjoint. Flag missing inputs and continue checks that do not depend on them. Respect the user’s time limit and review stops. Report elapsed wall time for parallel work without adding up agent hours.
 4. **Integrate and verify.** Recheck the parent before integration. Freeze the candidate, then have an independent reviewer inspect that version. Recheck affected evidence after a change. Store only project-owned results in Git. Keep local references, private logs and scratch files out.
 5. **Close the requested task.** Name the actual changes, evidence, remaining gaps and next decisive check. For an exterior gate follow [the recording rules](QUALITY_GATES.md#recording-a-pass). Other work leaves the registry alone. For authorized milestones inspect the staged diff, describe the change in the commit, integrate the reviewed revision on `main` and verify `origin/main` against the remote tip after pushing.
 
