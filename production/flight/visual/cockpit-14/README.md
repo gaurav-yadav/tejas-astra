@@ -34,7 +34,7 @@ O="$F/cockpit-14"
 ART=production/art/Tejas-Mk1
 "$PY" -B production/check.py --gate 5
 "$PY" -B -m unittest discover -s "$O"
-mkdir -p .research
+mkdir -p .research/phase7
 D=$(mktemp -d "$PWD/.research/c14-XXXXXX")
 cp Tejas-Mk1.blend "$D/V80.blend"
 cp "$ART/Tejas-Mk1-V84.blend" "$D/V84.blend"

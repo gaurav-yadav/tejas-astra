@@ -29,7 +29,7 @@ ART=production/art/Tejas-Mk1
 E=production/evidence/cockpit-19
 "$PY" -B production/check.py --gate 5
 "$PY" -B -m unittest discover -s "$V"
-mkdir -p .research
+mkdir -p .research/phase7
 D=$(mktemp -d "$PWD/.research/c19-XXXXXX")
 echo "Using $D"
 cp Tejas-Mk1.blend "$D/V80.blend"

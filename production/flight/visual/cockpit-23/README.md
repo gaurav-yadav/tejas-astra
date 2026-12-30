@@ -25,7 +25,7 @@ V="$F/cockpit-23"
 ART=production/art/Tejas-Mk1
 E=production/evidence/cockpit-23
 "$PY" -B production/check.py --gate 5
-mkdir -p .research
+mkdir -p .research/phase7
 D=$(mktemp -d "$PWD/.research/c23-XXXXXX")
 echo "Using $D"
 cp Tejas-Mk1.blend "$D/V80.blend"

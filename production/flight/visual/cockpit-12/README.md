@@ -31,7 +31,7 @@ K="$F/cockpit-12"
 A=production/art/Tejas-Mk1
 "$PY" -B production/check.py --gate 5
 "$PY" -B -m unittest discover -s "$K"
-mkdir -p .research
+mkdir -p .research/phase7
 D=$(mktemp -d "$PWD/.research/c12-check-XXXXXX")
 cp Tejas-Mk1.blend "$D/V80.blend"
 cp "$A/Tejas-Mk1-V83.blend" "$D/V83.blend"

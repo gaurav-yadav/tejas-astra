@@ -22,7 +22,7 @@ PY=.venv/bin/python
 "$PY" -B production/check.py --gate 5
 "$PY" -B production/flight/visual/cockpit-07/assemble.py
 "$PY" -B -m unittest discover -s "$P"
-mkdir -p .research
+mkdir -p .research/phase7
 D=$(mktemp -d "$PWD/.research/c08-review-XXXXXX")
 cp Tejas-Mk1.blend "$D/V80.blend"
 cp build/Tejas-Mk1-Phase7/Tejas-Mk1-Phase7.blend "$D/Phase7.blend"

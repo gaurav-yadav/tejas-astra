@@ -33,6 +33,24 @@ cp production/art/Tejas-Mk1/Tejas-Mk1-V93.blend "$D/check.blend"
 
 The [two cameras](../../studio/sill93_views.py) look toward the front corners from inside the cockpit. The [Workbench comparison](../../../evidence/cockpit-31/studio/workbench.json) keeps 52 previous captures at their original poses. Of these, 41 matched pixel for pixel. The other 11 showed local differences near the trim. The [Studio walkthrough](../../studio/TOUR.md) covers the interactive check.
 
+### Replay the saved aircraft
+
+Continue in the same shell after the checks above. The [motion checker](../cockpit-08/motion.py) needs the local `.research/phase7` directory. An empty directory is sufficient. Both tests work on copies and leave the published aircraft and evidence untouched.
+
+```sh
+mkdir -p .research/phase7
+cp Tejas-Mk1.blend "$D/control.blend"
+cp production/art/Tejas-Mk1/Tejas-Mk1-V92.blend "$D/base.blend"
+"$B" -b --factory-startup --disable-autoexec "$D/base.blend" -t 3 --python-exit-code 1 \
+  -P "$V/check_ends.py" -- "$D/check.blend" "$D/sweep.json"
+"$B" -b --factory-startup --disable-autoexec "$D/control.blend" -t 3 --python-exit-code 1 \
+  -P production/flight/visual/cockpit-08/motion.py -- "$D/check.blend" "$D/motion.json"
+cmp "$D/sweep.json" production/evidence/cockpit-31/sweep.json
+cmp "$D/motion.json" production/evidence/cockpit-31/motion.json
+```
+
+The two reports cover 248 sampled canopy poses and the 673-frame presentation. The comparisons check the exact saved files on the original Mac setup with Blender 5.1.1. With another Blender build, inspect any difference in the reports, including the recorded Blender version.
+
 ## Reproduce on a Mac
 
 Use zsh in the **complete** checkout. This uses the existing Python, Blender and `zstd`. Review the [V92 source checks](../cockpit-29/README.md#repeat-the-saved-file-checks) first. The following builds a complete study aircraft in a new local folder. New Blender saves can have different file hashes. Compare the checked geometry and motion.
@@ -43,7 +61,7 @@ B=/Applications/Blender.app/Contents/MacOS/Blender
 PY=.venv/bin/python
 F=production/flight/visual
 V="$F/cockpit-31"
-mkdir -p .research
+mkdir -p .research/phase7
 D=$(mktemp -d "$PWD/.research/sill-XXXXXX")
 cp production/art/Tejas-Mk1/Tejas-Mk1-V92.blend "$D/source.blend"
 cp Tejas-Mk1.blend "$D/control.blend"
