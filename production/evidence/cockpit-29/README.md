@@ -74,3 +74,13 @@ Choose **R3 ↔ V92** on any of the [five daylight pilot views](review.html#lap/
 | [Look down](review.html#lap/day/game) | 5.8 px | 9.3 px |
 
 The [fit](../../flight/visual/cockpit-08/cameras.py) used the four corners of each outer display and the top two corners of the lower centre display. These same points guided the camera fit. Some oblique picks land on the bezel around the opening, particularly the lower left corner of the left display when looking left and the upper right corner of the lower display when looking right. The gaps include that uncertainty. The [projection check](../../flight/visual/cockpit-29/check_fit.py) establishes how closely the panel lines up in the two images. The seat, sills and pedals sit at different depths. Positions there can diverge even with a close panel match. The comparison cannot establish real cockpit dimensions or the exact viewpoint used by DCS.
+
+## Cockpit inspection
+
+[Inspect 39 views](inspection.html#lap/day/after) · [Throttle travel](travel.html#4/keys) · [Image list](inspection.json) · [Grip poses](travel.json) · [Capture instructions](../../flight/visual/cockpit-29/INSPECTION.md)
+
+**Start at the seat.** Look down at [both footwells](inspection.html#feet/day/two), follow the [lap strap](inspection.html#strap/day/split), then compare the [left upright](inspection.html#mid/day/split), [right switches](inspection.html#tips/day/split) and [open arch](inspection.html#raisedShelf/day/two). Each title identifies the earlier aircraft. The newer image in every pair is the same V92. The set reuses 25 views from the main comparison and adds fourteen captures matched to earlier studies.
+
+**Throttle travel.** Move the slider or use the arrow keys to step between nine visual positions. Three of the eighteen images come from the main comparison. Fifteen were captured for this check. The [seated angle](travel.html#4) keeps all six key legends readable in the original images at every stop. The grip increasingly hides the pale end and is partly cropped toward full travel. From above, the grip hides the lower row at intermediate positions and all six legends by [three quarters](travel.html#6/keys). The cameras and original scale matter. The sweep illustrates visibility along the model track. It does not calibrate an input axis or establish an aircraft dimension.
+
+The controls, both footwells, belt, sidewalls and arch were independently reviewed in the extra views. Daylight and raking light help distinguish folds from painted wear. The fit to the real aircraft remains approximate.

@@ -140,3 +140,7 @@ To reproduce that view on a fresh copy, use the same zsh variables as the saved-
 ```
 
 The default camera differs from both the fitted game angles and the Studio inspection views. Material Preview can also look different from the saved render under Cycles.
+
+## Cockpit inspection
+
+[Inspect 39 matched views](../../../evidence/cockpit-29/inspection.html#lap/day/after) or [move the grip through nine positions](../../../evidence/cockpit-29/travel.html#4/keys). The [capture guide](INSPECTION.md) identifies the earlier source for every group, explains the two camera angles and gives repeatable checks for the set. Use [the optional image selection](WINDOWS.md#optional-images-for-a-sparse-checkout) with a smaller local checkout.

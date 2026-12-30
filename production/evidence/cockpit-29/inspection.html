@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Tejas Mk1 · V92 cockpit</title>
+<style>
+:root{--bg:#0d1115;--soft:#151b21;--line:#303c46;--text:#f1f5f5;--dim:#afbfc8;--ink:#95e6ce;--warm:#ffd38e;--pad:clamp(12px,2.2vw,50px);--small:clamp(12px,.85vw,15px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0 auto;background:var(--bg);color:var(--text);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:2480px}
+button,a,input{font:inherit;color:inherit}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:4px}
+button{cursor:pointer;background:transparent;border:1px solid transparent;white-space:nowrap;border-radius:6px;padding:7px 12px;min-height:34px;line-height:1.2}
+button:hover{background:#212b33;color:white}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--warm);outline-offset:2px}
+header,nav,section,.row,.tabs,footer,#strip,#transport,.options{display:flex;align-items:center;gap:10px}
+header,section,footer{justify-content:space-between}
+header,main,footer{padding-inline:var(--pad)}
+header{min-height:58px;border-bottom:1px solid var(--line);font-weight:600}
+header .row{gap:14px}
+strong{font-weight:650}
+header svg{color:var(--ink);width:35px;height:34px}
+#brand{letter-spacing:.11em;font-size:14px}
+#revision{background:#1c3936;color:#a9ecd9;padding:4px 7px;border-radius:4px}
+header a,nav button,footer,.options button,#linked,#sequence,.badge,figcaption{font-size:var(--small)}
+header a{text-decoration:none}
+header a:hover{text-decoration:underline}
+.mono,.badge{font:12px/1.3 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.035em}
+nav,.options{gap:2px}
+nav{margin:8px 0 2px;flex-wrap:wrap}
+nav button{font-weight:560;color:var(--dim);border-radius:0;padding-inline:clamp(8px,1.2vw,24px);border-bottom-width:2px}
+nav button[aria-pressed=true]{color:var(--ink);border-color:transparent transparent var(--ink)}
+section{margin:10px 0 11px;flex-wrap:wrap}
+h1{margin:0;font-size:clamp(21px,1.8vw,34px);font-weight:570;line-height:1.25;letter-spacing:-.02em}
+#transport{gap:6px}
+#transport button{background:var(--soft);border-color:var(--line);min-height:34px;padding:5px 10px;font-size:19px;line-height:1}
+#transport button:hover{background:var(--line)}
+#sequence{color:var(--dim);min-width:64px;text-align:center}
+.tabs{gap:17px;flex-wrap:wrap}
+.options{background:#090d11;padding:2px;border:1px solid var(--line);border-radius:8px}
+.options button{color:var(--dim);border-radius:5px;font-weight:570;min-height:30px}
+.options button[aria-pressed=true]{background:#29413f;color:#c2f9e9}
+.options [data-mode=before][aria-pressed=true]{color:var(--warm);background:#473929}
+figure{margin:0}
+#stage{position:relative;display:grid;align-items:center;justify-items:center;border-radius:6px;background:#070a0d;overflow:hidden;min-height:270px;height:clamp(300px,calc(100svh - 355px),64vw);isolation:isolate}
+#stage.wide{display:block;height:max(380px,82svh);max-height:none;overflow:auto;overscroll-behavior:contain}
+#stage.wide #cells{width:max-content;height:max-content;min-width:100%;min-height:100%}
+#stage.wide #message{position:sticky;inset:0;z-index:5}
+#stage.wide .image{cursor:zoom-out}
+#cells{display:flex;width:100%;height:100%;min-width:0;min-height:0;gap:2px;align-items:center;justify-content:center}
+.image{position:relative;flex:none;cursor:zoom-in;background:#070a0d}
+.image img{width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none}
+#over{position:absolute;inset:0;clip-path:inset(0 0 0 var(--cut))}
+.badge{position:absolute;top:10px;left:10px;z-index:2;background:#0a1015dc;color:var(--warm);border:1px solid #ffffff34;padding:5px 8px;border-radius:4px;pointer-events:none}
+.badge.new{left:auto;right:10px;color:var(--ink)}
+#bar{position:absolute;top:0;bottom:0;left:var(--cut);transform:translateX(-50%);width:2px;background:#fff;box-shadow:0 0 8px #0009;pointer-events:none;z-index:2}
+#bar::before{content:"‹  ›";text-align:center;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#0a1015dc;border-radius:50%;width:34px;line-height:32px;font-weight:650;font-size:19px;border:1px solid #fff}
+#slider{position:absolute;width:100%;height:100%;inset:0;padding:0;margin:0;opacity:0;cursor:ew-resize;z-index:3}
+#primary:has(#slider:focus-visible){outline:2px solid var(--warm);outline-offset:-2px}
+#primary:has(#slider:focus-visible) #bar{background:var(--warm)}
+#message{position:absolute;z-index:4;inset:0;display:grid;place-items:center;text-align:center;color:var(--dim);background:#0a0f14;word-break:break-word;padding:20px}
+#size{border:1px solid var(--line);color:var(--dim);font-size:var(--small)}
+figcaption{min-height:55px;display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--dim);padding:9px 0;line-height:1.5}
+#note{max-width:92ch}
+#files{gap:15px;white-space:nowrap;flex-wrap:wrap}
+#original{color:var(--warm)}
+#strip{gap:9px;align-items:stretch;overflow-x:auto;padding:4px 2px 7px;scrollbar-width:thin;scroll-padding:3px}
+.frame{position:relative;flex:1 0 112px;overflow:hidden;padding:0;background:var(--soft);border:1px solid var(--line);border-radius:6px;text-align:left;min-height:0}
+.frame img{display:block;width:100%;height:clamp(52px,7vh,96px);object-fit:cover;opacity:.68}
+.frame span{display:block;color:var(--dim);padding:7px 9px;font-size:var(--small);white-space:normal;line-height:1.25}
+.frame[aria-pressed=true]{border-color:var(--ink);background:#1a302f}
+.frame[aria-pressed=true] span{color:var(--ink)}
+.frame:hover img,.frame[aria-pressed=true] img{opacity:1}
+footer{padding-block:10px 14px;color:var(--dim);flex-wrap:wrap}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+#hint{font-size:12px}
+#brief{color:#abbac4;font-weight:400}
+@media(max-width:900px){
+ #hint,#brief{display:none}#transport{gap:3px}#sequence{min-width:52px}
+ .tabs{gap:10px}.options button{padding:6px 9px}#size{padding:6px 8px}
+ header{min-height:50px}.frame{flex-basis:126px}
+ #stage{height:clamp(245px,calc(100svh - 375px),80vw)}figcaption{align-items:start;flex-direction:column;gap:6px}
+}
+@media(max-width:610px){
+ header .row{gap:7px}header svg{width:27px}#brand{font-size:12px}#long{display:none}
+ nav{gap:2px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}nav button{padding:5px 2px;min-height:30px}
+ .tabs{justify-content:space-between;width:100%}
+ #transport{gap:1px}#transport button{padding:5px 7px}
+ #stage{min-height:140px;height:clamp(160px,50vw,350px)}
+ #stage.portrait{height:clamp(250px,86vw,450px)}
+ #stage[data-mode=two]{height:clamp(310px,100vw,750px)}#stage[data-mode=two] #cells{flex-direction:column}
+ #stage.wide{height:80svh}
+ section{margin:7px 0}#size{min-height:31px}h1{font-size:20px}
+ .frame img{height:57px}.frame{flex-basis:117px}.badge{font-size:10px;top:6px;left:6px;padding:3px 5px}.badge.new{right:6px}
+ figcaption{padding:8px 0}#files{gap:12px}footer{gap:8px}
+}
+@media(max-width:374px){section>.row{width:100%;justify-content:space-between;gap:3px}.options{flex:1}.options button{flex:1;padding:5px 2px}#size{padding-inline:4px}#brand{letter-spacing:0}h1{max-width:58%}}
+</style>
+</head>
+<body>
+<header>
+ <div class="row">
+  <svg viewBox="0 0 44 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 2L26 13 41 31 26 28 24 35 20 35 18 28 3 31 18 13Z"/><path d="M22 9v22M9 30l10-7M35 30l-10-7"/></svg>
+  <strong id="brand">TEJAS MK1</strong><span class="mono" id="revision">V92</span>
+  <span id="brief">Cockpit inspection · Blender</span>
+ </div>
+ <a id="game" href="review.html#lap/day/game"><span id="long">Compare with </span>DCS R3 ↗</a>
+</header>
+<main>
+<nav aria-label="Cockpit areas" id="areas"></nav>
+<section aria-label="Image controls">
+ <div class="tabs"><div id="transport"><button id="prev" aria-label="Previous image">‹</button><span id="sequence" class="mono"></span><button id="next" aria-label="Next image">›</button></div>
+ <h1 id="title" aria-live="polite">Cockpit</h1></div>
+ <div class="row">
+  <div class="options" role="group" aria-label="Comparison">
+    <button data-mode="after">V92</button><button data-mode="before" id="old">Earlier</button>
+    <button data-mode="split">Wipe</button><button data-mode="two">Side by side</button>
+  </div>
+  <button id="size" aria-pressed="false">Enlarge</button>
+ </div>
+</section>
+<figure>
+ <div id="stage" style="--cut:50%">
+  <div id="cells">
+   <div class="image" id="primary">
+    <img id="base" alt=""><img id="over" alt="" hidden>
+    <span class="badge" id="first"></span><span class="badge new" id="second">V92</span>
+    <div id="bar" hidden></div>
+    <input id="slider" type="range" min="0" max="100" step="0.1" value="50" aria-label="Earlier image percentage" hidden>
+   </div>
+   <div class="image" id="peer" hidden><img id="other" alt=""><span class="badge new">V92</span></div>
+  </div>
+  <div id="message" role="status">Loading cockpit…</div>
+ </div>
+ <figcaption><span id="note"></span><div class="row" id="files">
+  <a id="original" target="_blank" rel="noopener"></a>
+  <a id="full" target="_blank" rel="noopener">Full V92 ↗</a>
+  <a id="linked" hidden>R3 comparison ↗</a>
+ </div></figcaption>
+</figure>
+<div id="strip" role="group" aria-label="Views of the selected area"></div>
+</main>
+<footer>
+ <span>One V92 aircraft · Earlier versions vary by view</span>
+ <span id="hint">← → Browse &nbsp; 1 Latest &nbsp; 2 Earlier &nbsp; S Wipe &nbsp; T Both &nbsp; Z Enlarge</span>
+ <a id="travel" href="travel.html#4">Move the throttle ↗</a><a href="review.html#mid/day/split">V91 vs V92 ↗</a>
+</footer>
+<script>
+const groups = [["Pilot",["lap.day","pilot.day","left.day","right.day","instruments.day","lap.night"]],
+  ["Throttle",["closeL.day","portIdle.day","mid.day","portFull.day","mouldHi.day","trackL.day"]],
+  ["Pedals & stick",["feet.day","feet.rake","frontToe.day","frontOther.day","stick.day","stick.night","boot.day"]],
+  ["Seat & sides",["strap.day","limitDown.day","seatGuide.day","braceL.day","wallR.day"]],
+  ["Right console",["starboardBank.day","starboardBank.night","denseR.day","lipRear.day","rimCheck.day","closeR.day","tips.day","tips.night"]],
+  ["Canopy",["angleR.day","linerR.day","raisedShelf.day","lidL.day","lidR.day","glassL.day","glassR.day"]]];
+const plates = {
+  "lap.day": [86,"../cockpit-17/frames/lap.day.after.webp","frames/lap.day.after.webp"],
+  "pilot.day": [86,"../cockpit-17/frames/pilot.day.after.webp","frames/pilot.day.after.webp"],
+  "left.day": [86,"../cockpit-17/frames/left.day.after.webp","frames/left.day.after.webp"],
+  "right.day": [86,"../cockpit-17/frames/right.day.after.webp","frames/right.day.after.webp"],
+  "instruments.day": [86,"../cockpit-17/frames/instruments.day.after.webp","frames/instruments.day.after.webp"],
+  "lap.night": [86,"../cockpit-17/frames/lap.night.after.webp","frames/lap.night.after.webp"],
+  "closeL.day": [86,"../cockpit-17/frames/closeL.day.after.webp","inspection/closeL.day.webp"],
+  "portIdle.day": [86,"../cockpit-17/frames/portIdle.day.after.webp","frames/portIdle.day.after.webp"],
+  "mid.day": [87,"../cockpit-19/frames/mid.day.after.webp","frames/mid.day.after.webp"],
+  "portFull.day": [86,"../cockpit-17/frames/portFull.day.after.webp","frames/portFull.day.after.webp"],
+  "mouldHi.day": [87,"../cockpit-19/frames/mouldHi.day.after.webp","frames/mouldHi.day.after.webp"],
+  "trackL.day": [86,"../cockpit-17/frames/trackL.day.after.webp","frames/trackL.day.after.webp"],
+  "feet.day": [87,"../cockpit-21/frames/feet.day.before.webp","inspection/feet.day.webp"],
+  "feet.rake": [87,"../cockpit-21/frames/feet.rake.before.webp","inspection/feet.rake.webp"],
+  "frontToe.day": [87,"../cockpit-21/frames/frontToe.day.before.webp","inspection/frontToe.day.webp"],
+  "frontOther.day": [87,"../cockpit-21/frames/frontOther.day.before.webp","inspection/frontOther.day.webp"],
+  "stick.day": [86,"../cockpit-17/frames/stick.day.after.webp","frames/stick.day.after.webp"],
+  "stick.night": [86,"../cockpit-17/frames/stick.night.after.webp","frames/stick.night.after.webp"],
+  "boot.day": [87,"../cockpit-21/frames/boot.day.before.webp","inspection/boot.day.webp"],
+  "strap.day": [87,"../cockpit-21/frames/strap.day.before.webp","inspection/strap.day.webp"],
+  "limitDown.day": [86,"../cockpit-17/frames/limitDown.day.after.webp","frames/limitDown.day.after.webp"],
+  "seatGuide.day": [86,"../cockpit-17/frames/seatGuide.day.after.webp","frames/seatGuide.day.after.webp"],
+  "braceL.day": [86,"../cockpit-19/frames/braceL.day.before.webp","inspection/braceL.day.webp"],
+  "wallR.day": [86,"../cockpit-19/frames/wallR.day.before.webp","inspection/wallR.day.webp"],
+  "starboardBank.day": [86,"../cockpit-17/frames/starboardBank.day.after.webp","frames/starboardBank.day.after.webp"],
+  "starboardBank.night": [86,"../cockpit-17/frames/starboardBank.night.after.webp","frames/starboardBank.night.after.webp"],
+  "denseR.day": [88,"../cockpit-23/frames/denseR.day.before.webp","inspection/denseR.day.webp"],
+  "lipRear.day": [88,"../cockpit-23/frames/lipRear.day.before.webp","inspection/lipRear.day.webp"],
+  "rimCheck.day": [90,"../cockpit-27/frames/rimCheck.day.before.webp","frames/rimCheck.day.after.webp"],
+  "closeR.day": [86,"../cockpit-17/frames/closeR.day.after.webp","frames/closeR.day.after.webp"],
+  "tips.day": [91,"frames/tips.day.before.webp","frames/tips.day.after.webp"],
+  "tips.night": [91,"frames/tips.night.before.webp","frames/tips.night.after.webp"],
+  "angleR.day": [89,"../cockpit-25/frames/angleR.day.before.webp","inspection/angleR.day.webp"],
+  "linerR.day": [89,"../cockpit-25/frames/linerR.day.before.webp","inspection/linerR.day.webp"],
+  "raisedShelf.day": [89,"../cockpit-25/frames/raisedShelf.day.before.webp","inspection/raisedShelf.day.webp"],
+  "lidL.day": [86,"../cockpit-17/frames/lidL.day.after.webp","frames/lidL.day.after.webp"],
+  "lidR.day": [86,"../cockpit-17/frames/lidR.day.after.webp","frames/lidR.day.after.webp"],
+  "glassL.day": [86,"../cockpit-17/frames/glassL.day.after.webp","frames/glassL.day.after.webp"],
+  "glassR.day": [86,"../cockpit-17/frames/glassR.day.after.webp","frames/glassR.day.after.webp"]
+};
+const captions = {
+  "lap.day": ["Seated view","Start with the space between the throttle, the grip and the right console. The display faces keep their selected finish."],
+  "pilot.day": ["Forward","The canopy and coaming frame the panel. Look low on either side of it for the fitting and the paddle bank."],
+  "left.day": ["Look left","Follow the channel below the left sill down to the throttle guide and the display keys."],
+  "right.day": ["Look right","Look beyond the seat edge to the front switch plates. The back row is difficult to see from this position."],
+  "instruments.day": ["Panel","The centre instruments are a control view. Check for changes at the edges of the panel."],
+  "lap.night": ["Night","Check the legibility of the two decks against the darker grip, cushion and sidewalls."],
+  "closeL.day": ["Throttle head","Compare the grip against the side liner and the front corner of the deck. The moving grip keeps its earlier shape."],
+  "portIdle.day": ["Idle","The grip sits back in its channel. The pale fitting beside the yellow ring stays on the deck."],
+  "mid.day": ["Half travel","V87 covered L and C. Both are visible in V92. The grip still hides the DAY and DIM lettering and clips TEST."],
+  "portFull.day": ["Full travel","At the forward stop the grip partly hides the fitting. Follow the slot back to the seat."],
+  "mouldHi.day": ["Above the keys","Check how the pale end turns away from L and DAY. The lower socket is still in the same place."],
+  "trackL.day": ["Left track","The high angle reveals the outboard keys beside the adjusted fitting. Only part of the group lies in this crop."],
+  "feet.day": ["Both pedals","Look beside the centre grip at the edges of both pedal faces, the mounting points and the joints above the heel plates."],
+  "feet.rake": ["Low side light","Light from the left separates the worn faces from their rims. The right heel seam sits deeper in shadow."],
+  "frontToe.day": ["Left face","Follow the edge of the left pad, its pivot and the mounting beside it. The pad finish and outer fold are interpretations."],
+  "frontOther.day": ["Right face","Check the opposite shoulder and the small dark heads below the pad. The face remains relatively plain."],
+  "stick.day": ["Centre grip","The grip is unchanged. Look at the narrow floor joints to either side and the tops of the pedal mounts."],
+  "stick.night": ["Grip at night","The fore and aft edges of the footwells fall into shadow. Use the daylight view for the pedal mounts."],
+  "boot.day": ["Stick boot","Look for separate folds at the base of the centre grip. The rubber profile is approximate."],
+  "strap.day": ["Lap strap","Check the bend at the keeper and how the webbing changes direction against the cushion."],
+  "limitDown.day": ["Seat edge","Compare the two lap straps, metal fittings and inner cushion edges from above the seat."],
+  "seatGuide.day": ["High angle","Use the higher study camera to see both decks. This viewpoint is above the estimated pilot eye."],
+  "braceL.day": ["Left lining","Follow the stepped return underneath the sill. The trim depth and fasteners are art estimates."],
+  "wallR.day": ["Right lining","Check the break between the right wall and the deck. Compare the liner at the edge of the display."],
+  "starboardBank.day": ["From the seat","The main dial and a sliver of the outer dial appear beyond the cushion. The inboard dial is still hidden."],
+  "starboardBank.night": ["Low light","Compare the small indices near the cushion with the dimmer switch faces."],
+  "denseR.day": ["Plate edges","Compare the dark steps around the lighting and button plates. The shorter paddle markings sit below."],
+  "lipRear.day": ["Tray return","Follow the pale fold over the dark facing and two fasteners. The underside is hidden from this angle."],
+  "rimCheck.day": ["Seat clearance","The narrower right cushion reveals more of the outer and main dials. The inner dial remains obscured."],
+  "closeR.day": ["Front corner","Look at the fitted plates around the rotary controls and the white trim beneath the deck."],
+  "tips.day": ["Paddle marks","The face stripes on nine paddles now end at slightly different heights. The top marks and coloured collars stay in place."],
+  "tips.night": ["Paddles at night","The indices have a pale green glow. The shorter marks below take the available light."],
+  "angleR.day": ["Right fitting","Inspect the bend and short shelf beside the frame. The reference only supports the visible side of this shape."],
+  "linerR.day": ["Inner channel","Look along the edge of the stepped channel. The depth and fixing pattern are inferred."],
+  "raisedShelf.day": ["Raised shelf","The shelf travels with the canopy in this study. Its attachment to the real aircraft is uncertain."],
+  "lidL.day": ["Open left","Check the left liner from outside. The open frame changes which part of the right trim can be seen."],
+  "lidR.day": ["Open right","Check the silhouette of the raised frame. The close views show the inner fittings more clearly."],
+  "glassL.day": ["Closed left","The glass reflections limit what can be judged of the sidewalls. Compare the broad trim around the seat."],
+  "glassR.day": ["Closed right","Use the canopy edge and the right sill as landmarks. The smaller switch marks are hard to distinguish through the glass."]
+};
+const $ = id => document.getElementById(id);
+const all = groups.flatMap(([,set]) => set);
+const modes = [...document.querySelectorAll("[data-mode]")];
+const stage = $("stage"), slider = $("slider");
+const screen = matchMedia("(max-width:610px)");
+const direct = new Set(["pilot.day","lap.day","left.day","right.day","instruments.day"]);
+let index=0, activeGroup=-1, mode="after", aspect=0, serial=0;
+const route=(job,how=mode)=>{location.hash=job.replace(".","/")+"/"+how};
+const step=n=>route(all[(index+n+all.length)%all.length]);
+const fmt=n=>String(n).padStart(2,"0");
+function select(group, selected){
+  for(const el of group.children)el.setAttribute("aria-pressed",el.dataset.key===selected);
+}
+function button(parent, key, label, action, thumb){
+  const el=document.createElement("button");
+  el.dataset.key=key;
+  el.onclick=action;
+  if(thumb){
+    el.className="frame";
+    const img=document.createElement("img");
+    img.alt="";
+    img.src=thumb;
+    const text=document.createElement("span");
+    text.textContent=label;
+    el.append(img,text);
+  }else el.textContent=label;
+  parent.append(el);
+}
+for(const [title,jobs] of groups)button($("areas"),title,title,()=>route(jobs[0]));
+$("prev").onclick=()=>step(-1);
+$("next").onclick=()=>step(1);
+for(const el of modes)el.onclick=()=>route(all[index],el.dataset.mode);
+function cut(){
+  const value=slider.valueAsNumber;
+  stage.style.setProperty("--cut",value+"%");
+  $("first").hidden=mode==="split"&&value<23;
+  $("second").hidden=mode!=="split"||value>77;
+}
+slider.oninput=cut;
+function resize(){
+  if(!aspect)return;
+  const both=mode==="two", stacked=both&&screen.matches;
+  const w=both&&!stacked?(stage.clientWidth-2)/2:stage.clientWidth;
+  const h=stacked?(stage.clientHeight-2)/2:stage.clientHeight;
+  const base=Math.min(w,aspect*h);
+  const fit=stage.classList.contains("wide")?Math.max(base,Math.min($("base").naturalWidth,base*2.3)):base;
+  for(const cell of [$("primary"),$("peer")]){
+    cell.style.width=fit+"px";
+    cell.style.height=fit/aspect+"px";
+  }
+}
+new ResizeObserver(resize).observe(stage);
+screen.addEventListener("change",resize);
+function centre(x=.5,y=.5){
+  stage.scrollLeft=stage.scrollWidth*x-stage.clientWidth/2;
+  stage.scrollTop=stage.scrollHeight*y-stage.clientHeight/2;
+}
+function toggleSize(event){
+  const rect=$(mode==='two'?'cells':'primary').getBoundingClientRect();
+  const point=event?.target.tagName==='IMG'&&[(event.clientX-rect.left)/rect.width,(event.clientY-rect.top)/rect.height];
+  const large=stage.classList.toggle("wide");
+  $("size").setAttribute("aria-pressed",large);
+  $("size").textContent=large?"Fit":"Enlarge";
+  resize();
+  if(large&&point)centre(...point);
+  else centre();
+  stage.scrollIntoView({block:large?"center":"nearest"});
+}
+$("size").onclick=toggleSize;
+for(const id of ["primary","peer"])$(id).onclick=e=>{if(e.target!==slider)toggleSize(e)};
+function readImage(id,url,description){
+  const im=$(id);
+  im.alt=description;
+  im.src=url;
+  return im.decode().then(()=>[im.naturalWidth,im.naturalHeight]);
+}
+async function show(){
+  const ticket=++serial;
+  const [camera,light,requested]=location.hash.slice(1).split("/");
+  index=Math.max(0,all.indexOf(camera+"."+light));
+  const key=all[index], [rev,left,right]=plates[key], [name,text]=captions[key];
+  mode=modes.some(b=>b.dataset.mode===requested)?requested:"after";
+  const split=mode==="split", two=mode==="two", newer=mode==="after";
+  const group=groups.findIndex(([,set])=>set.includes(key));
+  if(activeGroup!==group){
+    const strip=$("strip");
+    strip.replaceChildren();
+    for(const shot of groups[group][1])
+      button(strip,shot,captions[shot][0],()=>route(shot),plates[shot][2]);
+    activeGroup=group;
+  }
+  select($("areas"),groups[group][0]);
+  select($("strip"),key);
+  const current=$("strip").querySelector('[aria-pressed="true"]');
+  if($("strip").scrollWidth>$("strip").clientWidth){
+    const bounds=current.getBoundingClientRect(), parent=$("strip").getBoundingClientRect();
+    if(bounds.left<parent.left||bounds.right>parent.right)
+      $("strip").scrollLeft+=bounds.left-parent.left-(parent.width-bounds.width)/2;
+  }
+  $("old").textContent="V"+rev;
+  $("sequence").textContent=fmt(index+1)+" / "+all.length;
+  $("title").textContent=name;
+  document.title=name+" · Tejas Mk1 V92";
+  $("note").textContent=text;
+  $("original").textContent="Full V"+rev+" ↗";
+  $("original").href=left;
+  $("full").href=right;
+  $("linked").hidden=!direct.has(key);
+  $("linked").href="review.html#"+(direct.has(key)?key:"lap.day").replace(".","/")+"/game";
+  $("game").href=$("linked").href;
+  $("long").textContent=direct.has(key)?"Compare with ":"Pilot view · ";
+  $("travel").href="travel.html#"+({"portIdle.day":"0","portFull.day":"8","mid.day":"4/keys"}[key]??"4");
+  for(const el of modes)el.setAttribute("aria-pressed",el.dataset.mode===mode);
+  $("message").textContent="Loading "+name.toLowerCase()+"…";
+  $("message").hidden=false;
+  stage.dataset.mode=mode;
+  $("peer").hidden=!two;
+  $("over").hidden=$("bar").hidden=slider.hidden=!split;
+  $("first").classList.toggle("new",newer);
+  $("first").textContent=newer?"V92":"V"+rev;
+  cut();
+  try{
+    const reads=[readImage("base",newer?right:left,name+(newer?" V92":" V"+rev))];
+    if(two||split)reads.push(readImage(split?"over":"other",right,name+" V92"));
+    const sizes=await Promise.all(reads);
+    if(ticket!==serial)return;
+    const [w,h]=sizes[0];
+    if(!w||!h||sizes.some(([x,y])=>x!==w||y!==h))throw Error();
+    aspect=w/h;
+    stage.classList.toggle("portrait",aspect<1.77);
+    resize();
+    $("message").hidden=true;
+    if(stage.classList.contains("wide"))centre();
+  }catch{
+    if(ticket!==serial)return;
+    $("message").textContent="Image unavailable or mismatched. Keep the cockpit evidence folders together and open the full images below to check this pair.";
+  }
+}
+const keys={"1":"after","2":"before",s:"split",t:"two"};
+document.addEventListener("keydown",event=>{
+  if(event.ctrlKey||event.metaKey||event.altKey)return;
+  const k=event.key.toLowerCase();
+  if(k==="arrowleft"||k==="arrowright"){
+    if(event.target===slider)return;
+    step(k==="arrowleft"?-1:1);
+  }else if(Object.hasOwn(keys,k))route(all[index],keys[k]);
+  else if(k==="z"&&!event.repeat)toggleSize();
+  else return;
+  event.preventDefault();
+});
+window.addEventListener("hashchange",show);
+show();
+</script>
+</body>
+</html>

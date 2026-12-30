@@ -143,6 +143,8 @@ details img {max-height:75svh;margin-top:10px}
       Tejas Mk1 <small>C29 + C30 &nbsp; / &nbsp; V92</small>
     </div>
     <div class="row tools">
+      <a id="survey" href="inspection.html#lap/day/after">Cockpit inspection</a>
+      <a id="travel" href="travel.html#4">Throttle travel</a>
       <a href="README.md">V92 notes</a>
       <a href="../cockpit-27/review.html">V91 review</a>
     </div>
@@ -412,6 +414,9 @@ function render() {
     }
   }
   const available = gameAvailable(job);
+  const survey = available || ["mid.day","mouldHi.day","portIdle.day","portFull.day","tips.day","tips.night","rimCheck.day","stick.day","stick.night","limitDown.day","seatGuide.day","lap.night","trackL.day","starboardBank.day","starboardBank.night","closeR.day","lidL.day","lidR.day","glassL.day","glassR.day"].includes(job);
+  byId("survey").href="inspection.html#"+(survey?job:"lap.day").replace(".","/")+"/after";
+  byId("travel").href="travel.html#"+({"portIdle.day":"0","mid.day":"4/keys","portFull.day":"8"}[job]??"4");
   byId("game").hidden = !available;
   byId("start").hidden = !available;
   if (["game","start"].includes(mode) && !available) mode = "after";

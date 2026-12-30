@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Tejas Mk1 · V92 throttle travel</title>
+<style>
+:root{color-scheme:dark;--bg:#0d1115;--line:#324049;--soft:#182027;--light:#dbe6eb;--mint:#9eead3;--dim:#abbaC4;--amber:#ffd38e}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0 auto;background:var(--bg);color:var(--light);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:2450px;padding:0 clamp(14px,2.6vw,62px)}
+header,nav,.row,footer,figcaption,.stops{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{min-height:62px;border-bottom:1px solid var(--line);font-size:14px}
+header b{letter-spacing:.1em}header span{margin-left:12px;padding:4px 9px;border-radius:4px;background:#1a3936;color:var(--mint);letter-spacing:.04em}
+a{color:var(--mint);text-decoration-thickness:1px;text-underline-offset:4px}
+h1{font-size:clamp(23px,2.3vw,38px);letter-spacing:-.025em;font-weight:590;margin:0}
+nav{margin:clamp(12px,2vh,23px) 0;flex-wrap:wrap}
+button{font:inherit;border:1px solid var(--line);background:var(--soft);color:var(--light);border-radius:6px;cursor:pointer;min-height:36px;padding:6px 14px}
+button:hover:not(:disabled){background:#273641}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+button:disabled{opacity:.4;cursor:default}
+[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}
+#views{display:grid;grid-template-columns:1.594fr 1fr;gap:14px;align-items:center}
+figure{margin:0;min-width:0}
+.frame{overflow:hidden;border-radius:6px;background:#06090c}
+img{display:block;width:100%;height:auto;object-fit:contain}
+#eye{transform-origin:61.2% 30.4%}
+#slot{transform-origin:38.5% 8%}
+.keys img{transform:scale(3.5)}
+.presets{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+#zoom{display:flex;gap:7px;align-items:center}
+#zoom::before{content:"";width:11px;height:11px;border:1px solid currentColor;border-radius:3px}
+#zoom[aria-pressed=true]::before{background:currentColor;box-shadow:inset 0 0 0 2px var(--soft)}
+figcaption{margin:7px 0 10px;gap:5px;font-size:14px}
+#control{background:var(--soft);padding:13px clamp(12px,1.9vw,27px) 12px;border:1px solid var(--line);border-radius:8px}
+#scrub{flex:auto;min-width:36px;cursor:ew-resize;accent-color:var(--mint);height:31px;margin:0}
+#previous,#next{font-size:20px;line-height:1;border-radius:50%;width:36px;min-width:36px;background:var(--bg);padding:0}
+.stops{margin:0 48px;font-size:12px;color:var(--dim)}
+output{font:600 clamp(14px,1.4vw,21px)/1 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--mint)}
+p{margin:14px 0;max-width:92ch}
+#note{font-size:clamp(15px,1.24vw,19px)}
+#loading{color:var(--amber)}
+#tick{font-size:13px;color:var(--dim)}
+#meta{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding-block:13px 20px;color:var(--dim);flex-wrap:wrap;font-size:13px}
+footer a{white-space:nowrap}
+@media(max-width:840px){
+ header{min-height:48px}.row{gap:6px}#views{display:block}
+ figure{margin:0 auto}#second{max-width:calc(41svh * 1.5)}
+ figcaption{font-size:13px;margin:5px 0 12px}
+ #control{padding:9px 10px}.stops{margin:0 41px}
+ nav{margin:12px 0}nav button{padding:6px 10px;min-height:32px}
+ #meta{gap:8px}
+}
+@media(max-width:500px){
+ header{font-size:12px}header span{margin-left:5px}
+ nav button{font-size:13px}#tick{font-size:12px}
+ #control{position:sticky;bottom:5px}
+ #second{max-width:min(100%,calc(38svh * 1.5))}
+}
+</style>
+</head>
+<body>
+<header>
+ <b>TEJAS MK1 <span>V92</span></b>
+ <a href="inspection.html#mid/day/split">Cockpit inspection ↗</a>
+</header>
+<main>
+<nav aria-label="Travel presets">
+ <h1>Throttle travel</h1>
+ <div class="presets"><div class="row"><button data-step="0">Idle</button><button data-step="4">Half travel</button><button data-step="8">Full</button></div>
+ <button id="zoom" aria-pressed="false" aria-controls="views">Focus on keys</button></div>
+</nav>
+<div id="views" aria-busy="true">
+ <figure><div class="frame"><img width="2072" height="867" id="eye" alt="Estimated pilot view of the left console"></div>
+ <figcaption>From the seat <a id="eyeFull" target="_blank" rel="noopener">Full frame ↗</a></figcaption></figure>
+ <figure id="second"><div class="frame"><img width="1700" height="1133" id="slot" alt="Higher view across the throttle track"></div>
+ <figcaption>Above the slot <a id="slotFull" target="_blank" rel="noopener">Full frame ↗</a></figcaption></figure>
+</div>
+<section id="control" aria-label="Visual grip position">
+ <div id="meta"><output for="scrub" id="position">Half travel</output><span id="tick"></span><span id="loading" role="status">Loading pair…</span></div>
+ <div class="row">
+  <button id="previous" aria-label="Move one step aft">‹</button>
+  <input id="scrub" type="range" min="0" max="8" step="1" value="4" aria-label="Grip travel">
+  <button id="next" aria-label="Move one step forward">›</button>
+ </div>
+ <div class="stops"><span>Idle</span><span>Half</span><span>Full</span></div>
+</section>
+<p id="note" aria-live="polite"></p>
+<p style="margin:.4em 0 1em;line-height:1.4">From the seat, all six DISPLAY legends and both lighting knobs remain visible at every stop. The grip gradually covers the pale fitting beside them.</p>
+</main>
+<footer>
+ <span>Drag or use ← → to step through nine Blender poses. The percentage describes travel in the model. DCS inputs and engine response remain untested on V92.</span>
+ <a href="review.html#mid/day/split">Compare the older fitting ↗</a>
+</footer>
+<script>
+const $=id=>document.getElementById(id);
+const scrub=$("scrub");
+const originals={eye0:"portIdle.day",eye8:"portFull.day",slot4:"mid.day"};
+const url=key=>originals[key]?"frames/"+originals[key]+".after.webp":"travel/"+key+".webp";
+const labels={
+  0:"At idle the grip sits back. Compare the pale end beside the yellow ring with the front of the slot.",
+  1:"From above, all six keys are clear and the grip begins to cover the lighting knobs.",
+  2:"The lighting knobs are almost hidden above the slot. Both rows of display keys are still clear.",
+  3:"From above, the grip just reaches the bottom edge of DAY. All six legends are readable.",
+  4:"The fitting clears L and C. From above, the grip hides the DAY and DIM lettering and clips TEST. The seated view still shows both rows.",
+  5:"Above the slot, the lower row and L legend are hidden. The grip clips C. R is still readable.",
+  6:"From above, the grip hides all six key faces and overlaps the lower left of the DISPLAY title.",
+  7:"From above, the keys and DISPLAY are hidden. Part of the pale fitting is still visible beyond the grip.",
+  8:"From above, a sliver of the fitting remains below the ring. From the seat, the grip hides its pale end but leaves the lower stem visible."
+};
+const note=i=>labels[i];
+let current=4, request=0;
+function zoom(on){
+  $("views").classList.toggle("keys",on);
+  $("zoom").setAttribute("aria-pressed",String(on));
+}
+function remember(pos){
+  const target="#"+pos+($("views").classList.contains("keys")?"/keys":"");
+  if(location.hash!==target){
+    try{history.replaceState(null,"",target)}catch{location.hash=target}
+  }
+}
+function go(value){
+  const pos=Math.max(0,Math.min(8,value));
+  remember(pos);
+  show(pos);
+}
+function fromLink(){
+  const m=location.hash.match(/^#([0-8])(\/keys)?$/);
+  zoom(Boolean(m?.[2]));
+  show(m?Number(m[1]):4);
+}
+$("zoom").onclick=()=>{
+  zoom(!$("views").classList.contains("keys"));
+  remember(current);
+};
+async function show(step){
+  const serial=++request;
+  current=step;
+  const text=12.5*step+"%";
+  scrub.value=step;
+  scrub.setAttribute("aria-valuetext",text+" travel");
+  $("previous").disabled=step===0;
+  $("next").disabled=step===8;
+  for(const button of document.querySelectorAll("[data-step]"))button.setAttribute("aria-pressed",Number(button.dataset.step)===step);
+  $("views").setAttribute("aria-busy",true);
+  $("loading").textContent="Loading "+text+"…";
+  $("note").textContent="";
+  const ids=["eye","slot"];
+  const pair=ids.map(id=>{
+    const im=new Image();
+    im.src=url(id+step);
+    im.id=id;
+    im.alt=(id==="eye"?"Estimated pilot view":"Above the slot")+" at "+text+" travel";
+    return im;
+  });
+  try{
+    await Promise.all(pair.map(im=>im.decode()));
+    if(serial!==request)return;
+    if(pair[0].naturalWidth!==2072||pair[0].naturalHeight!==867||
+       pair[1].naturalWidth!==1700||pair[1].naturalHeight!==1133)throw Error();
+    ids.forEach((id,i)=>{
+      $(id).replaceWith(pair[i]);
+      $(id+"Full").href=pair[i].src;
+    });
+    $("position").textContent=text+" travel";
+    $("tick").textContent="Position "+(step+1)+" of 9";
+    $("loading").textContent="";
+    $("note").textContent=note(step);
+    $("views").hidden=false;
+    for(const k of [step+1,step-1])if(k>=0&&k<=8)for(const id of ids){const preload=new Image();preload.src=url(id+k)}
+  }catch{
+    if(serial!==request)return;
+    $("views").hidden=true;
+    $("loading").textContent="Could not load both views. Keep the frames and travel folders with this page.";
+    $("position").textContent="";
+    $("tick").textContent="";
+    $("note").textContent="";
+  }finally{if(serial===request)$("views").setAttribute("aria-busy",false)}
+}
+scrub.oninput=()=>go(scrub.valueAsNumber);
+for(const b of document.querySelectorAll("[data-step]"))b.onclick=()=>go(Number(b.dataset.step));
+$("previous").onclick=()=>go(current-1);
+$("next").onclick=()=>go(current+1);
+document.addEventListener("keydown",e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey||e.target===scrub)return;
+  if(e.key==="ArrowLeft"||e.key==="ArrowRight"){
+    e.preventDefault();
+    go(current+(e.key==="ArrowLeft"?-1:1));
+  }
+});
+addEventListener("hashchange",fromLink);
+fromLink();
+</script>
+</body>
+</html>

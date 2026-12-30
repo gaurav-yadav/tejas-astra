@@ -36,6 +36,21 @@ For a **V86 cone-mode checkout** already updated to the accepted main with the [
 git sparse-checkout add production/evidence/cockpit-19 production/evidence/cockpit-21 production/evidence/cockpit-23 production/evidence/cockpit-25 production/evidence/cockpit-27 production/evidence/cockpit-29
 ```
 
+### Optional images for a sparse checkout
+
+Use this only with the new **non-cone** selection above, on a revision containing the V92 galleries. The [review list](view-files.txt) adds the V92 evidence folder, 67 images from earlier studies and all five R3 cockpit captures with their notes. It covers the images used by all three V92 pages. Use the full checkout for historical pages, source comparisons and earlier evidence.
+
+```powershell
+& {
+    $views = Get-Content -LiteralPath 'production/flight/visual/cockpit-29/view-files.txt' -ErrorAction Stop
+    $views | git sparse-checkout add --stdin
+    if ($LASTEXITCODE -ne 0) { throw "Check the local V92 review selection" }
+    Start-Process -FilePath (Resolve-Path -LiteralPath 'production/evidence/cockpit-29/inspection.html').Path
+}
+```
+
+Open **Move the throttle** to compare both angles at nine positions. **V91 vs V92** opens the last edit in isolation. For a comparison with the original [R3 framing](../../../evidence/dcs-v80-phase7-r3/cockpit/05-stick.jpg), select a seated daylight view and choose **Compare with DCS R3**.
+
 ### Verify the copy
 
 Run PowerShell from the project root with [existing Python 3](../../WINDOWS.md). For Blender use a build with embedded Python 3.12 or later on Windows, NumPy and OpenImageIO. The [extractor](../cockpit-09/transfer.py) checks mount points and hashes files inside Blender. Mac used Blender 5.1.1. If needed, replace `py -3` with `& 'full path to python.exe'` for the separate command line checks.
