@@ -1,6 +1,6 @@
 # V93 · Complete aircraft and final cockpit fit
 
-[Open the full aircraft](../../art/Tejas-Mk1/Tejas-Mk1-V93.blend) · [Windows handoff](../../flight/visual/cockpit-31/WINDOWS.md) · [Source checks](../../flight/visual/cockpit-31/README.md) · [Inventory](manifest.json)
+[Local cockpit review](review.html) · [Open the full aircraft](../../art/Tejas-Mk1/Tejas-Mk1-V93.blend) · [Windows handoff](../../flight/visual/cockpit-31/WINDOWS.md) · [Source checks](../../flight/visual/cockpit-31/README.md) · [Inventory](manifest.json)
 
 [![V93 at the saved pilot eye with the canopy closed](open.png)](open.png)
 

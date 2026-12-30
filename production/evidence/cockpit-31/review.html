@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Tejas Mk1 · V93 cockpit review</title>
+<style>
+:root{color-scheme:dark;--bg:#10161a;--line:#303d43;--text:#edf1ef;--shade:#b4c1c6;--a:#a4e8d4}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1408px;padding:0 clamp(16px,4vw,70px);background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+a{color:var(--a);text-decoration-thickness:1px;text-underline-offset:.23em}
+a:hover{color:white} a:focus-visible{outline:3px solid #ecc47d;outline-offset:3px}
+.top,.byline,nav,.summary{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.45rem 1.3rem}
+.top{padding:21px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.brand,.label{letter-spacing:.115em;text-transform:uppercase;font:600 .82rem/1.6 ui-monospace,monospace;color:var(--a)}
+.brand{color:var(--text)} .brand span{margin-left:.6em;color:var(--a)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{letter-spacing:-.035em;font-weight:540;line-height:1.1}
+h1{font-size:clamp(2.1rem,4.4vw,3.75rem)} h2{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+h3{font-size:1.25rem;font-weight:550;margin:0}
+p,figcaption,.byline{color:var(--shade)}
+p{max-width:76ch;text-wrap:pretty;margin:.55rem 0 1.2rem}
+.summary{padding:clamp(22px,3vw,40px) 0 22px;align-items:end}
+.summary .label{margin-bottom:.45rem}
+.summary small{color:var(--shade);font:14px/1.6 ui-monospace,monospace}
+img{display:block;width:100%;height:auto;border-radius:5px}
+figure a{display:block}
+#seat img{max-height:73vh;object-fit:contain;background:#080c0f}
+.byline{font-size:.95rem;margin-top:.9rem}
+section,footer{margin-top:clamp(36px,5vw,72px);padding-top:clamp(28px,3.2vw,46px);border-top:1px solid var(--line)}
+section>.label{margin-bottom:.55rem}
+#fit>nav{justify-content:flex-start}
+article{padding-top:2.2rem;scroll-margin-top:8px}article p{margin:.25rem 0 1rem}
+.pair,.other{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.8vw,24px)}
+.pair figcaption{font:14px/1.5 ui-monospace,monospace;padding-top:.55rem}
+.pair figure+figure figcaption{color:var(--a)}
+.other{grid-template-columns:repeat(3,1fr);margin-top:1.2rem}
+.other a{font-size:1.11rem;text-decoration:none;display:block}
+.other img{height:auto;aspect-ratio:1.6;object-fit:cover;margin-bottom:.8rem}
+.other span{text-decoration:underline;text-underline-offset:.21em}
+.other p{font-size:.94rem;margin-top:.4em}
+footer{padding-bottom:3rem}
+small{font-size:.94rem}
+@media(max-width:660px){
+ .pair,.other{grid-template-columns:1fr;gap:1rem}
+ .top nav{font-size:.86rem;gap:.65rem 1rem}
+ .summary small{margin-top:.22rem}
+ .other img{margin-bottom:.6rem}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="brand">Tejas Mk1 <span>V93</span></div>
+  <nav aria-label="Sections"><a href="#fit">Sill comparison</a><a href="#controls">Cockpit studies</a><a href="#files">Files</a></nav>
+</header>
+<main>
+  <div class="summary">
+    <div><div class="label">LA-5097 · Blender</div><h1>From the pilot seat</h1></div>
+    <small>Frame 1 / 673 · Canopy closed</small>
+  </div>
+  <figure id="seat">
+    <a href="open.png"><img src="open.png" width="1920" height="1080" alt="V93 pilot eye with the runway ahead and six displays illuminated"></a>
+    <figcaption class="byline"><span>Saved V93 camera and lighting. Fictional markings and display data.</span><a href="open.png">Open 1920 × 1080</a></figcaption>
+  </figure>
+  <section id="fit">
+    <div class="label">V92 to V93 · Six matched pairs</div>
+    <h2>Where the sill meets the panel</h2>
+    <p>V93 closes a strip of daylight below each corner of the canopy trim. The short rubber ends stay on the body. Their profile is an estimate. Select any image for the original pixels.</p>
+    <nav aria-label="Matched views"><a href="#elbowL">Left elbow</a><a href="#elbowR">Right elbow</a><a href="#postL">Left post</a><a href="#postR">Right post</a><a href="#endL">Raised left</a><a href="#endR">Raised right</a></nav>
+<article id="elbowL">
+  <h3>Left elbow</h3><p>Look just above the round pale fitting.</p>
+  <div class="pair">
+    <figure><a href="before-elbowL.png"><img loading="lazy" width="600" height="356" src="before-elbowL.png" alt="Left elbow, V92 before the trim"></a><figcaption>V92 · Before</figcaption></figure>
+    <figure><a href="after-elbowL.png"><img loading="lazy" width="600" height="356" src="after-elbowL.png" alt="Left elbow, V93 with the fixed trim"></a><figcaption>V93 · Fixed trim</figcaption></figure>
+  </div>
+</article>
+<article id="elbowR">
+  <h3>Right elbow</h3><p>Look where the seal meets the wall on the left of the frame.</p>
+  <div class="pair">
+    <figure><a href="before-elbowR.png"><img loading="lazy" width="600" height="356" src="before-elbowR.png" alt="Right elbow, V92 before the trim"></a><figcaption>V92 · Before</figcaption></figure>
+    <figure><a href="after-elbowR.png"><img loading="lazy" width="600" height="356" src="after-elbowR.png" alt="Right elbow, V93 with the fixed trim"></a><figcaption>V93 · Fixed trim</figcaption></figure>
+  </div>
+</article>
+<article id="postL">
+  <h3>Left post</h3><p>Follow the top of the liner to the display wall.</p>
+  <div class="pair">
+    <figure><a href="before-postL.png"><img loading="lazy" width="600" height="356" src="before-postL.png" alt="Left post, V92 before the trim"></a><figcaption>V92 · Before</figcaption></figure>
+    <figure><a href="after-postL.png"><img loading="lazy" width="600" height="356" src="after-postL.png" alt="Left post, V93 with the fixed trim"></a><figcaption>V93 · Fixed trim</figcaption></figure>
+  </div>
+</article>
+<article id="postR">
+  <h3>Right post</h3><p>Look at the opposite end of the same band.</p>
+  <div class="pair">
+    <figure><a href="before-postR.png"><img loading="lazy" width="600" height="356" src="before-postR.png" alt="Right post, V92 before the trim"></a><figcaption>V92 · Before</figcaption></figure>
+    <figure><a href="after-postR.png"><img loading="lazy" width="600" height="356" src="after-postR.png" alt="Right post, V93 with the fixed trim"></a><figcaption>V93 · Fixed trim</figcaption></figure>
+  </div>
+</article>
+<article id="endL">
+  <h3>Canopy up · left</h3><p>Follow the dark rubber above the folded lip.</p>
+  <div class="pair">
+    <figure><a href="before-endL.png"><img loading="lazy" width="1160" height="753" src="before-endL.png" alt="Canopy up · left, V92 before the trim"></a><figcaption>V92 · Before</figcaption></figure>
+    <figure><a href="after-endL.png"><img loading="lazy" width="1160" height="753" src="after-endL.png" alt="Canopy up · left, V93 with the fixed trim"></a><figcaption>V93 · Fixed trim</figcaption></figure>
+  </div>
+</article>
+<article id="endR">
+  <h3>Canopy up · right</h3><p>The short taper stays on the sill as the arch rises.</p>
+  <div class="pair">
+    <figure><a href="before-endR.png"><img loading="lazy" width="1160" height="753" src="before-endR.png" alt="Canopy up · right, V92 before the trim"></a><figcaption>V92 · Before</figcaption></figure>
+    <figure><a href="after-endR.png"><img loading="lazy" width="1160" height="753" src="after-endR.png" alt="Canopy up · right, V93 with the fixed trim"></a><figcaption>V93 · Fixed trim</figcaption></figure>
+  </div>
+</article>
+  </section>
+  <section id="controls">
+    <div class="label">Carried forward from V92</div>
+    <h2>The rest of the cockpit</h2>
+    <p>These earlier renders show the same controls, seat and pedals before the two trim ends were added. The DCS comparisons use the older V80 Phase 7 R3 game captures.</p>
+    <div class="other">
+      <div><a href="../cockpit-29/inspection.html#lap/day/after"><img src="../cockpit-29/frames/lap.day.after.webp" alt="Wider view of both consoles"><span>Inspect 39 views</span></a><p>Compare controls, footwells, webbing and side panels with earlier revisions.</p></div>
+      <div><a href="../cockpit-29/travel.html#4/keys"><img src="../cockpit-29/frames/mid.day.after.webp" alt="Throttle at half travel"><span>Move the throttle</span></a><p>Check which keys the grip covers from two angles at nine positions.</p></div>
+      <div><a href="../cockpit-29/portraits/index.html#quarter"><img src="../cockpit-29/portraits/quarter.webp" alt="V92 under low sunlight"><span>Six cockpit portraits</span></a><p>Choose Show pins on the overview to jump to close views.</p></div>
+    </div>
+    <a href="../cockpit-29/review.html#lap/day/game">Compare the seated view with R3</a>
+  </section>
+  <section id="files">
+    <div class="label">Windows handoff</div>
+    <h2>One complete Blender aircraft</h2>
+    <p>Use <a href="../../art/Tejas-Mk1/Tejas-Mk1-V93.blend">Tejas-Mk1-V93.blend</a> for the new artwork. Follow <a href="../../../WINDOWS_START.md">WINDOWS_START.md</a> to check the original R3 installation, then the <a href="../../flight/visual/cockpit-31/WINDOWS.md">V93 transfer guide</a> for an isolated copy. V93 still needs conversion and verification in the simulator.</p>
+  </section>
+</main>
+<footer class="byline"><a href="README.md">Review notes and limitations</a><a href="#top">Back to pilot view ↑</a></footer>
+</body>
+</html>

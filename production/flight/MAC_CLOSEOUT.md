@@ -1,20 +1,22 @@
-# Mac verification and Windows handoff · 29 December 2026
+# Mac verification and Windows handoff · 30 December 2026
 
-[First Windows session](../../WINDOWS_START.md) · [V86 art](../art/Tejas-Mk1/Tejas-Mk1-V86.blend) · [Flight roadmap](ROADMAP.md) · [Mac walkthrough](studio/TOUR.md) · [Exterior gate](../QUALITY_GATES.md)
+[First Windows session](../../WINDOWS_START.md) · [V93 art](../art/Tejas-Mk1/Tejas-Mk1-V93.blend) · [Flight roadmap](ROADMAP.md) · [Mac walkthrough](studio/TOUR.md) · [Exterior gate](../QUALITY_GATES.md)
 
-**Use main.** [Windows R3](windows/phase7/README.md) adds a playable package and [in-game screenshots](../evidence/dcs-v80-phase7-r3/README.md). [V81 controls](../evidence/cockpit-08/README.md), the [V82 seat and grip](../evidence/cockpit-09/README.md), [V83 harness](../evidence/cockpit-10/README.md), [V84 pilot station](../evidence/cockpit-12/README.md), [V85 console study](../evidence/cockpit-14/README.md) and [V86 seat and tray](../evidence/cockpit-17/README.md) are Mac art milestones. The earlier V80 checks below remain useful for the [next Windows export](visual/cockpit-17/WINDOWS.md).
+**Use main.** The [complete V93 cockpit](../evidence/cockpit-31/review.html) is ready to inspect in Blender and Mac Studio. The [in-game screenshots](../evidence/dcs-v80-phase7-r3/README.md) belong to [Windows R3](windows/phase7/README.md). Use a separate copy for the [V93 transfer](visual/cockpit-31/WINDOWS.md).
+
+This pass carries the [V86 controls and seat](../evidence/cockpit-17/README.md) through seven revisions. The [V87 left fitting](../evidence/cockpit-19/README.md#review-decision) hid the keys in some views. The [V92 correction](../evidence/cockpit-29/README.md#the-left-keys) keeps the pale end clear of the key faces we sampled. The throttle itself still masks part of the lower row from above. [V93](../evidence/cockpit-31/README.md) adds both fixed ends where the lining meets the instrument panel. See the [revision index](../../README.md#review-without-blender) for the intermediate versions.
 
 ## Choose the right file
 
 | Purpose | File or command | What it contains |
 | --- | --- | --- |
-| Current visual build | [V86](../art/Tejas-Mk1/Tejas-Mk1-V86.blend) and [Open Tejas Cockpit.command](studio/Open%20Tejas%20Cockpit.command) | Tapered seat edges, revised console returns and more exposed switches. 50 Studio cameras. |
+| Current visual build | [V93](../art/Tejas-Mk1/Tejas-Mk1-V93.blend) and [Open Tejas Cockpit.command](studio/Open%20Tejas%20Cockpit.command) | Side controls, grips, pedal wells, seat, belt and canopy trim. 76 Studio cameras. |
 | V83 parent | [V83](../art/Tejas-Mk1/Tejas-Mk1-V83.blend) and [Open Tejas V83.command](studio/Open%20Tejas%20V83.command) | Harness, head pad and fixed ledges. 38 Studio cameras. |
 | V82 parent | [V82](../art/Tejas-Mk1/Tejas-Mk1-V82.blend) and [Open Tejas V82.command](studio/Open%20Tejas%20V82.command) | V81 controls, revised grip, harness and seat. 34 Studio cameras. |
 | V81 parent | [V81](../art/Tejas-Mk1/Tejas-Mk1-V81.blend) and [Open Tejas V81.command](studio/Open%20Tejas%20V81.command) | Selected Phase 7 finish, new throttle, side controls, rails and footwells. 30 Studio cameras. |
 | Exterior master and Windows baseline | [Tejas-Mk1.blend](../../Tejas-Mk1.blend) | V80 with the H01 cockpit, 108 packed images and the authored 673-frame presentation. Open at frame 1. |
 | See the selected finish on the aircraft | [Build and verify](../evidence/cockpit-07/ASSEMBLY.md#make-the-copy) | A local `build/Tejas-Mk1-Phase7/Tejas-Mk1-Phase7.blend` with the finish selected at [6f1636a3](https://github.com/gaurav-yadav/tejas-astra/commit/6f1636a3dbb1178c903f386054362571816509d8). Each build has its own hash. |
-| Interact with the controls | [Open Tejas Studio.command](studio/Open%20Tejas%20Studio.command) on the Mac | A fresh V80 session with local Lua input, preview displays and the six-stop tour. The optional assembled file and [trimmed pilot study](../evidence/cockpit-07/SPLIT.md) do not replace that input. |
+| Compare the V80 controls | [Open Tejas Studio.command](studio/Open%20Tejas%20Studio.command) on the Mac | A fresh V80 session with local Lua input, preview displays and the six-stop tour. The optional assembled file and [trimmed pilot study](../evidence/cockpit-07/SPLIT.md) do not replace that input. |
 
 Keep the root file intact. The [assembly proof](../evidence/cockpit-07/ASSEMBLY.md#reopen-evidence) connects the material work to the complete aircraft. Warm daylight, control wear and selected warning colours come from the approved source scripts. The stronger wear experiment is archived locally.
 
@@ -25,9 +27,13 @@ Keep the root file intact. The [assembly proof](../evidence/cockpit-07/ASSEMBLY.
 | [Input and cockpit](testbench/README.md) · Phases 1–3 | The [offline groups](visual/cockpit-07/lanes/README.md) ran 17 checks. [Replay](testbench/REPLAY.md) reproduced the archived session of 84 packets and 3,612 fields. | A stub host receives the device calls. The [nine Lua files](module/README.md) alone cannot provide player flight. |
 | [Motion](../evidence/mac-live-04/README.md) · Phase 4 | A fresh V80 copy reproduced the 34-pose and 193-frame transform reports. [All 673 authored frames](../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) were also compared after saving the assembled copy. | The two timelines exercise different paths. Blender keyframes and local signals have no verified EDM assignments. |
 | [Studio](studio/HANDOFF.md) · Phase 5 | The isolated test exercised the browser link, 23 camera choices, six display buffers, HUD, controls, lamps, power and optional audio cues. | The [authored signals](studio/EVIDENCE.md) are for presentation. Flight, performance and startup behaviour in DCS remain open. |
-| [Appearance](../evidence/cockpit-07/README.md) · Phases 6–7 | The [pilot split](../evidence/cockpit-07/SPLIT.md) preserved the checked 219-object subset. [Six aircraft views](../evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) compare V80, the selected finish in memory and the reopened preview. | The eye position, panel depths, glass and fine lettering still need in-game review. The appearance stays frozen. |
+| [Appearance](../evidence/cockpit-07/README.md) · Phases 6–7 | The [pilot split](../evidence/cockpit-07/SPLIT.md) preserved the checked 219-object subset. [Six aircraft views](../evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) compare V80, the selected finish in memory and the reopened preview. | The eye position, panel depths, glass and fine lettering still need in-game review. The selected front panel is retained. |
+| [Cockpit controls and materials](../evidence/cockpit-29/README.md#cockpit-inspection) · V81–V92 | The 39 views cover both consoles, grips, pedals, footwells and seat. Two fixed cameras show the same nine grip positions. | The grip occludes some lower keys when viewed from above. The fitted camera cannot establish real dimensions. |
+| [V93 release](../evidence/cockpit-31/README.md) | Six matched pairs cover both ends of the sill. The inherited motion passed a 673-frame replay. The 76-camera session and six-stop tour ran on isolated V93 copies. | The taper is estimated. The 248-pose clearance check covers the sampled motion. DCS still needs a material assignment, new captures and a reload. |
 
 The [19 matched views](../evidence/cockpit-07/ASSEMBLY.md#matched-renders) compared the saved aircraft with the approved material study. All twelve CPU comparisons matched pixel for pixel. The largest difference across seven Metal images was one 8-bit level. In a [separate seated test](../evidence/cockpit-07/ASSEMBLY.md#six-screens-in-the-complete-aircraft), all six display grids fit the Pilot and Panel views with either finish. The Upper panel view shows only the top row of centre-screen samples. Check framing and legibility again on the Windows host.
+
+The [V93 transfer rehearsal](visual/cockpit-31/WINDOWS.md#verify-the-copy) used a fresh local sparse checkout. The source set occupied about 525 MB before Git storage and outputs. The test reproduced the 50-row inventory and all ten PNGs twice. In the disposable copy both checks rejected an obsolete sheet and a missing one. Restoring the current sheet passed. This exercised the Mac tools. The PowerShell commands still need verification on Windows.
 
 ### Findings that affect the next build
 
@@ -54,9 +60,11 @@ A separate 31-minute run reloaded the browser after 15 and 30 minutes. It comple
 
 ### Run the checks
 
-For Windows, use the [smaller checkout](WINDOWS.md#fresh-checkout) or [local transfer ZIP](WINDOWS.md#offline-source-copy). At [a4a5bb63](https://github.com/gaurav-yadav/tejas-astra/commit/a4a5bb63af236a438bad470406650b59ce18c246), this selection had 2,389 files, about 477 MB before compression. The complete working tree was about 4.49 GB. Sizes exclude Git history and installed tools.
+**V93 artwork** · Open [Tejas Cockpit](studio/Open%20Tejas%20Cockpit.command) on the Mac. [Verify the complete source](visual/cockpit-31/README.md#verify-v93) on a disposable copy. On Windows use [the V93 selection and extraction](visual/cockpit-31/WINDOWS.md#choose-the-right-checkout). Add the [review images](visual/cockpit-31/WINDOWS.md#optional-review-images) for the local cockpit pages.
 
-For the Mac artwork and bench checks, start in the root of a full checkout with the existing Python environment, Node, Lua and Blender.
+**V80 baseline and earlier bench** · Use the [smaller checkout](WINDOWS.md#fresh-checkout) or [local transfer ZIP](WINDOWS.md#offline-source-copy). At [a4a5bb63](https://github.com/gaurav-yadav/tejas-astra/commit/a4a5bb63af236a438bad470406650b59ce18c246), this selection had 2,389 files, about 477 MB before compression. The complete working tree was about 4.49 GB. Sizes exclude Git history and installed tools.
+
+For the original Mac bench and Phase 7 front panel checks, use a complete checkout and the existing Python environment, Node, Lua and Blender. These historical checks do not verify the V93 aircraft.
 
 ```sh
 .venv/bin/python -B production/check.py --gate 5

@@ -4,6 +4,36 @@
 
 **How to read this record.** Reviews describe the evidence available at the time. P4-r08 was reopened after user feedback. P4-r10 superseded it. P5-r02 passed the earlier scope. P5-r04 passed the expanded exterior review. The user selected [H01](https://github.com/gaurav-yadav/tejas-astra/blob/b2aadf53ec62604c36fd749a8816184ac1500183/Tejas-Mk1.blend) as the baseline for the [current exterior](evidence/mk1-exterior/README.md). The [Windows R3 session](flight/windows/phase7/README.md) later recorded scripted flight and a full-stop landing. A player-flown [first flight](flight/FIRST_FLIGHT.md) and P6 acceptance remain open.
 
+**30 December 2026 · V93 integrated aircraft.** [Six comparison pairs](evidence/cockpit-31/README.md) · [Sill sweep](evidence/cockpit-31/sweep.json) · [Motion](evidence/cockpit-31/motion.json) · [Windows handoff](flight/visual/cockpit-31/WINDOWS.md)
+
+The reviewed full file adds one fixed mesh to V92. The inspection covered the two sides with the canopy closed and raised. One small step remains in the exposed join. Both profiles are estimates. No intersections with the moving canopy were found at 248 sampled poses. The inherited presentation matched V80 across 673 frames, apart from signed zeros. The Mac session passed the 76-camera selection and six-stop walkthrough. An isolated art checkout reproduced the full extraction twice, then rejected a stale and a missing texture. Windows, converted materials, simulator handling and runtime performance still need their own checks.
+
+**V92 review scope.** The [39-view inspection](evidence/cockpit-29/inspection.html#lap/day/after) uses 25 final views from the V91 comparison and 14 additional V92 captures matched to earlier cameras. Each pair names the earlier aircraft. This reuses evidence from the individual studies below. In the [two-camera throttle study](evidence/cockpit-29/travel.html#4), three of the eighteen images come from the V92 comparison. Fifteen additional captures complete the two fixed views across the nine positions. These Mac images cannot establish a simulator result.
+
+**30 December 2026 · V92 left key clearance and switch finish.** [43 matched pairs](evidence/cockpit-29/README.md#review-decision) · [Studio checks](evidence/cockpit-29/README.md#studio-inspection) · [Pilot and R3](evidence/cockpit-29/review.html#lap/day/game)
+
+The pale fitting clears L and DAY above the deck and L and C at half throttle. Its role and dimensions remain provisional. The right insert finish is an art choice. The simulator images remain V80 Phase 7 R3.
+
+**30 December 2026 · V91 right seat and pedals.** [41 matched pairs](evidence/cockpit-27/README.md#review-decision) · [Studio checks](evidence/cockpit-27/README.md#studio-inspection) · [Pilot and R3](evidence/cockpit-27/review.html#lap/day/game)
+
+Both sides have a small folded edge behind the tread. Three seated directions share an estimated eye. V91 retains the left upright obstruction. The simulator images remain V80 Phase 7 R3.
+
+**30 December 2026 · V90 canopy lining.** [37 matched pairs](evidence/cockpit-25/README.md#review-decision) · [Studio checks](evidence/cockpit-25/README.md#studio-inspection) · [Pilot and R3](evidence/cockpit-25/review.html#lap/day/game)
+
+The additions cleared nearby surfaces in 241 sampled poses. The fitting’s mounting side and fine profile remain estimates. The simulator images remain V80 Phase 7 R3.
+
+**30 December 2026 · V89 footwell joints and right tray.** [45 matched pairs](evidence/cockpit-23/README.md#review-decision) · [Studio checks](evidence/cockpit-23/README.md#studio-inspection) · [Pilot and R3](evidence/cockpit-23/review.html#lap/day/game)
+
+The floor joints are largely occluded from the fitted eye. The exact cut lines around the switch groups are provisional. The simulator images remain V80 Phase 7 R3.
+
+**30 December 2026 · V88 seat webbing and footwells.** [47 matched pairs](evidence/cockpit-21/README.md#review-decision) · [Studio checks](evidence/cockpit-21/README.md#studio-inspection) · [Pilot and R3](evidence/cockpit-21/review.html#lap/day/game)
+
+The cloth profile, highlights on the keeper and the trim under the pedals are artist estimates. The simulator images remain V80 Phase 7 R3.
+
+**30 December 2026 · V87 side liners and display corners.** [59 matched pairs](evidence/cockpit-19/README.md#review-decision) · [Studio checks](evidence/cockpit-19/README.md#studio-inspection) · [Pilot and R3](evidence/cockpit-19/review.html#lap/day/game)
+
+The upright on this version obscures L and DAY from above and L and C at half travel. V88 through V91 inherit that issue. See the V92 clearance comparison for the correction. The simulator images remain V80 Phase 7 R3.
+
 **30 December 2026 · V85 and V86 cockpit.** [V85 review hold](evidence/cockpit-14/README.md) · [V86 review](evidence/cockpit-17/README.md#review-decision) · [Instruments next to R3](evidence/cockpit-17/review.html#instruments/day/game)
 
 The V85 tray wedge cleared in V86 in the corner, underside and grazing views. Both rocker margins are positive at the sampled angles. The smaller shelf margins are close to a pixel, so camera changes can still hide an edge. [Studio checks](evidence/cockpit-17/README.md#studio-inspection) cover 50 camera presets. [Mac isolation](evidence/cockpit-16/README.md#review-decision) uses V85 only. No new simulator run.

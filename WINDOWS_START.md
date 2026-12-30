@@ -1,6 +1,13 @@
 # Tejas Mk1 · First session on Windows
 
-Use **main**. Check the installed game with a stock aircraft and save the result. The [playable package](production/flight/windows/phase7/README.md) is **V80 Phase 7 R3**. The [V86 Blender aircraft](production/art/Tejas-Mk1/Tejas-Mk1-V86.blend) carries revised pilot controls and seat artwork. It has yet to be seen in DCS. Follow the [transfer guide](production/flight/visual/cockpit-17/WINDOWS.md) on a separate export copy after the control case. Keep the working R3 installation intact.
+Use **main**. Check the installed game with a stock aircraft and save the result. The [playable package](production/flight/windows/phase7/README.md) is **V80 Phase 7 R3**. The [V93 Blender aircraft](production/art/Tejas-Mk1/Tejas-Mk1-V93.blend) carries revised pilot controls, seat and inner canopy trim. It has yet to be seen in DCS. Follow the [transfer guide](production/flight/visual/cockpit-31/WINDOWS.md) on a separate export copy after the control case. Keep the working R3 installation intact.
+
+## V93 artwork on Windows
+
+1. Verify you are on the updated `main`. For the complete aircraft use [`production/art/Tejas-Mk1/Tejas-Mk1-V93.blend`](production/art/Tejas-Mk1/Tejas-Mk1-V93.blend) with SHA-256 `1e1bc0a5880d66cd48444bf840cfe3c07412469267b93189e86c2033f2792f47`. [Get only the files needed for art](production/flight/visual/cockpit-31/WINDOWS.md#choose-the-right-checkout) if the full clone is impractical.
+2. On a sparse checkout, [add the optional review images](production/flight/visual/cockpit-31/WINDOWS.md#optional-review-images) before visual comparison. Compare frame 1 with the [saved pilot image](production/evidence/cockpit-31/open.png), then frame 73 with [both open sill ends](production/evidence/cockpit-31/README.md#six-matched-pairs). The [local review](production/evidence/cockpit-31/review.html) also links to the earlier V92 cockpit details.
+3. Use [the extraction commands](production/flight/visual/cockpit-31/WINDOWS.md#verify-the-copy) to check the source. Expect `build/Tejas-Mk1-V93/controls.csv` and ten original artwork PNGs. The fixed sill ends and moving canopy fitting are checked outside the CSV. Preserve both on the conversion copy.
+4. For simulator work, run the stock test below and the existing R3 case first. Keep those files separate from the V93 conversion. Record a fresh cockpit view, logs and reload behaviour before evaluating handling changes.
 
 ## Start with DCS alone
 

@@ -60,7 +60,9 @@ Start at the checkout root. Use the existing Python 3 launcher and installed Ble
 }
 ```
 
-The [V93 extractor](transfer_sill.py) reads V93 directly. It checks the fixed trim, moving arch and the 50 UV-mapped surfaces. It creates `build/Tejas-Mk1-V93` once, then compares existing files on repeat and refuses to overwrite differences. The [checker](../cockpit-29/check_sheets.py) identifies the original C29 texture set as V92. V93 uses these same ten sheets. Repeat the checker against the **staged PNG folder** before conversion, including on a clean build. This check addresses the [R3 texture omission](../../windows/phase7/README.md#lessons-for-the-next-build).
+The [V93 extractor](transfer_sill.py) reads V93 directly. It checks the fixed trim, moving arch and the 50 UV-mapped surfaces. It creates `build/Tejas-Mk1-V93` once, then compares existing files on repeat and refuses to overwrite differences. The [checker](../cockpit-29/check_sheets.py) identifies the original C29 texture set as V92. V93 uses these same ten sheets. Create the staging `Textures` directory explicitly. Verify the ten original PNGs there before conversion. Check the [working R3 package](../../windows/phase7/README.md#lessons-for-the-next-build) separately. Its aircraft directory contains **40 PNGs, two EDMs and 35 Lua files**. The three missions sit alongside the module. The ten artwork inputs have different filenames. The sheet check alone cannot establish R3 completeness.
+
+**Mac rehearsal.** An isolated checkout of this selection took about 525 MB of working files before outputs and Git history. The registry and starter passed. Two extractions reproduced the complete checkout’s ten PNGs and CSV byte for byte. On a disposable copy, both checks rejected an older V91 control sheet and a missing sheet. Restoring the correct file passed. Repeat this on Windows with disposable outputs before preparing an import. No PowerShell or simulator result is implied.
 
 ## Preserve the complete cockpit
 
@@ -84,15 +86,14 @@ Coming from V86, bring across [all twelve changed meshes and five changed sheets
 
 ## Optional review images
 
-A complete checkout already contains the images. From the new **non-cone** checkout, use this to add the [V92 review inputs](../cockpit-29/view-files.txt) and V93 evidence. The cockpit inspection and throttle study use the V92 parent. The paired sill views and saved frame use V93.
+A complete checkout already contains the images. From the new **non-cone** checkout, use this to add the [V92 review inputs](../cockpit-29/view-files.txt) and V93 evidence. The cockpit inspection, throttle study and six warm portraits use the V92 parent. The paired sill views and saved frame use V93.
 
 ```powershell
 & {
     $views = Get-Content -LiteralPath 'production/flight/visual/cockpit-29/view-files.txt' -ErrorAction Stop
     ($views + '/production/evidence/cockpit-31/') | git sparse-checkout add --stdin
     if ($LASTEXITCODE -ne 0) { throw "Review files missing" }
-    Start-Process -FilePath (Resolve-Path -LiteralPath 'production/evidence/cockpit-31/open.png').Path
-    Start-Process -FilePath (Resolve-Path -LiteralPath 'production/evidence/cockpit-29/inspection.html').Path
+    Start-Process -FilePath (Resolve-Path -LiteralPath 'production/evidence/cockpit-31/review.html').Path
 }
 ```
 

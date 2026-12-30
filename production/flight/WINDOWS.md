@@ -4,11 +4,11 @@
 
 **Use main for Windows testing.** The [Phase 7 R3 package](windows/phase7/README.md) contains the playable module and three missions. The [test results](windows/phase7/README.md#r3-handling-checks) cover scripted inputs and a full-stop landing on DCS 2.9.28.26385. Record your installed version before comparing results. The [R3 screenshots](../evidence/dcs-v80-phase7-r3/README.md) show the actual build.
 
-**V86 visual work.** [V86](../art/Tejas-Mk1/Tejas-Mk1-V86.blend) includes the selected front panel, throttle, side controls, footwells, centre grip and seat. Use the [transfer guide](visual/cockpit-17/WINDOWS.md) for the optional sparse folders, material extraction, visual motion and fresh game evidence. The [V80 root](../../Tejas-Mk1.blend) stays pinned for the control case. The [Studio walkthrough](studio/TOUR.md) uses an isolated Mac copy. V86 has yet to be tested in DCS.
+**V93 visual work.** [V93](../art/Tejas-Mk1/Tejas-Mk1-V93.blend) includes the selected front panel, throttle, side controls, footwells, centre grip, seat and inner canopy trim. Use the [transfer guide](visual/cockpit-31/WINDOWS.md) for the optional sparse folders, material extraction, visual motion and fresh game evidence. The [V80 root](../../Tejas-Mk1.blend) stays pinned for the control case. The [Studio walkthrough](studio/TOUR.md) uses an isolated Mac copy. V93 has yet to be tested in DCS.
 
 The [Mac input study](module/README.md) tests the device callbacks through a mock host. Its registration draft does not provide a player aircraft. Verify button delivery, release events, axis direction, device environment and any listener requirements on the separate test package before relying on these bindings.
 
-**Only DCS and Blender installed?** Start with the [stock test and a local note](../../WINDOWS_START.md#start-with-dcs-alone). You can also inspect the root Blender file independently. The checkout steps below are for source verification and project work.
+**Only DCS and Blender installed?** Start with the [stock test and a local note](../../WINDOWS_START.md#start-with-dcs-alone). Open the standalone V93 aircraft in Blender for the latest cockpit. The checkout steps below are for source verification and project work.
 
 ## 1. Verify the checkout
 
@@ -100,7 +100,7 @@ py -3 -B .\production\check.py --gate 5
 py -3 -B .\production\flight\windows\start.py
 ```
 
-Both clone options skip the old checkpoint history. To expand the smaller checkout later, run `git sparse-checkout disable` in that checkout with network access and space for the full tree. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, download the [current root file](https://github.com/gaurav-yadav/tejas-astra/blob/main/Tejas-Mk1.blend). The [exterior log](../evidence/mk1-exterior/README.md) lists the revisions. A standalone Blender download is insufficient for the source checks.
+Both clone options skip the old checkpoint history. To expand the smaller checkout later, run `git sparse-checkout disable` in that checkout with network access and space for the full tree. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, download the [V93 aircraft](https://github.com/gaurav-yadav/tejas-astra/blob/main/production/art/Tejas-Mk1/Tejas-Mk1-V93.blend). The [V80 root](../../Tejas-Mk1.blend) is the R3 baseline. The [exterior log](../evidence/mk1-exterior/README.md) lists the revisions. A standalone Blender download is insufficient for the source checks.
 
 **Optional visual studies.** The smaller selection includes [six matched aircraft views](../evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) and [seven pairs of V80 poses](../evidence/cockpit-07/landmarks/README.md#matched-camera-views). It also includes the [four-view motion player](../evidence/mac-live-04/review.html#motion/077), [frame comparisons](../evidence/mac-live-04/recheck/README.md) and the [three-angle main-door study](../evidence/mac-studio-05/06h/doors.html). Open the viewers from disk. For the [distance comparison](../evidence/mac-distance-07/README.md) and earlier cockpit studies, add `git sparse-checkout add production/evidence/mac-distance-07 production/evidence/cockpit-06` from the checkout root.
 

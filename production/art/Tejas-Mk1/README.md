@@ -1,5 +1,21 @@
 # Tejas Mk1 · Aircraft and finish sources
 
+**Use [Tejas-Mk1-V93.blend](Tejas-Mk1-V93.blend).** This complete aircraft includes the paired sill ends, cockpit controls, upholstery, canopy and the V80 exterior. All 118 images are packed. [Review V93](../../evidence/cockpit-31/README.md) · [Verify a copy](../../flight/visual/cockpit-31/README.md) · [Windows transfer](../../flight/visual/cockpit-31/WINDOWS.md)
+
+## Earlier aircraft
+
+[Tejas-Mk1-V92.blend](Tejas-Mk1-V92.blend) is the complete aircraft with a bent left upright, exposed display keys and nine softer switch highlights. [V92 review](../../evidence/cockpit-29/README.md) · [Check a copy](../../flight/visual/cockpit-29/README.md) · [Windows materials](../../flight/visual/cockpit-29/WINDOWS.md)
+
+[Tejas-Mk1-V91.blend](Tejas-Mk1-V91.blend) is the complete aircraft with a lower right bolster crown and folded outer pedal shoulders. [V91 review](../../evidence/cockpit-27/README.md) · [Check a copy](../../flight/visual/cockpit-27/README.md) · [Windows materials](../../flight/visual/cockpit-27/WINDOWS.md)
+
+[Tejas-Mk1-V90.blend](Tejas-Mk1-V90.blend) is the complete aircraft with a curved fitting and a stepped channel on the right canopy lining. [V90 review](../../evidence/cockpit-25/README.md) · [Check a copy](../../flight/visual/cockpit-25/README.md) · [Windows materials](../../flight/visual/cockpit-25/WINDOWS.md)
+
+[Tejas-Mk1-V89.blend](Tejas-Mk1-V89.blend) is the complete aircraft with paired floor joints, a folded tray lip and recessed right switch plates. [V89 review](../../evidence/cockpit-23/README.md) · [Check a copy](../../flight/visual/cockpit-23/README.md) · [Windows materials](../../flight/visual/cockpit-23/WINDOWS.md)
+
+[Tejas-Mk1-V88.blend](Tejas-Mk1-V88.blend) is the complete aircraft with a revised lap strap, cushion, pedal treads and centre boot. [V88 review](../../evidence/cockpit-21/README.md) · [Check a copy](../../flight/visual/cockpit-21/README.md) · [Windows materials](../../flight/visual/cockpit-21/WINDOWS.md)
+
+[Tejas-Mk1-V87.blend](Tejas-Mk1-V87.blend) is the complete aircraft with folded liners below the sills and stepped display corners. [V87 review](../../evidence/cockpit-19/README.md) · [Check a copy](../../flight/visual/cockpit-19/README.md) · [Windows materials](../../flight/visual/cockpit-19/WINDOWS.md)
+
 [Tejas-Mk1-V86.blend](Tejas-Mk1-V86.blend) is the complete aircraft with revised seat edges, ledges and switch visibility. [V86 review](../../evidence/cockpit-17/README.md) · [Check a copy](../../flight/visual/cockpit-17/README.md) · [Windows materials](../../flight/visual/cockpit-17/WINDOWS.md)
 
 [Tejas-Mk1-V85.blend](Tejas-Mk1-V85.blend) is a [held comparison](../../evidence/cockpit-14/README.md). The [pilot-only inspection](../../evidence/cockpit-16/README.md) documents the same revision in isolation.

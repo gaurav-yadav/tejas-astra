@@ -1,6 +1,20 @@
 # Tejas Mk1 · Current state and revision history
 
-[Project guide](../README.md) · [V86 aircraft](art/Tejas-Mk1/Tejas-Mk1-V86.blend) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+[Project guide](../README.md) · [V93 aircraft](art/Tejas-Mk1/Tejas-Mk1-V93.blend) · [Inspect V93](evidence/cockpit-31/review.html) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+
+**30 December 2026 · V93 consolidated aircraft.** The [complete source](art/Tejas-Mk1/Tejas-Mk1-V93.blend) includes the previously reviewed controls, seat and canopy. [Six matched pairs](evidence/cockpit-31/README.md#six-matched-pairs) show two fixed rubber ends closing the daylight below the liner. The [76-camera Mac preview](flight/studio/TOUR.md) and [Windows artwork extraction](flight/visual/cockpit-31/WINDOWS.md) use V93. The [simulator build](flight/windows/phase7/README.md) remains V80 Phase 7 R3. Further modelling is paused.
+
+**30 December 2026 · V92 left key clearance and switch finish.** Compare the [left key clearance](evidence/cockpit-29/review.html#mid/day/split) and [high angle](evidence/cockpit-29/review.html#mouldHi/day/two). The revised upright clears the sampled keys in all 13 checked views, resolving the obstruction carried by V87–V91. The throttle can still mask the lower row. The nine new face stripes keep their original top indices. [Review](evidence/cockpit-29/README.md) · [Windows checks](flight/visual/cockpit-29/WINDOWS.md)
+
+**30 December 2026 · V91 right seat and pedals.** Compare the [right dial clearance](evidence/cockpit-27/review.html#rimCheck/day/split) and [left pedal fold](evidence/cockpit-27/review.html#hoodL/day/two). The right pad reveals the main dial and a sliver of the outer one in the fitted views. The innermost dial remains hidden from the seat. The pedal faces keep their original wear. [Review](evidence/cockpit-27/README.md) · [Windows checks](flight/visual/cockpit-27/WINDOWS.md)
+
+**30 December 2026 · V90 canopy lining.** Compare the [right fitting](evidence/cockpit-25/review.html#angleR/day/split) and [upper channel](evidence/cockpit-25/review.html#linerR/day/two). The right fitting and narrow upper channel follow the moving arch in this study. The LIMA recording shows the closed position. The camera and handedness limit any inference about the other side. [Review](evidence/cockpit-25/README.md) · [Windows checks](flight/visual/cockpit-25/WINDOWS.md)
+
+**30 December 2026 · V89 footwell joints and right tray.** Compare the [fold under the tray](evidence/cockpit-23/review.html#tabR/day/split) and [right footwell](evidence/cockpit-23/review.html#screwsR/day/two). Compare the left and right footwell joints between the tread and heel, then check separation around the right switch plates. All ten extracted maps match V88. [Review](evidence/cockpit-23/README.md) · [Windows checks](flight/visual/cockpit-23/WINDOWS.md)
+
+**30 December 2026 · V88 seat webbing and footwells.** Compare the [low strap](evidence/cockpit-21/review.html#lapLow/day/split) and [footwells](evidence/cockpit-21/review.html#feet/day/two). The strap turns over the keeper. The pedal faces and the boot below the centre grip have separate wear and folds. [Review](evidence/cockpit-21/README.md) · [Windows checks](flight/visual/cockpit-21/WINDOWS.md)
+
+**30 December 2026 · V87 side liners and display corners.** Compare the [left upright](evidence/cockpit-19/review.html#wallL/day/split) and [right display corner](evidence/cockpit-19/review.html#postR/day/two). The upright stays on the left deck as the throttle passes in front. The 2019 reference shows a broader shoulder and more stem. [Review](evidence/cockpit-19/README.md) · [Windows checks](flight/visual/cockpit-19/WINDOWS.md)
 
 **30 December 2026 · V86 seat and switches.** The [right tray edge](evidence/cockpit-17/review.html#edgeBank/day/split) is recessed. Both console returns sit below the display controls in the five matched views. [Review the cockpit](evidence/cockpit-17/README.md) or inspect the bolsters in [Studio](flight/studio/TOUR.md). The pilot study still differs from the photos in the aft switch coverage and seat texture. The [Windows check](flight/visual/cockpit-17/WINDOWS.md) starts with the working R3 installation.
 
@@ -190,7 +204,7 @@ The [main-door comparison](flight/windows/MOTION.md#main-door-close-up) separate
 
 **Previous selection.** The [r45 master](https://github.com/gaurav-yadav/tejas-astra/blob/7c5f028fcdb93625bd0c1e638cced18bea993146/Tejas-Mk1.blend) and its [reopen record](evidence/mac-visual-r45/reopen.json) remain available. The [T01 finish proposal](evidence/texture-t01/README.md) is a separate branch of r45. H01 retains its own control and surface materials.
 
-**Current scope.** Branch new visual work from the latest reviewed root save. The [motion and cockpit record](flight/MAC_MOTION.md) identifies the source of each earlier film. P5-r04 remains the [last accepted exterior](evidence/P5-r04/review.md). P6 and first flight remain open. The chronology below describes each checkpoint at its own date.
+**Current scope.** Start new artwork on a copy of the [reviewed V93](art/Tejas-Mk1/Tejas-Mk1-V93.blend). Keep the V80 root for the Windows control case and exterior records. The [motion and cockpit record](flight/MAC_MOTION.md) identifies the source of each earlier film. P5-r04 remains the [last accepted exterior](evidence/P5-r04/review.md). P6 and a pilot-flown circuit remain open. The chronology below describes each checkpoint at its own date.
 
 **20 December 2026 · T01 finish study, archived separately.** The [Service proposal](evidence/texture-t01/README.md) branched from r45. It retained the Full cockpit and exhaust with quieter paint and wing warnings. The [artwork guide](art/Tejas-Mk1/README.md) separates shared layers, visible aircraft numbers and wear. See the [study review](QA_REPORT.md#t01-study). H01 was the selected aircraft at this stage.
 
@@ -293,9 +307,9 @@ The [main-door comparison](flight/windows/MOTION.md#main-door-close-up) separate
 | --- | --- | --- |
 | Which exterior passed? | P5-r04 passed independent visual review across 19 required groups. The user accepted it as the foundation. | [Registry](COMPONENT_REGISTRY.json) · [Reopen check](evidence/P5-r04/reopen.json) · [Motion checks](evidence/P5-r04/gear-checks.json) |
 | What still needs proof in DCS? | P6 is open. None of its 21 required groups has runtime acceptance. Viewer, simulator, reload, LOD and performance evidence are outstanding. | [Gate definitions](QUALITY_GATES.md) · [Handoff requirements](../Tejas%20Mk1%20DCS%20Visual%20Production%20Specification.md#7--dcs-handoff-and-verification) |
-| What is proposed next? | Use the [H01 findings](evidence/hardware-h01/QA.md) and [motion record](flight/MAC_MOTION.md) when planning further visual work. Separately test player control and live indications on Windows before converting the Tejas. | [Flight roadmap](flight/ROADMAP.md) · [Reuse research](flight/README.md) · [Acceptance checks](flight/FIRST_FLIGHT.md) |
+| What is proposed next? | Repeat the [R3 Windows test](flight/windows/phase7/README.md#r3-handling-checks) with a pilot-flown circuit and clean reload. Use a separate copy for the [V93 cockpit transfer](flight/visual/cockpit-31/WINDOWS.md). | [Flight roadmap](flight/ROADMAP.md) · [Reuse research](flight/README.md) · [Acceptance checks](flight/FIRST_FLIGHT.md) |
 
-**How to read the numbers.** P1–P7 are exterior production passes. Within a pass, `r` identifies a saved revision. An intermediate study can inform a later build without changing the registered pass. The proposed v0.1–v0.3 versions describe playable features. The Mac study covers appearance and synthetic readings. Export and simulator tests remain open.
+**How to read the numbers.** P1–P7 are exterior production passes. Within a pass, `r` identifies a saved revision. An intermediate study can inform a later build without changing the registered pass. The proposed v0.1–v0.3 versions describe playable features. The Mac studies cover appearance and synthetic readings. The [V80 Phase 7 R3 images](evidence/dcs-v80-phase7-r3/README.md) and scripted landing show the earlier module in DCS. V93 conversion, game checks and P6 acceptance remain open.
 
 ## What changed on the accepted P5 aircraft
 

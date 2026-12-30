@@ -40,6 +40,8 @@ The [Workbench record](studio/workbench.json) covers 31 inspection positions plu
 
 ## Review decision
 
+**Later check** · [V92](../cockpit-29/README.md#the-left-keys) moves the fixed end out of the sampled key sightlines. Compare [V87 and V92 at half travel](../cockpit-29/inspection.html#mid/day/split) and [from above](../cockpit-29/inspection.html#mouldHi/day/split). The moving grip still hides parts of the lower row. The decision below refers to V87.
+
 Independent visual review examined all [59 matched pairs](captures.json). The two new bends and both corner steps can stay. Shorten or redirect the left projection before selecting a successor for Windows.
 
 - **Daylight.** The [left wall](review.html#wallL/day/two) and [right wall](review.html#wallR/day/two) break up the empty strips along both decks. The right toggle tip approaches the liner seam in [the oblique view](review.html#edgeBank/day/split). From the [high rear view](review.html#seatGuide/day/after), the cap covers part of the top edge of the L key. The letter remains visible. Both photographed shoulders appear broader.
