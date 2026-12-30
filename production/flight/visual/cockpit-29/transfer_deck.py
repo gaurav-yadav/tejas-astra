@@ -14,23 +14,30 @@ import build_arch as build
 SOURCE=ROOT/'production/art/Tejas-Mk1/Tejas-Mk1-V92.blend'
 
 
-def main():
+def main(*, with_sills=False):
+    """Read the same 50 UV surfaces in V92 or its fixed-trim successor."""
     require(bpy.app.background and {'--factory-startup','--disable-autoexec'}<=set(sys.argv)
             and not {'-y','--enable-autoexec'}.intersection(sys.argv)
             and not bpy.data.filepath,'Start in an empty background process')
     base,forms,geometry,rim=cabin.modules()
     require(spec.prior.seat.station.forms is forms and spec.prior.seat.station.geometry is geometry,'module paths')
     base.require=require
-    base.OUTPUT=ROOT/'build/Tejas-Mk1-V92'
+    aircraft=SOURCE.with_name('Tejas-Mk1-V93.blend') if with_sills else SOURCE
+    base.OUTPUT=ROOT/'build'/aircraft.stem
     records=[base.receipt(f'cockpit-{n:02d}') for n in (8,9,10,12,14,17,19,21,23,25,27,29)]
     for record in records[:-3]+records[-2:]:
         cabin.check_counts(record,forms.PREFIX)
     control,lower,interior=spec.resolve(records,rim)
     now=records[-1]
     require(base.digest(ROOT/'Tejas-Mk1.blend')==now['v80'],'V80')
-    require(base.digest(SOURCE)==now['aircraft_sha256'],SOURCE)
-    result=bpy.ops.wm.open_mainfile(filepath=str(SOURCE),load_ui=False,use_scripts=False)
-    require(result=={'FINISHED'} and Path(bpy.data.filepath)==SOURCE and not bpy.data.libraries,SOURCE)
+    expected=now['aircraft_sha256']
+    if with_sills:
+        from transfer_sill import approved, check_trim
+        record=base.receipt('cockpit-31')
+        expected=approved(base, record, now)
+    require(base.digest(aircraft)==expected,aircraft)
+    result=bpy.ops.wm.open_mainfile(filepath=str(aircraft),load_ui=False,use_scripts=False)
+    require(result=={'FINISHED'} and Path(bpy.data.filepath)==aircraft and not bpy.data.libraries,aircraft)
     scene=bpy.context.scene
     require(scene.get('C08 appearance')==spec.APPROVED==now['approval'],'front panel approval')
     for version,labels in enumerate((('C08',),('C09',),('C10','C11'),('C12','C13'),
@@ -56,9 +63,11 @@ def main():
     require(len(evaluated.data.loop_triangles)==records[-3]['triangles']['after']['stations'],
             'canopy bevel and normals')
     print('Verified separate canopy',spec.prior.prior.PART,spec.prior.prior.CANOPY,flush=True)
+    if with_sills:
+        check_trim(scene, record)
     table=cabin.inventory(base,scene,forms,geometry,rim,control,lower,interior)
     files=cabin.extract(base,control,lower,interior)
-    require(base.digest(SOURCE)==now['aircraft_sha256'],SOURCE)
+    require(base.digest(aircraft)==expected,aircraft)
     base.publish(table,files)
 
 

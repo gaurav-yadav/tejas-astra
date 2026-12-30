@@ -113,6 +113,9 @@ if '--studio' in args:
     elif revision == "V92":
         from deck92_views import register
         register(rig)
+    elif revision == "V93":
+        from sill93_views import register
+        register(rig)
     studio = Studio(rig, reader, areas)
 
 

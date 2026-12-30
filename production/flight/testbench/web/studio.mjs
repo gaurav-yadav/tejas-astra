@@ -24,10 +24,11 @@ export const c23Views = Object.freeze(["Tray return","Right plates","Left joint"
 export const c25Views = Object.freeze(["Right fitting","Upper return","Below mirror","Across frame"]);
 export const c27Views = Object.freeze(["Dial clearance","Crown seam","Left pedal fold","Right pedal fold"]);
 export const c29Views = Object.freeze(["Key clearance","Left end","Front inserts","Rear inserts"]);
+export const c31Views = Object.freeze(["Left sill end","Right sill end"]);
 const groups = new Map([["V81",c08Views],["V82",c09Views],["V83",c10Views],
   ["V84",c12Views],["V85",c14Views],["V86",c17Views],
   ["V87",c19Views],["V88",c21Views],["V89",c23Views],
-  ["V90",c25Views],["V91",c27Views],["V92",c29Views]]);
+  ["V90",c25Views],["V91",c27Views],["V92",c29Views],["V93",c31Views]]);
 export const detailViews = Object.freeze([...groups.values()].flat());
 
 export function cameraNames(revision) {
@@ -40,8 +41,7 @@ export function cameraNames(revision) {
   return names;
 }
 
-// Keep the existing wire identifiers and the five shortcut keys. Only the
-// V92 menu is grouped by area. Earlier editions keep their original ordering.
+// Group by area from V92 onward. Earlier editions keep their original ordering.
 const inspectionAreas = [
   ["Pilot and displays", ["Pilot", "Look down", "Panel", "Upper panel", "HUD"]],
   ["Throttle and left console", ["Throttle grip", "Throttle shell", "Throttle slot", "Left console", "Left keys",
@@ -54,7 +54,7 @@ const inspectionAreas = [
     "Right rail"]],
   ["Seat and harness", ["Vacant seat", "Head pad", "Shoulder web", "Lap straps", "Low strap",
     "Over keeper", "Pan cover", "Left bolster", "Right bolster", "Crown seam"]],
-  ["Sills and canopy", ["Left ledge", "Right ledge", "Left liner", "Right liner", "Across frame",
+  ["Sills and canopy", ["Left ledge", "Right ledge", "Left liner", "Right liner", ...c31Views, "Across frame",
     "Upper return", "Below mirror", "Right fitting", "Canopy", "Canopy hinge"]],
   ["Airframe", ["Chase", "Exterior", "Port wing", "Starboard wing", "Trailing edges",
     "Tail", "Underside", "Air brakes", "Rear rim"]],
@@ -78,7 +78,7 @@ export function studio({sendView, revision}) {
   label.htmlFor = "studioView";
   panel.setAttribute("aria-label", "Blender preview");
   const select = element("select", "studioView");
-  const areas = revision==="V92" ? inspectionAreas : [[null, options]];
+  const areas = ["V92","V93"].includes(revision) ? inspectionAreas : [[null, options]];
   for (const [area, names] of areas) {
     const parent = area ? element("optgroup") : select;
     if (area) {
@@ -86,6 +86,7 @@ export function studio({sendView, revision}) {
       select.append(parent);
     }
     for (const name of names) {
+      if (!options.includes(name)) continue;
       const option = element("option", null, name);
       option.value = name;
       parent.append(option);

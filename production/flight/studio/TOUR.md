@@ -1,10 +1,12 @@
 # Tejas Mk1 · Six stops in Mac Studio
 
-Double-click [Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) in Finder for V92. The [version table](README.md#choose-a-version) lists the earlier launchers. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
+Double-click [Open Tejas Cockpit.command](Open%20Tejas%20Cockpit.command) in Finder for V93. The [version table](README.md#choose-a-version) lists the earlier launchers. Leave Terminal open. Put Blender beside the browser and keep one **Cockpit** tab focused. Use **Blender camera** to change the 3D view. The buttons above the browser cockpit change only the browser view.
 
 This is a game art preview. The readings, motion and sounds are illustrative. The runway stays fixed.
 
-**Inspect the V92 views.** The 74 entries in **Blender camera** are grouped into nine areas. In **Throttle and left console**, choose **Key clearance**. Move the grip fully forward to bring it into frame beside the six keys. Use **Left end** for the fitting and its screw. Choose **Centre stick and pedals** for the two pedal folds or **Right console** for **Front inserts** and **Rear inserts**. Use the Cycles viewer for the painted finish. [Four matched camera selections](../../evidence/cockpit-29/README.md#studio-inspection) show what to expect.
+**Inspect the V93 aircraft.** The 76 entries in **Blender camera** are grouped into nine areas. Open **Sills and canopy** and choose **Left sill end** or **Right sill end**. Raise the canopy to separate the fixed rubber from the moving arch. [Six matched pairs](../../evidence/cockpit-31/README.md#six-matched-pairs) show the change with the glass closed and raised.
+
+**Check the V92 controls carried into V93.** In **Throttle and left console**, choose **Key clearance**. Move the grip fully forward to bring it into frame beside the six keys. Use **Left end** for the fitting and its screw. Choose **Centre stick and pedals** for the two pedal folds or **Right console** for **Front inserts** and **Rear inserts**. Use the Cycles viewer for the painted finish. [Four matched camera selections](../../evidence/cockpit-29/README.md#studio-inspection) show what to expect.
 
 <details>
 <summary>Earlier camera studies</summary>
@@ -79,9 +81,10 @@ Choose **Nose lights**, then **Night** in **Visual effects**. Turn on **Taxi**. 
 
 ## Run the same checks automatically
 
-From the repository root, use a background Blender copy and temporary muted Chrome session. The first group exercises V92 through V81. The last two use the V80 baseline. The optional hold test is available on V80 only. It holds the start animation halfway for ten minutes, sampling every five seconds before finishing the walkthrough. Set `--minutes` to choose a different test interval.
+From the repository root, use a background Blender copy and temporary muted Chrome session. The first group exercises V93 through V81. The last two use the V80 baseline. The optional hold test is available on V80 only. It holds the start animation halfway for ten minutes, sampling every five seconds before finishing the walkthrough. Set `--minutes` to choose a different test interval.
 
 ```sh
+node production/flight/live3d/run.mjs --studio --v93 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v92 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v91 --test --browser --tour-test
 node production/flight/live3d/run.mjs --studio --v90 --test --browser --tour-test

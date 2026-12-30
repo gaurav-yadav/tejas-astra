@@ -1,6 +1,6 @@
 // Standalone Node interaction checks for the browser camera strip.
 import assert from "node:assert/strict";
-import {studio, views, c08Views, c09Views, c10Views, c12Views, c14Views, c17Views, c19Views, c21Views, c23Views, c25Views, c27Views, c29Views, detailViews} from "../testbench/web/studio.mjs";
+import {studio, views, c08Views, c09Views, c10Views, c12Views, c14Views, c17Views, c19Views, c21Views, c23Views, c25Views, c27Views, c29Views, c31Views, detailViews} from "../testbench/web/studio.mjs";
 
 const expected = [
   "Pilot", "Panel", "Chase", "Port wing", "Starboard wing", "Exterior", "Trailing edges",
@@ -181,7 +181,9 @@ const through90=[...through89,...c25Views];
 assert.deepEqual(c27Views,["Dial clearance","Crown seam","Left pedal fold","Right pedal fold"]);
 const through91=[...through90,...c27Views];
 assert.deepEqual(c29Views,["Key clearance","Left end","Front inserts","Rear inserts"]);
-assert.deepEqual(detailViews,[...through91,...c29Views]);
+const through92=[...through91,...c29Views];
+assert.deepEqual(c31Views,["Left sill end","Right sill end"]);
+assert.deepEqual(detailViews,[...through92,...c31Views]);
 assert.equal(new Set(detailViews).size,detailViews.length);
 studio({revision:"V84",sendView:async name=>sent.push(name)});
 const station=byId("studioView");
@@ -261,7 +263,7 @@ assert.deepEqual(menu92.children.map(x=>x.label),["Pilot and displays","Throttle
 assert.ok(menu92.children.every(group=>group.tag==="optgroup" && group.children.length));
 const choices = menu92.children.flatMap(group=>group.children.map(item=>item.value));
 assert.equal(choices[0],"Pilot");
-assert.deepEqual([...choices].sort(),[...expected,...detailViews].sort());
+assert.deepEqual([...choices].sort(),[...expected,...through92].sort());
 assert.equal(new Set(choices).size,74);
 assert.ok(["Key clearance","Left end"].every(name=>menu92.children[1].children.some(x=>x.value===name)));
 assert.ok(menu92.children[2].children.some(x=>x.value==="Right pedal fold"));
@@ -271,4 +273,17 @@ for (const name of choices.slice(1)) {
   await menu92.onchange();
   assert.equal(sent.at(-1),name);
 }
-console.log("PASS studio · 23 V80, 30 V81, 34 V82, 38 V83, 42 V84, 46 V85, 50 V86, 54 V87, 58 V88, 62 V89, 66 V90, 70 V91 and 74 V92 views, 5 shortcuts, focus guards, pending, failure and retry");
+cockpit.children = [layout];
+studio({revision:"V93",sendView:async name=>sent.push(name)});
+const menu93=byId("studioView");
+const current = menu93.children.flatMap(group=>group.children.map(item=>item.value));
+assert.deepEqual([...current].sort(),[...expected,...detailViews].sort());
+assert.equal(new Set(current).size,76);
+const canopy=menu93.children.find(group=>group.label==="Sills and canopy");
+for (const name of c31Views) {
+  assert.ok(canopy.children.some(x=>x.value===name));
+  menu93.value=name;
+  await menu93.onchange();
+  assert.equal(sent.at(-1),name);
+}
+console.log("PASS studio · 23 V80, 30 V81, 34 V82, 38 V83, 42 V84, 46 V85, 50 V86, 54 V87, 58 V88, 62 V89, 66 V90, 70 V91, 74 V92 and 76 V93 views, 5 shortcuts, focus guards, pending, failure and retry");

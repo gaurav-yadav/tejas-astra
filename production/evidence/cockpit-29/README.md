@@ -29,7 +29,7 @@ Both files have 118 packed images and an evaluated scene mesh sum of 1,174,915 t
 
 ## Studio inspection
 
-In [Tejas Cockpit](../../flight/studio/Open%20Tejas%20Cockpit.command) choose **Blender camera**. The menu groups 74 cameras into nine areas. Look under **Throttle and left console** for the first two angles and **Right console** for the last two. Both pedal folds are under **Centre stick and pedals**. The Workbench images check the view and pose. Use the Cycles pairs for the final lighting and materials.
+In [Open Tejas V92](../../flight/studio/Open%20Tejas%20V92.command) choose **Blender camera**. The menu groups 74 cameras into nine areas. Look under **Throttle and left console** for the first two angles and **Right console** for the last two. Both pedal folds are under **Centre stick and pedals**. The Workbench images check the view and pose. Use the Cycles pairs for the final lighting and materials.
 
 | Blender view | Browser | What to look for |
 | --- | --- | --- |
@@ -51,7 +51,7 @@ The [Workbench record](studio/workbench.json) covers 51 inspection positions plu
 - **Left deck** · In the [high view](review.html#mouldHi/day/split), L and DAY are clear of the fixed pale end. At [half travel](review.html#mid/day/split) the end clears L and C. The moving grip still hides DAY and DIM lettering and clips TEST from above. [Over the track](review.html#trackL/day/two) some caps fall outside the crop. The change recovered 641 sampled points with no new losses in the thirteen tested projections.
 - **Right deck** · [Day](review.html#tips/day/split) and [night](review.html#tips/night/split) show nine shorter markings with the crowns, collars and lighting retained. At the [low angle](review.html#glints/day/two) five marks read fully, the top of a sixth shows and three disappear behind neighbouring paddles. The [overhead angle](review.html#shadowR/day/two) shows all nine changes.
 - **Viewing distance** · The broad face beneath each mark spans about 1.7–2.0 pixels in the fitted right view and 3.2–3.4 pixels looking down at 3440 × 1440. This estimate uses two cross-sections on each face. The lit portion can be smaller. Inspect the palette and silhouette at seat distance and use a close view for paint wear.
-- **Surroundings** · The raised right frame masks the near bank. The dark handle and rim mask some left keys through the closed canopy. A separate bright opening remained under the [left sill](review.html#elbowL/day/two). It is easiest to see above the rolled end. The seat, moving controls, opposite deck and raised arch show no unintended change in the reviewed pairs.
+- **Surroundings** · The raised right frame masks the near bank. The dark handle and rim mask some left keys through the closed canopy. A separate bright opening remained under the [left sill](review.html#elbowL/day/two). It is easiest to see above the rolled end. [V93 closes it on both sides](../cockpit-31/README.md#six-matched-pairs). The seat, moving controls, opposite deck and raised arch show no unintended change in the reviewed pairs.
 
 ## The saved pilot view
 

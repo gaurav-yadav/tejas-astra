@@ -98,10 +98,10 @@ export async function testLive({js,click,until,shot,sleep,key},folder) {
   await snap("Pilot");
   const cameras=cameraNames(revision);
   const menu = await js("[...studioView.options].map(o=>o.value)");
-  if (revision==="V92") {
+  if (revision==="V92" || revision==="V93") {
     assert.equal(menu[0],"Pilot");
     assert.deepEqual([...menu].sort(),[...cameras].sort());
-    assert.deepEqual(await js("[...studioView.children].map(g=>g.children.length)"),[5,9,12,11,10,10,9,4,4]);
+    assert.deepEqual(await js("[...studioView.children].map(g=>g.children.length)"),[5,9,12,11,10,revision==="V93"?12:10,9,4,4]);
   } else assert.deepEqual(menu,cameras);
   const eyes=new Set();
   for (const name of cameras.slice(1)) {
