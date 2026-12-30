@@ -1,0 +1,58 @@
+# C27 · Expose the right dial group
+
+[Complete V91 aircraft](../../../art/Tejas-Mk1/Tejas-Mk1-V91.blend) · [Evidence](../../../evidence/cockpit-27/README.md) · [Pedal shoulders](../cockpit-28/README.md) · [Windows checks](WINDOWS.md)
+
+The right pad hid the principal dial in all three of our views from the seat. [The 2019 cockpit](https://x.com/delhidefence/status/1088737396886302725) shows the relationship between the side shelf and the seat from above. The photograph gives little information about the eye height or the shape under the cushion. The [game captures](../../../evidence/dcs-v80-phase7-r3/README.md) show our V80 baseline and help set the fields of view. Neither source supports deriving a physical seat profile.
+
+## The edit
+
+[The profile](profile_right.py) rolls the front of the right bolster down and narrows its top toward the seat. The binding and both thin cords in the same mesh follow the surface. Keep the bottom seam, both strap exits and the other side. A trial with a lateral tilt produced two extra intersections at the binding and was discarded. The current field drops each ring across its width. All numerical offsets are in the model's local art space.
+
+Use [the dial check](dial_view.py) to distinguish a new sightline from a changed material. It samples the same surfaces on two grids offset by one pixel. Each sample tests the closest visible geometry against an unchanged control cluster. The three seated directions share an eye. The fourth position is above the cockpit. Neither sample counts nor the number of images establishes the correct pilot view. Assess the front roll and the shadow below it at normal screen size.
+
+[C28](../cockpit-28/pad_edges.py) adds the two dark turned edges beside the pedals. Four mesh data blocks differ from V90. No map or UV change is required on the seat. The old pale handle still crosses part of the **left** display pad from some directions. Keep V91 as an intermediate art study.
+
+## Repeat the saved-file checks
+
+Use zsh from the project root. Run the checks against a fresh local copy. The extractors create an ignored folder per version on first use and check the contents if it already exists. Preserve divergent output for inspection.
+
+```sh
+set -eu
+B=/Applications/Blender.app/Contents/MacOS/Blender
+PY=.venv/bin/python
+F=production/flight/visual
+P="$F/cockpit-08"
+O="$F/cockpit-25"
+V="$F/cockpit-27"
+ART=production/art/Tejas-Mk1
+E=production/evidence/cockpit-27
+"$PY" -B production/check.py --gate 5
+mkdir -p .research
+D=$(mktemp -d "$PWD/.research/c27-XXXXXX")
+echo "Using $D"
+cp Tejas-Mk1.blend "$D/V80.blend"
+cp "$ART/Tejas-Mk1-V90.blend" "$D/V90.blend"
+"$B" -b --factory-startup --disable-autoexec -t 2 --python-exit-code 1 -P "$O/transfer_arch.py"
+"$PY" -B -m unittest discover -s "$V"
+"$PY" -B -m unittest discover -s "$F/cockpit-28"
+lua "$P/r3_probe.lua" > "$D/input.csv"
+cp "$ART/Tejas-Mk1-V91.blend" "$D/trial.blend"
+"$B" -b --factory-startup --disable-autoexec "$D/V80.blend" -t 2 --python-exit-code 1 \
+  -P "$V/check_sight.py" -- "$D/trial.blend" "$D/input.csv" "$D/audit.json"
+"$B" -b --factory-startup --disable-autoexec "$D/V80.blend" -t 2 --python-exit-code 1 \
+  -P "$P/motion.py" -- "$D/trial.blend" "$D/motion.json"
+cmp "$D/audit.json" "$E/manifest.json"
+cmp "$D/motion.json" "$E/motion.json"
+"$B" -b --factory-startup --disable-autoexec -t 2 --python-exit-code 1 -P "$V/transfer_sight.py"
+diff -qr build/Tejas-Mk1-V90/Textures build/Tejas-Mk1-V91/Textures
+```
+
+[Assembly](build_sight.py) evaluates the right pad and pedal edits on a separate V90 copy. Its source check requires the full parent. [Repacking](../cockpit-19/compact.py) compares the decoded Blender blocks using the existing `zstd` executable. The [Windows reader](transfer_sight.py) opens the published V91 and checks the separate moving canopy and seat curves outside the 50 inventory rows.
+
+To make an additional editable trial after the commands above, give the script a new output name. The trial will have its own file hash. Keep the published evidence with its original master.
+
+```sh
+"$B" -b --factory-startup --disable-autoexec "$D/V90.blend" -t 2 --python-exit-code 1 \
+  -P "$V/build_sight.py" -- "$D/new.blend"
+"$PY" -B "$F/cockpit-19/compact.py" "$D/new.blend" "$D/check.blend"
+```
