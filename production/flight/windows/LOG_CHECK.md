@@ -69,9 +69,11 @@ py -3 -B .\production\flight\windows\compare_logs.py --mission runway --circuit 
 py -3 -B .\production\flight\windows\compare_logs.py --mission runway "$a" "$a" --run 1 --other-run 2
 ```
 
-The report compares the initial air flag and life, initial and final gear, zero versus nonzero endpoint ground speeds, coverage, transition counts and previously moving surfaces that stayed flat. Compare the actual speed, life and movement ranges yourself. For differences in coverage it ignores endpoint timing jitter up to 0.01 s.
+The report compares the initial air flag and life, initial and final gear, zero versus nonzero endpoint ground speeds, coverage and transition counts. It flags a surface that moved in A when B has at least two valid readings with no observed variation. Compare the actual speeds, life and movement ranges yourself. For differences in coverage it ignores endpoint timing jitter up to 0.01 s.
 
-The reader withholds a comparison when the DCS versions are missing or different, either run lacks occupied samples, the same start is selected from identical file copies or only one file carries the synthetic example label. It also holds pairs whose first world altitudes differ by at least 625 m. The same warning applies if either airborne start has an early reading that far from the declared mission's altitude entry. That threshold is half the separation of the two [airborne mission entries](VALIDATION.md#read-the-right-evidence). It is a local check for swapped files. Altitude alone cannot establish which mission ran.
+The reader withholds a comparison if the DCS versions are missing or different, either run lacks occupied samples, the same start is selected from identical file copies or only one file carries the synthetic example label. An unmarked log still needs a known origin.
+
+For each run, the first valid occupied world altitude at or before 0.25 s is the startup check. An airborne mission with no such reading needs review before comparison. A difference of 625 m or more between the two starting altitudes, or between one airborne start and its declared mission entry, also blocks the comparison. This threshold is half the separation of the two [airborne mission entries](VALIDATION.md#read-the-right-evidence). Altitude cannot identify the mission by itself.
 
 **Cockpit deltas** are B minus A, only for the same device, tick and valid reading. Bank and heading use the shorter signed angular difference. Startup ticks from the two devices and the mission observer use separate clocks. Multiple starts, repeated sequences or stray observer rows can make cockpit attribution ambiguous. Use a fresh launch per file for this comparison. Neither the delta nor a changed final bank angle measures input delay.
 
@@ -92,7 +94,7 @@ For your own [saved runs A and B](#compare-two-attempts), use a fresh filename f
 py -3 -B .\production\flight\windows\compare_logs.py --mission runway --circuit "$a" "$b" --html .\build\windows\runway-01.html
 ```
 
-The [viewer](r3_review.html.in) is embedded in the new file with selected readings, no raw log lines or source paths. It uses no external resources. It refuses an existing file. Keep the report local alongside the evidence.
+The [viewer](r3_review.html.in) embeds selected readings in the new file and omits raw log lines and source paths. It uses no external resources and refuses an existing filename. Use local paths for the profile, logs and output. The tools follow the paths you supply, including mapped drives, and cannot tell which folders sync to an external service. Keep reports local alongside the evidence.
 
 - **Flight** shows world altitude, horizontal ground speed, vertical speed and reported life. The text report gives the low and high airborne samples with their first observed times. They describe this capture only.
 - **Landing gear** separates the nose, right and left positions. **Surfaces** shows the four elevon arguments and rudder. Lines connect adjacent readings. Use the slider or arrow keys for actual sample values. A dash means there was no valid reading there.
@@ -104,7 +106,7 @@ The [viewer](r3_review.html.in) is embedded in the new file with selected readin
 | --- | --- |
 | `airborne` or `contact` | Interval between adjacent occupied samples with different air flags. The observer requests a first sample at 0.05 s, roughly 0.2 s spacing until 20 s and 1 s spacing thereafter, ending around 300 s. An interval over 1.5 times the scheduled spacing breaks continuity. The reader flags an initial occupied sample later than 0.25 s. These are review rules. |
 | `ground_zero` | First recorded zero after a contact transition. Speed is rounded to four decimals. Even a zero at contact cannot establish a full stop. |
-| `legs` and `gear` | Visible positions in nose, right, left order. [The cockpit uses different codes](VALIDATION.md#two-different-meanings-of-zero-for-the-gear). A disagreement at contact warrants a frame check. |
+| `legs` and `gear` | Visible positions in nose, right, left order. [The cockpit uses different codes](VALIDATION.md#two-different-meanings-of-zero-for-the-gear). At contact, check a frame for any disagreement. A missing leg reading leaves the state unknown. |
 | `life` and `Visual range` | Look for a decrease in reported life. Compare right elevons 11/15, left 12/16 and rudder 17 with the input notes. Sparse samples can miss brief movements. |
 | `?`, `unknown` or `null` | Missing or invalid evidence. Keep world altitude separate from barometric altitude and ground speed separate from indicated airspeed. See the [field guide](VALIDATION.md#read-the-right-evidence). |
 

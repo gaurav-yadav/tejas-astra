@@ -87,6 +87,13 @@ class PassiveLog(unittest.TestCase):
         self.assertEqual(data["events"][1]["legs"], [1, 0, 1])
         self.assertIn("first ground sample", " ".join(data["issues"]))
 
+    def test_unknown_position_does_not_confirm_raised_gear(self):
+        data = sample(row(.05, a3="na"), row(.25, True), row(.45, a3="na"))
+        self.assertEqual(data["events"][1]["gear"], "unknown")
+        self.assertIn("Incomplete gear evidence", str(data["issues"]))
+        self.assertNotIn("not fully down", str(data["issues"]))
+        self.assertNotIn("differs from the declared start", str(data["issues"]))
+
     def test_no_event_across_missing_evidence(self):
         for bad in (row(.25, unit="absent"), row(.25, occupied="false"), row(.25, unit="other"),
                     row(.25, air="na"), row(.25).replace("t=0.2500", "t=nil"),
@@ -252,6 +259,14 @@ class CommandLine(unittest.TestCase):
         self.assertIn("Initial life", out)
         self.assertIn("last ground speed", out)
 
+    def test_missing_signals_are_not_a_difference_or_a_stuck_surface(self):
+        self.b.write_text("\n".join([BANNER, START, row(.05, a3="na", air="na", life="na", a11="na"),
+                                     row(.25, a3="na", a15="na"),
+                                     *[l.replace("gear=2", "gear=0") for l in cockpit()]]))
+        data = json.loads(self.call("--mission", "runway", self.a, self.b, "--json", code=1))
+        self.assertTrue(data["runs"]["B"]["issues"])
+        self.assertEqual(data["review"], [])
+
     def test_other_run_must_be_real_and_distinct(self):
         for args in ((self.a, self.a), (self.a, "--other-run", 1), (self.a, "--run", 0),
                      (self.a, self.b, "--other-run", 2), (self.a.parent,), (self.a, self.a.parent)):
@@ -280,6 +295,29 @@ class CommandLine(unittest.TestCase):
         wrong = json.loads(self.call("--mission", "approach", self.a, self.b, "--json", code=1))
         self.assertFalse(wrong["can_overlay"])
         self.assertFalse(wrong["cockpit_deltas"])
+
+    def test_missing_initial_altitude_and_exact_difference_boundary(self):
+        def air_log(first, second):
+            lines = [BANNER, OBSERVER + "air start", *cockpit()]
+            for t, height in ((.05, first), (.25, second), (.45, 250)):
+                lines.append(row(t, True, a0=0, a3=0, a5=0, alt_m=height).replace("case=runway", "case=air"))
+            return "\n".join(lines)
+        self.a.write_text(air_log(250, 250))
+        args = ["--mission", "approach", self.a, self.b, "--json"]
+        for value in (1500, "na"):
+            self.b.write_text(air_log("na", value))
+            pair = json.loads(self.call(*args, code=1))
+            self.assertFalse(pair["can_overlay"])
+            self.assertFalse(pair["cockpit_deltas"])
+        self.b.write_text(air_log("na", 250))
+        pair = json.loads(self.call(*args, code=1))
+        self.assertTrue(pair["can_overlay"])
+        self.assertEqual(pair["runs"]["B"]["start_alt_s"], .25)
+        self.a.write_text(air_log(880.0003, 880))
+        self.b.write_text(air_log(1505.0003, 1505))
+        pair = json.loads(self.call("--mission", "air", self.a, self.b, "--json", code=1))
+        self.assertFalse(pair["can_overlay"])
+        self.assertIn("Initial altitudes", str(pair["review"]))
 
     @staticmethod
     def chart_data(path):
@@ -323,7 +361,9 @@ class CommandLine(unittest.TestCase):
         self.assertFalse(target.exists())
 
     def test_cannot_compare_marked_synthetic_with_unmarked(self):
-        self.a.write_text("SYNTHETIC LOG - NO DCS EXECUTION.\n" + "\n".join(self.lines))
+        self.a.write_text("  SYNTHETIC LOG - NO DCS EXECUTION.\n" + "\n".join(self.lines))
+        self.assertTrue(json.loads(self.call("--list", self.a, "--json"))["synthetic"])
+        self.assertIn("SYNTHETIC EXAMPLE", self.call("--list", self.a))
         path = self.a.with_suffix(".html")
         text = self.call("--mission", "runway", self.a, self.b, "--html", path, code=1)
         data = self.chart_data(path)

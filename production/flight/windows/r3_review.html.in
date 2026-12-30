@@ -178,11 +178,11 @@ function describeRun(k) {
       if (i) add(cell,'br');
       const index = windows.length;
       const t = e.to_s;
-      windows.push([k+' · '+label+' '+stamp(t), Math.max(0, e.from_s-6), Math.min(windows[0][2],t+8)]);
+      windows.push([k+' · '+label+' '+stamp(t), Math.max(0, e.from_s-6), Math.min(windows[0][2],t+8), k,t,kind]);
       const when = e.from_s === t ? fmt(t) : fmt(e.from_s)+'–'+fmt(t);
       const btn = add(cell,'button',when,'event');
       btn.onclick = () => focusEvent(k,index,t,kind);
-      const bad = kind === 'contact' && e.gear !== 'down';
+      const bad = kind === 'contact' && ['up','transit'].includes(e.gear);
       add(cell,'small','Gear '+e.gear+' · '+fmt(e.ground_mps)+' m/s',bad ? 'warn':'');
     });
   }
@@ -339,7 +339,9 @@ function redraw() {
 document.title = names[mission]+' observations · Tejas Astra';
 el('title').textContent = names[mission]+' observations';
 el('mission').textContent = 'Declared mission · '+data.declared_mission+(mission==='runway'?'':' · Shared air tag. Verify the filename.');
-el('synthetic').hidden = !all.some(k=>run(k).synthetic);
+const syntheticCount = all.filter(k=>run(k).synthetic).length;
+el('synthetic').hidden = syntheticCount === 0;
+if (syntheticCount > 0 && syntheticCount < all.length) el('synthetic').textContent = 'Mixed inputs · One synthetic trace';
 el('status').textContent = data.needs_review ? 'Observations need review' : 'No automated flags · Manual check needed';
 if (data.needs_review) el('status').classList.add('warn');
 el('limits').textContent = data.limits;
@@ -349,7 +351,7 @@ if (all.length>1 && !data.can_overlay) {
   el('hold').hidden = false;
 }
 if (windows[0][2] > 20) windows.push(['First 20 seconds',0,20]);
-const demo = all.every(k=>run(k).synthetic) && windows[0][2] > 45;
+const demo = syntheticCount===all.length && windows[0][2] > 45;
 if (demo) windows.push(['Example · first 45 s',0,45]);
 for (const k of all) {
   describeRun(k);
@@ -364,7 +366,18 @@ for (const name of Object.keys(tabs)) {
 }
 windows.forEach(([label],i)=>choice(el('window'),label,i));
 if (demo) el('window').value='2';
-el('active').onchange = el('window').onchange = redraw;
+el('active').onchange = () => {
+  const selected = el('active').value;
+  const owner = windows[Number(el('window').value)][3];
+  if (owner && selected !== 'both' && selected !== owner) el('window').value='0';
+  redraw();
+};
+el('window').onchange = () => {
+  const index = Number(el('window').value);
+  const [, , ,owner,time,kind] = windows[index];
+  if (owner) focusEvent(owner,index,time,kind);
+  else redraw();
+};
 el('seek').oninput=()=>inspect(nearest(Number(el('seek').value)));
 el('seek').onkeydown=e=>{
   const steps={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1};

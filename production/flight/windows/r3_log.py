@@ -183,7 +183,7 @@ class Log:
 def scan(lines):
     log = Log()
     for n, line in enumerate(lines, 1):
-        if line.startswith("SYNTHETIC LOG - NO DCS EXECUTION."):
+        if line.lstrip().startswith("SYNTHETIC LOG - NO DCS EXECUTION."):
             log.synthetic = True
         if "DCS/" in line:
             version = VERSION.match(line.strip())
@@ -330,7 +330,9 @@ def summarize(log, mission, index=None, circuit=False, trace=False):
                 events.append(dict(kind="contact" if after_contact else "airborne",
                                    from_s=previous["t"], to_s=t, gear=row["gear"],
                                    legs=row["legs"], ground_mps=row["ground_mps"]))
-                if after_contact and row["gear"] != "down":
+                if after_contact and row["gear"] == "unknown":
+                    issues.add("Incomplete gear evidence at the first ground sample after flight.")
+                elif after_contact and row["gear"] != "down":
                     issues.add("Visible gear was not fully down at the first ground sample after flight.")
         else:
             after_contact = False
@@ -342,7 +344,17 @@ def summarize(log, mission, index=None, circuit=False, trace=False):
             states.append(dict(t_s=t, gear=row["gear"]))
         previous = row
 
+    early = next((r for r in occupied if r["t"] <= 0.25 and r["world_alt_m"] is not None), None)
+    result["start_world_alt_m"] = early["world_alt_m"] if early else None
+    result["start_alt_s"] = early["t"] if early else None
     result["check_air_start"] = False
+    if mission in AIR_STARTS_M:
+        if not early:
+            result["check_air_start"] = True
+            issues.add("No early world altitude to check the airborne mission.")
+        elif round(abs(early["world_alt_m"] - AIR_STARTS_M[mission]), 4) >= AIR_START_SEPARATION_M / 2:
+            result["check_air_start"] = True
+            issues.add("Initial world altitude far from the declared air start. Check the mission file.")
     if not occupied:
         issues.add("No occupied TejasV80 samples.")
     elif occupied[0]["t"] > 0.25:
@@ -350,13 +362,10 @@ def summarize(log, mission, index=None, circuit=False, trace=False):
     else:
         if occupied[0]["air"] is not None and occupied[0]["air"] != (mission != "runway"):
             issues.add("First airborne flag differs from the declared start.")
-        if occupied[0]["gear"] != ("down" if mission == "runway" else "up"):
+        if occupied[0]["gear"] == "unknown":
+            issues.add("Initial gear evidence is incomplete.")
+        elif occupied[0]["gear"] != ("down" if mission == "runway" else "up"):
             issues.add("First visible gear state differs from the declared start.")
-        height = occupied[0]["world_alt_m"]
-        if mission in AIR_STARTS_M and height is not None:
-            if abs(height - AIR_STARTS_M[mission]) >= AIR_START_SEPARATION_M / 2:
-                result["check_air_start"] = True
-                issues.add("Initial world altitude far from the declared air start. Check the mission file.")
     raised = next((r for r in occupied if r["air"] is False and r["gear"] in ("up", "transit")), None)
     if raised:
         issues.add(f'Visible gear not fully down on ground at {raised["t"]:.4f} s. Review ground travel.')

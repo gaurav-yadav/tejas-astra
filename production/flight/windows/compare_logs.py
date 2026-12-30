@@ -35,18 +35,21 @@ def differences(a, b):
         notes.append("B ends earlier. Check coverage before comparing events.")
     if round(b["first"]["t"] - a["first"]["t"], 4) > 0.01:
         notes.append("B starts later. Compare the first occupied samples.")
-    alt_a, alt_b = a["first"]["world_alt_m"], b["first"]["world_alt_m"]
-    if None not in (alt_a, alt_b) and abs(alt_a - alt_b) >= r3.AIR_START_SEPARATION_M / 2:
+    alt_a, alt_b = a["start_world_alt_m"], b["start_world_alt_m"]
+    if None not in (alt_a, alt_b) and round(abs(alt_a - alt_b), 4) >= r3.AIR_START_SEPARATION_M / 2:
         return [WITHHELD + "Initial altitudes differ widely. Verify both mission files."], deltas
     if a["check_air_start"] or b["check_air_start"]:
         return [WITHHELD + "Verify the declared airborne mission against the original filenames."], deltas
-    if b["first"]["air"] != a["first"]["air"]:
+    def changed(x, y):
+        return x not in (None, "unknown") and y not in (None, "unknown") and x != y
+
+    if changed(a["first"]["air"], b["first"]["air"]):
         notes.append("Initial airborne flags differ. Check mission identity.")
-    if b["first"]["gear"] != a["first"]["gear"]:
+    if changed(a["first"]["gear"], b["first"]["gear"]):
         notes.append("Initial gear states differ.")
-    if b["last"]["gear"] != a["last"]["gear"]:
+    if changed(a["last"]["gear"], b["last"]["gear"]):
         notes.append("Final gear states differ. Check the end of each observation window.")
-    if b["first"]["life"] != a["first"]["life"]:
+    if changed(a["first"]["life"], b["first"]["life"]):
         notes.append("Initial life values differ. Check both starting states.")
     for when in ("first", "last"):
         sa, sb = a[when]["ground_mps"], b[when]["ground_mps"]
@@ -61,12 +64,13 @@ def differences(a, b):
             notes.append(f"More {kind} observations in B. Check for extra transitions.")
     for state in ("up", "down"):
         seen_a, seen_b = (any(x["gear"] == state for x in run["gear_changes"]) for run in (a, b))
-        if seen_a and not seen_b:
+        if seen_a and not seen_b and not b["missing"].get("gear"):
             notes.append(f"Gear {state} seen only in A. Check command and coverage.")
     for name, span in a["surfaces"].items():
         other = b["surfaces"][name]
-        if span and span[0] != span[1] and other and other[0] == other[1]:
-            notes.append(f"{name} moved in A and stayed flat in B. Confirm matching inputs.")
+        count = b["occupied"] - b["missing"].get(name, 0)
+        if count >= 2 and span and span[0] != span[1] and other and other[0] == other[1]:
+            notes.append(f"{name} moved in A and stayed flat in B's {count} valid samples. Check inputs.")
 
     # Separate device clocks. Compare only the identical channel and tick.
     for side, ticks in r3.TICKS.items():
@@ -74,7 +78,7 @@ def differences(a, b):
             before = a["cockpit"].get(side, {}).get(tick)
             after = b["cockpit"].get(side, {}).get(tick)
             if before and after:
-                if side == "left" and before["gear"] != after["gear"]:
+                if side == "left" and changed(before["gear"], after["gear"]):
                     notes.append(f"Left gear code differs at device tick {tick}.")
                 values = {}
                 for name, value in before.items():
@@ -128,7 +132,7 @@ def report(args):
         raise r3.LogError("--circuit needs --mission runway.")
     source = r3.read(args.log)
     if args.list:
-        return {"starts": [run.identity(i) for i, run in enumerate(source.runs, 1)]}
+        return {"synthetic": source.synthetic, "starts": [run.identity(i) for i, run in enumerate(source.runs, 1)]}
 
     a = r3.summarize(source, args.mission, args.run, args.circuit, trace=bool(args.html))
     runs = {"A": a}
@@ -166,6 +170,8 @@ def describe(data):
 
 def text_report(data):
     if "starts" in data:
+        if data["synthetic"]:
+            print("SYNTHETIC EXAMPLE | No simulator execution")
         print("R3 observer starts in file order. case=air can mean air start OR approach.")
         for start in data["starts"]:
             print(describe(start))
@@ -181,6 +187,8 @@ def text_report(data):
               f"ground {run['ground_samples']} | gaps {run['gaps']} | minimum life {fmt(run['min_life'])}")
         for start, end in run["gap_windows_s"]:
             print(f"  Observer gap {fmt(start)} to {fmt(end)} s")
+        if run["case"] == "air" and run["start_alt_s"] is not None:
+            print(f"  Initial world altitude check {fmt(run['start_world_alt_m'])} m at {fmt(run['start_alt_s'])} s")
         for when in ("first", "last"):
             row = run[when]
             if row:
