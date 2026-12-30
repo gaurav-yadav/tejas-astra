@@ -4,7 +4,7 @@
 
 **Use main for Windows testing.** The [Phase 7 R3 package](windows/phase7/README.md) contains the playable module and three missions. The [test results](windows/phase7/README.md#r3-handling-checks) cover scripted inputs and a full-stop landing on DCS 2.9.28.26385. Record your installed version before comparing results. The [R3 screenshots](../evidence/dcs-v80-phase7-r3/README.md) show the actual build.
 
-**For a flight test**, read the [R3 lessons](windows/WINDOWS_LESSONS.md) and use the [validation card](windows/VALIDATION.md). The [research index](../../WINDOWS_START.md#flight-research-and-tests) links the Mk1 sources, comparisons and current Lua settings. Keep the R3 settings fixed for the first artwork comparison.
+**For a flight test**, read the [R3 lessons](windows/WINDOWS_LESSONS.md) and use the [validation card](windows/VALIDATION.md). Save each log before relaunch and [compare the recorded runs offline](windows/LOG_CHECK.md). The [research index](../../WINDOWS_START.md#flight-research-and-tests) links the Mk1 sources, comparisons and current Lua settings. Keep the R3 settings fixed for the first artwork comparison.
 
 **V93 visual work.** [V93](../art/Tejas-Mk1/Tejas-Mk1-V93.blend) includes the selected front panel, throttle, side controls, footwells, centre grip, seat and inner canopy trim. Use the [transfer guide](visual/cockpit-31/WINDOWS.md) for the optional sparse folders, material extraction, visual motion and fresh game evidence. The [V80 root](../../Tejas-Mk1.blend) stays pinned for the control case. The [Studio walkthrough](studio/TOUR.md) uses an isolated Mac copy. V93 has yet to be tested in DCS.
 

@@ -36,6 +36,8 @@ For an ordinary R3 retest use [steps 1, 6 and 7](../../../WINDOWS_START.md#work-
 
 After closing DCS, preserve the matching [dcs.log](https://www.digitalcombatsimulator.com/en/support/faq/support_ticket/) locally before relaunch. Record launch order, mission filename, load time and the matching `start` marker. **Air and approach both log `case=air`.** If you lost the order, rerun separately. Do not guess from the tag.
 
+Use the [offline reader](LOG_CHECK.md) to list starts, [check a runway sequence](LOG_CHECK.md#check-a-full-runway-attempt) or [compare two attempts](LOG_CHECK.md#compare-two-attempts). Keep the original notes. The reader cannot recover the pilot's inputs or establish which route was flown.
+
 | File in the R3 [mission folder](phase7/Missions/TejasV80) | Observer case | SHA-256 prefix for identification |
 | --- | --- | --- |
 | `TejasV80-runway.miz` | `runway` | `9bb6ebb12207` |
@@ -71,7 +73,8 @@ Use **PASS** for an observed check, **FAIL** for a reproduced fault, **BLOCKED**
 
 ```text
 Run ID / build / commit / DCS version / first aircraft / reload or restart
-Mission filename / hash / conditions / local start time / log segment
+Mission filename / hash / conditions / local start time / saved log ID / observer start number
+Observer gaps / airborne and contact intervals / gear positions / first zero after contact
 Device or keyboard / axis or key / binding / curve / dead zone / trim
 Start IAS kt / BARO ft / gear / fuel kg / attitude / power / speed trend
 Action / time source / press or onset / release / response / recovery

@@ -14,6 +14,8 @@ Use **main**. Check the installed game with a stock aircraft and save the result
 | 4 · [Mk1 aircraft reference](production/flight/windows/AIRCRAFT_REFERENCE.md) | Which figures have public support, where the sources disagree and which depend on the variant. |
 | 5 · [Other fighters](production/flight/windows/COMPARATIVE_RESEARCH.md) | Optional comparisons with the Mirage 2000C, Gripen C, F-16C and FA-50. Use them to choose observations. Keep their numbers out of the Tejas tables. |
 
+**After each R3 launch**, save the log locally before restarting DCS. The [offline log reader](production/flight/windows/LOG_CHECK.md) lists reloads and compares two saved runs. For a continuous runway attempt use [`--circuit`](production/flight/windows/LOG_CHECK.md#check-a-full-runway-attempt). Confirm player inputs, the circuit and the stop from your own observations.
+
 ## V93 artwork on Windows
 
 1. Verify you are on the updated `main`. For the complete aircraft use [`production/art/Tejas-Mk1/Tejas-Mk1-V93.blend`](production/art/Tejas-Mk1/Tejas-Mk1-V93.blend) with SHA-256 `1e1bc0a5880d66cd48444bf840cfe3c07412469267b93189e86c2033f2792f47`. [Get only the files needed for art](production/flight/visual/cockpit-31/WINDOWS.md#choose-the-right-checkout) if the full clone is impractical.

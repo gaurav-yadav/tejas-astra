@@ -4,6 +4,19 @@
 
 **Keep the working R3 installation intact.** Repeat the stock check and R3 on the installed DCS build. Preserve the inputs and flight model for a separate V93 conversion. [Exterior approval](../../PROGRESS.md) stands at P5-r04. V93 game checks and P6 remain open.
 
+## Which R3 did you test?
+
+The [flight software notice](phase7/Mods/aircraft/TejasV80/NOTICE-flight.txt) credits an earlier `flight-probe-r3`. The V80 copy changed the IDs and model references. The [current player registration](phase7/Mods/aircraft/TejasV80/entry.lua) uses `TEJAS_ASTRA_V80`, version `0.1.0-v80-p7r3`, with type and input profile `TejasV80`. Record the actual installation and mission filename. “R3” alone is ambiguous.
+
+| Old evidence you may have | What to repeat on the current package |
+| --- | --- |
+| Editor placement, an AI departure or a working borrowed cockpit | Enter the Tejas player slot first after launching DCS. Confirm a binding moves the aircraft, then release it. Repeat after reload. Verify the [player and provider checks](../FIRST_FLIGHT.md#1-establish-a-control-case) separately. |
+| Motion when dragging a viewer argument | Compare the cockpit control, exterior parts and aircraft response during one player input. A moving mesh in the viewer leaves its in-game data source untested. |
+| An airborne start or a screenshot just after loading | Observe the runway start long enough to check tyre contact, motion, braking and damage. Test departure and the return to ground in one session. |
+| A log with no `TEJAS_V80_OBS` start | Verify the [mission and launch order](VALIDATION.md#read-the-right-evidence) before using the [saved log reader](LOG_CHECK.md). A missing observer leaves the run unclassified. |
+
+The historical Windows checklist at `985a1b58` predates this package. Start from [current main](../../../WINDOWS_START.md). A successful [source check](start.py) covers the earlier Mac inputs and V80 file. Verify the actual player files separately.
+
 ## Two readings from the actual Windows cockpit
 
 These separate captures from 29 December show where to look after an artwork transfer. In a full checkout the originals are in `production/evidence/dcs-v80-phase7-r3/cockpit/`. The links open the archived frames online.

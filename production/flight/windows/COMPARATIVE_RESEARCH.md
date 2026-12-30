@@ -2,7 +2,16 @@
 
 [Windows session card](../../../WINDOWS_START.md) · [Aircraft reference](AIRCRAFT_REFERENCE.md) · [Flight model](FLIGHT_MODEL.md) · [Windows lessons](WINDOWS_LESSONS.md) · [Validation](VALIDATION.md)
 
-After the stock check, use [V80 Phase 7 R3](phase7/README.md) and `TejasV80-air.miz`. These optional comparisons require no extra modules. [V93](../visual/cockpit-31/WINDOWS.md) is artwork awaiting Windows conversion and game checks.
+After the stock check, start [V80 Phase 7 R3](phase7/README.md) on the [runway](VALIDATION.md#first-session). Use `TejasV80-air.miz` for the four comparisons below. These optional comparisons require no extra modules. [V93](../visual/cockpit-31/WINDOWS.md) is artwork awaiting Windows conversion and game checks.
+
+**Checks from community DCS projects**
+
+| What happened in the mod | What to observe in R3 |
+| --- | --- |
+| **Reproduced.** An [A-4E-C maintainer](https://github.com/Community-A-4E/community-a4e-c/issues/137#issuecomment-507932654) connected a controller mid-mission. Roll trim worked until the maintainer opened Adjust Controls. The [fix went to the development branch](https://github.com/Community-A-4E/community-a4e-c/issues/137#issuecomment-576663298). | **First load.** Compare stick response before and after viewing Adjust Controls without edits. Repeat on mission reload and after restarting DCS with R3 first. Keep the initial result even if retries pass. |
+| **Release fixes.** [Community Gripen v1.8.5-Beta](https://github.com/whisky-actual/Community-JAS-39-C/releases/tag/v1.8.5-Beta) fixed keyboard pitch exceeding its limit and a roll fault seen with an axis binding. | **Axis return.** Note each curve and dead zone. Compare the cockpit stick at rest and after release, one axis at a time. Repeat by key to see whether any offset follows one input method. |
+| **Fixed.** In a [keyboard-only A-4E-C test](https://github.com/Community-A-4E/community-a4e-c/issues/552#issuecomment-1215966469) with the engine running, continuous throttle worked but the step keys did nothing. [Commit `7998d11`](https://github.com/Community-A-4E/community-a4e-c/commit/7998d11602d402003e1c7ca3716fad61b5acc630) fixed the bindings. | **Throttle.** From matching lever positions in F1, compare a Page Up tap with a brief Numpad + hold. If only one moves the lever, check the other binding before judging RPM response. |
+| **Player report.** In [A-29B issue #131](https://github.com/luizrenault/a-29b-community/issues/131), the cockpit handle showed gear up on the ground and stayed there through gear changes. | **Ground contact.** Compare the three cockpit indications with F2 on the runway and during approach gear travel. They [share animation data](VALIDATION.md#two-different-meanings-of-zero-for-the-gear), so record touchdown and the low-speed roll to a stop separately. |
 
 ## Mirage 2000C · What keeps moving after release?
 
@@ -32,4 +41,4 @@ The [DCS Viper guide, p. 2](https://www.digitalcombatsimulator.com/upload/iblock
 
 **Source limits**
 
-Eagle Dynamics publishes the Mirage notes and Viper guide. The Gripen mod report concerns that release only. Saab and DRDO describe aircraft layouts. Both engine labels come from one GE list. Keep R3 observations local and derive no tuning values from these comparisons.
+Eagle Dynamics publishes the Mirage notes and Viper guide. Community findings apply only to the versions and setups described. Saab and DRDO describe aircraft layouts. Both engine labels come from one GE list. Keep R3 observations local and derive no tuning values from these comparisons.
