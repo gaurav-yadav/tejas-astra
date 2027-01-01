@@ -1,10 +1,10 @@
 # Tejas Mk1 · First session on Windows
 
-Use **main**. Check the installed game with a stock aircraft and save the result. The [playable package](production/flight/windows/phase7/README.md) is **V80 Phase 7 R3**. The [V93 Blender aircraft](production/art/Tejas-Mk1/Tejas-Mk1-V93.blend) carries revised pilot controls, seat and inner canopy trim. It has yet to be seen in DCS. Follow the [transfer guide](production/flight/visual/cockpit-31/WINDOWS.md) on a separate export copy after the control case. Keep the working R3 installation intact.
+Open the [complete V94 Blender aircraft](production/art/Tejas-Mk1/Tejas-Mk1-V94.blend) for the six moving leading-edge slats and the V93 cockpit. [Inspect the wing motion](#v94-artwork-on-windows) without installing anything in DCS. For a game test, keep the [V80 Phase 7 R3 player package](production/flight/windows/phase7/README.md) intact. V94 still needs a separate conversion and Windows checks.
 
 ## Flight research and tests
 
-**For the next Windows session**, run the [stock check](#start-with-dcs-alone), then [R3](production/flight/windows/phase7/README.md) with the [test card](production/flight/windows/VALIDATION.md#first-session). Record a player-flown circuit and repeat after reload and restart. Hold the [current flight settings](production/flight/windows/phase7/Mods/aircraft/TejasV80/TejasV80.lua) fixed through the first V93 comparison. Investigate handling separately.
+**For the next Windows session**, run the [stock check](#start-with-dcs-alone), then [R3](production/flight/windows/phase7/README.md) with the [test card](production/flight/windows/VALIDATION.md#first-session). Record a player-flown circuit and repeat after reload and restart. Hold the [current flight settings](production/flight/windows/phase7/Mods/aircraft/TejasV80/TejasV80.lua) fixed through the first V94 comparison. Investigate handling separately.
 
 | Read in order | Use it to decide |
 | --- | --- |
@@ -16,12 +16,12 @@ Use **main**. Check the installed game with a stock aircraft and save the result
 
 **Before testing R3**, [verify the 84 player files and three missions](production/flight/windows/LOG_CHECK.md#verify-the-two-r3-folders). Try the [interactive example](production/flight/windows/LOG_CHECK.md#interactive-chart) without launching DCS. After closing the game, save each log locally before relaunch. The [offline reader](production/flight/windows/LOG_CHECK.md#one-flight) lists observer starts and compares two saved runs. For a continuous runway attempt use [`--circuit`](production/flight/windows/LOG_CHECK.md#check-a-full-runway-attempt). Confirm player input, the circuit and the stop from your own observations.
 
-## V93 artwork on Windows
+## V94 artwork on Windows
 
-1. Verify you are on the updated `main`. For the complete aircraft use [`production/art/Tejas-Mk1/Tejas-Mk1-V93.blend`](production/art/Tejas-Mk1/Tejas-Mk1-V93.blend) with SHA-256 `1e1bc0a5880d66cd48444bf840cfe3c07412469267b93189e86c2033f2792f47`. [Get only the files needed for art](production/flight/visual/cockpit-31/WINDOWS.md#choose-the-right-checkout) if the full clone is impractical.
-2. On a sparse checkout, [add the optional review images](production/flight/visual/cockpit-31/WINDOWS.md#optional-review-images) before visual comparison. Compare frame 1 with the [saved pilot image](production/evidence/cockpit-31/open.png), then frame 73 with [both open sill ends](production/evidence/cockpit-31/README.md#six-matched-pairs). The [local review](production/evidence/cockpit-31/review.html) also links to the earlier V92 cockpit details.
-3. Use [the extraction commands](production/flight/visual/cockpit-31/WINDOWS.md#verify-the-copy) to check the source. Expect `build/Tejas-Mk1-V93/controls.csv` and ten original artwork PNGs. The fixed sill ends and moving canopy fitting are checked outside the CSV. Preserve both on the conversion copy.
-4. For simulator work, run the stock test below and the existing R3 case first. Keep those files separate from the V93 conversion. Record a fresh cockpit view, logs and reload behaviour before evaluating handling changes.
+1. Use a revision containing [`Tejas-Mk1-V94.blend`](production/art/Tejas-Mk1/Tejas-Mk1-V94.blend). Check [SHA-256](production/flight/visual/wing-94/WINDOWS.md#verify-the-copy) `faf13d6bf7a7de24cdeecc5b33e1c77426d61d7ed859ba099365bc95900dfa30`. The standalone aircraft has all 118 images packed. For the project checks choose the [V94 art selection](production/flight/visual/wing-94/WINDOWS.md#choose-the-right-checkout) or the full tree.
+2. In Blender choose the scene camera **V94 • Left wing** or **V94 • Right wing**. Scrub **349 → 361 → 397 → 433 → 445**. Check the moving lettering, both joints and the fixed tip lights. At 373, 397 and 421 the front panels hold down while the rear elevons move. [See the renders](production/evidence/wing-94/README.md) and [motion clip](production/evidence/wing-94/wing-motion.mp4). **Review • Eye** returns to the pilot.
+3. Run [the V94 extraction checks](production/flight/visual/wing-94/WINDOWS.md#verify-the-copy). Expect `build/Tejas-Mk1-V94/controls.csv` with 50 cockpit rows and ten PNGs. The checks also inspect the slats, fixed sill ends and canopy fitting outside that table. See the [V93 cockpit record](production/flight/visual/cockpit-31/WINDOWS.md#preserve-the-complete-cockpit).
+4. After the stock and R3 tests, work on a separate conversion copy. [Preserve both slat transforms](production/flight/visual/wing-94/WINDOWS.md#conversion-checklist), including the small slide. No slat argument or real deployment schedule is established. Record both sides in the viewer and game, the cockpit view, reload, LODs and logs. Keep the original R3 flight settings for comparison.
 
 ## Start with DCS alone
 

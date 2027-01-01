@@ -2,7 +2,7 @@
 
 [Windows start](../../../WINDOWS_START.md) · [Current game settings](FLIGHT_MODEL.md) · [Windows measurements](WINDOWS_LESSONS.md) · [Test plan](VALIDATION.md)
 
-**Use the single-seat Indian Air Force Mk1 as the reference.** The project aircraft has a fictional serial. Keep the working R3 values fixed for the first V93 visual comparison. A published limit gives context for a later investigation. It cannot predict the response to a particular controller input.
+**Use the single-seat Indian Air Force Mk1 as the reference.** The project aircraft has a fictional serial. Keep the working R3 values fixed for the first V94 visual comparison. A published limit gives context for a later investigation. It cannot predict the response to a particular controller input.
 
 ## Why the dates matter
 

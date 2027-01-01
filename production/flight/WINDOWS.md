@@ -6,11 +6,11 @@
 
 **For a flight test**, read the [R3 lessons](windows/WINDOWS_LESSONS.md) and use the [validation card](windows/VALIDATION.md). Save each log before relaunch and [compare the recorded runs offline](windows/LOG_CHECK.md). The [research index](../../WINDOWS_START.md#flight-research-and-tests) links the Mk1 sources, comparisons and current Lua settings. Keep the R3 settings fixed for the first artwork comparison.
 
-**V93 visual work.** [V93](../art/Tejas-Mk1/Tejas-Mk1-V93.blend) includes the selected front panel, throttle, side controls, footwells, centre grip, seat and inner canopy trim. Use the [transfer guide](visual/cockpit-31/WINDOWS.md) for the optional sparse folders, material extraction, visual motion and fresh game evidence. The [V80 root](../../Tejas-Mk1.blend) stays pinned for the control case. The [Studio walkthrough](studio/TOUR.md) uses an isolated Mac copy. V93 has yet to be tested in DCS.
+**[V94 Blender artwork](../art/Tejas-Mk1/Tejas-Mk1-V94.blend)** carries the V93 cockpit and adds three moving leading-edge slats per wing. Follow the [V94 transfer guide](visual/wing-94/WINDOWS.md) for the smaller art checkout, hash, cameras and extraction. The [V80 root](../../Tejas-Mk1.blend) remains pinned for the game control case. The [Mac Studio walkthrough](studio/TOUR.md) still uses its own V93 copy. No V94 conversion or game result has been verified.
 
 The [Mac input study](module/README.md) tests the device callbacks through a mock host. Its registration draft does not provide a player aircraft. Verify button delivery, release events, axis direction, device environment and any listener requirements on the separate test package before relying on these bindings.
 
-**Only DCS and Blender installed?** Start with the [stock test and a local note](../../WINDOWS_START.md#start-with-dcs-alone). Open the standalone V93 aircraft in Blender for the latest cockpit. The checkout steps below are for source verification and project work.
+**Only DCS and Blender installed?** Start with the [stock test and a local note](../../WINDOWS_START.md#start-with-dcs-alone). Open the standalone V94 aircraft in Blender for the moving wings and cockpit. The checkout steps below are for source verification and project work.
 
 ## 1. Verify the checkout
 
@@ -67,7 +67,7 @@ On success reopen the updated [session card](../../WINDOWS_START.md#open-this-ch
 
 ### Fresh checkout
 
-**New checkout for testing.** In PowerShell use a short, unused local path outside the game. For the smaller option, use a Git version with partial clone and sparse checkout support. This selects V80, the R3 package, all five flight guides, review records and key images. It omits V93 artwork, the R3 screenshot gallery and most historical galleries and films. Run the complete sparse command before checking the project. For the V93 source use the [art checkout](visual/cockpit-31/WINDOWS.md#choose-the-right-checkout), which also includes R3 and the guides. Both selections carry the [project agents and skills](../MASTER_PLAN.md#local-guidance-by-task).
+**New checkout for testing.** In PowerShell use a short, unused local path outside the game. For the smaller option, use a Git version with partial clone and sparse checkout support. This selects V80, the R3 package, all five flight guides, review records and key images. It omits V93 and V94 artwork, the R3 screenshot gallery and most historical galleries and films. Run the complete sparse command before checking the project. For artwork use the [V94 selection](visual/wing-94/WINDOWS.md#choose-the-right-checkout) on a revision containing the aircraft, which also includes R3 and the guides. Both selections carry the [project agents and skills](../MASTER_PLAN.md#local-guidance-by-task).
 
 ```powershell
 & {
@@ -102,7 +102,7 @@ py -3 -B .\production\check.py --gate 5
 py -3 -B .\production\flight\windows\start.py
 ```
 
-Both clone options skip the old checkpoint history. To expand the smaller checkout later, run `git sparse-checkout disable` in that checkout with network access and space for the full tree. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, download the [V93 aircraft](https://github.com/gaurav-yadav/tejas-astra/blob/main/production/art/Tejas-Mk1/Tejas-Mk1-V93.blend). The [V80 root](../../Tejas-Mk1.blend) is the R3 baseline. The [exterior log](../evidence/mk1-exterior/README.md) lists the revisions. A standalone Blender download is insufficient for the source checks.
+Both clone options skip the old checkpoint history. To expand the smaller checkout later, run `git sparse-checkout disable` in that checkout with network access and space for the full tree. Keep a checkout with uncommitted experiments intact and use another folder. For Blender alone, open a verified copy of [V94](../art/Tejas-Mk1/Tejas-Mk1-V94.blend). The [V80 root](../../Tejas-Mk1.blend) is the R3 baseline. The [exterior log](../evidence/mk1-exterior/README.md) lists the revisions. A standalone Blender download is insufficient for the source checks.
 
 **Optional visual studies.** The smaller selection includes [six matched aircraft views](../evidence/cockpit-07/ASSEMBLY.md#six-aircraft-views) and [seven pairs of V80 poses](../evidence/cockpit-07/landmarks/README.md#matched-camera-views). It also includes the [four-view motion player](../evidence/mac-live-04/review.html#motion/077), [frame comparisons](../evidence/mac-live-04/recheck/README.md) and the [three-angle main-door study](../evidence/mac-studio-05/06h/doors.html). Open the viewers from disk. For the [distance comparison](../evidence/mac-distance-07/README.md) and earlier cockpit studies, add `git sparse-checkout add production/evidence/mac-distance-07 production/evidence/cockpit-06` from the checkout root.
 

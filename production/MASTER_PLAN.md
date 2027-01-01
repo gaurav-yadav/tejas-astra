@@ -1,6 +1,6 @@
 # Tejas Mk1 · Production desk
 
-**Working baseline.** Match the complete [V93](art/Tejas-Mk1/Tejas-Mk1-V93.blend) to its [manifest](evidence/cockpit-31/manifest.json) before starting new artwork on a separate copy. Keep [V80](../Tejas-Mk1.blend) pinned for the [exterior log](evidence/mk1-exterior/README.md), earlier builders and Windows control case. The [game module](flight/windows/phase7/README.md) is V80 Phase 7 R3. See the [project guide](../README.md), [V93 comparisons](evidence/cockpit-31/README.md) and [archive](history/index.html#mac).
+**Working baseline.** Match the complete [V94](art/Tejas-Mk1/Tejas-Mk1-V94.blend) to its [manifest](evidence/wing-94/manifest.json) before starting new artwork on a separate copy. Keep [V80](../Tejas-Mk1.blend) pinned for the [exterior log](evidence/mk1-exterior/README.md), earlier builders and Windows control case. The [game module](flight/windows/phase7/README.md) is V80 Phase 7 R3. See the [project guide](../README.md), [V94 comparisons](evidence/wing-94/README.md) and [archive](history/index.html#mac).
 
 **What the passes mean.** The single-seat exterior passed P5. P6 remains open for runtime evidence, including LODs, reloads, viewer and simulator checks. P7 covers selective polish. The [flight roadmap](flight/ROADMAP.md) proposes a separate series of playable versions starting at v0.1. Neither a plan nor a cockpit preview advances an exterior gate. Follow the [project rules](../AGENTS.md) and work only within the requested scope.
 
@@ -59,4 +59,4 @@ Start with [aircraft-director](../.agents/skills/aircraft-director/SKILL.md) for
 
 For P7 use only the guide needed to resolve an approved finding.
 
-Both Windows Git selections include the profiles and skills. See [flight testing](flight/WINDOWS.md#fresh-checkout) and [V93 artwork](flight/visual/cockpit-31/WINDOWS.md#choose-the-right-checkout) for what each omits. Some links require the [optional images](flight/visual/cockpit-31/WINDOWS.md#optional-review-images), full checkout or original research Mac. A missing local copy cannot support a visual verdict.
+Both Windows Git selections include the profiles and skills. See [flight testing](flight/WINDOWS.md#fresh-checkout) and [V94 artwork](flight/visual/wing-94/WINDOWS.md#choose-the-right-checkout) for what each omits. Some links require the [optional images](flight/visual/cockpit-31/WINDOWS.md#optional-review-images), full checkout or original research Mac. A missing local copy cannot support a visual verdict.

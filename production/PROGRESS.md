@@ -1,6 +1,8 @@
 # Tejas Mk1 · Current state and revision history
 
-[Project guide](../README.md) · [V93 aircraft](art/Tejas-Mk1/Tejas-Mk1-V93.blend) · [Inspect V93](evidence/cockpit-31/review.html) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+[Project guide](../README.md) · [V94 aircraft](art/Tejas-Mk1/Tejas-Mk1-V94.blend) · [Inspect V94](evidence/wing-94/review.html) · [Windows handoff](flight/WINDOWS.md) · [Archive](history/index.html#mac)
+
+**1 January 2027 · V94 moving leading edges.** Each wing now carries three painted slats. At frames 373, 397 and 421 they hold while the rear elevons change. [Inspect both wings](evidence/wing-94/README.md) or [play the movement](evidence/wing-94/wing-motion.mp4). The [reopened Blender file](evidence/wing-94/manifest.json) preserves the 118 packed images, 32 previous actions and all 673 frames of inherited motion. The two new actions use estimated visual travel. The [Windows art checks](flight/visual/wing-94/WINDOWS.md) ran on the Mac. The V93 Studio session, V80 Phase 7 R3 player package and P5-r04 gate record remain separate. Game mapping, conversion and Windows checks are open.
 
 **30 December 2026 · Agent handoff.** Use the [task guide](MASTER_PLAN.md#local-guidance-by-task) to select a cockpit, source, package, log or exterior review. The [V93 selection](flight/visual/cockpit-31/art-files.txt) now includes the same project roles and skills as the flight checkout. Both remain separate from the optional image sets. This maintenance leaves the aircraft, player package and gate record unchanged.
 

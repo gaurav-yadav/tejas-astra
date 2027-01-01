@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; media-src 'self' file:; base-uri 'none'">
+<title>Tejas Mk1 · V94 wing movement</title>
+<style>
+:root{color-scheme:dark;--mint:#91ead7;--line:#32454e;--muted:#acc0ca;color:#f4f8fa;background:#0c151c;font:16px/1.45 system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}body{margin:0}main{width:min(1480px,94%);margin:1.7rem auto 2.5rem}a{color:var(--mint);text-underline-offset:4px}
+header,nav,.line,.buttons,footer{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+header,.line,footer{justify-content:space-between}header{margin-bottom:1.1rem}h1{margin:0;font-size:clamp(1.45rem,3.6vw,2.45rem);line-height:1.15;letter-spacing:-.035em}
+small,.mono{font:600 .8rem/1.5 ui-monospace,monospace;letter-spacing:.07em;color:var(--mint)}
+small{display:block;margin-bottom:.25rem}button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:.48rem;background:#12212b;padding:.48rem .83rem}
+button:hover,select:hover{border-color:var(--mint)}button:focus-visible,select:focus-visible,input:focus-visible{outline:.18rem solid #ffce82;outline-offset:3px}
+button[aria-pressed=true]{color:#061c20;background:var(--mint);border-color:var(--mint);font-weight:650}select{max-width:65vw}
+nav{border-bottom:1px solid var(--line);padding-bottom:1rem}.line{margin:1rem 0}
+[hidden]{display:none!important}
+#stage{position:relative;display:grid;place-items:center;overflow:hidden;background:#15242d;border-radius:.6rem}
+#page{width:100%;position:relative;line-height:0}
+#stage img,video{display:block;max-height:67vh;width:100%;object-fit:contain;user-select:none}
+#prev{position:absolute;inset:0;height:100%;clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#divider{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:var(--mint);box-shadow:0 0 3px #07121a}
+#divider:after{position:absolute;content:'↔';top:50%;left:50%;transform:translate(-50%,-50%);background:var(--mint);font:bold 20px/34px system-ui;color:#081d25;width:34px;text-align:center;border-radius:50%}
+#page.drag{cursor:ew-resize;touch-action:pan-y}
+#range{display:flex;align-items:center;gap:.9rem;margin:.75rem .15rem}
+input{width:100%;accent-color:var(--mint);cursor:ew-resize;margin:0}
+#note,footer{color:var(--muted)}#note{margin:.75rem 0 1.35rem}footer{font-size:.9rem;border-top:1px solid var(--line);padding-top:.85rem}
+#dots{margin:.8rem 0}#dots button{font-variant-numeric:tabular-nums}
+@media(max-width:680px){main{margin-top:1rem}nav,.buttons{gap:.38rem}button,select{font-size:.88rem;padding:.48rem .55rem}header .buttons{font-size:.9rem}#stage img,video{max-height:58vh}}
+</style>
+</head>
+<body>
+<main>
+<header><div><small>TEJAS MK1 &nbsp; / &nbsp; LA-5097 &nbsp; / &nbsp; V94</small><h1>Leading-edge slats</h1></div><div class="buttons"><a href="../../art/Tejas-Mk1/Tejas-Mk1-V94.blend" download>Blender aircraft</a> · <a href="wing-motion.mp4">Motion clip</a></div></header>
+<nav aria-label="Review mode" id="tabs"></nav>
+<div class="line">
+<div class="buttons" id="pick"><button id="back" aria-label="Previous angle">←</button><select id="camera" aria-label="View"></select><button id="next" aria-label="Next angle">→</button></div>
+<div class="buttons" id="toggles"></div>
+<span id="caption" class="mono" aria-live="polite"></span>
+</div>
+<div id="stage">
+<div id="page"><img id="now" alt="Current aircraft"><img id="prev" hidden alt="V93 comparison"><div id="divider" hidden></div></div>
+<video id="movie" hidden muted loop controls playsinline preload="none" poster="frames/left-397.jpg" src="wing-motion.mp4"></video>
+</div>
+<div id="range" hidden><b>V93</b><input type="range" min="0" max="100" value="42" id="slider" aria-label="Reveal V93 from left"><b>V94</b></div>
+<div id="dots" class="buttons" aria-label="Sample frame"></div>
+<p id="note"></p>
+<footer><span>Blender 5.1.1 · Travel and timing are visual estimates. DCS mapping is open.</span><span><a id="original" href="frames/compare-modStrip-V94.jpg">Open still</a> &nbsp; <a href="manifest.json">File record</a></span></footer>
+<noscript>Use the direct links above to view the model and motion clip. The slider needs JavaScript.</noscript>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id);
+const names={
+  modStrip:'Left · exposed strip', closedSweptL:'Left · full edge',closedSweptR:'Right · full edge',
+  beamFront:'Front · both wings',slantCutL:'Left · root',slantCutR:'Right · root',
+  aroundTipL:'Left · red tip light',aroundTipR:'Right · green tip light',
+  lapFirstL:'Left · first joint',lapLastR:'Right · second joint',
+  underSweptL:'Left · underside',underSweptR:'Right · underside',
+  lineFrontL:'Left · low view',awStrip:'Right · upper pass',sunSlot:'Left · inboard step',edge15:'Underside · outer panel',
+  'whole-397':'Wings · full extension','whole-1':'Wings · parked','left-397':'Left · rear neutral','eye-1':'Pilot · frame 1',
+  modFar:'Far wing · oblique',modMarks:'Markings and recesses','modStrip-541':'Left · tanks and gear','closedSweptR-601':'Right · tanks on rollout'
+};
+const groups={
+ compare:['Extended',Object.keys(names).slice(0,16),'Frame 397. Drag across the wing or use the slider. V93 has fixed leading edges. In V94 the three panels lower, exposing the worn strip and dark recesses.'],
+ park:['Parked',['modStrip','closedSweptR','lineFrontL','beamFront'],'Frame 1. Compare the seated seams and leading-edge silhouette with the parked V93. Both versions use the same light and camera.'],
+ motion:['Out and back',['modStrip','slantCutL','slantCutR','aroundTipL','aroundTipR','lapFirstL','lapLastR','beamFront'],'Watch the letters travel with each panel. The lining and tip lights stay fixed. Frames 361 and 433 show half travel in opposite directions.'],
+ rear:['Slats and elevons',['right'],'At 373, 397 and 421 the front panels hold. The rear surfaces change pose independently. These are the model’s authored positions.'],
+ still:['More views',Object.keys(names).slice(16),'Wings, left and pilot use the saved cameras. The other angles use a separate inspection rig. Only 541 and 601 show the optional tank pair.'],
+ film:['Play clip',[],'Left wing · all 97 frames, 349 through 445 at the saved 24 fps. The original Blender camera and studio lighting are used throughout.']
+};
+const poses={349:'Closed',361:'Out',373:'Hold',397:'Hold',421:'Hold',433:'In',445:'Closed'};
+let mode='compare', key='modStrip', tick=397, style='split';
+function button(parent,label,on,act){
+ const b=document.createElement('button'); b.textContent=label; b.setAttribute('aria-pressed',String(on)); b.onclick=act; el(parent).append(b);
+}
+function split(x){
+ const value=Math.min(100,Math.max(0,Math.round(x)));
+ el('slider').value=value; el('page').style.setProperty('--split',value+'%');
+}
+function choose(m,k,t=397,look=style){
+ const choices=groups[m][1]; const items=m==='rear'?[349,361,373,397,421,433,445]:m==='motion'?[349,361,397,433,445]:[];
+ mode=m; key=choices.includes(k)?k:choices[0]||''; tick=items.includes(t)?t:397; style=look;
+ const film=m==='film', pair=m==='compare'||m==='park', drag=pair&&style==='split';
+ el('movie').hidden=!film; el('page').hidden=film; el('pick').hidden=choices.length<2;
+ if(!film)el('movie').pause();
+ el('camera').replaceChildren(...choices.map(s=>new Option(names[s]||s,s,false,s===key)));
+ for(const a of ['toggles','dots','tabs'])el(a).replaceChildren();
+ for(const [n,g] of Object.entries(groups))button('tabs',g[0],n===m,()=>choose(n,key,tick));
+ if(pair)for(const [k,label]of [['V93','V93'],['split','Split'],['V94','V94']])button('toggles',label,style===k,()=>choose(m,key,tick,k));
+ for(const t of items)button('dots',t+' · '+poses[t],t===tick,()=>choose(m,key,t));
+ el('dots').hidden=!items.length;
+ el('page').classList.toggle('drag',drag); el('prev').hidden=el('divider').hidden=el('range').hidden=!drag;
+ el('note').textContent=groups[m][2];
+ el('caption').textContent=film?'349 – 445   /   24 FPS':pair?'F '+(m==='park'?1:397)+'   /   '+(choices.indexOf(key)+1)+' OF '+choices.length:items.length?'V94   /   F '+tick:'V94';
+ el('original').hidden=film;
+ if(!film){
+   const file=pair?m+'-'+key+'-'+(style==='V93'?'V93':'V94'):m==='motion'?'motion-'+key+'-'+tick:m==='rear'?'right-'+tick:key;
+   el('now').src=el('original').href='frames/'+file+'.jpg';
+   el('now').alt=(names[key]||'Right wing')+' · '+el('caption').textContent;
+   if(drag){el('prev').src='frames/'+m+'-'+key+'-V93.jpg';el('prev').alt='V93 · '+names[key]}
+   el('original').textContent=drag?'Open V94 still':'Open still';
+ }
+ if(film)el('movie').play().catch(()=>{});
+ const route='#'+[m,key,tick,style].join('/');
+ if(location.hash!==route)location.replace(route);
+}
+function route(){
+ const [m,k,t,v]=location.hash.slice(1).split('/');
+ choose(Object.hasOwn(groups,m)?m:'compare',k,Number(t),['V93','V94','split'].includes(v)?v:'split');
+}
+function step(d){const a=groups[mode][1]; if(a.length>1)choose(mode,a[(a.indexOf(key)+d+a.length)%a.length],tick)}
+el('back').onclick=()=>step(-1); el('next').onclick=()=>step(1);
+el('camera').onchange=e=>choose(mode,e.target.value,tick);
+el('slider').oninput=e=>split(e.target.value);
+const page=el('page');
+function slide(e){const box=page.getBoundingClientRect();split((e.clientX-box.left)*100/box.width)}
+page.onpointerdown=e=>{if(page.classList.contains('drag')){page.setPointerCapture(e.pointerId);slide(e)}};
+page.onpointermove=e=>{if(page.hasPointerCapture(e.pointerId))slide(e)};
+page.ondragstart=()=>false;
+document.addEventListener('keydown',e=>{
+ if(['SELECT','INPUT','VIDEO'].includes(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+   const items=[...el('dots').children], d=e.key==='ArrowLeft'?-1:1;
+   if(items.length)items[(items.findIndex(b=>b.getAttribute('aria-pressed')==='true')+d+items.length)%items.length].click();
+   else step(d);
+   e.preventDefault();
+ }
+});
+window.onhashchange=()=>{if(location.hash!=='#'+[mode,key,tick,style].join('/'))route()};
+split(42);route();
+</script>
+</body>
+</html>

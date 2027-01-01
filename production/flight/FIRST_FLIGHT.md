@@ -1,6 +1,6 @@
 # First flyable version · Test plan
 
-**v0.1 test plan.** The [R3 results](windows/phase7/README.md#r3-handling-checks) cover a scripted landing and control checks. For a working installation, use the [player test card](windows/VALIDATION.md#first-session). A pilot-flown circuit, clean reload and [V93 art transfer](visual/cockpit-31/WINDOWS.md) need separate evidence.
+**v0.1 test plan.** The [R3 results](windows/phase7/README.md#r3-handling-checks) cover a scripted landing and control checks. For a working installation, use the [player test card](windows/VALIDATION.md#first-session). A pilot-flown circuit, clean reload and [V94 art transfer](visual/wing-94/WINDOWS.md) need separate evidence.
 
 [Build order](ROADMAP.md) · [Reuse decisions](README.md) · [Code and licence references](SOURCES.md) · [V80 handoff](../../WINDOWS_START.md)
 
@@ -57,7 +57,7 @@ If the combination fails, keep the simple exterior and isolate the missing sourc
 
 The independent tool samples may run earlier. Begin the Tejas conversion when both those samples and the combined test above have succeeded.
 
-For new artwork start from a copy of [V93](../art/Tejas-Mk1/Tejas-Mk1-V93.blend). For comparison with R3, keep the root [Tejas-Mk1.blend](../../Tejas-Mk1.blend) pinned to the [V80 record](../evidence/mk1-exterior/log/V80.json). H01 is an earlier aircraft. Use the [V80 presentation timeline](../../README.md#open-the-aircraft) for the actual poses, including frame 673 for the return. Use the V80 images below for the source baseline. The final cockpit link shows the selected Phase 7 finish on the separate assembled copy. The Blender animation has no simulator bindings.
+For new artwork start from a verified copy of [V94](../art/Tejas-Mk1/Tejas-Mk1-V94.blend) and check [the leading-edge slats](visual/wing-94/WINDOWS.md#conversion-checklist). For comparison with R3, keep the root [Tejas-Mk1.blend](../../Tejas-Mk1.blend) pinned to the [V80 record](../evidence/mk1-exterior/log/V80.json). H01 is an earlier aircraft. Use the [presentation timeline](../../README.md#open-the-aircraft) for the actual poses, including frame 673 for the return. Use the V80 images below for the source baseline. The final cockpit link shows the selected Phase 7 finish on the separate assembled copy. The Blender animation has no simulator bindings.
 
 - [ ] **Local authoring.** Plan an isolated export copy. Keep the studio lights, shot camera, floor and construction helper out of the runtime package. Preserve the evaluated cockpit aperture and [moving surface dependencies](windows/MOTION.md#which-objects-to-follow). Check curve conversion, [packed artwork and sampler assignments](../evidence/cockpit-07/mapping/README.md), unique identifiers, transforms and the clean default.
 - [ ] **Windows and viewer.** Confirm the [exporter platform check](https://github.com/EagleDynamics/Blender-EDM-Exporter/blob/8562a71d07707a3194ddee4ad1fcf8e4a44ab50b/io_scene_edm/pyedm_platform_selector.py#L7-L20) on the exact tool version. Test its sample and a simple asymmetric object first. Inspect orientation, scale, ground alignment, materials, transparency and a moving child before the Tejas. Keep a viewer capture.

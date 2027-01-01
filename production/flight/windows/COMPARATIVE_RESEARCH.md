@@ -2,7 +2,7 @@
 
 [Windows session card](../../../WINDOWS_START.md) · [Aircraft reference](AIRCRAFT_REFERENCE.md) · [Flight model](FLIGHT_MODEL.md) · [Windows lessons](WINDOWS_LESSONS.md) · [Validation](VALIDATION.md)
 
-After the stock check, start [V80 Phase 7 R3](phase7/README.md) on the [runway](VALIDATION.md#first-session). Use `TejasV80-air.miz` for the four comparisons below. These optional comparisons require no extra modules. [V93](../visual/cockpit-31/WINDOWS.md) is artwork awaiting Windows conversion and game checks.
+After the stock check, start [V80 Phase 7 R3](phase7/README.md) on the [runway](VALIDATION.md#first-session). Use `TejasV80-air.miz` for the four comparisons below. These optional comparisons require no extra modules. [V94](../visual/wing-94/WINDOWS.md) is artwork awaiting Windows conversion and game checks.
 
 **Checks from community DCS projects**
 

@@ -23,7 +23,7 @@ For an ordinary R3 retest use [steps 1, 6 and 7](../../../WINDOWS_START.md#work-
 ## Compare one change
 
 - **A · R3.** Repeat the disputed observation on the unchanged build to see how much two attempts differ. Match the mission, weather, starting indicated speed, altitude, configuration, trim, fuel reading, controller, bindings, curves, simulation rate and camera. Record differences you cannot control.
-- **B · Artwork only.** After the [integration and exporter checks](../../../WINDOWS_START.md#work-down-this-card), test the [separate V93 conversion](../visual/cockpit-31/WINDOWS.md#compare-after-conversion). Preserve the R3 player settings and live channels. Record any necessary registration or mission differences. Repeat A if a change appears. If A also changed, investigate the host or initial conditions first.
+- **B · Artwork only.** After the [integration and exporter checks](../../../WINDOWS_START.md#work-down-this-card), test the [separate V94 conversion](../visual/wing-94/WINDOWS.md#conversion-checklist). Preserve the R3 player settings and live channels. Record any necessary registration or mission differences. Repeat A if a change appears. If A also changed, investigate the host or initial conditions first.
 - **Later handling trial.** Use a separate build with one documented change and repeat the same case. Keep the previous build available. If the difference is smaller than run-to-run variation or display resolution, leave it unresolved. A changed stick animation alone points to the [visual mapping](FLIGHT_MODEL.md#when-motion-and-handling-disagree).
 
 | Question | Player evidence | When more evidence is necessary |

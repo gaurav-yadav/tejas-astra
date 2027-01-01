@@ -2,7 +2,7 @@
 
 [Windows start](../../../WINDOWS_START.md) · [Published figures](AIRCRAFT_REFERENCE.md) · [Previous tests](WINDOWS_LESSONS.md) · [Run a comparison](VALIDATION.md)
 
-**First isolate the artwork change.** Use V80 Phase 7 R3 as the playable control. Compare a [separate V93 conversion](../visual/cockpit-31/WINDOWS.md#compare-after-conversion) with the same flight settings, inputs, mission and DCS build. If the stick looks wrong while the aircraft responds as before, investigate the cockpit mapping first.
+**First isolate the artwork change.** Use V80 Phase 7 R3 as the playable control. Compare a [separate V94 conversion](../visual/wing-94/WINDOWS.md#conversion-checklist) with the same flight settings, inputs, mission and DCS build. If the stick looks wrong while the aircraft responds as before, investigate the cockpit mapping first.
 
 ## Which files matter?
 
@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | Which aircraft loaded? | [entry.lua](phase7/Mods/aircraft/TejasV80/entry.lua), lines 3–35 | Plugin `TEJAS_ASTRA_V80`, version `0.1.0-v80-p7r3`, player type `TejasV80`. It loads the aircraft definition and views, selects the local cockpit and references the installed Su-25T radio. |
 | Which inputs? | [Keyboard](phase7/Mods/aircraft/TejasV80/Input/TejasV80/keyboard/default.lua) and [joystick](phase7/Mods/aircraft/TejasV80/Input/TejasV80/joystick/default.lua) | Both wrappers reference installed Su-25T defaults. Record actual Tejas bindings and curves on the test machine. |
-| Which model data? | [TejasV80.lua](phase7/Mods/aircraft/TejasV80/TejasV80.lua), lines 43–93 and 126–176 | Dimensions, masses, contact inputs, planning fields and two tables under `SFM_Data`. The V93 Blender file contains no replacement for those tables. |
+| Which model data? | [TejasV80.lua](phase7/Mods/aircraft/TejasV80/TejasV80.lua), lines 43–93 and 126–176 | Dimensions, masses, contact inputs, planning fields and two tables under `SFM_Data`. The V94 Blender file contains no replacement for those tables. |
 | Which displays and animations? | [Device list](phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/device_init.lua) and [instrument page](phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/instruments.lua) | Cockpit Lua reads simulation data and draws the pilot view. Geometry or animation alone cannot establish handling. |
 
 The package calls this a provisional Standard Flight Model (SFM). [Eagle Dynamics defines SFM](https://www.digitalcombatsimulator.com/en/support/faq/general/) as data-driven. R3 passes `{ old = 54 }` to `make_flyable`. That registration and the imported profiles do not establish which internal calculations DCS runs for a player or that Tejas inherits another jet's performance. The [observed R3 responses](WINDOWS_LESSONS.md) apply to the documented build. No external flight-model binary ships here.
@@ -45,4 +45,4 @@ In R3 the game supplies control and flight readings to cockpit Lua. Lua draws th
 | Gear refuses to retract or appears out of sync | [The controller](phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/undercarriage.lua) can inhibit retraction on missing wheel-contact data. Compare [leg positions and the panel code](VALIDATION.md#two-different-meanings-of-zero-for-the-gear) before diagnosing a contact or drag problem. |
 | Climb pointer stops moving or a reading disappears | [The pointer](phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/flight_reference.lua) stops at ±2,000 ft/min. Check the numeric value and the [channel validity flag](phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/sensor.lua). |
 
-Investigate flight settings only after a difference in aircraft response survives a [matched retest](VALIDATION.md#compare-one-change). Keep that experiment separate from the V93 artwork trial.
+Investigate flight settings only after a difference in aircraft response survives a [matched retest](VALIDATION.md#compare-one-change). Keep that experiment separate from the V94 artwork trial.

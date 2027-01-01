@@ -2,6 +2,8 @@
 
 Use at [step 5](../../../WINDOWS_START.md#work-down-this-card) on a [separate Tejas copy](../FIRST_FLIGHT.md#4-bring-in-the-reviewed-exterior). Run the [stock aircraft](../WINDOWS.md#2-establish-the-windows-control-case) first. Mark the viewer check **BLOCKED** until the independent and combined tests, exporter sample and asymmetric sample with a moving child pass.
 
+**V94 conversion only.** The [six leading-edge slats](../visual/wing-94/WINDOWS.md#conversion-checklist) add two authored actions to the V80/V93 set. Check the mirrored slide and rotation, three painted panels per side, fixed lining and tip lights through the [full sweep](../../evidence/wing-94/README.md). The mapping in DCS remains open. Keep the R3 control case unchanged.
+
 ## First checks
 
 Check orientation, scale, materials and glass. Match [parked V80](../../../README.md#open-the-aircraft) with gear down, canopy shut and tanks hidden. Check all four tyre contacts separately. Check [the height and tyre levels](../../evidence/cockpit-07/landmarks/README.md) at the corresponding pose before judging scale. The [Mac pose pairs](../../evidence/mac-live-04/README.md#evidence) use an unloaded stance.

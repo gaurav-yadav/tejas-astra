@@ -6,9 +6,9 @@
 
 **Read the [research brief](studio/RESEARCH.md)** for the timing evidence, international cockpit comparison, sources and annotated findings from the Mac preview. The [evidence map](studio/EVIDENCE.md) separates observations from the authored parts of the demo.
 
-**Current Windows position.** Start with the [stock control case](testbench/WINDOWS-CHECKS.md#stock-control). Use the [existing R3 aircraft and three missions](windows/phase7/README.md) for the [player test](windows/VALIDATION.md). A manual circuit and game tests of a [V93 cockpit transfer](visual/cockpit-31/WINDOWS.md) remain open. See [the current settings and research](../../WINDOWS_START.md#flight-research-and-tests) before investigating handling.
+**Current Windows position.** Start with the [stock control case](testbench/WINDOWS-CHECKS.md#stock-control). Use the [existing R3 aircraft and three missions](windows/phase7/README.md) for the [player test](windows/VALIDATION.md). A manual circuit and game tests of a [V94 cockpit and wing transfer](visual/wing-94/WINDOWS.md) remain open. See [the current settings and research](../../WINDOWS_START.md#flight-research-and-tests) before investigating handling.
 
-See the [Mac verification record](MAC_CLOSEOUT.md) and [V93 art guide](../evidence/cockpit-31/README.md). The [authored presentation](../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) and [interactive preview](studio/TOUR.md) have different inputs. The following feasibility plan predates the Windows module.
+See the [Mac verification record](MAC_CLOSEOUT.md) and [V94 art guide](../evidence/wing-94/README.md). The [authored presentation](../evidence/cockpit-07/ASSEMBLY.md#what-survived-the-save) and [interactive preview](studio/TOUR.md) have different inputs. The following feasibility plan predates the Windows module.
 
 The [V80 file](../../Tejas-Mk1.blend) carries the P5-derived exterior and [H01 cockpit](../evidence/hardware-h01/README.md) with synthetic graphics. The flight versions below were proposed before the first simulator tests and export. The working assumption is a clean, single-player aircraft with no paid dependencies.
 

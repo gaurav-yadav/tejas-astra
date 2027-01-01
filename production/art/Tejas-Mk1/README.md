@@ -1,8 +1,10 @@
 # Tejas Mk1 · Aircraft and finish sources
 
-**Use [Tejas-Mk1-V93.blend](Tejas-Mk1-V93.blend).** This complete aircraft includes the paired sill ends, cockpit controls, upholstery, canopy and the V80 exterior. All 118 images are packed. [Review V93](../../evidence/cockpit-31/README.md) · [Verify a copy](../../flight/visual/cockpit-31/README.md) · [Windows transfer](../../flight/visual/cockpit-31/WINDOWS.md)
+**Use [Tejas-Mk1-V94.blend](Tejas-Mk1-V94.blend).** The complete aircraft carries the V93 cockpit and six moving leading-edge slats. All 118 images are packed. Select **V94 • Left wing** or **V94 • Right wing** and scrub frames 349–445. [Review V94](../../evidence/wing-94/README.md) · [Verify a copy](../../flight/visual/wing-94/README.md) · [Windows transfer](../../flight/visual/wing-94/WINDOWS.md)
 
 ## Earlier aircraft
+
+[Tejas-Mk1-V93.blend](Tejas-Mk1-V93.blend) is the parent. It includes the paired sill ends, cockpit controls, upholstery, canopy and the V80 exterior. All 118 images are packed. [Review V93](../../evidence/cockpit-31/README.md) · [Verify a copy](../../flight/visual/cockpit-31/README.md) · [Windows transfer](../../flight/visual/cockpit-31/WINDOWS.md)
 
 [Tejas-Mk1-V92.blend](Tejas-Mk1-V92.blend) is the complete aircraft with a bent left upright, exposed display keys and nine softer switch highlights. [V92 review](../../evidence/cockpit-29/README.md) · [Check a copy](../../flight/visual/cockpit-29/README.md) · [Windows materials](../../flight/visual/cockpit-29/WINDOWS.md)
 

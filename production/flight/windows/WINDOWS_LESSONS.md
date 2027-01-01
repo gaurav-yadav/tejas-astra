@@ -1,8 +1,8 @@
 # Windows regression ledger · V80 Phase 7 R3
 
-[Windows session card](../../../WINDOWS_START.md) · [R3 package](phase7/README.md) · [Game settings](FLIGHT_MODEL.md) · [Player tests](VALIDATION.md) · [V93 transfer](../visual/cockpit-31/WINDOWS.md#compare-after-conversion)
+[Windows session card](../../../WINDOWS_START.md) · [R3 package](phase7/README.md) · [Game settings](FLIGHT_MODEL.md) · [Player tests](VALIDATION.md) · [V94 transfer](../visual/wing-94/WINDOWS.md#conversion-checklist)
 
-**Keep the working R3 installation intact.** Repeat the stock check and R3 on the installed DCS build. Preserve the inputs and flight model for a separate V93 conversion. [Exterior approval](../../PROGRESS.md) stands at P5-r04. V93 game checks and P6 remain open.
+**Keep the working R3 installation intact.** Repeat the stock check and R3 on the installed DCS build. Preserve the inputs and flight model for a separate V94 conversion. [Exterior approval](../../PROGRESS.md) stands at P5-r04. V94 game checks and P6 remain open.
 
 ## Which R3 did you test?
 
@@ -57,7 +57,7 @@ Eight scripted axis pulses lasted 0.6 s each, starting 2.5 s apart. Indicated ai
 
 ## Regressions to catch before changing handling
 
-1. **Incomplete copy.** Removing unused DDS files exposed a missing `Textures` directory. Create it explicitly when staging. Check R3’s 84 module files including 40 PNGs, two EDMs and 35 Lua files, plus three separate missions. Exclude `qa_axes.lua` and check the [player device list](phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/device_init.lua) for stray registration. The [starter](start.py) checks the archived Mac Phase 3 inputs. V93’s [ten source images](../visual/cockpit-31/WINDOWS.md#verify-the-copy) have their own check.
+1. **Incomplete copy.** Removing unused DDS files exposed a missing `Textures` directory. Create it explicitly when staging. Check R3’s 84 module files including 40 PNGs, two EDMs and 35 Lua files, plus three separate missions. Exclude `qa_axes.lua` and check the [player device list](phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/device_init.lua) for stray registration. The [starter](start.py) checks the archived Mac Phase 3 inputs. V94’s [ten cockpit sheets](../visual/wing-94/WINDOWS.md#verify-the-copy) have their own check.
 2. **Crossed axis names.** On this profile [flight_data.lua](phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/flight_data.lua) reads pitch from `getStickRollPosition` and roll from `getStickPitchPosition`. Preserve [cockpit arguments](phase7/Mods/aircraft/TejasV80/Cockpit/Scripts/mainpanel_init.lua) 601, 602 and 603 for pitch, roll and throttle. After updates, record bindings, curves and trim. Compare F1 stick movement with F2 elevons. All four moved together for pitch and differentially for roll.
 3. **Misleading timing.** All 64 checks passed across two speed ranges. Elevon arguments 11, 12, 15 and 16 returned within 0.001 of starting trim by 2.2 s. Trim can be nonzero. Increasing the update rate from 20 to 50 Hz reduced the observed delay to first surface change from 80 to 40 ms. The lower-speed stick argument first changed at 60 ms. Physical input latency and rendered frame timing remain unmeasured.
 4. **Scripted evidence.** A temporary device directed the [five cockpit and fifteen exterior views on GitHub](https://github.com/gaurav-yadav/tejas-astra/blob/f18694de2cc94af74414db786e015ab498c4fddf/production/evidence/dcs-v80-phase7-r3/README.md#capture-notes). The airborne run set power and the landing used automated inputs. The final runway launch used the player build. Match the [five cockpit views](../visual/cockpit-29/WINDOWS.md#compare-with-the-game) after conversion, preserve live displays and repeat the [player and reload checks](../FIRST_FLIGHT.md#5-accept-or-hold) with fresh local logs.
